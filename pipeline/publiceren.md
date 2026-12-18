@@ -56,7 +56,11 @@ elke geplande onderhoudsronde (STAP 2, BRONREGELS).
    en terugschrijven met `ensure_ascii=False` en `separators=(',',':')`.
 3. Zet het veld `bijgewerkt` op de datum van vandaag.
 4. Voer de controles hieronder uit. Faalt er een, push dan niet en meld het.
-5. Commit met een beschrijvende Nederlandse boodschap en push naar `main`.
+5. Publiceer met `python3 pipeline/veilig_publiceren.py "<beschrijvende Nederlandse boodschap>"`. Dat script
+   commit, voegt veilig samen met wat andere rondes intussen pushten en pusht. Nooit zelf `git push`,
+   `git pull --rebase -X theirs`, `--force` of een merge met `-X`: die kunnen werk van een andere ronde
+   stil overschrijven. Meldt het script CONFLICTEN, herhaal dan je wijziging voor die velden op de verse
+   inhoud (zie `rondes/gemeenschappelijk.md` §7).
 6. Wacht ongeveer een minuut en controleer met WebFetch dat
    `https://intonc.github.io/interventieoncologie/content.json` de wijziging bevat.
    Let op dat een groot bestand door WebFetch afgekapt kan worden; controleer dus

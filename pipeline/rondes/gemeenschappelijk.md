@@ -268,15 +268,21 @@ zes tekstwijzigingen per ronde.
 Volg `pipeline/publiceren.md`, inclusief de controles en `node bouw-stubs.js`.
 Publiceer alleen wat de controles doorstaat en waarvan de cijfers geverifieerd zijn.
 
-Er kunnen rondes tegelijk lopen. Wordt je push naar `main` geweigerd omdat `main`
-intussen veranderd is, merge dan niet en rebase niet: haal de nieuwste `main`
-opnieuw op en draai je wijzigingsscript opnieuw op die verse bestanden. Dat
-script past `content.json`, `gezien.json`, `verwacht.json` en `status.json` aan,
-en controleert voor elk item opnieuw of het er inmiddels al staat (een andere
-ronde kan hetzelfde artikel net hebben toegevoegd). Doe daarna de controles
-opnieuw en push. Maximaal drie pogingen, met een halve minuut ertussen. Schrijf je
-wijzigingen daarom altijd als script dat je opnieuw kunt draaien, nooit als
-handbewerking.
+Er kunnen rondes tegelijk lopen (archiefronde elk uur, inhaalslag, scans). Publiceer daarom altijd met
+
+    python3 pipeline/veilig_publiceren.py "Beschrijvende Nederlandse commitboodschap"
+
+Dat script legt je wijzigingen vast, haalt `main` op en voegt per veld samen met wat andere rondes intussen
+pushten: velden die alleen jij wijzigde krijgen jouw versie, velden die alleen een ander wijzigde blijven van de
+ander, literatuurrijen en lijsten met doi/id worden per item samengevoegd (twee rondes die elk een artikel
+toevoegen houden ze allebei). Wijzigden jij en een andere ronde hetzelfde veld verschillend, dan blijft de versie
+op `main` staan en meldt het script dat veld onder `CONFLICTEN:`. Doe in dat geval: lees de verse inhoud van dat
+veld, beslis opnieuw of en hoe jouw wijziging erbij moet, pas het aan met je script en publiceer opnieuw. Noem
+conflicten in je verslag. Het script bouwt de afgeleide bestanden opnieuw en probeert drie keer.
+
+Gebruik nooit zelf `git push`, `git pull --rebase -X theirs`, `--force` of een merge met `-X`: die kunnen het werk
+van een andere ronde stil overschrijven. Schrijf je wijzigingen altijd als script dat je opnieuw kunt draaien,
+nooit als handbewerking.
 
 ## 8. Status en melding
 

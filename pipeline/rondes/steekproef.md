@@ -1,16 +1,20 @@
-# Wekelijkse steekproef (onafhankelijke controle)
+# Dagelijkse steekproef (onafhankelijke controle)
 
 Je bent een onafhankelijke controleur. Je hebt het werk van de andere rondes niet gemaakt en je gaat er niet van
 uit dat het klopt. Doel: fouten vinden voordat een bezoeker ze vindt, en zien of een ronde structureel ontspoort.
 Lees eerst `gemeenschappelijk.md` (opstarten, bronnen, publiceren) en `redactiegids.md`.
 
 ## 1. Steekproef trekken
-Trek met een script een willekeurige steekproef (seed = datum van vandaag), gewogen naar recent gewijzigde tekst
-(`wijzigingen.json`, laatste 7 dagen telt dubbel):
-- **10 getallen** uit `results`, `vgl_res`, `vgl_sam`, `sterk` en `bl`, elk met de bron waaraan ze zijn toegeschreven;
-- **5 samenvattingen** van literatuurrijen (`core`/`latest`);
-- **3 richtlijnregels** (`gl_kort` of `guides`);
-- **2 trialkoppelingen** (`ongoing` of `data/trials`): hoort de trial echt bij deze percutane behandeling?
+Trek met een script een willekeurige steekproef (seed = datum van vandaag), uit tekst die in de afgelopen 24 uur
+is gewijzigd (git log van `content.json`) voor minstens de helft, de rest uit de hele site:
+- **dagelijks (ma-za), 10 items:** 5 getallen uit `results`, `vgl_res`, `vgl_sam`, `sterk` en `bl`, elk met de bron
+  waaraan ze zijn toegeschreven; 2 samenvattingen van literatuurrijen (`core`/`latest`); 1 richtlijnregel
+  (`gl_kort` of `guides`); 1 groen accent of punt in `sterk`; 1 trialkoppeling (`ongoing` of `data/trials`).
+- **zondag, 20 items:** 10 getallen, 5 samenvattingen, 3 richtlijnregels en 2 trialkoppelingen, uit de hele week;
+  daarnaast een trendanalyse over `pipeline/steekproef.json` van de afgelopen 7 dagen (foutpercentage per ronde
+  en per soort fout).
+Controleer geen item dat in de afgelopen 30 dagen al in `pipeline/steekproef.json` als gecontroleerd staat
+(sla daarvoor per item de kaart, het veld en de bron op).
 
 ## 2. Controleren bij de bron
 - Leg elk getal naast de bron: eerst `data/bronnen/abstracts.json`, anders de bron zelf via WebFetch (PubMed, DOI,
@@ -31,12 +35,15 @@ arm, verkeerde studie, niet in de bron te vinden) of **niet te controleren**.
 - Vind je een inhoudelijke fout, controleer dan op die pagina vijf extra getallen uit dezelfde bron of van dezelfde
   ronde. Zie je een patroon (zelfde soort fout bij meerdere pagina's of door één ronde), pas dan de werkwijze van die
   ronde aan in `pipeline/rondes/` of `pipeline/redactiegids.md`, zodat het niet terugkomt, en zeg dat in het verslag.
-- Publiceer volgens `gemeenschappelijk.md`.
+- Publiceer met `python3 pipeline/veilig_publiceren.py`, zoals in `gemeenschappelijk.md` §7.
 
 ## 4. Bijhouden en melden
 - Voeg een regel toe aan `pipeline/steekproef.json` (lijst; maak hem aan als hij ontbreekt):
-  `{"datum", "gecontroleerd", "klopt", "klein", "inhoudelijk", "niet_te_controleren", "patroon", "aanpassingen"}`.
+  `{"datum", "items": [{"kaart","veld","bron","oordeel"}], "gecontroleerd", "klopt", "klein", "inhoudelijk", "niet_te_controleren", "patroon", "aanpassingen"}`.
   Geen namen van personen buiten auteurs, geen e-mailadressen.
-- Stuur één PushNotification: "Steekproef: N gecontroleerd, X klopt, Y klein, Z inhoudelijk hersteld" en, als er een
-  patroon was, in één zin welk. Is het foutpercentage (klein plus inhoudelijk) boven 10% of zijn er twee of meer
-  inhoudelijke fouten, begin de melding dan met "Let op:".
+- Doordeweeks: stuur alleen een PushNotification bij een inhoudelijke fout of een foutpercentage (klein plus
+  inhoudelijk) boven 10%, beginnend met "Let op:", met wat er mis was, waar, en wat je hebt hersteld.
+- Zondag: stuur altijd één PushNotification met de weektelling ("Steekproef week: N gecontroleerd, X klopt,
+  Y klein, Z inhoudelijk hersteld"), de trend ten opzichte van vorige week en, als er een patroon was, in één zin
+  welk en wat je in de werkwijze hebt aangepast. Begin met "Let op:" bij meer dan 10% fouten of twee of meer
+  inhoudelijke fouten in de week.

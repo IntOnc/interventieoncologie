@@ -56,8 +56,8 @@ het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie
    `geen kaart: <onderwerp>` (de verkenningsronde telt die).
 4. **Grenzen per run**: maximaal 6 publicaties opnemen en 6 tekstwijzigingen. Nieuwe kaarten
    maak je hier niet. Bij twijfel over een kaarttekst: niet wijzigen, wel noemen in het verslag.
-5. **Publiceren**: commit en push zoals in `gemeenschappelijk.md` §7 (pull --rebase eerst;
-   andere rondes werken tegelijk).
+5. **Publiceren**: altijd met `python3 pipeline/veilig_publiceren.py "boodschap"`, zoals in
+   `gemeenschappelijk.md` §7 (andere rondes werken tegelijk).
 6. **Status**: werk `pipeline/status.json` bij onder `"archief"` met datum, kaart, aantallen
    (beoordeeld, opgenomen, gezien_archief, afgewezen) en het aantal open niveau-A-items en
    grensgevallen dat overblijft over alle kaarten.
