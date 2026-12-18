@@ -351,6 +351,10 @@
   "HISTO": {
    "nl": "Histotripsie",
    "en": "Histotripsy"
+  },
+  "HAI": {
+   "nl": "HAIC",
+   "en": "HAIC"
   }
  },
  "index": [
@@ -595,6 +599,29 @@
    "kort": {
     "nl": "TACE HCC",
     "en": "TACE HCC"
+   }
+  },
+  {
+   "id": "haic-hcc",
+   "organ": "LIVER",
+   "dis": [
+    "HCC"
+   ],
+   "tech": [
+    "HAI"
+   ],
+   "dot": "var(--grade-mod)",
+   "sub": {
+    "nl": "FOLFOX via de leverarterie · grote tumoren, vena porta-invasie, adjuvant",
+    "en": "FOLFOX via the hepatic artery · large tumours, portal vein invasion, adjuvant"
+   },
+   "kw": {
+    "nl": "haic hepatische arteriële infusiechemotherapie arteriële infusie folfox oxaliplatine fluorouracil hcc hepatocellulair carcinoom vena porta trombus pvtt fohaic grote tumor adjuvant microvasculaire invasie",
+    "en": "haic hepatic arterial infusion chemotherapy arterial infusion folfox oxaliplatin fluorouracil hcc hepatocellular carcinoma portal vein tumour thrombus pvtt fohaic large tumour adjuvant microvascular invasion"
+   },
+   "kort": {
+    "nl": "HAIC bij HCC",
+    "en": "HAIC for HCC"
    }
   },
   {
@@ -21667,6 +21694,370 @@
      ]
     ]
    }
+  },
+  "haic-hcc": {
+   "nl": {
+    "crumb": "Interventieoncologie · Lever · HCC",
+    "title": "Hepatische arteriële infusiechemotherapie (HAIC) bij HCC",
+    "proc": "Behandeling: FOLFOX-chemotherapie via een katheter in de leverarterie, per kuur percutaan geplaatst, zonder embolisatie",
+    "grade": "Bewijs: Matig tot hoog (gerandomiseerde trials, vrijwel alle uit China)",
+    "date": "Herzien: 18 dec 2026 · v1.0",
+    "bl": "Bij HCC met een grote intrahepatische tumorlast of vena porta-invasie wordt bij HAIC chemotherapie (meestal FOLFOX) rechtstreeks in de leverarterie toegediend. In gerandomiseerde trials uit China gaf FOLFOX-HAIC een langere overleving dan TACE bij grote tumoren (Li et al.) en dan sorafenib bij gevorderde ziekte (FOHAIC-1).\n\nBuiten Azië wordt HAIC weinig toegepast: de trials komen vrijwel allemaal uit enkele Chinese centra, vergeleken met sorafenib of TACE en niet met de huidige immuuntherapie, en een Japanse trial met een andere vorm van HAIC (SILIUS) liet geen overlevingswinst zien.",
+    "crit": [
+     "Niet-resectabel HCC met een <b>grote intrahepatische tumorlast</b>: in de trials tumoren van ten minste 7 cm zonder macrovasculaire invasie (Li et al.) of gevorderde ziekte met een mediane tumorgrootte van 11,2 cm (FOHAIC-1).",
+     "HCC met <b>vena porta-invasie</b>, in de trials in combinatie met sorafenib (He et al.).",
+     "Na resectie bij <b>microvasculaire invasie</b> als adjuvante behandeling, ter vermindering van recidief (Li et al., 2023).",
+     "Goede leverfunctie en algemene conditie; per kuur ligt de katheter een tot twee dagen voor de continue infusie."
+    ],
+    "results": [
+     "Tegenover TACE bij HCC van ten minste 7 cm (315 patiënten, fase 3): mediane overleving <b>23,1 tegen 16,1 maanden</b> (HR 0,58) en respons 46% tegen 18% (Li et al., J Clin Oncol 2022).",
+     "Tegenover sorafenib bij gevorderd HCC (262 patiënten, FOHAIC-1): mediane overleving <b>13,9 tegen 8,2 maanden</b> (HR 0,408), met minder graad 3-4-bijwerkingen (20,3% tegen 48,1%) (Lyu et al., J Clin Oncol 2022).",
+     "Sorafenib met of zonder HAIC bij vena porta-invasie (247 patiënten): mediane overleving <b>13,37 tegen 7,13 maanden</b> (He et al., JAMA Oncol 2019).",
+     "Sorafenib met HAIC of met TACE bij gevorderd HCC (207 patiënten): mediane overleving <b>15,7 tegen 11,2 maanden</b> (HR 0,58) (Lai et al., J Natl Cancer Cent 2026).",
+     "Adjuvant na resectie bij microvasculaire invasie (315 patiënten): ziektevrije overleving <b>20,3 tegen 10,0 maanden</b> (HR 0,59), maar <b>geen significante overlevingswinst</b> (3 jaar 80,4% tegen 74,9%; p=0,130) (Li et al., J Clin Oncol 2023).",
+     "Negatief: continue HAIC met cisplatine en fluorouracil bovenop sorafenib verlengde de overleving niet (<b>11,8 tegen 11,5 maanden</b>; SILIUS, Kudo et al., Lancet Gastroenterol Hepatol 2018); HAIC vóór RFA verminderde het recidief niet significant (Oyama et al., Hepatol Res 2021).",
+     "Meta-analyse tegenover TACE (8 studies, 1028 patiënten): HR voor overleving 0,84 (Kong et al., Acta Clin Belg 2022); tegenover sorafenib (26 studies, 6456 patiënten) winst in vrijwel alle subgroepen, behalve na falen van TACE (Si et al., Int J Surg 2025)."
+    ],
+    "lim": [
+     "De positieve trials komen vrijwel allemaal uit China, grotendeels uit één centrum, bij overwegend hepatitis B-gerelateerd HCC; de toepasbaarheid op een westerse populatie is onzeker.",
+     "De controlearmen waren sorafenib of TACE; met de huidige standaard van immuuntherapiecombinaties is HAIC niet gerandomiseerd vergeleken.",
+     "De Japanse SILIUS-trial, met een ander schema via een geïmplanteerd poortsysteem, liet geen overlevingswinst zien; het effect lijkt afhankelijk van regime en patiëntgroep.",
+     "Belasting: elke kuur vraagt een angiografie en een katheter die een tot twee dagen blijft liggen, iedere drie weken herhaald."
+    ],
+    "alts": [
+     [
+      "TACE",
+      "Bij intermediair HCC de standaard locoregionale behandeling; zie de pagina over TACE."
+     ],
+     [
+      "Systemische therapie",
+      "Immuuntherapiecombinaties of TKI bij gevorderd HCC; de HAIC-trials vergeleken met sorafenib, niet met immuuntherapie."
+     ],
+     [
+      "Radio-embolisatie (TARE)",
+      "Locoregionale behandeling met yttrium-90, ook bij beperkte vena porta-invasie; zie de pagina over TARE."
+     ],
+     [
+      "Resectie na conversie",
+      "Bij een goede respons kan een aanvankelijk niet-resectabele tumor resectabel worden (CNLC, bewijsniveau 3)."
+     ]
+    ],
+    "guides": [
+     [
+      "China Liver Cancer Guidelines for the Diagnosis and Treatment of Hepatocellular Carcinoma (2024 Edition)",
+      "Liver Cancer · 2025",
+      "https://doi.org/10.1159/000546574",
+      "<b>Bron:</b> de Chinese nationale richtlijn voor HCC (CNLC, editie 2024). <b>Standpunt:</b> mFOLFOX-HAIC is effectiever dan sorafenib bij HCC dat niet meer op TACE reageert (bewijsniveau 1, aanbeveling A); HAIC plus sorafenib is effectiever dan sorafenib alleen bij vena porta-trombus (niveau 1, A); adjuvante mFOLFOX-HAIC na resectie bij microvasculaire invasie (niveau 1, B); TACE gecombineerd met HAIC bij trombus, arterioveneuze fistels, grote tumoren of TACE-resistentie, en HAIC als conversietherapie (niveau 3, B). <b>Betekenis:</b> in China een erkende behandeling; westerse richtlijnen volgen dat niet.",
+      202507
+     ]
+    ],
+    "core": [
+     [
+      "Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil, and Leucovorin Versus Transarterial Chemoembolization for Large Hepatocellular Carcinoma: A Randomized Phase III Trial",
+      "J Clin Oncol · 2022",
+      "https://doi.org/10.1200/jco.21.00608",
+      "<b>Opzet:</b> gerandomiseerde, multicentrische open fase 3-trial in China, 315 patiënten met niet-resectabel HCC van ten minste 7 cm zonder macrovasculaire invasie of extrahepatische ziekte: FOLFOX-HAIC (159) tegenover TACE (156) als eerste behandeling. <b>Resultaten:</b> mediane overleving 23,1 tegen 16,1 maanden (HR 0,58; 95% BI 0,45-0,75; p&lt;0,001); respons 46% tegen 18%; progressievrije overleving 9,6 tegen 5,4 maanden; ernstige bijwerkingen vaker na TACE. <b>Conclusie:</b> bij grote HCC gaf FOLFOX-HAIC een langere overleving dan TACE.",
+      202201,
+      "Li et al.",
+      {
+       "d": "rct",
+       "n": 315,
+       "t": "A"
+      }
+     ],
+     [
+      "Arterial Chemotherapy of Oxaliplatin Plus Fluorouracil Versus Sorafenib in Advanced Hepatocellular Carcinoma: A Biomolecular Exploratory, Randomized, Phase III Trial (FOHAIC-1)",
+      "J Clin Oncol · feb 2022",
+      "https://doi.org/10.1200/JCO.21.01963",
+      "<b>Opzet:</b> open, gerandomiseerde fase 3-trial in China, 262 patiënten met gevorderd HCC zonder eerdere systemische therapie: FOLFOX-HAIC (130) tegenover sorafenib (132); mediane tumorgrootte 11,2 cm, macrovasculaire invasie bij 65,6%. <b>Resultaten:</b> mediane overleving 13,9 tegen 8,2 maanden (HR 0,408; p&lt;0,001), ook in de hoogrisicogroep (10,8 tegen 5,7 maanden); progressievrije overleving 7,8 tegen 4,3 maanden; graad 3-4-bijwerkingen minder vaak na HAIC (20,3% tegen 48,1%). <b>Conclusie:</b> HAIC gaf een langere overleving dan sorafenib, ook bij een grote intrahepatische tumorlast.",
+      202202,
+      "Lyu et al.",
+      {
+       "d": "rct",
+       "n": 262,
+       "t": "A"
+      }
+     ],
+     [
+      "Sorafenib Plus Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil, and Leucovorin vs Sorafenib Alone for Hepatocellular Carcinoma With Portal Vein Invasion: A Randomized Clinical Trial",
+      "JAMA Oncology · 2019",
+      "https://doi.org/10.1001/jamaoncol.2019.0250",
+      "<b>Opzet:</b> open, gerandomiseerde trial in vijf Chinese ziekenhuizen, 247 patiënten met HCC en vena porta-invasie: sorafenib plus FOLFOX-HAIC tegenover sorafenib alleen. <b>Resultaten:</b> mediane overleving 13,37 tegen 7,13 maanden; graad 3-4 neutropenie (9,68% tegen 2,48%), trombocytopenie en braken vaker met HAIC. <b>Conclusie:</b> toevoegen van HAIC aan sorafenib verlengde de overleving bij vena porta-invasie, met aanvaardbare toxiciteit.",
+      201907,
+      "He et al.",
+      {
+       "d": "rct",
+       "n": 247,
+       "t": "A"
+      }
+     ],
+     [
+      "Sorafenib plus low-dose cisplatin and fluorouracil hepatic arterial infusion chemotherapy versus sorafenib alone in patients with advanced hepatocellular carcinoma (SILIUS): a randomised, open label, phase 3 trial",
+      "Lancet Gastroenterol Hepatol · 2018",
+      "https://doi.org/10.1016/s2468-1253(18)30078-5",
+      "<b>Opzet:</b> open, gerandomiseerde fase 3-trial in 31 Japanse centra, 206 patiënten met gevorderd HCC: sorafenib plus continue HAIC met laaggedoseerd cisplatine en fluorouracil via een geïmplanteerd poortsysteem, tegenover sorafenib alleen. <b>Resultaten:</b> mediane overleving 11,8 tegen 11,5 maanden (HR 1,009; geen verschil); wel een betere respons (36,3% tegen 17,5%) en tijd tot progressie. <b>Conclusie:</b> deze vorm van HAIC verlengde de overleving niet: een negatieve trial.",
+      201806,
+      "Kudo et al.",
+      {
+       "d": "rct",
+       "n": 206,
+       "t": "A"
+      }
+     ],
+     [
+      "Postoperative Adjuvant Hepatic Arterial Infusion Chemotherapy With FOLFOX in Hepatocellular Carcinoma With Microvascular Invasion: A Multicenter, Phase III, Randomized Study",
+      "J Clin Oncol · 2023",
+      "https://doi.org/10.1200/JCO.22.01142",
+      "<b>Opzet:</b> open, gerandomiseerde fase 3-trial in vijf Chinese centra, 315 patiënten met HCC en microvasculaire invasie na resectie: één tot twee kuren adjuvante FOLFOX-HAIC (157) tegenover routinematige follow-up (158). <b>Resultaten:</b> mediane ziektevrije overleving 20,3 tegen 10,0 maanden (HR 0,59; p=0,001); 3-jaars ziektevrije overleving 41,1% tegen 22,6%; algehele overleving na 3 jaar 80,4% tegen 74,9%, niet significant (HR 0,64; p=0,130). <b>Conclusie:</b> adjuvante HAIC verlengde de ziektevrije overleving; een overlevingswinst is niet aangetoond.",
+      202304,
+      "Li et al.",
+      {
+       "d": "rct",
+       "n": 315,
+       "t": "A"
+      }
+     ],
+     [
+      "Sorafenib plus hepatic arterial infusion chemotherapy versus sorafenib plus transarterial chemoembolization in advanced hepatocellular carcinoma: a phase III trial and biomarker analyses",
+      "J Natl Cancer Cent · 2026",
+      "https://doi.org/10.1016/j.jncc.2026.04.002",
+      "<b>Opzet:</b> gerandomiseerde fase 3-trial (2:1), 207 patiënten met gevorderd HCC: sorafenib plus FOLFOX-HAIC (141) tegenover sorafenib plus TACE (66). <b>Resultaten:</b> mediane overleving 15,7 tegen 11,2 maanden (HR 0,58; p&lt;0,001); progressievrije overleving 7,2 tegen 4,1 maanden; graad 3-4-bijwerkingen 39,3% tegen 56,7%. <b>Conclusie:</b> in combinatie met sorafenib gaf HAIC een langere overleving dan TACE.",
+      202604,
+      "Lai et al.",
+      {
+       "d": "rct",
+       "n": 207,
+       "t": "A"
+      }
+     ],
+     [
+      "Hepatic arterial infusion chemotherapy versus transarterial chemoembolization for patients with unresectable hepatocellular carcinoma: a systematic review and meta-analysis",
+      "Acta Clin Belg · 2022",
+      "https://doi.org/10.1080/17843286.2022.2076791",
+      "<b>Opzet:</b> systematische review en meta-analyse van 8 studies met 1028 patiënten met niet-resectabel HCC, HAIC tegenover TACE. <b>Resultaten:</b> gepoold HR voor overleving 0,84 (95% BI 0,75-0,93) en voor progressievrije overleving 0,89; hogere respons (OR 2,77); minder bijwerkingen na HAIC. <b>Conclusie:</b> HAIC lijkt effectiever dan TACE, op basis van grotendeels niet-gerandomiseerde studies.",
+      202206,
+      "Kong et al.",
+      {
+       "d": "meta",
+       "n": 1028,
+       "t": "A"
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "Optimal candidates and surrogate endpoints for HAIC versus Sorafenib in hepatocellular carcinoma: an updated systematic review and meta-analysis",
+      "Int J Surg · 2025",
+      "https://doi.org/10.1097/js9.0000000000001889",
+      "<b>Opzet:</b> systematische review en meta-analyse van 26 studies met 6456 patiënten, HAIC tegenover sorafenib. <b>Resultaten:</b> HAIC gaf in vrijwel alle subgroepen een betere overleving; alleen bij patiënten die op TACE niet meer reageerden deed sorafenib het beter (HR 1,32); een hogere respons vertaalde zich niet vanzelf in langere overleving. <b>Conclusie:</b> de winst hangt af van de patiëntgroep; de opname in richtlijnen blijft beperkt door gebrek aan bewijs.",
+      202501,
+      "Si et al.",
+      {
+       "d": "meta",
+       "n": 6456,
+       "t": "A"
+      }
+     ],
+     [
+      "Randomized controlled study to examine the efficacy of hepatic arterial infusion chemotherapy with cisplatin before radiofrequency ablation for hepatocellular carcinoma",
+      "Hepatol Res · 2021",
+      "https://doi.org/10.1111/hepr.13633",
+      "<b>Opzet:</b> gerandomiseerde studie in Japan, 70 patiënten met vroeg HCC: HAIC met cisplatine vóór RFA tegenover RFA alleen. <b>Resultaten:</b> recidiefvrije overleving na 3 jaar 54,3% tegen 34,3% (HR 0,597; p=0,094, niet significant); minder intrahepatische recidieven op afstand (HR 0,468; p=0,022). <b>Conclusie:</b> HAIC vóór RFA verlaagde het recidiefrisico niet significant.",
+      202105,
+      "Oyama et al.",
+      {
+       "d": "rct",
+       "n": 70,
+       "t": "A"
+      }
+     ]
+    ],
+    "ongoing": [],
+    "gl_kort": {
+     "https://doi.org/10.1159/000546574": "Aanbevolen (niveau 1, A): mFOLFOX-HAIC boven sorafenib bij HCC dat niet meer op TACE reageert, en HAIC plus sorafenib boven sorafenib bij vena porta-trombus. Adjuvant na resectie bij microvasculaire invasie (niveau 1, B); combinatie met TACE en conversietherapie (niveau 3, B)."
+    }
+   },
+   "en": {
+    "crumb": "Interventional oncology · Liver · HCC",
+    "title": "Hepatic arterial infusion chemotherapy (HAIC) for HCC",
+    "proc": "Treatment: FOLFOX chemotherapy through a catheter in the hepatic artery, placed percutaneously for each cycle, without embolisation",
+    "grade": "Evidence: Moderate to high (randomised trials, nearly all from China)",
+    "date": "Reviewed: 18 Dec 2026 · v1.0",
+    "bl": "In HCC with a large intrahepatic tumour burden or portal vein invasion, HAIC delivers chemotherapy (usually FOLFOX) directly into the hepatic artery. In randomised trials from China, FOLFOX-HAIC gave longer survival than TACE in large tumours (Li et al.) and than sorafenib in advanced disease (FOHAIC-1).\n\nOutside Asia, HAIC is rarely used: the trials come almost entirely from a few Chinese centres, compared with sorafenib or TACE and not with current immunotherapy, and a Japanese trial with a different form of HAIC (SILIUS) showed no survival benefit.",
+    "crit": [
+     "Unresectable HCC with a <b>large intrahepatic tumour burden</b>: in the trials tumours of at least 7 cm without macrovascular invasion (Li et al.) or advanced disease with a median tumour size of 11.2 cm (FOHAIC-1).",
+     "HCC with <b>portal vein invasion</b>, in the trials combined with sorafenib (He et al.).",
+     "After resection with <b>microvascular invasion</b> as adjuvant treatment, to reduce recurrence (Li et al., 2023).",
+     "Good liver function and performance status; for each cycle the catheter stays in place for one to two days for continuous infusion."
+    ],
+    "results": [
+     "Versus TACE in HCC of at least 7 cm (315 patients, phase 3): median overall survival <b>23.1 versus 16.1 months</b> (HR 0.58) and response 46% versus 18% (Li et al., J Clin Oncol 2022).",
+     "Versus sorafenib in advanced HCC (262 patients, FOHAIC-1): median overall survival <b>13.9 versus 8.2 months</b> (HR 0.408), with fewer grade 3-4 adverse events (20.3% versus 48.1%) (Lyu et al., J Clin Oncol 2022).",
+     "Sorafenib with or without HAIC in portal vein invasion (247 patients): median overall survival <b>13.37 versus 7.13 months</b> (He et al., JAMA Oncol 2019).",
+     "Sorafenib with HAIC or with TACE in advanced HCC (207 patients): median overall survival <b>15.7 versus 11.2 months</b> (HR 0.58) (Lai et al., J Natl Cancer Cent 2026).",
+     "Adjuvant after resection with microvascular invasion (315 patients): disease-free survival <b>20.3 versus 10.0 months</b> (HR 0.59), but <b>no significant survival benefit</b> (3 years 80.4% versus 74.9%; p=0.130) (Li et al., J Clin Oncol 2023).",
+     "Negative: continuous HAIC with cisplatin and fluorouracil on top of sorafenib did not prolong survival (<b>11.8 versus 11.5 months</b>; SILIUS, Kudo et al., Lancet Gastroenterol Hepatol 2018); HAIC before RFA did not significantly reduce recurrence (Oyama et al., Hepatol Res 2021).",
+     "Meta-analysis versus TACE (8 studies, 1028 patients): HR for overall survival 0.84 (Kong et al., Acta Clin Belg 2022); versus sorafenib (26 studies, 6456 patients) benefit in nearly all subgroups, except after TACE failure (Si et al., Int J Surg 2025)."
+    ],
+    "lim": [
+     "The positive trials come almost entirely from China, largely from one centre, in mostly hepatitis B-related HCC; applicability to a Western population is uncertain.",
+     "The control arms were sorafenib or TACE; HAIC has not been compared in a randomised trial with the current standard of immunotherapy combinations.",
+     "The Japanese SILIUS trial, with a different regimen via an implanted port, showed no survival benefit; the effect appears to depend on regimen and patient group.",
+     "Burden: each cycle requires angiography and a catheter left in place for one to two days, repeated every three weeks."
+    ],
+    "alts": [
+     [
+      "TACE",
+      "The standard locoregional treatment in intermediate HCC; see the TACE page."
+     ],
+     [
+      "Systemic therapy",
+      "Immunotherapy combinations or TKIs in advanced HCC; the HAIC trials compared with sorafenib, not with immunotherapy."
+     ],
+     [
+      "Radioembolisation (TARE)",
+      "Locoregional treatment with yttrium-90, also in limited portal vein invasion; see the TARE page."
+     ],
+     [
+      "Resection after conversion",
+      "With a good response, an initially unresectable tumour can become resectable (CNLC, evidence level 3)."
+     ]
+    ],
+    "guides": [
+     [
+      "China Liver Cancer Guidelines for the Diagnosis and Treatment of Hepatocellular Carcinoma (2024 Edition)",
+      "Liver Cancer · 2025",
+      "https://doi.org/10.1159/000546574",
+      "<b>Source:</b> the Chinese national HCC guideline (CNLC, 2024 edition). <b>Position:</b> mFOLFOX-HAIC is more effective than sorafenib in HCC no longer responding to TACE (evidence level 1, recommendation A); HAIC plus sorafenib is more effective than sorafenib alone with portal vein tumour thrombus (level 1, A); adjuvant mFOLFOX-HAIC after resection with microvascular invasion (level 1, B); TACE combined with HAIC for thrombus, arteriovenous fistulae, large tumours or TACE resistance, and HAIC as conversion therapy (level 3, B). <b>Meaning:</b> a recognised treatment in China; Western guidelines do not follow it.",
+      202507
+     ]
+    ],
+    "core": [
+     [
+      "Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil, and Leucovorin Versus Transarterial Chemoembolization for Large Hepatocellular Carcinoma: A Randomized Phase III Trial",
+      "J Clin Oncol · 2022",
+      "https://doi.org/10.1200/jco.21.00608",
+      "<b>Design:</b> randomised, multicentre open-label phase 3 trial in China, 315 patients with unresectable HCC of at least 7 cm without macrovascular invasion or extrahepatic disease: FOLFOX-HAIC (159) versus TACE (156) as first treatment. <b>Results:</b> median overall survival 23.1 versus 16.1 months (HR 0.58; 95% CI 0.45-0.75; p&lt;0.001); response 46% versus 18%; progression-free survival 9.6 versus 5.4 months; serious adverse events more frequent after TACE. <b>Conclusion:</b> in large HCC, FOLFOX-HAIC gave longer survival than TACE.",
+      202201,
+      "Li et al.",
+      {
+       "d": "rct",
+       "n": 315,
+       "t": "A"
+      }
+     ],
+     [
+      "Arterial Chemotherapy of Oxaliplatin Plus Fluorouracil Versus Sorafenib in Advanced Hepatocellular Carcinoma: A Biomolecular Exploratory, Randomized, Phase III Trial (FOHAIC-1)",
+      "J Clin Oncol · Feb 2022",
+      "https://doi.org/10.1200/JCO.21.01963",
+      "<b>Design:</b> open-label randomised phase 3 trial in China, 262 patients with advanced HCC without prior systemic therapy: FOLFOX-HAIC (130) versus sorafenib (132); median tumour size 11.2 cm, macrovascular invasion in 65.6%. <b>Results:</b> median overall survival 13.9 versus 8.2 months (HR 0.408; p&lt;0.001), also in the high-risk group (10.8 versus 5.7 months); progression-free survival 7.8 versus 4.3 months; grade 3-4 adverse events less frequent after HAIC (20.3% versus 48.1%). <b>Conclusion:</b> HAIC gave longer survival than sorafenib, even with a high intrahepatic tumour burden.",
+      202202,
+      "Lyu et al.",
+      {
+       "d": "rct",
+       "n": 262,
+       "t": "A"
+      }
+     ],
+     [
+      "Sorafenib Plus Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil, and Leucovorin vs Sorafenib Alone for Hepatocellular Carcinoma With Portal Vein Invasion: A Randomized Clinical Trial",
+      "JAMA Oncology · 2019",
+      "https://doi.org/10.1001/jamaoncol.2019.0250",
+      "<b>Design:</b> open-label randomised trial at five Chinese hospitals, 247 patients with HCC and portal vein invasion: sorafenib plus FOLFOX-HAIC versus sorafenib alone. <b>Results:</b> median overall survival 13.37 versus 7.13 months; grade 3-4 neutropenia (9.68% versus 2.48%), thrombocytopenia and vomiting more frequent with HAIC. <b>Conclusion:</b> adding HAIC to sorafenib prolonged survival in portal vein invasion, with acceptable toxicity.",
+      201907,
+      "He et al.",
+      {
+       "d": "rct",
+       "n": 247,
+       "t": "A"
+      }
+     ],
+     [
+      "Sorafenib plus low-dose cisplatin and fluorouracil hepatic arterial infusion chemotherapy versus sorafenib alone in patients with advanced hepatocellular carcinoma (SILIUS): a randomised, open label, phase 3 trial",
+      "Lancet Gastroenterol Hepatol · 2018",
+      "https://doi.org/10.1016/s2468-1253(18)30078-5",
+      "<b>Design:</b> open-label randomised phase 3 trial at 31 Japanese sites, 206 patients with advanced HCC: sorafenib plus continuous HAIC with low-dose cisplatin and fluorouracil via an implanted port, versus sorafenib alone. <b>Results:</b> median overall survival 11.8 versus 11.5 months (HR 1.009; no difference); better response (36.3% versus 17.5%) and time to progression. <b>Conclusion:</b> this form of HAIC did not prolong survival: a negative trial.",
+      201806,
+      "Kudo et al.",
+      {
+       "d": "rct",
+       "n": 206,
+       "t": "A"
+      }
+     ],
+     [
+      "Postoperative Adjuvant Hepatic Arterial Infusion Chemotherapy With FOLFOX in Hepatocellular Carcinoma With Microvascular Invasion: A Multicenter, Phase III, Randomized Study",
+      "J Clin Oncol · 2023",
+      "https://doi.org/10.1200/JCO.22.01142",
+      "<b>Design:</b> open-label randomised phase 3 trial at five Chinese centres, 315 patients with HCC and microvascular invasion after resection: one to two cycles of adjuvant FOLFOX-HAIC (157) versus routine follow-up (158). <b>Results:</b> median disease-free survival 20.3 versus 10.0 months (HR 0.59; p=0.001); 3-year disease-free survival 41.1% versus 22.6%; 3-year overall survival 80.4% versus 74.9%, not significant (HR 0.64; p=0.130). <b>Conclusion:</b> adjuvant HAIC prolonged disease-free survival; an overall survival benefit was not shown.",
+      202304,
+      "Li et al.",
+      {
+       "d": "rct",
+       "n": 315,
+       "t": "A"
+      }
+     ],
+     [
+      "Sorafenib plus hepatic arterial infusion chemotherapy versus sorafenib plus transarterial chemoembolization in advanced hepatocellular carcinoma: a phase III trial and biomarker analyses",
+      "J Natl Cancer Cent · 2026",
+      "https://doi.org/10.1016/j.jncc.2026.04.002",
+      "<b>Design:</b> randomised phase 3 trial (2:1), 207 patients with advanced HCC: sorafenib plus FOLFOX-HAIC (141) versus sorafenib plus TACE (66). <b>Results:</b> median overall survival 15.7 versus 11.2 months (HR 0.58; p&lt;0.001); progression-free survival 7.2 versus 4.1 months; grade 3-4 adverse events 39.3% versus 56.7%. <b>Conclusion:</b> combined with sorafenib, HAIC gave longer survival than TACE.",
+      202604,
+      "Lai et al.",
+      {
+       "d": "rct",
+       "n": 207,
+       "t": "A"
+      }
+     ],
+     [
+      "Hepatic arterial infusion chemotherapy versus transarterial chemoembolization for patients with unresectable hepatocellular carcinoma: a systematic review and meta-analysis",
+      "Acta Clin Belg · 2022",
+      "https://doi.org/10.1080/17843286.2022.2076791",
+      "<b>Design:</b> systematic review and meta-analysis of 8 studies with 1028 patients with unresectable HCC, HAIC versus TACE. <b>Results:</b> pooled HR for overall survival 0.84 (95% CI 0.75-0.93) and for progression-free survival 0.89; higher response (OR 2.77); fewer adverse events after HAIC. <b>Conclusion:</b> HAIC appears more effective than TACE, based on largely non-randomised studies.",
+      202206,
+      "Kong et al.",
+      {
+       "d": "meta",
+       "n": 1028,
+       "t": "A"
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "Optimal candidates and surrogate endpoints for HAIC versus Sorafenib in hepatocellular carcinoma: an updated systematic review and meta-analysis",
+      "Int J Surg · 2025",
+      "https://doi.org/10.1097/js9.0000000000001889",
+      "<b>Design:</b> systematic review and meta-analysis of 26 studies with 6456 patients, HAIC versus sorafenib. <b>Results:</b> HAIC gave better survival in nearly all subgroups; only in patients refractory to TACE did sorafenib do better (HR 1.32); a higher response did not automatically translate into longer survival. <b>Conclusion:</b> the benefit depends on the patient group; inclusion in guidelines remains limited by lack of evidence.",
+      202501,
+      "Si et al.",
+      {
+       "d": "meta",
+       "n": 6456,
+       "t": "A"
+      }
+     ],
+     [
+      "Randomized controlled study to examine the efficacy of hepatic arterial infusion chemotherapy with cisplatin before radiofrequency ablation for hepatocellular carcinoma",
+      "Hepatol Res · 2021",
+      "https://doi.org/10.1111/hepr.13633",
+      "<b>Design:</b> randomised study in Japan, 70 patients with early HCC: HAIC with cisplatin before RFA versus RFA alone. <b>Results:</b> 3-year recurrence-free survival 54.3% versus 34.3% (HR 0.597; p=0.094, not significant); fewer distant intrahepatic recurrences (HR 0.468; p=0.022). <b>Conclusion:</b> HAIC before RFA did not significantly reduce recurrence.",
+      202105,
+      "Oyama et al.",
+      {
+       "d": "rct",
+       "n": 70,
+       "t": "A"
+      }
+     ]
+    ],
+    "ongoing": [],
+    "gl_kort": {
+     "https://doi.org/10.1159/000546574": "Recommended (level 1, A): mFOLFOX-HAIC over sorafenib in HCC no longer responding to TACE, and HAIC plus sorafenib over sorafenib with portal vein tumour thrombus. Adjuvant after resection with microvascular invasion (level 1, B); combination with TACE and conversion therapy (level 3, B)."
+    }
+   }
   }
  },
  "pos": {
@@ -22110,6 +22501,18 @@
    },
    "en": {
     "g": "Not yet included in any guideline. Authorised in the United States for liver tumours since October 2023, based on the single-arm #HOPE4LIVER trials.",
+    "l": "",
+    "v": ""
+   }
+  },
+  "haic-hcc": {
+   "nl": {
+    "g": "Erkend in de Chinese richtlijn (CNLC 2024, deels bewijsniveau 1); in Europa en Noord-Amerika geen standaardbehandeling en weinig toegepast.",
+    "l": "",
+    "v": ""
+   },
+   "en": {
+    "g": "Recognised in the Chinese guideline (CNLC 2024, partly evidence level 1); not a standard treatment in Europe and North America and rarely used.",
     "l": "",
     "v": ""
    }

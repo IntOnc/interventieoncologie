@@ -50,6 +50,7 @@ KAART = {
     'crc-ire': ({'IRE'}, [r'colorectal|colon|rectal|\bCRC\b|\bCRLM\b', LEVER], None),
     'hcc-ablatie': ({'RFA', 'MWA', 'CRYO', 'IRE', 'ABL'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
     'hcc-tace': ({'TACE'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
+    'haic-hcc': ({'HAI'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
     'hcc-tare': ({'TARE'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
     'net-embolisatie': ({'EMBO', 'TACE', 'TARE'}, [r'neuroendocrine|\bNET\b|carcinoid', LEVER], None),
     'cca-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'cholangiocarc|biliary tract (?:cancer|carcinoma)|bile duct (?:cancer|carcinoma)|\bCCA\b|\biCCA\b'], r'endobiliary|intraductal|biliary (?:drain|stent)'),
