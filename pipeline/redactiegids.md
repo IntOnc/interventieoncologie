@@ -350,3 +350,20 @@ plaats de behandeling krijgt. Veld: `gl_kort` op de kaart (NL en EN), een object
 
 Op enkele pagina's staat onder de alternatieven een korte regel over een Nederlands expertisecentrum (veld `centrum`,
 NL en EN). Dit veld beheert alleen Kenneth: rondes wijzigen of verwijderen het niet en voegen het nergens toe.
+
+## Resultaten per vergelijking: één regel per studie (`vgl_res`) en groene accenten
+
+Onder elke vergelijking (bijvoorbeeld ablatie tegenover chirurgie) staat eerst de samenvatting (`vgl_sam`) en daaronder
+per studie één bondige regel: naam, opzet, aantal en jaar zet de site er zelf bij, jij schrijft de kernresultaten.
+Veld: `vgl_res` op de kaart (NL en EN), een object met als sleutel de link van de publicatie zonder `https://` en
+`www.`, in kleine letters. Zonder eigen regel toont de site het resultatendeel uit de samenvatting, ingekort.
+
+- Eén of twee zinnen, met de getallen van beide armen, het effect (HR of verschil) en waar relevant de subgroep.
+- Een bevinding in het voordeel van de interventie mag je subtiel groen markeren met
+  `<span class="irplus">…</span>`: alleen de kern (bijvoorbeeld "non-inferieure overleving" of "opname 3 tegen 10 dagen"),
+  hooguit één markering per regel, en alleen als de studie dat werkelijk laat zien.
+- Ongunstige uitkomsten voor de interventie blijven in gewone tekst staan, even duidelijk en met dezelfde precisie; ze
+  worden nooit weggelaten, afgezwakt of naar het eind van de regel geschoven. De markering mag de lezer niet sturen
+  waar het bewijs dat niet doet.
+- Hetzelfde `irplus`-accent mag spaarzaam in `results` en `sterk` worden gebruikt, met dezelfde regels.
+- Voorbeeld: `crc-ablatie`.

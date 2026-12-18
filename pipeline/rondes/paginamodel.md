@@ -21,7 +21,9 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
 2. **Vergelijkingen (`vgl_sam`).** Voor elke vergelijking op de pagina (`data/vergelijkingen.json`, sleutel zoals
    op de site: ablatievormen samen als `ablatie`, bijvoorbeeld `ablatie|chirurgie`) met minstens twee studies:
    drie tot vier zinnen, sterkste bewijs eerst, studie bij naam, kerngetal, ongunstige uitkomsten even duidelijk.
-   Bij één studie mag het ook, met de zin "Dit berust op één studie."
+   Bij één studie mag het ook, met de zin "Dit berust op één studie." Schrijf daarnaast per vergelijkende studie een
+   regel in `vgl_res` volgens de redactiegids ("Resultaten per vergelijking"), met hooguit één groene markering voor
+   een werkelijk gunstige bevinding en ongunstige uitkomsten onverkort.
 3. **Kracht van IR (`sterk`).** Twee tot vier punten over wat de behandeling patiënt en zorg bespaart
    (complicaties, opname, herstel, kosten, herhaalbaarheid, verdoving), elk een volle zin met vet kopje, de
    cijfers van beide behandelingen naast elkaar en de studie bij naam; bronnen in `sterk.bronnen`. Alleen getallen
