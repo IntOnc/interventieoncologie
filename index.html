@@ -662,6 +662,21 @@
 
   /* Trial radar */
   .trfilters{margin-bottom:12px}
+  .sz-groep{margin:0 0 18px}
+  .sz-groep .minikop{margin:0 0 4px}
+  .sz-rij{display:block;padding:11px 0 12px;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+  .sz-groep .minikop+.sz-rij{border-top:0}
+  .sz-rij:hover .sz-t{color:var(--brand);text-decoration:underline}
+  .sz-kop{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .sz-t{font-weight:650;font-size:14.5px;color:#1f2d3a}
+  .sz-b{flex:none;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:#eef2f6;color:#475569;white-space:nowrap}
+  .sz-b.hoog{background:#e3f3ec;color:#147a5a} .sz-b.matighoog{background:#e8f3f5;color:#1d6f80} .sz-b.matig{background:#f3f0e4;color:#80661d} .sz-b.laagmatig,.sz-b.laag{background:#f6ece8;color:#8a4b32}
+  .sz-pl{margin:3px 0 4px;font-size:13.5px;line-height:1.45;color:#22323f}
+  .sz-meta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:12px;color:var(--muted);line-height:1.45}
+  .sz-meta b{font-weight:600;color:#55687a} .sz-meta i{font-style:normal;opacity:.85}
+  .sz-voet{margin:14px 0 0;font-size:11.5px;color:var(--muted)}
+  @media(max-width:640px){.sz-meta{display:block}.sz-meta span{display:block}}
+
   .trfrij{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-size:12.5px;color:#4a5a6b}
   .trfrij select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
   .trfrij label{display:flex;gap:5px;align-items:center;cursor:pointer}
@@ -760,6 +775,13 @@
     <div class="doccard">
       <div class="doc-head"><h2 id="w-titel"></h2><div class="meta"><span class="pill" id="w-sub"></span></div></div>
       <div class="sec"><div id="w-lijst"></div></div>
+    </div>
+  </section>
+
+  <section id="stand" class="detail" style="display:none">
+    <div class="doccard">
+      <div class="doc-head"><h2 id="sz-titel"></h2><p class="lead" id="sz-sub"></p></div>
+      <div class="sec"><div id="sz-filters" class="trfilters"></div><div id="sz-lijst"></div><p class="sz-voet" id="sz-voet"></p></div>
     </div>
   </section>
 
@@ -1721,6 +1743,61 @@ function posHTML(id){
   }).join('');
 }
 
+
+// ── Stand van zaken: per behandeling één regel ───────────────────────
+let szOrgaan='';
+const BEWIJS_RANG=[[/^hoog/i,1,'hoog'],[/^matig tot hoog/i,2,'matighoog'],[/^matig/i,3,'matig'],[/^laag tot matig/i,4,'laagmatig'],[/^laag/i,5,'laag'],[/^opkomend/i,5,'laag']];
+function bewijsVan(d){
+  const g=String(d.grade||'').replace(/^(Bewijs|Evidence)\s*:\s*/i,'').trim();
+  const woord=(g.match(/^[^(,]+/)||[g])[0].trim();
+  const detail=g.slice(woord.length).replace(/^[\s,]+/,'').replace(/[()]/g,'').trim();
+  const r=BEWIJS_RANG.find(x=>x[0].test(woord))||[null,9,'laag'];
+  return {woord:woord.charAt(0).toUpperCase()+woord.slice(1),detail,rang:r[1],kl:r[2]};
+}
+function eersteZin(t){
+  t=String(t||'').replace(/\s*\[\[verify\]\]\s*/g,' ').replace(/<[^>]+>/g,'').trim();
+  const rx=/[.!?;](?=\s+[A-Za-z0-9(“"])/g; let m;
+  while((m=rx.exec(t))){ const voor=t.slice(Math.max(0,m.index-6),m.index); if(/(et al|\bvs|\bbijv|\bbv|\bca|o\.a|e\.g|i\.e)$/i.test(voor)) continue; return t.slice(0,m.index)+'.'; }
+  return t;
+}
+function vglGroepenVan(id){
+  const d=CARDS[id]&&CARDS[id][lang]; if(!VGL||!d) return [];
+  const g={}; ['core','latest'].forEach(k=>(d[k]||[]).forEach(p=>{ const v=vglVan(p[2]); if(!v) return; const n=groepNaam(v); (g[n]=g[n]||[]).push(v); }));
+  const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
+  return Object.keys(g).map(n=>{ const best=g[n].slice().sort((a,b)=>rang(a)-rang(b))[0]; return {n,best,ir:paarIR(best),r:rang(best),aantal:g[n].length}; })
+    .filter(x=>x.r<=3).sort((a,b)=>(b.ir-a.ir)||(a.r-b.r)||(b.aantal-a.aantal)).slice(0,3);
+}
+function vglKort(x){ // 'Ablatie vs Chirurgie' -> 'chirurgie'
+  const delen=x.n.split(/\s+vs\.?\s+/i); const t=delen[1]||x.n; return t.split(/(\s*\+\s*)/).map(w=>/^[A-Z][a-z]/.test(w)?w.charAt(0).toLowerCase()+w.slice(1):w).join('');
+}
+async function renderStand(){
+  document.getElementById('sz-titel').textContent=NE('Stand van zaken','State of evidence');
+  document.getElementById('sz-sub').textContent=NE('Per behandeling in één oogopslag: de plaats in de zorg, hoe sterk het bewijs is, waarmee de behandeling rechtstreeks is vergeleken en welke richtlijnen haar noemen. Open een behandeling voor de cijfers en de onderbouwing.',
+    'Each treatment at a glance: its place in care, the strength of the evidence, what it has been compared with head to head, and which guidelines mention it. Open a treatment for the figures and the sources.');
+  document.getElementById('sz-voet').textContent=NE('Samenvatting van gepubliceerde literatuur en richtlijnen; geen advies voor een individuele patiënt.','Summary of published literature and guidelines; not advice for an individual patient.');
+  if(!VGL) await laadVgl();
+  const rijen=INDEX.filter(c=>CARDS[c.id]&&!(CARDS[c.id].concept)).map(c=>{ const d=CARDS[c.id][lang]; return {c,d,b:bewijsVan(d)}; });
+  const orgs=[...new Set(rijen.map(r=>r.c.organ))].sort((a,b)=>rijen.filter(r=>r.c.organ===b).length-rijen.filter(r=>r.c.organ===a).length||ORGANS[a][lang].localeCompare(ORGANS[b][lang]));
+  const tel=o=>rijen.filter(r=>!o||r.c.organ===o).length;
+  document.getElementById('sz-filters').innerHTML=`<div class="litchips"><button class="litchip${!szOrgaan?' on':''}" onclick="szOrgaan='';renderStand()">${NE('Alle','All')} <span class="n">${tel('')}</span></button>`+
+    orgs.map(o=>`<button class="litchip${szOrgaan===o?' on':''}" onclick="szOrgaan='${o}';renderStand()">${ORGANS[o][lang]} <span class="n">${tel(o)}</span></button>`).join('')+`</div>`;
+  const zicht=rijen.filter(r=>!szOrgaan||r.c.organ===szOrgaan);
+  const html=orgs.filter(o=>zicht.some(r=>r.c.organ===o)).map(o=>{
+    const groep=zicht.filter(r=>r.c.organ===o).sort((a,b)=>a.b.rang-b.b.rang||a.d.title.localeCompare(b.d.title));
+    return `<div class="sz-groep"><div class="minikop">${ORGANS[o][lang]}</div>`+groep.map(({c,d,b})=>{
+      const pl=d.plaats||eersteZin(((POS[c.id]||{})[lang]||{}).g)||eersteZin(d.bl);
+      const vg=vglGroepenVan(c.id); vg.forEach(x=>{ const links=x.n.split(/\s+vs\.?\s+/i)[0]; x.lbl=vglKort(x)+(links.includes('+')?NE(' alleen',' alone'):''); });
+      const vgU=vg.filter((x,i)=>vg.findIndex(y=>y.lbl===x.lbl)===i);
+      const gl=(d.guides||[]).map(g=>glMeta(g)).sort((a,b)=>a.rang-b.rang||b.jr-a.jr);
+      const glUniek=[]; gl.forEach(m=>{ if(!glUniek.some(x=>x.naam===m.naam)) glUniek.push(m); });
+      return `<a class="sz-rij" href="#/${lang}/kaart/${c.id}" onclick="event.preventDefault();showCard('${c.id}')">
+        <div class="sz-kop"><span class="sz-t">${hesc(d.title)}</span><span class="sz-b ${b.kl}" title="${hesc(b.detail)}">${hesc(b.woord)}</span></div>
+        <div class="sz-pl">${hesc(pl)}</div>
+        <div class="sz-meta">${b.detail?`<span><b>${NE('Bewijs','Evidence')}:</b> ${hesc(b.detail)}</span>`:''}${vgU.length?`<span><b>${NE('Vergeleken met','Compared with')}:</b> ${vgU.map(x=>`${hesc(x.lbl)} <i>(${hesc(kwalTekst(x.best).replace(/<[^>]+>/g,''))})</i>`).join(', ')}</span>`:''}${glUniek.length?`<span><b>${NE('Richtlijnen','Guidelines')}:</b> ${glUniek.slice(0,4).map(m=>hesc(m.naam)+(m.jr?' '+m.jr:'')).join(' · ')}</span>`:''}</div>
+      </a>`; }).join('')+`</div>`;
+  }).join('');
+  document.getElementById('sz-lijst').innerHTML=html;
+}
 // ── Techniekoverzichtspagina's ───────────────────────────────────────
 // Eén pagina per techniekfamilie. De lijst met indicaties wordt automatisch
 // uit INDEX afgeleid, zodat een nieuwe kaart hier vanzelf verschijnt.
@@ -1848,7 +1925,7 @@ function showHome(zonderRoute){ toonPagina('start',zonderRoute); }
 
 // ── Navigatie tussen de hoofdpagina's ────────────────────────────────
 const PAGINAS=[['start','Start','Home'],['literatuur','Literatuur','Literature'],
-               ['kaarten','Behandelingen','Treatments'],['technieken','Technieken','Techniques'],['trials','Trials','Trials'],
+               ['stand','Stand van zaken','State of evidence'],['kaarten','Behandelingen','Treatments'],['technieken','Technieken','Techniques'],['trials','Trials','Trials'],
                ['wijzigingen','Wijzigingen','Changes']];
 let huidigePagina='start';
 function renderNav(){
@@ -1860,7 +1937,7 @@ function renderNav(){
   }).join('')+'</div>';
 }
 function verbergAlles(){
-  ['home','detail','tech','wijzig','kaarten','literatuur','technieken','instituut','trials'].forEach(id=>{
+  ['home','detail','tech','wijzig','kaarten','literatuur','technieken','instituut','trials','stand'].forEach(id=>{
     const el=document.getElementById(id); if(el) el.style.display='none';
   });
 }
@@ -1873,6 +1950,7 @@ function toonPagina(id,zonderRoute){
   if(id==='technieken'){ document.getElementById('technieken').style.display='block'; renderTechTiles(); }
   if(id==='wijzigingen'){ document.getElementById('wijzig').style.display='block'; renderWijzig(); }
   if(id==='trials'){ document.getElementById('trials').style.display='block'; renderRadar(); }
+  if(id==='stand'){ document.getElementById('stand').style.display='block'; renderStand(); }
   renderNav();
   window.scrollTo(0,0);
   if(!zonderRoute){
@@ -2194,7 +2272,7 @@ function leesRoute(){
   else if(dl[0]==='instituut' && dl[1]) showInstituut(dl[1],true);
   else if(dl[0]==='auteur' && dl[1]) showAuteur(dl[1],true);
   else if(dl[0]==='literatuur'){ litParse(query); toonPagina('literatuur',true); }
-  else if(['kaarten','technieken','wijzigingen','trials'].includes(dl[0])) toonPagina(dl[0],true);
+  else if(['kaarten','technieken','wijzigingen','trials','stand'].includes(dl[0])) toonPagina(dl[0],true);
   else toonPagina('start',true);
 }
 window.addEventListener('hashchange',leesRoute);
