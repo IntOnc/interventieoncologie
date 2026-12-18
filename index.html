@@ -224,6 +224,10 @@
     border-top:1px solid var(--line)}
   .pubrij.open .prsam{display:block}
   .pubrij.open .ptitel{white-space:normal;overflow:visible;-webkit-line-clamp:unset;display:block}
+  .entrij{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;margin:6px 0;cursor:pointer;text-decoration:none;color:var(--ink)}
+  .entrij:hover,.entrij:focus-visible{border-color:var(--brand);outline:none}
+  .entrij .et{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:2px 8px;flex:none}
+  .entrij .em{font-size:12px;color:var(--muted);margin-left:auto;text-align:right}
   .ent{color:var(--brand);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;cursor:pointer;border-radius:3px}
   .ent:hover,.ent:focus-visible{background:var(--brand-soft);outline:none}
   .meerknop{border:0;background:none;color:var(--brand);font:inherit;font-size:11px;cursor:pointer;padding:0;text-decoration:underline}
@@ -455,6 +459,7 @@
   <section id="home">
     <div class="hero"><h1 data-i="h1"></h1><p data-i="sub"></p></div>
     <div class="search"><input id="q" type="text" data-ph="search" autocomplete="off" autocapitalize="off" spellcheck="false" oninput="applyFilters();renderSuggest()" onkeydown="if(event.key==='Escape')hideSuggest()" onblur="hideSuggest()"><button id="qclear" class="qclear" type="button" aria-label="Wis zoekopdracht" title="Wissen" onmousedown="event.preventDefault()" onclick="wisZoek()">×</button><div id="suggest" class="suggest"></div></div>
+    <div id="enthits" class="pubblok" style="display:none"></div>
     <div id="pubhits" class="pubblok" style="display:none"></div>
     <div id="homecards" class="pubblok" style="display:none"></div>
     <div id="mustread" class="pubblok"></div>
@@ -835,7 +840,7 @@ function klapUit(el){
 }
 // Must-read: sterke en recente evidence (bewijskracht hoog + laatste 24 maanden)
 function grensMR(){ const n=new Date(); const t=n.getFullYear()*12+n.getMonth()-24; return Math.floor(t/12)*100+(t%12)+1; }
-function isMustRead(p){ const b=bewijs(p); return !!(b && b.score>=70 && (Number(p&&p[4])||0)>=grensMR()); }
+function isMustRead(p){ if(isOverzicht(p)) return !!(p[6].mr) && (Number(p&&p[4])||0)>=grensMR(); const b=bewijs(p); return !!(b && b.score>=70 && (Number(p&&p[4])||0)>=grensMR()); }
 function mustBadge(){ return `<span class="mrbadge" title="${lang==='nl'?'Sterke, recente evidence':'Strong, recent evidence'}">★ must read</span>`; }
 // Kerngetal: opzet + aantal patiënten uit de gestructureerde bewijsgegevens (altijd correct);
 // een expliciete kop in het 8e element gaat voor als die er is.
@@ -962,8 +967,9 @@ function renderSuggest(){
     if(tl===last||seen.has(tl)||!tl.includes(last)) return false;
     seen.add(tl); return true;
   }).slice(0,7);
-  if(!hits.length){box.style.display='none';return;}
-  box.innerHTML=hits.map(h=>{
+  const ents=entZoek([last],3,3);
+  if(!hits.length&&!ents.length){box.style.display='none';return;}
+  box.innerHTML=ents.map(e=>`<div class="sopt" onmousedown="event.preventDefault();hideSuggest();location.hash='${e.href}'"><span class="stag">${e.soort}</span><span>${hesc(e.naam)}</span></div>`).join('')+hits.map(h=>{
     const esc=h.t.replace(/'/g,"\\'").replace(/"/g,'&quot;');
     return `<div class="sopt" onmousedown="pickSuggest('${esc}')"><span class="stag">${h.c}</span><span>${h.t}</span></div>`;
   }).join('');
@@ -1220,11 +1226,12 @@ function applyFilters(){
     } else { hc.style.display='none'; hc.innerHTML=''; }
   }
   if(!zoekt){ renderMustread(); renderNieuwste(); renderGewijzigd(); }
+  renderEntHits(zoekt?tokens:[]);
   const pb=document.getElementById('pubhits');
   if(zoekt){
     const treffers=pubIndex(true).filter(x=>{
-      const hay=(x.titel+' '+x.venue+' '+x.aut+' '+x.url).toLowerCase();
-      return tokens.every(t=>zoekTermen(t).some(v=>hay.includes(v)));
+      const hay=lpNorm(x.titel+' '+x.venue+' '+x.aut+' '+x.url+' '+webNamenVan(x.url));
+      return tokens.map(lpNorm).every(t=>zoekTermen(t).some(v=>hay.includes(v)));
     });
     if(treffers.length){
       const kop=lang==='nl'?'Publicaties die hierop passen':'Matching publications';
@@ -1764,6 +1771,7 @@ function leesRoute(){
   if(dl[0]==='kaart' && CARDS[dl[1]]) showCard(dl[1],true);
   else if(dl[0]==='techniek' && TECHPAGES.some(t=>t.id===dl[1])) showTech(dl[1],true);
   else if(dl[0]==='instituut' && dl[1]) showInstituut(dl[1],true);
+  else if(dl[0]==='auteur' && dl[1]) showAuteur(dl[1],true);
   else if(dl[0]==='literatuur'){ litParse(query); toonPagina('literatuur',true); }
   else if(['kaarten','technieken','wijzigingen'].includes(dl[0])) toonPagina(dl[0],true);
   else toonPagina('start',true);
@@ -1970,8 +1978,10 @@ async function laadWeb(){
     const r=await fetch('data/web.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
     if(!r.ok) return;
     WEB=await r.json();
-    const rr=(location.hash||'').match(/instituut\/([A-Za-z0-9]+)/);
+    const rr=(location.hash||'').match(/instituut\/([A-Za-z0-9]+)/), ra=(location.hash||'').match(/auteur\/([A-Za-z0-9]+)/);
     if(rr) showInstituut(rr[1],true);
+    else if(ra) showAuteur(ra[1],true);
+    else if(huidigePagina==='start'&&(document.getElementById('q').value||'').trim()) applyFilters();
     else if(huidigePagina==='literatuur') renderLitPagina();
     else if(document.getElementById('detail').style.display==='block') renderCard();
   }catch(e){}
@@ -2016,7 +2026,7 @@ function hoverInhoud(el){
       ${inst?`<div class="hk-s">${inst}</div>`:''}
       <div class="hk-c"><span><b>${p[3]}</b>${NE('publicaties op de site','publications on the site')}</span></div>
       <div class="hk-s">${p[4].slice(0,4).map(kaartKort).map(hesc).join(', ')}</div>
-      ${p[1]?`<a href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID</a>`:''}`; }
+      <a href="#/${lang}/auteur/${el.dataset.p}">${NE('Bekijk auteur','View author')} →</a>${p[1]?` · <a href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID</a>`:''}`; }
   return '';
 }
 let hkTimer=null, hkVoor=null;
@@ -2068,6 +2078,59 @@ function showInstituut(id,zonderRoute){
     <div class="sec"><h4>${NE('Auteurs van dit instituut','Authors from this institution')}</h4><div class="inst-aut">${aut.map(a=>`<div><span class="ent" tabindex="0" data-p="${hesc(a.p)}">${hesc(a.n)}</span> <span style="color:var(--muted);font-size:12px">${a.hier}</span></div>`).join('')}</div></div>
     <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Telt alleen publicaties die op deze site staan, niet de hele productie van het instituut. Affiliaties volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Counts only publications on this site, not the institution\'s full output. Affiliations from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
   document.title=v.n+' · Interventie Oncologie';
+}
+
+// ── Zoeken op auteurs en instituten ───────────────────────────────────
+let ENTIDX=null;
+function webNamenVan(url){ if(!WEB) return ''; const w=WEB.pubs[normUrl(url)]; return w?w.map(a=>a[1]).join(' '):''; }
+function entIndex(){
+  if(ENTIDX||!WEB) return ENTIDX;
+  ENTIDX=[];
+  for(const [id,p] of Object.entries(WEB.pers)) if(p[3]) ENTIDX.push({soort:'p',id,naam:p[0],zoek:lpNorm(p[0]),n:p[3]});
+  for(const [id,v] of Object.entries(WEB.inst)) ENTIDX.push({soort:'i',id,naam:v.n,zoek:lpNorm([v.n,...(v.o||[]),v.s,landNaam(v.l)].join(' ')),n:v.p.length});
+  return ENTIDX;
+}
+function entZoek(tokens,maxP,maxI){
+  const idx=entIndex(); if(!idx) return [];
+  const t=tokens.map(lpNorm).filter(x=>x.length>=2); if(!t.length) return [];
+  const woordBegin=(h,x)=>h.startsWith(x)||h.includes(' '+x)||h.includes('-'+x);
+  const hits=idx.filter(e=>t.every(x=>woordBegin(e.zoek,x)))
+    .map(e=>({...e,rang:(e.zoek.startsWith(t[0])?0:1)}))
+    .sort((a,b)=>a.rang-b.rang||b.n-a.n||a.naam.localeCompare(b.naam));
+  const p=hits.filter(e=>e.soort==='p').slice(0,maxP), i=hits.filter(e=>e.soort==='i').slice(0,maxI);
+  return [...i,...p].map(e=>({...e,href:`#/${lang}/${e.soort==='i'?'instituut':'auteur'}/${e.id}`,
+    soort:e.soort==='i'?NE('Instituut','Institution'):NE('Auteur','Author')}));
+}
+function renderEntHits(tokens){
+  const box=document.getElementById('enthits'); if(!box) return;
+  const hits=tokens.length?entZoek(tokens,6,4):[];
+  if(!hits.length){ box.style.display='none'; box.innerHTML=''; return; }
+  box.innerHTML=`<div class="blokkop">${NE('Auteurs en instituten','Authors and institutions')} <span class="evhint">${hits.length}</span></div>`+
+    hits.map(e=>{ let meta='';
+      if(e.href.includes('/instituut/')){ const v=WEB.inst[e.id]; meta=[v.s,landNaam(v.l)].filter(Boolean).join(', ')+` · ${v.p.length} ${NE('publ.','publ.')}`; }
+      else { const p=WEB.pers[e.id]; const i=p[2][0]&&WEB.inst[p[2][0]]; meta=(i?i.n+' · ':'')+`${p[3]} ${NE('publ.','publ.')}`; }
+      return `<a class="entrij" href="${e.href}"><span class="et">${e.soort}</span><b>${hesc(e.naam)}</b><span class="em">${hesc(meta)}</span></a>`; }).join('');
+  box.style.display='block';
+}
+function showAuteur(id,zonderRoute){
+  verbergAlles(); hkVerberg(); huidigePagina='auteur';
+  document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
+  const doelEl=document.getElementById('inst-inhoud');
+  if(!zonderRoute){ const h='#/'+lang+'/auteur/'+id; if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); } }
+  if(!WEB){ doelEl.innerHTML=`<div class="sec">${NE('Laden…','Loading…')}</div>`; return; }
+  const p=WEB.pers[id];
+  if(!p){ doelEl.innerHTML=`<div class="sec">${NE('Auteur niet gevonden.','Author not found.')}</div>`; return; }
+  const idx=webPubIdx();
+  const pubs=Object.entries(WEB.pubs).filter(([k,w])=>w.some(a=>a[0]===id)).map(([k,w])=>{ const x=idx[k]; if(!x) return null;
+    const pos=w.findIndex(a=>a[0]===id); return {...x,pos:pos+1,tot:w.length}; }).filter(Boolean).sort((a,b)=>b.s-a.s);
+  const inst=p[2].map(i=>WEB.inst[i]?`<a class="inst-chip" href="#/${lang}/instituut/${i}">${hesc(WEB.inst[i].n)}</a>`:'').join('');
+  doelEl.innerHTML=`<div class="doc-head"><h2>${hesc(p[0])}</h2><div class="meta"><span class="pill">${NE('Auteur','Author')}</span>${p[1]?` <a class="pill" href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID</a>`:''}</div></div>
+    <div class="sec"><div class="inst-stats"><div><b>${pubs.length}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${p[4].length}</b>${NE('kaarten','cards')}</div></div></div>
+    ${inst?`<div class="sec"><h4>${NE('Instituten','Institutions')}</h4>${inst}</div>`:''}
+    <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
+    <div class="sec"><h4>${NE('Publicaties','Publications')}</h4>${pubs.map(x=>`<div class="inst-pub"><a href="${hesc(x.u)}" target="_blank" rel="noopener">${x.t}</a><div class="m">${hesc(x.v)} · ${NE('auteur','author')} ${x.pos} ${NE('van','of')} ${x.tot} · ${x.kaarten.map(k=>`<a href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join(', ')}</div></div>`).join('')}</div>
+    <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Alleen publicaties die op deze site staan. Gegevens volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Only publications on this site. Data from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
+  document.title=p[0]+' · Interventie Oncologie';
 }
 (async function start(){
   try { await laadInhoud(); } catch(e){ toonLaadfout(e); return; }

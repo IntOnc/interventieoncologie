@@ -195,5 +195,10 @@ overzichtsartikel (`d` is `review`). Voor overzichtsartikelen geldt:
 - Ze zijn nooit de basis voor `bl`, `pos` of `results`.
 - Hooguit twee tot drie per kaart: de recentste en de meest gezaghebbende
   (expertgroep, standpunt van CIRSE of SIR).
+- Een uitzonderlijk goede review kan een must read zijn: zet dan `"mr":1` in het
+  bewijskrachtveld (`{"d":"review","mr":1}`). Alleen voor een recente review
+  van een erkende expertgroep of vereniging die het onderwerp volledig en
+  evenwichtig behandelt; hooguit een per kaart. Een must-read-review blijft een
+  overzichtsartikel: geen score, geen basis voor harde uitspraken.
 - Ze zijn wel een belangrijke ontdekkingsbron: hun referenties worden
   nagelopen op primaire studies die de site mist.
