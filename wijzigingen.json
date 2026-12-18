@@ -3,6 +3,120 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij colorectale levermetastasen",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Long-Term Oncological Outcomes After Laparoscopic Resection and Thermal Ablation of Colorectal Liver Metastases Within a Parenchyma-Sparing Strategy",
+     "bron": "https://doi.org/10.1245/s10434-026-19621-1"
+    },
+    {
+     "wat": "Radiofrequency ablation combined with systemic therapy versus systemic therapy alone for unresectable colorectal liver metastases: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1097/MS9.0000000000005518"
+    },
+    {
+     "wat": "Repeat Hepatectomy Versus Thermal Ablation for Intrahepatic Recurrence After Resection of Colorectal Liver Metastases: A Propensity-adjusted Analysis With Multiple Imputation",
+     "bron": "https://doi.org/10.21873/anticanres.18372"
+    },
+    {
+     "wat": "The local efficacy of microwave ablation versus surgical resection for subcapsular colorectal liver metastases",
+     "bron": "https://doi.org/10.1016/j.ejso.2026.111814"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm).",
+      "en": "Local control strongly depends on an adequate ablation margin (≥5 to 10 mm)."
+     },
+     "nieuw": {
+      "nl": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm). • In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele beoordeling (p30 maanden met versus 48 maanden zonder restweefsel (p=0,009).",
+      "en": "Local control strongly depends on an adequate ablation margin (≥5 to 10 mm). • In the randomised phase 2 COVER-ALL trial, software-based margin assessment gave a mean minimal ablative margin of 5.9 mm versus 2.2 mm with visual assessment (p30 months with versus 48 months without residual tumour (p=0.009)."
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Boven ongeveer 3 cm neemt het lokale recidief toe; voor grotere laesies heeft resectie meestal de voorkeur. • Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden. • Langetermijndata specifiek voor microwave is nog in opbouw. • COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt.",
+      "en": "Above about 3 cm local recurrence rises; for larger lesions resection is generally preferred. • Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here. • Long-term data specific to microwave is still building. • COLLISION stopped early at interim analysis; longer follow-up is ongoing."
+     },
+     "nieuw": {
+      "nl": "Boven ongeveer 3 cm neemt het lokale recidief toe; voor grotere laesies heeft resectie meestal de voorkeur. • Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden. • Bij uitpuilende (protruding) subcapsulaire metastasen gaf resectie in een retrospectieve gematchte studie een betere lokale-progressievrije overleving dan microwave-ablatie (p=0,037); over alle subcapsulaire metastasen samen was er geen verschil (p=0,374). • Langetermijndata specifiek voor microwave is nog in opbouw. • COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt.",
+      "en": "Above about 3 cm local recurrence rises; for larger lesions resection is generally preferred. • Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here. • For protruding subcapsular metastases, resection gave better local tumour progression-free survival than microwave ablation in a retrospective matched study (p=0.037); across all subcapsular metastases there was no difference (p=0.374). • Long-term data specific to microwave is still building. • COLLISION stopped early at interim analysis; longer follow-up is ongoing."
+     }
+    }
+   ],
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Prognostic Comparison of Complete vs. Incomplete Radiofrequency Ablation for Colorectal Liver Metastases: A Multicenter Prospective Study",
+   "bron": "https://doi.org/10.1002/cam4.70735",
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Software-based versus visual assessment of the minimal ablative margin in patients with liver tumours undergoing percutaneous thermal ablation (COVER-ALL): a randomised phase 2 trial",
+   "bron": "https://doi.org/10.1016/S2468-1253(25)00024-X",
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "The local efficacy of microwave ablation versus surgical resection for subcapsular colorectal liver metastases",
+   "bron": "https://doi.org/10.1016/j.ejso.2026.111814",
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Repeat Hepatectomy Versus Thermal Ablation for Intrahepatic Recurrence After Resection of Colorectal Liver Metastases: A Propensity-adjusted Analysis With Multiple Imputation",
+   "bron": "https://doi.org/10.21873/anticanres.18372",
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radiofrequency ablation combined with systemic therapy versus systemic therapy alone for unresectable colorectal liver metastases: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1097/MS9.0000000000005518",
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Long-Term Oncological Outcomes After Laparoscopic Resection and Thermal Ablation of Colorectal Liver Metastases Within a Parenchyma-Sparing Strategy",
+   "bron": "https://doi.org/10.1245/s10434-026-19621-1",
+   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "cca-biliair",
    "kort": "Galwegdrainage",
    "type": "tekst",
