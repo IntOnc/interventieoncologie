@@ -155,7 +155,7 @@ accent. Dit is de standaard.
 
 Kracht-van-IR-callout. Op een vlaggenschipkaart met een echte
 kop-aan-kop-vergelijking mag daarnaast het veld `sterk` (twee tot vier punten in
-beide talen); dan verschijnt boven Positie en kracht het blok "Kracht van IR".
+beide talen); de punten verschijnen dan zonder eigen kopje binnen de sectie "Positie en kracht", direct onder de kernboodschap.
 Schrijf die punten in telegramstijl, niet als volzin, begin waar het kan met de
 grens of het getal en benoem de vergelijker: "<5 cm: lokale controle even goed als
 chirurgie en radiotherapie", "Solitair ≤5 cm: <50% van de kosten van resectie,
