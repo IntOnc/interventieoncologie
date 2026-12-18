@@ -1,6 +1,122 @@
 {
- "bijgewerkt": "2026-08-07",
+ "bijgewerkt": "2026-12-18",
  "regels": [
+  {
+   "datum": "2026-12-18",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Molecular adequacy of image-guided biopsy techniques in non-small cell lung cancer: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1016/j.ejrad.2026.113344",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "effusie-drainage",
+   "kort": "Pleura en ascites",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Catheter Placement for Malignant Pleural Effusions",
+   "bron": "https://doi.org/10.1097/LBR.0000000000001108",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Five-Year Survival and Durable Local Control after Image-Guided Thermal Ablation for Stage IA Non-Small Cell Lung Cancer",
+   "bron": "https://doi.org/10.1016/j.jvir.2026.109136",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous cryoablation for local control of breast cancer in patients unsuitable for conventional surgery: a prospective study",
+   "bron": "https://doi.org/10.1016/j.ejso.2026.112213",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-tare",
+   "kort": "TARE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transarterial Radioembolization for Hepatocellular Carcinoma beyond the Up-to-Seven Criteria: A Single-Center Retrospective Cohort Study",
+   "bron": "https://doi.org/10.1016/j.jvir.2026.109108",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "results",
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
+     "bron": "https://doi.org/10.1200/JCO-26-01003"
+    },
+    {
+     "wat": "Survival differences between radiofrequency ablation and surgical resection for early hepatocellular carcinoma: a population-based comparative effectiveness study",
+     "bron": "https://doi.org/10.1016/j.ejso.2026.112361"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006). • Behoud van leverfunctie en lage morbiditeit ten opzichte van resectie.",
+      "en": "Survival comparable to resection for small HCC; recurrence-free and overall survival not significantly different (SURF trial; Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006). • Preserved liver function and low morbidity compared with resection."
+     },
+     "nieuw": {
+      "nl": "Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). • Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006). • Behoud van leverfunctie en lage morbiditeit ten opzichte van resectie.",
+      "en": "Survival comparable to resection for small HCC; recurrence-free and overall survival not significantly different (SURF trial; Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). • Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006). • Preserved liver function and low morbidity compared with resection."
+     }
+    },
+    {
+     "veld": "alts",
+     "oud": {
+      "nl": "• • •",
+      "en": "• • •"
+     },
+     "nieuw": {
+      "nl": "• • • •",
+      "en": "• • • •"
+     }
+    }
+   ],
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Survival differences between radiofrequency ablation and surgical resection for early hepatocellular carcinoma: a population-based comparative effectiveness study",
+   "bron": "https://doi.org/10.1016/j.ejso.2026.112361",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
+   "bron": "https://doi.org/10.1200/JCO-26-01003",
+   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
+  },
   {
    "datum": "2026-08-07",
    "kaart": "lymfocele",
