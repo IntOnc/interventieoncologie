@@ -3,8 +3,8 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "bron_onbekend": 96,
-  "zonder_getal": 41,
-  "geen_abstract": 58,
+  "zonder_getal": 40,
+  "geen_abstract": 64,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -547,9 +547,77 @@
    "status": "zonder_getal"
   },
   {
-   "id": "9f8ec07214",
+   "id": "341bf0b6a3",
    "kaart": "hcc-ablatie",
    "regel": 2,
+   "tekst_nl": "Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026).",
+   "tekst_en": "Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.67"
+   ],
+   "getallen": [
+    "38",
+    "8347",
+    "7",
+    "0.67",
+    "95",
+    "0.54",
+    "0.83",
+    "0.55"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.7759/cureus.117078",
+    "url": "https://doi.org/10.7759/cureus.117078",
+    "titel": "Microwave Ablation Versus Radiofrequency Ablation for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 8347
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "eb9ddb9592",
+   "kaart": "hcc-ablatie",
+   "regel": 3,
+   "tekst_nl": "Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026).",
+   "tekst_en": "Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "11.4",
+    "25.2"
+   ],
+   "getallen": [
+    "362",
+    "11.4",
+    "25.2",
+    "94.1",
+    "87.5",
+    "0.01",
+    "9.5",
+    "7.5",
+    "0.59",
+    "5",
+    "0.33"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3748/wjg.v32.i2.113810",
+    "url": "https://doi.org/10.3748/wjg.v32.i2.113810",
+    "titel": "Multibipolar radiofrequency vs single needle microwave ablation for the treatment of newly diagnosed hepatocellular carcinoma",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 362
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "9f8ec07214",
+   "kaart": "hcc-ablatie",
+   "regel": 4,
    "tekst_nl": "Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026).",
    "tekst_en": "Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026).",
    "soort": "lokale_controle",
@@ -559,9 +627,41 @@
    "status": "zonder_getal"
   },
   {
+   "id": "02e8f66524",
+   "kaart": "hcc-ablatie",
+   "regel": 5,
+   "tekst_nl": "Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandomiseerde vergelijkende studies (2768 patienten) geen verschil in totale overleving (HR 1,24; p=0,291) of ernstige toxiciteit, maar minder lokaal recidief na radiotherapie (OR 0,36; 95% BI 0,25 tot 0,50; p<0,001) (Bae et al., Clin Mol Hepatol 2026).",
+   "tekst_en": "External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no difference in overall survival (HR 1.24; p=0.291) or severe toxicity, but less local recurrence after radiotherapy (OR 0.36; 95% CI 0.25 to 0.50; p<0.001) (Bae et al., Clin Mol Hepatol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.36"
+   ],
+   "getallen": [
+    "12",
+    "2768",
+    "1.24",
+    "0291",
+    "0.36",
+    "95",
+    "0.25",
+    "0.5",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3350/cmh.2026.0535",
+    "url": "https://doi.org/10.3350/cmh.2026.0535",
+    "titel": "External beam radiotherapy versus local ablation therapy for the treatment of hepatocellular carcinoma: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 2768
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "9754a5aff1",
    "kaart": "hcc-ablatie",
-   "regel": 3,
+   "regel": 6,
    "tekst_nl": "Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
    "tekst_en": "Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006).",
    "soort": "overig",
@@ -571,16 +671,110 @@
    "status": "zonder_getal"
   },
   {
-   "id": "ad74fb9c33",
+   "id": "d20abdd234",
    "kaart": "hcc-ablatie",
-   "regel": 4,
-   "tekst_nl": "Behoud van leverfunctie en lage morbiditeit ten opzichte van resectie.",
-   "tekst_en": "Preserved liver function and low morbidity compared with resection.",
+   "regel": 7,
+   "tekst_nl": "Resectie tegen RFA bij HCC van 3 cm of kleiner (meta-analyse, 25 studies, 10.322 patienten): minder complicaties en kortere opname na RFA, en bij tumoren van 2 cm of kleiner vergelijkbare 3-jaarsoverleving en recidiefvrije overleving; over de hele groep betere 5-jaarsoverleving na resectie (HR 0,70; 95% BI 0,62 tot 0,79), waarbij selectie in niet-gerandomiseerde vergelijkingen een deel van het verschil kan verklaren (Dai et al., Syst Rev 2026).",
+   "tekst_en": "Resection versus RFA for HCC of 3 cm or smaller (meta-analysis, 25 studies, 10,322 patients): fewer complications and shorter stay after RFA, and for tumours of 2 cm or smaller comparable 3-year overall and recurrence-free survival; across the whole group better 5-year survival after resection (HR 0.70; 95% CI 0.62 to 0.79), where selection in non-randomised comparisons may explain part of the difference (Dai et al., Syst Rev 2026).",
+   "soort": "opname",
+   "tijdstip": [
+    "3-jaars",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "0.7"
+   ],
+   "getallen": [
+    "3",
+    "25",
+    "10322",
+    "2",
+    "3",
+    "5",
+    "0.7",
+    "95",
+    "0.62",
+    "0.79"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1186/s13643-025-03057-x",
+    "url": "https://doi.org/10.1186/s13643-025-03057-x",
+    "titel": "Comparison of surgical resection and radiofrequency ablation for the treatment of small hepatocellular carcinoma (≤ 3 cm): an updated meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 10322
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "aaa9d97c9d",
+   "kaart": "hcc-ablatie",
+   "regel": 8,
+   "tekst_nl": "Multibipolaire RFA tegen resectie binnen Milaan (Franse multicentrische cohortstudie, 1040 patienten, propensity-matching): tegen open resectie gelijke totale overleving (HR 1,05; p=0,853) met minder ernstige complicaties en lagere mortaliteit na RFA (RR 2,58 en 4,51 voor open resectie); laparoscopische resectie gaf betere totale overleving dan RFA (HR 0,57; p=0,01), met meer ernstige complicaties (RR 2,61) (Hobeika et al., Liver Int 2026).",
+   "tekst_en": "Multibipolar RFA versus resection within Milan (French multicentre cohort study, 1040 patients, propensity matching): against open resection similar overall survival (HR 1.05; p=0.853) with fewer severe adverse events and lower mortality after RFA (RR 2.58 and 4.51 for open resection); laparoscopic resection gave better overall survival than RFA (HR 0.57; p=0.01), with more severe adverse events (RR 2.61) (Hobeika et al., Liver Int 2026).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "kerngetallen": [
+    "1.05",
+    "0.57"
+   ],
+   "getallen": [
+    "1040",
+    "1.05",
+    "0853",
+    "2.58",
+    "4.51",
+    "0.57",
+    "0.01",
+    "2.61"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1111/liv.70802",
+    "url": "https://doi.org/10.1111/liv.70802",
+    "titel": "Laparoscopic or Open Liver Resection Versus Multibipolar Radiofrequency Ablation of HCC Within Milan Criteria on Cirrhosis",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 1040
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "fc21e20c2c",
+   "kaart": "hcc-ablatie",
+   "regel": 9,
+   "tekst_nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patienten, RFA of microwave, tot drie tumoren van 5 cm of kleiner) majeure complicaties (SIR-graad C tot E) bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde 90-dagenmortaliteit bij 1 van de 4149 patienten, zonder verschil tussen RFA en microwave (3,21% tegen 2,65%; p=0,41) (Doppelt et al., Radiology 2026).",
+   "tekst_en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave, up to three tumours of 5 cm or smaller) major adverse events (SIR grade C to E) in 3.0% (95% CI 2.50 to 3.67) and 90-day procedure-related mortality in 1 of 4149 patients, with no difference between RFA and microwave (3.21% versus 2.65%; p=0.41) (Doppelt et al., Radiology 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "90-dagen"
+   ],
+   "kerngetallen": [
+    "3"
+   ],
+   "getallen": [
+    "49",
+    "4149",
+    "5",
+    "3",
+    "95",
+    "2.5",
+    "3.67",
+    "90",
+    "1",
+    "4149",
+    "3.21",
+    "2.65",
+    "0.41"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.251517",
+    "url": "https://doi.org/10.1148/radiol.251517",
+    "titel": "The Safety Standards for Liver Percutaneous Thermal Ablation: A Meta-Analysis of Adverse Events over 15 Years",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 4149
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "2527519ee0",

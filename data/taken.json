@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1194,
+  "totaal": 1193,
   "per_prioriteit": {
    "1": 132,
    "2": 798,
-   "3": 264
+   "3": 263
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
@@ -15,7 +15,7 @@
    "nl_en_verschil": 18,
    "belasting_invullen": 40,
    "bron_koppelen": 96,
-   "getal_toevoegen": 41,
+   "getal_toevoegen": 40,
    "verouderd": 13
   }
  },
@@ -13141,7 +13141,7 @@
    "soort": "getal_toevoegen",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder getal: Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA v",
-   "veld": "results[2]"
+   "veld": "results[4]"
   },
   {
    "id": "e0c4e74956",
@@ -13149,15 +13149,7 @@
    "soort": "getal_toevoegen",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder getal: Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
-   "veld": "results[3]"
-  },
-  {
-   "id": "094374a2d6",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder getal: Behoud van leverfunctie en lage morbiditeit ten opzichte van resectie.",
-   "veld": "results[4]"
+   "veld": "results[6]"
   },
   {
    "id": "ff9ba8e49e",
