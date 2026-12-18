@@ -27,6 +27,14 @@ op kaarten die achterlopen, ook als het ouder is.
    studies. Het abstract staat in `data/bronnen/abstracts.json` (de beste 100
    kandidaten). Zoek gericht naar gerandomiseerde trials, meta-analyses en grote
    cohorten die op de kaart ontbreken.
+2b. Kijk in `data/archief/overzicht.json` (tien jaar literatuur, per kaart de 40
+   sterkste publicaties die nog niet op de site of in `gezien.json` staan). Neem per
+   kaart eerst de RCT's en meta-analyses, en vooral vergelijkende studies, ook als ze
+   ongunstig zijn voor de interventie. `lijkt_op` noemt een publicatie op de site
+   waar het item sterk op lijkt (zelfde cohort of een update). Het abstract staat niet
+   in het archief; zoek het in `abstracts.json` of haal het via PubMed of OpenAlex
+   (dat mag hier). Lukt dat niet, zet het item in `gezien.json` met besluit
+   `wacht_op_index` en reden `abstract ontbreekt`.
 3. Kijk ook in `data/bronnen/nieuw.json` naar open items met een van je kaarten in
    `kaarten`.
 4. Aanvullend, als WebSearch werkt: een brede zoekvraag per kaart naar

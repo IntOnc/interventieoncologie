@@ -176,3 +176,12 @@ sterk lijken op wat al op de site staat. `content.json` staat in een vaste opmaa
 een sleutel per regel (`pipeline/opmaak.py`), zodat gelijktijdige wijzigingen
 samengevoegd kunnen worden. Het belastingprofiel per kaart staat in
 `pipeline/belasting.json`.
+
+
+## Archief
+
+`pipeline/archief.py` (Action `archief.yml`, met de hand te starten) haalt per jaar de
+IR-oncologieliteratuur op uit PubMed en de interventieradiologische tijdschriften,
+filtert en koppelt die op inhoud aan de kaarten, en schrijft `data/archief/JJJJ.json`
+en `data/archief/overzicht.json` (per kaart wat er is en wat er nog mist). De
+kaartenronde put hieruit.
