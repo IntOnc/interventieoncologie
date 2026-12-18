@@ -1,0 +1,36 @@
+name: Trials en radar ophalen
+
+# Los van de grote ophaalrun, met een eigen wachtrij, zodat hij niet achter
+# het archief of de inhaalrun hoeft te wachten (en die ook niet annuleert).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trials
+  cancel-in-progress: false
+
+jobs:
+  trials:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 pipeline/ophalen.py --alleen trials,radar
+      - name: Committen
+        run: |
+          git config user.name "ophalen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bronnen/trials.json data/radar.json data/bronnen/verslag-trials-radar.json
+          if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
+          git commit -m "Trials en radar opgehaald: $(python3 -c "import json;print(json.load(open('data/radar.json')).get('trials',[]).__len__())") trials op de radar"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 30
+          done
+          exit 1

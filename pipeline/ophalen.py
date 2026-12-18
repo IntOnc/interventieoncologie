@@ -808,6 +808,9 @@ def main():
     stappen.append(('radar', lambda: radar(content, site_ncts, slim)))
     if alles or wd == 5 or not os.path.exists(os.path.join(BRON, 'signalen.json')):
         stappen.append(('signalen', lambda: signalen(content, bronnen)))
+    alleen = sys.argv[sys.argv.index('--alleen') + 1].split(',') if '--alleen' in sys.argv else None
+    if alleen:
+        stappen = [(n, f) for n, f in stappen if n in alleen]
     for naam, f in stappen:
         t0 = time.time()
         print(f'== {naam}')
@@ -817,7 +820,7 @@ def main():
             fout(f'{naam}: {type(e).__name__}: {e}')
         VERSLAG['bronnen'][f'{naam}_seconden'] = round(time.time() - t0)
     VERSLAG['tijd'] = datetime.now(timezone.utc).isoformat(timespec='minutes')
-    schrijf('verslag.json', VERSLAG)
+    schrijf('verslag-' + '-'.join(alleen) + '.json' if alleen else 'verslag.json', VERSLAG)
     print(json.dumps(VERSLAG, ensure_ascii=False, indent=1))
 
 
