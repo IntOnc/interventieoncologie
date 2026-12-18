@@ -193,4 +193,7 @@ kaartenronde put hieruit.
   belastingprofielen (`pipeline/belasting.json`) gevuld zijn en het archief is verwerkt.
 - **Op de hoogte blijven**: volgen op het eigen apparaat, feeds per onderwerp, uiteindelijk een maandelijkse
   e-mail. Wacht op de vulling van de site.
+- **Stand van zaken**: overzichtspagina met per behandeling plaats, bewijskracht, rechtstreekse vergelijkingen en
+  richtlijnen. Voorbeeld staat op de tak `stand` (niet live). Open punten: eigen korte regel per pagina voor de
+  plaats, uniforme bewijslabels, kleine organen samenvoegen.
 - **Juridische toets (MDR)** van de zoekfunctie op situatie, voordat die actief wordt gedeeld.
