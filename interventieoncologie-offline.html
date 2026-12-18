@@ -28709,9 +28709,10 @@ async function laadPop(){
 const POP_KLASSEN={KIDNEY:[4,7],THYR:[1,2],LONG:[3,5],LIVER:[3,5]};   // nier: T1a/T1b; schildklier: T1a/T1b; overig: 3 en 5 cm
 let popOpen=-1;
 function popKies(i){ popOpen=(popOpen===i?-1:i); renderPop(); }
+const POP_TEGELS=false;   // tegels 'onderzochte tumorgrootte' uit op verzoek; de gegevens worden wel bijgehouden
 function renderPop(){
   const sec=document.getElementById('sec-pop'); if(!sec) return;
-  if(!POP||!CARDS[current]){ sec.style.display='none'; return; }
+  if(!POP_TEGELS||!POP||!CARDS[current]){ sec.style.display='none'; return; }
   const rijen=litAlles().filter(x=>x.k!=='ongoing').map(x=>({x,v:POP[normUrl(x.p[2])]})).filter(r=>r.v&&(r.v.gmax||r.v.gmed));
   if(rijen.length<3){ sec.style.display='none'; return; }
   const idx=INDEX.find(c=>c.id===current)||{};
