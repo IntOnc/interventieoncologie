@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 96,
+  "bron_onbekend": 101,
   "zonder_getal": 40,
-  "geen_abstract": 70,
+  "geen_abstract": 75,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -2270,6 +2270,184 @@
    "status": "geen_abstract"
   },
   {
+   "id": "d8e4d24acd",
+   "kaart": "long-ablatie",
+   "regel": 5,
+   "tekst_nl": "Gevorderd NSCLC (gerandomiseerde fase III, 293 patiënten): microwave-ablatie plus chemotherapie gaf een mediane PFS van 10,3 tegen 4,9 maanden met chemotherapie alleen (HR 0,44; p<0,0001), bij een mediane follow-up van 13,1 en 12,4 maanden en chemotherapie zonder immunotherapie (Wei et al., Eur Radiol 2020).",
+   "tekst_en": "Advanced NSCLC (randomised phase III, 293 patients): microwave ablation plus chemotherapy gave a median PFS of 10.3 versus 4.9 months with chemotherapy alone (HR 0.44; p<0.0001), at a median follow-up of 13.1 and 12.4 months and with chemotherapy without immunotherapy (Wei et al., Eur Radiol 2020).",
+   "soort": "overleving",
+   "tijdstip": [
+    "4,9 maanden",
+    "12,4 maanden"
+   ],
+   "kerngetallen": [
+    "10.3",
+    "4.9"
+   ],
+   "getallen": [
+    "293",
+    "10.3",
+    "4.9",
+    "0.44",
+    "0.0001",
+    "13.1",
+    "12.4"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00330-019-06613-x",
+    "url": "https://doi.org/10.1007/s00330-019-06613-x",
+    "titel": "Microwave ablation plus chemotherapy versus chemotherapy in advanced non-small cell lung cancer: a multicenter, randomized, controlled, phase III clinical trial",
+    "lijst": "core",
+    "opzet": "rct3",
+    "n": 293
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "4df4e1ae1f",
+   "kaart": "long-ablatie",
+   "regel": 6,
+   "tekst_nl": "Oligo-residuele ziekte na anti-PD-1/L1 (gerandomiseerde fase 2, 65 patiënten): ablatie plus immunotherapie gaf een mediane PFS van 26,7 tegen 11,7 maanden (HR 0,213; p<0,001); voor de overleving alleen een trend (HR 0,242; 95% BI 0,057-1,019) (BOOSTER; Yang et al., Signal Transduct Target Ther 2025).",
+   "tekst_en": "Oligo-residual disease after anti-PD-1/L1 (randomised phase 2, 65 patients): ablation plus immunotherapy gave a median PFS of 26.7 versus 11.7 months (HR 0.213; p<0.001); for overall survival only a trend (HR 0.242; 95% CI 0.057-1.019) (BOOSTER; Yang et al., Signal Transduct Target Ther 2025).",
+   "soort": "overleving",
+   "tijdstip": [
+    "11,7 maanden"
+   ],
+   "kerngetallen": [
+    "26.7",
+    "11.7"
+   ],
+   "getallen": [
+    "2",
+    "65",
+    "26.7",
+    "11.7",
+    "0213",
+    "0001",
+    "0242",
+    "95",
+    "0057",
+    "1019"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1038/s41392-025-02460-z",
+    "url": "https://doi.org/10.1038/s41392-025-02460-z",
+    "titel": "Ablation plus immunotherapy versus immunotherapy alone in patients of advanced NSCLC who develop oligo-residual disease after anti-PD-1/L1 therapy (BOOSTER): a randomized phase 2 trial",
+    "lijst": "latest",
+    "opzet": "rct",
+    "n": 65
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "00a616416b",
+   "kaart": "long-ablatie",
+   "regel": 7,
+   "tekst_nl": "Cryoablatie bij vroeg-stadium longkanker (meta-analyse van 7 enkelarmige studies, 353 patiënten): 3-jaarsoverleving 90%, lokaal recidief 7%, pneumothorax 25% (met drain 11%) en 30-dagenmortaliteit 0% (Zhang et al., J Thorac Dis 2026).",
+   "tekst_en": "Cryoablation for early-stage lung cancer (meta-analysis of 7 single-arm studies, 353 patients): 3-year overall survival 90%, local recurrence 7%, pneumothorax 25% (requiring a chest tube 11%) and 30-day mortality 0% (Zhang et al., J Thorac Dis 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "3-jaars",
+    "30-dagen"
+   ],
+   "kerngetallen": [
+    "90"
+   ],
+   "getallen": [
+    "7",
+    "353",
+    "3",
+    "90",
+    "7",
+    "25",
+    "11",
+    "30",
+    "0"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.21037/jtd-2026-1-0304",
+    "url": "https://doi.org/10.21037/jtd-2026-1-0304",
+    "titel": "Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 353
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "e443d02244",
+   "kaart": "long-ablatie",
+   "regel": 8,
+   "tekst_nl": "Pathologische controle (meta-analyse van 8 ablate-and-resect-studies, 95 laesies): volledige necrose in 71,4% (95% BI 40,1-90,3%), met grote heterogeniteit; de auteurs zien dit niet als maatstaf voor huidige definitieve ablatie (Zhao et al., Lung Cancer 2026).",
+   "tekst_en": "Pathological control (meta-analysis of 8 ablate-and-resect studies, 95 lesions): complete necrosis in 71.4% (95% CI 40.1-90.3%), with large heterogeneity; the authors do not regard this as a benchmark for contemporary definitive ablation (Zhao et al., Lung Cancer 2026).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "71.4"
+   ],
+   "getallen": [
+    "8",
+    "95",
+    "71.4",
+    "95",
+    "40.1",
+    "90.3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.lungcan.2026.109631",
+    "url": "https://doi.org/10.1016/j.lungcan.2026.109631",
+    "titel": "Pathological complete necrosis after pulmonary thermal ablation: a systematic review and meta-analysis of ablate-and-resect studies",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 95
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "2e4db40227",
+   "kaart": "long-ablatie",
+   "regel": 9,
+   "tekst_nl": "Colorectale longmetastasen (387 patiënten, multicentrisch): lokale progressie na 3 jaar 25,0% bij KRAS-mutatie tegen 15,0% bij wildtype; KRAS-mutatie, diameter ≥20 mm en verhoogd CEA waren onafhankelijke risicofactoren (Fan et al., Int J Surg 2025).",
+   "tekst_en": "Colorectal lung metastases (387 patients, multicentre): 3-year local progression 25.0% with KRAS mutation versus 15.0% with wild type; KRAS mutation, diameter ≥20 mm and elevated CEA were independent risk factors (Fan et al., Int J Surg 2025).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "3 jaar"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "387",
+    "3",
+    "25",
+    "15",
+    "20"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/js9.0000000000004089",
+    "url": "https://doi.org/10.1097/js9.0000000000004089",
+    "titel": "Combating colorectal lung metastases via systemic therapy and thermal ablation: RAS mutation impact",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 387
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "14e313ce01",
+   "kaart": "long-ablatie",
+   "regel": 10,
+   "tekst_nl": "Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PFS (HR 0,62) en overleving (HR 0,60) dan lenvatinib alleen; bij stabiele ziekte in de lever was het verschil niet significant (Li et al., Ther Adv Med Oncol 2026).",
+   "tekst_en": "Pulmonary oligometastases from HCC on lenvatinib (multicentre retrospective, 384 patients, propensity score and IPTW): ablation plus lenvatinib gave longer PFS (HR 0.62) and overall survival (HR 0.60) than lenvatinib alone; with stable disease in the liver the difference was not significant (Li et al., Ther Adv Med Oncol 2026).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "384",
+    "0.62",
+    "0.6"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
    "id": "78857cf7e8",
    "kaart": "ire-pancreas",
    "regel": 0,
@@ -3197,9 +3375,45 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "a3d13e52b7",
+   "id": "092a318ac0",
    "kaart": "thyroid-ablatie",
    "regel": 2,
+   "tekst_nl": "Bij subcapsulaire microcarcinomen spreken twee retrospectieve multicentrische cohorten dat risico tegen: subcapsulaire ligging was geen onafhankelijke risicofactor (HR 1,3; 95% BI 0,5 tot 3,5; p=0,59; 209 subcapsulaire tegen 288 intraparenchymale tumoren) (Int J Hyperthermia 2026). Tegenover lobectomie (519 gematchte paren, mediane follow-up 60,1 maanden) was de progressie 4,0% tegen 2,7% en de 5-jaars progressievrije overleving 95,8% tegen 97,2% (niet significant), met minder complicaties na ablatie (0,4% tegen 2,1%; p=0,01) (Endocr Pract 2026).",
+   "tekst_en": "In subcapsular microcarcinoma, two retrospective multicentre cohorts contradict that risk: subcapsular location was not an independent risk factor (HR 1.3; 95% CI 0.5 to 3.5; p=0.59; 209 subcapsular versus 288 intraparenchymal tumours) (Int J Hyperthermia 2026). Against lobectomy (519 matched pairs, median follow-up 60.1 months), progression was 4.0% versus 2.7% and 5-year progression-free survival 95.8% versus 97.2% (not significant), with fewer complications after ablation (0.4% versus 2.1%; p=0.01) (Endocr Pract 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "60,1 maanden",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "0.4",
+    "2.1"
+   ],
+   "getallen": [
+    "1.3",
+    "95",
+    "0.5",
+    "3.5",
+    "0.59",
+    "209",
+    "288",
+    "519",
+    "60.1",
+    "4",
+    "2.7",
+    "5",
+    "95.8",
+    "97.2",
+    "0.4",
+    "2.1",
+    "0.01"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "a3d13e52b7",
+   "kaart": "thyroid-ablatie",
+   "regel": 3,
    "tekst_nl": "Tienjaarsdata (179 patiënten, gemiddelde follow-up 120,8 maanden): progressie bij 6,1%, ziektevrije overleving 93,9%, technisch succes 100% en tumorverdwijning 97,2%; verdwijning 99,4% bij T1a tegen 71,4% bij T1b; tijdelijke hoarseness bij 0,6% (JAMA Otolaryngol Head Neck Surg 2024).",
    "tekst_en": "Ten-year data (179 patients, mean follow-up 120.8 months): progression in 6.1%, disease-free survival 93.9%, technical success 100% and tumour disappearance 97.2%; disappearance 99.4% in T1a versus 71.4% in T1b; transient hoarseness in 0.6% (JAMA Otolaryngol Head Neck Surg 2024).",
    "soort": "overleving",
@@ -3228,7 +3442,7 @@
   {
    "id": "583758ff58",
    "kaart": "thyroid-ablatie",
-   "regel": 3,
+   "regel": 4,
    "tekst_nl": "Prospectief multicentrisch onderzoek met microwave (461 deelnemers) toonde geen verschil in uitkomst tussen tumoren met en zonder echografische kapselinvasie: complete verdwijning 39% in beide groepen, progressie 2% tegen 1%, complicaties 1% tegen 3%, en alle complicaties herstelden binnen 3 maanden (Radiology 2023).",
    "tekst_en": "A prospective multicentre microwave study (461 participants) showed no difference in outcome between tumours with and without ultrasound-detected capsule invasion: complete disappearance 39% in both groups, progression 2% versus 1%, complications 1% versus 3%, and all complications resolved within 3 months (Radiology 2023).",
    "soort": "veiligheid",
@@ -3248,9 +3462,35 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "fa71482839",
+   "kaart": "thyroid-ablatie",
+   "regel": 5,
+   "tekst_nl": "Prospectief multicentrisch cohort (12 ziekenhuizen) bij solitair cT1aN0M0-carcinoom, microwave-ablatie tegen lobectomie na multidisciplinaire toewijzing (444 tegen 439 patiënten, gemiddelde follow-up 42 maanden): progressie 2,48% tegen 1,14%, totale complicaties vergelijkbaar (p=0,08), kortere opname, lagere kosten en minder littekenzorgen na ablatie (p&lt;0,01). Het abstract is niet eenduidig over de non-inferioriteitstoets (Mayo Clin Proc Innov Qual Outcomes 2026).",
+   "tekst_en": "Prospective multicentre cohort (12 hospitals) in solitary cT1aN0M0 carcinoma, microwave ablation versus lobectomy after multidisciplinary assignment (444 versus 439 patients, mean follow-up 42 months): progression 2.48% versus 1.14%, overall complications similar (p=0.08), shorter hospital stay, lower cost and fewer scar-related concerns after ablation (p&lt;0.01). The abstract is ambiguous about the non-inferiority test (Mayo Clin Proc Innov Qual Outcomes 2026).",
+   "soort": "opname",
+   "tijdstip": [
+    "42 maanden"
+   ],
+   "kerngetallen": [
+    "2.48",
+    "1.14"
+   ],
+   "getallen": [
+    "12",
+    "444",
+    "439",
+    "42",
+    "2.48",
+    "1.14",
+    "0.08",
+    "0.01"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
    "id": "7dc8d0a5ae",
    "kaart": "thyroid-ablatie",
-   "regel": 4,
+   "regel": 6,
    "tekst_nl": "Tegenover partiële thyreoïdectomie bij paratracheale microcarcinomen (183 gematchte paren): progressie 3,3% tegen 2,2% (p=0,79), 5-jaars progressievrije overleving 97,0% tegen 97,4% (p=0,75), complicaties 1,1% tegen 3,3% (p=0,28, niet significant), opnameduur 0 tegen 6,0 dagen en kosten 1748 tegen 2898 dollar (Eur Radiol 2025).",
    "tekst_en": "Against partial thyroidectomy in paratracheal microcarcinoma (183 matched pairs): progression 3.3% versus 2.2% (p=0.79), 5-year progression-free survival 97.0% versus 97.4% (p=0.75), complications 1.1% versus 3.3% (p=0.28, not significant), hospital stay 0 versus 6.0 days and cost 1748 versus 2898 US dollars (Eur Radiol 2025).",
    "soort": "opname",
@@ -3286,7 +3526,7 @@
   {
    "id": "37c69b349b",
    "kaart": "thyroid-ablatie",
-   "regel": 5,
+   "regel": 7,
    "tekst_nl": "Tegenover heroperatie bij recidief kliermetastasen naast de zenuw (71 gematchte paren): permanente nervus-recurrensuitval 2,8% tegen 7,0%, totale zenuwgerelateerde complicaties 9,9% tegen 28,2% (p=0,009), totale complicaties 11,3% tegen 45,1% (p&lt;0,001), permanente hypoparathyreoïdie 0% tegen 4,2%, lokaal recidief 5,6% tegen 7,0% (p=1,000) en opnameduur 1,07 tegen 10,24 dagen (Front Endocrinol 2026).",
    "tekst_en": "Against reoperation for nerve-adjacent recurrent nodal disease (71 matched pairs): permanent recurrent laryngeal nerve injury 2.8% versus 7.0%, overall nerve-related complications 9.9% versus 28.2% (p=0.009), overall complications 11.3% versus 45.1% (p&lt;0.001), permanent hypoparathyroidism 0% versus 4.2%, local recurrence 5.6% versus 7.0% (p=1.000) and hospital stay 1.07 versus 10.24 days (Front Endocrinol 2026).",
    "soort": "opname",
@@ -3324,7 +3564,7 @@
   {
    "id": "531590c0af",
    "kaart": "thyroid-ablatie",
-   "regel": 6,
+   "regel": 8,
    "tekst_nl": "Vijfjaars-meta-analyse van laag-risico microcarcinomen (3 studies, 207 patiënten, 219 tumoren, gemiddeld 67,8 maanden): geen enkel lokaal recidief, geen kliermetastasen, geen afstandsmetastasen en geen uitgestelde chirurgie; gepoolde majeure complicatiekans 1,2% (Cho et al., Eur Radiol 2021).",
    "tekst_en": "Five-year meta-analysis of low-risk microcarcinoma (3 studies, 207 patients, 219 tumours, mean 67.8 months): no local recurrence, no nodal metastases, no distant metastases and no delayed surgery; pooled major complication rate 1.2% (Cho et al., Eur Radiol 2021).",
    "soort": "veiligheid",
@@ -3355,7 +3595,7 @@
   {
    "id": "0851b28681",
    "kaart": "thyroid-ablatie",
-   "regel": 7,
+   "regel": 9,
    "tekst_nl": "Het consensus rapporteert een gepoolde tumorprogressie van 1,61% over 60 studies en een gemiddelde majeure complicatiekans van 2,18% over 7965 procedures.",
    "tekst_en": "The consensus reports pooled tumour progression of 1.61% across 60 studies and an average major complication rate of 2.18% across 7965 procedures.",
    "soort": "veiligheid",
@@ -3373,9 +3613,36 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "55bec20b0b",
+   "kaart": "thyroid-ablatie",
+   "regel": 10,
+   "tekst_nl": "Meta-analyse van 35 studies met 9787 RFA-behandelde tumoren: complete verdwijning 87,2%, ziekteprogressie 1,3% en majeure complicaties 0,02%; bij T1b verdween de tumor minder vaak dan bij T1a (58,8% tegen 89,2%; p&lt;0,001), bij vergelijkbare progressie (p=0,234). De heterogeniteit was groot (I² 97,9% voor complete verdwijning) (Korean J Radiol 2026).",
+   "tekst_en": "Meta-analysis of 35 studies with 9787 RFA-treated tumours: complete disappearance 87.2%, disease progression 1.3% and major complications 0.02%; in T1b the tumour disappeared less often than in T1a (58.8% versus 89.2%; p&lt;0.001), with comparable progression (p=0.234). Heterogeneity was high (I² 97.9% for complete disappearance) (Korean J Radiol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "87.2",
+    "58.8",
+    "89.2"
+   ],
+   "getallen": [
+    "35",
+    "9787",
+    "87.2",
+    "1.3",
+    "0.02",
+    "58.8",
+    "89.2",
+    "0001",
+    "0234",
+    "97.9"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
    "id": "9d77610fce",
    "kaart": "thyroid-ablatie",
-   "regel": 8,
+   "regel": 11,
    "tekst_nl": "Meta-analyse tegenover chirurgie: bij tumoren kleiner dan 1 cm (15 studies, 5583 patiënten) geen verschil in lokaal recidief (OR 1,41; 95% BI 0,87 tot 2,29) en minder complicaties na ablatie (OR 0,26) (Gatta et al., Endocrine 2026). Dit berust op observationele studies.",
    "tekst_en": "Meta-analysis versus surgery: in tumours smaller than 1 cm (15 studies, 5583 patients) no difference in local recurrence (OR 1.41; 95% CI 0.87 to 2.29) and fewer complications after ablation (OR 0.26) (Gatta et al., Endocrine 2026). This rests on observational studies.",
    "soort": "veiligheid",
@@ -3402,6 +3669,42 @@
     "n": 5583
    },
    "status": "geen_abstract"
+  },
+  {
+   "id": "b045a3475d",
+   "kaart": "thyroid-ablatie",
+   "regel": 12,
+   "tekst_nl": "Umbrella review van 8 meta-analyses (7025 patiënten, mediane follow-up 25 maanden): minder complicaties na ablatie (OR 0,43; 95% BI 0,23 tot 0,80) en geen significant verschil in recidief (OR 1,17; 95% BI 0,67 tot 2,02), bij matige tot lage bewijskwaliteit (Int J Surg 2025). Een meta-analyse van patiëntgerapporteerde uitkomsten (13 studies, 5793 patiënten, waarvan 242 met ablatie) vond na 3 tot 6 maanden een betere kwaliteit van leven na ablatie dan na chirurgie, maar dat verschil nam af tot 12 maanden (lage zekerheid) (JAMA Otolaryngol Head Neck Surg 2026).",
+   "tekst_en": "Umbrella review of 8 meta-analyses (7025 patients, median follow-up 25 months): fewer complications after ablation (OR 0.43; 95% CI 0.23 to 0.80) and no significant difference in recurrence (OR 1.17; 95% CI 0.67 to 2.02), with moderate to low evidence quality (Int J Surg 2025). A meta-analysis of patient-reported outcomes (13 studies, 5793 patients, 242 of them with ablation) found better quality of life after ablation than after surgery at 3 to 6 months, but the difference diminished by 12 months (low certainty) (JAMA Otolaryngol Head Neck Surg 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "25 maanden",
+    "6 maanden",
+    "12 maanden"
+   ],
+   "kerngetallen": [
+    "0.43"
+   ],
+   "getallen": [
+    "8",
+    "7025",
+    "25",
+    "0.43",
+    "95",
+    "0.23",
+    "0.8",
+    "1.17",
+    "95",
+    "0.67",
+    "2.02",
+    "13",
+    "5793",
+    "242",
+    "3",
+    "6",
+    "12"
+   ],
+   "status": "bron_onbekend"
   },
   {
    "id": "2d5e31c80a",

@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1131,
+  "totaal": 1136,
   "per_prioriteit": {
    "1": 72,
    "2": 798,
-   "3": 261
+   "3": 266
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 88,
    "nl_en_verschil": 18,
    "belasting_invullen": 40,
-   "bron_koppelen": 96,
+   "bron_koppelen": 101,
    "getal_toevoegen": 40,
    "verouderd": 11
   }
@@ -11359,6 +11359,14 @@
    "veld": "results[10]"
   },
   {
+   "id": "a44ef46fa7",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "long-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PF",
+   "veld": "results[10]"
+  },
+  {
    "id": "be84cb8e65",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -11495,12 +11503,20 @@
    "veld": "results[1]"
   },
   {
+   "id": "f26547d778",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij subcapsulaire microcarcinomen spreken twee retrospectieve multicentrische cohorten dat risico tegen: subcapsulaire ligging was geen onafhankelijke risicofac",
+   "veld": "results[2]"
+  },
+  {
    "id": "12f2b1bb5d",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tienjaarsdata (179 patiënten, gemiddelde follow-up 120,8 maanden): progressie bij 6,1%, ziektevrije overleving 93,9%, technisch succes 100% en tumorverdwijning ",
-   "veld": "results[2]"
+   "veld": "results[3]"
   },
   {
    "id": "21230928b4",
@@ -11508,7 +11524,15 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Prospectief multicentrisch onderzoek met microwave (461 deelnemers) toonde geen verschil in uitkomst tussen tumoren met en zonder echografische kapselinvasie: c",
-   "veld": "results[3]"
+   "veld": "results[4]"
+  },
+  {
+   "id": "fcc6769279",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Prospectief multicentrisch cohort (12 ziekenhuizen) bij solitair cT1aN0M0-carcinoom, microwave-ablatie tegen lobectomie na multidisciplinaire toewijzing (444 te",
+   "veld": "results[5]"
   },
   {
    "id": "07c5292ec8",
@@ -11516,7 +11540,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover partiële thyreoïdectomie bij paratracheale microcarcinomen (183 gematchte paren): progressie 3,3% tegen 2,2% (p=0,79), 5-jaars progressievrije overlev",
-   "veld": "results[4]"
+   "veld": "results[6]"
   },
   {
    "id": "f644a5beba",
@@ -11524,7 +11548,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover heroperatie bij recidief kliermetastasen naast de zenuw (71 gematchte paren): permanente nervus-recurrensuitval 2,8% tegen 7,0%, totale zenuwgerelatee",
-   "veld": "results[5]"
+   "veld": "results[7]"
   },
   {
    "id": "c31e3cd62e",
@@ -11532,7 +11556,23 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het consensus rapporteert een gepoolde tumorprogressie van 1,61% over 60 studies en een gemiddelde majeure complicatiekans van 2,18% over 7965 procedures.",
-   "veld": "results[7]"
+   "veld": "results[9]"
+  },
+  {
+   "id": "d14deb1d10",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Meta-analyse van 35 studies met 9787 RFA-behandelde tumoren: complete verdwijning 87,2%, ziekteprogressie 1,3% en majeure complicaties 0,02%; bij T1b verdween d",
+   "veld": "results[10]"
+  },
+  {
+   "id": "1accfc4ac0",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Umbrella review van 8 meta-analyses (7025 patiënten, mediane follow-up 25 maanden): minder complicaties na ablatie (OR 0,43; 95% BI 0,23 tot 0,80) en geen signi",
+   "veld": "results[12]"
   },
   {
    "id": "056b086991",
