@@ -459,6 +459,12 @@
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  .poptegels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .poptegel{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;color:var(--ink);cursor:pointer}
+  .poptegel:hover:not([disabled]){border-color:var(--brand)} .poptegel.aan{border-color:var(--brand);background:var(--brand-soft)}
+  .poptegel.leeg{opacity:.5;cursor:default}
+  .poptegel .pt-k{font-size:11.5px;font-weight:600;color:var(--muted)} .poptegel .pt-n{font-size:20px;font-weight:650;line-height:1.15;font-variant-numeric:tabular-nums}
+  .poptegel .pt-s{font-size:11px;color:var(--muted);line-height:1.3}
   .herkend{margin:10px 0 0;padding:9px 13px;border-radius:10px;background:var(--brand-soft);color:#24505a;font-size:12.5px;line-height:1.45} .herkend b{color:var(--brand)}
   .popbalk{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:12.5px;color:var(--muted);margin:2px 0 8px}
   .popbalk label{display:flex;align-items:center;gap:8px;flex-wrap:wrap} .popbalk b{color:var(--ink);font-size:14px;min-width:52px}
@@ -26075,9 +26081,9 @@ function renderVerwant(){
 }
 function renderSecnav(){
   const items=lang==='nl'
-    ? [['sec-bl','Kernboodschap'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Onderzochte populatie']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Sinds de richtlijn']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Vergelijkingen']]),['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
+    ? [['sec-bl','Kernboodschap'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Tumorgrootte']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Sinds de richtlijn']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Vergelijkingen']]),['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
        ['sec-lim','Beperkingen'],['sec-alt','Alternatieven'],['sec-rel','Verwant'],['sec-lit','Literatuur']]
-    : [['sec-bl','Bottom line'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Studied population']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Since the guideline']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Comparisons']]),['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
+    : [['sec-bl','Bottom line'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Tumour size']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Since the guideline']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Comparisons']]),['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
        ['sec-lim','Limitations'],['sec-alt','Alternatives'],['sec-rel','Related'],['sec-lit','Literature']];
   document.getElementById('secnav').innerHTML=items.map(([id,t])=>
     `<a href="#" onclick="event.preventDefault();naarSectie('${id}')">${t}</a>`).join('');
@@ -26636,7 +26642,7 @@ document.addEventListener('keydown',e=>{
 // ── Vergelijkende studies ───────────────────────────────────────────
 // data/vergelijkingen.json: per publicatie welke behandelingen de studie zelf vergelijkt, en hoe zuiver.
 let VGL=null;
-const POP_AAN=false;   // sectie 'Onderzochte populatie' staat uit (te druk); de gegevens worden wel verzameld
+const POP_AAN=false;   // herkenning van grootte in de zoekbalk staat uit
 let POP=null, popF={g:2.5,n:0};
 async function laadPop(){
   try{ const r=await fetch('data/populatie.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
@@ -26644,46 +26650,34 @@ async function laadPop(){
     if(document.getElementById('detail').style.display==='block'){ renderPop(); renderSecnav(); }
   }catch(e){}
 }
-function popZet(k,v){ popF[k]=v; renderPop(true); }
-// Welke studies op deze pagina onderzochten tumoren van deze grootte en dit aantal? Zoekhulp, geen advies.
-function renderPop(alleenLijst){
+// Onderzochte tumorgrootte: beknopt overzicht in klinisch logische klassen per orgaan. Zoekhulp, geen advies.
+const POP_KLASSEN={KIDNEY:[4,7],THYR:[1,2],LONG:[3,5],LIVER:[3,5]};   // nier: T1a/T1b; schildklier: T1a/T1b; overig: 3 en 5 cm
+let popOpen=-1;
+function popKies(i){ popOpen=(popOpen===i?-1:i); renderPop(); }
+function renderPop(){
   const sec=document.getElementById('sec-pop'); if(!sec) return;
-  if(!POP_AAN||!POP||!CARDS[current]){ sec.style.display='none'; return; }
+  if(!POP||!CARDS[current]){ sec.style.display='none'; return; }
   const rijen=litAlles().filter(x=>x.k!=='ongoing').map(x=>({x,v:POP[normUrl(x.p[2])]})).filter(r=>r.v&&(r.v.gmax||r.v.gmed));
   if(rijen.length<3){ sec.style.display='none'; return; }
+  const idx=INDEX.find(c=>c.id===current)||{};
+  const [g1,g2]=POP_KLASSEN[idx.organ]||[3,5];
+  const cm=v=>String(v).replace('.',lang==='nl'?',':'.');
+  const klassen=[{lo:0,hi:g1,t:`≤ ${cm(g1)} cm`},{lo:g1,hi:g2,t:`${cm(g1)}–${cm(g2)} cm`},{lo:g2,hi:99,t:`> ${cm(g2)} cm`}];
+  const STERK={rct3:1,rct:1,meta_rct:1,meta:1};
+  klassen.forEach(k=>{
+    k.st=rijen.filter(r=>{ const v=r.v;
+      if(v.gmax) return v.gmax>k.lo && (v.gmin||0)<k.hi;      // het onderzochte bereik overlapt deze klasse
+      return v.gmed>k.lo && v.gmed<=k.hi; });                 // alleen een gemiddelde bekend
+    k.sterk=k.st.filter(r=>r.x.p[6]&&STERK[r.x.p[6].d]).length; });
   sec.style.display='';
-  const MAX=8, pct=v=>Math.min(100,Math.max(0,v/MAX*100));
-  const g=popF.g, n=popF.n;
-  const oordeel=v=>{
-    let binnen=null;
-    if(v.gmax) binnen=(g>=(v.gmin||0)&&g<=v.gmax);
-    if(binnen!==false && n && v.nmax) binnen=(n<=v.nmax)&&(binnen!==false)?(binnen===null?true:binnen):false;
-    return binnen; };
-  rijen.forEach(r=>r.o=oordeel(r.v));
-  const sterk=p=>{ const b=bewijs(p); return b?b.score:0; };
-  rijen.sort((a,b)=>((b.o===true)-(a.o===true))||((a.o===false)-(b.o===false))||sterk(b.x.p)-sterk(a.x.p));
-  const binnen=rijen.filter(r=>r.o===true).length, metCrit=rijen.filter(r=>r.o!==null).length;
-  document.getElementById('c-popkop').textContent=NE('Onderzochte populatie','Studied population');
-  document.getElementById('c-poplead').textContent=NE('Welke studies op deze pagina onderzochten tumoren van deze grootte? Zo zie je waar het bewijs over gaat en waar het ophoudt. Dit is een zoekhulp in de literatuur, geen advies voor een individuele patiënt.','Which studies on this page included tumours of this size? This shows what the evidence covers and where it stops. It is a literature search aid, not advice for an individual patient.');
-  const cm=v=>String(v).replace('.',lang==='nl'?',':'.')+' cm';
-  const kop=`<div class="popbalk"><label>${NE('Tumorgrootte','Tumour size')} <b>${cm(g)}</b>
-      <input type="range" min="0.5" max="${MAX}" step="0.5" value="${g}" oninput="popZet('g',+this.value)" aria-label="${NE('Tumorgrootte in cm','Tumour size in cm')}"></label>
-    <label>${NE('Aantal laesies','Number of lesions')} <select onchange="popZet('n',+this.value)">${[[0,NE('niet opgegeven','not specified')],[1,'1'],[2,'2'],[3,'3'],[5,'4–5'],[9,NE('meer dan 5','more than 5')]].map(([v,t])=>`<option value="${v}" ${n===v?'selected':''}>${t}</option>`).join('')}</select></label></div>
-    <div class="popsom"><b>${binnen}</b> ${NE('van de','of')} ${metCrit} ${NE('studies met een bekende grens onderzochten deze situatie','studies with a known limit included this situation')}${rijen.length>metCrit?NE(`; bij ${rijen.length-metCrit} is alleen een gemiddelde bekend`,`; for ${rijen.length-metCrit} only an average is known`):''}.</div>`;
-  const lijst=rijen.map(r=>{ const v=r.v, p=r.x.p;
-    const van=v.gmax?pct(v.gmin||0):0, tot=v.gmax?pct(v.gmax):0;
-    const label=v.gmax?((v.gmin?cm(v.gmin).replace(' cm','')+'–':'≤ ')+cm(v.gmax)):(NE('gemiddeld ','mean ')+cm(v.gmed));
-    const st=r.o===true?['in',NE('onderzocht','included')]:r.o===false?['uit',NE('buiten de studie','outside the study')]:['onb',NE('grens onbekend','limit unknown')];
-    return `<div class="poprij ${st[0]}" role="button" tabindex="0" onclick="klapUit(this)" onkeydown="if(event.key==='Enter'){klapUit(this)}">
-      <div class="pop-t"><span class="ptitel">${accentTitel(p[0])}</span></div>
-      <div class="pop-m">${kernChip(p)}<span class="pmeta">${label}${v.nmax?` · ${NE('max.','max.')} ${v.nmax} ${NE(v.nmax===1?'laesie':'laesies',v.nmax===1?'lesion':'lesions')}`:''}</span><span class="pop-st">${st[1]}</span></div>
-      <div class="pop-as"><span class="pop-b" style="left:${van}%;width:${Math.max(0,tot-van)}%"></span>${v.gmed?`<span class="pop-d" style="left:${pct(v.gmed)}%" title="${NE('gemiddelde of mediaan','mean or median')}"></span>`:''}<span class="pop-k" style="left:${pct(g)}%"></span></div>
-      <div class="prsam">${(v.bewijs||[]).length?`<div><b>${NE('Uit de publicatie','From the publication')}:</b> “…${hesc(v.bewijs[0])}…”</div>`:''}
-        <div class="evhint">${v.bron==='handmatig'?NE('Nagekeken bij de bron.','Checked against the source.'):NE('Automatisch uit titel en abstract gehaald; nog niet nagekeken.','Extracted automatically from title and abstract; not yet checked.')}</div>
-        <span class="prlinks"><a href="${p[2]}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar publicatie ↗','View publication ↗')}</a> ${fbBtn('publicatie','',String(p[0]).replace(/<[^>]+>/g,''),p[2])}</span></div></div>`; }).join('');
-  const as=`<div class="pop-schaal">${[0,2,4,6].map(v=>`<span style="left:${pct(v)}%">${v}</span>`).join('')}<span style="left:100%;transform:translateX(-100%)">8 cm</span></div>`;
-  if(alleenLijst && document.getElementById('pop-lijst')){ document.getElementById('pop-lijst').innerHTML=as+lijst; document.querySelector('#c-pop .popsom').outerHTML=kop.slice(kop.indexOf('<div class="popsom">')); document.querySelector('#c-pop .popbalk b').textContent=cm(g); return; }
-  document.getElementById('c-pop').innerHTML=kop+`<div class="lijstblok" id="pop-lijst">${as}${lijst}</div>`;
+  document.getElementById('c-popkop').textContent=NE('Onderzochte tumorgrootte','Tumour size studied');
+  document.getElementById('c-poplead').textContent=NE(`Hoeveel studies op deze pagina onderzochten tumoren van welke grootte. Bij ${rijen.length} van de studies is de grootte bekend; automatisch uit titel en abstract afgeleid en nog niet overal nagekeken.`,`How many studies on this page included tumours of which size. Size is known for ${rijen.length} of the studies; derived automatically from title and abstract and not yet checked everywhere.`);
+  if(popOpen>=klassen.length) popOpen=-1;
+  const tegels=klassen.map((k,i)=>`<button type="button" class="poptegel${popOpen===i?' aan':''}${k.st.length?'':' leeg'}" ${k.st.length?`onclick="popKies(${i})"`:'disabled'} aria-expanded="${popOpen===i}">
+      <span class="pt-k">${k.t}</span><span class="pt-n">${k.st.length}</span><span class="pt-s">${NE(k.st.length===1?'studie':'studies',k.st.length===1?'study':'studies')}</span>${k.sterk?`<span class="pt-s">${NE('waarvan','of which')} ${k.sterk} RCT/meta</span>`:''}</button>`).join('');
+  const open=popOpen>=0?klassen[popOpen]:null;
+  const lijst=open?`<div class="lijstblok" style="margin-top:10px">${open.st.slice().sort((a,b)=>((bewijs(b.x.p)||{}).score||0)-((bewijs(a.x.p)||{}).score||0)).map(r=>litRegel(r.x.p,r.x.k)).join('')}</div>`:'';
+  document.getElementById('c-pop').innerHTML=`<div class="poptegels">${tegels}</div>${lijst}`;
 }
 // Sinds de richtlijn: sterke studies op deze pagina die na het verschijnen van een richtlijn zijn gepubliceerd
 function renderSindsRichtlijn(){
