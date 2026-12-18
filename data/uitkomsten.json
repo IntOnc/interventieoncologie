@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 96,
   "zonder_getal": 41,
-  "geen_abstract": 57,
+  "geen_abstract": 58,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -1777,9 +1777,40 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "61c905c4d1",
+   "id": "f70ded6ff1",
    "kaart": "adrenal-ablatie",
    "regel": 1,
+   "tekst_nl": "Cryoablatie: lokaal recidief 10,0% bij gemiddeld 3,2 cm en 1,8 jaar follow-up, alle recidieven boven 3 cm (21,0%) (Aoun et al., Abdom Radiol 2021); lokale controle 92% (11 van 12) (Welch et al., Radiology 2011).",
+   "tekst_en": "Cryoablation: local recurrence 10.0% at a mean 3.2 cm and 1.8 years of follow-up, all recurrences above 3 cm (21.0%) (Aoun et al., Abdom Radiol 2021); local control 92% (11 of 12) (Welch et al., Radiology 2011).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "1,8 jaar"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "10",
+    "3.2",
+    "1.8",
+    "3",
+    "21",
+    "92",
+    "11",
+    "12"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.10100631",
+    "url": "https://doi.org/10.1148/radiol.10100631",
+    "titel": "Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Success",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 12
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "61c905c4d1",
+   "kaart": "adrenal-ablatie",
+   "regel": 2,
    "tekst_nl": "Meta-analyses ondersteunen een hoge lokale controle en een gunstige overleving bij geselecteerde patiënten (JVIR 2020; systematische review 2023).",
    "tekst_en": "Meta-analyses support high local control and favourable survival in selected patients (JVIR 2020; systematic review 2023).",
    "soort": "lokale_controle",
@@ -1791,7 +1822,7 @@
   {
    "id": "6ff1614735",
    "kaart": "adrenal-ablatie",
-   "regel": 2,
+   "regel": 3,
    "tekst_nl": "Intraprocedurele hypertensieve events komen voor en zijn te beheersen met alfa-blokkade en drukmonitoring (catecholamine-surge; JVIR 2016).",
    "tekst_en": "Intraprocedural hypertensive events occur and are manageable with alpha-blockade and pressure monitoring (catecholamine surge; JVIR 2016).",
    "soort": "overig",
@@ -1803,7 +1834,7 @@
   {
    "id": "6a5bdf019d",
    "kaart": "adrenal-ablatie",
-   "regel": 3,
+   "regel": 4,
    "tekst_nl": "Onder 5 cm even goede lokale controle als chirurgie en radiotherapie (p=0,23), met de laagste complicatiekans en kosten van de drie behandelingen (p<0,001). Bij grotere laesies bleven chirurgie en radiotherapie superieur voor lokale progressievrije overleving (p=0,021) en chirurgie voor totale overleving (p=0,004) (Xie et al., 496 patiënten, Eur Radiol 2026).",
    "tekst_en": "Below 5 cm, local control equals surgery and radiotherapy (p=0.23), with the lowest complication rate and cost of the three treatments (p<0.001). For larger lesions, surgery and radiotherapy remained superior for local progression-free survival (p=0.021) and surgery for overall survival (p=0.004) (Xie et al., 496 patients, Eur Radiol 2026).",
    "soort": "veiligheid",
@@ -1832,7 +1863,7 @@
   {
    "id": "fd279f3cf8",
    "kaart": "adrenal-ablatie",
-   "regel": 4,
+   "regel": 5,
    "tekst_nl": "Bijniersparend, met behoud van functie bij unilaterale behandeling.",
    "tekst_en": "Adrenal-sparing, preserving function with unilateral treatment.",
    "soort": "overig",
