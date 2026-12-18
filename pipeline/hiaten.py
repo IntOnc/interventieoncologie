@@ -60,7 +60,7 @@ def main(uitpad):
         uit[kid] = {
             'titel': nl.get('title'),
             'alternatieven': [x[0] for x in nl.get('alts', [])],
-            'vergelijkingen': {p: {'sterkste': min(x['kwaliteit'] for x in its) if its else None,
+            'vergelijkingen': {p: {'sterkste': min(its, key=lambda x: RANG[x['kwaliteit']])['kwaliteit'],
                                    'sterkste_rang': min(RANG[x['kwaliteit']] for x in its),
                                    'aantal': len(its), 'nieuwste': max((x['jaar'] or 0) for x in its),
                                    'studies': sorted(its, key=lambda x: RANG[x['kwaliteit']])[:4]} for p, its in paren.items()},
