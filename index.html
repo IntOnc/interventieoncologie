@@ -243,9 +243,14 @@
   #inst-inhoud .pubrij .prkop{flex-wrap:wrap}
   #inst-inhoud .pubrij .ptitel{flex:1 1 60%}
   #inst-inhoud .pubrij .pmetawrap{flex:1 1 100%;margin-left:0;margin-top:3px;flex-wrap:wrap;white-space:normal;overflow:visible;padding-left:0}
-  .inst-stats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
-  .inst-stats div{background:var(--brand-soft);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
-  .inst-stats b{display:block;font-size:22px;color:var(--ink)}
+  .inst-stats{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+  .inst-stats>*{background:none;padding:0;border-radius:0}
+  .inst-stats b{display:inline;font-size:16px;color:var(--ink);margin-right:4px;font-variant-numeric:tabular-nums}
+  .chiprij{display:flex;flex-wrap:wrap;gap:6px}
+  .chiprij .inst-chip{margin:0;font-size:12.5px;padding:4px 11px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  .maandkop{padding:12px 18px 6px;font-size:13px;font-weight:700;color:var(--ink);background:#fbfcfd;border-top:1px solid var(--line)}
+  .lijstblok .maandkop:first-child{border-top:0}
+  .maandkop+.pubrij{border-top:0}
   .inst-chip{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:13px;text-decoration:none;margin:0 6px 6px 0}
   .inst-pub{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
   .inst-pub .m{font-size:12px;color:var(--muted)}
@@ -446,7 +451,16 @@
   .lijstblok .pubrij:first-child{border-top:0}
   .lijstblok .pubrij:hover{background:#f7fafa}
   .pubblok .lijstblok{border:0;border-radius:0;box-shadow:none;border-top:1px solid var(--line)}
-  @media (max-width:640px){ .lijstblok .pubrij{padding:10px 15px} }
+  @media (max-width:640px){
+    .lijstblok .pubrij{padding:10px 13px} .maandkop{padding:10px 13px 5px}
+    main{padding:14px 10px 24px}
+    .sec{padding:14px 14px} .doc-head{padding:16px 14px} .doc-head h2{font-size:19px;margin:4px 0 6px}
+    .bottomline{font-size:14px;padding:12px 13px}
+    .pubrij .pr-links{flex-wrap:wrap;white-space:normal;row-gap:2px;overflow:visible}
+    .pubrij .pr-links .pmeta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+    .hoofdnav .nrij{padding:0 8px} .hoofdnav a{padding:10px 7px;font-size:12px}
+    #tr-sub{font-size:13px;line-height:1.5}
+  }
   .pager{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 18px;border-top:1px solid var(--line);background:#fbfcfd;font-size:12px;color:var(--muted)}
   .pager .pg-knoppen{display:flex;gap:3px;margin:0 auto}
   .pager .pg{min-width:28px;height:28px;border:1px solid transparent;border-radius:7px;background:none;color:var(--ink);font:inherit;font-variant-numeric:tabular-nums;cursor:pointer;padding:0 6px}
@@ -1539,7 +1553,7 @@ function renderTech(){
       <div class="cbody"><b>${title}</b><div class="ctags">${tags.map(t=>`<span class="ctag">${t}</span>`).join('')}</div></div><span class="arrow">→</span></div>`;
   }).join('');
 }
-function showTech(id,zonderRoute){currentTech=id;renderTech();verbergAlles();document.getElementById('tech').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('techniek',id);else zetMeta('techniek',id);}
+function showTech(id,zonderRoute){currentTech=id;renderTech();verbergAlles();huidigePagina='technieken';renderNav();document.getElementById('tech').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('techniek',id);else zetMeta('techniek',id);}
 
 function renderCard(){
   const d=CARDS[current][lang];
@@ -1620,7 +1634,7 @@ function naarSectie(id){
   const y=el.getBoundingClientRect().top+window.scrollY-100;
   window.scrollTo({top:y,behavior:'smooth'});
 }
-function showCard(id,zonderRoute){current=id;renderCard();verbergAlles();document.getElementById('detail').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('kaart',id);else zetMeta('kaart',id);}
+function showCard(id,zonderRoute){current=id;renderCard();verbergAlles();huidigePagina='kaarten';renderNav();document.getElementById('detail').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('kaart',id);else zetMeta('kaart',id);}
 function showHome(zonderRoute){ toonPagina('start',zonderRoute); }
 
 // ── Navigatie tussen de hoofdpagina's ────────────────────────────────
@@ -2113,9 +2127,8 @@ async function renderWijzig(){
   const perMaand={};
   zicht.forEach(r=>{ const k=(r.datum||'').slice(0,7); (perMaand[k]=perMaand[k]||[]).push(r); });
   const maandnaam=k=>{const t=k.split('-'); return MND[lang][Number(t[1])-1]+' '+t[0];};
-  lijst.innerHTML=balk+(Object.keys(perMaand).sort().reverse().map(k=>
-    `<div class="blokkop">${maandnaam(k)} <span class="evhint">${perMaand[k].length}</span></div>`
-    +perMaand[k].map(r=>{
+  const rijenW=[];
+  Object.keys(perMaand).sort().reverse().forEach(k=>perMaand[k].forEach((r,i)=>{ rijenW.push((i===0?`<div class="maandkop">${maandnaam(k)} <span class="evhint">${perMaand[k].length}</span></div>`:'')+(()=>{
       const naarPub=lang==='nl'?'Naar publicatie ↗':'View publication ↗';
       const naarKaart=lang==='nl'?'Naar de kaart →':'Open the card →';
       const lit=(r.type!=='nieuw'&&r.type!=='verwijderd')?wijzigLit(r):null;
@@ -2141,8 +2154,9 @@ async function renderWijzig(){
         <div class="pr-titel"><span class="ptitel">${r.wat}</span></div>
         <div class="pr-meta"><span class="pr-links">${lit?scorePil(lit):''}<span class="kern">${WTYPE[r.type][lang]}</span></span>
         <span class="pr-rechts"><span class="pkaart">${r.kort||r.kaart}</span><span class="pdat">${Number(r.datum.slice(8))} ${MND[lang][Number(r.datum.slice(5,7))-1]}</span></span></div>${binnen}</div>`;
-    }).join('')).join('')
-    || `<p class="noresults">${lang==='nl'?'Niets gevonden.':'Nothing found.'}</p>`);
+    })()); }));
+  lijst.innerHTML=balk+(rijenW.length?pagineer('wijzig',rijenW,wFilter+lang,25)
+    : `<p class="noresults">${lang==='nl'?'Niets gevonden.':'Nothing found.'}</p>`);
 }
 
 // ── Sneltoetsen ──────────────────────────────────────────────────────
@@ -2373,7 +2387,7 @@ function hkVerberg(){ const box=document.getElementById('hoverkaart'); if(box) b
   window.addEventListener('hashchange',hkVerberg);
 })();
 function showInstituut(id,zonderRoute){
-  verbergAlles(); hkVerberg(); huidigePagina='instituut';
+  verbergAlles(); hkVerberg(); huidigePagina='instituut'; renderNav();
   document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
   const doelEl=document.getElementById('inst-inhoud');
   if(!zonderRoute){ const h='#/'+lang+'/instituut/'+id; if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); } }
@@ -2441,7 +2455,7 @@ function profielPubs(keys,positieVan){
     return pubRij(y); }),keys.join('|').slice(0,200)+lang,25);
 }
 function showAuteur(id,zonderRoute){
-  verbergAlles(); hkVerberg(); huidigePagina='auteur';
+  verbergAlles(); hkVerberg(); huidigePagina='auteur'; renderNav();
   document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
   const doelEl=document.getElementById('inst-inhoud');
   if(!zonderRoute){ const h='#/'+lang+'/auteur/'+id; if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); } }
@@ -2452,10 +2466,11 @@ function showAuteur(id,zonderRoute){
   const pubs=Object.entries(WEB.pubs).filter(([k,w])=>w.some(a=>a[0]===id)).map(([k,w])=>{ const x=idx[k]; if(!x) return null;
     const pos=w.findIndex(a=>a[0]===id); return {...x,pos:pos+1,tot:w.length}; }).filter(Boolean).sort((a,b)=>b.s-a.s);
   const inst=p[2].map(i=>WEB.inst[i]?`<a class="inst-chip" href="#/${lang}/instituut/${i}">${hesc(WEB.inst[i].n)}</a>`:'').join('');
-  doelEl.innerHTML=`<div class="doc-head"><h2>${hesc(p[0])}</h2><div class="meta"><span class="pill">${NE('Auteur','Author')}</span>${p[1]?` <a class="pill" href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID</a>`:''}</div></div>
-    <div class="sec"><div class="inst-stats"><div><b>${telUniek(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)))}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${p[4].length}</b>${NE('kaarten','cards')}</div></div></div>
-    ${inst?`<div class="sec"><h4>${NE('Instituten','Institutions')}</h4>${inst}</div>`:''}
-    <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
+  const nPub=telUniek(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)));
+  doelEl.innerHTML=`<div class="doc-head"><div class="crumb">${NE('Auteur','Author')}${p[1]?` · <a href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID ↗</a>`:''}</div><h2>${hesc(p[0])}</h2>
+      <div class="inst-stats"><span><b>${nPub}</b>${nPub===1?NE('publicatie','publication'):NE('publicaties','publications')}</span><span><b>${p[4].length}</b>${p[4].length===1?NE('kaart','card'):NE('kaarten','cards')}</span><span><b>${p[2].length}</b>${p[2].length===1?NE('instituut','institution'):NE('instituten','institutions')}</span></div></div>
+    ${inst?`<div class="sec"><h4>${NE('Instituten','Institutions')}</h4><div class="chiprij">${inst}</div></div>`:''}
+    <div class="sec"><h4>${NE('Kaarten','Cards')}</h4><div class="chiprij">${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}" title="${hesc(kaartNaam(k))}">${hesc(kaartKort(k))}</a>`).join('')}</div></div>
     <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)),k=>{ const w=WEB.pubs[k]; const i=w.findIndex(a=>a[0]===id); return i<0?'':(i===0?NE('eerste auteur','first author'):i===w.length-1?NE('laatste auteur','last author'):NE(`auteur ${i+1} van ${w.length}`,`author ${i+1} of ${w.length}`)); })}</div>
     <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Alleen publicaties die op deze site staan. Gegevens volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Only publications on this site. Data from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
   document.title=p[0]+' · Interventie Oncologie';
