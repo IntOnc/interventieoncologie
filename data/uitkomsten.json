@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 101,
-  "zonder_getal": 40,
-  "geen_abstract": 75,
+  "bron_onbekend": 103,
+  "zonder_getal": 39,
+  "geen_abstract": 79,
   "geverifieerd": 48,
-  "niet_herleid": 14
+  "niet_herleid": 15
  },
  "records": [
   {
@@ -523,16 +523,42 @@
    "status": "geverifieerd"
   },
   {
-   "id": "12d572508f",
+   "id": "e7792841f0",
    "kaart": "hcc-ablatie",
    "regel": 0,
-   "tekst_nl": "Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama et al., Liver Cancer 2022).",
-   "tekst_en": "Survival comparable to resection for small HCC; recurrence-free and overall survival not significantly different (SURF trial; Takayama et al., Liver Cancer 2022).",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tekst_nl": "Tegenover resectie bij kleine HCC (gerandomiseerde SURF-trial, 302 patienten, hoogstens drie tumoren van maximaal 3 cm): 5-jaarsoverleving 70,4% na RFA tegen 74,6% na resectie (HR 0,96; gecorrigeerde p=0,84) en 5-jaars recidiefvrije overleving 42,7% tegen 42,9%, met ernstige bijwerkingen bij geen enkele patient na RFA tegen 3,3% na resectie (Kawaguchi et al., J Clin Oncol 2025; eerdere rapportage Takayama et al., Liver Cancer 2022).",
+   "tekst_en": "Against resection for small HCC (randomised SURF trial, 302 patients, at most three tumours of up to 3 cm): 5-year overall survival 70.4% after RFA versus 74.6% after resection (HR 0.96; adjusted p=0.84) and 5-year recurrence-free survival 42.7% versus 42.9%, with serious adverse events in no patient after RFA versus 3.3% after resection (Kawaguchi et al., J Clin Oncol 2025; earlier report Takayama et al., Liver Cancer 2022).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5-jaars",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "70.4",
+    "74.6"
+   ],
+   "getallen": [
+    "302",
+    "3",
+    "5",
+    "70.4",
+    "74.6",
+    "0.96",
+    "0.84",
+    "5",
+    "42.7",
+    "42.9",
+    "3.3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1200/jco-24-02030",
+    "url": "https://doi.org/10.1200/JCO-24-02030",
+    "titel": "Surgery Versus Ablation for Hepatocellular Carcinoma: A Randomized Controlled Trial (SURF-RCT Trial) and a Nonrandomized Prospective Observational Trial (SURF-Cohort Trial)",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 302
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "4fc181c31c",
@@ -659,9 +685,36 @@
    "status": "geen_abstract"
   },
   {
-   "id": "9754a5aff1",
+   "id": "79e5196a23",
    "kaart": "hcc-ablatie",
    "regel": 6,
+   "tekst_nl": "IRE tegen SBRT bij een solitair HCC tot 5 cm (retrospectieve studie in vijf centra, 315 patienten, propensity-matching): minder lokaal recidief na 3 jaar na IRE (14,2% tegen 30,5%; HR 0,31; p=0,001), ook bij perivasculaire tumoren, zonder verschil in totale overleving (HR 0,76; p=0,529); de lokale controle na SBRT was lager dan in eerdere studies (Xu et al., JHEP Rep 2026).",
+   "tekst_en": "IRE versus SBRT for a solitary HCC up to 5 cm (retrospective study in five centres, 315 patients, propensity matching): less local recurrence at 3 years after IRE (14.2% versus 30.5%; HR 0.31; p=0.001), also in perivascular tumours, with no difference in overall survival (HR 0.76; p=0.529); local control after SBRT was lower than in earlier studies (Xu et al., JHEP Rep 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "3 jaar"
+   ],
+   "kerngetallen": [
+    "14.2",
+    "30.5"
+   ],
+   "getallen": [
+    "5",
+    "315",
+    "3",
+    "14.2",
+    "30.5",
+    "0.31",
+    "0001",
+    "0.76",
+    "0529"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "9754a5aff1",
+   "kaart": "hcc-ablatie",
+   "regel": 7,
    "tekst_nl": "Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
    "tekst_en": "Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006).",
    "soort": "overig",
@@ -673,7 +726,7 @@
   {
    "id": "d20abdd234",
    "kaart": "hcc-ablatie",
-   "regel": 7,
+   "regel": 8,
    "tekst_nl": "Resectie tegen RFA bij HCC van 3 cm of kleiner (meta-analyse, 25 studies, 10.322 patienten): minder complicaties en kortere opname na RFA, en bij tumoren van 2 cm of kleiner vergelijkbare 3-jaarsoverleving en recidiefvrije overleving; over de hele groep betere 5-jaarsoverleving na resectie (HR 0,70; 95% BI 0,62 tot 0,79), waarbij selectie in niet-gerandomiseerde vergelijkingen een deel van het verschil kan verklaren (Dai et al., Syst Rev 2026).",
    "tekst_en": "Resection versus RFA for HCC of 3 cm or smaller (meta-analysis, 25 studies, 10,322 patients): fewer complications and shorter stay after RFA, and for tumours of 2 cm or smaller comparable 3-year overall and recurrence-free survival; across the whole group better 5-year survival after resection (HR 0.70; 95% CI 0.62 to 0.79), where selection in non-randomised comparisons may explain part of the difference (Dai et al., Syst Rev 2026).",
    "soort": "opname",
@@ -707,9 +760,44 @@
    "status": "geen_abstract"
   },
   {
+   "id": "cd522dae6c",
+   "kaart": "hcc-ablatie",
+   "regel": 9,
+   "tekst_nl": "Resectie tegen RFA bij een solitair HCC van 3 cm of kleiner (meta-analyse, 39 studies, 6356 patienten): in de twee gerandomiseerde trials geen verschil in totale overleving, in de cohortstudies betere totale overleving na resectie (HR 0,80; 95% BI 0,68 tot 0,93), ook bij tumoren van 2 cm of kleiner (HR 0,73; 95% BI 0,54 tot 0,97); dat voordeel steunt alleen op niet-gerandomiseerde vergelijkingen (Yang et al., Int J Surg 2025).",
+   "tekst_en": "Resection versus RFA for a solitary HCC of 3 cm or less (meta-analysis, 39 studies, 6356 patients): no difference in overall survival in the two randomised trials, better overall survival after resection in the cohort studies (HR 0.80; 95% CI 0.68 to 0.93), also for tumours of 2 cm or less (HR 0.73; 95% CI 0.54 to 0.97); this advantage rests only on non-randomised comparisons (Yang et al., Int J Surg 2025).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.8"
+   ],
+   "getallen": [
+    "3",
+    "39",
+    "6356",
+    "0.8",
+    "95",
+    "0.68",
+    "0.93",
+    "2",
+    "0.73",
+    "95",
+    "0.54",
+    "0.97"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/js9.0000000000002302",
+    "url": "https://doi.org/10.1097/JS9.0000000000002302",
+    "titel": "Liver resection versus radiofrequency ablation for solitary small hepatocellular carcinoma measuring ≤3 cm: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 6356
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "aaa9d97c9d",
    "kaart": "hcc-ablatie",
-   "regel": 8,
+   "regel": 10,
    "tekst_nl": "Multibipolaire RFA tegen resectie binnen Milaan (Franse multicentrische cohortstudie, 1040 patienten, propensity-matching): tegen open resectie gelijke totale overleving (HR 1,05; p=0,853) met minder ernstige complicaties en lagere mortaliteit na RFA (RR 2,58 en 4,51 voor open resectie); laparoscopische resectie gaf betere totale overleving dan RFA (HR 0,57; p=0,01), met meer ernstige complicaties (RR 2,61) (Hobeika et al., Liver Int 2026).",
    "tekst_en": "Multibipolar RFA versus resection within Milan (French multicentre cohort study, 1040 patients, propensity matching): against open resection similar overall survival (HR 1.05; p=0.853) with fewer severe adverse events and lower mortality after RFA (RR 2.58 and 4.51 for open resection); laparoscopic resection gave better overall survival than RFA (HR 0.57; p=0.01), with more severe adverse events (RR 2.61) (Hobeika et al., Liver Int 2026).",
    "soort": "veiligheid",
@@ -739,9 +827,38 @@
    "status": "geen_abstract"
   },
   {
+   "id": "da2429a754",
+   "kaart": "hcc-ablatie",
+   "regel": 11,
+   "tekst_nl": "Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%; HR 1,08; p=0,727) en recidiefvrije overleving (HR 1,08; p=0,579), met minder complicaties na microwave (24,6% tegen 35,3%; p=0,032) (Qi et al., Eur J Surg Oncol 2026).",
+   "tekst_en": "Microwave versus resection within Milan (retrospective multicentre study, 668 patients, propensity matching): similar 5-year overall survival (66.9% versus 70.1%; HR 1.08; p=0.727) and recurrence-free survival (HR 1.08; p=0.579), with fewer complications after microwave (24.6% versus 35.3%; p=0.032) (Qi et al., Eur J Surg Oncol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "66.9",
+    "70.1"
+   ],
+   "getallen": [
+    "668",
+    "5",
+    "66.9",
+    "70.1",
+    "1.08",
+    "0727",
+    "1.08",
+    "0579",
+    "24.6",
+    "35.3",
+    "0032"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
    "id": "fc21e20c2c",
    "kaart": "hcc-ablatie",
-   "regel": 9,
+   "regel": 12,
    "tekst_nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patienten, RFA of microwave, tot drie tumoren van 5 cm of kleiner) majeure complicaties (SIR-graad C tot E) bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde 90-dagenmortaliteit bij 1 van de 4149 patienten, zonder verschil tussen RFA en microwave (3,21% tegen 2,65%; p=0,41) (Doppelt et al., Radiology 2026).",
    "tekst_en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave, up to three tumours of 5 cm or smaller) major adverse events (SIR grade C to E) in 3.0% (95% CI 2.50 to 3.67) and 90-day procedure-related mortality in 1 of 4149 patients, with no difference between RFA and microwave (3.21% versus 2.65%; p=0.41) (Doppelt et al., Radiology 2026).",
    "soort": "veiligheid",
@@ -775,6 +892,48 @@
     "n": 4149
    },
    "status": "geen_abstract"
+  },
+  {
+   "id": "b2c04bd6c7",
+   "kaart": "hcc-ablatie",
+   "regel": 13,
+   "tekst_nl": "Bij een klein laat recidief van HCC (gerandomiseerde trial, 210 patienten): TACE plus RFA tegen resectie 5-jaarsoverleving 69% tegen 76% (HR 1,34; 95% BI 0,81 tot 2,23; p=0,26), met minder complicaties na TACE-RFA (24% tegen 41%; p=0,01) (Zhang et al., Radiology 2025).",
+   "tekst_en": "For a small late recurrence of HCC (randomised trial, 210 patients): TACE plus RFA versus resection 5-year overall survival 69% versus 76% (HR 1.34; 95% CI 0.81 to 2.23; p=0.26), with fewer complications after TACE-RFA (24% versus 41%; p=0.01) (Zhang et al., Radiology 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "69",
+    "76"
+   ],
+   "getallen": [
+    "210",
+    "5",
+    "69",
+    "76",
+    "1.34",
+    "95",
+    "0.81",
+    "2.23",
+    "0.26",
+    "24",
+    "41",
+    "0.01"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s00270-026-04522-3",
+    "url": "https://link.springer.com/article/10.1007/s00270-026-04522-3",
+    "titel": "Stereotactic Microwave Ablation of Early-Stage Hepatocellular Carcinoma in Patients with Transjugular Intrahepatic Portosystemic Shunts: A Matched Case-Control Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 46
+   },
+   "niet_in_abstract": [
+    "69",
+    "76"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "2527519ee0",
@@ -4722,9 +4881,31 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "ad785c9e96",
+   "id": "36f34eea98",
    "kaart": "tumorbloeding",
    "regel": 2,
+   "tekst_nl": "Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie na embolisatie 7,5%; maligniteit was een voorspeller van nabloeding (p=0,002) en van mortaliteit (p&lt;0,001) (Yu et al., Br J Radiol 2024).",
+   "tekst_en": "Acute lower gastrointestinal bleeding (meta-analysis, 66 studies, 2121 patients, not tumour-specific): technical success 97.0%, rebleeding 20.7% and post-embolisation ischaemia 7.5%; malignancy predicted rebleeding (p=0.002) and mortality (p&lt;0.001) (Yu et al., Br J Radiol 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "97"
+   ],
+   "getallen": [
+    "66",
+    "2121",
+    "97",
+    "20.7",
+    "7.5",
+    "0002",
+    "0001"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "ad785c9e96",
+   "kaart": "tumorbloeding",
+   "regel": 3,
    "tekst_nl": "Tegenover chirurgie bij refractaire niet-variceuze bovenste GI-bloeding (meta-analyse van 13 vergelijkende studies, 1077 patiënten): recidiefbloeding significant hoger na embolisatie (OR 2,44; 95% BI 1,77-3,36), complicaties duidelijk lager (OR 0,45; 95% BI 0,30-0,47) en mortaliteit niet significant verschillend (OR 0,77; 95% BI 0,50-1,18). Er bestaat geen gerandomiseerde trial (Tarasconi et al., World J Emerg Surg 2019).",
    "tekst_en": "Against surgery for refractory non-variceal upper GI bleeding (meta-analysis of 13 comparative studies, 1077 patients): rebleeding significantly higher after embolisation (OR 2.44; 95% CI 1.77-3.36), complications clearly lower (OR 0.45; 95% CI 0.30-0.47) and mortality not significantly different (OR 0.77; 95% CI 0.50-1.18). No randomised trial exists (Tarasconi et al., World J Emerg Surg 2019).",
    "soort": "veiligheid",
@@ -4760,7 +4941,7 @@
   {
    "id": "a149b678cc",
    "kaart": "tumorbloeding",
-   "regel": 3,
+   "regel": 4,
    "tekst_nl": "Maligne tegenover benigne hemoptoë (114 procedures, vergelijkende single-center studie): technisch succes 91,2% tegen 92,5% (p=0,811) en klinisch succes 73,5% tegen 82,5% (p=0,275), dus vergelijkbaar; de gemiddelde overleving was echter 447 tegen 1359 dagen (p=0,005) en de totale mortaliteit 69,0% tegen 48,4% (p=0,065). Klinisch succes was beschermend tegen overlijden (HR 0,19; p&lt;0,001) (Sun et al., Am J Interv Radiol 2023).",
    "tekst_en": "Malignant versus benign haemoptysis (114 procedures, comparative single-centre study): technical success 91.2% versus 92.5% (p=0.811) and clinical success 73.5% versus 82.5% (p=0.275), therefore comparable; mean survival, however, was 447 versus 1359 days (p=0.005) and overall mortality 69.0% versus 48.4% (p=0.065). Clinical success was protective against death (HR 0.19; p&lt;0.001) (Sun et al., Am J Interv Radiol 2023).",
    "soort": "veiligheid",
@@ -4805,7 +4986,7 @@
   {
    "id": "af63db7b85",
    "kaart": "tumorbloeding",
-   "regel": 4,
+   "regel": 5,
    "tekst_nl": "Maligne hemoptoë specifiek (26 patiënten): technisch succes 77%, klinisch succes 75% van de technisch geslaagde procedures, recidief 15%, ziekenhuismortaliteit 25% en zesmaandsmortaliteit 55%, met een complicatiepercentage van 0% volgens de SIR-definities (Mehta et al., J Thorac Dis 2015).",
    "tekst_en": "Malignant haemoptysis specifically (26 patients): technical success 77%, clinical success 75% of technically successful procedures, recurrence 15%, in-hospital mortality 25% and six-month mortality 55%, with a complication rate of 0% by SIR definitions (Mehta et al., J Thorac Dis 2015).",
    "soort": "veiligheid",
@@ -4833,9 +5014,43 @@
    "status": "geen_abstract"
   },
   {
+   "id": "7ebad4e886",
+   "kaart": "tumorbloeding",
+   "regel": 6,
+   "tekst_nl": "Bloedend gevorderd longcarcinoom met massieve hemoptoë (multicentrische retrospectieve vergelijking, 144 patiënten): hemostase na DEB-BACE met epirubicine 88,16% en na blanke embolisatie 86,76%, niet significant verschillend; de hemoptoëvrije periode was mediaan 96 tegen 50 dagen en de mediane overleving 11 tegen 7 maanden, maar zonder randomisatie kan dat verschil door selectie komen (Liu et al., Biomol Biomed 2025).",
+   "tekst_en": "Bleeding advanced lung cancer with massive haemoptysis (multicentre retrospective comparison, 144 patients): haemostasis after DEB-BACE with epirubicin 88.16% and after bland embolisation 86.76%, not significantly different; the median haemoptysis-free period was 96 versus 50 days and median survival 11 versus 7 months, but without randomisation the difference may reflect selection (Liu et al., Biomol Biomed 2025).",
+   "soort": "overleving",
+   "tijdstip": [
+    "50 dagen",
+    "7 maanden"
+   ],
+   "kerngetallen": [
+    "88.16",
+    "86.76"
+   ],
+   "getallen": [
+    "144",
+    "88.16",
+    "86.76",
+    "96",
+    "50",
+    "11",
+    "7"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.17305/bb.2024.10808",
+    "url": "https://doi.org/10.17305/bb.2024.10808",
+    "titel": "Efficacy and safety of CalliSpheres drug-eluting bead bronchial arterial infusion chemoembolization vs. bland embolization in advanced lung cancer with hemoptysis: A multicenter retrospective study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 144
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "151b95b5fc",
    "kaart": "tumorbloeding",
-   "regel": 5,
+   "regel": 7,
    "tekst_nl": "Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald naar 19,1% in studies uit 2020-2021 tegen 31,6% in 2001-2010; leverfalen was de belangrijkste doodsoorzaak (42,3% van de sterfgevallen), met cirrose en bilobaire tumorverdeling als risicofactoren (Ma et al., Iran J Radiol 2023).",
    "tekst_en": "Ruptured hepatocellular carcinoma (meta-analysis, 24 studies, 1083 patients): 30-day mortality after emergency embolisation 28.8% (95% CI 23.4-34.4), falling to 19.1% in studies from 2020-2021 against 31.6% in 2001-2010; hepatic failure was the leading cause of death (42.3% of deaths), with cirrhosis and bilobar tumour distribution as risk factors (Ma et al., Iran J Radiol 2023).",
    "soort": "veiligheid",
@@ -4861,11 +5076,11 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "1b13fabd45",
+   "id": "e6aeb7843c",
    "kaart": "tumorbloeding",
-   "regel": 6,
-   "tekst_nl": "CIRSE noemt voor bronchiale arterie-embolisatie een technisch succes van 90 tot 100%, direct klinisch succes 82 tot 100% en langetermijn klinisch succes 70 tot 92%, met recidiverende hemoptoë tot 47%; recidief was geassocieerd met significant hogere mortaliteit (p=0,021). Maligniteit is een voorspeller van recidief.",
-   "tekst_en": "CIRSE cites for bronchial artery embolisation a technical success of 90 to 100%, immediate clinical success 82 to 100% and long-term clinical success 70 to 92%, with recurrent haemoptysis up to 47%; recurrence was associated with significantly increased mortality (p=0.021). Malignancy is a predictor of recurrence.",
+   "regel": 8,
+   "tekst_nl": "CIRSE noemt voor bronchiale arterie-embolisatie een technisch succes van 90 tot 100%, direct klinisch succes 82 tot 100% en langetermijn klinisch succes 70 tot 92%, met recidiverende hemoptoë tot 47%; recidief was geassocieerd met significant hogere mortaliteit (p=0,021). Maligniteit is een voorspeller van recidief. Een meta-analyse van 32 studies (6032 patiënten) vond een significant lager klinisch succes bij maligne dan bij benigne oorzaken (Tao et al., Cardiovasc Diagn Ther 2024), maar in een systematische review van 65 studies (12143 patiënten) was longmaligniteit in multivariabele analyses geen onafhankelijke voorspeller van recidief (Sethi et al., CVIR 2026).",
+   "tekst_en": "CIRSE cites for bronchial artery embolisation a technical success of 90 to 100%, immediate clinical success 82 to 100% and long-term clinical success 70 to 92%, with recurrent haemoptysis up to 47%; recurrence was associated with significantly increased mortality (p=0.021). Malignancy is a predictor of recurrence. A meta-analysis of 32 studies (6032 patients) found significantly lower clinical success for malignant than for benign causes (Tao et al., Cardiovasc Diagn Ther 2024), but in a systematic review of 65 studies (12143 patients) pulmonary malignancy was not an independent predictor of recurrence in multivariable analyses (Sethi et al., CVIR 2026).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -4880,14 +5095,26 @@
     "70",
     "92",
     "47",
-    "0021"
+    "0021",
+    "32",
+    "6032",
+    "65",
+    "12143"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-026-04520-5",
+    "url": "https://doi.org/10.1007/s00270-026-04520-5",
+    "titel": "Predictors of Recurrence Following Bronchial Artery Embolisation (BAE) for Haemoptysis: A Systematic Review and Evidence Synthesis Analyses Using SWiM Guidelines",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 12143
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "cc3f7f0512",
    "kaart": "tumorbloeding",
-   "regel": 7,
+   "regel": 9,
    "tekst_nl": "Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie vereisend, bij 2% van de onderste-GI-procedures.",
    "tekst_en": "For gastrointestinal embolisation, CIRSE cites an overall average complication rate of about 9%, with bowel ischaemia in mild form in 10% and severe, requiring surgery, in 2% of lower GI procedures.",
    "soort": "veiligheid",

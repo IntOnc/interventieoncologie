@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1576,
+  "paren": 1593,
   "nl_en_verschil": 18,
-  "publicaties": 518,
+  "publicaties": 529,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 203,
-  "regels": 278,
-  "regels_bron_onbekend": 101,
-  "regels_zonder_getal": 40,
-  "regels_geen_abstract": 75,
+  "zonder_abstract": 214,
+  "regels": 284,
+  "regels_bron_onbekend": 103,
+  "regels_zonder_getal": 39,
+  "regels_geen_abstract": 79,
   "regels_geverifieerd": 48,
-  "regels_niet_herleid": 14
+  "regels_niet_herleid": 15
  },
  "bevindingen": [
   {
@@ -401,6 +401,33 @@
     "47"
    ],
    "van": 19
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "hcc-ablatie",
+   "veld": "results[6]",
+   "id": "79e5196a23",
+   "tekst": "IRE tegen SBRT bij een solitair HCC tot 5 cm (retrospectieve studie in vijf centra, 315 patienten, propensity-matching): minder lokaal recidief na 3 jaar na IRE"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "hcc-ablatie",
+   "veld": "results[11]",
+   "id": "da2429a754",
+   "tekst": "Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "hcc-ablatie",
+   "veld": "results[13]",
+   "id": "b2c04bd6c7",
+   "bron": "Stereotactic Microwave Ablation of Early-Stage Hepatocellular Carcinoma in Patients with T",
+   "url": "https://link.springer.com/article/10.1007/s00270-026-04522-3",
+   "niet_in_abstract": [
+    "69",
+    "76"
+   ],
+   "tekst": "Bij een klein laat recidief van HCC (gerandomiseerde trial, 210 patienten): TACE plus RFA tegen resectie 5-jaarsoverleving 69% tegen 76% (HR 1,34; 95% BI 0,81 tot 2,23; p=0,26), met minder complicatie"
   },
   {
    "soort": "nl_en_getal",
@@ -1366,21 +1393,21 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "tumorbloeding",
-   "veld": "results[5]",
+   "veld": "results[2]",
+   "id": "36f34eea98",
+   "tekst": "Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "tumorbloeding",
+   "veld": "results[7]",
    "id": "151b95b5fc",
    "tekst": "Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald n"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "tumorbloeding",
-   "veld": "results[6]",
-   "id": "1b13fabd45",
-   "tekst": "CIRSE noemt voor bronchiale arterie-embolisatie een technisch succes van 90 tot 100%, direct klinisch succes 82 tot 100% en langetermijn klinisch succes 70 tot "
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "tumorbloeding",
-   "veld": "results[7]",
+   "veld": "results[9]",
    "id": "cc3f7f0512",
    "tekst": "Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie"
   },
