@@ -459,6 +459,17 @@
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  #sec-pos .bottomline{margin-bottom:12px} #sec-pos .bottomline .meerlink{padding:4px 0 0}
+  .minikop{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:16px 0 7px}
+  a.ref{color:inherit;text-decoration:underline dotted #8aa7ad;text-underline-offset:3px;cursor:pointer} a.ref:hover{color:var(--brand);text-decoration-style:solid}
+  .vgstabel{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .vgsrij{display:flex;align-items:center;gap:10px;padding:8px 12px;border-top:1px solid #eef2f5;text-decoration:none;color:var(--ink);font-size:12.5px}
+  .vgsrij:first-child{border-top:0} .vgsrij:hover{background:#f7fafa}
+  .vgs-n{font-weight:600;flex:1 1 auto;min-width:0} .vgs-k{flex:none} .vgs-a{flex:none;color:var(--muted);font-size:11.5px;min-width:58px;text-align:right}
+  .tweekol{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px} .tweekol h4{margin-top:0}
+  .pubrij.flits{animation:flits 1.8s ease-out} @keyframes flits{0%{background:#fff3c4}100%{background:#fff}}
+  .evgroup .evhead{font-size:15px}
+  @media (max-width:640px){ .tweekol{grid-template-columns:1fr;gap:16px} .vgsrij{flex-wrap:wrap;gap:2px 10px} .vgs-n{flex-basis:100%} .vgs-a{margin-left:auto} }
   .poptegels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
   .poptegel{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;color:var(--ink);cursor:pointer}
   .poptegel:hover:not([disabled]){border-color:var(--brand)} .poptegel.aan{border-color:var(--brand);background:var(--brand-soft)}
@@ -482,7 +493,8 @@
   .pop-d{position:absolute;top:-2px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;border:2px solid #5b6b7c}
   .pop-k{position:absolute;top:-5px;width:2px;height:18px;margin-left:-1px;background:var(--accent,#e8590c)}
   .poprij .prsam{display:none;font-size:11.5px;color:#48586a;margin-top:9px;line-height:1.5} .poprij.open .prsam{display:block}
-  .rlblok{margin:0 0 8px} .rlblok summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfcfd}
+  .rlblok{margin:0 0 8px} .rlblok summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px;padding:9px 34px 9px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfcfd;position:relative}
+  .rlblok summary::after{content:'';position:absolute;right:14px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(45deg);transition:transform .15s} .rlblok[open] summary::after{transform:rotate(225deg);margin-top:-2px}
   .rlblok summary::-webkit-details-marker{display:none} .rlblok[open] summary{border-radius:10px 10px 0 0;border-bottom:0}
   .rlblok .rl-t{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.35} .rlblok .rl-m{font-size:11.5px;color:var(--muted)} .rlblok .rl-m b{color:var(--brand)}
   .rlblok .lijstblok{border-radius:0 0 14px 14px;box-shadow:none}
@@ -596,8 +608,11 @@
   .kwpil.k-meta{background:#d9ecef;color:#0b5563}
   .kwpil.k-gecorrigeerd{background:#eef2f5;color:#334155;border:1px solid #cfd8e1}
   .kwpil.k-ongecorrigeerd{background:#fff;color:#8a97a6;border:1px dashed #c3ccd6}
-  .vglgroep{margin:0 0 14px}
-  .vglpaar{font-size:12.5px;font-weight:700;color:var(--ink);margin:2px 0 7px;display:flex;align-items:center;gap:7px}
+  .vglgroep{margin:0 0 18px}
+  .vglpaar{font-size:13.5px;font-weight:650;color:var(--ink);margin:2px 0 5px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .vglpaar .rl-m{font-size:11.5px;font-weight:400;color:var(--muted)}
+  .vglsam{margin:0 0 8px;font-size:13.5px;line-height:1.55;color:#2b3a4a}
+  .vglgroep .rlblok summary{padding:7px 34px 7px 12px} .vglgroep .rlblok .rl-t{font-weight:500;font-size:12px;color:var(--brand)}
   .vglpaar .n{font-weight:600;color:#7b8a99;font-size:11px;background:#eef2f5;border-radius:999px;padding:0 7px}
   .vglpaarmini{font-size:10.5px;font-weight:700;color:var(--brand);margin-right:4px;white-space:nowrap}
   #sec-vgl .lead{margin-bottom:10px}
@@ -762,30 +777,29 @@
       </div>
 
       <nav class="secnav" id="secnav" aria-label="Secties"></nav>
-      <div class="sec" id="sec-bl"><h4 data-i="s1"></h4><div class="bottomline" id="c-bl"></div></div>
-      <div class="sec" id="sec-pop" style="display:none"><h4 id="c-popkop"></h4><div class="lead" id="c-poplead"></div><div id="c-pop"></div></div>
-      <div class="sec" id="sec-rl" style="display:none"><h4 id="c-rlkop"></h4><div class="lead" id="c-rllead"></div><div id="c-rl"></div></div>
-      <div class="sec" id="sec-vgl" style="display:none"><h4 id="c-vglkop"></h4><div class="lead" id="c-vgllead"></div><div id="c-vgl"></div></div>
-      <div class="sec" id="sec-pos"><h4 data-i="s_pos"></h4><div class="posbox" id="c-pos"></div></div>
-      <div class="sec" id="sec-crit"><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div>
-      <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><ul class="crit" id="c-res"></ul></div>
-
-      <div class="sec" id="sec-lim"><h4 data-i="s5"></h4><ul class="crit" id="c-lim"></ul></div>
+      <div class="sec" id="sec-pos"><h4 data-i="s_pos"></h4>
+        <div class="bottomline" id="c-bl"></div>
+        <div class="posbox" id="c-pos"></div>
+        <div id="c-vgs"></div>
+        <div id="sec-pop" style="display:none"><div class="minikop" id="c-popkop"></div><div id="c-pop"></div><div class="lead" id="c-poplead" style="margin:6px 0 0"></div></div>
+      </div>
+      <div class="sec" id="sec-crit"><div class="tweekol"><div><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div><div id="sec-lim"><h4 data-i="s5"></h4><ul class="crit" id="c-lim"></ul></div></div></div>
       <div class="sec" id="sec-alt"><h4 data-i="s_alt"></h4><div id="c-alts"></div></div>
-      <div class="sec" id="sec-rel"><h4 id="c-relkop"></h4><div id="c-rel"></div></div>
 
       <div class="evgroup" id="sec-lit">
         <div class="evhead"><span data-i="ev_head"></span> <span class="evhint" data-i="ev_hint"></span></div>
-        <div class="sec"><h4 data-i="lt_guide"></h4><div class="lead" data-i="ld_guide"></div><div id="ov-guide"></div></div>
-        <div class="sec">
+        <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><ul class="crit" id="c-res"></ul></div>
+        <div class="sec" id="sec-vgl" style="display:none"><h4 id="c-vglkop"></h4><div class="lead" id="c-vgllead"></div><div id="c-vgl"></div></div>
+        <div class="sec" id="sec-gl"><h4 data-i="lt_guide"></h4><div class="lead" data-i="ld_guide"></div><div id="ov-guide"></div></div>
+        <div class="sec" id="sec-rl" style="display:none"><h4 id="c-rlkop"></h4><div class="lead" id="c-rllead"></div><div id="c-rl"></div></div>
+        <div class="sec" id="sec-litall">
           <h4 data-i="lt_all"></h4>
           <div class="lead" data-i="ld_all"></div>
           <div class="litbar"><span id="litchips" class="litchips"></span><span id="litcount" class="litcount"></span></div>
           <div id="ov-all"></div>
         </div>
       </div>
-
-      <div class="sec"><h4 data-i="s7"></h4><p class="refs" id="c-editorial"></p></div>
+      <div style="display:none"><span id="c-relkop"></span><div id="c-rel"></div><p id="c-editorial"></p></div>
       <div class="printvoet" id="printvoet"></div>
     </div>
   </section>
@@ -2460,6 +2474,9 @@ const __INGEBAKKEN__ = {
        "u": "https://clinicaltrials.gov/study/NCT04081168"
       }
      ]
+    },
+    "vgl_sam": {
+     "ablatie|chirurgie": "Bij metastasen tot 3 cm is de overleving na ablatie niet slechter dan na resectie, met minder complicaties en een kortere opname: dat volgt uit de gerandomiseerde COLLISION-trial en wordt gesteund door MAVERRIC. Meta-analyses van overwegend retrospectieve cohorten laten over alle groottes samen juist een slechtere overleving en meer lokaal recidief na ablatie zien (Ansab et al.: HR 1,56; Yang et al.), maar onder de 3 cm verdwijnt dat verschil. Vanaf 3 cm is resectie in het voordeel: bij 3 tot 5 cm gaf resectie een betere lokale-progressievrije overleving bij gelijke totale overleving (AmCORE, HR 1,86)."
     }
    },
    "en": {
@@ -2851,6 +2868,9 @@ const __INGEBAKKEN__ = {
        "u": "https://clinicaltrials.gov/study/NCT04081168"
       }
      ]
+    },
+    "vgl_sam": {
+     "ablatie|chirurgie": "For metastases up to 3 cm, survival after ablation is not worse than after resection, with fewer complications and a shorter stay: this follows from the randomised COLLISION trial and is supported by MAVERRIC. Meta-analyses of mostly retrospective cohorts, across all sizes, show worse survival and more local recurrence after ablation (Ansab et al.: HR 1.56; Yang et al.), but below 3 cm that difference disappears. From 3 cm upwards resection has the advantage: at 3 to 5 cm resection gave better local progression-free survival with equal overall survival (AmCORE, HR 1.86)."
     }
    }
   },
@@ -25649,7 +25669,7 @@ function pubRij(x){
   const opz=v?kwalTekst(v):(isOverzicht(x.rij)?`<span class="kern">${lang==='nl'?'overzicht':'review'}</span>`:kernChip(x.rij));
   const links=[aut,opz,blad?`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
   const dot=isOverzicht(x.rij)?'':scorePil(x.rij);
-  return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" title="${x.kaart}"
+  return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" data-u="${normUrl(x.url).replace(/"/g,'')}" title="${x.kaart}"
     onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
     <div class="pr-titel">${mr}<span class="ptitel">${accentTitel(x.titel)}</span>${x.flag||''}</div>
     <div class="pr-meta">
@@ -25942,6 +25962,50 @@ function render(){
 // [[verify]] in een waarde zet het ⚠-signaal aan: cijfers nog aan te leveren.
 /* POS -> content.json */
 
+// Verwijzingen in de tekst (studienaam of 'Auteur et al.') subtiel klikbaar: springt naar die publicatie in de onderbouwing
+function refIndex(){
+  const uit=[]; const d=CARDS[current]&&CARDS[current][lang]; if(!d) return uit;
+  ['core','latest','ongoing'].forEach(k=>(d[k]||[]).forEach(p=>{
+    const t=String(p[0]).replace(/<[^>]+>/g,'');
+    (t.match(/\(([A-Z][A-Za-z0-9\-]*[A-Z0-9][A-Za-z0-9\-]*(?: [0-9IVX]+)?)\)/g)||[]).forEach(m=>uit.push({rx:m.slice(1,-1),u:p[2],t}));
+    const m2=t.match(/^([A-Z][A-Z0-9\-]{3,}(?: [0-9IVX]+)?):/); if(m2) uit.push({rx:m2[1],u:p[2],t});
+    if(p[5]){ const a=String(p[5]).replace(/\s*et al\.?$/,''); if(a.length>2) uit.push({rx:a+' et al\\.',u:p[2],t,aut:1}); }
+  }));
+  return uit.sort((a,b)=>b.rx.length-a.rx.length);
+}
+function refLinks(html){
+  let h=String(html||''); const gehad=new Set();
+  refIndex().forEach(r=>{ if(gehad.has(r.u)&&r.aut) return;
+    const rx=new RegExp('(^|[^A-Za-z0-9>\\-])('+r.rx.replace(/[()\[\]+*?]/g,'\\$&').replace('et al\\\\.','et al\\.')+')(?![A-Za-z0-9\\-])(?![^<]*>)');
+    if(rx.test(h)){ h=h.replace(rx,(m,v,w)=>`${v}<a class="ref" href="#" title="${r.t.replace(/"/g,'&quot;')}" onclick="event.preventDefault();naarPub('${normUrl(r.u).replace(/'/g,'')}')">${w}</a>`); gehad.add(r.u); } });
+  return h;
+}
+function naarPub(u){
+  if(litFilter!=='alle'){ litFilter='alle'; renderLit(); }
+  const st=PAG.kaartlit; if(!st) return;
+  const i=st.rijen.findIndex(r=>r.includes('data-u="'+u+'"')); if(i<0) return;
+  const n=st.n===0?st.rijen.length:st.n; st.p=Math.floor(i/n)+1; pagTeken('kaartlit');
+  const el=document.querySelector('#ov-all .pubrij[data-u="'+u+'"]'); if(!el) return;
+  if(!el.classList.contains('open')) klapUit(el);
+  const y=el.getBoundingClientRect().top+window.scrollY-130; window.scrollTo({top:y,behavior:'smooth'});
+  el.classList.add('flits'); setTimeout(()=>el.classList.remove('flits'),1800);
+}
+// Beknopt overzicht bovenaan: met welke alternatieven is deze behandeling rechtstreeks vergeleken, en hoe sterk is dat bewijs?
+function renderVglSamenvatting(){
+  const box=document.getElementById('c-vgs'); if(!box) return;
+  const d=CARDS[current]&&CARDS[current][lang]; if(!VGL||!d){ box.innerHTML=''; return; }
+  const g={}; ['core','latest'].forEach(k=>(d[k]||[]).forEach(p=>{ const v=vglVan(p[2]); if(!v) return; const n=groepNaam(v); (g[n]=g[n]||[]).push({p,v}); }));
+  const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
+  const namen=Object.keys(g).sort((a,b)=>(paarIR(g[b][0].v)-paarIR(g[a][0].v))||Math.min(...g[a].map(x=>rang(x.v)))-Math.min(...g[b].map(x=>rang(x.v)))||g[b].length-g[a].length).slice(0,5);
+  if(!namen.length){ box.innerHTML=''; return; }
+  box.innerHTML=`<div class="minikop">${NE('Rechtstreeks vergeleken met','Directly compared with')}</div><div class="vgstabel">`+namen.map(n=>{
+    const its=g[n].slice().sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]); const top=its[0];
+    return `<a class="vgsrij" href="#" onclick="event.preventDefault();openVglGroep('${n.replace(/'/g,'')}')"><span class="vgs-n">${n}</span><span class="vgs-k">${kwalTekst(top.v)}</span><span class="vgs-a">${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</span></a>`; }).join('')+`</div>`;
+}
+function openVglGroep(naam){
+  const d=[...document.querySelectorAll('#c-vgl details')].find(e=>(e.dataset.g||'').replace(/'/g,'')===naam);
+  if(d){ d.open=true; const y=d.parentElement.getBoundingClientRect().top+window.scrollY-130; window.scrollTo({top:y,behavior:'smooth'}); } else naarSectie('sec-vgl');
+}
 function posHTML(id){
   const p=(POS[id]||{})[lang];
   const L=SITE[lang];
@@ -25958,7 +26022,7 @@ function posHTML(id){
       ? `<div class="irbron">${lbl}: ${br.map(b=>b.u?`<a href="${b.u}" target="_blank" rel="noopener">${b.t}</a>`:b.t).join('; ')}</div>`
       : '';
     callout=`<div class="ircallout"><div class="irkop">${bliksem}${lang==='nl'?'Kracht van IR':'Strength of IR'}</div>`
-      +`<ul>${sterk.punten.map(s=>`<li>${s}</li>`).join('')}</ul>${bronHTML}</div>`;
+      +`<ul>${sterk.punten.map(s=>`<li>${refLinks(s)}</li>`).join('')}</ul>${bronHTML}</div>`;
   }
   const flagTxt=lang==='nl'?'cijfers te verifiëren':'figures to verify';
   const flagTip=lang==='nl'?'Cijfers nog niet volledig na te trekken. Stuur de publicatie om deze regel af te maken'
@@ -25970,7 +26034,7 @@ function posHTML(id){
     // p_g en p_l mogen legitiem zonder getal zijn (geen grootte-grens bestaat).
     // Een vergelijkingsregel zonder enkel getal is altijd een gat.
     const need=marked || (k==='p_v' && !/\d/.test(plain));
-    return `<div class="posrow${need?' needsdata':''}"><div class="poslab">${L[k]}${need?` <span class="flag" title="${flagTip}">⚠ ${flagTxt}</span>`:''}</div><div class="posval">${txt}</div></div>`;
+    return `<div class="posrow${need?' needsdata':''}"><div class="poslab">${L[k]}${need?` <span class="flag" title="${flagTip}">⚠ ${flagTxt}</span>`:''}</div><div class="posval">${refLinks(txt)}</div></div>`;
   }).join('');
 }
 
@@ -26022,7 +26086,8 @@ function renderCard(){
   document.getElementById('c-proc').textContent=d.proc;
   document.getElementById('c-grade').textContent=d.grade;
   document.getElementById('c-date').textContent=d.date;
-  document.getElementById('c-bl').innerHTML=alineas(d.bl);
+  { const al=String(d.bl||'').split(/\n\s*\n/).filter(Boolean);
+    document.getElementById('c-bl').innerHTML=`<p>${refLinks(al[0]||'')}</p>`+(al.length>1?`<div class="blmeer" style="display:none">${al.slice(1).map(a=>`<p>${refLinks(a)}</p>`).join('')}</div><button type="button" class="meerlink" onclick="const m=this.previousElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('minder','less')}':'${NE('lees verder','read more')}'">${NE('lees verder','read more')}</button>`:''); }
   document.getElementById('c-pos').innerHTML=posHTML(current);
   document.getElementById('c-crit').innerHTML=d.crit.map(x=>`<li>${x}</li>`).join('');
   document.getElementById('c-res').innerHTML=d.results.map(x=>`<li>${x}</li>`).join('');
@@ -26040,7 +26105,7 @@ function renderCard(){
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
   document.getElementById('ov-guide').innerHTML=litHTML(d.guides,'guide');
-  renderLit(); renderVglKaart(); renderPop(); renderSindsRichtlijn(); renderSecnav();
+  renderLit(); renderVglKaart(); renderVglSamenvatting(); renderPop(); renderSindsRichtlijn(); renderSecnav();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
 function techVanTekst(tekst){
@@ -26080,11 +26145,10 @@ function renderVerwant(){
   document.getElementById('c-rel').innerHTML=`<div class="rel">${a}${b}</div>`;
 }
 function renderSecnav(){
-  const items=lang==='nl'
-    ? [['sec-bl','Kernboodschap'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Tumorgrootte']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Sinds de richtlijn']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Vergelijkingen']]),['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
-       ['sec-lim','Beperkingen'],['sec-alt','Alternatieven'],['sec-rel','Verwant'],['sec-lit','Literatuur']]
-    : [['sec-bl','Bottom line'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Tumour size']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Since the guideline']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Comparisons']]),['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
-       ['sec-lim','Limitations'],['sec-alt','Alternatives'],['sec-rel','Related'],['sec-lit','Literature']];
+  const zicht=id=>{ const e=document.getElementById(id); return e&&e.style.display!=='none'; };
+  const items=[['sec-pos',NE('Positie en kracht','Position and strength')],['sec-crit',NE('Wanneer geschikt','When suitable')],['sec-alt',NE('Alternatieven','Alternatives')],
+    ['sec-res',NE('Resultaten','Results')],...(zicht('sec-vgl')?[['sec-vgl',NE('Vergelijkingen','Comparisons')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],
+    ...(zicht('sec-rl')?[['sec-rl',NE('Sinds de richtlijn','Since the guideline')]]:[]),['sec-litall',NE('Literatuur','Literature')]];
   document.getElementById('secnav').innerHTML=items.map(([id,t])=>
     `<a href="#" onclick="event.preventDefault();naarSectie('${id}')">${t}</a>`).join('');
 }
@@ -26670,8 +26734,8 @@ function renderPop(){
       return v.gmed>k.lo && v.gmed<=k.hi; });                 // alleen een gemiddelde bekend
     k.sterk=k.st.filter(r=>r.x.p[6]&&STERK[r.x.p[6].d]).length; });
   sec.style.display='';
-  document.getElementById('c-popkop').textContent=NE('Onderzochte tumorgrootte','Tumour size studied');
-  document.getElementById('c-poplead').textContent=NE(`Hoeveel studies op deze pagina onderzochten tumoren van welke grootte. Bij ${rijen.length} van de studies is de grootte bekend; automatisch uit titel en abstract afgeleid en nog niet overal nagekeken.`,`How many studies on this page included tumours of which size. Size is known for ${rijen.length} of the studies; derived automatically from title and abstract and not yet checked everywhere.`);
+  document.getElementById('c-popkop').textContent=NE('Onderzochte tumorgrootte, aantal studies','Tumour size studied, number of studies');
+  document.getElementById('c-poplead').textContent=NE(`Grootte bekend bij ${rijen.length} studies; automatisch afgeleid en nog niet overal nagekeken. Tik op een klasse voor de studies.`,`Size known for ${rijen.length} studies; derived automatically, not yet checked everywhere. Tap a class for the studies.`);
   if(popOpen>=klassen.length) popOpen=-1;
   const tegels=klassen.map((k,i)=>`<button type="button" class="poptegel${popOpen===i?' aan':''}${k.st.length?'':' leeg'}" ${k.st.length?`onclick="popKies(${i})"`:'disabled'} aria-expanded="${popOpen===i}">
       <span class="pt-k">${k.t}</span><span class="pt-n">${k.st.length}</span><span class="pt-s">${NE(k.st.length===1?'studie':'studies',k.st.length===1?'study':'studies')}</span>${k.sterk?`<span class="pt-s">${NE('waarvan','of which')} ${k.sterk} RCT/meta</span>`:''}</button>`).join('');
@@ -26692,7 +26756,7 @@ function renderSindsRichtlijn(){
   sec.style.display='';
   document.getElementById('c-rlkop').textContent=NE('Sinds de richtlijn','Since the guideline');
   document.getElementById('c-rllead').textContent=NE('Richtlijnen lopen achter op de literatuur. Per richtlijn staan hier de gerandomiseerde studies, meta-analyses en vergelijkende studies op deze pagina die na het verschijnen ervan zijn gepubliceerd. Of ze de aanbeveling veranderen, is aan de richtlijncommissie.','Guidelines lag behind the literature. For each guideline, these are the randomised trials, meta-analyses and comparative studies on this page published after it appeared. Whether they change the recommendation is for the guideline committee.');
-  document.getElementById('c-rl').innerHTML=blokken.map((b,i)=>`<details class="rlblok"${i===0?' open':''}><summary><span class="rl-t">${b.gl[0]}</span><span class="rl-m">${datumLabel(b.gl[4])} · <b>${b.na.length}</b> ${NE(b.na.length===1?'studie sindsdien':'studies sindsdien',b.na.length===1?'study since':'studies since')}</span></summary>
+  document.getElementById('c-rl').innerHTML=blokken.map((b,i)=>`<details class="rlblok"><summary><span class="rl-t">${b.gl[0]}</span><span class="rl-m">${datumLabel(b.gl[4])} · <b>${b.na.length}</b> ${NE(b.na.length===1?'studie sindsdien':'studies sindsdien',b.na.length===1?'study since':'studies since')}</span></summary>
     <div class="lijstblok">${b.na.map(x=>litRegel(x.p,x.k)).join('')}</div></details>`).join('');
 }
 async function laadVgl(){
@@ -26708,6 +26772,7 @@ function modNaam(m){ return m.split('+').map(x=>(VGL.modaliteiten[x]||{})[lang]|
 function paarNaam(v){ return modNaam(v.vs[0])+' vs '+modNaam(v.vs[1]); }
 const ABLSUB=new Set(['rfa','mwa','cryo','ire','histotripsie','laser','hifu']);
 function familie(m){ return m.split('+').map(x=>ABLSUB.has(x)?'ablatie':x).join('+'); }
+function groepSleutel(v){ const a=familie(v.vs[0]), b=familie(v.vs[1]); return a===b ? v.vs.join('|') : a+'|'+b; }
 function groepNaam(v){ // ablatievormen samen, tenzij de studie twee ablatievormen vergelijkt
   const a=familie(v.vs[0]), b=familie(v.vs[1]);
   return a===b ? paarNaam(v) : modNaam(a)+' vs '+modNaam(b); }
@@ -26741,8 +26806,11 @@ function renderVglKaart(){
   document.getElementById('c-vgllead').textContent=vglUitleg();
   document.getElementById('c-vgl').innerHTML=namen.map(n=>{
     const its=groepen[n].items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
-    return `<div class="vglgroep"><div class="vglpaar">${n} <span class="n">${its.length}</span></div>`+
-      '<div class="lijstblok">'+its.map(x=>litRegel(x.p,x.k)).join('')+'</div></div>';
+    const sam=((d.vgl_sam||{})[groepSleutel(groepen[n].v)])||'';
+    return `<div class="vglgroep"><div class="vglpaar">${n}<span class="rl-m">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</span></div>
+      ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
+      <details class="rlblok" data-g="${n.replace(/"/g,'')}"><summary><span class="rl-t">${NE(its.length===1?'Toon de studie':`Toon de ${its.length} studies`,its.length===1?'Show the study':`Show the ${its.length} studies`)}</span></summary>`+
+      '<div class="lijstblok">'+its.map(x=>litRegel(x.p,x.k)).join('')+'</div></details></div>';
   }).join('');
   sec.style.display='';
 }

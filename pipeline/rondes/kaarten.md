@@ -93,3 +93,19 @@ elke publicatie die je toch al naleest, de populatie vast in `pipeline/populatie
 - Klopt de automatische waarde niet, dan corrigeer je haar hier; is er geen groottecriterium, leg dan
   `{"geen": true}` vast zodat de automatische waarde vervalt.
 - Per run: alle publicaties die je opneemt, plus tien bestaande op je kaart(en) die nog `bron: auto` hebben.
+
+
+## Samenvatting per vergelijking (`vgl_sam`)
+
+Op elke behandelpagina staat per vergelijking (bijvoorbeeld ablatie tegenover chirurgie) eerst een korte
+samenvatting van wat de studies samen laten zien; de studies zelf klapt de lezer daaronder open. Schrijf of
+actualiseer die samenvatting voor elke vergelijking op je kaart(en) met minstens twee studies, in
+`cards.<id>.nl.vgl_sam` en `cards.<id>.en.vgl_sam`, met als sleutel de twee behandelingen zoals in
+`data/vergelijkingen.json` (ablatievormen samengenomen als `ablatie`), bijvoorbeeld `"ablatie|chirurgie"`.
+
+- Drie tot vier zinnen, als hoogleraar: begin bij het sterkste bewijs (RCT, dan meta-analyse, dan gecorrigeerd
+  cohort), noem de studie bij naam of eerste auteur en geef het kerngetal.
+- Benoem tegenstrijdige en voor de interventie ongunstige uitkomsten even duidelijk, en verklaar een verschil
+  alleen als de studies dat zelf doen (bijvoorbeeld tumorgrootte, selectie, tijdperk).
+- Geen aanbeveling voor een patiënt; alleen wat de studies laten zien en waar het bewijs ophoudt.
+- Alleen studies die op de kaart staan; komt er een studie bij of valt er een af, herzie dan de samenvatting.
