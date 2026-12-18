@@ -19,9 +19,11 @@ als verwant kent, staat in pipeline/instituten-correcties.json:
 
 Correcties voor personen staan in pipeline/personen-correcties.json:
     {"samenvoegen": [["A123", "A456"]], "naam": {"A123": "Weergavenaam"}}
-Bij samenvoegen gaat alles naar de eerste id van het paar.
+Bij samenvoegen gaat alles naar de eerste id van het paar. Profielen met dezelfde
+ORCID worden daarnaast automatisch samengevoegd.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
+from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
@@ -254,12 +256,40 @@ def verwerk(werk):
     return {'openalex': kort(werk.get('id')), 'jaar': werk.get('publication_year'), 'auteurs': auteurs}
 
 
-def bouw_indexen(auteurs, pubs, correcties, cache, icorr):
+def aliassen(auteurs, correcties):
+    """Welke OpenAlex-auteur-id's dezelfde persoon zijn.
+
+    Eerst de handmatige correcties; daarna automatisch: id's met dezelfde ORCID
+    gaan samen naar het id met de meeste publicaties op de site.
+    """
     alias = {}
     for paar in correcties.get('samenvoegen', []):
-        doel = paar[0]
         for ander in paar[1:]:
-            alias[ander] = doel
+            alias[ander] = paar[0]
+    per_orcid, aantal = defaultdict(set), Counter()
+    for rec in auteurs.values():
+        for a in rec.get('auteurs', []):
+            if a.get('id'):
+                aantal[a['id']] += 1
+                if a.get('orcid'):
+                    per_orcid[a['orcid']].add(a['id'])
+    auto = 0
+    for ids in per_orcid.values():
+        ids = {alias.get(i, i) for i in ids}
+        if len(ids) > 1:
+            doel = max(ids, key=lambda i: (aantal[i], i in alias.values(), i))
+            for i in ids - {doel}:
+                alias[i] = doel
+                auto += 1
+    for k, v in list(alias.items()):  # ketens platslaan
+        while v in alias and alias[v] != v:
+            v = alias[v]
+        alias[k] = v
+    print(f'{auto} auteursprofielen automatisch samengevoegd op ORCID')
+    return alias
+
+
+def bouw_indexen(auteurs, pubs, correcties, cache, icorr, alias):
     namen = correcties.get('naam', {})
     personen, instituten = {}, {}
     for k, rec in auteurs.items():
@@ -322,7 +352,7 @@ def bouw_indexen(auteurs, pubs, correcties, cache, icorr):
     return personen, instituten
 
 
-def schrijf_web(auteurs, personen, instituten, cache, icorr):
+def schrijf_web(auteurs, personen, instituten, cache, icorr, alias):
     """Compact bestand voor de site: data/web.json."""
     pubs = {}
     for k, rec in auteurs.items():
@@ -333,7 +363,8 @@ def schrijf_web(auteurs, personen, instituten, cache, icorr):
                 kid_ = koepel(i['id'], cache, icorr)
                 if kid_ in instituten and kid_ not in ks:
                     ks.append(kid_)
-            rij.append([a.get('id') or '', a.get('naam') or '', ks])
+            aid = alias.get(a.get('id'), a.get('id')) or ''
+            rij.append([aid, (personen.get(aid) or {}).get('naam') or a.get('naam') or '', ks])
         pubs[k] = rij
     pers = {pid: [p['naam'], p.get('orcid') or '', sorted(p['instituten'], key=lambda x: -max(p['instituten'][x] or [0])),
                   len(p['publicaties']), p['kaarten']] for pid, p in personen.items()}
@@ -376,10 +407,11 @@ def main():
     nieuw = vul_cache(auteurs, cache)
     schrijf(cpad, cache)
     print(f'{nieuw} instituutsrecords opgehaald')
-    personen, instituten = bouw_indexen(auteurs, pubs, correcties, cache, icorr)
+    alias = aliassen(auteurs, correcties)
+    personen, instituten = bouw_indexen(auteurs, pubs, correcties, cache, icorr, alias)
     schrijf(os.path.join(DATA, 'personen.json'), personen)
     schrijf(os.path.join(DATA, 'instituten.json'), instituten)
-    schrijf_web(auteurs, personen, instituten, cache, icorr)
+    schrijf_web(auteurs, personen, instituten, cache, icorr, alias)
     print(f'klaar: {gelukt} opgehaald, {mis} niet gevonden in OpenAlex; '
           f'{len(auteurs)} publicaties, {len(personen)} personen, {len(instituten)} instituten')
 

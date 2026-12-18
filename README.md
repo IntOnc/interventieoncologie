@@ -86,6 +86,17 @@ interventieradiologie bij kanker gaat en nog niet op de site staat, komt
 gerangschikt in `data/kandidaten.json`; bladen die vaak opduiken in
 `data/tijdschriften-kandidaten.json`. De Claude-rondes beoordelen die kandidaten.
 
+Daarnaast zoekt het op het NCT-nummer van elke lopende studie op de kaarten, zodat
+de resultatenpublicatie wordt gevonden in welk blad die ook verschijnt. De
+rangschikking weegt zwaar hoeveel verschillende site-publicaties een kandidaat
+citeert (of hem citeren), en leert van de besluiten in `pipeline/gezien.json`:
+`data/sneeuwbal-historie.json` onthoudt via welke routes elke kandidaat kwam, en
+routes die vaker tot opname leiden wegen zwaarder (pas vanaf 10 besluiten per
+route, begrensd tussen half en dubbel gewicht).
+
+Het auteursscript voegt profielen met dezelfde ORCID automatisch samen;
+handmatige samenvoegingen staan in `pipeline/personen-correcties.json`.
+
 ## Adressen
 
 Elke kaart en elke techniekpagina heeft een eigen adres. In de applicatie is dat

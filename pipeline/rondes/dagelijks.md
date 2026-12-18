@@ -39,6 +39,12 @@ zegt alleen wat deze ronde anders doet.
    van auteurs en instituten van de site). Neem de vijf hoogst gerangschikte
    kandidaten die nog niet op de site of in `gezien.json` staan en beoordeel ze
    als gewone kandidaten; het veld `kaarten` geeft de waarschijnlijke kaarten.
+   Kandidaten met route `trial` gaan voor: ze noemen het NCT-nummer van een
+   lopende studie op een kaart (veld `nct`). Is het de resultatenpublicatie,
+   verplaats de studie dan van `ongoing` naar `core` of `latest` en werk de tekst
+   bij; een protocolartikel of review die de studie alleen noemt wijs je af.
+   Leg elk besluit vast in `gezien.json`: de sneeuwbal leert daarvan welke routes
+   bruikbaar zijn.
 
 ## Grenzen
 

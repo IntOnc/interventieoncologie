@@ -9,9 +9,17 @@ Bronnen (OpenAlex), uitgaand van de publicaties op de site:
   terug     artikelen die een site-publicatie aanhaalt
   auteurs   recent werk van auteurs met minstens twee publicaties op de site
   instituten recent werk van Nederlandse koepelinstituten met minstens drie publicaties
+  trial     publicaties die het NCT-nummer van een lopende studie op een kaart noemen
 
-Filter: de titel bevat een interventieterm. Al op de site of al beoordeeld
-(pipeline/gezien.json) valt af.
+Filter: de titel bevat een interventieterm en een oncologieterm (niet voor de
+trialroute). Al op de site of al beoordeeld (pipeline/gezien.json) valt af.
+
+Rangschikking:
+  - koppeling: hoeveel verschillende site-publicaties een kandidaat citeert of
+    door hoeveel hij wordt geciteerd. Twee of meer is een sterk signaal.
+  - routegewicht: geleerd uit eerdere besluiten. data/sneeuwbal-historie.json
+    onthoudt via welke routes elke kandidaat kwam; gezien.json zegt of hij werd
+    opgenomen. Routes die vaker tot opname leiden wegen zwaarder.
 
 Schrijft:
   data/kandidaten.json               gerangschikte kandidaten met waarschijnlijke kaarten
@@ -87,6 +95,38 @@ def norm_doi(d):
     return (d or '').lower().replace('https://doi.org/', '').strip()
 
 
+BASIS = {'vooruit': 3, 'terug': 2, 'auteur': 2, 'instituut': 1, 'trial': 10}
+PROTOCOL = re.compile(r'\b(protocol|study design|rationale and design|design and rationale|trial in progress)\b', re.I)
+
+
+def routegewichten(gezien, historie):
+    """Basisgewicht maal (acceptatie van de route / gemiddelde acceptatie), begrensd 0,5-2.
+
+    Pas vanaf 10 beoordeelde kandidaten per route; daaronder het basisgewicht.
+    """
+    besluit = {norm_doi(g.get('doi')): g.get('besluit') for g in gezien if g.get('doi')}
+    tel = defaultdict(lambda: [0, 0])  # route -> [opgenomen, beoordeeld]
+    for doi, h in historie.items():
+        b = besluit.get(doi)
+        if b not in ('opgenomen', 'afgewezen', 'nieuwe_kaart'):
+            continue
+        for r in h.get('routes', {}):
+            tel[r][1] += 1
+            tel[r][0] += b != 'afgewezen'
+    totaal_o = sum(v[0] for v in tel.values())
+    totaal_b = sum(v[1] for v in tel.values())
+    gem = (totaal_o + 1) / (totaal_b + 2)
+    uit, verslag = {}, {}
+    for r, basis in BASIS.items():
+        o, b = tel.get(r, [0, 0])
+        factor = 1.0
+        if b >= 10:
+            factor = max(0.5, min(2.0, ((o + 1) / (b + 2)) / gem))
+        uit[r] = basis * factor
+        verslag[r] = {'opgenomen': o, 'beoordeeld': b, 'gewicht': round(uit[r], 2)}
+    return uit, verslag
+
+
 def main():
     vandaag = date.today()
     twee_jaar = (vandaag - timedelta(days=730)).isoformat()
@@ -120,24 +160,33 @@ def main():
                 if w:
                     pub_kaarten.setdefault(w, []).append(kid)
     gezien_doi = {norm_doi(g.get('doi')) for g in gezien if g.get('doi')}
+    hpad = os.path.join(DATA, 'sneeuwbal-historie.json')
+    historie = lees(hpad, {})
+    gewicht, gewicht_verslag = routegewichten(gezien, historie)
+    print('routegewichten:', gewicht_verslag)
 
     kand = {}
 
-    def voeg(werk, route, bron_w=None, kaarten=()):
+    def voeg(werk, route, bron_w=None, kaarten=(), nct=None):
         wid = kort(werk.get('id'))
         doi = norm_doi(werk.get('doi'))
         if not wid or wid in site_w or (doi and (doi in site_doi or doi in gezien_doi)):
             return
         titel = werk.get('title') or ''
-        if not TERMEN.search(titel) or not ONCO.search(titel):
+        if route != 'trial' and (not TERMEN.search(titel) or not ONCO.search(titel)):
             return
         c = kand.setdefault(wid, {'id': wid, 'doi': doi or None, 'titel': titel, 'jaar': werk.get('publication_year'),
                                   'datum': werk.get('publication_date'), 'type': werk.get('type'),
                                   'tijdschrift': ((werk.get('primary_location') or {}).get('source') or {}).get('display_name'),
                                   'issn': ((werk.get('primary_location') or {}).get('source') or {}).get('issn_l'),
                                   'citaties': werk.get('cited_by_count') or 0,
-                                  'routes': Counter(), 'kaarten': Counter(), 'via': []})
+                                  'routes': Counter(), 'kaarten': Counter(), 'via': [], 'bronnen': set(),
+                                  'nct': []})
         c['routes'][route] += 1
+        if bron_w:
+            c['bronnen'].add(bron_w)
+        if nct and nct not in c['nct']:
+            c['nct'].append(nct)
         for k in kaarten:
             c['kaarten'][k] += 1
         if bron_w and len(c['via']) < 5 and bron_w not in c['via']:
@@ -171,25 +220,54 @@ def main():
                 voeg(werk, 'instituut', None, v.get('kaarten', []))
             time.sleep(0.1)
 
+    # 4. publicaties bij lopende studies op de kaarten (NCT-nummer)
+    nct_kaarten = defaultdict(set)
+    for kid, kaart in content.get('cards', {}).items():
+        for rij in kaart.get('nl', {}).get('ongoing', []):
+            for nct in set(re.findall(r'NCT\d{8}', ' '.join(str(x) for x in rij[:3]))):
+                nct_kaarten[nct].add(kid)
+    for nct, kids in sorted(nct_kaarten.items()):
+        r = get('https://api.openalex.org/works?search=' + nct + '&per_page=25&select=' + SEL)
+        for werk in (r or {}).get('results', []):
+            if werk.get('type') in ('erratum', 'paratext', 'letter', 'editorial', 'peer-review'):
+                continue
+            voeg(werk, 'trial', None, sorted(kids), nct)
+        time.sleep(0.15)
+    print(f'{len(nct_kaarten)} trialnummers doorzocht')
+
     # rangschikken
     uit = []
     for c in kand.values():
-        score = 3 * c['routes']['vooruit'] + 2 * c['routes']['terug'] + 2 * c['routes']['auteur'] + c['routes']['instituut']
+        score = sum(gewicht.get(r, 1) * min(n, 5) for r, n in c['routes'].items())
+        koppeling = len(c['bronnen'])
+        score += min(25, 5 * (koppeling - 1)) if koppeling > 1 else 0
+        if c['routes'].get('trial') and PROTOCOL.search(c['titel']):
+            score -= 8  # protocolartikel: wel signaal, geen resultaten
+        c['koppeling'] = koppeling
+        del c['bronnen']
         for rx, pt in OPZET:
             if rx.search(c['titel']):
                 score += pt
         if c['jaar'] and c['jaar'] >= vandaag.year - 1:
             score += 3
         score += min(5, (c['citaties'] or 0) // 20)
-        c['score'] = score
+        c['score'] = round(score, 1)
         c['routes'] = dict(c['routes'])
         c['kaarten'] = [k for k, _ in c['kaarten'].most_common(3)]
         uit.append(c)
     uit.sort(key=lambda c: (-c['score'], -(c['jaar'] or 0)))
     os.makedirs(DATA, exist_ok=True)
     with open(os.path.join(DATA, 'kandidaten.json'), 'w', encoding='utf-8') as f:
-        json.dump({'gegenereerd': vandaag.isoformat(), 'aantal': len(uit), 'kandidaten': uit[:400]},
-                  f, ensure_ascii=False, indent=1)
+        json.dump({'gegenereerd': vandaag.isoformat(), 'aantal': len(uit), 'routegewichten': gewicht_verslag,
+                   'kandidaten': uit[:400]}, f, ensure_ascii=False, indent=1)
+    # onthoud via welke routes elke aangeboden kandidaat kwam, om later van de besluiten te leren
+    for c in uit[:400]:
+        if c['doi']:
+            h = historie.setdefault(c['doi'], {'eerst': vandaag.isoformat(), 'routes': {}})
+            for r, n in c['routes'].items():
+                h['routes'][r] = max(h['routes'].get(r, 0), n)
+    with open(hpad, 'w', encoding='utf-8') as f:
+        json.dump(historie, f, ensure_ascii=False, separators=(',', ':'))
 
     # tijdschriften die vaak opduiken en niet in de lijst staan
     blad = defaultdict(lambda: {'naam': None, 'aantal': 0, 'voorbeelden': []})
