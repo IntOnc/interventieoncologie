@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 46,
+  "geverifieerd": 49,
   "zonder_getal": 42,
-  "niet_herleid": 14,
+  "niet_herleid": 15,
   "bron_onbekend": 91,
-  "geen_abstract": 31
+  "geen_abstract": 27
  },
  "records": [
   {
@@ -443,7 +443,8 @@
     "opzet": "prosp",
     "n": 71
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "469a616b1a",
@@ -784,7 +785,8 @@
     "opzet": "rct",
     "n": 60
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "cf453fc1e6",
@@ -836,7 +838,8 @@
     "opzet": "rct",
     "n": 72
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "681120b673",
@@ -3286,7 +3289,11 @@
     "opzet": "review",
     "n": null
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "59",
+    "63"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "2398f99952",

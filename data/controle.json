@@ -5,15 +5,15 @@
   "paren": 1383,
   "nl_en_verschil": 16,
   "publicaties": 419,
-  "getallen_samenvatting": 2878,
-  "niet_herleid_samenvatting": 396,
-  "zonder_abstract": 116,
+  "getallen_samenvatting": 3024,
+  "niet_herleid_samenvatting": 446,
+  "zonder_abstract": 104,
   "regels": 224,
-  "regels_geverifieerd": 46,
+  "regels_geverifieerd": 49,
   "regels_zonder_getal": 42,
-  "regels_niet_herleid": 14,
+  "regels_niet_herleid": 15,
   "regels_bron_onbekend": 91,
-  "regels_geen_abstract": 31
+  "regels_geen_abstract": 27
  },
  "bevindingen": [
   {
@@ -207,6 +207,18 @@
     "134",
     "3.7",
     "6645"
+   ],
+   "van": 13
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "rcc-ablatie",
+   "veld": "latest[3]",
+   "titel": "Long-term outcomes of stereotactic ablative body radiotherapy for primary kidney cancer (T",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00091-4",
+   "niet_in_abstract": [
+    "64",
+    "78"
    ],
    "van": 13
   },
@@ -495,6 +507,23 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
+   "veld": "core[9]",
+   "titel": "Efficacy and safety of selective internal radiotherapy with yttrium-90 resin microspheres ",
+   "url": "https://doi.org/10.1016/S1470-2045(17)30683-6",
+   "niet_in_abstract": [
+    "0.18",
+    "0042",
+    "11.6",
+    "40.7",
+    "459",
+    "63",
+    "9.9"
+   ],
+   "van": 8
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tare",
    "veld": "latest[3]",
    "titel": "Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit",
    "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5",
@@ -709,6 +738,35 @@
     "1"
    ],
    "alleen_en": []
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "crc-tare",
+   "veld": "core[1]",
+   "titel": "First-line selective internal radiotherapy plus chemotherapy versus chemotherapy alone in ",
+   "url": "https://doi.org/10.1016/S1470-2045(17)30457-6",
+   "niet_in_abstract": [
+    "0.0001",
+    "0.0012",
+    "0.43",
+    "0.51",
+    "0.61",
+    "0.62",
+    "0.67",
+    "0.9",
+    "0.96",
+    "1.04",
+    "1.19",
+    "1103",
+    "16",
+    "17",
+    "22.6",
+    "23.3",
+    "43.3",
+    "63",
+    "72"
+   ],
+   "van": 23
   },
   {
    "soort": "regel_zonder_bron",
@@ -1179,6 +1237,19 @@
    "tekst": "Tegenover chemotherapie of radiotherapie: verlichting binnen 24 tot 72 uur na stenting tegen 7 dagen tot 3 weken, met symptoomverlichting bij ongeveer 95% tegen"
   },
   {
+   "soort": "regel_getal",
+   "kaart": "vcs-stent",
+   "veld": "results[4]",
+   "id": "aebe07a645",
+   "bron": "Management of malignant superior vena cava syndrome",
+   "url": "https://doi.org/10.21037/apm-23-573",
+   "niet_in_abstract": [
+    "59",
+    "63"
+   ],
+   "tekst": "Chemotherapie verlichtte het syndroom bij 59% van de patiënten met niet-kleincellig longcarcinoom en radiotherapie bij 63%, met verlichting doorgaans binnen 2 weken (Chow et al., Ann Palliat Med 2024)"
+  },
+  {
    "soort": "regel_zonder_bron",
    "kaart": "vcs-stent",
    "veld": "results[5]",
@@ -1452,6 +1523,34 @@
     "95"
    ],
    "van": 16
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "leverperfusie",
+   "veld": "core[6]",
+   "titel": "Overall Survival Benefit with Tebentafusp in Metastatic Uveal Melanoma",
+   "url": "https://doi.org/10.1056/NEJMoa2103485",
+   "niet_in_abstract": [
+    "0.0001",
+    "0.0139",
+    "0.54",
+    "0.68",
+    "0.8",
+    "0.87",
+    "16",
+    "18.4",
+    "18.6",
+    "2.9",
+    "202",
+    "21.7",
+    "28.6",
+    "3.3",
+    "4.8",
+    "89",
+    "9.1",
+    "9.7"
+   ],
+   "van": 30
   },
   {
    "soort": "samenvatting_getal",
