@@ -3,6 +3,162 @@
  "regels": [
   {
    "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "The Safety Standards for Liver Percutaneous Thermal Ablation: A Meta-Analysis of Adverse Events over 15 Years",
+     "bron": "https://doi.org/10.1148/radiol.251517"
+    },
+    {
+     "wat": "Microwave Ablation Versus Radiofrequency Ablation for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
+     "bron": "https://doi.org/10.7759/cureus.117078"
+    },
+    {
+     "wat": "Comparison of surgical resection and radiofrequency ablation for the treatment of small hepatocellular carcinoma (≤ 3 cm): an updated meta-analysis",
+     "bron": "https://doi.org/10.1186/s13643-025-03057-x"
+    },
+    {
+     "wat": "External beam radiotherapy versus local ablation therapy for the treatment of hepatocellular carcinoma: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.3350/cmh.2026.0535"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). • Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006). • Behoud van leverfunctie en lage morbiditeit ten opzichte van resectie.",
+      "en": "Survival comparable to resection for small HCC; recurrence-free and overall survival not significantly different (SURF trial; Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). • Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006). • Preserved liver function and low morbidity compared with resection."
+     },
+     "nieuw": {
+      "nl": "Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). • Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandomiseerde vergelijkende studies (2768 patienten) geen verschil in totale overleving (HR 1,24; p=0,291) of ernstige toxiciteit, maar minder lokaal recidief na radiotherapie (OR 0,36; 95% BI 0,25 tot 0,50; p0,70; 95% BI 0,62 tot 0,79), waarbij selectie in niet-gerandomise…",
+      "en": "Survival comparable to resection for small HCC; recurrence-free and overall survival not significantly different (SURF trial; Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). • External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no difference in overall survival (HR 1.24; p=0.291) or severe toxicity, but less local recurrence after radiotherapy (OR 0.36; 95% CI 0.25 to 0.50; p0.70; 95% CI 0.62 to 0.79), where selection in non-randomised comparisons may explain part of the difference (Dai et al.,…"
+     }
+    }
+   ],
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Multibipolar radiofrequency vs single needle microwave ablation for the treatment of newly diagnosed hepatocellular carcinoma",
+   "bron": "https://doi.org/10.3748/wjg.v32.i2.113810",
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Laparoscopic or Open Liver Resection Versus Multibipolar Radiofrequency Ablation of HCC Within Milan Criteria on Cirrhosis",
+   "bron": "https://doi.org/10.1111/liv.70802",
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "External beam radiotherapy versus local ablation therapy for the treatment of hepatocellular carcinoma: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.3350/cmh.2026.0535",
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of surgical resection and radiofrequency ablation for the treatment of small hepatocellular carcinoma (≤ 3 cm): an updated meta-analysis",
+   "bron": "https://doi.org/10.1186/s13643-025-03057-x",
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Microwave Ablation Versus Radiofrequency Ablation for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
+   "bron": "https://doi.org/10.7759/cureus.117078",
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "The Safety Standards for Liver Percutaneous Thermal Ablation: A Meta-Analysis of Adverse Events over 15 Years",
+   "bron": "https://doi.org/10.1148/radiol.251517",
+   "reden": "Archiefronde hcc-ablatie: 54 items beoordeeld, 6 opgenomen (veiligheidsmeta-analyse thermale leverablatie, microwave tegen RFA, multibipolaire RFA tegen microwave, resectie tegen RFA tot 3 cm, multibipolaire RFA tegen resectie, radiotherapie tegen ablatie)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "adrenal-ablatie",
+   "kort": "Ablatie bijnier",
+   "type": "tekst",
+   "wat": "Percutane ablatie van bijniermetastasen",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Percutaneous cryoablation of adrenal metastases: technical feasibility and safety",
+     "bron": "https://doi.org/10.1007/s00261-020-02848-1"
+    },
+    {
+     "wat": "Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Success",
+     "bron": "https://doi.org/10.1148/radiol.10100631"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024). • Meta-analyses ondersteunen een hoge lokale controle en een gunstige overleving bij geselecteerde patiënten (JVIR 2020; systematische review 2023). • Intraprocedurele hypertensieve events komen voor en zijn te beheersen met alfa-blokkade en drukmonitoring (catecholamine-surge; JVIR 2016). • Onder 5 cm even goede lokale controle als chirurgie en radiotherapie (p=0,23), met de laagste complicatiekans en kosten van de drie behandelingen (p<0,001). Bij grotere laesies bleven chirurgie en radiotherapie superieur voor lokale progressievrije overleving (p=0,021) en chirurgie voor totale overleving (p=0,004) (Xie et al., 496 patiënten, Eur Radiol 2026). • Bijniersparend, met behoud van functie bij unilaterale behandeling.",
+      "en": "High technical efficacy (around 90%) with limited local progression; for cryoablation technical success 91.7% and local recurrence 16.7% (dir 2024). • Meta-analyses support high local control and favourable survival in selected patients (JVIR 2020; systematic review 2023). • Intraprocedural hypertensive events occur and are manageable with alpha-blockade and pressure monitoring (catecholamine surge; JVIR 2016). • Below 5 cm, local control equals surgery and radiotherapy (p=0.23), with the lowest complication rate and cost of the three treatments (p<0.001). For larger lesions, surgery and radiotherapy remained superior for local progression-free survival (p=0.021) and surgery for overall survival (p=0.004) (Xie et al., 496 patients, Eur Radiol 2026). • Adrenal-sparing, preserving function with unilateral treatment."
+     },
+     "nieuw": {
+      "nl": "Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024). • Cryoablatie: lokaal recidief 10,0% bij gemiddeld 3,2 cm en 1,8 jaar follow-up, alle recidieven boven 3 cm (21,0%) (Aoun et al., Abdom Radiol 2021); lokale controle 92% (11 van 12) (Welch et al., Radiology 2011). • Meta-analyses ondersteunen een hoge lokale controle en een gunstige overleving bij geselecteerde patiënten (JVIR 2020; systematische review 2023). • Intraprocedurele hypertensieve events komen voor en zijn te beheersen met alfa-blokkade en drukmonitoring (catecholamine-surge; JVIR 2016). • Onder 5 cm even goede lokale controle als chirurgie en radiotherapie (p=0,23), met de laagste complicatiekans en kosten van de drie behandelingen (p<0,001). Bij grotere laesies bleven chirurgie en radiotherapie superieur voor lokale progressievrije overleving (p=0,021) en chirurgie voor totale overleving (p=0,004) (Xie et al., 496 patiënten, Eur Radiol 2026). • Bijniersparend, met behoud van functie bij unilaterale behandeling.",
+      "en": "High technical efficacy (around 90%) with limited local progression; for cryoablation technical success 91.7% and local recurrence 16.7% (dir 2024). • Cryoablation: local recurrence 10.0% at a mean 3.2 cm and 1.8 years of follow-up, all recurrences above 3 cm (21.0%) (Aoun et al., Abdom Radiol 2021); local control 92% (11 of 12) (Welch et al., Radiology 2011). • Meta-analyses support high local control and favourable survival in selected patients (JVIR 2020; systematic review 2023). • Intraprocedural hypertensive events occur and are manageable with alpha-blockade and pressure monitoring (catecholamine surge; JVIR 2016). • Below 5 cm, local control equals surgery and radiotherapy (p=0.23), with the lowest complication rate and cost of the three treatments (p<0.001). For larger lesions, surgery and radiotherapy remained superior for local progression-free survival (p=0.021) and surgery for overall survival (p=0.004) (Xie et al., 496 patients, Eur Radiol 2026). • Adrenal-sparing, preserving function with unilateral treatment."
+     }
+    }
+   ],
+   "reden": "Bijnierablatie: cryoablatieseries (Aoun 2021, Welch 2011) toegevoegd"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "adrenal-ablatie",
+   "kort": "Ablatie bijnier",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Success",
+   "bron": "https://doi.org/10.1148/radiol.10100631",
+   "reden": "Bijnierablatie: cryoablatieseries (Aoun 2021, Welch 2011) toegevoegd"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "adrenal-ablatie",
+   "kort": "Ablatie bijnier",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Percutaneous cryoablation of adrenal metastases: technical feasibility and safety",
+   "bron": "https://doi.org/10.1007/s00261-020-02848-1",
+   "reden": "Bijnierablatie: cryoablatieseries (Aoun 2021, Welch 2011) toegevoegd"
+  },
+  {
+   "datum": "2026-12-18",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "tekst",
