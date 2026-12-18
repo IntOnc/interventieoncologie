@@ -3,6 +3,110 @@
  "regels": [
   {
    "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "bl",
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Surgery Versus Ablation for Hepatocellular Carcinoma: A Randomized Controlled Trial (SURF-RCT Trial) and a Nonrandomized Prospective Observational Trial (SURF-Cohort Trial)",
+     "bron": "https://doi.org/10.1200/JCO-24-02030"
+    },
+    {
+     "wat": "Microwave ablation versus surgical resection for hepatocellular carcinoma within Milan criteria: A propensity score-based analysis",
+     "bron": "https://doi.org/10.1016/j.ejso.2026.111510"
+    },
+    {
+     "wat": "Liver resection versus radiofrequency ablation for solitary small hepatocellular carcinoma measuring ≤3 cm: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1097/JS9.0000000000002302"
+    },
+    {
+     "wat": "Transarterial Chemoembolization with Radiofrequency Ablation versus Surgical Resection for Small Late-Recurrence Hepatocellular Carcinoma",
+     "bron": "https://doi.org/10.1148/radiol.241096"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "bl",
+     "oud": {
+      "nl": "Bij vroeg hepatocellulair carcinoom (BCLC 0/A) met een of enkele kleine tumoren (tot ongeveer 3 cm) is thermale ablatie (RFA of microwave) een curatieve behandeling, met overleving vergelijkbaar met chirurgische resectie bij kleine tumoren en behoud van leverfunctie. In de gerandomiseerde SURF-trial waren recidiefvrije en totale overleving na RFA niet significant verschillend van resectie. Microwave-ablatie is non-inferieur aan RFA. Ablatie is de voorkeursbehandeling bij niet-resectabele vroege HCC en bij patiënten met beperkte leverreserve, en kan als brug naar transplantatie dienen.",
+      "en": "For early hepatocellular carcinoma (BCLC 0/A) with one or a few small tumours (up to about 3 cm), thermal ablation (RFA or microwave) is a curative treatment, with survival comparable to surgical resection for small tumours and preservation of liver function. In the randomised SURF trial, recurrence-free and overall survival after RFA were not significantly different from resection. Microwave ablation is non-inferior to RFA. Ablation is the preferred treatment for unresectable early HCC and for patients with limited liver reserve, and can serve as a bridge to transplantation."
+     },
+     "nieuw": {
+      "nl": "Bij vroeg hepatocellulair carcinoom (BCLC 0/A) met een of enkele kleine tumoren (tot ongeveer 3 cm) is thermale ablatie (RFA of microwave) een curatieve behandeling, met overleving vergelijkbaar met chirurgische resectie bij kleine tumoren en behoud van leverfunctie. In de gerandomiseerde SURF-trial waren recidiefvrije en totale overleving na RFA niet significant verschillend van resectie, ook na vijf jaar (5-jaarsoverleving 70,4% tegen 74,6%). Microwave-ablatie is non-inferieur aan RFA. Ablatie is de voorkeursbehandeling bij niet-resectabele vroege HCC en bij patiënten met beperkte leverreserve, en kan als brug naar transplantatie dienen.",
+      "en": "For early hepatocellular carcinoma (BCLC 0/A) with one or a few small tumours (up to about 3 cm), thermal ablation (RFA or microwave) is a curative treatment, with survival comparable to surgical resection for small tumours and preservation of liver function. In the randomised SURF trial, recurrence-free and overall survival after RFA were not significantly different from resection, also at five years (5-year overall survival 70.4% versus 74.6%). Microwave ablation is non-inferior to RFA. Ablation is the preferred treatment for unresectable early HCC and for patients with limited liver reserve, and can serve as a bridge to transplantation."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). • Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandomiseerde vergelijkende studies (2768 patienten) geen verschil in totale overleving (HR 1,24; p=0,291) of ernstige toxiciteit, maar minder lokaal recidief na radiotherapie (OR 0,36; 95% BI 0,25 tot 0,50; p0,70; 95% BI 0,62 tot 0,79), waarbij selectie in niet-gerandomise…",
+      "en": "Survival comparable to resection for small HCC; recurrence-free and overall survival not significantly different (SURF trial; Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). • External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no difference in overall survival (HR 1.24; p=0.291) or severe toxicity, but less local recurrence after radiotherapy (OR 0.36; 95% CI 0.25 to 0.50; p0.70; 95% CI 0.62 to 0.79), where selection in non-randomised comparisons may explain part of the difference (Dai et al.,…"
+     },
+     "nieuw": {
+      "nl": "Tegenover resectie bij kleine HCC (gerandomiseerde SURF-trial, 302 patienten, hoogstens drie tumoren van maximaal 3 cm): 5-jaarsoverleving 70,4% na RFA tegen 74,6% na resectie (HR 0,96; gecorrigeerde p=0,84) en 5-jaars recidiefvrije overleving 42,7% tegen 42,9%, met ernstige bijwerkingen bij geen enkele patient na RFA tegen 3,3% na resectie (Kawaguchi et al., J Clin Oncol 2025; eerdere rapportage Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). • Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandom…",
+      "en": "Against resection for small HCC (randomised SURF trial, 302 patients, at most three tumours of up to 3 cm): 5-year overall survival 70.4% after RFA versus 74.6% after resection (HR 0.96; adjusted p=0.84) and 5-year recurrence-free survival 42.7% versus 42.9%, with serious adverse events in no patient after RFA versus 3.3% after resection (Kawaguchi et al., J Clin Oncol 2025; earlier report Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). • External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no d…"
+     }
+    }
+   ],
+   "reden": "Archiefronde hcc-ablatie: SURF-eindanalyse (JCO 2025), RCT TACE-RFA bij laat recidief, meta-analyse resectie tegen RFA tot 3 cm, microwave tegen resectie en IRE tegen SBRT; 40 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Irreversible electroporation vs. stereotactic body radiotherapy for solitary hepatocellular carcinoma ≤5 cm: A multicenter retrospective study",
+   "bron": "https://doi.org/10.1016/j.jhepr.2026.101834",
+   "reden": "Archiefronde hcc-ablatie: SURF-eindanalyse (JCO 2025), RCT TACE-RFA bij laat recidief, meta-analyse resectie tegen RFA tot 3 cm, microwave tegen resectie en IRE tegen SBRT; 40 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transarterial Chemoembolization with Radiofrequency Ablation versus Surgical Resection for Small Late-Recurrence Hepatocellular Carcinoma",
+   "bron": "https://doi.org/10.1148/radiol.241096",
+   "reden": "Archiefronde hcc-ablatie: SURF-eindanalyse (JCO 2025), RCT TACE-RFA bij laat recidief, meta-analyse resectie tegen RFA tot 3 cm, microwave tegen resectie en IRE tegen SBRT; 40 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Liver resection versus radiofrequency ablation for solitary small hepatocellular carcinoma measuring ≤3 cm: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1097/JS9.0000000000002302",
+   "reden": "Archiefronde hcc-ablatie: SURF-eindanalyse (JCO 2025), RCT TACE-RFA bij laat recidief, meta-analyse resectie tegen RFA tot 3 cm, microwave tegen resectie en IRE tegen SBRT; 40 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Microwave ablation versus surgical resection for hepatocellular carcinoma within Milan criteria: A propensity score-based analysis",
+   "bron": "https://doi.org/10.1016/j.ejso.2026.111510",
+   "reden": "Archiefronde hcc-ablatie: SURF-eindanalyse (JCO 2025), RCT TACE-RFA bij laat recidief, meta-analyse resectie tegen RFA tot 3 cm, microwave tegen resectie en IRE tegen SBRT; 40 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-18",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Surgery Versus Ablation for Hepatocellular Carcinoma: A Randomized Controlled Trial (SURF-RCT Trial) and a Nonrandomized Prospective Observational Trial (SURF-Cohort Trial)",
+   "bron": "https://doi.org/10.1200/JCO-24-02030",
+   "reden": "Archiefronde hcc-ablatie: SURF-eindanalyse (JCO 2025), RCT TACE-RFA bij laat recidief, meta-analyse resectie tegen RFA tot 3 cm, microwave tegen resectie en IRE tegen SBRT; 40 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-18",
    "kaart": "long-ablatie",
    "kort": "Ablatie long",
    "type": "tekst",
