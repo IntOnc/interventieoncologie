@@ -29,6 +29,14 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    cijfers van beide behandelingen naast elkaar en de studie bij naam; bronnen in `sterk.bronnen`. Alleen getallen
    die letterlijk in een abstract of volledige tekst in de repo staan, of die je bij de bron hebt nagelezen. Is er
    geen vergelijkend getal, dan een eigenschap zonder getal, of geen blok. Nooit overleving of lokale controle hier.
+3b. **Kosten en maatschappelijke waarde.** Zoek per pagina gericht naar kostenstudies en kosteneffectiviteit
+   tegenover het belangrijkste alternatief (chirurgie, ook robot- of VATS-chirurgie, radiotherapie, systemische
+   therapie): in de archiefbestanden (`data/archief/screening/JJJJ.json`, titels en abstracts met cost, economic,
+   cost-effectiveness, QALY, charges, reimbursement, length of stay, resource use) en met WebSearch ("<behandeling>
+   cost analysis", "cost-effectiveness <behandeling> versus <alternatief>", "hospital costs", "Medicare"). Neem de
+   sterkste studies op en gebruik ze in Kracht van IR, met de bedragen van beide armen, het land en het jaar van de
+   kosten, en de kanttekening als de groepen sterk verschillen in selectie. Ook andere praktische voordelen horen hier
+   als ze onderbouwd zijn (bijvoorbeeld een biopt in dezelfde sessie, herhaalbaarheid, dagbehandeling).
 4. **Ontdubbelen.** Loop de pagina van boven naar beneden volgens de tabel in de redactiegids:
    - `bl`: eerste alinea één of twee zinnen (plaats, drempel, sterkste bewijs bij naam); wat dieper gaat mag in
      een tweede alinea, maar geen getal dat elders staat.
