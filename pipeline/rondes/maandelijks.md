@@ -26,3 +26,12 @@ ze maakt wat er staat beter.
    huidige `content.json`.
 
 Overzicht als `ronde-maand-JJJJ-MM.md`. Status onder de sleutel `maand`.
+
+## Auteurs en instituten
+
+De volledige auteurslijsten, personen en instituten vult een GitHub Action uit
+OpenAlex (`pipeline/auteurs.py`, elke nacht en de 1e van de maand volledig) in
+`data/auteurs.json`, `data/personen.json` en `data/instituten.json`. Raak die
+bestanden niet aan. Zie je in `data/personen.json` dezelfde persoon onder twee
+id's (zelfde naam en instituut, of zelfde ORCID), of twee personen onder een id,
+voeg dan een regel toe aan `pipeline/personen-correcties.json` en meld het.

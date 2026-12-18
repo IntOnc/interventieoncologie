@@ -1,0 +1,48 @@
+name: Auteurs en instituten bijwerken
+
+on:
+  schedule:
+    - cron: '17 2 * * *'   # elke nacht 02:17 UTC: nieuwe publicaties
+    - cron: '47 2 1 * *'   # de 1e van de maand: alles verversen
+  workflow_dispatch:
+    inputs:
+      volledig:
+        description: 'Alles opnieuw ophalen'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auteurs
+  cancel-in-progress: false
+
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ophalen uit OpenAlex
+        run: |
+          if [ "${{ github.event.schedule }}" = "47 2 1 * *" ] || [ "${{ inputs.volledig }}" = "true" ]; then
+            python3 pipeline/auteurs.py --volledig
+          else
+            python3 pipeline/auteurs.py
+          fi
+      - name: Committen als er iets veranderd is
+        run: |
+          git config user.name "auteurs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
+          git commit -m "Auteurs en instituten bijgewerkt uit OpenAlex"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 20
+          done
+          exit 1

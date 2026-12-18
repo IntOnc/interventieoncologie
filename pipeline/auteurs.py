@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""Vult de auteurs-, personen- en institutenbestanden uit OpenAlex.
+
+Draait als GitHub Action (zie .github/workflows/auteurs.yml). Alleen de
+standaardbibliotheek. Gebruik:
+
+    python3 pipeline/auteurs.py            # alleen publicaties zonder gegevens
+    python3 pipeline/auteurs.py --volledig # alles opnieuw ophalen
+
+Schrijft:
+    data/auteurs.json    per publicatie (genormaliseerde URL) de volledige auteurslijst
+    data/personen.json   per persoon (OpenAlex-id) naam, ORCID, instituten, publicaties
+    data/instituten.json per instituut (OpenAlex-id) naam, ROR, land, publicaties
+
+Correcties staan in pipeline/personen-correcties.json:
+    {"samenvoegen": [["A123", "A456"]], "naam": {"A123": "Weergavenaam"}}
+Bij samenvoegen gaat alles naar de eerste id van het paar.
+"""
+import json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'data')
+UA = 'interventieoncologie.nl auteursscript (https://github.com/IntOnc/interventieoncologie)'
+GROEP = re.compile(r'\b(group|consortium|investigators|collaborat|study team|network|trialists)\b', re.I)
+
+
+def sleutel(url):
+    return re.sub(r'^(https?://)?(www\.|dx\.)?', '', (url or '').lower()).rstrip('/')
+
+
+def doi_van(url):
+    m = re.search(r'(10\.\d{4,9}/[^\s?#"]+)', url or '')
+    if not m:
+        return None
+    d = m.group(1).rstrip('/.')
+    for staart in ('/full', '/abstract', '/pdf', '/fulltext', '/epdf'):
+        if d.lower().endswith(staart):
+            d = d[: -len(staart)]
+    return d
+
+
+def lees(pad, standaard):
+    try:
+        with open(pad, encoding='utf-8') as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return standaard
+
+
+def schrijf(pad, data):
+    tmp = pad + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write('\n')
+    os.replace(tmp, pad)
+
+
+def haal(doi, pogingen=4):
+    url = ('https://api.openalex.org/works/doi:' + urllib.parse.quote(doi, safe='/')
+           + '?select=id,doi,publication_year,authorships')
+    for i in range(pogingen):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code in (429, 500, 502, 503, 504):
+                time.sleep(5 * (i + 1))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError):
+            time.sleep(5 * (i + 1))
+    return None
+
+
+def kort(oa_id):
+    return (oa_id or '').rsplit('/', 1)[-1] or None
+
+
+def publicaties(content):
+    uit = {}
+    for kaart_id, kaart in content.get('cards', {}).items():
+        for lijst in ('core', 'latest'):
+            for rij in kaart.get('nl', {}).get(lijst, []):
+                url = rij[2] if len(rij) > 2 else ''
+                doi = doi_van(url)
+                if doi:
+                    k = sleutel(url)
+                    uit.setdefault(k, {'doi': doi, 'kaarten': set()})['kaarten'].add(kaart_id)
+    return uit
+
+
+def verwerk(werk):
+    auteurs = []
+    for a in werk.get('authorships') or []:
+        au = a.get('author') or {}
+        naam = au.get('display_name') or ''
+        orcid = (au.get('orcid') or '').replace('https://orcid.org/', '') or None
+        inst = []
+        for i in a.get('institutions') or []:
+            if i.get('id'):
+                inst.append({
+                    'id': kort(i['id']),
+                    'naam': i.get('display_name'),
+                    'ror': (i.get('ror') or '').replace('https://ror.org/', '') or None,
+                    'land': i.get('country_code'),
+                    'type': i.get('type'),
+                })
+        auteurs.append({
+            'id': kort(au.get('id')),
+            'naam': naam,
+            'orcid': orcid,
+            'positie': a.get('author_position'),
+            'corresponderend': bool(a.get('is_corresponding')),
+            'groep': bool(GROEP.search(naam)) and not orcid,
+            'instituten': inst,
+            'affiliatie_tekst': a.get('raw_affiliation_strings') or [],
+        })
+    return {'openalex': kort(werk.get('id')), 'jaar': werk.get('publication_year'), 'auteurs': auteurs}
+
+
+def bouw_indexen(auteurs, pubs, correcties):
+    alias = {}
+    for paar in correcties.get('samenvoegen', []):
+        doel = paar[0]
+        for ander in paar[1:]:
+            alias[ander] = doel
+    namen = correcties.get('naam', {})
+    personen, instituten = {}, {}
+    for k, rec in auteurs.items():
+        jaar = rec.get('jaar')
+        kaarten = sorted(pubs.get(k, {}).get('kaarten', []))
+        for a in rec.get('auteurs', []):
+            pid = alias.get(a.get('id'), a.get('id'))
+            if pid:
+                p = personen.setdefault(pid, {'naam': a['naam'], 'varianten': [], 'orcid': None,
+                                              'groep': a['groep'], 'instituten': {}, 'publicaties': [], 'kaarten': []})
+                if a['naam'] and a['naam'] != p['naam'] and a['naam'] not in p['varianten']:
+                    p['varianten'].append(a['naam'])
+                p['orcid'] = p['orcid'] or a['orcid']
+                if k not in p['publicaties']:
+                    p['publicaties'].append(k)
+                for kid in kaarten:
+                    if kid not in p['kaarten']:
+                        p['kaarten'].append(kid)
+            for i in a.get('instituten', []):
+                if pid:
+                    jaren = p['instituten'].setdefault(i['id'], [])
+                    if jaar and jaar not in jaren:
+                        jaren.append(jaar)
+                inst = instituten.setdefault(i['id'], {'naam': i['naam'], 'ror': i['ror'], 'land': i['land'],
+                                                       'type': i['type'], 'publicaties': [], 'kaarten': [], 'personen': []})
+                if k not in inst['publicaties']:
+                    inst['publicaties'].append(k)
+                for kid in kaarten:
+                    if kid not in inst['kaarten']:
+                        inst['kaarten'].append(kid)
+                if pid and pid not in inst['personen']:
+                    inst['personen'].append(pid)
+    for pid, nieuw in namen.items():
+        if pid in personen:
+            personen[pid]['naam'] = nieuw
+    for coll in (personen, instituten):
+        for v in coll.values():
+            for veld in ('publicaties', 'kaarten', 'personen', 'varianten'):
+                if veld in v:
+                    v[veld].sort()
+    return personen, instituten
+
+
+def main():
+    volledig = '--volledig' in sys.argv
+    os.makedirs(DATA, exist_ok=True)
+    content = lees(os.path.join(ROOT, 'content.json'), {})
+    pubs = publicaties(content)
+    pad = os.path.join(DATA, 'auteurs.json')
+    auteurs = lees(pad, {})
+    auteurs = {k: v for k, v in auteurs.items() if k in pubs}  # weg van de site: weg hier
+    te_doen = [k for k in pubs if volledig or k not in auteurs]
+    print(f'{len(pubs)} publicaties met DOI, {len(te_doen)} op te halen')
+    gelukt = mis = 0
+    for n, k in enumerate(te_doen, 1):
+        werk = haal(pubs[k]['doi'])
+        if werk and werk.get('authorships') is not None:
+            auteurs[k] = verwerk(werk)
+            gelukt += 1
+        else:
+            mis += 1
+        time.sleep(0.15)
+        if n % 50 == 0:
+            print(f'  {n}/{len(te_doen)}')
+            schrijf(pad, auteurs)
+    schrijf(pad, auteurs)
+    correcties = lees(os.path.join(ROOT, 'pipeline', 'personen-correcties.json'), {})
+    personen, instituten = bouw_indexen(auteurs, pubs, correcties)
+    schrijf(os.path.join(DATA, 'personen.json'), personen)
+    schrijf(os.path.join(DATA, 'instituten.json'), instituten)
+    print(f'klaar: {gelukt} opgehaald, {mis} niet gevonden in OpenAlex; '
+          f'{len(auteurs)} publicaties, {len(personen)} personen, {len(instituten)} instituten')
+
+
+if __name__ == '__main__':
+    main()
