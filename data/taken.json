@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1189,
+  "totaal": 1191,
   "per_prioriteit": {
    "1": 132,
    "2": 798,
-   "3": 259
+   "3": 261
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
    "trial_resultaat": 38,
    "getal_herleiden": 88,
    "nl_en_verschil": 18,
-   "belasting_invullen": 38,
-   "bron_koppelen": 92,
+   "belasting_invullen": 39,
+   "bron_koppelen": 93,
    "getal_toevoegen": 41,
    "verouderd": 14
   }
@@ -11425,6 +11425,13 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
+   "id": "231f8b694c",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "histotripsie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
    "id": "5434407e68",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -11950,6 +11957,14 @@
    "kaart": "gastrostomie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties van ontlastende gastrostomie lopen uiteen van 13,7% tot 44,3%, met peristomale infectie 3,2 tot 14,1%, lekkage 1,4 tot 8,5%, dislocatie 2,7 tot 13,",
    "veld": "results[8]"
+  },
+  {
+   "id": "ca1ab45745",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "histotripsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf door het kernlaboratorium (Ann Surg 2025).",
+   "veld": "results[1]"
   },
   {
    "id": "1a529ee390",

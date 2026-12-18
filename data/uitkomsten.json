@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 92,
+  "bron_onbekend": 93,
   "zonder_getal": 41,
-  "geen_abstract": 42,
+  "geen_abstract": 48,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -6405,6 +6405,204 @@
     "lijst": "core",
     "opzet": "prosp",
     "n": 40
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "0b3651ebb8",
+   "kaart": "histotripsie",
+   "regel": 0,
+   "tekst_nl": "Technisch succes 95% (42 van 44 tumoren) en ernstige complicaties bij 7% (3 van 44 patiënten) bij tumoren tot 3 cm (#HOPE4LIVER; Mendiratta-Lala et al., Radiology 2024).",
+   "tekst_en": "Technical success 95% (42 of 44 tumours) and major complications in 7% (3 of 44 patients) for tumours up to 3 cm (#HOPE4LIVER; Mendiratta-Lala et al., Radiology 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "95",
+    "7"
+   ],
+   "getallen": [
+    "95",
+    "42",
+    "44",
+    "7",
+    "3",
+    "44",
+    "3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.233051",
+    "url": "https://doi.org/10.1148/radiol.233051",
+    "titel": "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary and Metastatic Liver Tumors",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 44
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "2b5c77c2ba",
+   "kaart": "histotripsie",
+   "regel": 1,
+   "tekst_nl": "Lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf door het kernlaboratorium (Ann Surg 2025).",
+   "tekst_en": "1-year local control 63.4% by the primary assessment and 90% by the post hoc core laboratory assessment (Ann Surg 2025).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "1 jaar"
+   ],
+   "kerngetallen": [
+    "63.4",
+    "90"
+   ],
+   "getallen": [
+    "1",
+    "63.4",
+    "90"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "cb24150bce",
+   "kaart": "histotripsie",
+   "regel": 2,
+   "tekst_nl": "Gepoold technisch succes 94,1% over 10 studies en 553 patiënten (Wehrle et al., eClinicalMedicine 2026); in een tweede review technisch succes 97,0% tot 100% en vena porta-trombose bij tot 8,0%, zonder gegevens over overleving (Kimura et al., HPB 2026).",
+   "tekst_en": "Pooled technical success 94.1% across 10 studies and 553 patients (Wehrle et al., eClinicalMedicine 2026); in a second review technical success 97.0% to 100% and portal vein thrombosis in up to 8.0%, without survival data (Kimura et al., HPB 2026).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [
+    "94.1",
+    "8"
+   ],
+   "getallen": [
+    "94.1",
+    "10",
+    "553",
+    "97",
+    "100",
+    "8"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.hpb.2026.06.015",
+    "url": "https://doi.org/10.1016/j.hpb.2026.06.015",
+    "titel": "Clinical outcomes of histotripsy for liver malignancies: a systematic review of early clinical evidence",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 414
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "c9405e1f78",
+   "kaart": "histotripsie",
+   "regel": 3,
+   "tekst_nl": "Na de toelating, vier centra: 95% van 91 tumoren niet meer vitaal na 30 dagen en primaire effectiviteit 94% na 90 dagen (Wehrle et al., JCO Oncol Pract 2025).",
+   "tekst_en": "After authorisation, four centres: 95% of 91 tumours non-viable at 30 days and primary efficacy 94% at 90 days (Wehrle et al., JCO Oncol Pract 2025).",
+   "soort": "overig",
+   "tijdstip": [
+    "30 dagen",
+    "90 dagen"
+   ],
+   "kerngetallen": [
+    "94"
+   ],
+   "getallen": [
+    "95",
+    "91",
+    "30",
+    "94",
+    "90"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.eclinm.2026.103926",
+    "url": "https://doi.org/10.1016/j.eclinm.2026.103926",
+    "titel": "Histotripsy for liver tumours: a systematic review and meta-analysis of current clinical evidence",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 553
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "598e7ec15a",
+   "kaart": "histotripsie",
+   "regel": 4,
+   "tekst_nl": "Acute nierschade na 6,2% van 146 procedures in vijf centra, waarvan twee patiënten overleden (SIR-graad 5) (Poe et al., J Vasc Interv Radiol 2026).",
+   "tekst_en": "Acute kidney injury after 6.2% of 146 procedures at five centres, with two deaths (SIR grade 5) (Poe et al., J Vasc Interv Radiol 2026).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "6.2"
+   ],
+   "getallen": [
+    "6.2",
+    "146",
+    "5"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jvir.2026.108882",
+    "url": "https://doi.org/10.1016/j.jvir.2026.108882",
+    "titel": "Histotripsy-Induced Acute Kidney Injury Following Liver Tumor Treatment: A Preliminary Report of 9 Cases",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 146
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "45baca437a",
+   "kaart": "histotripsie",
+   "regel": 5,
+   "tekst_nl": "Amerikaanse praktijk (972 patiënten): 69,8% behandeld voor metastasen, acute nierschade bij 1,2% en een 30-dagenmortaliteit van 11,1% (Sears et al., JAMA Netw Open 2026).",
+   "tekst_en": "US practice (972 patients): 69.8% treated for metastases, acute kidney injury in 1.2% and a 30-day mortality of 11.1% (Sears et al., JAMA Netw Open 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "30-dagen"
+   ],
+   "kerngetallen": [
+    "30",
+    "11.1"
+   ],
+   "getallen": [
+    "972",
+    "69.8",
+    "1.2",
+    "30",
+    "11.1"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1001/jamanetworkopen.2026.27493",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2026.27493",
+    "titel": "Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 972
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "6e1ce3a1c5",
+   "kaart": "histotripsie",
+   "regel": 6,
+   "tekst_nl": "Meldingen bij de FDA in de eerste 24 maanden: ernstig letsel in 86% en overlijden in 14% van de histotripsiemeldingen, tegen 20% en 2% bij microwave- en RF-ablatie; passieve meldingen zonder noemer (Kundu et al., Radiology 2026).",
+   "tekst_en": "FDA reports in the first 24 months: serious injury in 86% and death in 14% of histotripsy reports, versus 20% and 2% for microwave and RF ablation; passive reports without a denominator (Kundu et al., Radiology 2026).",
+   "soort": "overig",
+   "tijdstip": [
+    "24 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "24",
+    "86",
+    "14",
+    "20",
+    "2"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.261687",
+    "url": "https://doi.org/10.1148/radiol.261687",
+    "titel": "Histotripsy versus Established Thermal Ablation Technologies: A Comparative Analysis of FDA MAUDE Adverse Event Reporting Patterns",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 506
    },
    "status": "geen_abstract"
   }
