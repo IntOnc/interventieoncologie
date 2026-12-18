@@ -442,10 +442,24 @@
       font-size:9pt;color:#444}
   }
   .printvoet{display:none}
+  .mdoblad{display:none}
+  .foot a{color:var(--muted);text-decoration:none;margin:0 8px} .foot a:hover{color:var(--brand);text-decoration:underline} .foot a:empty{display:none}
+  @media print{
+    body.print-mdo>*{display:none !important}
+    body.print-mdo>.mdoblad{display:block !important;font-size:9.6pt;line-height:1.38;color:#111}
+    .mdoblad .mb-kop{display:flex;justify-content:space-between;font-size:8.5pt;color:#555;border-bottom:1px solid #999;padding-bottom:4px;margin-bottom:8px}
+    .mdoblad h1{font-size:15pt;margin:0 0 8px;line-height:1.2}
+    .mdoblad h2{font-size:9pt;text-transform:uppercase;letter-spacing:.05em;color:#0b5563;margin:11px 0 4px;border-bottom:1px solid #ddd;padding-bottom:2px}
+    .mdoblad p{margin:0 0 5px} .mdoblad .mb-pos{font-size:10.5pt}
+    .mdoblad .mb-st{margin:0 0 6px;break-inside:avoid} .mdoblad .mb-m{font-size:8.5pt;color:#555}
+    .mdoblad .mb-tr{margin:0 0 2px} .mdoblad .mb-na{margin-top:6px}
+    .mdoblad .mb-voet{margin-top:12px;padding-top:5px;border-top:1px solid #999;font-size:8pt;color:#555}
+  }
   /* ── Styling dec 2026: panelen, tweeregelige rijen, rustiger labels ── */
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  .herkend{margin:10px 0 0;padding:9px 13px;border-radius:10px;background:var(--brand-soft);color:#24505a;font-size:12.5px;line-height:1.45} .herkend b{color:var(--brand)}
   .popbalk{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:12.5px;color:var(--muted);margin:2px 0 8px}
   .popbalk label{display:flex;align-items:center;gap:8px;flex-wrap:wrap} .popbalk b{color:var(--ink);font-size:14px;min-width:52px}
   .popbalk input[type=range]{width:180px;accent-color:var(--brand)} .popbalk select{border:1px solid var(--line);border-radius:7px;padding:4px 6px;background:#fff;font:inherit}
@@ -517,7 +531,9 @@
   #mustread .mrbadge{display:none}
   /* Publicatierij: titel boven, metaregel eronder; niets meer afgekapt */
   .pubrij .prkop{display:flex;flex-wrap:wrap;align-items:center;column-gap:7px;row-gap:4px}
-  .pubrij .ptitel{order:1;flex:1 1 100%;font-size:13px;line-height:1.38;font-weight:560}
+  .pubrij .ptitel{order:1;flex:1 1 100%;font-size:13px;line-height:1.4;font-weight:400;color:#2b3a4a}
+  .ptitel .kt{font-weight:620;color:var(--ink)} .ptitel .kt.nm{color:var(--brand)}
+  .poprij .ptitel{font-weight:400;color:#2b3a4a}
   .pubrij .pkaart{order:2}
   .pubrij .pmetawrap{order:3;flex:0 1 auto;flex-wrap:wrap;white-space:normal;overflow:visible;row-gap:3px}
   .pubrij .pdat{order:4;margin-left:auto;min-width:0;text-align:right}
@@ -583,7 +599,7 @@
   /* Publicatierij, dec 2026: één vaste opbouw overal */
   .pubrij{padding:10px 14px}
   .pubrij .pr-titel{display:flex;align-items:baseline;gap:6px}
-  .pubrij .ptitel{font-weight:650;font-size:13.5px;line-height:1.4;color:var(--ink);flex:1 1 auto;min-width:0;white-space:normal;
+  .pubrij .ptitel{font-weight:400;font-size:13.5px;line-height:1.42;color:#2b3a4a;flex:1 1 auto;min-width:0;white-space:normal;
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .pubrij.open .ptitel{-webkit-line-clamp:unset;display:block}
   .pubrij .prster{color:#c58a00;font-size:12px;flex:none;line-height:1}
@@ -640,6 +656,7 @@
   <section id="home">
     <div class="hero"><h1 data-i="h1"></h1><p data-i="sub"></p></div>
     <div class="search"><input id="q" type="text" data-ph="search" autocomplete="off" autocapitalize="off" spellcheck="false" oninput="applyFilters();renderSuggest()" onkeydown="if(event.key==='Escape')hideSuggest()" onblur="hideSuggest()"><button id="qclear" class="qclear" type="button" aria-label="Wis zoekopdracht" title="Wissen" onmousedown="event.preventDefault()" onclick="wisZoek()">×</button><div id="suggest" class="suggest"></div></div>
+    <div id="herkend" class="herkend" style="display:none"></div>
     <div id="enthits" class="pubblok" style="display:none"></div>
     <div id="pubhits" class="pubblok" style="display:none"></div>
     <div id="homecards" class="pubblok" style="display:none"></div>
@@ -767,9 +784,10 @@
     </div>
   </section>
 </main>
+<div id="mdoblad" class="mdoblad"></div>
 <div class="foot" style="padding-bottom:22px"><p data-i="foot" style="display:none"></p>
   <p><a href="#/nl/wijzigingen" id="wlink" onclick="event.preventDefault();showWijzig()"></a>
-     · <a href="#" id="fblink" onclick="event.preventDefault();openFeedback('','','','')"></a></p></div>
+     <a href="#" id="fblink" class="voetlink" onclick="event.preventDefault();openFeedback('','','','')"></a></p></div>
 
 <div class="fboverlay" id="fboverlay" style="display:none" onclick="if(event.target===this)sluitFeedback()">
   <div class="fbkaart" role="dialog" aria-modal="true" aria-labelledby="fb-kop">
@@ -812,8 +830,8 @@ let AUTEURS={}, INSTITUTEN={}, LANDEN={};
 const FEEDBACK_ENDPOINT='https://formspree.io/f/xaewyowj';
 const FEEDBACK_EMAIL='';
 let fbCtx={}, fbTijd=0;
-const FBT={nl:{kop:'Suggestie of correctie',over:'Over',type:'Soort',t_cor:'Correctie (iets klopt niet)',t_lit:'Literatuursuggestie',t_ov:'Overig',doi:'DOI of link (optioneel)',ber:'Je opmerking',naam:'Naam (optioneel)',mail:'E-mail (optioneel, voor terugkoppeling)',annul:'Annuleren',verstuur:'Versturen',bezig:'Versturen…',dank:'Dank je wel — je suggestie is verstuurd.',note:'Je bericht wordt beoordeeld en nagekeken bij de bron voordat er iets op de site verandert. Vul geen patiëntgegevens in.',sectie:'sectie',pub:'publicatie',algemeen:'deze kaart',fout:'Versturen lukte niet. Probeer het later opnieuw of mail ons.'},
-              en:{kop:'Suggestion or correction',over:'About',type:'Type',t_cor:'Correction (something is wrong)',t_lit:'Literature suggestion',t_ov:'Other',doi:'DOI or link (optional)',ber:'Your comment',naam:'Name (optional)',mail:'Email (optional, for follow-up)',annul:'Cancel',verstuur:'Send',bezig:'Sending…',dank:'Thank you — your suggestion has been sent.',note:'Your message is reviewed and checked against the source before anything on the site changes. Do not enter patient data.',sectie:'section',pub:'publication',algemeen:'this card',fout:'Sending failed. Please try again later or email us.'}};
+const FBT={nl:{kop:'Suggestie of correctie',over:'Over',type:'Soort',t_cor:'Correctie (iets klopt niet)',t_lit:'Literatuursuggestie',t_ov:'Overig',doi:'DOI of link (optioneel)',ber:'Je opmerking',naam:'Naam (optioneel)',mail:'E-mail (optioneel, voor terugkoppeling)',annul:'Annuleren',verstuur:'Versturen',bezig:'Versturen…',dank:'Dank je wel — je suggestie is verstuurd.',note:'Je bericht wordt beoordeeld en nagekeken bij de bron voordat er iets op de site verandert. Vul geen patiëntgegevens in.',sectie:'sectie',pub:'publicatie',algemeen:'deze behandeling',fout:'Versturen lukte niet. Probeer het later opnieuw of mail ons.'},
+              en:{kop:'Suggestion or correction',over:'About',type:'Type',t_cor:'Correction (something is wrong)',t_lit:'Literature suggestion',t_ov:'Other',doi:'DOI or link (optional)',ber:'Your comment',naam:'Name (optional)',mail:'Email (optional, for follow-up)',annul:'Cancel',verstuur:'Send',bezig:'Sending…',dank:'Thank you — your suggestion has been sent.',note:'Your message is reviewed and checked against the source before anything on the site changes. Do not enter patient data.',sectie:'section',pub:'publication',algemeen:'this treatment',fout:'Sending failed. Please try again later or email us.'}};
 function fbIcon(){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15V4a1 1 0 0 1 1-1h11l-2 4 2 4H5a1 1 0 0 0-1 1zM4 22v-7"/></svg>'; }
 function fbBtn(sectie,label,pubTitel,pubUrl){
   const lbl=lang==='nl'?'opmerking':'comment';
@@ -1163,7 +1181,7 @@ function toggleChip(type,key){
   if(wl){ wl.textContent=lang==='nl'?'Wat is er veranderd →':'What changed →'; wl.setAttribute('href','#/'+lang+'/wijzigingen'); }
   renderNav(); renderChips(); applyFilters();
   const kp=document.getElementById('kp-titel'), kps=document.getElementById('kp-sub');
-  if(kp){ kp.textContent=lang==='nl'?'Kaarten':'Cards';
+  if(kp){ kp.textContent=lang==='nl'?'Behandelingen':'Treatments';
     kps.textContent=lang==='nl'?'Alle behandelingen, te filteren op ziektebeeld, orgaan en techniek.'
                                :'Every treatment, filterable by disease, organ and technique.'; }
   const tp=document.getElementById('tp-titel'), tps=document.getElementById('tp-sub');
@@ -1173,7 +1191,7 @@ function toggleChip(type,key){
 }
 // ---- Autocomplete ----
 function suggestPool(){
-  const catDis=lang==='nl'?'Ziektebeeld':'Condition', catOrg=lang==='nl'?'Orgaan':'Organ', catTech=lang==='nl'?'Techniek':'Technique', catCard=lang==='nl'?'Kaart':'Card';
+  const catDis=lang==='nl'?'Ziektebeeld':'Condition', catOrg=lang==='nl'?'Orgaan':'Organ', catTech=lang==='nl'?'Techniek':'Technique', catCard=lang==='nl'?'Behandeling':'Treatment';
   const pool=[];
   Object.values(DISEASES).forEach(d=>pool.push({t:d[lang],c:catDis}));
   Object.values(ORGANS).forEach(o=>pool.push({t:o[lang],c:catOrg}));
@@ -1247,10 +1265,28 @@ function kortSam(html){
   // (Deze tekst verschijnt pas bij uitklappen, dus de lengte is geen bezwaar.)
   return segLijnen(html||'');
 }
+// Kerntermen in een titel subtiel accentueren: de behandelingen, de studienaam en de grootte.
+// De rest van de titel staat in gewone dikte, zodat een lange lijst rustiger leest.
+const KT_RX=new RegExp('('+[
+  '(?:thermal |percutaneous |microwave |radiofrequency |stereotactic |local(?:ised)? |image-guided )*(?:ablation|ablative therap(?:y|ies))','thermoablation','cryoablation','cryotherapy','microwave','radiofrequency',
+  'irreversible electroporation','electrochemotherapy','histotripsy',
+  '(?:surgical |hepatic |liver |partial )?(?:resection|hepatectomy|nephrectomy|lobectomy|metastasectomy)','surgery','transplantation',
+  'stereotactic (?:ablative )?(?:body )?(?:radiotherapy|radiation therapy)','radiotherapy','radiation therapy','SBRT','SABR','brachytherapy',
+  '(?:transarterial |transcatheter arterial |drug-eluting bead )*(?:chemoembolization|chemoembolisation|radioembolization|radioembolisation|embolization|embolisation)','selective internal radi(?:ation|o)\\s?therapy','TACE','TARE','SIRT','DEB-TACE',
+  'hepatic arter(?:y|ial) infusion(?: pump)?(?: chemotherapy)?','percutaneous hepatic perfusion','chemosaturation','portal vein embolization','hepatic vein embolization',
+  'vertebroplasty','kyphoplasty','cementoplasty','vertebral augmentation','screw fixation','neurolysis','stent(?:ing|s)?','drainage','nephrostomy','gastrostomy','biopsy',
+  'systemic (?:chemo)?therapy','chemotherapy','sorafenib','immunotherapy','active surveillance'
+].join('|')+')','gi');
+const KT_NAAM=/\(([A-Z][A-Za-z0-9]*[A-Z0-9][A-Za-z0-9\-]*(?: [0-9IVX]+)?(?:,? [A-Z][A-Za-z0-9\-]+ ?[0-9]*)?)\)/g;   // (COLLISION), (EORTC 40004, CLOCC)
+const KT_MAAT=/((?:[≤≥<>]\s?|up to |smaller than |larger than )?\d+(?:[.,]\d+)?(?:\s?[-–]\s?\d+(?:[.,]\d+)?)?\s?cm)\b/gi;
+function accentTitel(t){
+  t=String(t==null?'':t); if(/<[a-z]/i.test(t)) return t;
+  return t.replace(KT_RX,'<b class="kt">$1</b>').replace(KT_NAAM,'(<b class="kt nm">$1</b>)').replace(KT_MAAT,'<b class="kt">$1</b>');
+}
 function pubRij(x){
   const blad=(x.venue||'').replace(/\s*·\s*(?:[A-Za-zÀ-ÿ]{3,9}\.?\s+)?\d{4}\s*$/,'').replace(/\s*·\s*$/,'').trim();
   const naarPub=lang==='nl'?'Naar publicatie ↗':'View publication ↗';
-  const naarKaart=lang==='nl'?'Naar de kaart →':'Open the card →';
+  const naarKaart=lang==='nl'?'Naar de stand van zaken →':'Open the overview →';
   const v=VGL&&vglVan(x.url);
   const mr=isMustRead(x.rij)?`<span class="prster" title="${lang==='nl'?'Must read: sterke, recente evidence':'Must read: strong, recent evidence'}">★</span>`:'';
   const autL=x.aut||autUitData(x.url);
@@ -1260,7 +1296,7 @@ function pubRij(x){
   const dot=isOverzicht(x.rij)?'':scorePil(x.rij);
   return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" title="${x.kaart}"
     onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
-    <div class="pr-titel">${mr}<span class="ptitel">${x.titel}</span>${x.flag||''}</div>
+    <div class="pr-titel">${mr}<span class="ptitel">${accentTitel(x.titel)}</span>${x.flag||''}</div>
     <div class="pr-meta">
       <span class="pr-links">${dot}${v?`<span class="prvgl" title="${NE('Vergelijkt','Compares')} ${paarNaam(v)}">⇄ ${paarNaam(v)}</span><span class="sp">·</span>`:''}${links}</span>
       <span class="pr-rechts">${x.kort?`<span class="pkaart ${x.soort}">${x.kort}</span>`:''}<span class="pdat">${datumLabel(x.sk)}</span></span>
@@ -1412,7 +1448,7 @@ function renderNieuwste(){
     box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleNieuwste()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleNieuwste()}">${kop} <span class="evhint">${totaal.length} ${woord}</span><span class="klapchev" aria-hidden="true"></span></div>`;
     return;
   }
-  const hint=(lang==='nl'?'over alle kaarten heen, nieuwste eerst':'across all cards, newest first')+` · ${totaal.length} ${woord}`;
+  const hint=(lang==='nl'?'over alle behandelingen heen, nieuwste eerst':'across all treatments, newest first')+` · ${totaal.length} ${woord}`;
   const start=startAantal();
   const meer=lang==='nl'?'alle publicaties →':'all publications →';
   box.innerHTML=klapkopOpen(kop, hint, 'toggleNieuwste')
@@ -1437,11 +1473,26 @@ function wisZoek(){
   const v=document.getElementById('q');
   v.value=''; hideSuggest(); applyFilters(); v.focus();
 }
+let herkend={};
+function huidigeZoek(){ const v=document.getElementById('q'); return v&&v.value.trim(); }
 function applyFilters(){
   const veld=document.getElementById('q');
   const zoekBox=veld.closest('.search');
   if(zoekBox) zoekBox.classList.toggle('heeft', !!veld.value.trim());
-  const q=(veld.value||'').toLowerCase().trim();
+  let q=(veld.value||'').toLowerCase().trim();
+  // herken een beschreven situatie: grootte en aantal laesies (alleen in de browser; niets wordt verstuurd of bewaard)
+  herkend={};
+  q=q.replace(/(\d+(?:[.,]\d+)?)\s?(cm|mm)\b/,(m,v,e)=>{ let g=parseFloat(v.replace(',','.')); if(e==='mm') g=g/10; if(g>=0.3&&g<=15){ herkend.g=Math.round(g*2)/2; herkend.gt=String(g).replace('.',lang==='nl'?',':'.')+' cm'; } return ' '; });
+  q=q.replace(/\b(\d{1,2}|een|één|twee|drie|vier|vijf|one|two|three|four|five|solitaire?|solitary|single)\s?(?:x\s)?(laesies?|lesions?|metastasen|metastases|metastase|tumoren|tumou?rs?|haarden|haard|nodules?)\b/,(m,v)=>{
+    const W={een:1,'één':1,twee:2,drie:3,vier:4,vijf:5,one:1,two:2,three:3,four:4,five:5,solitair:1,solitaire:1,solitary:1,single:1}; const n=W[v]||parseInt(v,10);
+    if(n){ herkend.n=n; } return ' '+(/metasta/.test(m)?'metastasen':'')+' '; });
+  q=q.trim();
+  if(herkend.g) popF.g=Math.min(8,herkend.g);
+  if(herkend.n) popF.n=herkend.n<=3?herkend.n:(herkend.n<=5?5:9);
+  const hb=document.getElementById('herkend');
+  if(hb){ if(herkend.g||herkend.n){ hb.style.display='';
+      hb.innerHTML=`<b>${NE('Herkend','Recognised')}:</b> ${[herkend.gt,herkend.n?herkend.n+' '+NE(herkend.n===1?'laesie':'laesies',herkend.n===1?'lesion':'lesions'):''].filter(Boolean).join(' · ')}. ${NE('Open een behandeling om te zien welke studies deze situatie onderzochten.','Open a treatment to see which studies included this situation.')}`; }
+    else hb.style.display='none'; }
   const tokens=q?q.split(/\s+/):[];
   const matches=INDEX.filter(c=>{
     if(selDis.size && !c.dis.some(d=>selDis.has(d))) return false;
@@ -1468,7 +1519,7 @@ function applyFilters(){
   list.innerHTML=kaartHTML;
   document.getElementById('noresults').style.display=matches.length?'none':'block';
   const n=matches.length;
-  document.getElementById('resultcount').textContent = lang==='nl'?`${n} kaart${n===1?'':'en'}`:`${n} card${n===1?'':'s'}`;
+  document.getElementById('resultcount').textContent = lang==='nl'?`${n} behandeling${n===1?'':'en'}`:`${n} treatment${n===1?'':'s'}`;
   const ka=document.getElementById('kaartaantal');
   if(ka) ka.textContent = lang==='nl'?`${n} van ${INDEX.length}`:`${n} of ${INDEX.length}`;
   labelFacetKnop();
@@ -1483,7 +1534,7 @@ function applyFilters(){
   const hc=document.getElementById('homecards');
   if(hc){
     if(zoekt && matches.length){
-      const kop=lang==='nl'?'Kaarten die hierop passen':'Matching cards';
+      const kop=lang==='nl'?'Behandelingen die hierop passen':'Matching treatments';
       hc.innerHTML=`<div class="blokkop">${kop} <span class="evhint">${matches.length}</span></div>`+kaartHTML;
       hc.style.display='block';
     } else { hc.style.display='none'; hc.innerHTML=''; }
@@ -1581,7 +1632,7 @@ function renderTechTiles(){
   if(!el) return;
   el.innerHTML=TECHPAGES.map(tp=>{
     const d=tp[lang], n=techCards(tp).length;
-    const word=lang==='nl'?(n===1?'kaart':'kaarten'):(n===1?'card':'cards');
+    const word=lang==='nl'?(n===1?'behandeling':'behandelingen'):(n===1?'treatment':'treatments');
     return `<div class="techtile" onclick="showTech('${tp.id}')"><b>${d.title}</b><span class="tsub">${d.lead}</span><span class="tcount">${n} ${word}</span></div>`;
   }).join('');
 }
@@ -1623,10 +1674,10 @@ function renderCard(){
   document.getElementById('c-lim').innerHTML=d.lim.map(x=>`<li>${x}</li>`).join('');
   document.getElementById('c-alts').innerHTML='<ul class="crit">'+d.alts.map(a=>{
     const doel=altKaart(a[0]);
-    const naar=lang==='nl'?'naar de kaart':'open the card';
+    const naar=lang==='nl'?'naar de stand van zaken':'open the overview';
     return `<li><b>${a[0]}</b>: ${a[1]}`+(doel?` <a class="altlink" href="${hashVan('kaart',doel)}">${naar} →</a>`:'')+'</li>';
   }).join('')+'</ul>';
-  document.getElementById('c-deel').innerHTML+=' '+fbBtn('','','','');
+  document.getElementById('c-deel').innerHTML+=' '+fbBtn('','','','')+` <button class="fbknop" type="button" onclick="mdoBlad()" title="${NE('Eén A4 met de kern, om af te drukken of als pdf te bewaren','One page with the essentials, to print or save as PDF')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg><span>${NE('A4 voor het MDO','One-page summary')}</span></button>`;
   renderSecnav(); renderVerwant(); plaatsSectieKnoppen();
   document.getElementById('c-editorial').innerHTML=d.editorial;
   const pv=document.getElementById('printvoet');
@@ -1668,7 +1719,7 @@ function renderVerwant(){
   const kaarten=INDEX.filter(c=>c.id!==current && score(c)>0)
       .sort((a,b)=>score(b)-score(a)).slice(0,8);
   const paginas=(TECHPAGES||[]).filter(tp=>tp.techs && tp.techs.some(t=>hier.tech.includes(t)));
-  document.getElementById('c-relkop').textContent = lang==='nl'?'Verwante kaarten en technieken':'Related cards and techniques';
+  document.getElementById('c-relkop').textContent = lang==='nl'?'Verwante behandelingen en technieken':'Related treatments and techniques';
   const a=kaarten.map(c=>`<a href="${hashVan('kaart',c.id)}">${CARDS[c.id][lang].title}</a>`).join('');
   const b=paginas.map(tp=>`<a class="tech" href="${hashVan('techniek',tp.id)}">${tp[lang].title}</a>`).join('');
   document.getElementById('c-rel').innerHTML=`<div class="rel">${a}${b}</div>`;
@@ -1687,12 +1738,12 @@ function naarSectie(id){
   const y=el.getBoundingClientRect().top+window.scrollY-100;
   window.scrollTo({top:y,behavior:'smooth'});
 }
-function showCard(id,zonderRoute){current=id;renderCard();verbergAlles();huidigePagina='kaarten';renderNav();document.getElementById('detail').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('kaart',id);else zetMeta('kaart',id);}
+function showCard(id,zonderRoute){current=id;renderCard();verbergAlles();huidigePagina='kaarten';renderNav();document.getElementById('detail').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('kaart',id);else zetMeta('kaart',id); if((herkend.g||herkend.n)&&huidigeZoek()){ setTimeout(()=>{ renderPop(); if(document.getElementById('sec-pop').style.display!=='none') naarSectie('sec-pop'); },250); } }
 function showHome(zonderRoute){ toonPagina('start',zonderRoute); }
 
 // ── Navigatie tussen de hoofdpagina's ────────────────────────────────
 const PAGINAS=[['start','Start','Home'],['literatuur','Literatuur','Literature'],
-               ['kaarten','Kaarten','Cards'],['technieken','Technieken','Techniques'],['trials','Trials','Trials'],
+               ['kaarten','Behandelingen','Treatments'],['technieken','Technieken','Techniques'],['trials','Trials','Trials'],
                ['wijzigingen','Wijzigingen','Changes']];
 let huidigePagina='start';
 function renderNav(){
@@ -1723,7 +1774,7 @@ function toonPagina(id,zonderRoute){
     const h=id==='start'?('#/'+lang):('#/'+lang+'/'+id);
     if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); }
   }
-  const t={start:'', literatuur:(lang==='nl'?'Literatuur':'Literature'), kaarten:(lang==='nl'?'Kaarten':'Cards'),
+  const t={start:'', literatuur:(lang==='nl'?'Literatuur':'Literature'), kaarten:(lang==='nl'?'Behandelingen':'Treatments'),
            technieken:(lang==='nl'?'Technieken':'Techniques'), trials:'Trials', wijzigingen:(lang==='nl'?'Wat is er veranderd':'What changed')}[id];
   document.title=(t?t+' · ':'')+(lang==='nl'?'Interventie Oncologie · de evidence achter interventieradiologie'
                                              :'Interventie Oncologie · the evidence behind interventional radiology');
@@ -1735,13 +1786,13 @@ function toggleGewijzigd(){ gewijzigdOpen=!gewijzigdOpen; renderGewijzigd(); }
 async function renderGewijzigd(){
   const box=document.getElementById('gewijzigd'); if(!box) return;
   if(gewijzigdOpen===null) gewijzigdOpen=!isMobiel();
-  const kop=lang==='nl'?'Laatste wijzigingen aan de kaarten':'Latest changes to the cards';
+  const kop=lang==='nl'?'Laatste wijzigingen':'Latest changes';
   const meer=lang==='nl'?'alle wijzigingen →':'all changes →';
   if(!gewijzigdOpen){
     box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleGewijzigd()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleGewijzigd()}">${kop}<span class="klapchev" aria-hidden="true"></span></div>`;
     return;
   }
-  const kopH=klapkopOpen(kop, lang==='nl'?'per kaart, met datum':'per card, dated', 'toggleGewijzigd');
+  const kopH=klapkopOpen(kop, lang==='nl'?'per behandeling, met datum':'per treatment, dated', 'toggleGewijzigd');
   if(!wijzigCache){
     try{
       const r=await fetch('wijzigingen.json?v='+Date.now());
@@ -1861,7 +1912,7 @@ function renderLitFilters(alles){
       ${opt('alles',L('alles','all'),lpFilters.periode)}${opt('12',L('laatste 12 maanden','last 12 months'),lpFilters.periode)}
       ${opt('24',L('laatste 2 jaar','last 2 years'),lpFilters.periode)}${opt('60',L('laatste 5 jaar','last 5 years'),lpFilters.periode)}</select></label>
     <label>${L('Onderwerp','Topic')}<select onchange="lpZet('kaart',this.value)">
-      ${opt('',L('alle kaarten','all cards'),lpFilters.kaart)}${kaarten.map(k=>opt(k[0],k[1],lpFilters.kaart)).join('')}</select></label>
+      ${opt('',L('alle behandelingen','all treatments'),lpFilters.kaart)}${kaarten.map(k=>opt(k[0],k[1],lpFilters.kaart)).join('')}</select></label>
     <label>${L('Tijdschrift','Journal')}<select onchange="lpZet('blad',this.value)">
       ${opt('',L('alle tijdschriften','all journals'),lpFilters.blad)}${bladen.map(b=>opt(b,b,lpFilters.blad)).join('')}</select></label>
     ${landen.length?`<label>${L('Land','Country')}<select onchange="lpZet('land',this.value)">
@@ -2050,8 +2101,8 @@ const WTYPE={
   bijgewerkt:{nl:'gecorrigeerd',en:'corrected',kl:'latest'},
   verwijderd:{nl:'verwijderd',en:'removed',kl:''},
   richtlijn:{nl:'richtlijn',en:'guideline',kl:'guide'},
-  tekst:{nl:'kaarttekst',en:'card text',kl:'ongoing'},
-  nieuw:{nl:'nieuwe kaart',en:'new card',kl:'core'}};
+  tekst:{nl:'tekst herzien',en:'text revised',kl:'ongoing'},
+  nieuw:{nl:'nieuwe behandeling',en:'new treatment',kl:'core'}};
 // Een wijziging komt "uit de literatuur" als er een publicatie of richtlijn achter zit:
 // een toegevoegde/verwijderde publicatie of richtlijn, een nieuwe kaart, of een
 // tekstwijziging die op nieuwe literatuur in dezelfde ronde steunt. Puur redactionele
@@ -2093,13 +2144,13 @@ function watVeranderd(r){
     guides:{nl:'de richtlijnen',en:'the guidelines'}};
   const waar=L[r.lijst]?L[r.lijst][lang]:(lang==='nl'?'de literatuurlijst':'the reference list');
   if(r.type==='toegevoegd'||r.type==='richtlijn')
-    return lang==='nl'?`Toegevoegd aan ${waar} van de kaart ${naam}.`
+    return lang==='nl'?`Toegevoegd aan ${waar} van ${naam}.`
                       :`Added to ${waar} of the ${naam} card.`;
   if(r.type==='verwijderd')
-    return lang==='nl'?`Verwijderd uit ${waar} van de kaart ${naam}.`
+    return lang==='nl'?`Verwijderd uit ${waar} van ${naam}.`
                       :`Removed from ${waar} of the ${naam} card.`;
   if(r.type==='bijgewerkt')
-    return lang==='nl'?`De gegevens van deze publicatie op de kaart ${naam} zijn gecorrigeerd.`
+    return lang==='nl'?`De gegevens van deze publicatie bij ${naam} zijn gecorrigeerd.`
                       :`The details of this publication on the ${naam} card were corrected.`;
   if(r.type==='tekst'){
     const FL={bl:{nl:'inleiding',en:'introduction'},crit:{nl:'wanneer geschikt',en:'when suitable'},
@@ -2108,13 +2159,13 @@ function watVeranderd(r){
     const secs=(r.velden||[]).map(f=>FL[f]?FL[f][lang]:f);
     const secTxt=secs.length?` (${secs.join(', ')})`:'';
     if(r.naaraanleiding&&r.naaraanleiding.length)
-      return lang==='nl'?`De kaarttekst van ${naam}${secTxt} is aangepast naar aanleiding van nieuwe literatuur:`
+      return lang==='nl'?`De tekst van ${naam}${secTxt} is aangepast naar aanleiding van nieuwe literatuur:`
                         :`The card text of ${naam}${secTxt} was updated in response to new literature:`;
-    return lang==='nl'?`De kaarttekst van ${naam}${secTxt} is herzien.`
+    return lang==='nl'?`De tekst van ${naam}${secTxt} is herzien.`
                       :`The card text of ${naam}${secTxt} was revised.`;
   }
   if(r.type==='nieuw')
-    return lang==='nl'?`Nieuwe kaart ${naam} aan de site toegevoegd.`
+    return lang==='nl'?`Nieuwe behandeling ${naam} aan de site toegevoegd.`
                       :`New card ${naam} added to the site.`;
   return '';
 }
@@ -2153,8 +2204,8 @@ function diffHTML(r){
 async function renderWijzig(){
   document.getElementById('w-titel').textContent=lang==='nl'?'Wat is er veranderd':'What changed';
   document.getElementById('w-sub').textContent=lang==='nl'
-    ? 'Elke wijziging aan de kaarten op basis van nieuwe literatuur, afgeleid uit het archief van de site.'
-    : 'Every change to the cards driven by new literature, derived from the site archive.';
+    ? 'Elke wijziging aan de teksten op basis van nieuwe literatuur, afgeleid uit het archief van de site.'
+    : 'Every change to the texts driven by new literature, derived from the site archive.';
   const lijst=document.getElementById('w-lijst');
   if(!wijzigCache){
     lijst.innerHTML=`<p class="refs">${lang==='nl'?'Bezig met ophalen…':'Loading…'}</p>`;
@@ -2183,7 +2234,7 @@ async function renderWijzig(){
   const rijenW=[];
   Object.keys(perMaand).sort().reverse().forEach(k=>perMaand[k].forEach((r,i)=>{ rijenW.push((i===0?`<div class="maandkop">${maandnaam(k)} <span class="evhint">${perMaand[k].length}</span></div>`:'')+(()=>{
       const naarPub=lang==='nl'?'Naar publicatie ↗':'View publication ↗';
-      const naarKaart=lang==='nl'?'Naar de kaart →':'Open the card →';
+      const naarKaart=lang==='nl'?'Naar de stand van zaken →':'Open the overview →';
       const lit=(r.type!=='nieuw'&&r.type!=='verwijderd')?wijzigLit(r):null;
       const bronLink=r.bron?`<a href="${r.bron}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${naarPub}</a>`:'';
       const kaartLink=CARDS[r.kaart]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${r.kaart}')">${naarKaart}</a>`:'';
@@ -2274,7 +2325,7 @@ function renderPop(alleenLijst){
     const label=v.gmax?((v.gmin?cm(v.gmin).replace(' cm','')+'–':'≤ ')+cm(v.gmax)):(NE('gemiddeld ','mean ')+cm(v.gmed));
     const st=r.o===true?['in',NE('onderzocht','included')]:r.o===false?['uit',NE('buiten de studie','outside the study')]:['onb',NE('grens onbekend','limit unknown')];
     return `<div class="poprij ${st[0]}" role="button" tabindex="0" onclick="klapUit(this)" onkeydown="if(event.key==='Enter'){klapUit(this)}">
-      <div class="pop-t"><span class="ptitel">${p[0]}</span></div>
+      <div class="pop-t"><span class="ptitel">${accentTitel(p[0])}</span></div>
       <div class="pop-m">${kernChip(p)}<span class="pmeta">${label}${v.nmax?` · ${NE('max.','max.')} ${v.nmax} ${NE(v.nmax===1?'laesie':'laesies',v.nmax===1?'lesion':'lesions')}`:''}</span><span class="pop-st">${st[1]}</span></div>
       <div class="pop-as"><span class="pop-b" style="left:${van}%;width:${Math.max(0,tot-van)}%"></span>${v.gmed?`<span class="pop-d" style="left:${pct(v.gmed)}%" title="${NE('gemiddelde of mediaan','mean or median')}"></span>`:''}<span class="pop-k" style="left:${pct(g)}%"></span></div>
       <div class="prsam">${(v.bewijs||[]).length?`<div><b>${NE('Uit de publicatie','From the publication')}:</b> “…${hesc(v.bewijs[0])}…”</div>`:''}
@@ -2369,6 +2420,34 @@ function renderVergelijk(){
 
 // ── Trial radar ──────────────────────────────────────────────────────
 let RADAR=null, radarF={baan:'open',organ:'',nl:false,rct:false};
+// MDO-blad: één A4 met vaste inhoud per behandeling (geen patiëntgegevens), via de afdrukfunctie van de browser
+async function mdoBlad(){
+  const d=CARDS[current][lang]; await laadRadar();
+  const zonder=h=>String(h||'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+  const seg=(h,naam)=>{ const m=String(h||'').match(new RegExp('<b>\\s*(?:'+naam+')\\s*:?\\s*</b>([\\s\\S]*?)(?=<b>|$)','i')); const t=m?zonder(m[1]):''; return t?t.charAt(0).toUpperCase()+t.slice(1):''; };
+  const positie=zonder(String(d.bl).split(/\n\s*\n|<\/p>/)[0]);
+  const studies=litAlles().filter(x=>x.k!=='ongoing'&&!isOverzicht(x.p)).map(x=>({x,b:bewijs(x.p)})).filter(r=>r.b)
+    .sort((a,b)=>b.b.score-a.b.score||b.x.p[4]-a.x.p[4]).slice(0,3);
+  const gl=(d.guides||[]).slice().sort((a,b)=>(b[4]||0)-(a[4]||0)).slice(0,2);
+  const STERK={rct3:1,rct:1,meta_rct:1,meta:1};
+  const na=gl[0]&&Number(gl[0][4])?litAlles().filter(x=>x.k!=='ongoing'&&((x.p[6]&&STERK[x.p[6].d])||(VGL&&vglVan(x.p[2])))&&Number(x.p[4])>Number(gl[0][4])):[];
+  const trials=(RADAR&&RADAR.trials||[]).filter(t=>t.kaarten.includes(current)&&t.baan==='open'&&t.nl_centra.length).slice(0,4);
+  const blad=document.getElementById('mdoblad');
+  blad.innerHTML=`<div class="mb-kop"><span>InterventieOncologie.nl · ${NE('stand van zaken','state of the evidence')}</span><span>${new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB',{day:'numeric',month:'long',year:'numeric'})}</span></div>
+    <h1>${d.title}</h1>
+    <h2>${NE('Positie','Position')}</h2><p class="mb-pos">${positie}</p>
+    <h2>${NE('Sterkste studies','Strongest studies')}</h2>
+    ${studies.map(r=>{ const p=r.x.p; return `<div class="mb-st"><b>${zonder(p[0])}</b><div class="mb-m">${[p[5],zonder(kernChip(p)),zonder(p[1])].filter(Boolean).join(' · ')}</div><div>${seg(p[3],'Resultaten|Results')||zonder(p[3]).slice(0,300)}</div></div>`; }).join('')||`<p>${NE('Geen studies met een bewijsscore.','No scored studies.')}</p>`}
+    <h2>${NE('Richtlijnen','Guidelines')}</h2>
+    ${gl.map(g=>`<div class="mb-st"><b>${zonder(g[0])}</b>${g[4]?` <span class="mb-m">(${datumLabel(g[4])})</span>`:''}<div>${seg(g[3],'Standpunt|Position|Aanbeveling|Recommendation')||zonder(g[3]).slice(0,260)}</div></div>`).join('')||'<p>–</p>'}
+    ${na.length?`<p class="mb-na"><b>${NE('Sinds de nieuwste richtlijn','Since the latest guideline')}:</b> ${na.length} ${NE('sterke of vergelijkende studies verschenen, waaronder','strong or comparative studies published, including')} ${na.slice(0,3).map(x=>zonder(x.p[0]).slice(0,90)+(x.p[5]?' ('+x.p[5]+')':'')).join('; ')}.</p>`:''}
+    ${trials.length?`<h2>${NE('Open trials met een Nederlands centrum','Recruiting trials with a Dutch site')}</h2>${trials.map(t=>`<div class="mb-tr"><b>${hesc(t.acroniem||t.titel)}</b> · ${t.nct} · ${hesc(t.nl_centra.slice(0,3).join(', '))}</div>`).join('')}`:''}
+    <div class="mb-voet">${NE('Samenvatting van gepubliceerde literatuur en richtlijnen; geen advies voor een individuele patiënt en geen vervanging van klinisch oordeel of lokale protocollen.','Summary of published literature and guidelines; not advice for an individual patient and no substitute for clinical judgement or local protocols.')}<br>www.interventieoncologie.nl/kaart/${current}/ · ${NE('laatst herzien','last reviewed')}: ${zonder((INDEX.find(c=>c.id===current)||{sub:{}}).sub[lang]||'').split('·').pop().replace(/^\s*(herzien|reviewed)\s*/i,'').trim()}</div>`;
+  document.body.classList.add('print-mdo');
+  const klaar=()=>{ document.body.classList.remove('print-mdo'); window.removeEventListener('afterprint',klaar); };
+  window.addEventListener('afterprint',klaar);
+  setTimeout(()=>window.print(),80);
+}
 async function laadRadar(){
   if(RADAR) return RADAR;
   try{ const r=await fetch('data/radar.json?v='+(document.getElementById('bijgewerkt')||{}).textContent); if(r.ok) RADAR=await r.json(); }catch(e){}
@@ -2412,7 +2491,7 @@ async function renderRadar(){
         <div><b>Status:</b> ${t.status.toLowerCase().replace(/_/g,' ')}${t.start?' · start '+maandJaar(t.start):''}${t.primair_klaar?' · '+NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):''}
           · ${NE('registratie bijgewerkt ','registration updated ')}${maandJaar(t.laatste_update)}${t.verouderd?` <span class="trwaarsch">${NE('al ruim twee jaar niet bijgewerkt','not updated for over two years')}</span>`:''}</div>
         <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a> ${fbBtn('trial','Trial',(t.acroniem||t.titel||'')+' ('+t.nct+')','https://clinicaltrials.gov/study/'+t.nct)}
-        ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de kaart →','Open the card →')}</a>`:''}</span>
+        ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de stand van zaken →','Open the overview →')}</a>`:''}</span>
       </div></div>`;
   });
   box.innerHTML=rijenR.length?pagineer('radar',rijenR,JSON.stringify(radarF)+lang,25):leeg;
@@ -2465,7 +2544,7 @@ function hoverInhoud(el){
     const plek=[v.s,landNaam(v.l)].filter(Boolean).join(' · ');
     const top=v.a.slice(0,3).map(p=>WEB.pers[p]?WEB.pers[p][0]:'').filter(Boolean);
     return `<div class="hk-k">${NE('Instituut','Institution')}${plek?' · '+hesc(plek):''}</div><div class="hk-n">${hesc(v.n)}</div>
-      <div class="hk-c"><span><b>${v.p.length}</b>${NE('publicaties','publications')}</span><span><b>${v.k.length}</b>${NE('kaarten','cards')}</span><span><b>${v.a.length}</b>${NE('auteurs','authors')}</span></div>
+      <div class="hk-c"><span><b>${v.p.length}</b>${NE('publicaties','publications')}</span><span><b>${v.k.length}</b>${NE('behandelingen','treatments')}</span><span><b>${v.a.length}</b>${NE('auteurs','authors')}</span></div>
       <div class="hk-s">${v.k.slice(0,4).map(kaartKort).map(hesc).join(', ')}${v.k.length>4?' …':''}</div>
       ${top.length?`<div class="hk-s">${NE('Onder meer','Including')}: ${top.map(hesc).join(', ')}</div>`:''}
       <a href="#/${lang}/instituut/${el.dataset.i}">${NE('Bekijk instituut','View institution')} →</a>`; }
@@ -2520,9 +2599,9 @@ function showInstituut(id,zonderRoute){
   doelEl.innerHTML=`<div class="doc-head"><h2>${hesc(v.n)}</h2><div class="meta"><span class="pill">${NE('Instituut','Institution')}${plek?' · '+hesc(plek):''}</span></div></div>
     <div class="sec">
       ${v.o.length?`<p style="font-size:13px;color:var(--muted);margin:0">${NE('Inclusief','Including')}: ${v.o.map(hesc).join(', ')}</p>`:''}
-      <div class="inst-stats"><div><b>${telUniek(v.p)}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${v.k.length}</b>${NE('kaarten','cards')}</div><div><b>${aut.length}</b>${NE('auteurs','authors')}</div></div>
+      <div class="inst-stats"><div><b>${telUniek(v.p)}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${v.k.length}</b>${NE('behandelingen','treatments')}</div><div><b>${aut.length}</b>${NE('auteurs','authors')}</div></div>
     </div>
-    <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${v.k.map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
+    <div class="sec"><h4>${NE('Behandelingen','Treatments')}</h4>${v.k.map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
     <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(v.p)}</div>
     <div class="sec"><h4>${NE('Auteurs van dit instituut','Authors from this institution')}</h4><div class="inst-aut">${aut.map(a=>`<div><span class="ent" tabindex="0" data-p="${hesc(a.p)}">${hesc(a.n)}</span> <span style="color:var(--muted);font-size:12px">${a.hier}</span></div>`).join('')}</div></div>
     <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Telt alleen publicaties die op deze site staan, niet de hele productie van het instituut. Affiliaties volgens OpenAlex; klopt er iets niet, meld het dan.','Counts only publications on this site, not the institution\'s full output. Affiliations from OpenAlex; if something is wrong, let us know.')} ${fbBtn('profiel',NE('Instituut','Institution'),v.n,location.href)}</div>`;
@@ -2585,9 +2664,9 @@ function showAuteur(id,zonderRoute){
   const inst=p[2].map(i=>WEB.inst[i]?`<a class="inst-chip" href="#/${lang}/instituut/${i}">${hesc(WEB.inst[i].n)}</a>`:'').join('');
   const nPub=telUniek(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)));
   doelEl.innerHTML=`<div class="doc-head"><div class="crumb">${NE('Auteur','Author')}${p[1]?` · <a href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID ↗</a>`:''}</div><h2>${hesc(p[0])}</h2>
-      <div class="inst-stats"><span><b>${nPub}</b>${nPub===1?NE('publicatie','publication'):NE('publicaties','publications')}</span><span><b>${p[4].length}</b>${p[4].length===1?NE('kaart','card'):NE('kaarten','cards')}</span><span><b>${p[2].length}</b>${p[2].length===1?NE('instituut','institution'):NE('instituten','institutions')}</span></div></div>
+      <div class="inst-stats"><span><b>${nPub}</b>${nPub===1?NE('publicatie','publication'):NE('publicaties','publications')}</span><span><b>${p[4].length}</b>${p[4].length===1?NE('behandeling','treatment'):NE('behandelingen','treatments')}</span><span><b>${p[2].length}</b>${p[2].length===1?NE('instituut','institution'):NE('instituten','institutions')}</span></div></div>
     ${inst?`<div class="sec"><h4>${NE('Instituten','Institutions')}</h4><div class="chiprij">${inst}</div></div>`:''}
-    <div class="sec"><h4>${NE('Kaarten','Cards')}</h4><div class="chiprij">${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}" title="${hesc(kaartNaam(k))}">${hesc(kaartKort(k))}</a>`).join('')}</div></div>
+    <div class="sec"><h4>${NE('Behandelingen','Treatments')}</h4><div class="chiprij">${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}" title="${hesc(kaartNaam(k))}">${hesc(kaartKort(k))}</a>`).join('')}</div></div>
     <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)),k=>{ const w=WEB.pubs[k]; const i=w.findIndex(a=>a[0]===id); return i<0?'':(i===0?NE('eerste auteur','first author'):i===w.length-1?NE('laatste auteur','last author'):NE(`auteur ${i+1} van ${w.length}`,`author ${i+1} of ${w.length}`)); })}</div>
     <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Alleen publicaties die op deze site staan. Gegevens volgens OpenAlex; klopt er iets niet, meld het dan.','Only publications on this site. Data from OpenAlex; if something is wrong, let us know.')} ${fbBtn('profiel',NE('Auteur','Author'),p[0],location.href)}</div>`;
   document.title=p[0]+' · Interventie Oncologie';
