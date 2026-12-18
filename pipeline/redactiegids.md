@@ -167,6 +167,14 @@ Bold alleen het uitkomstcijfer. Zet in de `results`-regels alleen het
 uitkomstgetal tussen `<b>...</b>`, niet halve zinnen. Dat houdt de sectie
 scanbaar.
 
+Een resultatenregel noemt het getal. Niet "hoge respons" of "vergelijkbare
+overleving", maar "objectieve respons <b>50%</b> (95% BI 38 tot 62)" of
+"5-jaarsoverleving <b>70% tegen 72%</b> (p=0,6)". Geef de studiegrootte erbij
+en, bij een vergelijking, beide armen. Een systematische review of meta-analyse
+mag de bron van zo'n getal zijn (gepoolde schatting met interval); een
+narratieve review niet. Alleen een regel die van nature kwalitatief is mag
+zonder getal, en die hoort meestal beter in `pos` of `lim`.
+
 ## 9. Typografie
 
 Geen em-dash of en-dash. Gebruik een komma, een dubbele punt of het woord "tot"
