@@ -1,0 +1,81 @@
+name: Archief screenen en volledigheid
+
+# Na elke archiefrun (en met de hand): alles screenen op titel en abstract,
+# sneeuwballen via meta-analyses en citerende artikelen, overzicht zonder plafond.
+on:
+  workflow_run:
+    workflows: ['Archief tien jaar']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: screening
+  cancel-in-progress: false
+
+jobs:
+  jaren:
+    runs-on: ubuntu-latest
+    outputs:
+      lijst: ${{ steps.j.outputs.lijst }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: j
+        run: echo "lijst=$(python3 -c "import os,re,json;print(json.dumps(sorted(int(f[:4]) for f in os.listdir('data/archief') if re.fullmatch(r'\d{4}\.json',f))))")" >> "$GITHUB_OUTPUT"
+  screenen:
+    needs: jaren
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      max-parallel: 6
+      fail-fast: false
+      matrix:
+        jaar: ${{ fromJSON(needs.jaren.outputs.lijst) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 pipeline/screening.py --jaar ${{ matrix.jaar }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screening-${{ matrix.jaar }}
+          path: data/archief/screening/${{ matrix.jaar }}.json
+  volledigheid:
+    needs: screenen
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/screening
+          pattern: screening-*
+          merge-multiple: true
+      - run: |
+          mkdir -p data/archief/screening && cp /tmp/screening/*.json data/archief/screening/ 2>/dev/null || true
+          python3 pipeline/screening.py --volledigheid
+      - name: Committen
+        run: |
+          git config user.name "archief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/archief/screening data/archief/overzicht.json data/archief/volledigheid.json data/archief/gemist.json
+          if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
+          git commit -m "Archief gescreend op abstract: $(python3 -c "import json;d=json.load(open('data/archief/overzicht.json'))['kaarten'];print(sum(v['per_niveau'].get('A',0) for v in d.values()),'niveau A,',sum(v['te_beoordelen'] for v in d.values()),'te beoordelen')")"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 30
+          done
+          exit 1

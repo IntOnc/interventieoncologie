@@ -27,17 +27,30 @@ op kaarten die achterlopen, ook als het ouder is.
    studies. Het abstract staat in `data/bronnen/abstracts.json` (de beste 100
    kandidaten). Zoek gericht naar gerandomiseerde trials, meta-analyses en grote
    cohorten die op de kaart ontbreken.
-2b. Kijk in `data/archief/overzicht.json` (tien jaar literatuur, per kaart de 40
-   sterkste publicaties die nog niet op de site of in `gezien.json` staan). Neem per
-   kaart eerst de RCT's en meta-analyses, en vooral vergelijkende studies, ook als ze
-   ongunstig zijn voor de interventie. `lijkt_op` noemt een publicatie op de site
-   waar het item sterk op lijkt (zelfde cohort of een update). Het abstract staat niet
-   in het archief; zoek het in `abstracts.json` of haal het via PubMed of OpenAlex
-   (dat mag hier). Bij `tijdperk` "historisch" (ouder dan 15 jaar) weeg je of de
-   techniek, de patiëntselectie en het zorgpad nog vergelijkbaar zijn met nu; een
-   oude studie neem je alleen op als ze een mijlpaal is (een RCT of meta-analyse
-   waar richtlijnen en latere studies op steunen) of als er niets nieuwers is, en
-   dan met het jaartal en die kanttekening in de samenvatting. Lukt dat niet, zet het item in `gezien.json` met besluit
+2b. Archief (dertig jaar, gescreend op titel en abstract, zonder plafond): `data/archief/overzicht.json`.
+   Per kaart staan daar ALLE ingesloten publicaties die nog niet op de site of in `gezien.json`
+   staan, gesorteerd op niveau (A, dan B, dan C) en daarbinnen op score met tijdweging.
+   Werk zoals bij een systematische review:
+   - Niveau A (RCT's, meta-analyses, gecorrigeerde vergelijkende cohorten, prospectief n≥30)
+     beoordeel je per kaart allemaal, over meerdere rondes als het er veel zijn: elk item
+     krijgt een besluit in `gezien.json`, zodat het de volgende keer niet terugkomt. Een
+     kaart is pas "compleet" als er bij niveau A niets meer openstaat.
+   - Niveau B: neem vergelijkende studies en de grootste cohorten mee; de rest alleen als
+     de kaart op dat punt dun is.
+   - Niveau C en besluit "twijfel" (geen abstract) alleen als er voor die vraag niets beters is.
+   - `bron` "sneeuwbal": gevonden via de referenties van meta-analyses of via artikelen die een
+     RCT citeren, niet via onze zoekvraag. Behandel ze als niveau A/B, en meld in je verslag als
+     het er bij een kaart veel zijn: dan schiet de zoekvraag tekort (zie `data/archief/volledigheid.json`,
+     `recall` onder 0,9).
+   Het abstract van niveau A en B staat in `data/archief/screening/JJJJ.json` (of in
+   `data/archief/gemist.json` bij sneeuwbal); beoordeel het als hoogleraar (redactiegids,
+   "Kritische beoordeling"). De screening is automatisch: controleer zelf of de opzet, de
+   n en de kaart kloppen, en corrigeer in je besluit als dat niet zo is. `lijkt_op` noemt
+   een publicatie op de site waar het item sterk op lijkt (zelfde cohort of een update).
+   Bij `tijdperk` "historisch" (ouder dan 15 jaar) weeg je of techniek, patiëntselectie en
+   zorgpad nog vergelijkbaar zijn met nu; een oude studie neem je alleen op als ze een
+   mijlpaal is of als er niets nieuwers is, en dan met jaartal en kanttekening. Ontbreekt
+   het abstract en lukt ophalen niet, zet het item in `gezien.json` met besluit
    `wacht_op_index` en reden `abstract ontbreekt`.
 3. Kijk ook in `data/bronnen/nieuw.json` naar open items met een van je kaarten in
    `kaarten`.

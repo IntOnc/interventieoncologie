@@ -62,7 +62,7 @@ jobs:
       - run: |
           git pull -q origin main || true
           mkdir -p data/archief && cp /tmp/archief/*.json data/archief/ 2>/dev/null || true
-          python3 pipeline/archief.py --overzicht
+          # het overzicht maakt de screening-workflow (pipeline/screening.py), die hierna start
       - name: Committen
         run: |
           git config user.name "archief-bot"
