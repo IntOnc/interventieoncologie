@@ -479,6 +479,9 @@
   #reftip .rt-kop{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--brand);margin-bottom:5px}
   #reftip .rt-jaar{color:#7a8a97;font-weight:600}
   #reftip .rt-t{font-size:13px;line-height:1.42;color:#1f2d3a;font-weight:550;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  #reftip .rt-plek{display:flex;gap:5px;align-items:flex-start;margin-top:6px;font-size:11.5px;line-height:1.35;color:#55687a}
+  #reftip .rt-plek svg{width:12px;height:12px;flex:none;margin-top:1px;color:#2a9d78}
+  #reftip .rt-n{color:#7a8a97;white-space:nowrap}
   #reftip .rt-voet{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:7px;font-size:11.5px;color:#55687a}
   #reftip .rt-opz{flex:none;background:#eef4f5;color:#35606a;border-radius:999px;padding:1px 8px;font-size:10.5px;font-weight:600}
   a.ref{color:inherit;text-decoration:underline dotted #8aa7ad;text-underline-offset:3px;cursor:pointer} a.ref:hover{color:var(--brand);text-decoration-style:solid}
@@ -1689,8 +1692,17 @@ function refTipHTML(u){
   const m=p[6]&&typeof p[6]==='object'?p[6]:null;
   const OPZ={rct:NE('RCT','RCT'),meta_rct:NE('meta-analyse RCT\'s','meta-analysis of RCTs'),meta:NE('meta-analyse','meta-analysis'),gecorrigeerd:NE('gecorrigeerd cohort','adjusted cohort'),prosp:NE('prospectief','prospective'),retro:NE('retrospectief','retrospective')};
   const opz=m&&OPZ[m.d]?OPZ[m.d]+(m.n?` · n=${m.n}`:''):'';
+  // instituut en land van de eerste auteur; aantal landen als het een internationale studie is
+  let inst='', land='';
+  const w=WEB&&WEB.pubs[normUrl(p[2])];
+  if(w&&w[0]&&w[0][2]&&w[0][2].length&&WEB.inst[w[0][2][0]]){ const v=WEB.inst[w[0][2][0]]; inst=v.n||''; land=landNaam(v.l)||''; }
+  if(!inst){ const ia=institutenVan(p[2]); if(ia&&ia.length) inst=String(ia[0]); }
+  const la=landenVan(p[2]);
+  if(!land&&la&&la.length) land=String(la[0]);
+  const extra=la&&la.length>1?` <span class="rt-n">+${la.length-1} ${NE(la.length===2?'land':'landen',la.length===2?'country':'countries')}</span>`:'';
+  const plek=(inst||land)?`<div class="rt-plek"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>${hesc([inst,land].filter(Boolean).join(', '))}${extra}</span></div>`:'';
   return `<div class="rt-kop"><span class="rt-blad">${hesc(blad)}</span>${jaar?`<span class="rt-jaar">${jaar}</span>`:''}</div>`
-    +`<div class="rt-t">${hesc(String(p[0]).replace(/<[^>]+>/g,''))}</div>`
+    +`<div class="rt-t">${hesc(String(p[0]).replace(/<[^>]+>/g,''))}</div>`+plek
     +`<div class="rt-voet"><span class="rt-aut">${hesc(aut)}</span>${opz?`<span class="rt-opz">${hesc(opz)}</span>`:''}</div>`;
 }
 (function(){
