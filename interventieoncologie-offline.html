@@ -829,7 +829,7 @@ const __INGEBAKKEN__ = {
   "nl": {
    "h1": "Evidence in oncologische interventieradiologie",
    "sub": "Snelle, gerefereerde overzichten van interventie-oncologische behandelingen en indicaties, en de meest recente wetenschappelijke publicaties op dit vlak bij elkaar.",
-   "search": "Zoek of beschrijf de situatie, bijvoorbeeld: colorectale levermetastase 2,5 cm",
+   "search": "Zoek op ziektebeeld, techniek, trial of auteur. Bijvoorbeeld RFA lever, COLLISION, of NCT04081168",
    "f_disease": "Ziektebeeld",
    "f_organ": "Orgaan",
    "f_tech": "Techniek",
@@ -871,7 +871,7 @@ const __INGEBAKKEN__ = {
   "en": {
    "h1": "Evidence in oncological interventional radiology",
    "sub": "Fast, referenced overviews of interventional-oncology treatments and indications, with the most recent literature in the field gathered in one place.",
-   "search": "Search or describe the situation, e.g. colorectal liver metastasis 2.5 cm",
+   "search": "Search by condition, technique, trial or author. For example RFA liver, COLLISION, or NCT04081168",
    "f_disease": "Condition",
    "f_organ": "Organ",
    "f_tech": "Technique",
@@ -25839,7 +25839,7 @@ function applyFilters(){
   if(herkend.g) popF.g=Math.min(8,herkend.g);
   if(herkend.n) popF.n=herkend.n<=3?herkend.n:(herkend.n<=5?5:9);
   const hb=document.getElementById('herkend');
-  if(hb){ if(herkend.g||herkend.n){ hb.style.display='';
+  if(hb){ if(POP_AAN&&(herkend.g||herkend.n)){ hb.style.display='';
       hb.innerHTML=`<b>${NE('Herkend','Recognised')}:</b> ${[herkend.gt,herkend.n?herkend.n+' '+NE(herkend.n===1?'laesie':'laesies',herkend.n===1?'lesion':'lesions'):''].filter(Boolean).join(' · ')}. ${NE('Open een behandeling om te zien welke studies deze situatie onderzochten.','Open a treatment to see which studies included this situation.')}`; }
     else hb.style.display='none'; }
   const tokens=q?q.split(/\s+/):[];
@@ -26087,7 +26087,7 @@ function naarSectie(id){
   const y=el.getBoundingClientRect().top+window.scrollY-100;
   window.scrollTo({top:y,behavior:'smooth'});
 }
-function showCard(id,zonderRoute){current=id;renderCard();verbergAlles();huidigePagina='kaarten';renderNav();document.getElementById('detail').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('kaart',id);else zetMeta('kaart',id); if((herkend.g||herkend.n)&&huidigeZoek()){ setTimeout(()=>{ renderPop(); if(document.getElementById('sec-pop').style.display!=='none') naarSectie('sec-pop'); },250); } }
+function showCard(id,zonderRoute){current=id;renderCard();verbergAlles();huidigePagina='kaarten';renderNav();document.getElementById('detail').style.display='block';window.scrollTo(0,0);if(!zonderRoute)zetRoute('kaart',id);else zetMeta('kaart',id); if(POP_AAN&&(herkend.g||herkend.n)&&huidigeZoek()){ setTimeout(()=>{ renderPop(); if(document.getElementById('sec-pop').style.display!=='none') naarSectie('sec-pop'); },250); } }
 function showHome(zonderRoute){ toonPagina('start',zonderRoute); }
 
 // ── Navigatie tussen de hoofdpagina's ────────────────────────────────
@@ -26636,6 +26636,7 @@ document.addEventListener('keydown',e=>{
 // ── Vergelijkende studies ───────────────────────────────────────────
 // data/vergelijkingen.json: per publicatie welke behandelingen de studie zelf vergelijkt, en hoe zuiver.
 let VGL=null;
+const POP_AAN=false;   // sectie 'Onderzochte populatie' staat uit (te druk); de gegevens worden wel verzameld
 let POP=null, popF={g:2.5,n:0};
 async function laadPop(){
   try{ const r=await fetch('data/populatie.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
@@ -26647,7 +26648,7 @@ function popZet(k,v){ popF[k]=v; renderPop(true); }
 // Welke studies op deze pagina onderzochten tumoren van deze grootte en dit aantal? Zoekhulp, geen advies.
 function renderPop(alleenLijst){
   const sec=document.getElementById('sec-pop'); if(!sec) return;
-  if(!POP||!CARDS[current]){ sec.style.display='none'; return; }
+  if(!POP_AAN||!POP||!CARDS[current]){ sec.style.display='none'; return; }
   const rijen=litAlles().filter(x=>x.k!=='ongoing').map(x=>({x,v:POP[normUrl(x.p[2])]})).filter(r=>r.v&&(r.v.gmax||r.v.gmed));
   if(rijen.length<3){ sec.style.display='none'; return; }
   sec.style.display='';
