@@ -272,6 +272,12 @@ samenvatting de een of twee die de uitkomst het meest kleuren.
   besluit `uitgesteld` en de reden.
 
 
+## Toon: uit eigen kracht
+Schrijf over IR als volwaardige behandeling met eigen resultaten, niet als underdog of noodoplossing. Begin met wat
+de behandeling bereikt en voor wie, niet met "minder bekend", "denk ook aan" of "een alternatief voor". Vergelijk
+zakelijk met de cijfers van beide kanten; grenzen benoem je als indicatie ("het beste resultaat onder 5 cm"), niet
+als verontschuldiging. Dit geldt ook voor nieuwsberichten en LinkedIn-teksten.
+
 ## Kosten en opnameduur: relatief uitdrukken
 Kosten en opnameduur verschillen sterk per land en zorgsysteem (een Chinese opname van 15 dagen of een bedrag in
 dollars zegt een Nederlandse lezer weinig). Druk ze in `sterk`, `bl` en `vgl_sam` daarom **relatief** uit, als
