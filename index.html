@@ -437,6 +437,76 @@
       font-size:9pt;color:#444}
   }
   .printvoet{display:none}
+  /* ── Styling dec 2026: panelen, tweeregelige rijen, rustiger labels ── */
+  /* Uitklapbare blokken op de startpagina als één paneel */
+  .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+  .pubblok:empty{display:none}
+  .pubblok .klapkop{margin:0;border:0;border-radius:0;padding:14px 18px;font-size:15.5px;letter-spacing:-.2px;transition:background .15s}
+  .pubblok .klapkop:hover{background:#fafcfc}
+  .pubblok .klapkop:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .pubblok .klapkop .evhint{font-size:11px;font-weight:700;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:2px 9px;letter-spacing:0}
+  .pubblok .blokhint{margin:0;padding:0 18px 10px;font-size:12px;border-bottom:1px solid var(--line)}
+  .klapchev{margin-left:auto;width:9px;height:9px;border-right:2px solid #8a9aab;border-bottom:2px solid #8a9aab;
+    transform:rotate(-45deg);transition:transform .2s;flex:none;font-size:0}
+  .klapkop.open .klapchev{transform:rotate(45deg) translate(-2px,-2px)}
+  .pubblok .pubrij{border:0;border-radius:0;margin:0;padding:11px 18px;border-top:1px solid #eef2f5;background:#fff}
+  .pubblok .blokhint+.pubrij,.pubblok .klapkop+.pubrij{border-top:0}
+  .pubblok .pubrij:hover{background:#f7fafa}
+  .pubblok .meerlink,.pubblok .meerrij{display:block;width:100%;text-align:left;margin:0;padding:11px 18px;border-top:1px solid var(--line);background:#fbfcfd;font-size:12.5px}
+  .pubblok .meerlink:hover{background:var(--brand-soft)}
+  #mustread .mrbadge{display:none}
+  /* Publicatierij: titel boven, metaregel eronder; niets meer afgekapt */
+  .pubrij .prkop{display:flex;flex-wrap:wrap;align-items:center;column-gap:7px;row-gap:4px}
+  .pubrij .ptitel{order:1;flex:1 1 100%;font-size:13px;line-height:1.38}
+  .pubrij .pkaart{order:2}
+  .pubrij .pmetawrap{order:3;flex:0 1 auto;flex-wrap:wrap;white-space:normal;overflow:visible;row-gap:3px}
+  .pubrij .pdat{order:4;margin-left:auto;min-width:0;text-align:right}
+  .pubrij .pmeta{overflow:visible;white-space:nowrap}
+  .pubrij .pkaart,.pubrij .pkaart.core,.pubrij .pkaart.ongoing{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:10.5px;border-radius:5px;padding:1px 7px}
+  .pubrij .pkaart.ongoing{background:#e8effd;color:#1d4ed8}
+  .pubrij:hover .ptitel{color:var(--brand)}
+  #inst-inhoud .pubrij .pmetawrap{flex:0 1 auto;margin-top:0}
+  /* Literatuurrijen op de kaart: zelfde ritme */
+  .lit{border-radius:9px;padding:9px 12px;margin-bottom:6px;border-left-width:3px}
+  .lit .lh{flex-wrap:wrap;align-items:center;row-gap:4px}
+  .lit .ttl{flex:1 1 0;font-size:13px;line-height:1.38;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .lit.open .ttl{-webkit-line-clamp:unset;display:block}
+  .lit .meta2{flex:1 1 100%;margin-left:16px;flex-wrap:wrap;white-space:normal;row-gap:3px}
+  .lit .dat{margin-left:auto}
+  .lit .venue{max-width:none}
+  /* Zoekveld: rustige focus in plaats van de zwarte systeemrand */
+  .search input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(11,85,99,.12),var(--shadow)}
+  /* Kaartkop compacter */
+  .meta .pill{font-size:11.5px;padding:3px 10px}
+  @media(max-width:640px){
+    .search{margin:14px 0 6px}
+    #home{min-height:0}
+    #home .disclaimer{margin-top:22px}
+    .hoofdnav .nrij{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);scrollbar-width:none}
+    .hoofdnav .nrij::-webkit-scrollbar{display:none}
+    .hoofdnav a{padding:10px 9px;font-size:12.5px}
+    .secnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:8px 16px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+    .secnav::-webkit-scrollbar{display:none}
+    .sec{padding:16px 16px}
+    .doc-head{padding:18px 16px}
+    .evhead{padding:14px 16px 4px}
+    .lit .chev{display:none}
+    .lit .meta2{margin-left:0}
+    .pubblok .klapkop{padding:13px 15px}
+    .pubblok .pubrij{padding:10px 15px}
+    .pubblok .blokhint{padding:0 15px 10px}
+  }
+  .pubblok .klapkop.open{padding-bottom:6px}
+  @media(max-width:640px){
+    .pubrij .pdat{order:3;margin-left:auto}
+    .pubrij .pmetawrap{order:4;flex:1 1 100%;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+    .pubrij .pmeta{overflow:hidden;text-overflow:ellipsis;min-width:0}
+    .lit .meta2{flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+    .lit .venue{min-width:0;overflow:hidden;text-overflow:ellipsis}
+    .meta .pill{font-size:11px;padding:2px 9px}
+    .doc-head h2{font-size:20px}
+  }
+
 </style>
 </head>
 <body>
@@ -991,12 +1061,12 @@ function renderSuggest(){
     if(tl===last||seen.has(tl)||!tl.includes(last)) return false;
     seen.add(tl); return true;
   }).slice(0,7);
-  const ents=entZoek([last],3,3);
+  const ents=entZoek(tokens.filter(Boolean),3,3); // alle woorden moeten passen, niet alleen het laatste
   if(!hits.length&&!ents.length){box.style.display='none';return;}
-  box.innerHTML=ents.map(e=>`<div class="sopt" onmousedown="event.preventDefault();hideSuggest();location.hash='${e.href}'"><span class="stag">${e.soort}</span><span>${hesc(e.naam)}</span></div>`).join('')+hits.map(h=>{
+  box.innerHTML=hits.map(h=>{
     const esc=h.t.replace(/'/g,"\\'").replace(/"/g,'&quot;');
     return `<div class="sopt" onmousedown="pickSuggest('${esc}')"><span class="stag">${h.c}</span><span>${h.t}</span></div>`;
-  }).join('');
+  }).join('')+ents.map(e=>`<div class="sopt" onmousedown="event.preventDefault();hideSuggest();location.hash='${e.href}'"><span class="stag">${e.soort}</span><span>${hesc(e.naam)}</span></div>`).join('');
   box.style.display='block';
 }
 function pickSuggest(term){
@@ -1135,7 +1205,7 @@ function toggleMustread(){ mustreadBlokOpen=!mustreadBlokOpen; renderMustread();
 function toonMeerMustread(){ mustreadAlles=!mustreadAlles; renderMustread(); }
 // Open blokkop: dezelfde nette kaart als ingeklapt (titel + chevron), omschrijving als aparte regel eronder
 function klapkopOpen(titel, hint, fn){
-  return `<div class="klapkop open" role="button" tabindex="0" onclick="${fn}()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${fn}()}"><span class="bktitel">${titel}</span><span class="klapchev">&#8964;</span></div>`
+  return `<div class="klapkop open" role="button" tabindex="0" onclick="${fn}()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${fn}()}"><span class="bktitel">${titel}</span><span class="klapchev" aria-hidden="true"></span></div>`
     + (hint?`<div class="blokhint">${hint}</div>`:'');
 }
 function renderMustread(){
@@ -1146,7 +1216,7 @@ function renderMustread(){
   if(mustreadBlokOpen===null) mustreadBlokOpen=!isMobiel();
   const kop=lang==='nl'?'Must reads':'Must reads';
   if(!mustreadBlokOpen){
-    box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleMustread()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleMustread()}">${kop} <span class="evhint">${alles.length}</span><span class="klapchev">&rsaquo;</span></div>`;
+    box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleMustread()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleMustread()}">${kop} <span class="evhint">${alles.length}</span><span class="klapchev" aria-hidden="true"></span></div>`;
     return;
   }
   const hint=lang==='nl'?'sterke en recente evidence, automatisch geselecteerd':'strong and recent evidence, selected automatically';
@@ -1172,7 +1242,7 @@ function renderNieuwste(){
   const kop=lang==='nl'?'Nieuwste publicaties':'Latest publications';
   const woord=lang==='nl'?'publicaties':'publications';
   if(!nieuwsteOpen){
-    box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleNieuwste()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleNieuwste()}">${kop} <span class="evhint">${totaal.length} ${woord}</span><span class="klapchev">&rsaquo;</span></div>`;
+    box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleNieuwste()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleNieuwste()}">${kop} <span class="evhint">${totaal.length} ${woord}</span><span class="klapchev" aria-hidden="true"></span></div>`;
     return;
   }
   const hint=(lang==='nl'?'over alle kaarten heen, nieuwste eerst':'across all cards, newest first')+` · ${totaal.length} ${woord}`;
@@ -1497,7 +1567,7 @@ async function renderGewijzigd(){
   const kop=lang==='nl'?'Laatste wijzigingen aan de kaarten':'Latest changes to the cards';
   const meer=lang==='nl'?'alle wijzigingen →':'all changes →';
   if(!gewijzigdOpen){
-    box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleGewijzigd()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleGewijzigd()}">${kop}<span class="klapchev">&rsaquo;</span></div>`;
+    box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleGewijzigd()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleGewijzigd()}">${kop}<span class="klapchev" aria-hidden="true"></span></div>`;
     return;
   }
   const kopH=klapkopOpen(kop, lang==='nl'?'per kaart, met datum':'per card, dated', 'toggleGewijzigd');
