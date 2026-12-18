@@ -281,7 +281,10 @@ Bovenaan elke behandelpagina staan twee blokken met een eigen taak; wat in het e
   Geen opnameduur, kosten of complicatiecijfers.
 - **Kracht van IR** (`sterk.punten`): wat de behandeling de patiënt en de zorg bespaart ten opzichte van het
   alternatief. Alleen: complicaties, opnameduur, verdoving, herstel, herhaalbaarheid, orgaansparend, kosten.
-  Twee of drie punten, elk met getal en bron. Geen uitspraken over overleving of lokale controle; die horen
+  Twee tot vier punten, elk een volledige zin met een vet kopje (bijvoorbeeld "<b>Minder complicaties dan resectie</b>: ..."),
+  met de getallen van beide behandelingen naast elkaar en de studie bij naam. Een eigenschap zonder getal
+  (herhaalbaar, weefselsparend, onder sedatie) mag als eigen punt; zoek er wel een bron bij op de pagina en
+  noem die zodra ze er is. Geen uitspraken over overleving of lokale controle; die horen
   in de kernboodschap. Een nadeel (bijvoorbeeld meer lokaal recidief) staat in de kernboodschap of bij
   Beperkingen, nooit weggelaten.
 
