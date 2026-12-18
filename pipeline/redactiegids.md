@@ -288,3 +288,17 @@ Bovenaan elke behandelpagina staan twee blokken met een eigen taak; wat in het e
 Staat er in de kernboodschap nog een zin over complicaties, opname of kosten terwijl de pagina een blok
 "Kracht van IR" heeft, verplaats die zin dan daarheen. Heeft een pagina nog geen blok "Kracht van IR" en
 zijn er vergelijkende cijfers over belasting of kosten op de pagina, maak het blok dan aan.
+
+
+## Toon: voorzichtig waar het bewijs dat is
+
+Een uitspraak mag niet stelliger zijn dan het bewijs eronder.
+
+- Geen "biedt uitkomst", "is de oplossing", "werkt het best", "altijd", "duidelijk beter", "uitstekend" of "ideaal"
+  als eigen oordeel. Schrijf "kan uitkomst bieden", "is een optie", "gaf in <studie> ...", "meestal", "vrijwel altijd".
+- Stellige taal alleen bij een RCT of meta-analyse van RCT's, en dan met de studie en het getal erbij.
+- Verwijzingen naar een andere behandeling ("hier kan IRE uitkomst bieden") zijn een suggestie, geen aanbeveling:
+  formuleer ze als mogelijkheid en verwijs naar de pagina van die behandeling.
+- Een conclusie van de auteurs van een studie mag je weergeven, maar als hun conclusie ("excellent", "safe and
+  effective"), niet als die van de site: "de auteurs concluderen dat ...".
+- Gebruik op de site het woord "pagina" of "stand van zaken", niet "kaart".

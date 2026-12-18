@@ -109,3 +109,9 @@ actualiseer die samenvatting voor elke vergelijking op je kaart(en) met minstens
   alleen als de studies dat zelf doen (bijvoorbeeld tumorgrootte, selectie, tijdperk).
 - Geen aanbeveling voor een patiënt; alleen wat de studies laten zien en waar het bewijs ophoudt.
 - Alleen studies die op de kaart staan; komt er een studie bij of valt er een af, herzie dan de samenvatting.
+
+
+## Toon nalopen
+
+Loop bij elke run de teksten van je kaart(en) na op te stellige formuleringen (redactiegids, "Toon: voorzichtig
+waar het bewijs dat is") en zwak ze af tot wat het bewijs draagt. Dit telt als tekstwijziging.
