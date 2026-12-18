@@ -588,8 +588,31 @@ def integriteit(site_dois, site_urls=()):
     schrijf('verwijzingen.json', verw, compact=True)
     terug = [{'doi': d, 'titel': w.get('title')} for d, w in oa.items() if w.get('is_retracted')]
     VERSLAG['bronnen']['teruggetrokken'] = len(terug)
+    # klopt de titel op de site bij de bron? (vangt verwisselde of verzonnen verwijzingen)
+    import difflib
+    nt = lambda t: re.sub(r'[^a-z0-9 ]', '', re.sub(r'<[^>]+>', '', (t or '').lower())).strip()
+    afwijkend, onvindbaar = [], []
+    for kid, l, titel, url in site_urls:
+        if l not in ('core', 'latest'):
+            continue
+        m = re.search(r'(10\.\d{4,9}/[^\s?#"]+)', url)
+        d = norm_doi(m.group(1)) if m else None
+        if d and d in oa:
+            r_ = difflib.SequenceMatcher(None, nt(titel), nt(oa[d].get('title'))).ratio()
+            if r_ < 0.6:
+                afwijkend.append({'kaart': kid, 'url': url, 'titel_site': titel, 'titel_bron': oa[d].get('title'), 'gelijkenis': round(r_, 2)})
+        elif not d and 'clinicaltrials.gov' not in url:
+            r = haal('https://api.crossref.org/works?rows=3&select=DOI,title&query.bibliographic=' + urllib.parse.quote(re.sub(r'<[^>]+>', '', titel)[:250]))
+            time.sleep(0.3)
+            best = max([difflib.SequenceMatcher(None, nt(titel), nt((w.get('title') or [''])[0])).ratio()
+                        for w in (r or {}).get('message', {}).get('items', [])] or [0])
+            if best < 0.8:
+                onvindbaar.append({'kaart': kid, 'url': url, 'titel_site': titel, 'beste_gelijkenis': round(best, 2)})
+    VERSLAG['bronnen']['titel_afwijkend'] = len(afwijkend)
+    VERSLAG['bronnen']['titel_onvindbaar'] = len(onvindbaar)
     schrijf('integriteit.json', {'bijgewerkt': VANDAAG.isoformat(), 'gecontroleerd': len(oa),
-                                 'niet_in_openalex': sorted(set(site_dois) - set(oa))[:200], 'teruggetrokken': terug})
+                                 'niet_in_openalex': sorted(set(site_dois) - set(oa))[:200], 'teruggetrokken': terug,
+                                 'titel_afwijkend': afwijkend, 'titel_onvindbaar': onvindbaar})
 
 
 def links(site_urls):

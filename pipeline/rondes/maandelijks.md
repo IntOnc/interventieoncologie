@@ -48,3 +48,12 @@ Lees `data/archief/volledigheid.json`. Noem in het maandoverzicht de kaarten met
 blijft de recall laag ondanks aanpassingen, kijk dan in `gemist` per kaart welk soort studie we
 missen (tijdschrift, terminologie, jaar) en pas `pipeline/bronnen.json` gericht aan. Kijk ook in
 `data/runs.json` en de open issues met label `run-mislukt` of er workflows structureel falen.
+
+
+## Kloppen de verwijzingen?
+
+`data/bronnen/integriteit.json` bevat `titel_afwijkend` (de titel op de site wijkt af van de titel bij de DOI) en
+`titel_onvindbaar` (geen publicatie met deze titel te vinden in Crossref). Beide wijzen op een verwisselde of
+onjuiste verwijzing. Zoek per item de juiste publicatie op en corrigeer titel, tijdschrift, jaar, link, auteur en
+samenvatting; bestaat de publicatie niet, verwijder de verwijzing en controleer of de kaarttekst erop steunde.
+Dit gaat voor alle andere taken: een onjuiste bron ondermijnt de betrouwbaarheid van de hele site.
