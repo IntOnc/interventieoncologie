@@ -459,6 +459,8 @@
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  .seclead{margin:0 0 12px;font-size:13.5px;line-height:1.55;color:#2b3a4a} .seclead:empty{display:none}
+  #sec-res .minikop:first-of-type{margin-top:4px}
   #sec-pos .bottomline{margin-bottom:12px} #sec-pos .bottomline .meerlink{padding:4px 0 0}
   .minikop{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:16px 0 7px}
   a.ref{color:inherit;text-decoration:underline dotted #8aa7ad;text-underline-offset:3px;cursor:pointer} a.ref:hover{color:var(--brand);text-decoration-style:solid}
@@ -783,13 +785,14 @@
         <div id="c-vgs"></div>
         <div id="sec-pop" style="display:none"><div class="minikop" id="c-popkop"></div><div id="c-pop"></div><div class="lead" id="c-poplead" style="margin:6px 0 0"></div></div>
       </div>
-      <div class="sec" id="sec-crit"><div class="tweekol"><div><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div><div id="sec-lim"><h4 data-i="s5"></h4><ul class="crit" id="c-lim"></ul></div></div></div>
+      <div class="sec" id="sec-crit"><p class="seclead" id="c-posl"></p><div class="tweekol"><div><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div><div id="sec-lim"><h4 data-i="s5"></h4><ul class="crit" id="c-lim"></ul></div></div></div>
+      <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><p class="seclead" id="c-posv"></p>
+        <div id="sec-vgl" style="display:none"><div class="minikop" id="c-vglkop"></div><div id="c-vgl"></div><div class="lead" id="c-vgllead" style="margin:0 0 6px"></div></div>
+        <div class="minikop" id="c-reskop"></div><ul class="crit" id="c-res"></ul></div>
       <div class="sec" id="sec-alt"><h4 data-i="s_alt"></h4><div id="c-alts"></div></div>
 
       <div class="evgroup" id="sec-lit">
         <div class="evhead"><span data-i="ev_head"></span> <span class="evhint" data-i="ev_hint"></span></div>
-        <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><ul class="crit" id="c-res"></ul></div>
-        <div class="sec" id="sec-vgl" style="display:none"><h4 id="c-vglkop"></h4><div class="lead" id="c-vgllead"></div><div id="c-vgl"></div></div>
         <div class="sec" id="sec-gl"><h4 data-i="lt_guide"></h4><div class="lead" data-i="ld_guide"></div><div id="ov-guide"></div></div>
         <div class="sec" id="sec-rl" style="display:none"><h4 id="c-rlkop"></h4><div class="lead" id="c-rllead"></div><div id="c-rl"></div></div>
         <div class="sec" id="sec-litall">
@@ -1649,7 +1652,7 @@ function renderVglSamenvatting(){
 }
 function openVglGroep(naam){
   const d=[...document.querySelectorAll('#c-vgl details')].find(e=>(e.dataset.g||'').replace(/'/g,'')===naam);
-  if(d){ d.open=true; const y=d.parentElement.getBoundingClientRect().top+window.scrollY-130; window.scrollTo({top:y,behavior:'smooth'}); } else naarSectie('sec-vgl');
+  if(d){ d.open=true; const y=d.parentElement.getBoundingClientRect().top+window.scrollY-130; window.scrollTo({top:y,behavior:'smooth'}); } else naarSectie('sec-res');
 }
 function posHTML(id){
   const p=(POS[id]||{})[lang];
@@ -1672,7 +1675,7 @@ function posHTML(id){
   const flagTxt=lang==='nl'?'cijfers te verifiëren':'figures to verify';
   const flagTip=lang==='nl'?'Cijfers nog niet volledig na te trekken. Stuur de publicatie om deze regel af te maken'
                            :'Figures not fully traceable yet. Send the publication to complete this row';
-  return callout + [['p_g',p.g],['p_l',p.l],['p_v',p.v]].map(([k,raw])=>{
+  return callout + [['p_g',p.g]].map(([k,raw])=>{
     const marked=/\[\[verify\]\]/.test(raw||'');
     const txt=String(raw||'').replace(/\s*\[\[verify\]\]\s*/g,' ').trim();
     const plain=txt.replace(/<[^>]+>/g,'');
@@ -1734,6 +1737,10 @@ function renderCard(){
   { const al=String(d.bl||'').split(/\n\s*\n/).filter(Boolean);
     document.getElementById('c-bl').innerHTML=`<p>${refLinks(al[0]||'')}</p>`+(al.length>1?`<div class="blmeer" style="display:none">${al.slice(1).map(a=>`<p>${refLinks(a)}</p>`).join('')}</div><button type="button" class="meerlink" onclick="const m=this.previousElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('minder','less')}':'${NE('lees verder','read more')}'">${NE('lees verder','read more')}</button>`:''); }
   document.getElementById('c-pos').innerHTML=posHTML(current);
+  { const pp=(POS[current]||{})[lang]||{}; const schoon=t=>refLinks(String(t||'').replace(/\s*\[\[verify\]\]\s*/g,' ').trim());
+    document.getElementById('c-posl').innerHTML=schoon(pp.l); document.getElementById('c-posl').style.display=pp.l?'':'none';
+    const dubbel=d.vgl_sam&&Object.keys(d.vgl_sam).length;   // staat de vergelijking al per paar samengevat, dan niet nog eens
+    document.getElementById('c-posv').innerHTML=dubbel?'':schoon(pp.v); document.getElementById('c-posv').style.display=(pp.v&&!dubbel)?'':'none'; }
   document.getElementById('c-crit').innerHTML=d.crit.map(x=>`<li>${x}</li>`).join('');
   document.getElementById('c-res').innerHTML=d.results.map(x=>`<li>${x}</li>`).join('');
   document.getElementById('c-lim').innerHTML=d.lim.map(x=>`<li>${x}</li>`).join('');
@@ -1750,7 +1757,7 @@ function renderCard(){
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
   document.getElementById('ov-guide').innerHTML=litHTML(d.guides,'guide');
-  renderLit(); renderVglKaart(); renderVglSamenvatting(); renderPop(); renderSindsRichtlijn(); renderSecnav();
+  renderLit(); renderVglKaart(); { const rk=document.getElementById('c-reskop'), heeftV=document.getElementById('sec-vgl').style.display!=='none', heeftR=(CARDS[current][lang].results||[]).length; rk.textContent=(heeftV&&heeftR)?NE('Overige uitkomsten','Other outcomes'):''; rk.style.display=(heeftV&&heeftR)?'':'none'; } renderVglSamenvatting(); renderPop(); renderSindsRichtlijn(); renderSecnav();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
 function techVanTekst(tekst){
@@ -1791,9 +1798,8 @@ function renderVerwant(){
 }
 function renderSecnav(){
   const zicht=id=>{ const e=document.getElementById(id); return e&&e.style.display!=='none'; };
-  const items=[['sec-pos',NE('Positie en kracht','Position and strength')],['sec-crit',NE('Wanneer geschikt','When suitable')],['sec-alt',NE('Alternatieven','Alternatives')],
-    ['sec-res',NE('Resultaten','Results')],...(zicht('sec-vgl')?[['sec-vgl',NE('Vergelijkingen','Comparisons')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],
-    ...(zicht('sec-rl')?[['sec-rl',NE('Sinds de richtlijn','Since the guideline')]]:[]),['sec-litall',NE('Literatuur','Literature')]];
+  const items=[['sec-pos',NE('Positie en kracht','Position and strength')],['sec-crit',NE('Wanneer geschikt','When suitable')],['sec-res',NE('Resultaten','Results')],
+    ['sec-alt',NE('Alternatieven','Alternatives')],['sec-gl',NE('Richtlijnen','Guidelines')],...(zicht('sec-rl')?[['sec-rl',NE('Sinds de richtlijn','Since the guideline')]]:[]),['sec-litall',NE('Literatuur','Literature')]];
   document.getElementById('secnav').innerHTML=items.map(([id,t])=>
     `<a href="#" onclick="event.preventDefault();naarSectie('${id}')">${t}</a>`).join('');
 }
@@ -2447,7 +2453,7 @@ function renderVglKaart(){
   if(!namen.length){ sec.style.display='none'; return; }
   const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
   namen.sort((a,b)=>(paarIR(groepen[b].v)-paarIR(groepen[a].v)) || (Math.min(...groepen[a].items.map(x=>rang(x.v)))-Math.min(...groepen[b].items.map(x=>rang(x.v)))) || groepen[b].items.length-groepen[a].items.length);
-  document.getElementById('c-vglkop').textContent=NE('Vergelijkende studies','Comparative studies');
+  document.getElementById('c-vglkop').textContent=NE('Per vergelijking','By comparison');
   document.getElementById('c-vgllead').textContent=vglUitleg();
   document.getElementById('c-vgl').innerHTML=namen.map(n=>{
     const its=groepen[n].items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);

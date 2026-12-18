@@ -302,3 +302,26 @@ Een uitspraak mag niet stelliger zijn dan het bewijs eronder.
 - Een conclusie van de auteurs van een studie mag je weergeven, maar als hun conclusie ("excellent", "safe and
   effective"), niet als die van de site: "de auteurs concluderen dat ...".
 - Gebruik op de site het woord "pagina" of "stand van zaken", niet "kaart".
+
+
+## Opbouw van een behandelpagina: één feit, één plek
+
+Elke pagina heeft dezelfde blokken in dezelfde volgorde. Elk blok beantwoordt één vraag; een feit of getal staat
+op precies één plek en wordt elders hooguit aangehaald met de studienaam.
+
+| Blok (veld) | Vraag | Wel | Niet |
+|---|---|---|---|
+| Kernboodschap (`bl`, 1e alinea) | Wat is de plaats en werkt het? | één of twee zinnen, de drempel (bv. ≤3 cm), het sterkste bewijs bij naam | getallen, complicaties, kosten |
+| Kracht van IR (`sterk`) | Wat bespaart het patiënt en zorg? | complicaties, opname, herstel, kosten, herhaalbaar; met getal | overleving, lokale controle |
+| Positie in de richtlijn (`pos.g`) | Wat zeggen richtlijnen? | welke richtlijn, welke aanbeveling | studie-uitkomsten |
+| Wanneer geschikt (`crit`) / Beperkingen (`lim`) | Voor wie wel en niet? | selectiecriteria en grenzen, kort | uitkomsten; hetzelfde punt aan beide kanten |
+| Resultaten: per vergelijking (`vgl_sam`) | Wat laten vergelijkende studies zien? | per paar drie tot vier zinnen met getallen | herhaling van de kernboodschap |
+| Resultaten: overige uitkomsten (`results`) | Wat weten we uit niet-vergelijkende studies? | lokale controle, complicaties, factoren (marge) | wat al bij een vergelijking staat |
+| Alternatieven (`alts`) | Wat is er anders mogelijk? | wanneer het alternatief in beeld komt | uitkomsten van deze behandeling |
+| Onderbouwing | Waar komt het vandaan? | richtlijnen, sinds de richtlijn, alle literatuur | |
+
+`pos.l` (indicatiegrens) en `pos.v` (tegenover het alternatief) zijn overgangsvelden: `pos.l` staat als inleiding
+boven "Wanneer geschikt", `pos.v` boven de resultaten zolang er geen `vgl_sam` is. Zodra `crit`/`lim` en `vgl_sam`
+de inhoud dekken, maak je `pos.l` leeg en vervalt `pos.v` vanzelf in de weergave. Loop bij elke herziening de
+pagina van boven naar beneden door en schrap wat al hoger staat. De pagina over ablatie bij colorectale
+levermetastasen (`crc-ablatie`) is het voorbeeld.
