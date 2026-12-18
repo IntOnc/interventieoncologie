@@ -2,7 +2,7 @@
 
 Doel: de dertig jaar literatuur in het archief afwerken op het niveau van een hoogleraar
 interventieradiologie, zodat elke kaart volledig is. Deze ronde draait tijdelijk vaak
-(elke twee uur overdag) en zet zichzelf uit als er niets meer openstaat.
+(elk uur, dag en nacht) en zet zichzelf uit als er niets meer openstaat.
 
 Lees eerst `gemeenschappelijk.md` (regels, publiceren, status) en in `pipeline/redactiegids.md`
 het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie".
