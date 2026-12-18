@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
+<link rel="preload" href="content.json" as="fetch" crossorigin>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5563'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='15' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EIO%3C/text%3E%3C/svg%3E">
@@ -991,7 +992,7 @@ function landenRegel(url){ const a=landenVan(url); if(!a) return '';
 let editorialNL='', editorialEN='';
 
 async function laadInhoud(){
-  const res = await fetch('content.json?v=' + Date.now());
+  const res = await fetch('content.json');   // gewone HTTP-cache (GitHub Pages: 10 min, daarna 304 als er niets veranderde)
   if(!res.ok) throw new Error('content.json niet gevonden (' + res.status + ')');
   const d = await res.json();
   SITE=d.site; AFK=d.afkortingen||{}; AUTEURS=d.auteurs||{}; INSTITUTEN=d.instituten||{}; LANDEN=d.landen||{}; ORGANS=d.organs; DISEASES=d.diseases; TECHS=d.techs;
@@ -1899,7 +1900,7 @@ async function renderGewijzigd(){
   const kopH=klapkopOpen(kop, lang==='nl'?'per behandeling, met datum':'per treatment, dated', 'toggleGewijzigd');
   if(!wijzigCache){
     try{
-      const r=await fetch('wijzigingen.json?v='+Date.now());
+      const r=await fetch('wijzigingen.json');
       if(!r.ok) throw new Error(r.status);
       wijzigCache=(await r.json()).regels||[];
     }catch(e){ wijzigCache=null; }
@@ -2314,7 +2315,7 @@ async function renderWijzig(){
   if(!wijzigCache){
     lijst.innerHTML=`<p class="refs">${lang==='nl'?'Bezig met ophalen…':'Loading…'}</p>`;
     try{
-      const r=await fetch('wijzigingen.json?v='+Date.now());
+      const r=await fetch('wijzigingen.json');
       if(!r.ok) throw new Error(r.status);
       wijzigCache=(await r.json()).regels||[];
     }catch(e){
@@ -2772,7 +2773,10 @@ function showAuteur(id,zonderRoute){
   try { await laadInhoud(); } catch(e){ toonLaadfout(e); return; }
   render();
   leesRoute();
-  laadWeb(); laadVgl(); laadPop();
+  laadVgl(); laadPop();
+  // auteurs- en institutengegevens (grootste bestand) pas na de eerste weergave, tenzij de pagina ze meteen nodig heeft
+  if(/\/(auteur|instituut)\//.test(location.hash||'')) laadWeb();
+  else (window.requestIdleCallback||((f)=>setTimeout(f,1200)))(()=>laadWeb(),{timeout:2500});
   if(window.innerWidth>860 && document.getElementById('home').style.display!=='none'){
     const q=document.getElementById('q'); if(q) q.focus();
   }
