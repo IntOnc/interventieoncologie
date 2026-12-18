@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 96,
   "zonder_getal": 40,
-  "geen_abstract": 68,
+  "geen_abstract": 70,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -1325,6 +1325,73 @@
     "lijst": "latest",
     "opzet": "prosp",
     "n": 142
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "3c387889f0",
+   "kaart": "hcc-tace",
+   "regel": 18,
+   "tekst_nl": "De selectiviteit van TACE is alleen in retrospectieve studies onderzocht. Bij HCC kleiner dan 3 cm gaf subsegmentale TACE vaker lokale tumorprogressie dan segmentale TACE (38% versus 7,5%; na matching HR 4; 89 patienten, 114 laesies; Fronda et al., Radiol Med 2026). Na superselectieve conventionele TACE ging embolisatie van minder dan 1 Couinaud-sectorequivalent samen met een langere mediane totale overleving dan uitgebreidere embolisatie (33 versus 21 maanden; aHR 2,1; 195 patienten; Okumura et al., J Hepatocell Carcinoma 2026).",
+   "tekst_en": "The selectivity of TACE has only been studied retrospectively. In HCC smaller than 3 cm, subsegmental TACE gave more local tumour progression than segmental TACE (38% versus 7.5%; after matching HR 4; 89 patients, 114 lesions; Fronda et al., Radiol Med 2026). After superselective conventional TACE, embolisation of less than 1 Couinaud sector-equivalent was associated with longer median overall survival than more extended embolisation (33 versus 21 months; aHR 2.1; 195 patients; Okumura et al., J Hepatocell Carcinoma 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "21 maanden"
+   ],
+   "kerngetallen": [
+    "38",
+    "7.5"
+   ],
+   "getallen": [
+    "3",
+    "38",
+    "7.5",
+    "4",
+    "89",
+    "114",
+    "1"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-026-04688-w",
+    "url": "https://doi.org/10.1007/s00270-026-04688-w",
+    "titel": "Five-year Survival after Conventional Transarterial Chemoembolization for Hepatocellular Carcinoma: Systematic Review and Meta-analysis of Observational Cohorts",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 790
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "d4047b04b9",
+   "kaart": "hcc-tace",
+   "regel": 19,
+   "tekst_nl": "Bij gevorderd HCC was eerstelijns TACE plus camrelizumab en apatinib tegen camrelizumab en apatinib alleen in een landelijke retrospectieve multicenterstudie (CHANCE2311, 252 patienten, gestabiliseerde IPTW) geassocieerd met een langere mediane totale overleving: 24,2 versus 15,2 maanden (p<0,001), met graad 3/4 bijwerkingen bij 12,0% versus 14,5%. Niet gerandomiseerd (Ding et al., Aliment Pharmacol Ther 2026).",
+   "tekst_en": "In advanced HCC, first-line TACE plus camrelizumab and apatinib versus camrelizumab and apatinib alone was associated in a nationwide retrospective multicentre study (CHANCE2311, 252 patients, stabilised IPTW) with longer median overall survival: 24.2 versus 15.2 months (p<0.001), with grade 3/4 adverse events in 12.0% versus 14.5%. Not randomised (Ding et al., Aliment Pharmacol Ther 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "15,2 maanden"
+   ],
+   "kerngetallen": [
+    "24.2",
+    "15.2"
+   ],
+   "getallen": [
+    "252",
+    "24.2",
+    "15.2",
+    "0001",
+    "3",
+    "4",
+    "12",
+    "14.5"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1111/apt.70612",
+    "url": "https://doi.org/10.1111/apt.70612",
+    "titel": "Camrelizumab and Apatinib With or Without Transarterial Chemoembolisation as First-Line Treatment for Advanced Hepatocellular Carcinoma",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 252
    },
    "status": "geen_abstract"
   },
