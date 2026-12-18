@@ -12,6 +12,12 @@ op kaarten die achterlopen, ook als het ouder is.
    letterlijk in een bron op de kaart staan (opnameduur, type verdoving, herstel,
    herhaalbaarheid). Een getal dat wel in de volledige tekst staat maar niet in het
    abstract: zet de taak in `taken-afgehandeld.json` met de vindplaats.
+0b. Controleer de vergelijkende studies op je zes kaarten (`data/vergelijkingen.json`,
+   op de site het blok Vergelijkende studies): klopt welke behandelingen er
+   tegenover elkaar staan, en de zuiverheid? Corrigeer in
+   `pipeline/vergelijkingen-correcties.json`. Ontbreekt op een kaart een
+   vergelijkende studie die je kent (ook als die ongunstig is voor de interventie),
+   zoek en beoordeel die.
 1. Rangschik de kaarten op de nieuwste sorteersleutel in `core` en `latest`,
    oudste eerst. Neem de zes oudste.
 2. Neem uit `data/kandidaten.json` alle kandidaten waarvan `kaarten` een van je

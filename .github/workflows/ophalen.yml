@@ -9,6 +9,10 @@ on:
         description: 'Ook de wekelijkse onderdelen (richtlijnen, integriteit, links)'
         type: boolean
         default: false
+      inhalen:
+        description: 'Eenmalig inhalen: aantal dagen terug (leeg = normaal)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -20,13 +24,13 @@ concurrency:
 jobs:
   ophalen:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 pipeline/ophalen.py ${{ inputs.alles && '--alles' || '' }}
+      - run: python3 pipeline/ophalen.py ${{ inputs.alles && '--alles' || '' }} ${{ inputs.inhalen && format('--inhalen {0}', inputs.inhalen) || '' }}
       - name: Committen als er iets veranderd is
         run: |
           git config user.name "ophalen-bot"

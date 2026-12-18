@@ -507,6 +507,18 @@
     .doc-head h2{font-size:20px}
   }
 
+
+  /* Vergelijkende studies */
+  .kwpil{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.2px;border-radius:5px;padding:1px 6px;margin-right:2px;white-space:nowrap}
+  .kwpil.k-rct,.kwpil.k-meta_rct{background:#0b5563;color:#fff}
+  .kwpil.k-meta{background:#d9ecef;color:#0b5563}
+  .kwpil.k-gecorrigeerd{background:#eef2f5;color:#334155;border:1px solid #cfd8e1}
+  .kwpil.k-ongecorrigeerd{background:#fff;color:#8a97a6;border:1px dashed #c3ccd6}
+  .vglgroep{margin:0 0 14px}
+  .vglpaar{font-size:12.5px;font-weight:700;color:var(--ink);margin:2px 0 7px;display:flex;align-items:center;gap:7px}
+  .vglpaar .n{font-weight:600;color:#7b8a99;font-size:11px;background:#eef2f5;border-radius:999px;padding:0 7px}
+  .vglpaarmini{font-size:10.5px;font-weight:700;color:var(--brand);margin-right:4px;white-space:nowrap}
+  #sec-vgl .lead{margin-bottom:10px}
 </style>
 </head>
 <body>
@@ -538,6 +550,7 @@
     <div id="pubhits" class="pubblok" style="display:none"></div>
     <div id="homecards" class="pubblok" style="display:none"></div>
     <div id="mustread" class="pubblok"></div>
+    <div id="vergelijk" class="pubblok"></div>
     <div id="nieuwste" class="pubblok"></div>
     <div id="gewijzigd" class="pubblok"></div>
     <div class="disclaimer" data-i="disc"></div>
@@ -627,6 +640,7 @@
 
       <nav class="secnav" id="secnav" aria-label="Secties"></nav>
       <div class="sec" id="sec-bl"><h4 data-i="s1"></h4><div class="bottomline" id="c-bl"></div></div>
+      <div class="sec" id="sec-vgl" style="display:none"><h4 id="c-vglkop"></h4><div class="lead" id="c-vgllead"></div><div id="c-vgl"></div></div>
       <div class="sec" id="sec-pos"><h4 data-i="s_pos"></h4><div class="posbox" id="c-pos"></div></div>
       <div class="sec" id="sec-crit"><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div>
       <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><ul class="crit" id="c-res"></ul></div>
@@ -984,15 +998,15 @@ function litAlles(){
 function setLitFilter(v){litFilter=v;renderLit();}
 function renderLit(){
   const alles=litAlles();
-  const tel={alle:alles.length,core:0,latest:0,ongoing:0};
-  alles.forEach(x=>tel[x.k]++);
+  const tel={alle:alles.length,core:0,latest:0,ongoing:0,vgl:0};
+  alles.forEach(x=>{tel[x.k]++; if(vglVan(x.p[2])) tel.vgl++;});
   const knop=(v,txt)=>`<button class="litchip${litFilter===v?' on':''}${v!=='alle'?' k-'+v:''}" onclick="setLitFilter('${v}')">${txt} <span class="n">${tel[v]}</span></button>`;
   const sorteer=`<button class="litchip srt" onclick="wisselLitSort()">${litSort==='datum'
       ?(lang==='nl'?'sorteer op bewijskracht ↓':'sort by strength ↓')
       :(lang==='nl'?'sorteer op datum ↓':'sort by date ↓')}</button>`;
   document.getElementById('litchips').innerHTML=
-    knop('alle',lang==='nl'?'Alles':'All')+knop('core',SOORT.core[lang])+knop('ongoing',SOORT.ongoing[lang])+sorteer;
-  let zicht=litFilter==='alle'?alles:alles.filter(x=>x.k===litFilter);
+    knop('alle',lang==='nl'?'Alles':'All')+knop('core',SOORT.core[lang])+(tel.vgl?knop('vgl',NE('Vergelijkend','Comparative')):'')+knop('ongoing',SOORT.ongoing[lang])+sorteer;
+  let zicht=litFilter==='alle'?alles:litFilter==='vgl'?alles.filter(x=>vglVan(x.p[2])):alles.filter(x=>x.k===litFilter);
   if(litSort==='kracht'){
     zicht=zicht.slice().sort((a,b)=>{
       const sa=bewijs(a.p), sb=bewijs(b.p);
@@ -1126,7 +1140,7 @@ function pubRij(x){
       <span class="pdat">${datumLabel(x.sk)}</span>
       <span class="pkaart ${x.soort}">${x.kort}</span>
       <span class="ptitel">${x.titel}</span>
-      <span class="pmetawrap">${isMustRead(x.rij)?mustBadge():''}${scorePil(x.rij)}${[x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'',kernChip(x.rij),`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`].filter(Boolean).join('<span class="sp">·</span>')}</span>
+      <span class="pmetawrap">${(()=>{const v=VGL&&vglVan(x.url); return v&&!x.v?'<span class="vglpaarmini">'+paarNaam(v)+'</span>'+kwalPil(v):'';})()}${isMustRead(x.rij)?mustBadge():''}${scorePil(x.rij)}${[x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'',kernChip(x.rij),`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`].filter(Boolean).join('<span class="sp">·</span>')}</span>
     </div>
     <div class="prsam">${scoreUitleg(x.rij)}${kortSam(x.sam)}${auteursRegel(x.url)}${institutenRegel(x.url)}${landenRegel(x.url)}
       <span class="prlinks">
@@ -1311,6 +1325,8 @@ function applyFilters(){
   if(mr) mr.style.display = zoekt?'none':'block';
   const gw=document.getElementById('gewijzigd');
   if(gw) gw.style.display = zoekt?'none':'block';
+  const vg=document.getElementById('vergelijk');
+  if(vg) vg.style.display = zoekt?'none':'block';
   const hc=document.getElementById('homecards');
   if(hc){
     if(zoekt && matches.length){
@@ -1319,7 +1335,7 @@ function applyFilters(){
       hc.style.display='block';
     } else { hc.style.display='none'; hc.innerHTML=''; }
   }
-  if(!zoekt){ renderMustread(); renderNieuwste(); renderGewijzigd(); }
+  if(!zoekt){ renderMustread(); renderVergelijk(); renderNieuwste(); renderGewijzigd(); }
   renderEntHits(zoekt?tokens:[]);
   const pb=document.getElementById('pubhits');
   if(zoekt){
@@ -1464,7 +1480,7 @@ function renderCard(){
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
   document.getElementById('ov-guide').innerHTML=litHTML(d.guides,'guide');
-  renderLit();
+  renderLit(); renderVglKaart(); renderSecnav();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
 function techVanTekst(tekst){
@@ -1505,9 +1521,9 @@ function renderVerwant(){
 }
 function renderSecnav(){
   const items=lang==='nl'
-    ? [['sec-bl','Kernboodschap'],['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
+    ? [['sec-bl','Kernboodschap'],...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Vergelijkingen']]),['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
        ['sec-lim','Beperkingen'],['sec-alt','Alternatieven'],['sec-rel','Verwant'],['sec-lit','Literatuur']]
-    : [['sec-bl','Bottom line'],['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
+    : [['sec-bl','Bottom line'],...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Comparisons']]),['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
        ['sec-lim','Limitations'],['sec-alt','Alternatives'],['sec-rel','Related'],['sec-lit','Literature']];
   document.getElementById('secnav').innerHTML=items.map(([id,t])=>
     `<a href="#" onclick="event.preventDefault();naarSectie('${id}')">${t}</a>`).join('');
@@ -1607,7 +1623,7 @@ async function renderGewijzigd(){
 }
 
 // ── Literatuurpagina met filters ─────────────────────────────────────
-const LP_DEFAULT={periode:'alles', kaart:'', blad:'', soort:'', minscore:0, sort:'datum', q:'', mustread:false, instituut:'', land:''};
+const LP_DEFAULT={periode:'alles', kaart:'', blad:'', soort:'', minscore:0, sort:'datum', q:'', mustread:false, instituut:'', land:'', vgl:false};
 let lpFilters={...LP_DEFAULT};
 let lpActivePreset='';
 let lpAantal=25;
@@ -1615,6 +1631,7 @@ const LP_PRESETS=[
   {key:'mustread', nl:'Must reads', en:'Must reads'},
   {key:'nieuwste', nl:'Nieuwste', en:'Newest'},
   {key:'sterkste', nl:'Sterkste bewijs', en:'Strongest evidence'},
+  {key:'vergelijkend', nl:'Vergelijkende studies', en:'Comparative studies'},
   {key:'richtlijnen', nl:'Richtlijnen', en:'Guidelines'},
   {key:'ongoing', nl:'Lopende studies', en:'Ongoing trials'}];
 function lpNorm(s){ return (s||'').toString().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
@@ -1622,7 +1639,7 @@ function lpReset(herteken){ lpFilters={...LP_DEFAULT}; lpActivePreset=''; lpAant
 function applyPreset(key){
   lpFilters={...LP_DEFAULT}; lpAantal=25; lpActivePreset=key;
   const P={mustread:{mustread:true,sort:'kracht'}, nieuwste:{sort:'datum'}, sterkste:{sort:'kracht',minscore:70},
-           richtlijnen:{soort:'guides'}, ongoing:{soort:'ongoing'}};
+           richtlijnen:{soort:'guides'}, ongoing:{soort:'ongoing'}, vergelijkend:{vgl:true,sort:'kracht'}};
   Object.assign(lpFilters, P[key]||{});
 }
 function lpKiesPreset(key){ if(lpActivePreset===key){ lpReset(true); return; } applyPreset(key); renderLitPagina(); litHashSet(); }
@@ -1781,6 +1798,7 @@ function renderLitPagina(){
   const termen=lpFilters.q?lpNorm(lpFilters.q).split(/\s+/).filter(Boolean):[];
   let zicht=alles.filter(x=>{
     if(lpFilters.mustread && !isMustRead(x.rij)) return false;
+    if(lpFilters.vgl && !vglVan(x.url)) return false;
     if(lpFilters.kaart && x.id!==lpFilters.kaart) return false;
     if(lpFilters.blad && bladVan(x.venue)!==lpFilters.blad) return false;
     if(lpFilters.soort && x.soort!==lpFilters.soort) return false;
@@ -2063,6 +2081,72 @@ document.addEventListener('keydown',e=>{
 
 // ── Auteurs en instituten: hoverkaarten en instituutspagina's ─────────
 // Bron: data/web.json, gevuld door de GitHub Action pipeline/auteurs.py (OpenAlex).
+
+// ── Vergelijkende studies ───────────────────────────────────────────
+// data/vergelijkingen.json: per publicatie welke behandelingen de studie zelf vergelijkt, en hoe zuiver.
+let VGL=null;
+async function laadVgl(){
+  try{ const r=await fetch('data/vergelijkingen.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
+    if(!r.ok) return; VGL=await r.json();
+    if(document.getElementById('detail').style.display==='block') renderCard();
+    if(huidigePagina==='start') renderVergelijk();
+    if(huidigePagina==='literatuur') renderLitPagina();
+  }catch(e){}
+}
+function vglVan(url){ return VGL&&VGL.pubs[normUrl(url)]||null; }
+function modNaam(m){ return m.split('+').map(x=>(VGL.modaliteiten[x]||{})[lang]||x).join(' + '); }
+function paarNaam(v){ return modNaam(v.vs[0])+' vs '+modNaam(v.vs[1]); }
+const ABLSUB=new Set(['rfa','mwa','cryo','ire','histotripsie','laser','hifu']);
+function familie(m){ return m.split('+').map(x=>ABLSUB.has(x)?'ablatie':x).join('+'); }
+function groepNaam(v){ // ablatievormen samen, tenzij de studie twee ablatievormen vergelijkt
+  const a=familie(v.vs[0]), b=familie(v.vs[1]);
+  return a===b ? paarNaam(v) : modNaam(a)+' vs '+modNaam(b); }
+function zonderDubbel(html,v){ return ['rct','meta_rct','meta'].includes(v.kwaliteit)?html.replace(/<span class="kern">[^<]*<\/span>(<span class="sp">·<\/span>)?/,''):html; }
+function paarIR(v){ // ligt de IR-behandeling tegenover een niet-IR-behandeling?
+  const ir=m=>m.split('+').some(x=>(VGL.modaliteiten[x]||{}).ir);
+  return ir(v.vs[0])!==ir(v.vs[1]) || (v.vs[0].includes('+')!==v.vs[1].includes('+'));
+}
+function kwalPil(v){
+  const k=VGL.kwaliteit[v.kwaliteit]||{}; const kort={rct:'RCT',meta_rct:'meta-RCT',meta:'meta',gecorrigeerd:NE('gecorrigeerd','adjusted'),ongecorrigeerd:NE('ongecorrigeerd','unadjusted')}[v.kwaliteit];
+  return `<span class="kwpil k-${v.kwaliteit}" title="${(k[lang]||'').replace(/"/g,'&quot;')}">${kort}</span>`;
+}
+function vglUitleg(){ return NE('Alleen studies die de behandelingen zelf met elkaar vergelijken, de zuiverste eerst. Een ongecorrigeerde vergelijking toont een verschil, maar selectie van patiënten kan dat verklaren.',
+  'Only studies that compare the treatments themselves, the most rigorous first. An unadjusted comparison shows a difference, but patient selection may explain it.'); }
+function renderVglKaart(){
+  const sec=document.getElementById('sec-vgl'); if(!sec) return;
+  if(!VGL){ sec.style.display='none'; return; }
+  const d=CARDS[current][lang], groepen={};
+  ['core','latest'].forEach(k=>(d[k]||[]).forEach(p=>{ const v=vglVan(p[2]); if(!v) return;
+    const g=groepNaam(v); (groepen[g]=groepen[g]||{v:v,items:[]}).items.push({p:p,k:k,v:v}); }));
+  const namen=Object.keys(groepen);
+  if(!namen.length){ sec.style.display='none'; return; }
+  const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
+  namen.sort((a,b)=>(paarIR(groepen[b].v)-paarIR(groepen[a].v)) || (Math.min(...groepen[a].items.map(x=>rang(x.v)))-Math.min(...groepen[b].items.map(x=>rang(x.v)))) || groepen[b].items.length-groepen[a].items.length);
+  document.getElementById('c-vglkop').textContent=NE('Vergelijkende studies','Comparative studies');
+  document.getElementById('c-vgllead').textContent=vglUitleg();
+  document.getElementById('c-vgl').innerHTML=namen.map(n=>{
+    const its=groepen[n].items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
+    return `<div class="vglgroep"><div class="vglpaar">${n} <span class="n">${its.length}</span></div>`+
+      its.map(x=>zonderDubbel(litRegel(x.p,x.k),x.v).replace('<span class="meta2">','<span class="meta2">'+kwalPil(x.v)+(groepNaam(x.v)!==paarNaam(x.v)?'<span class="vglpaarmini">'+paarNaam(x.v)+'</span>':''))).join('')+'</div>';
+  }).join('');
+  sec.style.display='';
+}
+let vergelijkOpen=null;
+function toggleVergelijk(){ vergelijkOpen=!vergelijkOpen; renderVergelijk(); }
+function renderVergelijk(){
+  const box=document.getElementById('vergelijk'); if(!box) return;
+  if(!VGL){ box.innerHTML=''; return; }
+  const alles=pubIndex().map(x=>({...x,v:vglVan(x.url)})).filter(x=>x.v&&paarIR(x.v)&&x.v.kwaliteit!=='ongecorrigeerd');
+  if(!alles.length){ box.innerHTML=''; return; }
+  if(vergelijkOpen===null) vergelijkOpen=!isMobiel();
+  const kop=NE('Vergelijkende studies','Comparative studies');
+  if(!vergelijkOpen){ box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleVergelijk()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleVergelijk()}">${kop} <span class="evhint">${alles.length}</span><span class="klapchev" aria-hidden="true"></span></div>`; return; }
+  const hint=NE('interventie tegenover chirurgie, radiotherapie of systemische therapie, uit gerandomiseerde, meta-analytische of gecorrigeerde studies','interventional treatment against surgery, radiotherapy or systemic therapy, from randomised, meta-analytic or adjusted studies');
+  box.innerHTML=klapkopOpen(kop,hint,'toggleVergelijk')
+    + alles.slice(0,startAantal()).map(x=>zonderDubbel(pubRij(x),x.v).replace('<span class="pmetawrap">','<span class="pmetawrap"><span class="vglpaarmini">'+paarNaam(x.v)+'</span>'+kwalPil(x.v))).join('')
+    + `<button class="meerlink" onclick="openLit('vergelijkend')">${NE('alle vergelijkende studies →','all comparative studies →')}</button>`;
+}
+
 let WEB=null, PUBIDX=null;
 function NE(nl,en){ return lang==='nl'?nl:en; }
 function landNaam(c){ try{ return c?new Intl.DisplayNames([lang],{type:'region'}).of(c):''; }catch(e){ return c||''; } }
@@ -2240,7 +2324,7 @@ function showAuteur(id,zonderRoute){
   try { await laadInhoud(); } catch(e){ toonLaadfout(e); return; }
   render();
   leesRoute();
-  laadWeb();
+  laadWeb(); laadVgl();
   if(window.innerWidth>860 && document.getElementById('home').style.display!=='none'){
     const q=document.getElementById('q'); if(q) q.focus();
   }

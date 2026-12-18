@@ -201,6 +201,10 @@ taken je afhandelde.
 
 ## 4. Filteren en verifieren
 
+Beoordeel de inhoud van elk artikel volgens "Kritische beoordeling" in
+`pipeline/redactiegids.md`: op het niveau van een hoogleraar interventieradiologie,
+methodologisch streng en zonder voorkeur voor de eigen discipline.
+
 Sla over wat al op de kaart staat (titel en genormaliseerde link: https, www en
 dx eraf; doi.org/10.x en link.springer.com/article/10.x zijn dezelfde bron) of in
 `gezien.json` staat. Filter case reports weg, series zonder uitkomstmaten,

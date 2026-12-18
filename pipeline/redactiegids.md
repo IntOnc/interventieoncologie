@@ -210,3 +210,63 @@ overzichtsartikel (`d` is `review`). Voor overzichtsartikelen geldt:
   overzichtsartikel: geen score, geen basis voor harde uitspraken.
 - Ze zijn wel een belangrijke ontdekkingsbron: hun referenties worden
   nagelopen op primaire studies die de site mist.
+
+
+## Kritische beoordeling: lezen als hoogleraar interventieradiologie
+
+Elke ronde die de inhoud van een artikel beoordeelt, leest het zoals een hoogleraar
+interventieradiologie dat als reviewer zou doen: inhoudelijk deskundig,
+methodologisch streng, en zonder voorkeur voor de eigen discipline. De vraag is
+niet "is dit gunstig voor IR?" maar "wat bewijst dit werkelijk, voor welke
+patiënt?". Loop per artikel deze punten na voordat je het opneemt, en noem in de
+samenvatting de een of twee die de uitkomst het meest kleuren.
+
+**Opzet en vergelijking**
+- Wie kreeg welke behandeling, en waarom? Bij een niet-gerandomiseerde vergelijking
+  is confounding by indication de regel: ablatie bij ouderen of inoperabelen,
+  chirurgie bij fitte patiënten. Is daarvoor gecorrigeerd (propensity, weging,
+  target trial)? Zo niet, zeg dat het verschil door selectie kan komen.
+- Non-inferioriteit: welke marge, is die klinisch verdedigbaar, en is de analyse
+  per protocol én intention-to-treat gedaan?
+- Is de controle-arm de huidige standaard, of een verouderde behandeling?
+
+**Eindpunten en meten**
+- Per tumor of per patiënt? Lokale controle per tumor oogt gunstiger dan per patiënt.
+- Definities volgens de standaarden (Ahmed et al., Radiology 2014; DATECAN): primaire
+  en secundaire technische effectiviteit, lokale tumorprogressie. Telt een tweede
+  ablatie mee als succes? Dan staat dat in de tekst.
+- Follow-up: mediaan en volledigheid. Twee jaar lokale controle zegt weinig bij een
+  mediane follow-up van 14 maanden.
+- Overleving na een lokale behandeling bij gemetastaseerde ziekte weerspiegelt
+  meestal de selectie, niet de behandeling. Benoem dat.
+- Surrogaateindpunten (respons volgens mRECIST, tijd tot progressie) zijn geen
+  overleving of kwaliteit van leven.
+
+**Techniek en context**
+- Tijdperk en techniek: RFA uit 2005 is niet microwave met navigatie en marge-
+  bevestiging uit 2024. Een oude negatieve studie veroordeelt een nieuwe techniek
+  niet, en een oude positieve studie bewijst haar niet.
+- Ablatiemarge, tumorgrootte en ligging (perivasculair, subcapsulair) bepalen de
+  lokale controle; staan ze in de studie?
+- Ervaring van het centrum en de operateur; single-center expertseries zijn niet
+  overal te halen.
+- Complicaties volgens een vaste schaal (CIRSE, SIR, Clavien-Dindo), met mortaliteit
+  apart.
+
+**Statistiek en rapportage**
+- Kleine aantallen: geef het interval, niet alleen het percentage. Bij n kleiner dan
+  30 geen stellige conclusies.
+- Meerdere subgroepen of eindpunten zonder correctie: een losse p-waarde onder 0,05
+  is een hypothese, geen bevinding.
+- Meta-analyse: wat is er gepoold (alleen RCT's, of ook cohorten), hoe groot is de
+  heterogeniteit (I²), en is er publicatiebias onderzocht?
+- Financiering door de industrie en auteurs met belangen: noemen als het relevant is.
+
+**Wat dit betekent voor de tekst**
+- De samenvatting zegt wat de studie aantoont, niet wat de auteurs hopen. Neem de
+  conclusie van de auteurs niet over als de data die niet dragen.
+- Een studie die ongunstig is voor IR krijgt dezelfde plek en dezelfde zorg als een
+  gunstige. Zoek ze even actief.
+- Is het bewijs zwak, dan staat dat er gewoon bij, in één zin, zonder verontschuldiging.
+- Twijfel je of een getal of conclusie klopt: niet opnemen, in `gezien.json` met
+  besluit `uitgesteld` en de reden.

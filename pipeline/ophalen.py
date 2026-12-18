@@ -27,7 +27,10 @@ Kaarten worden op inhoud gekoppeld (TF-IDF over titel, trefwoorden, kernboodscha
 abstracts van de kaart, pipeline/tekst.py). Items die sterk lijken op een publicatie
 die al op de site staat krijgen lijkt_op (zelfde cohort, update of dubbele publicatie).
 
-Gebruik: python3 pipeline/ophalen.py [--alles]   (--alles: ook de wekelijkse onderdelen)
+Gebruik: python3 pipeline/ophalen.py [--alles] [--inhalen DAGEN]
+  --alles          ook de wekelijkse onderdelen
+  --inhalen DAGEN  eenmalig een langere periode ophalen (bijvoorbeeld 365 na een
+                   nieuwe bron of een lange storing); items blijven dan tot beoordeeld
 """
 import gzip, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
@@ -42,6 +45,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BRON = os.path.join(ROOT, 'data', 'bronnen')
 UA = 'interventieoncologie.nl ophalen (https://github.com/IntOnc/interventieoncologie)'
 VANDAAG = date.today()
+INHALEN = None  # --inhalen DAGEN: eenmalig een langere periode ophalen
 VERSLAG = {'datum': VANDAAG.isoformat(), 'bronnen': {}, 'fouten': []}
 RICHTLIJN = re.compile(r'\b(guideline|consensus|standards? of practice|recommendation|position (paper|statement)|'
                        r'expert panel|delphi|practice parameter)', re.I)
@@ -163,7 +167,7 @@ def crossref_nieuw(issns, sinds):
         blok = issns[i:i + 20]
         f = ','.join([f'from-created-date:{sinds}'] + [f'issn:{x}' for x in blok])
         cursor = '*'
-        for _ in range(10):
+        for _ in range(60 if INHALEN else 10):
             url = ('https://api.crossref.org/works?filter=' + urllib.parse.quote(f, safe=':,-')
                    + '&rows=500&cursor=' + urllib.parse.quote(cursor)
                    + '&select=DOI,title,container-title,ISSN,created,published,abstract,author,type')
@@ -181,7 +185,7 @@ def crossref_nieuw(issns, sinds):
 
 
 def pubmed_nieuw(term, dagen):
-    r = haal('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=1000'
+    r = haal('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=' + ('9000' if INHALEN else '1000') + ''
              f'&datetype=edat&reldate={dagen}&term=' + urllib.parse.quote(term))
     ids = (r or {}).get('esearchresult', {}).get('idlist', [])
     return pubmed_details(ids)
@@ -246,7 +250,7 @@ def openalex_volg(veld, ids, sinds):
     for i in range(0, len(ids), 40):
         f = f'{veld}:' + '|'.join(ids[i:i + 40]) + f',from_publication_date:{sinds}'
         cursor = '*'
-        for _ in range(5):
+        for _ in range(40 if INHALEN else 5):
             r = haal('https://api.openalex.org/works?per_page=200&cursor=' + cursor + '&filter=' + urllib.parse.quote(f, safe=':|,-')
                      + '&select=id,doi,title,type,publication_date,primary_location,ids,authorships')
             if not r:
@@ -269,7 +273,7 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
         sleutel = it.get('doi') or ('pmid:' + str(it.get('pmid')))
         if it.get('doi') in gezien_doi or it.get('doi') in site_dois:
             continue
-        if it.get('eerst_gezien', '9999') < (VANDAAG - timedelta(days=60)).isoformat():
+        if it.get('eerst_gezien', '9999') < (VANDAAG - timedelta(days=60)).isoformat() and not it.get('inhaal'):
             continue
         items[sleutel] = it
 
@@ -303,7 +307,7 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
         if not it:
             it = items[sleutel] = {'doi': doi, 'pmid': pmid or None, 'titel': titel, 'tijdschrift': tijdschrift,
                                    'issn': issn, 'groep': g, 'datum': datum, 'eerst_gezien': VANDAAG.isoformat(),
-                                   'routes': [], 'abstract': abstract or ''}
+                                   'routes': [], 'abstract': abstract or '', 'inhaal': bool(INHALEN)}
         if route not in it['routes']:
             it['routes'].append(route)
         for k, v in (extra or {}).items():
@@ -315,7 +319,7 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
             it['pmid'] = pmid
 
     # Crossref per tijdschrift: alles wat sinds 10 dagen geindexeerd is (overlap vangt late indexering)
-    sinds = (VANDAAG - timedelta(days=10)).isoformat()
+    sinds = (VANDAAG - timedelta(days=INHALEN or 10)).isoformat()
     issns = list(groep)
     cr = crossref_nieuw(issns, sinds)
     VERSLAG['bronnen']['crossref'] = len(cr)
@@ -327,14 +331,14 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
                   (w.get('container-title') or [''])[0], issn, datum, 'tijdschrift')
 
     # PubMed op onderwerp: vangt ook bladen buiten de lijst
-    pm = pubmed_nieuw(bronnen['pubmed_zoekvraag'], 10)
+    pm = pubmed_nieuw(bronnen['pubmed_zoekvraag'], INHALEN or 10)
     VERSLAG['bronnen']['pubmed'] = len(pm)
     for p in pm.values():
         kandidaat(p['doi'], p['pmid'], p['titel'], p['abstract'], p['tijdschrift'], p['issn'], p['jaar'], 'pubmed',
                   {'pubmed_typen': p['pubmed_typen'], 'auteurs': p['auteurs'][:3] + p['auteurs'][-1:]})
 
     # gevolgde auteurs en instituten (OpenAlex, laatste 45 dagen)
-    sinds45 = (VANDAAG - timedelta(days=45)).isoformat()
+    sinds45 = (VANDAAG - timedelta(days=max(45, INHALEN or 0))).isoformat()
     minp = bronnen.get('volg_auteurs_min_pubs', 3)
     volg_a = sorted({pid for pid, p in personen.items() if len(p.get('publicaties', [])) >= minp and not p.get('groep')}
                     | set(bronnen.get('volg_auteurs_extra', [])))
@@ -693,7 +697,10 @@ def slimme_context(content):
 
 
 def main():
+    global INHALEN
     alles = '--alles' in sys.argv
+    if '--inhalen' in sys.argv:
+        INHALEN = int(sys.argv[sys.argv.index('--inhalen') + 1])
     content = lees(os.path.join(ROOT, 'content.json'), {})
     gezien = lees(os.path.join(ROOT, 'pipeline', 'gezien.json'), [])
     verwacht = lees(os.path.join(ROOT, 'pipeline', 'verwacht.json'), [])
