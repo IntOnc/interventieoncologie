@@ -50,8 +50,8 @@ OPZET = [
     ('meta_rct', R(r'meta-?analys\w*[^.]{0,80}randomi[sz]ed|randomi[sz]ed[^.]{0,80}meta-?analys')),
     ('meta', R(r'meta-?analys|systematic(?:ally)? review|pooled analysis')),
     ('rct', R(r'(?<!non-)(?<!non )\brandomi[sz]ed (?:controlled |clinical |phase \w+ |non-?inferiority |open-label |multicent\w* )*(?:trial|study)|\brandomly (?:assigned|allocated)\b|phase (?:iii|3) (?:randomi|trial)')),
-    ('gecorrigeerd', R(r'propensity|inverse probability|\bIPTW\b|matched (?:cohort|pair|analysis)|instrumental variable|multivariable cox|target trial emulation')),
-    ('prosp', R(r'\bprospective\w*|\bphase (?:i/ii|ii|2|1/2)\b|single-arm trial|pilot trial|registered (?:at|with) clinicaltrials')),
+    ('gecorrigeerd', R(r'propensity|inverse probability|\bIPTW\b|matched (?:cohort|pair|analysis)|instrumental variable|target trial emulation')),
+    ('prosp', R(r'\bprospective(?!ly (?:maintained|collected|recorded|kept))(?! (?:database|registry|maintained))\w*|\bphase (?:i/ii|ii|2|1/2)\b|single-arm trial|pilot trial|registered (?:at|with) clinicaltrials')),
     ('retro', R(r'retrospective\w*|\bcohort\b|registry|national (?:cancer )?database|\bSEER\b|\bNCDB\b|population-based|medical records|consecutive patients')),
     ('review', R(r'\breview(?:ed|s)? (?:of|the) (?:literature|current|recent)|narrative review|state of the art|\boverview\b|this review')),
     ('richtlijn', R(r'\bguideline|consensus statement|position (?:paper|statement)|recommendations? (?:of|from) the')),
@@ -60,6 +60,12 @@ VERGELIJKEND = R(r'\b(?:versus|vs\.?|compared (?:with|to)|comparison (?:of|betwe
 GETALLEN = R(r'\d+(?:\.\d+)?\s?%|\bHR\b|hazard ratio|\bOR\b \d|odds ratio|\bmonths?\b|\bp\s?[<=]\s?0\.\d|95%\s?CI')
 N_RX = R(r'\b(\d{1,3}(?:,\d{3})|\d{2,6})\s+(?:consecutive\s+|eligible\s+|adult\s+|evaluable\s+)?(patients|participants|subjects|cases|individuals|people|tumou?rs|lesions|nodules|procedures|sessions|women|men)\b')
 N_IS = R(r'\b[nN]\s?=\s?(\d{2,6})\b')
+ZIEKTE = [('lever (HCC)', R(r'hepatocellular|\bHCC\b')), ('levermetastasen', R(r'liver metasta|hepatic metasta|\bCRLM\b')),
+          ('galwegen/CCA', R(r'cholangio|biliary')), ('pancreas', R(r'pancrea')), ('nier', R(r'renal|kidney')), ('long', R(r'lung|pulmonary')),
+          ('bot/wervel', R(r'bone|spin|vertebr|skeletal')), ('mamma', R(r'breast')), ('prostaat', R(r'prostat')), ('schildklier', R(r'thyroid')),
+          ('hersenen', R(r'brain|glio|intracranial')), ('weke delen/sarcoom', R(r'sarcoma|soft tissue|desmoid')), ('hoofd-hals', R(r'head and neck|oral|laryn')),
+          ('gyn', R(r'uter|cervical|ovar|endometri')), ('maag/darm', R(r'gastric|colorectal|colon|rectal|esophag|oesophag')),
+          ('melanoom/huid', R(r'melanoma|skin|cutaneous')), ('lymfeklier', R(r'lymph node')), ('pijn/palliatie', R(r'pain|palliat'))]
 STUDIES = R(r'\b(\d{1,3})\s+(?:studies|trials|articles|publications|RCTs)\b')
 
 
@@ -123,8 +129,26 @@ def screen(it, abstract, kaart_ids, tfidf_kaarten):
             niveau = 'B'
         else:
             niveau = 'C'
-    return {'kaarten': regel, 'besluit': besluit, 'reden': reden, 'opzet': opz, 'n': n, 'studies': studies,
-            'niveau': niveau, 'vergelijkend': vergelijkend, 'getallen': bool(GETALLEN.search(abstract or ''))}
+    # grensgevallen: hier is de regel-screening het minst zeker; een model kijkt er nog naar
+    grens = None
+    if besluit == 'twijfel':
+        grens = 'geen abstract'
+    elif besluit == 'insluiten' and opz is None:
+        grens = 'opzet onbekend'
+    elif besluit == 'insluiten' and opz == 'retro' and n is not None and 40 <= n < 60:
+        grens = 'n rond de grens A/B'
+    elif reden == 'geen passende kaart (techniek en ziekte)' and opz in ('rct', 'meta_rct', 'meta', 'gecorrigeerd', 'prosp'):
+        grens = 'sterke opzet maar geen kaart op regels'
+    uit = {'kaarten': regel, 'besluit': besluit, 'reden': reden, 'opzet': opz, 'n': n, 'studies': studies,
+           'niveau': niveau, 'vergelijkend': vergelijkend, 'getallen': bool(GETALLEN.search(abstract or ''))}
+    if grens:
+        uit['grens'] = grens
+        uit['kaarten_tekst'] = sorted(tfidf_kaarten)
+    if reden in ('geen passende kaart (techniek en ziekte)', 'buiten onderwerp') and abstract and TERMEN.search(tekst) and ONCO.search(tekst):
+        from trialkoppeling import technieken
+        uit['tech'] = sorted(technieken(tekst) - {'BIOP', 'STENT', 'DRAIN'} or technieken(tekst))
+        uit['ziekte'] = next((z for z, rx in ZIEKTE if rx.search(tekst)), 'overig')
+    return uit
 
 
 def abstracts_voor(items):
@@ -133,7 +157,7 @@ def abstracts_voor(items):
     pm = [it['pmid'] for it in items if it.get('pmid')]
     for i in range(0, len(pm), 1500):
         for p in O.pubmed_details(pm[i:i + 1500]).values():
-            uit['pmid:' + p['pmid']] = (p['abstract'] or '', p.get('pubmed_typen') or [])
+            uit['pmid:' + p['pmid']] = (p['abstract'] or '', p.get('auteurs') or [])
     zonder = [it['doi'] for it in items if not it.get('pmid') and it.get('doi')]
     for doi, w in O.openalex_per_doi(zonder).items():
         uit['doi:' + doi] = (O.uit_omgekeerd(w.get('abstract_inverted_index')) if hasattr(O, 'uit_omgekeerd')
@@ -161,15 +185,18 @@ def jaar(j):
     print(f'{j}: {len(items)} publicaties, {len(abs_)} abstracts ({round(time.time() - t0)} s)')
     uit, tel = [], Counter()
     for it in items:
-        a, _ = abs_.get('pmid:' + str(it.get('pmid')), abs_.get('doi:' + str(it.get('doi')), ('', [])))
+        a, au = abs_.get('pmid:' + str(it.get('pmid')), abs_.get('doi:' + str(it.get('doi')), ('', [])))
         s = screen(it, a, kaart_ids, set(it.get('kaarten') or []))
         tel[(s['besluit'], s['niveau'])] += 1
         rec = {'doi': it.get('doi'), 'pmid': it.get('pmid'), 'titel': it['titel'], 'blad': it.get('blad'), 'jaar': j,
                'issn': it.get('issn'), 'lijkt_op': it.get('lijkt_op'), **s}
-        if s['niveau'] in ('A', 'B') and a:
+        if au:
+            rec['auteurs'] = [au[0], au[-1]] if len(au) > 1 else au[:1]
+        if (s['niveau'] in ('A', 'B') or s.get('grens')) and a:
             rec['abstract'] = a
         if s['besluit'] == 'uitsluiten':
-            rec = {k: rec[k] for k in ('doi', 'pmid', 'titel', 'jaar', 'besluit', 'reden', 'opzet')}
+            rec = {k: rec[k] for k in ('doi', 'pmid', 'titel', 'jaar', 'blad', 'besluit', 'reden', 'opzet', 'grens', 'kaarten_tekst',
+                                        'tech', 'ziekte', 'abstract', 'n') if rec.get(k) not in (None, [], '')}
         uit.append(rec)
     os.makedirs(SCR, exist_ok=True)
     with open(os.path.join(SCR, f'{j}.json'), 'w', encoding='utf-8') as f:
@@ -198,7 +225,7 @@ def volledigheid():
                  if (c.get('routes') or {}).get('terug', 0) >= 2 and c.get('doi')}
     nu = date.today().year
     alles, per_kaart = {}, defaultdict(list)
-    jaren = []
+    jaren, grens, wezen = [], [], defaultdict(list)
     for f in sorted(os.listdir(SCR)):
         if not re.fullmatch(r'\d{4}\.json', f):
             continue
@@ -207,6 +234,11 @@ def volledigheid():
         for it in d['items']:
             if it.get('doi'):
                 alles[it['doi']] = it
+            if it.get('grens'):
+                grens.append(it)
+            if it.get('tech') is not None and it.get('besluit') == 'uitsluiten':
+                for t in (it['tech'] or ['onbekend'])[:1]:
+                    wezen[(t, it.get('ziekte') or 'overig')].append(it)
             if it['besluit'] != 'uitsluiten':
                 for k in it['kaarten'][:2]:
                     per_kaart[k].append(it)
@@ -258,6 +290,8 @@ def volledigheid():
                   'gemist': [{x: g.get(x) for x in ('doi', 'titel', 'jaar', 'opzet', 'niveau')} for g in gemist]}
         gemist_alle += gemist
         print(f'{k}: {len(metas)} meta, {len(rcts)} RCT, {relevant} relevant via sneeuwbal, recall {vol[k]["recall"]}, gemist {len(gemist)}')
+    dubbele_cohorten(per_kaart)
+    schrijf_extra(grens, wezen, gemist_alle, per_kaart, site, gezien, nu)
     # overzicht zonder plafond: alles wat ingesloten is en nog niet beoordeeld
     kaarten = {}
     rang = {'A': 0, 'B': 1, 'C': 2, None: 3}
@@ -282,6 +316,8 @@ def volledigheid():
             c['score'] = round(score, 1)
             if label:
                 c['tijdperk'] = label
+            if it.get('zelfde_cohort'):
+                c['mogelijk_zelfde_cohort_als'] = it['zelfde_cohort']
             kand.append(c)
         kand.sort(key=lambda x: (rang.get(x.get('niveau')), -x['score'], -x['jaar']))
         kaarten[k] = {'ingesloten': len(dubbel), 'op_site': op_site, 'te_beoordelen': len(kand),
@@ -309,6 +345,87 @@ def volledigheid():
     for v in kaarten.values():
         tot.update(v['per_niveau'])
     print('overzicht:', len(kaarten), 'kaarten;', dict(tot), '; gemist via sneeuwbal:', len(gemist_alle))
+
+
+def woorden(t):
+    return {w for w in re.findall(r'[a-z]{4,}', (t or '').lower())} - {'with', 'from', 'after', 'patients', 'study', 'treatment',
+                                                                     'versus', 'outcomes', 'results', 'analysis', 'cancer'}
+
+
+def dubbele_cohorten(per_kaart):
+    """Zelfde groep, zelfde ziekte en techniek, kort na elkaar, vergelijkbare n: vaak hetzelfde
+    cohort (update, subgroep of andere eindpunten). Markeren, niet weggooien."""
+    paren = 0
+    for k, its in per_kaart.items():
+        groepen = defaultdict(list)
+        for it in its:
+            if it.get('opzet') in ('meta', 'meta_rct', 'review') or not it.get('auteurs'):
+                continue
+            for naam in set(it['auteurs']):
+                groepen[naam.lower()].append(it)
+        for naam, g in groepen.items():
+            if len(g) < 2:
+                continue
+            g.sort(key=lambda x: x['jaar'])
+            for i, a in enumerate(g):
+                for b in g[i + 1:]:
+                    if b['jaar'] - a['jaar'] > 5:
+                        break
+                    na, nb = a.get('n') or 0, b.get('n') or 0
+                    n_ok = na and nb and min(na, nb) / max(na, nb) >= 0.5
+                    wa, wb = woorden(a['titel']), woorden(b['titel'])
+                    sim = len(wa & wb) / max(1, len(wa | wb))
+                    if (n_ok and sim >= 0.2) or sim >= 0.45:
+                        for x, y in ((a, b), (b, a)):
+                            sl = y.get('doi') or y.get('pmid')
+                            if sl and sl not in x.setdefault('zelfde_cohort', []):
+                                x['zelfde_cohort'].append(sl)
+                        paren += 1
+    print('mogelijk dubbele cohorten:', paren, 'paren')
+
+
+def schrijf_extra(grens, wezen, gemist, per_kaart, site, gezien, nu):
+    # 2. grensgevallen voor de modelscreening in de archiefronde
+    open_ = [g for g in grens if not ((g.get('doi') or '') in site or (g.get('doi') or '') in gezien)]
+    rang = {'sterke opzet maar geen kaart op regels': 0, 'opzet onbekend': 1, 'n rond de grens A/B': 2, 'geen abstract': 3}
+    open_.sort(key=lambda g: (rang.get(g['grens'], 9), -g['jaar']))
+    with open(os.path.join(ARCH, 'grens.json'), 'w', encoding='utf-8') as f:
+        json.dump({'bijgewerkt': date.today().isoformat(), 'telling': dict(Counter(g['grens'] for g in open_)),
+                   'uitleg': 'Grensgevallen van de automatische screening: de archiefronde beslist hier zelf op abstract.',
+                   'items': open_}, f, ensure_ascii=False, separators=(',', ':'))
+    # 3. weesonderwerpen: IR-oncologie zonder kaart, geclusterd op techniek x ziekte
+    clusters = []
+    for (tech, ziekte), its in wezen.items():
+        if len(its) < 15:
+            continue
+        recent = sum(1 for x in its if x['jaar'] >= nu - 3)
+        sterk = [x for x in its if x.get('opzet') in ('rct', 'meta_rct', 'meta', 'gecorrigeerd')]
+        clusters.append({'techniek': tech, 'ziekte': ziekte, 'aantal': len(its), 'laatste_3_jaar': recent,
+                         'groei': round(recent / max(1, len(its) - recent) * (len({x['jaar'] for x in its}) / 3), 2),
+                         'rct_meta': len(sterk),
+                         'voorbeelden': [{x2: x.get(x2) for x2 in ('doi', 'pmid', 'titel', 'jaar', 'opzet')} for x in
+                                         sorted(its, key=lambda x: (x.get('opzet') not in ('rct', 'meta_rct', 'meta'), -x['jaar']))[:8]]})
+    clusters.sort(key=lambda c: -(c['rct_meta'] * 3 + c['laatste_3_jaar']))
+    with open(os.path.join(ARCH, 'wezen.json'), 'w', encoding='utf-8') as f:
+        json.dump({'bijgewerkt': date.today().isoformat(),
+                   'uitleg': 'Literatuur over IR in de oncologie die bij geen enkele kaart past, per techniek en ziekte. '
+                             'De verkenningsronde beoordeelt of een cluster een conceptkaart verdient.', 'clusters': clusters},
+                  f, ensure_ascii=False, indent=1)
+    # 4. zoekvraag-advies: waarom misten we de sneeuwbalvondsten?
+    bladen = Counter(g.get('blad') for g in gemist if g.get('blad'))
+    zonder_term = [g for g in gemist if not TERMEN.search(g['titel'])]
+    termen = Counter()
+    for g in zonder_term:
+        termen.update(woorden(g['titel']))
+    with open(os.path.join(ARCH, 'zoekvraag-advies.json'), 'w', encoding='utf-8') as f:
+        json.dump({'bijgewerkt': date.today().isoformat(), 'gemist_totaal': len(gemist),
+                   'uitleg': 'Tijdschriften waar we herhaaldelijk relevante studies misten (kandidaat voor bronnen.json), en '
+                             'woorden in titels van gemiste studies zonder herkende IR-term (kandidaat voor de PubMed-zoekvraag). '
+                             'De verkenningsronde past bronnen.json aan; de maandronde controleert het effect op de recall.',
+                   'tijdschriften': [{'blad': b, 'gemist': n} for b, n in bladen.most_common(25) if n >= 2],
+                   'zonder_ir_term': len(zonder_term),
+                   'woorden': [{'woord': w, 'n': n} for w, n in termen.most_common(40) if n >= 3]}, f, ensure_ascii=False, indent=1)
+    print('grens', len(open_), '; weesclusters', len(clusters), '; gemist zonder IR-term', len(zonder_term))
 
 
 if __name__ == '__main__':

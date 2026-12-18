@@ -93,3 +93,19 @@ Overzicht als `verkenning-JJJJ-MM-DD.md` met de blokken NIEUWE TIJDSCHRIFTEN
 bewijs), CONCEPTKAART (welke, en een samenvatting in vijf regels) en SCHRAPPEN
 (kandidaten). Stuur altijd een PushNotification met de kern. Status onder de
 sleutel `verkenning`.
+
+
+## Weesonderwerpen en zoekvraag (uit het archief)
+
+- `data/archief/wezen.json`: IR-oncologie die bij geen enkele kaart past, geclusterd op techniek
+  en ziekte (met aantal, groei over de laatste drie jaar en aantal RCT's/meta-analyses). Beoordeel
+  de vijf sterkste clusters: verdient het een kaart (genoeg bewijs, klinisch relevant voor IR,
+  niet al gedekt)? Zo ja: conceptkaart zoals hierboven (gaat pas live na Kenneths akkoord). Zo nee:
+  noteer het cluster met reden in `pipeline/verkenning.json`, zodat het niet elke week terugkomt.
+  Tel ook de afwijzingen met reden `geen kaart: ...` in `gezien.json` mee.
+- `data/archief/zoekvraag-advies.json`: tijdschriften waarin we via de sneeuwbal herhaaldelijk
+  relevante studies misten, en woorden uit titels van gemiste studies zonder herkende IR-term.
+  Voeg tijdschriften met ≥3 gemiste relevante studies toe aan `pipeline/bronnen.json` (groep_b),
+  en vul de PubMed-zoekvraag in `bronnen.json` aan met termen die echt een IR-techniek beschrijven
+  (geen algemene woorden). Noteer wat je aanpaste in je verslag; de maandronde controleert het effect
+  op de recall (`data/archief/volledigheid.json`).

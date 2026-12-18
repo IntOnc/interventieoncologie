@@ -67,11 +67,12 @@ jobs:
       - run: |
           mkdir -p data/archief/screening && cp /tmp/screening/*.json data/archief/screening/ 2>/dev/null || true
           python3 pipeline/screening.py --volledigheid
+          python3 pipeline/volledigetekst.py --max 400 || echo "volledige tekst: overgeslagen"
       - name: Committen
         run: |
           git config user.name "archief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/archief/screening data/archief/overzicht.json data/archief/volledigheid.json data/archief/gemist.json
+          git add data/archief/screening data/archief/overzicht.json data/archief/volledigheid.json data/archief/gemist.json data/archief/grens.json data/archief/wezen.json data/archief/zoekvraag-advies.json data/archief/volledig
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Archief gescreend op abstract: $(python3 -c "import json;d=json.load(open('data/archief/overzicht.json'))['kaarten'];print(sum(v['per_niveau'].get('A',0) for v in d.values()),'niveau A,',sum(v['te_beoordelen'] for v in d.values()),'te beoordelen')")"
           for i in 1 2 3 4 5; do

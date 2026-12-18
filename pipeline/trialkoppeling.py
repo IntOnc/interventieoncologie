@@ -31,6 +31,12 @@ TECH = {
     'BIOP': R(r'\bbiops'),
     'GAST': R(r'gastrostom|\bPEG\b|\bRIG\b|\bPRG\b'),
     'SCLERO': R(r'scleros|sclerotherap'),
+    # technieken zonder eigen kaart: wel herkennen, zodat ze als 'weesonderwerp' opvallen
+    'HAI': R(r'hepatic arter\w* infusion|\bHAIC?\b|infusion pump|\bFUDR\b|floxuridine'),
+    'HIFU': R(r'\bHIFU\b|high[- ]intensity focused|histotripsy|focused ultrasound'),
+    'LITT': R(r'laser (?:interstitial|ablation|induced)|\bLITT\b'),
+    'BRACHY': R(r'brachytherap|seed implant|iodine-125 seed|\b125I\b'),
+    'INJ': R(r'intratumou?ral injection|percutaneous ethanol|\bPEI\b|alcohol ablation'),
 }
 NIET_IR_ABL = R(r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|\bHIFU\b|focused ultrasound|transurethral|endoscopic|bronchoscop|laser interstitial|\bLITT\b|ablative radiotherapy|stereotactic ablative|\bSABR\b|\bSBRT\b')
 ABLATIE = {'RFA', 'MWA', 'CRYO'}  # 'ABL' (ablatie zonder techniek) telt voor deze

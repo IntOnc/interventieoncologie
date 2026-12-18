@@ -39,3 +39,12 @@ OpenAlex (`pipeline/auteurs.py`, elke nacht en de 1e van de maand volledig) in
 bestanden niet aan. Zie je in `data/personen.json` dezelfde persoon onder twee
 id's (zelfde naam en instituut, of zelfde ORCID), of twee personen onder een id,
 voeg dan een regel toe aan `pipeline/personen-correcties.json` en meld het.
+
+
+## Volledigheid (recall)
+
+Lees `data/archief/volledigheid.json`. Noem in het maandoverzicht de kaarten met een recall onder
+0,9 en wat er sinds vorige maand aan de zoekvraag of tijdschriftenlijst is veranderd. Daalt of
+blijft de recall laag ondanks aanpassingen, kijk dan in `gemist` per kaart welk soort studie we
+missen (tijdschrift, terminologie, jaar) en pas `pipeline/bronnen.json` gericht aan. Kijk ook in
+`data/runs.json` en de open issues met label `run-mislukt` of er workflows structureel falen.

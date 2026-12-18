@@ -223,7 +223,7 @@ vergelijkende studies even zorgvuldig uit waar ablatie slechter scoort als waar
 ze beter scoort.
 
 Zet elke beoordeelde DOI in `gezien.json`, ook wat je afwijst:
-`{"doi": "...", "titel": "...", "datum": "JJJJ-MM-DD", "kaart": "id of null", "besluit": "opgenomen | afgewezen | wacht_op_index | uitgesteld | nieuwe_kaart", "reden": "kort", "bron": "nieuw | kandidaten | trials | eigen"}`.
+`{"doi": "...", "titel": "...", "datum": "JJJJ-MM-DD", "kaart": "id of null", "besluit": "opgenomen | afgewezen | gezien_archief | wacht_op_index | uitgesteld | nieuwe_kaart", "reden": "kort", "bron": "nieuw | kandidaten | trials | archief | eigen"}`.
 Heeft een item geen DOI, zet dan `"pmid"` en de titel erin. Dit bestand is het
 geheugen van de database: de Action haalt beoordeelde items uit `nieuw.json` en
 de sneeuwbal leert eruit welke routes tot opname leiden. Geef bij afwijzen een

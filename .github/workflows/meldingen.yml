@@ -1,0 +1,68 @@
+name: Meldingen bij mislukte runs
+
+# Mislukt een workflow, dan opent (of werkt bij) deze workflow een issue met label
+# 'run-mislukt'. GitHub stuurt Kenneth daarvan een melding (e-mail en app). Slaagt de
+# volgende run van dezelfde workflow, dan wordt het issue gesloten.
+# Daarnaast houdt data/runs.json de laatste uitkomst per workflow bij, voor de bewakingsronde.
+on:
+  workflow_run:
+    workflows: ['Bronnen ophalen', 'Trials en radar ophalen', 'Zelfcontrole, uitkomsten en taken', 'Auteurs en instituten bijwerken',
+                'Sneeuwbal kandidaten', 'Archief tien jaar', 'Archief screenen en volledigheid', 'Volledige tekst (open access)']
+    types: [completed]
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: meldingen
+  cancel-in-progress: false
+
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const run = context.payload.workflow_run;
+            const naam = run.name, uitkomst = run.conclusion;
+            const titel = `Run mislukt: ${naam}`;
+            const open = await github.paginate(github.rest.issues.listForRepo, {owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: 'run-mislukt'});
+            const bestaand = open.find(i => i.title === titel);
+            if (uitkomst === 'failure' || uitkomst === 'timed_out') {
+              const tekst = `De workflow **${naam}** is ${uitkomst === 'timed_out' ? 'over de tijd gegaan' : 'mislukt'} (${run.updated_at}).\n\nLog: ${run.html_url}`;
+              if (bestaand) await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: bestaand.number, body: tekst});
+              else await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title: titel, body: tekst, labels: ['run-mislukt']});
+            } else if (uitkomst === 'success' && bestaand) {
+              await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: bestaand.number, body: `Weer geslaagd: ${run.html_url}`});
+              await github.rest.issues.update({owner: context.repo.owner, repo: context.repo.repo, issue_number: bestaand.number, state: 'closed'});
+            }
+      - uses: actions/checkout@v4
+      - name: runs.json bijwerken
+        env:
+          NAAM: ${{ github.event.workflow_run.name }}
+          UITKOMST: ${{ github.event.workflow_run.conclusion }}
+          TIJD: ${{ github.event.workflow_run.updated_at }}
+          URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p = 'data/runs.json'
+          d = json.load(open(p)) if os.path.exists(p) else {}
+          w = d.setdefault(os.environ['NAAM'], {})
+          w['laatste'] = {'uitkomst': os.environ['UITKOMST'], 'tijd': os.environ['TIJD'], 'url': os.environ['URL']}
+          if os.environ['UITKOMST'] == 'success':
+              w['laatst_geslaagd'] = os.environ['TIJD']
+          json.dump(d, open(p, 'w'), ensure_ascii=False, indent=1)
+          PY
+          git config user.name "meldingen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/runs.json
+          git diff --cached --quiet && exit 0
+          git commit -m "runs.json: $NAAM $UITKOMST"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done

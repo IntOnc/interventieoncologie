@@ -1,0 +1,65 @@
+# Archiefronde (tijdelijk, tot het archief is afgewerkt)
+
+Doel: de dertig jaar literatuur in het archief afwerken op het niveau van een hoogleraar
+interventieradiologie, zodat elke kaart volledig is. Deze ronde draait tijdelijk vaak
+(elke twee uur overdag) en zet zichzelf uit als er niets meer openstaat.
+
+Lees eerst `gemeenschappelijk.md` (regels, publiceren, status) en in `pipeline/redactiegids.md`
+het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie".
+
+## Bronnen
+
+- `data/archief/overzicht.json`: per kaart alle ingesloten, nog niet beoordeelde publicaties,
+  niveau A eerst. Velden: `niveau`, `opzet`, `n`, `studies`, `vergelijkend`, `tijdperk`,
+  `lijkt_op` (lijkt op een site-publicatie), `mogelijk_zelfde_cohort_als`, `bron` ("sneeuwbal").
+- Abstract: `data/archief/screening/JJJJ.json` (zoek op doi of pmid) of `data/archief/gemist.json`.
+- Volledige tekst (open access, niveau A): `data/archief/volledig/index.json` geeft per PMID het
+  PMCID; het bestand `data/archief/volledig/<PMCID>.json` heeft methoden, resultaten, discussie
+  en tabellen. Gebruik die als ze er zijn: lees uitval, complicaties, subgroepen en follow-up
+  in de tekst, niet alleen in het abstract.
+- `data/archief/grens.json`: grensgevallen van de automatische screening.
+- `pipeline/gezien.json`: alles wat al beoordeeld is. Sla elk item over dat daar al staat
+  (het overzicht wordt niet na elke ronde opnieuw gemaakt).
+
+## Werkwijze per run
+
+1. **Kies de kaart** met de meeste open niveau-A-items (na aftrek van `gezien.json`). Werk
+   in deze run alleen aan die kaart; zo blijft de beoordeling consistent en zie je dubbele
+   cohorten en tegenstrijdige resultaten naast elkaar.
+2. **Beoordeel tot 40 items van niveau A** van die kaart, oudste-score-eerst zoals het overzicht
+   ze sorteert. Per item:
+   - Klopt de automatische screening? Opzet, n, kaart en of het echt over de interventie
+     van de kaart gaat. Corrigeer in je besluit als dat niet zo is.
+   - Beoordeel de studie (opzet, selectie en confounding, vergelijkingsarm, eindpunten,
+     follow-up, verlies, tijdperk en techniek, belangenverstrengeling). Weeg ongunstige
+     uitkomsten voor IR even zwaar als gunstige.
+   - `mogelijk_zelfde_cohort_als`: zoek uit of het hetzelfde cohort is. Neem dan alleen de
+     meest complete of recente publicatie op en noem de andere in de reden.
+   - Besluit:
+     - `opgenomen`: de studie verandert of versterkt het bewijsbeeld op de kaart (een RCT of
+       meta-analyse die er nog niet staat, een vergelijkende studie, de grootste of langste
+       serie, een belangrijke negatieve uitkomst, of een mijlpaal). Verwerk volgens
+       `gemeenschappelijk.md` §4 tot en met §7, met cijfers in de resultaatregel.
+     - `gezien_archief`: degelijk, maar voegt niets toe aan wat er al staat (reden: welke
+       publicatie op de kaart hetzelfde al beter laat zien).
+     - `afgewezen`: methodologisch te zwak, verkeerde populatie of interventie (reden).
+   - Leg elk besluit vast in `gezien.json` met `"bron": "archief"`.
+3. **Grensgevallen**: beoordeel daarna tot 20 items uit `grens.json` (eerst
+   "sterke opzet maar geen kaart op regels"). Hoort het bij een kaart, beoordeel het dan als
+   in stap 2; hoort het bij geen kaart, zet het in `gezien.json` als `afgewezen` met reden
+   `geen kaart: <onderwerp>` (de verkenningsronde telt die).
+4. **Grenzen per run**: maximaal 6 publicaties opnemen en 6 tekstwijzigingen. Nieuwe kaarten
+   maak je hier niet. Bij twijfel over een kaarttekst: niet wijzigen, wel noemen in het verslag.
+5. **Publiceren**: commit en push zoals in `gemeenschappelijk.md` §7 (pull --rebase eerst;
+   andere rondes werken tegelijk).
+6. **Status**: werk `pipeline/status.json` bij onder `"archief"` met datum, kaart, aantallen
+   (beoordeeld, opgenomen, gezien_archief, afgewezen) en het aantal open niveau-A-items en
+   grensgevallen dat overblijft over alle kaarten.
+
+## Klaar
+
+Staan er over alle kaarten geen open niveau-A-items en geen open grensgevallen meer, dan is
+het archief afgewerkt. Schrijf dat in `status.json` (`"archief": {"klaar": true, ...}`),
+stuur een PushNotification "Archief afgewerkt" met de totalen, en zet daarna deze geplande taak
+uit met update_trigger (enabled: false). Niveau B en C komen daarna aan bod in de gewone
+kaartenronde, waar de kaart op een punt dun is.
