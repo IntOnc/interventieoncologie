@@ -13,7 +13,7 @@ R = lambda p: re.compile(p, re.I)
 TECH = {
     'RFA': R(r'radio[- ]?frequen\w* (?:ablation|therm)|\bRFA\b|\bRF ablation'),
     'MWA': R(r'micro[- ]?wave|\bMWA\b'),
-    'CRYO': R(r'cryo[- ]?(?:ablation|therapy|surgery|ablat)|\bcryo\b|percutaneous cryo'),
+    'CRYO': R(r'cryo[- ]?(?:ablation|therapy|surgery|ablat|probe)|\bcryo\b|percutaneous cryo'),
     'IRE': R(r'irreversible electroporation|\bIRE\b|nanoknife'),
     'ABL': R(r'(?<!androgen )(?<!hormone )(?<!hormonal )(?<!marrow )(?<!catheter )\b(?:thermal |percutaneous |local |image[- ]guided |tumou?r )?ablation\b|\bthermoablation|histotripsy|laser ablation'),
     'TACE': R(r'chemo[- ]?embol|\bTACE\b|\bDEB[- ]?TACE|\bcTACE'),
@@ -38,16 +38,16 @@ TECH = {
     'BRACHY': R(r'brachytherap|seed implant|iodine-125 seed|\b125I\b'),
     'INJ': R(r'intratumou?ral injection|percutaneous ethanol|\bPEI\b|alcohol ablation'),
 }
-NIET_IR_ABL = R(r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|\bHIFU\b|focused ultrasound|transurethral|endoscopic|bronchoscop|laser interstitial|\bLITT\b|ablative radiotherapy|stereotactic ablative|\bSABR\b|\bSBRT\b')
+NIET_IR_ABL = R(r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|\bHIFU\b|focused ultrasound|transurethral|endoscopic|bronchoscop|laser interstitial|\bLITT\b|ablative radiotherapy|ablation radiotherap|stereotactic (?:central )?ablati|\bSABR\b|\bSBRT\b')
 ABLATIE = {'RFA', 'MWA', 'CRYO'}  # 'ABL' (ablatie zonder techniek) telt voor deze
 
 LEVER = r'liver|hepatic|hepato|\bCRLM\b|\blever'
 KAART = {
     # kaart: (technieken, vereiste ziekte/orgaan, uitsluiten)
-    'crc-ablatie': ({'RFA', 'MWA', 'IRE', 'ABL'}, [r'colorectal|colon|rectal|bowel|\bCRC\b|\bCRLM\b', LEVER], None),
+    'crc-ablatie': ({'RFA', 'MWA', 'CRYO', 'IRE', 'ABL'}, [r'colorectal|colon|rectal|bowel|\bCRC\b|\bCRLM\b', LEVER], None),
     'crc-tare': ({'TARE'}, [r'colorectal|colon|rectal|bowel|\bCRC\b|\bCRLM\b'], None),
     'crc-ire': ({'IRE'}, [r'colorectal|colon|rectal|\bCRC\b|\bCRLM\b', LEVER], None),
-    'hcc-ablatie': ({'RFA', 'MWA', 'IRE', 'ABL'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
+    'hcc-ablatie': ({'RFA', 'MWA', 'CRYO', 'IRE', 'ABL'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
     'hcc-tace': ({'TACE'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
     'hcc-tare': ({'TARE'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
     'net-embolisatie': ({'EMBO', 'TACE', 'TARE'}, [r'neuroendocrine|\bNET\b|carcinoid', LEVER], None),
@@ -57,7 +57,7 @@ KAART = {
     'pve': ({'PVE'}, [LEVER + r'|hepatectom|resection'], None),
     'bc-lever': ({'RFA', 'MWA', 'ABL', 'TACE', 'TARE'}, [r'breast', LEVER], None),
     'bc-cryo': ({'CRYO', 'ABL'}, [r'breast'], LEVER + r'|metasta'),
-    'rcc-ablatie': ({'CRYO', 'RFA', 'MWA', 'ABL'}, [r'renal|kidney|\bRCC\b|nephr'], r'renal denervation'),
+    'rcc-ablatie': ({'CRYO', 'RFA', 'MWA', 'ABL'}, [r'renal|kidney|\bRCC\b|nephr'], r'renal denervation|vertebr|spin(?:e|al)\b|bone metasta'),
     'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bN?SCLC\b'], r'bronchoscop|endobronch|vertebr|spin(?:e|al)\b'),
     'adrenal-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'adrenal'], None),
     'ire-pancreas': ({'IRE'}, [r'pancrea'], None),
@@ -88,7 +88,7 @@ ABLATIEKAARTEN = {'crc-ablatie', 'crc-ire', 'hcc-ablatie', 'cca-ablatie', 'bc-le
                   'adrenal-ablatie', 'ire-pancreas', 'thyroid-ablatie', 'desmoid-cryo', 'sarcoom-lokaal', 'wervel-ablatie',
                   'bot-ablatie'}
 NIET_PERCUTAAN = R(r'endoscopic ultrasound|\bEUS\b|EUS[- ]guided|endoscopic (?:radio|ablation|hemithyroid|thyroid)|endoluminal|bronchoscop|'
-                   r'transurethral|transrectal|transperineal')
+                   r'transurethral|transrectal|transperineal|transbronch|intra[- ]?operative|excision followed by|adjunct to (?:breast[- ]conserving )?(?:breast )?(?:lumpectomy|surgery|excision)|photodynamic|\\bPDT\\b')
 PIJN = R(r'nerve block|intercostal|cryoneuro|cryo[- ]?analges|neurolys|ganglion|post[- ]?operative pain|an(?:a)?esthe|analges|'
          r'lidocaine|bupivacaine|pilonid')
 PROSTAAT_LOKAAL = R(r'prostat')
@@ -105,7 +105,7 @@ ANDERE_BLOEDING = R(r'varic|\bTIPS\b|portal hypertension')
 def uitgesloten(k, alles):
     if k in ABLATIEKAARTEN or k in ('hcc-tace', 'hcc-tare', 'crc-tare', 'cca-arterieel', 'net-embolisatie', 'pve', 'leverperfusie',
                                     'effusie-drainage', 'lymfocele', 'lymfe-interventies', 'tumorbloeding', 'vcs-stent'):
-        if NIET_PERCUTAAN.search(alles) and not re.search(r'percutan|radiolog|CT[- ]guided|image[- ]guided', alles, re.I):
+        if NIET_PERCUTAAN.search(alles) and not re.search(r'percutan|radiolog|CT[- ]guided|image[- ]guided|transthoracic', alles, re.I):
             return True
     if k != 'neurolyse' and PIJN.search(alles):
         return True
