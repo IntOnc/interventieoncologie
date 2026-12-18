@@ -32,6 +32,7 @@ TECH = {
     'GAST': R(r'gastrostom|\bPEG\b|\bRIG\b|\bPRG\b'),
     'SCLERO': R(r'scleros|sclerotherap'),
 }
+NIET_IR_ABL = R(r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|\bHIFU\b|focused ultrasound|transurethral|endoscopic|bronchoscop|laser interstitial|\bLITT\b|ablative radiotherapy|stereotactic ablative|\bSABR\b|\bSBRT\b')
 ABLATIE = {'RFA', 'MWA', 'CRYO'}  # 'ABL' (ablatie zonder techniek) telt voor deze
 
 LEVER = r'liver|hepatic|hepato|\bCRLM\b|\blever'
@@ -54,7 +55,7 @@ KAART = {
     'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bNSCLC\b|thoracic'], r'bronchoscop|endobronch'),
     'adrenal-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'adrenal'], None),
     'ire-pancreas': ({'IRE'}, [r'pancrea'], None),
-    'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], None),
+    'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|low[- ]iodine'),
     'desmoid-cryo': ({'CRYO', 'ABL'}, [r'desmoid|aggressive fibromatosis'], None),
     'sarcoom-lokaal': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'sarcoma'], r'kaposi|desmoid'),
     'vertebroplastiek': ({'CEMENT'}, [r'vertebr|spin|myeloma|compression fracture'], None),
@@ -70,7 +71,7 @@ KAART = {
     'conduit-enkelj': ({'DRAIN', 'STENT'}, [r'bricker|ileal conduit|urinary diversion'], None),
     'vcs-stent': ({'STENT'}, [r'superior vena cava|\bSVC'], None),
     'tumorbloeding': ({'EMBO'}, [r'bleed|haemorrhag|hemorrhag|hemoptys|haemoptys|hematuria'], None),
-    'biopsie': ({'BIOP'}, [r'percutaneous|image[- ]guided|CT[- ]guided|ultrasound[- ]guided|core needle'], r'liquid biopsy|sentinel|bone marrow|endoscop|bronchoscop|EBUS|transrectal|prostate biopsy'),
+    'biopsie': ({'BIOP'}, [r'biops', r'percutaneous|image[- ]guided|CT[- ]guided|ultrasound[- ]guided|core needle'], r'liquid biopsy|sentinel|bone marrow|endoscop|bronchoscop|EBUS|transrectal|prostate biopsy|tumou?r[- ]infiltrating|\bTIL\b|harvest|procurement|autologous'),
     'gastrostomie': ({'GAST'}, [r'gastrostom|head and neck|dysphag|oesophag|esophag'], None),
     'lymfe-interventies': ({'EMBO', 'DRAIN'}, [r'chyl|lymph(?:atic)? leak|thoracic duct'], None),
     'lymfocele': ({'DRAIN', 'SCLERO'}, [r'lymphocel'], None),
@@ -82,6 +83,9 @@ def technieken(iv_tekst):
     t = {code for code, rx in TECH.items() if rx.search(iv_tekst)}
     if 'PVE' in t:
         t.discard('EMBO')
+    # 'ablatie' die geen percutane IR-ablatie is
+    if 'ABL' in t and not (t & {'RFA', 'MWA', 'CRYO', 'IRE'}) and NIET_IR_ABL.search(iv_tekst):
+        t.discard('ABL')
     return t
 
 
@@ -107,6 +111,8 @@ def kaarten_voor(titel, aandoeningen, iv_tekst, trefwoorden='', geldig=None, sco
         if not all(rx.search(ziekte_tekst) for rx in eisen):
             continue
         if uitsl and uitsl.search(alles):
+            continue
+        if k == 'biopsie' and not re.search(r'biops', titel, re.I):
             continue
         # specifieke techniek weegt zwaarder dan 'ablatie' in het algemeen
         spec = len(kt & tech - {'ABL'})
