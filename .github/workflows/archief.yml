@@ -60,6 +60,7 @@ jobs:
           pattern: archief-*
           merge-multiple: true
       - run: |
+          git pull -q origin main || true
           mkdir -p data/archief && cp /tmp/archief/*.json data/archief/ 2>/dev/null || true
           python3 pipeline/archief.py --overzicht
       - name: Committen

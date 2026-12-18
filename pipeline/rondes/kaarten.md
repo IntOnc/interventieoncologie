@@ -33,7 +33,11 @@ op kaarten die achterlopen, ook als het ouder is.
    ongunstig zijn voor de interventie. `lijkt_op` noemt een publicatie op de site
    waar het item sterk op lijkt (zelfde cohort of een update). Het abstract staat niet
    in het archief; zoek het in `abstracts.json` of haal het via PubMed of OpenAlex
-   (dat mag hier). Lukt dat niet, zet het item in `gezien.json` met besluit
+   (dat mag hier). Bij `tijdperk` "historisch" (ouder dan 15 jaar) weeg je of de
+   techniek, de patiëntselectie en het zorgpad nog vergelijkbaar zijn met nu; een
+   oude studie neem je alleen op als ze een mijlpaal is (een RCT of meta-analyse
+   waar richtlijnen en latere studies op steunen) of als er niets nieuwers is, en
+   dan met het jaartal en die kanttekening in de samenvatting. Lukt dat niet, zet het item in `gezien.json` met besluit
    `wacht_op_index` en reden `abstract ontbreekt`.
 3. Kijk ook in `data/bronnen/nieuw.json` naar open items met een van je kaarten in
    `kaarten`.

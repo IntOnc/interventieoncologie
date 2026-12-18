@@ -159,8 +159,26 @@ def jaar_ophalen(jaar):
           f'{round(time.time() - t0)} s')
 
 
+def tijdweging(it, mijlpalen, nu):
+    """Zoals een hoogleraar oude literatuur weegt: na tien jaar telt een studie steeds minder,
+    RCT's en meta-analyses half zo snel, en een mijlpaal (aangehaald door minstens twee
+    publicaties op de site) niet minder."""
+    leeftijd = nu - it['jaar']
+    if it.get('doi') in mijlpalen:
+        return 2.0, 'mijlpaal'
+    if leeftijd <= 10:
+        return 0.0, None
+    tempo = 0.2 if it['opzet'] in ('rct', 'meta_rct', 'meta') else 0.45
+    return -round((leeftijd - 10) * tempo, 1), ('historisch' if leeftijd > 15 else 'ouder')
+
+
 def overzicht():
     content = lees(os.path.join(ROOT, 'content.json'), {})
+    nu = date.today().year
+    mijlpalen = set()
+    for c in lees(os.path.join(ROOT, 'data', 'kandidaten.json'), {}).get('kandidaten', []):
+        if (c.get('routes') or {}).get('terug', 0) >= 2 and c.get('doi'):
+            mijlpalen.add(c['doi'])
     gezien = {norm_doi(g.get('doi')) for g in lees(os.path.join(ROOT, 'pipeline', 'gezien.json'), []) if g.get('doi')}
     site, _, _ = O.site_inventaris(content)
     per_kaart = defaultdict(lambda: {'per_jaar': Counter(), 'per_opzet': Counter(), 'op_site': 0, 'kandidaten': []})
@@ -179,7 +197,12 @@ def overzicht():
                 if it['doi'] and it['doi'] in site:
                     pk['op_site'] += 1
                 elif not (it['doi'] and it['doi'] in gezien) and it['opzet'] not in ('serie', 'review'):
-                    pk['kandidaten'].append({x: it.get(x) for x in ('doi', 'pmid', 'titel', 'blad', 'jaar', 'opzet', 'n', 'score', 'lijkt_op')})
+                    w, label = tijdweging(it, mijlpalen, nu)
+                    k_ = {x: it.get(x) for x in ('doi', 'pmid', 'titel', 'blad', 'jaar', 'opzet', 'n', 'lijkt_op')}
+                    k_['score'] = round(it['score'] + w, 1)
+                    if label:
+                        k_['tijdperk'] = label
+                    pk['kandidaten'].append(k_)
     kaarten = {}
     for k, pk in per_kaart.items():
         pk['kandidaten'].sort(key=lambda x: (-x['score'], -x['jaar']))
@@ -191,7 +214,10 @@ def overzicht():
     with open(os.path.join(ARCH, 'overzicht.json'), 'w', encoding='utf-8') as f:
         json.dump({'bijgewerkt': date.today().isoformat(), 'jaren': jaren, 'per_opzet': dict(totaal),
                    'uitleg': 'Per kaart: hoeveel archiefpublicaties er (als eerste kaart) bij horen, hoeveel daarvan op de site staan, '
-                             'en de 40 sterkste die nog niet op de site of in gezien.json staan. De kaartenronde put hieruit.',
+                             'en de 40 sterkste die nog niet op de site of in gezien.json staan. De kaartenronde put hieruit. '
+                             'De score weegt de leeftijd: na 10 jaar telt een studie steeds minder (RCT en meta-analyse half zo snel); '
+                             'tijdperk "mijlpaal" = aangehaald door minstens twee site-publicaties en niet afgewaardeerd; '
+                             '"historisch" = ouder dan 15 jaar: beoordeel of techniek en zorgpad nog vergelijkbaar zijn.',
                    'kaarten': dict(sorted(kaarten.items(), key=lambda kv: -kv[1]['rct_meta_niet_op_site']))},
                   f, ensure_ascii=False, indent=1)
     print(f'overzicht: {zonder} jaren, {sum(totaal.values())} publicaties, {len(kaarten)} kaarten')
