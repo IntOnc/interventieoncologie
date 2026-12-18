@@ -2,22 +2,21 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1188,
+  "totaal": 1189,
   "per_prioriteit": {
    "1": 132,
-   "2": 799,
-   "3": 257
+   "2": 798,
+   "3": 259
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
    "trial_resultaat": 38,
    "getal_herleiden": 88,
    "nl_en_verschil": 18,
-   "trial_status": 1,
-   "belasting_invullen": 37,
+   "belasting_invullen": 38,
    "bron_koppelen": 92,
    "getal_toevoegen": 41,
-   "verouderd": 13
+   "verouderd": 14
   }
  },
  "taken": [
@@ -1607,6 +1606,15 @@
    "doi": "10.1002/ctm2.70313"
   },
   {
+   "id": "c1dac50711",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-tace",
+   "wat": "NCT05320692 (A Study of TACE Combined With Camrelizumab Plus Rivoceranib (Apatinib) in Patients With Incurable Hepatocellular Carcinoma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Updates on Systemic Therapy for Hepatocellular Carcinoma",
+   "nct": "NCT05320692",
+   "doi": "10.1200/edbk_430028"
+  },
+  {
    "id": "b2fedf9116",
    "prioriteit": 1,
    "soort": "trial_resultaat",
@@ -1614,15 +1622,6 @@
    "wat": "NCT04803994 (The ABC-HCC Trial: Atezolizumab Plus Bevacizumab vs. Transarterial Chemoembolization (TACE) in Intermediate-stage HepatoCellular Carcinoma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Current Insights into the Long-Term Management of HCC with Immunotherapy-Based Regimens",
    "nct": "NCT04803994",
    "doi": "10.65633/ch.2025.1.1.14"
-  },
-  {
-   "id": "2be78fcf60",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "hcc-tace",
-   "wat": "NCT05301842 (EMERALD-3): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Impact of Child Pugh B Stage for the Treatment of Advanced HCC",
-   "nct": "NCT05301842",
-   "doi": "10.2147/jhc.s579537"
   },
   {
    "id": "efb4df65df",
@@ -11279,14 +11278,6 @@
    "veld": "ongoing[1]"
   },
   {
-   "id": "849996aacb",
-   "prioriteit": 2,
-   "soort": "trial_status",
-   "kaart": "hcc-tace",
-   "wat": "NCT05301842: klaar: 2027-02-26 -> 2027-09-03. Werk de regel op de kaart bij.",
-   "nct": "NCT05301842"
-  },
-  {
    "id": "8ddada13eb",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -11319,6 +11310,13 @@
    "prioriteit": 3,
    "soort": "belasting_invullen",
    "kaart": "bot-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "b4c202b469",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "bot-consolidatie",
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
@@ -11714,28 +11712,28 @@
    "veld": "results[1]"
   },
   {
-   "id": "b04187f595",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bot-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte",
-   "veld": "results[4]"
-  },
-  {
-   "id": "d914fc9e1e",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bot-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS 4,2 naar 1,8 op 1 maand (p&lt;0,001), latere fractuur bij 5%, co",
-   "veld": "results[5]"
-  },
-  {
    "id": "4a81b4f76f",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "bot-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (14",
-   "veld": "results[7]"
+   "veld": "results[5]"
+  },
+  {
+   "id": "a77b460f9e",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bot-consolidatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gecementeerde schroeven bij pathologische bekkenfracturen (107 procedures): technisch succes 97,2%, pijnscore van 6,1 naar 2,1 op 6 weken en minder opiaatgebrui",
+   "veld": "results[1]"
+  },
+  {
+   "id": "e753ad24b9",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bot-consolidatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte",
+   "veld": "results[2]"
   },
   {
    "id": "0ed71a5c1a",
@@ -12381,22 +12379,22 @@
    "url": "https://link.springer.com/article/10.1007/s00270-023-03417-x"
   },
   {
-   "id": "0a1e4150b7",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-ablatie",
-   "wat": "Samenvatting van 'Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses': ['0.01', '111.1', '19', '24', '4.1', '42', '57.3', '57.8'] (van 13) niet in het abstract.",
-   "veld": "latest[1]",
-   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5"
-  },
-  {
    "id": "d69ec17c8b",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "bot-ablatie",
    "wat": "Samenvatting van 'Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided': ['14', '229', '24', '91'] (van 11) niet in het abstract.",
-   "veld": "latest[3]",
+   "veld": "latest[2]",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2"
+  },
+  {
+   "id": "feda4713f4",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bot-consolidatie",
+   "wat": "Samenvatting van 'Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses': ['0.01', '111.1', '19', '24', '4.1', '42', '57.3', '57.8'] (van 13) niet in het abstract.",
+   "veld": "latest[0]",
+   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5"
   },
   {
    "id": "e409fc5afb",
@@ -13281,6 +13279,13 @@
    "soort": "verouderd",
    "kaart": "bot-ablatie",
    "wat": "Nieuwste publicatie is 14 maanden oud (202510)."
+  },
+  {
+   "id": "691a1fef19",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "bot-consolidatie",
+   "wat": "Nieuwste publicatie is 20 maanden oud (202504)."
   },
   {
    "id": "ef188857bd",

@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1405,
+  "paren": 1438,
   "nl_en_verschil": 18,
-  "publicaties": 437,
+  "publicaties": 448,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 122,
-  "regels": 230,
+  "zonder_abstract": 133,
+  "regels": 237,
   "regels_bron_onbekend": 92,
   "regels_zonder_getal": 41,
-  "regels_geen_abstract": 35,
+  "regels_geen_abstract": 42,
   "regels_geverifieerd": 48,
   "regels_niet_herleid": 14
  },
@@ -869,25 +869,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "bot-ablatie",
-   "veld": "latest[1]",
-   "titel": "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses",
-   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5",
-   "niet_in_abstract": [
-    "0.01",
-    "111.1",
-    "19",
-    "24",
-    "4.1",
-    "42",
-    "57.3",
-    "57.8"
-   ],
-   "van": 13
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "bot-ablatie",
-   "veld": "latest[3]",
+   "veld": "latest[2]",
    "titel": "Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
    "niet_in_abstract": [
@@ -920,21 +902,7 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "bot-ablatie",
-   "veld": "results[4]",
-   "id": "e501cc5288",
-   "tekst": "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "bot-ablatie",
    "veld": "results[5]",
-   "id": "fa38fa9fc7",
-   "tekst": "Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS 4,2 naar 1,8 op 1 maand (p&lt;0,001), latere fractuur bij 5%, co"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "bot-ablatie",
-   "veld": "results[7]",
    "id": "9c532fa2d6",
    "tekst": "Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (14"
   },
@@ -2119,6 +2087,38 @@
    "tekst": "Meta-analyse van 16 studies (335 lymfoceles): ethanol toonde als scleroticum de meest consistente resultaten, met klinisch succes 97,4% en recidief 6,7%; milde "
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "bot-consolidatie",
+   "veld": "latest[0]",
+   "titel": "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses",
+   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5",
+   "niet_in_abstract": [
+    "0.01",
+    "111.1",
+    "19",
+    "24",
+    "4.1",
+    "42",
+    "57.3",
+    "57.8"
+   ],
+   "van": 13
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "bot-consolidatie",
+   "veld": "results[1]",
+   "id": "b9dddb5045",
+   "tekst": "Gecementeerde schroeven bij pathologische bekkenfracturen (107 procedures): technisch succes 97,2%, pijnscore van 6,1 naar 2,1 op 6 weken en minder opiaatgebrui"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "bot-consolidatie",
+   "veld": "results[2]",
+   "id": "9e5083f40a",
+   "tekst": "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte"
+  },
+  {
    "soort": "verouderd",
    "kaart": "vertebroplastiek",
    "nieuwste": 202403,
@@ -2195,6 +2195,12 @@
    "kaart": "lymfe-interventies",
    "nieuwste": 202406,
    "maanden": 30
+  },
+  {
+   "soort": "verouderd",
+   "kaart": "bot-consolidatie",
+   "nieuwste": 202504,
+   "maanden": 20
   }
  ]
 }

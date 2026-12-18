@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 92,
   "zonder_getal": 41,
-  "geen_abstract": 35,
+  "geen_abstract": 42,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -2546,56 +2546,9 @@
    "status": "geen_abstract"
   },
   {
-   "id": "e501cc5288",
-   "kaart": "bot-ablatie",
-   "regel": 4,
-   "tekst_nl": "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënten die zich met een pathologische fractuur presenteerden (JBJS Am 2025).",
-   "tekst_en": "Percutaneous screw fixation of pelvic metastases (107 procedures in 103 patients): complications in 2.8% and radiographic healing in 85.1% of patients presenting with a pathological fracture (JBJS Am 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "2.8",
-    "85.1"
-   ],
-   "getallen": [
-    "107",
-    "103",
-    "2.8",
-    "85.1"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "fa38fa9fc7",
-   "kaart": "bot-ablatie",
-   "regel": 5,
-   "tekst_nl": "Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS 4,2 naar 1,8 op 1 maand (p&lt;0,001), latere fractuur bij 5%, conversie naar totale heupprothese bij 3% en langetermijnconsolidatie bij 92% (Dassa et al., Radiology 2020).",
-   "tekst_en": "Percutaneous fixation with internal cemented screws for impending femoral neck fracture (61 patients): VAS 4.2 to 1.8 at 1 month (p&lt;0.001), subsequent fracture in 5%, conversion to total hip arthroplasty in 3% and long-term consolidation in 92% (Dassa et al., Radiology 2020).",
-   "soort": "pijn",
-   "tijdstip": [
-    "1 maand"
-   ],
-   "kerngetallen": [
-    "4.2",
-    "1.8",
-    "92"
-   ],
-   "getallen": [
-    "61",
-    "4.2",
-    "1.8",
-    "1",
-    "0001",
-    "5",
-    "3",
-    "92"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
    "id": "5aff873020",
    "kaart": "bot-ablatie",
-   "regel": 6,
+   "regel": 4,
    "tekst_nl": "Tegenover radiotherapie: bij solitaire pijnlijke botmetastasen was de complete respons op 12 weken 11,2% na radiotherapie alleen, 32% na cryoablatie en 72% na cryoablatie gevolgd door radiotherapie, met narcotica-onafhankelijkheid van 13,6%, 36% en 76% (propensity-matched, 175 patiënten; Di Staso et al., PLOS One 2015).",
    "tekst_en": "Against radiotherapy: in solitary painful bone metastases, complete response at 12 weeks was 11.2% after radiotherapy alone, 32% after cryoablation and 72% after cryoablation followed by radiotherapy, with narcotic independence of 13.6%, 36% and 76% (propensity matched, 175 patients; Di Staso et al., PLOS One 2015).",
    "soort": "respons",
@@ -2629,7 +2582,7 @@
   {
    "id": "9c532fa2d6",
    "kaart": "bot-ablatie",
-   "regel": 7,
+   "regel": 5,
    "tekst_nl": "Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (140 patiënten, J Bone Oncol 2022). Dit is een ander cohort dan de percutane series en dus geen directe vergelijking.",
    "tekst_en": "Against open surgery: after surgery for extremity and pelvic bone metastases, 30-day complications were 25.0% and 30-day mortality 9.3% (140 patients, J Bone Oncol 2022). This is a different cohort from the percutaneous series and therefore not a direct comparison.",
    "soort": "veiligheid",
@@ -6200,6 +6153,260 @@
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
+  },
+  {
+   "id": "d1c531bfba",
+   "kaart": "bot-consolidatie",
+   "regel": 0,
+   "tekst_nl": "Bekkenring (143 procedures, multicentrisch): belast lopen na de ingreep bij 99%, bij 82% binnen 24 uur; 57% binnen 24 uur naar huis en consolidatie op lange termijn bij 96,5% (Dien et al., Eur Radiol 2024).",
+   "tekst_en": "Pelvic ring (143 procedures, multicentre): weight-bearing ambulation after the procedure in 99%, within 24 hours in 82%; 57% discharged within 24 hours and long-term consolidation in 96.5% (Dien et al., Eur Radiol 2024).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "99",
+    "96.5"
+   ],
+   "getallen": [
+    "143",
+    "99",
+    "82",
+    "24",
+    "57",
+    "24",
+    "96.5"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00330-024-11193-6",
+    "url": "https://doi.org/10.1007/s00330-024-11193-6",
+    "titel": "Restoring mobility: roles of percutaneous consolidation for pelvic ring bone lesions-a multicenter study",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 143
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "b9dddb5045",
+   "kaart": "bot-consolidatie",
+   "regel": 1,
+   "tekst_nl": "Gecementeerde schroeven bij pathologische bekkenfracturen (107 procedures): technisch succes 97,2%, pijnscore van 6,1 naar 2,1 op 6 weken en minder opiaatgebruik (Radiology 2018).",
+   "tekst_en": "Cemented screws for pathological pelvic fractures (107 procedures): technical success 97.2%, pain score from 6.1 to 2.1 at 6 weeks and lower opioid use (Radiology 2018).",
+   "soort": "pijn",
+   "tijdstip": [
+    "6 weken"
+   ],
+   "kerngetallen": [
+    "97.2",
+    "6.1",
+    "2.1"
+   ],
+   "getallen": [
+    "107",
+    "97.2",
+    "6.1",
+    "2.1",
+    "6"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "9e5083f40a",
+   "kaart": "bot-consolidatie",
+   "regel": 2,
+   "tekst_nl": "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënten die zich met een pathologische fractuur presenteerden (JBJS Am 2025).",
+   "tekst_en": "Percutaneous screw fixation of pelvic metastases (107 procedures in 103 patients): complications in 2.8% and radiographic healing in 85.1% of patients presenting with a pathological fracture (JBJS Am 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "2.8",
+    "85.1"
+   ],
+   "getallen": [
+    "107",
+    "103",
+    "2.8",
+    "85.1"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "2cf22f1b04",
+   "kaart": "bot-consolidatie",
+   "regel": 3,
+   "tekst_nl": "Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS 4,2 naar 1,8 op 1 maand (p&lt;0,001), latere fractuur bij 5%, conversie naar totale heupprothese bij 3% en langetermijnconsolidatie bij 92% (Dassa et al., Radiology 2020).",
+   "tekst_en": "Percutaneous fixation with internal cemented screws for impending femoral neck fracture (61 patients): VAS 4.2 to 1.8 at 1 month (p&lt;0.001), subsequent fracture in 5%, conversion to total hip arthroplasty in 3% and long-term consolidation in 92% (Dassa et al., Radiology 2020).",
+   "soort": "pijn",
+   "tijdstip": [
+    "1 maand"
+   ],
+   "kerngetallen": [
+    "4.2",
+    "1.8",
+    "92"
+   ],
+   "getallen": [
+    "61",
+    "4.2",
+    "1.8",
+    "1",
+    "0001",
+    "5",
+    "3",
+    "92"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.2020201341",
+    "url": "https://doi.org/10.1148/radiol.2020201341",
+    "titel": "Image-guided Percutaneous Fixation with Internal Cemented Screws of Impending Femoral Neck Pathologic Fractures in Patients with Metastatic Cancer: Safety, Efficacy, and Durability",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 61
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "89d1505aa0",
+   "kaart": "bot-consolidatie",
+   "regel": 4,
+   "tekst_nl": "Cementoplastiek van het bekken (178 patiënten, 201 laesies): pijnscore van 6,1 naar 2,4 op 1 maand; longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%, allen zonder klachten (Park et al., Ann Surg Oncol 2021).",
+   "tekst_en": "Pelvic cementoplasty (178 patients, 201 lesions): pain score from 6.1 to 2.4 at 1 month; pulmonary cement embolism in 11% and bone cement implantation syndrome in 10%, all asymptomatic (Park et al., Ann Surg Oncol 2021).",
+   "soort": "pijn",
+   "tijdstip": [
+    "1 maand"
+   ],
+   "kerngetallen": [
+    "6.1",
+    "2.4"
+   ],
+   "getallen": [
+    "178",
+    "201",
+    "6.1",
+    "2.4",
+    "1",
+    "11",
+    "10"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1245/s10434-021-10640-8",
+    "url": "https://doi.org/10.1245/s10434-021-10640-8",
+    "titel": "Percutaneous Cementoplasty for the Pelvis in Bone Metastasis: 12-Year Experience",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 178
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "1baa9b92d9",
+   "kaart": "bot-consolidatie",
+   "regel": 5,
+   "tekst_nl": "Cementoplastiek van lange pijpbeenderen (systematische review, 196 patiënten): sterke pijnvermindering bij 68,2% en secundaire fracturen bij 8% (Cazzato et al., Cardiovasc Intervent Radiol 2015).",
+   "tekst_en": "Long bone cementoplasty (systematic review, 196 patients): high pain improvement in 68.2% and secondary fractures in 8% (Cazzato et al., Cardiovasc Intervent Radiol 2015).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "68.2",
+    "8"
+   ],
+   "getallen": [
+    "196",
+    "68.2",
+    "8"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-015-1082-7",
+    "url": "https://doi.org/10.1007/s00270-015-1082-7",
+    "titel": "Percutaneous Long Bone Cementoplasty for Palliation of Malignant Lesions of the Limbs: A Systematic Review",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 196
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "9363c6d6a1",
+   "kaart": "bot-consolidatie",
+   "regel": 6,
+   "tekst_nl": "Tegenover orthopedische chirurgie, femurkop en -hals (67 patiënten, niet gerandomiseerd): de grootste vroege verbetering van pijn en lopen na percutane AORIF (3,0 punten; tegen intramedullaire pen p=0,0008), maar revisie bij 16% na AORIF tegen 5% na een pen en 0% na hemiartroplastiek (Jiang et al., Cardiovasc Intervent Radiol 2023).",
+   "tekst_en": "Versus orthopaedic surgery, femoral head and neck (67 patients, not randomised): the largest early improvement in pain and ambulation after percutaneous AORIF (3.0 points; versus intramedullary nail p=0.0008), but revision in 16% after AORIF versus 5% after nailing and 0% after hemiarthroplasty (Jiang et al., Cardiovasc Intervent Radiol 2023).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "16"
+   ],
+   "getallen": [
+    "67",
+    "3",
+    "0.0008",
+    "16",
+    "5",
+    "0"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-023-03425-x",
+    "url": "https://doi.org/10.1007/s00270-023-03425-x",
+    "titel": "Comparison of Percutaneous Interventional Ablation-Osteoplasty-Reinforcement-Internal Fixation (AORIF), Long Intramedullary Nailing, and Hemiarthroplasty for the Treatment of Focal Metastatic Osteolytic Lesions in the Femoral Head and Neck",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 67
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "87efd7ed1d",
+   "kaart": "bot-consolidatie",
+   "regel": 7,
+   "tekst_nl": "Tegenover orthopedische chirurgie, uitgebreide periacetabulaire destructie (28 patiënten): meer pijnvermindering en betere loopfunctie na open reconstructie op 3 maanden dan na cement-acetabuloplastiek alleen (3,6 tegen 1,5 punten, p=0,04) (Colman et al., J Arthroplasty 2015).",
+   "tekst_en": "Versus orthopaedic surgery, extensive periacetabular destruction (28 patients): more pain reduction and better ambulation after open reconstruction at 3 months than after cement acetabuloplasty alone (3.6 versus 1.5 points, p=0.04) (Colman et al., J Arthroplasty 2015).",
+   "soort": "pijn",
+   "tijdstip": [
+    "3 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "28",
+    "3",
+    "3.6",
+    "1.5",
+    "0.04"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.arth.2015.02.022",
+    "url": "https://doi.org/10.1016/j.arth.2015.02.022",
+    "titel": "Percutaneous Acetabuloplasty Compared With Open Reconstruction for Extensive Periacetabular Carcinoma Metastases",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 28
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "4202581b95",
+   "kaart": "bot-consolidatie",
+   "regel": 8,
+   "tekst_nl": "Cement met of zonder fixatie, proximaal femur (40 patiënten, prospectief, niet gerandomiseerd): goede tot uitstekende pijnverlichting bij 89% met fixatie tegen 57% met cement alleen (p=0,034) (Tian et al., Cardiovasc Intervent Radiol 2015).",
+   "tekst_en": "Cement with or without fixation, proximal femur (40 patients, prospective, not randomised): good to excellent pain relief in 89% with fixation versus 57% with cement alone (p=0.034) (Tian et al., Cardiovasc Intervent Radiol 2015).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "89"
+   ],
+   "getallen": [
+    "40",
+    "89",
+    "57",
+    "0034"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-015-1133-0",
+    "url": "https://doi.org/10.1007/s00270-015-1133-0",
+    "titel": "Comparison of Percutaneous Cementoplasty with and Without Interventional Internal Fixation for Impending Malignant Pathological Fracture of the Proximal Femur",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 40
+   },
+   "status": "geen_abstract"
   }
  ]
 }
