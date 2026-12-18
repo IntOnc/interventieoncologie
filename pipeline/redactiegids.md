@@ -345,3 +345,8 @@ plaats de behandeling krijgt. Veld: `gl_kort` op de kaart (NL en EN), een object
 - Eén tot drie zinnen. De volgorde bepaalt de site: internationale klinische richtlijnen, dan Nederlandse, dan
   standaarden van de eigen beroepsgroep (CIRSE, SIR), dan overig; binnen een groep de nieuwste eerst.
 - Voorbeeld: crc-ablatie.
+
+## Expertisecentrum (`centrum`)
+
+Op enkele pagina's staat onder de alternatieven een korte regel over een Nederlands expertisecentrum (veld `centrum`,
+NL en EN). Dit veld beheert alleen Kenneth: rondes wijzigen of verwijderen het niet en voegen het nergens toe.

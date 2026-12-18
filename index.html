@@ -662,6 +662,8 @@
 
   /* Trial radar */
   .trfilters{margin-bottom:12px}
+  .centrum{display:flex;gap:7px;align-items:flex-start;margin:10px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+  .centrum svg{width:14px;height:14px;flex:none;margin-top:2px;color:#2a9d78}
   .trfrij{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-size:12.5px;color:#4a5a6b}
   .trfrij select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
   .trfrij label{display:flex;gap:5px;align-items:center;cursor:pointer}
@@ -1783,7 +1785,7 @@ function renderCard(){
     const doel=altKaart(a[0]);
     const naar=lang==='nl'?'naar de stand van zaken':'open the overview';
     return `<li><b>${a[0]}</b>: ${a[1]}`+(doel?` <a class="altlink" href="${hashVan('kaart',doel)}">${naar} →</a>`:'')+'</li>';
-  }).join('')+'</ul>';
+  }).join('')+'</ul>'+(d.centrum?`<p class="centrum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>${d.centrum}</span></p>`:'');
   document.getElementById('c-deel').innerHTML+=' '+fbBtn('','','','')+` <button class="fbknop" type="button" onclick="mdoBlad()" title="${NE('Eén A4 met de kern, om af te drukken of als pdf te bewaren','One page with the essentials, to print or save as PDF')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg><span>${NE('A4 voor het MDO','One-page summary')}</span></button>`;
   renderSecnav(); renderVerwant(); plaatsSectieKnoppen();
   document.getElementById('c-editorial').innerHTML=d.editorial;
