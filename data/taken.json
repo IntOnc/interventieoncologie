@@ -5,16 +5,16 @@
   "totaal": 1137,
   "per_prioriteit": {
    "1": 72,
-   "2": 800,
-   "3": 265
+   "2": 801,
+   "3": 264
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
-   "getal_herleiden": 90,
+   "getal_herleiden": 91,
    "nl_en_verschil": 18,
    "belasting_invullen": 40,
    "bron_koppelen": 103,
-   "getal_toevoegen": 38,
+   "getal_toevoegen": 37,
    "verouderd": 10
   }
  },
@@ -256,9 +256,9 @@
    "doi": "10.3390/jcm15155781",
    "raakt": [
     "Local palliative therapies for unresectable malignant biliary obstruct",
+    "The Impact of Radiofrequency Ablation on Survival Outcomes and Stent P",
     "Endoluminal radiofrequency ablation in patients with malignant biliary",
     "Improving biliary stent patency for malignant obstructive jaundice usi",
-    "The Impact of Radiofrequency Ablation on Survival and Stent Patency in",
     "Efficacy and safety of endoscopic radiofrequency ablation for unresect"
    ],
    "lijkt_op": null
@@ -1147,6 +1147,16 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
+  },
+  {
+   "id": "edc3471a6e",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel: ['0.84'] staat niet in het abstract van 'The Impact of Radiofrequency Ablation on Survival Outcomes and Stent Patency in Patients w'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://doi.org/10.3390/cancers16071372",
+   "uitkomst": "adbbe8f84c"
   },
   {
    "id": "11ad722df3",
@@ -12443,14 +12453,6 @@
    "kaart": "cca-arterieel",
    "wat": "Resultaatregel zonder getal: TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie.",
    "veld": "results[3]"
-  },
-  {
-   "id": "c789e16db3",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-biliair",
-   "wat": "Resultaatregel zonder getal: Endobiliaire RFA plus stent verbetert de stent-doorgankelijkheid en geeft een overlevingsvoordeel ten opzichte van stent alleen (meta-analys",
-   "veld": "results[0]"
   },
   {
    "id": "4a5b7772fc",

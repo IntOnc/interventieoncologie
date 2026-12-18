@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1615,
+  "paren": 1622,
   "nl_en_verschil": 18,
-  "publicaties": 541,
+  "publicaties": 546,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 226,
-  "regels": 294,
+  "zonder_abstract": 231,
+  "regels": 296,
   "regels_bron_onbekend": 103,
-  "regels_zonder_getal": 38,
-  "regels_geen_abstract": 89,
+  "regels_zonder_getal": 37,
+  "regels_geen_abstract": 91,
   "regels_geverifieerd": 48,
-  "regels_niet_herleid": 16
+  "regels_niet_herleid": 17
  },
  "bevindingen": [
   {
@@ -652,6 +652,18 @@
     "19.8"
    ],
    "van": 18
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "cca-biliair",
+   "veld": "results[0]",
+   "id": "adbbe8f84c",
+   "bron": "The Impact of Radiofrequency Ablation on Survival Outcomes and Stent Patency in Patients w",
+   "url": "https://doi.org/10.3390/cancers16071372",
+   "niet_in_abstract": [
+    "0.84"
+   ],
+   "tekst": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ra"
   },
   {
    "soort": "samenvatting_getal",

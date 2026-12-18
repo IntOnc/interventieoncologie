@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "bron_onbekend": 103,
-  "zonder_getal": 38,
-  "geen_abstract": 89,
+  "zonder_getal": 37,
+  "geen_abstract": 91,
   "geverifieerd": 48,
-  "niet_herleid": 16
+  "niet_herleid": 17
  },
  "records": [
   {
@@ -2316,16 +2316,45 @@
    "status": "zonder_getal"
   },
   {
-   "id": "d9db565954",
+   "id": "adbbe8f84c",
    "kaart": "cca-biliair",
    "regel": 0,
-   "tekst_nl": "Endobiliaire RFA plus stent verbetert de stent-doorgankelijkheid en geeft een overlevingsvoordeel ten opzichte van stent alleen (meta-analyse van RCT's, Cancers 2024).",
-   "tekst_en": "Endobiliary RFA plus stent improves stent patency and gives a survival benefit versus stent alone (meta-analysis of RCTs, Cancers 2024).",
+   "tekst_nl": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ramai et al., Endoscopy 2024). In een meta-analyse van vijf RCT's bij cholangiocarcinoom (370 patiënten) was juist de doorgankelijkheid beter (HR 0,64; p=0,01) en verschilde de overleving niet significant (HR 0,62; p=0,09) (Balducci et al., Cancers 2024).",
+   "tekst_en": "Endobiliary RFA plus stent versus stent alone (meta-analysis of nine RCTs, 750 patients): better survival at 6 months (RR 0.84; p=0.01), equal stent patency at 3 months (RR 1.01) (Ramai et al., Endoscopy 2024). In a meta-analysis of five RCTs in cholangiocarcinoma (370 patients) patency was better (HR 0.64; p=0.01) while survival did not differ significantly (HR 0.62; p=0.09) (Balducci et al., Cancers 2024).",
    "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tijdstip": [
+    "6 maanden",
+    "3 maanden"
+   ],
+   "kerngetallen": [
+    "0.84",
+    "0.64"
+   ],
+   "getallen": [
+    "750",
+    "6",
+    "0.84",
+    "0.01",
+    "3",
+    "1.01",
+    "370",
+    "0.64",
+    "0.01",
+    "0.62",
+    "0.09"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3390/cancers16071372",
+    "url": "https://doi.org/10.3390/cancers16071372",
+    "titel": "The Impact of Radiofrequency Ablation on Survival Outcomes and Stent Patency in Patients with Unresectable Cholangiocarcinoma: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "lijst": "core",
+    "opzet": "meta_rct",
+    "n": 370
+   },
+   "niet_in_abstract": [
+    "0.84"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "7fbfa2b07d",
@@ -2362,6 +2391,70 @@
    "kerngetallen": [],
    "getallen": [],
    "status": "zonder_getal"
+  },
+  {
+   "id": "9123b39c41",
+   "kaart": "cca-biliair",
+   "regel": 4,
+   "tekst_nl": "Primaire percutane metalen stent zonder externe drain bij hilaire obstructie (eenarmige fase II-studie TESLA, 67 patiënten): ernstige drainagegerelateerde complicaties binnen 90 dagen bij 17,9%, geen cholangitis na de eerste drainage, en 62,7% kon systemische therapie starten (Franssen et al., JHEP Reports 2025).",
+   "tekst_en": "Primary percutaneous metal stenting without an external drain in hilar obstruction (single-arm phase II TESLA trial, 67 patients): drainage-related severe complications within 90 days in 17.9%, no cholangitis after the first drainage, and 62.7% could start systemic therapy (Franssen et al., JHEP Reports 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "90 dagen"
+   ],
+   "kerngetallen": [
+    "17.9"
+   ],
+   "getallen": [
+    "67",
+    "90",
+    "17.9",
+    "62.7"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jhepr.2025.101541",
+    "url": "https://doi.org/10.1016/j.jhepr.2025.101541",
+    "titel": "Primary percutaneous stenting for palliative biliary drainage of patients with malignant hilar biliary obstruction: TESLA trial",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 67
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "3a689ee968",
+   "kaart": "cca-biliair",
+   "regel": 5,
+   "tekst_nl": "PTBD tegen EUS-geleide drainage bij distale obstructie na mislukte of niet haalbare ERCP (prospectief, niet gerandomiseerd, propensity-gematcht, 209 patiënten in 14 centra): technisch succes 91,2% versus 97,1% (non-inferioriteit van PTBD niet aangetoond, p=0,17), klinisch succes 55,9% versus 73,5% (p=0,05) en meer reïnterventies binnen 30 dagen na PTBD; complicaties en overleving verschilden niet (Schmitz et al., Endoscopy 2026).",
+   "tekst_en": "PTBD versus EUS-guided drainage in distal obstruction after failed or unfeasible ERCP (prospective, non-randomised, propensity-matched, 209 patients in 14 centres): technical success 91.2% versus 97.1% (non-inferiority of PTBD not demonstrated, p=0.17), clinical success 55.9% versus 73.5% (p=0.05) and more reinterventions within 30 days after PTBD; adverse events and survival did not differ (Schmitz et al., Endoscopy 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "30 dagen"
+   ],
+   "kerngetallen": [
+    "91.2",
+    "97.1"
+   ],
+   "getallen": [
+    "209",
+    "14",
+    "91.2",
+    "97.1",
+    "0.17",
+    "55.9",
+    "73.5",
+    "0.05",
+    "30"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1055/a-2876-1567",
+    "url": "https://doi.org/10.1055/a-2876-1567",
+    "titel": "Percutaneous transhepatic biliary drainage versus endoscopic ultrasound-guided biliary drainage with primary metal stenting for unresectable malignant distal biliary obstruction",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 209
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "825aa35bc0",
