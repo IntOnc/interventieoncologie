@@ -549,6 +549,16 @@
     .pubrij .pr-links{width:100%}
     .pubrij .pr-rechts{width:100%;justify-content:space-between}
   }
+
+  /* Trial radar */
+  .trfilters{margin-bottom:12px}
+  .trfrij{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-size:12.5px;color:#4a5a6b}
+  .trfrij select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .trfrij label{display:flex;gap:5px;align-items:center;cursor:pointer}
+  .trnl{font-size:10.5px;font-weight:800;color:#fff;background:#e06c00;border-radius:4px;padding:1px 6px}
+  .trnl.zacht{background:#fdebd9;color:#b45309}
+  .trwaarsch{color:#b45309;font-weight:600}
+  #trials .prsam div{margin:2px 0}
 </style>
 </head>
 <body>
@@ -646,6 +656,13 @@
     <div class="doccard">
       <div class="doc-head"><h2 id="w-titel"></h2><div class="meta"><span class="pill" id="w-sub"></span></div></div>
       <div class="sec"><div id="w-lijst"></div></div>
+    </div>
+  </section>
+
+  <section id="trials" class="detail" style="display:none">
+    <div class="doccard">
+      <div class="doc-head"><h2 id="tr-titel"></h2><p class="lead" id="tr-sub"></p></div>
+      <div class="sec"><div id="tr-filters" class="trfilters"></div><div id="tr-lijst"></div></div>
     </div>
   </section>
 
@@ -1573,7 +1590,7 @@ function showHome(zonderRoute){ toonPagina('start',zonderRoute); }
 
 // ── Navigatie tussen de hoofdpagina's ────────────────────────────────
 const PAGINAS=[['start','Start','Home'],['literatuur','Literatuur','Literature'],
-               ['kaarten','Kaarten','Cards'],['technieken','Technieken','Techniques'],
+               ['kaarten','Kaarten','Cards'],['technieken','Technieken','Techniques'],['trials','Trials','Trials'],
                ['wijzigingen','Wijzigingen','Changes']];
 let huidigePagina='start';
 function renderNav(){
@@ -1585,7 +1602,7 @@ function renderNav(){
   }).join('')+'</div>';
 }
 function verbergAlles(){
-  ['home','detail','tech','wijzig','kaarten','literatuur','technieken','instituut'].forEach(id=>{
+  ['home','detail','tech','wijzig','kaarten','literatuur','technieken','instituut','trials'].forEach(id=>{
     const el=document.getElementById(id); if(el) el.style.display='none';
   });
 }
@@ -1597,6 +1614,7 @@ function toonPagina(id,zonderRoute){
   if(id==='literatuur'){ document.getElementById('literatuur').style.display='block'; renderLitPagina(); }
   if(id==='technieken'){ document.getElementById('technieken').style.display='block'; renderTechTiles(); }
   if(id==='wijzigingen'){ document.getElementById('wijzig').style.display='block'; renderWijzig(); }
+  if(id==='trials'){ document.getElementById('trials').style.display='block'; renderRadar(); }
   renderNav();
   window.scrollTo(0,0);
   if(!zonderRoute){
@@ -1604,7 +1622,7 @@ function toonPagina(id,zonderRoute){
     if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); }
   }
   const t={start:'', literatuur:(lang==='nl'?'Literatuur':'Literature'), kaarten:(lang==='nl'?'Kaarten':'Cards'),
-           technieken:(lang==='nl'?'Technieken':'Techniques'), wijzigingen:(lang==='nl'?'Wat is er veranderd':'What changed')}[id];
+           technieken:(lang==='nl'?'Technieken':'Techniques'), trials:'Trials', wijzigingen:(lang==='nl'?'Wat is er veranderd':'What changed')}[id];
   document.title=(t?t+' · ':'')+(lang==='nl'?'Interventie Oncologie · de evidence achter interventieradiologie'
                                              :'Interventie Oncologie · the evidence behind interventional radiology');
 }
@@ -1918,7 +1936,7 @@ function leesRoute(){
   else if(dl[0]==='instituut' && dl[1]) showInstituut(dl[1],true);
   else if(dl[0]==='auteur' && dl[1]) showAuteur(dl[1],true);
   else if(dl[0]==='literatuur'){ litParse(query); toonPagina('literatuur',true); }
-  else if(['kaarten','technieken','wijzigingen'].includes(dl[0])) toonPagina(dl[0],true);
+  else if(['kaarten','technieken','wijzigingen','trials'].includes(dl[0])) toonPagina(dl[0],true);
   else toonPagina('start',true);
 }
 window.addEventListener('hashchange',leesRoute);
@@ -2181,6 +2199,55 @@ function renderVergelijk(){
   box.innerHTML=klapkopOpen(kop,hint,'toggleVergelijk')
     + alles.slice(0,startAantal()).map(pubRij).join('')
     + `<button class="meerlink" onclick="openLit('vergelijkend')">${NE('alle vergelijkende studies →','all comparative studies →')}</button>`;
+}
+
+// ── Trial radar ──────────────────────────────────────────────────────
+let RADAR=null, radarF={baan:'open',organ:'',nl:false,rct:false};
+async function laadRadar(){
+  if(RADAR) return RADAR;
+  try{ const r=await fetch('data/radar.json?v='+(document.getElementById('bijgewerkt')||{}).textContent); if(r.ok) RADAR=await r.json(); }catch(e){}
+  return RADAR;
+}
+function radarZet(k,v){ radarF[k]=v; renderRadar(); }
+function maandJaar(d){ if(!d) return ''; const [j,m]=d.split('-'); return (m?MND[lang][Number(m)-1]+' ':'')+j; }
+async function renderRadar(){
+  document.getElementById('tr-titel').textContent=NE('Trials in de interventieoncologie','Interventional oncology trials');
+  document.getElementById('tr-sub').textContent=NE('Lopende en aankomende studies met een interventieradiologische arm, en studies waarvan de resultaten binnenkort worden verwacht. Bron: ClinicalTrials.gov; voor deelname en contact verwijzen we naar de registratie.',
+    'Ongoing and upcoming studies with an interventional radiology arm, and studies whose results are expected soon. Source: ClinicalTrials.gov; for participation and contact, see the registration.');
+  const R=await laadRadar(), box=document.getElementById('tr-lijst');
+  if(!R||!R.trials){ box.innerHTML=`<p class="noresults">${NE('De trialgegevens worden nog opgehaald.','Trial data is still being collected.')}</p>`; document.getElementById('tr-filters').innerHTML=''; return; }
+  const BANEN=[['open',NE('Werving open','Recruiting')],['binnenkort',NE('Binnenkort open','Opening soon')],['resultaten',NE('Resultaten verwacht','Results expected')]];
+  const orgVan=t=>t.kaarten.map(k=>(INDEX.find(c=>c.id===k)||{}).organ).filter(Boolean);
+  const pas=t=>(!radarF.organ||orgVan(t).includes(radarF.organ))&&(!radarF.nl||t.nl_centra.length||t.nl_leiding)&&(!radarF.rct||t.gerandomiseerd);
+  const tel=Object.fromEntries(BANEN.map(([b])=>[b,R.trials.filter(t=>t.baan===b&&pas(t)).length]));
+  const orgs=[...new Set(R.trials.flatMap(orgVan))].filter(o=>ORGANS[o]).sort((a,b)=>ORGANS[a][lang].localeCompare(ORGANS[b][lang]));
+  document.getElementById('tr-filters').innerHTML=
+    `<div class="litchips">${BANEN.map(([b,n])=>`<button class="litchip${radarF.baan===b?' on':''}" onclick="radarZet('baan','${b}')">${n} <span class="n">${tel[b]}</span></button>`).join('')}</div>
+     <div class="trfrij"><select onchange="radarZet('organ',this.value)"><option value="">${NE('alle organen','all organs')}</option>${orgs.map(o=>`<option value="${o}"${radarF.organ===o?' selected':''}>${ORGANS[o][lang]}</option>`).join('')}</select>
+     <label><input type="checkbox" ${radarF.nl?'checked':''} onchange="radarZet('nl',this.checked)"> ${NE('met Nederlands centrum','with a Dutch site')}</label>
+     <label><input type="checkbox" ${radarF.rct?'checked':''} onchange="radarZet('rct',this.checked)"> ${NE('gerandomiseerd','randomised')}</label></div>`;
+  const lijst=R.trials.filter(t=>t.baan===radarF.baan&&pas(t));
+  const leeg=`<p class="noresults">${NE('Geen trials met deze filters.','No trials match these filters.')}</p>`;
+  box.innerHTML=lijst.map(t=>{
+    const kaart=t.kaarten[0]&&CARDS[t.kaarten[0]]?(INDEX.find(c=>c.id===t.kaarten[0]).kort||{})[lang]||CARDS[t.kaarten[0]][lang].title:'';
+    const datum=radarF.baan==='binnenkort'?(t.start?NE('start ','start ')+maandJaar(t.start):''):(t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'');
+    const nl=t.nl_leiding?`<span class="trnl" title="${NE('Nederlandse leiding','Dutch lead')}">NL-leiding</span>`:(t.nl_centra.length?`<span class="trnl zacht" title="${t.nl_centra.join(', ').replace(/"/g,'&quot;')}">NL</span>`:'');
+    const links=[nl,t.fase?`<span class="kern">${t.fase}</span>`:'',t.gerandomiseerd?`<span class="kern q-rct">${NE('gerandomiseerd','randomised')}</span>`:'',
+      t.inclusie?`<span class="pmeta">n=${t.inclusie}</span>`:'',`<span class="pmeta" title="${(t.sponsor||'').replace(/"/g,'&quot;')}">${t.sponsor||''}</span>`].filter(Boolean).join('<span class="sp">·</span>');
+    return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
+      <div class="pr-titel"><span class="ptitel">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</span></div>
+      <div class="pr-meta"><span class="pr-links">${links}</span><span class="pr-rechts">${kaart?`<span class="pkaart">${kaart}</span>`:''}<span class="pdat">${datum}</span></span></div>
+      <div class="prsam">
+        <div><b>${NE('Interventies','Interventions')}:</b> ${t.interventies.map(hesc).join('; ')}</div>
+        <div><b>${NE('Aandoening','Condition')}:</b> ${t.aandoeningen.map(hesc).join('; ')}</div>
+        ${t.nl_centra.length?`<div><b>${NE('Nederlandse centra','Dutch sites')}:</b> ${t.nl_centra.map(hesc).join('; ')}</div>`:''}
+        <div><b>${NE('Landen','Countries')}:</b> ${t.landen.length>8?t.landen.slice(0,8).join(', ')+' +'+(t.landen.length-8):t.landen.join(', ')||'?'}</div>
+        <div><b>Status:</b> ${t.status.toLowerCase().replace(/_/g,' ')}${t.start?' · start '+maandJaar(t.start):''}${t.primair_klaar?' · '+NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):''}
+          · ${NE('registratie bijgewerkt ','registration updated ')}${maandJaar(t.laatste_update)}${t.verouderd?` <span class="trwaarsch">${NE('al ruim twee jaar niet bijgewerkt','not updated for over two years')}</span>`:''}</div>
+        <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a>
+        ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de kaart →','Open the card →')}</a>`:''}</span>
+      </div></div>`;
+  }).join('')||leeg;
 }
 
 let WEB=null, PUBIDX=null;

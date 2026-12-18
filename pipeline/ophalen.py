@@ -673,6 +673,91 @@ def signalen(content, bronnen):
                               'zonder_kaart': zonder})
 
 
+# ---------- 7. trial radar ----------
+RADAR_INTR = ('ablation OR radiofrequency OR microwave OR cryoablation OR irreversible electroporation OR histotripsy OR '
+              'embolization OR chemoembolization OR radioembolization OR selective internal radiation OR yttrium-90 OR '
+              'holmium-166 OR TACE OR TARE OR hepatic arterial infusion OR vertebroplasty OR kyphoplasty OR cementoplasty OR '
+              'electrochemotherapy OR percutaneous hepatic perfusion OR portal vein embolization OR neurolysis OR '
+              'percutaneous OR image-guided OR interventional radiology')
+RADAR_COND = 'cancer OR neoplasm OR carcinoma OR tumor OR metastases OR sarcoma OR malignant'
+NL_INST = re.compile(r'Netherlands|Dutch|Antoni van Leeuwenhoek|NKI|Erasmus|Radboud|UMC|Leiden|Amsterdam|Utrecht|Groningen|'
+                     r'Maastricht|Nijmegen|Rotterdam|Isala|Catharina|Rijnstate|Haga|Jeroen Bosch|Medisch Spectrum|St\.? Antonius|'
+                     r'Zuyderland|OLVG|Meander|Amphia|Albert Schweitzer|Franciscus|Noordwest|Hollandse Proton|HOVON|BOOG|DCCG|DPCG|IKNL', re.I)
+
+
+def radar(content, site_ncts, slim):
+    statussen = 'NOT_YET_RECRUITING,RECRUITING,ENROLLING_BY_INVITATION,ACTIVE_NOT_RECRUITING,COMPLETED'
+    basis = ('https://clinicaltrials.gov/api/v2/studies?format=json&pageSize=200&query.intr=' + urllib.parse.quote(RADAR_INTR)
+             + '&query.cond=' + urllib.parse.quote(RADAR_COND) + '&filter.overallStatus=' + statussen
+             + '&filter.advanced=' + urllib.parse.quote('AREA[StudyType]INTERVENTIONAL AND AREA[LastUpdatePostDate]RANGE[2021-01-01,MAX]'))
+    studies, token = [], None
+    for _ in range(40):
+        r = haal(basis + ('&pageToken=' + token if token else ''), kop={'Accept': 'application/json'})
+        if not r:
+            break
+        studies += r.get('studies', [])
+        token = r.get('nextPageToken')
+        if not token:
+            break
+        time.sleep(0.5)
+    nu = VANDAAG.isoformat()
+    over12 = (VANDAAG + timedelta(days=365)).isoformat()
+    terug24 = (VANDAAG - timedelta(days=730)).isoformat()
+    oud = {t['nct']: t for t in lees(os.path.join(ROOT, 'data', 'radar.json'), {'trials': []}).get('trials', [])}
+    uit = []
+    for st in studies:
+        ps = st.get('protocolSection', {})
+        idm, sm, dm = ps.get('identificationModule', {}), ps.get('statusModule', {}), ps.get('designModule', {})
+        arms = ps.get('armsInterventionsModule', {})
+        ivs = arms.get('interventions', [])
+        iv_tekst = ' '.join((i.get('name') or '') + ' ' + (i.get('description') or '')[:300] for i in ivs)
+        titel = idm.get('officialTitle') or idm.get('briefTitle') or ''
+        if not TERMEN.search(iv_tekst + ' ' + idm.get('briefTitle', '')):
+            continue
+        status = sm.get('overallStatus')
+        prim = (sm.get('primaryCompletionDateStruct') or {}).get('date') or ''
+        if status == 'COMPLETED' and (not prim or prim < terug24):
+            continue
+        if status == 'NOT_YET_RECRUITING':
+            baan = 'binnenkort'
+        elif status in ('RECRUITING', 'ENROLLING_BY_INVITATION'):
+            baan = 'open'
+        elif status == 'COMPLETED' or prim <= over12:
+            baan = 'resultaten'
+        else:
+            baan = 'loopt'
+        locs = ps.get('contactsLocationsModule', {}).get('locations', [])
+        landen = sorted({l.get('country') for l in locs if l.get('country')})
+        nl = sorted({l.get('facility') for l in locs if l.get('country') == 'Netherlands' and l.get('facility')})
+        spons = ps.get('sponsorCollaboratorsModule', {})
+        lead = (spons.get('leadSponsor') or {}).get('name') or ''
+        nl_lead = bool(nl or 'Netherlands' in landen) and bool(NL_INST.search(lead))
+        conds = ps.get('conditionsModule', {}).get('conditions', [])
+        tekst = titel + ' ' + ' '.join(conds) + ' ' + iv_tekst
+        best = slim['kaarten'].beste(tekst, top=2)
+        kaarten = [k for sc, k in best if sc >= max(0.05, best[0][0] * 0.6)] if best else []
+        ontwerp = dm.get('designInfo', {})
+        nct = idm.get('nctId')
+        laatste = (sm.get('lastUpdatePostDateStruct') or {}).get('date') or ''
+        t = {'nct': nct, 'acroniem': idm.get('acronym'), 'titel': idm.get('briefTitle'), 'status': status, 'baan': baan,
+             'fase': '/'.join(p.replace('PHASE', 'fase ').replace('EARLY_', 'vroeg ').replace('NA', 'n.v.t.') for p in (dm.get('phases') or [])),
+             'gerandomiseerd': ontwerp.get('allocation') == 'RANDOMIZED', 'inclusie': (dm.get('enrollmentInfo') or {}).get('count'),
+             'start': (sm.get('startDateStruct') or {}).get('date'), 'primair_klaar': prim, 'laatste_update': laatste,
+             'verouderd': bool(laatste and laatste < (VANDAAG - timedelta(days=730)).isoformat()),
+             'resultaten_gepost': bool(st.get('hasResults')), 'aandoeningen': conds[:4],
+             'interventies': [i.get('name') for i in ivs][:5], 'sponsor': lead, 'landen': landen, 'nl_centra': nl[:8],
+             'nl_leiding': nl_lead, 'kaarten': kaarten, 'op_kaart': nct in site_ncts,
+             'eerst_gezien': (oud.get(nct) or {}).get('eerst_gezien', nu)}
+        uit.append(t)
+    volgorde = {'open': 0, 'binnenkort': 1, 'resultaten': 2, 'loopt': 3}
+    uit.sort(key=lambda t: (volgorde[t['baan']], not t['nl_leiding'], not t['nl_centra'], not t['gerandomiseerd'], t['primair_klaar'] or '9999'))
+    VERSLAG['bronnen']['radar'] = len(uit)
+    VERSLAG['bronnen']['radar_studies_bekeken'] = len(studies)
+    with open(os.path.join(ROOT, 'data', 'radar.json'), 'w', encoding='utf-8') as f:
+        json.dump({'bijgewerkt': VANDAAG.isoformat(), 'banen': dict(Counter(t['baan'] for t in uit)), 'trials': uit},
+                  f, ensure_ascii=False, separators=(',', ':'))
+
+
 def slimme_context(content):
     """Tekstprofielen per kaart en per site-publicatie, OpenAlex-id's van de site, en de leerstatistiek."""
     ab = lees(os.path.join(BRON, 'abstracts.json'), {})
@@ -720,6 +805,7 @@ def main():
     if alles or wd == 6 or not os.path.exists(os.path.join(BRON, 'links.json')):
         stappen.append(('integriteit', lambda: integriteit(site_dois, site_urls)))
         stappen.append(('links', lambda: links(site_urls)))
+    stappen.append(('radar', lambda: radar(content, site_ncts, slim)))
     if alles or wd == 5 or not os.path.exists(os.path.join(BRON, 'signalen.json')):
         stappen.append(('signalen', lambda: signalen(content, bronnen)))
     for naam, f in stappen:
