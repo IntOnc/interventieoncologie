@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 96,
   "zonder_getal": 40,
-  "geen_abstract": 64,
+  "geen_abstract": 68,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -2160,6 +2160,49 @@
    "status": "zonder_getal"
   },
   {
+   "id": "eca1a50f69",
+   "kaart": "long-ablatie",
+   "regel": 4,
+   "tekst_nl": "RFA tegen microwave (gerandomiseerd, 6 centra, 138 patiënten): geen verschil in longfunctie na 1 maand (FEV1 2,24 versus 2,20 L; p=0,77), microwave sneller (48,1 versus 61,4 minuten; p=0,004), pneumothorax met drain 20% versus 26% (p=0,38) en volledige ablatie 98% versus 93% (p=0,33) (Wang et al., Radiol Imaging Cancer 2026).",
+   "tekst_en": "RFA versus microwave (randomised, 6 centres, 138 patients): no difference in pulmonary function at 1 month (FEV1 2.24 versus 2.20 L; p=0.77), microwave faster (48.1 versus 61.4 minutes; p=0.004), pneumothorax requiring a chest tube 20% versus 26% (p=0.38) and complete ablation 98% versus 93% (p=0.33) (Wang et al., Radiol Imaging Cancer 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "1 maand"
+   ],
+   "kerngetallen": [
+    "2.24",
+    "2.2",
+    "48.1",
+    "61.4"
+   ],
+   "getallen": [
+    "6",
+    "138",
+    "1",
+    "2.24",
+    "2.2",
+    "0.77",
+    "48.1",
+    "61.4",
+    "0004",
+    "20",
+    "26",
+    "0.38",
+    "98",
+    "93",
+    "0.33"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/rycan.260075",
+    "url": "https://doi.org/10.1148/rycan.260075",
+    "titel": "Effects of CT-guided Radiofrequency Versus Microwave Ablation on Pulmonary Function in Individuals with Pulmonary Tumors: A Prospective Multicenter Randomized Trial",
+    "lijst": "latest",
+    "opzet": "rct",
+    "n": 138
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "78857cf7e8",
    "kaart": "ire-pancreas",
    "regel": 0,
@@ -3263,6 +3306,47 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "5be13695eb",
+   "kaart": "thyroid-ablatie",
+   "regel": 8,
+   "tekst_nl": "Meta-analyses tegenover chirurgie: bij tumoren kleiner dan 1 cm (15 studies, 5583 patiënten) geen verschil in lokaal recidief (OR 1,41; 95% BI 0,87 tot 2,29) en minder complicaties na ablatie (OR 0,26) (Gatta et al., Endocrine 2026); bij T1N0M0 meer complicaties na chirurgie (OR 2,75; 95% BI 1,79 tot 4,22) maar minder recidief na chirurgie (OR 0,64; 95% BI 0,42 tot 0,97) (Balkan Med J 2026). Beide berusten op observationele studies.",
+   "tekst_en": "Meta-analyses versus surgery: in tumours smaller than 1 cm (15 studies, 5583 patients) no difference in local recurrence (OR 1.41; 95% CI 0.87 to 2.29) and fewer complications after ablation (OR 0.26) (Gatta et al., Endocrine 2026); in T1N0M0 more complications after surgery (OR 2.75; 95% CI 1.79 to 4.22) but less recurrence after surgery (OR 0.64; 95% CI 0.42 to 0.97) (Balkan Med J 2026). Both rest on observational studies.",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.26",
+    "2.75",
+    "0.64"
+   ],
+   "getallen": [
+    "1",
+    "15",
+    "5583",
+    "1.41",
+    "95",
+    "0.87",
+    "2.29",
+    "0.26",
+    "2.75",
+    "95",
+    "1.79",
+    "4.22",
+    "0.64",
+    "95",
+    "0.42",
+    "0.97"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s12020-025-04519-x",
+    "url": "https://doi.org/10.1007/s12020-025-04519-x",
+    "titel": "Radiofrequency and microwave versus surgery for the treatment of Less-than-1-cm papillary thyroid carcinoma: a systematic review and Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 5583
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "2d5e31c80a",
    "kaart": "effusie-drainage",
    "regel": 0,
@@ -4174,6 +4258,41 @@
     "lijst": "core",
     "opzet": "meta",
     "n": 1145
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "7a6370c370",
+   "kaart": "neurolyse",
+   "regel": 7,
+   "tekst_nl": "Splanchnicusdenervatie, meta-analyse van 6 RCT's (337 patiënten): pijn op 12 weken niet verschillend van de controlegroepen (SMD -0,36; p=0,323); tegenover coeliacusneurolyse minder hypotensie (RR 0,45; p=0,007) en minder diarree (RR 0,24; p<0,001) (Lee et al., Korean J Pain 2026).",
+   "tekst_en": "Splanchnic denervation, meta-analysis of 6 RCTs (337 patients): pain at 12 weeks not different from controls (SMD -0.36; p=0.323); versus coeliac plexus neurolysis less hypotension (RR 0.45; p=0.007) and less diarrhoea (RR 0.24; p<0.001) (Lee et al., Korean J Pain 2026).",
+   "soort": "pijn",
+   "tijdstip": [
+    "12 weken"
+   ],
+   "kerngetallen": [
+    "0.45",
+    "0.24"
+   ],
+   "getallen": [
+    "6",
+    "337",
+    "12",
+    "0.36",
+    "0323",
+    "0.45",
+    "0007",
+    "0.24",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3344/kjp.26106",
+    "url": "https://doi.org/10.3344/kjp.26106",
+    "titel": "Splanchnic denervation for refractory upper abdominal cancer pain: a systematic review and meta-analysis of randomized controlled trials",
+    "lijst": "latest",
+    "opzet": "meta_rct",
+    "n": 337
    },
    "status": "geen_abstract"
   },
@@ -5224,6 +5343,50 @@
     "01"
    ],
    "status": "bron_onbekend"
+  },
+  {
+   "id": "94a3bcc497",
+   "kaart": "leverperfusie",
+   "regel": 11,
+   "tekst_nl": "Meta-analyse van 11 studies (455 patiënten met leverperfusie, 125 met best alternative care): objectieve respons 47,4% tegen 6,0%, mediane progressievrije overleving 7,7 tegen 2,6 maanden, maar 1-jaars totale overleving 65,5% tegen 64,3% en mediane totale overleving 17,3 tegen 14,0 maanden, zonder duidelijke overlevingswinst (van den Hoek et al., Eur J Cancer 2026).",
+   "tekst_en": "Meta-analysis of 11 studies (455 patients with hepatic perfusion, 125 with best alternative care): objective response 47.4% versus 6.0%, median progression-free survival 7.7 versus 2.6 months, but 1-year overall survival 65.5% versus 64.3% and median overall survival 17.3 versus 14.0 months, without a clear survival benefit (van den Hoek et al., Eur J Cancer 2026).",
+   "soort": "overleving",
+   "tijdstip": [
+    "2,6 maanden",
+    "1-jaars",
+    "14,0 maanden"
+   ],
+   "kerngetallen": [
+    "47.4",
+    "6",
+    "7.7",
+    "2.6",
+    "65.5",
+    "64.3"
+   ],
+   "getallen": [
+    "11",
+    "455",
+    "125",
+    "47.4",
+    "6",
+    "7.7",
+    "2.6",
+    "1",
+    "65.5",
+    "64.3",
+    "17.3",
+    "14"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.ejca.2026.116893",
+    "url": "https://doi.org/10.1016/j.ejca.2026.116893",
+    "titel": "Percutaneous hepatic perfusion versus best alternative care as treatment for metastatic uveal melanoma: A meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 580
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "552904309a",
