@@ -12,7 +12,12 @@ Schrijft:
     data/personen.json   per persoon (OpenAlex-id) naam, ORCID, instituten, publicaties
     data/instituten.json per instituut (OpenAlex-id) naam, ROR, land, publicaties
 
-Correcties staan in pipeline/personen-correcties.json:
+Instituten worden opgeteld tot hun koepel (de wortel van de OpenAlex-lineage,
+bijvoorbeeld de locaties van Amsterdam UMC tot Amsterdam UMC). Wat OpenAlex alleen
+als verwant kent, staat in pipeline/instituten-correcties.json:
+    {"samenvoegen": {"I_onderdeel": "I_koepel"}, "naam": {"I_koepel": "Weergavenaam"}}
+
+Correcties voor personen staan in pipeline/personen-correcties.json:
     {"samenvoegen": [["A123", "A456"]], "naam": {"A123": "Weergavenaam"}}
 Bij samenvoegen gaat alles naar de eerste id van het paar.
 """
@@ -79,6 +84,71 @@ def kort(oa_id):
     return (oa_id or '').rsplit('/', 1)[-1] or None
 
 
+def haal_instituut(iid, pogingen=4):
+    url = ('https://api.openalex.org/institutions/' + iid
+           + '?select=id,display_name,ror,country_code,type,lineage,geo')
+    for i in range(pogingen):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            time.sleep(5 * (i + 1))
+        except (urllib.error.URLError, TimeoutError):
+            time.sleep(5 * (i + 1))
+    return None
+
+
+def vul_cache(auteurs, cache):
+    nodig = set()
+    for rec in auteurs.values():
+        for a in rec.get('auteurs', []):
+            for i in a.get('instituten', []):
+                nodig.add(i['id'])
+                nodig.update(i.get('lineage') or [])
+    nieuw = 0
+    while True:
+        open_ = [x for x in nodig if x and x not in cache]
+        if not open_:
+            break
+        for iid in open_:
+            r = haal_instituut(iid)
+            if r:
+                cache[iid] = {'naam': r.get('display_name'), 'ror': (r.get('ror') or '').replace('https://ror.org/', '') or None,
+                              'land': r.get('country_code'), 'type': r.get('type'),
+                              'stad': (r.get('geo') or {}).get('city'),
+                              'lineage': [kort(x) for x in (r.get('lineage') or [])]}
+                nodig.update(cache[iid]['lineage'])
+            else:
+                cache[iid] = {'naam': None, 'lineage': [iid]}
+            nieuw += 1
+            time.sleep(0.15)
+    return nieuw
+
+
+def koepel(iid, cache, corr):
+    gezien = set()
+    while iid and iid not in gezien:
+        gezien.add(iid)
+        if iid in corr.get('samenvoegen', {}):
+            iid = corr['samenvoegen'][iid]
+            continue
+        lin = [x for x in (cache.get(iid, {}).get('lineage') or []) if x != iid]
+        # de wortel is het voorouderinstituut dat zelf geen ouder meer heeft
+        wortel = None
+        for x in lin:
+            if len([y for y in (cache.get(x, {}).get('lineage') or []) if y != x]) == 0:
+                wortel = x
+                break
+        if wortel and wortel != iid:
+            iid = wortel
+            continue
+        break
+    return iid
+
+
 def publicaties(content):
     uit = {}
     for kaart_id, kaart in content.get('cards', {}).items():
@@ -107,6 +177,7 @@ def verwerk(werk):
                     'ror': (i.get('ror') or '').replace('https://ror.org/', '') or None,
                     'land': i.get('country_code'),
                     'type': i.get('type'),
+                    'lineage': [kort(x) for x in (i.get('lineage') or [])],
                 })
         auteurs.append({
             'id': kort(au.get('id')),
@@ -121,7 +192,7 @@ def verwerk(werk):
     return {'openalex': kort(werk.get('id')), 'jaar': werk.get('publication_year'), 'auteurs': auteurs}
 
 
-def bouw_indexen(auteurs, pubs, correcties):
+def bouw_indexen(auteurs, pubs, correcties, cache, icorr):
     alias = {}
     for paar in correcties.get('samenvoegen', []):
         doel = paar[0]
@@ -145,13 +216,28 @@ def bouw_indexen(auteurs, pubs, correcties):
                 for kid in kaarten:
                     if kid not in p['kaarten']:
                         p['kaarten'].append(kid)
+            gedaan = set()
             for i in a.get('instituten', []):
+                kid_ = koepel(i['id'], cache, icorr)
+                if kid_ in gedaan:
+                    onder = cache.get(i['id'], {}).get('naam') or i['naam']
+                    if i['id'] != kid_ and onder and onder not in instituten[kid_]['onderdelen']:
+                        instituten[kid_]['onderdelen'].append(onder)
+                    continue
+                gedaan.add(kid_)
+                meta = cache.get(kid_, {})
                 if pid:
-                    jaren = p['instituten'].setdefault(i['id'], [])
+                    jaren = p['instituten'].setdefault(kid_, [])
                     if jaar and jaar not in jaren:
                         jaren.append(jaar)
-                inst = instituten.setdefault(i['id'], {'naam': i['naam'], 'ror': i['ror'], 'land': i['land'],
-                                                       'type': i['type'], 'publicaties': [], 'kaarten': [], 'personen': []})
+                inst = instituten.setdefault(kid_, {'naam': icorr.get('naam', {}).get(kid_) or meta.get('naam') or i['naam'],
+                                                    'ror': meta.get('ror') or i['ror'], 'land': meta.get('land') or i['land'],
+                                                    'stad': meta.get('stad'), 'type': meta.get('type') or i['type'],
+                                                    'onderdelen': [], 'publicaties': [], 'kaarten': [], 'personen': []})
+                if i['id'] != kid_:
+                    onder = cache.get(i['id'], {}).get('naam') or i['naam']
+                    if onder and onder not in inst['onderdelen']:
+                        inst['onderdelen'].append(onder)
                 if k not in inst['publicaties']:
                     inst['publicaties'].append(k)
                 for kid in kaarten:
@@ -164,7 +250,7 @@ def bouw_indexen(auteurs, pubs, correcties):
             personen[pid]['naam'] = nieuw
     for coll in (personen, instituten):
         for v in coll.values():
-            for veld in ('publicaties', 'kaarten', 'personen', 'varianten'):
+            for veld in ('publicaties', 'kaarten', 'personen', 'varianten', 'onderdelen'):
                 if veld in v:
                     v[veld].sort()
     return personen, instituten
@@ -194,7 +280,13 @@ def main():
             schrijf(pad, auteurs)
     schrijf(pad, auteurs)
     correcties = lees(os.path.join(ROOT, 'pipeline', 'personen-correcties.json'), {})
-    personen, instituten = bouw_indexen(auteurs, pubs, correcties)
+    icorr = lees(os.path.join(ROOT, 'pipeline', 'instituten-correcties.json'), {})
+    cpad = os.path.join(DATA, 'instituten-cache.json')
+    cache = {} if volledig else lees(cpad, {})
+    nieuw = vul_cache(auteurs, cache)
+    schrijf(cpad, cache)
+    print(f'{nieuw} instituutsrecords opgehaald')
+    personen, instituten = bouw_indexen(auteurs, pubs, correcties, cache, icorr)
     schrijf(os.path.join(DATA, 'personen.json'), personen)
     schrijf(os.path.join(DATA, 'instituten.json'), instituten)
     print(f'klaar: {gelukt} opgehaald, {mis} niet gevonden in OpenAlex; '
