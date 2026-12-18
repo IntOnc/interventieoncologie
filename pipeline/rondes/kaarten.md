@@ -1,5 +1,9 @@
 # Weekronde woensdag: per kaart in de diepte
 
+**Tijdelijk: inhaalslag paginamodel.** Staat in `pipeline/paginamodel.json` `"klaar": false`, voer dan in plaats van
+deze ronde `pipeline/rondes/paginamodel.md` uit (één pagina per run). Alleen op woensdag tussen 05:00 en 07:00
+(Amsterdamse tijd) draai je de gewone weekronde hieronder. Is `klaar` true, dan geldt alleen deze ronde.
+
 Lees eerst `gemeenschappelijk.md`.
 
 De dagelijkse scan vangt wat nieuw verschijnt. Deze ronde zoekt wat de site mist
