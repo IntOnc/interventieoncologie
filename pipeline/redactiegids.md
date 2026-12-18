@@ -270,3 +270,21 @@ samenvatting de een of twee die de uitkomst het meest kleuren.
 - Is het bewijs zwak, dan staat dat er gewoon bij, in één zin, zonder verontschuldiging.
 - Twijfel je of een getal of conclusie klopt: niet opnemen, in `gezien.json` met
   besluit `uitgesteld` en de reden.
+
+
+## Kernboodschap en "Kracht van IR": geen overlap
+
+Bovenaan elke behandelpagina staan twee blokken met een eigen taak; wat in het ene staat, staat niet in het andere.
+
+- **Kernboodschap** (`bl`, eerste alinea): de plaats van de behandeling en hoe goed ze werkt. Voor wie, met
+  welke uitkomst (overleving, lokale controle), op welk bewijs. Eén alinea, liefst één of twee zinnen.
+  Geen opnameduur, kosten of complicatiecijfers.
+- **Kracht van IR** (`sterk.punten`): wat de behandeling de patiënt en de zorg bespaart ten opzichte van het
+  alternatief. Alleen: complicaties, opnameduur, verdoving, herstel, herhaalbaarheid, orgaansparend, kosten.
+  Twee of drie punten, elk met getal en bron. Geen uitspraken over overleving of lokale controle; die horen
+  in de kernboodschap. Een nadeel (bijvoorbeeld meer lokaal recidief) staat in de kernboodschap of bij
+  Beperkingen, nooit weggelaten.
+
+Staat er in de kernboodschap nog een zin over complicaties, opname of kosten terwijl de pagina een blok
+"Kracht van IR" heeft, verplaats die zin dan daarheen. Heeft een pagina nog geen blok "Kracht van IR" en
+zijn er vergelijkende cijfers over belasting of kosten op de pagina, maak het blok dan aan.
