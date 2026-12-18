@@ -4,9 +4,9 @@
  "samenvatting": {
   "bron_onbekend": 96,
   "zonder_getal": 41,
-  "geen_abstract": 54,
+  "geen_abstract": 57,
   "geverifieerd": 48,
-  "niet_herleid": 15
+  "niet_herleid": 14
  },
  "records": [
   {
@@ -800,15 +800,16 @@
    "status": "geen_abstract"
   },
   {
-   "id": "41597bc8b9",
+   "id": "b192082b1d",
    "kaart": "hcc-tace",
    "regel": 9,
-   "tekst_nl": "TARE tegen TACE: in een meta-analyse van 25 gerandomiseerde en observationele studies (8146 patienten) geen verschil in totale overleving (HR 0,99; 95%-BI 0,70 tot 1,39) of objectieve respons (RR 0,94), met vergelijkbare bijwerkingen (Gogna et al., Cancers 2026). In een meta-analyse van alleen gerandomiseerde trials (4 trials, 169 patienten) eveneens geen verschil in totale overleving (HR 0,82; 95%-BI 0,49 tot 1,35), met minder behandelingsgerelateerde bijwerkingen na TARE (OR 0,38; p=0,005) (Mirza et al., World J Surg Oncol 2026). Bij een solitair HCC van 6 cm of groter was TARE in een retrospectieve single-centerstudie (306 patienten, IPTW) geassocieerd met een langere mediane totale overleving (79,6 versus 53,4 maanden; p=0,033) en lokale PFS (25,1 versus 9,5 maanden; p=0,001) en minder ernstige bijwerkingen (10,1% versus 26,7%); selectie via de longshuntfractie kan het verschil deels verklaren (Lee et al., Korean J Radiol 2026).",
-   "tekst_en": "TARE versus TACE: in a meta-analysis of 25 randomised and observational studies (8146 patients) no difference in overall survival (HR 0.99; 95% CI 0.70 to 1.39) or objective response (RR 0.94), with comparable adverse events (Gogna et al., Cancers 2026). A meta-analysis of randomised trials only (4 trials, 169 patients) also found no difference in overall survival (HR 0.82; 95% CI 0.49 to 1.35), with fewer treatment-related adverse events after TARE (OR 0.38; p=0.005) (Mirza et al., World J Surg Oncol 2026). For a solitary HCC of 6 cm or larger, TARE was associated in a retrospective single-centre study (306 patients, IPTW) with longer median overall survival (79.6 versus 53.4 months; p=0.033) and local PFS (25.1 versus 9.5 months; p=0.001) and fewer serious adverse events (10.1% versus 26.7%); selection by lung shunt fraction may partly explain the difference (Lee et al., Korean J Radiol 2026).",
+   "tekst_nl": "TARE tegen TACE: in een meta-analyse van 25 gerandomiseerde en observationele studies (8146 patienten) geen verschil in totale overleving (HR 0,99; 95%-BI 0,70 tot 1,39) of objectieve respons (RR 0,94), met vergelijkbare bijwerkingen (Gogna et al., Cancers 2026). In een meta-analyse van alleen gerandomiseerde trials (4 trials, 169 patienten) eveneens geen verschil in totale overleving (HR 0,82; 95%-BI 0,49 tot 1,35), met minder behandelingsgerelateerde bijwerkingen na TARE (OR 0,38; p=0,005) (Mirza et al., World J Surg Oncol 2026). Bij een solitair HCC van 6 cm of groter was TARE in een retrospectieve single-centerstudie (306 patienten, IPTW) geassocieerd met een langere mediane totale overleving (79,6 versus 53,4 maanden; p=0,033) en lokale PFS (25,1 versus 9,5 maanden; p=0,001) en minder ernstige bijwerkingen (10,1% versus 26,7%); selectie via de longshuntfractie kan het verschil deels verklaren (Lee et al., Korean J Radiol 2026). Bij patienten van 75 jaar of ouder gaf TARE tegen TACE in een retrospectieve gematchte vergelijking (55 paren) geen verschil in totale overleving (HR 1,35; p=0,376), wel een langere tijd tot lokale tumorprogressie (HR 0,26; p=0,009) en minder ernstige bijwerkingen (3,6% versus 41,8%; p<0,001) (Cho et al., Korean J Radiol 2026).",
+   "tekst_en": "TARE versus TACE: in a meta-analysis of 25 randomised and observational studies (8146 patients) no difference in overall survival (HR 0.99; 95% CI 0.70 to 1.39) or objective response (RR 0.94), with comparable adverse events (Gogna et al., Cancers 2026). A meta-analysis of randomised trials only (4 trials, 169 patients) also found no difference in overall survival (HR 0.82; 95% CI 0.49 to 1.35), with fewer treatment-related adverse events after TARE (OR 0.38; p=0.005) (Mirza et al., World J Surg Oncol 2026). For a solitary HCC of 6 cm or larger, TARE was associated in a retrospective single-centre study (306 patients, IPTW) with longer median overall survival (79.6 versus 53.4 months; p=0.033) and local PFS (25.1 versus 9.5 months; p=0.001) and fewer serious adverse events (10.1% versus 26.7%); selection by lung shunt fraction may partly explain the difference (Lee et al., Korean J Radiol 2026). In patients aged 75 years or older, TARE versus TACE in a retrospective matched comparison (55 pairs) gave no difference in overall survival (HR 1.35; p=0.376), but a longer time to local tumour progression (HR 0.26; p=0.009) and fewer serious adverse events (3.6% versus 41.8%; p<0.001) (Cho et al., Korean J Radiol 2026).",
    "soort": "veiligheid",
    "tijdstip": [
     "53,4 maanden",
-    "9,5 maanden"
+    "9,5 maanden",
+    "75 jaar"
    ],
    "kerngetallen": [
     "0.99"
@@ -838,20 +839,26 @@
     "9.5",
     "0001",
     "10.1",
-    "26.7"
+    "26.7",
+    "75",
+    "55",
+    "1.35",
+    "0376",
+    "0.26",
+    "0009",
+    "3.6",
+    "41.8",
+    "0001"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s44343-025-00022-2",
-    "url": "https://link.springer.com/article/10.1007/s44343-025-00022-2",
-    "titel": "High-concentration doxorubicin in cTACE: a retrospective cohort study of efficacy and safety",
+    "sleutel": "doi.org/10.3348/kjr.2026.0156",
+    "url": "https://doi.org/10.3348/kjr.2026.0156",
+    "titel": "Transarterial Radioembolization Versus Transarterial Chemoembolization in Elderly Patients (≥75 Years) With Hepatocellular Carcinoma: A Propensity Score-Matched Comparison",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 57
+    "n": 319
    },
-   "niet_in_abstract": [
-    "0.99"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "ef72c60f90",
@@ -1044,6 +1051,78 @@
     "3",
     "60.6",
     "21.1"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1038/s41392-025-02498-z",
+    "url": "https://doi.org/10.1038/s41392-025-02498-z",
+    "titel": "Lenvatinib plus transarterial chemoembolization and PD-1 inhibitors as conversion therapies for unresectable intermediate-advanced hepatocellular carcinoma: a phase 2 trial and exploratory biomolecular study",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 142
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "bdfb7dbe28",
+   "kaart": "hcc-tace",
+   "regel": 16,
+   "tekst_nl": "Preoperatieve TACE bij resectabel HCC verbeterde de overleving niet in twee retrospectieve gecorrigeerde cohorten. In een Vietnamese single-centerstudie (304 patienten, 113 gematchte paren) was er geen verschil in totale overleving tegen directe hepatectomie (HR 1,15; 95%-BI 0,74 tot 1,79) (Pham et al., J Hepatocell Carcinoma 2026). Buiten de Milaan-criteria (226 patienten, IPTW) ging preoperatieve TACE samen met een slechtere totale overleving dan directe resectie (aHR 2,72; 95%-BI 1,39 tot 5,33; p=0,004), terwijl preoperatieve TARE niet significant verschilde van directe resectie (aHR 1,14; p=0,76) (Park et al., Eur Radiol 2026).",
+   "tekst_en": "Preoperative TACE for resectable HCC did not improve survival in two retrospective adjusted cohorts. In a Vietnamese single-centre study (304 patients, 113 matched pairs) there was no difference in overall survival versus upfront hepatectomy (HR 1.15; 95% CI 0.74 to 1.79) (Pham et al., J Hepatocell Carcinoma 2026). Beyond the Milan criteria (226 patients, IPTW), preoperative TACE was associated with worse overall survival than upfront resection (aHR 2.72; 95% CI 1.39 to 5.33; p=0.004), whereas preoperative TARE did not differ significantly from upfront resection (aHR 1.14; p=0.76) (Park et al., Eur Radiol 2026).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [
+    "2.72"
+   ],
+   "getallen": [
+    "304",
+    "113",
+    "1.15",
+    "95",
+    "0.74",
+    "1.79",
+    "226",
+    "2.72",
+    "95",
+    "1.39",
+    "5.33",
+    "0004",
+    "1.14",
+    "0.76"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00330-026-12920-x",
+    "url": "https://doi.org/10.1007/s00330-026-12920-x",
+    "titel": "Preoperative radioembolization versus chemoembolization and upfront resection for resectable hepatocellular carcinoma beyond the Milan criteria",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 226
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "37853518df",
+   "kaart": "hcc-tace",
+   "regel": 17,
+   "tekst_nl": "Bij BCLC C HCC was eerstelijns TACE plus atezolizumab en bevacizumab tegen atezolizumab en bevacizumab alleen in een retrospectieve multicenterstudie (256 patienten, 96 gematchte paren) geassocieerd met een langere mediane totale overleving: 25,9 versus 15,2 maanden (p<0,001), met graad 3 tot 4 bijwerkingen bij 39,0% versus 33,3%. Niet gerandomiseerd (Zhang et al., Liver Cancer 2026).",
+   "tekst_en": "In BCLC C HCC, first-line TACE plus atezolizumab and bevacizumab versus atezolizumab and bevacizumab alone was associated in a retrospective multicentre study (256 patients, 96 matched pairs) with longer median overall survival: 25.9 versus 15.2 months (p<0.001), with grade 3 to 4 adverse events in 39.0% versus 33.3%. Not randomised (Zhang et al., Liver Cancer 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "15,2 maanden"
+   ],
+   "kerngetallen": [
+    "25.9",
+    "15.2"
+   ],
+   "getallen": [
+    "256",
+    "96",
+    "25.9",
+    "15.2",
+    "0001",
+    "3",
+    "4",
+    "39",
+    "33.3"
    ],
    "bron": {
     "sleutel": "doi.org/10.1038/s41392-025-02498-z",
