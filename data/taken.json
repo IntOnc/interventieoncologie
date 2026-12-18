@@ -2,12 +2,14 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 317,
+  "totaal": 355,
   "per_prioriteit": {
+   "1": 38,
    "2": 59,
    "3": 258
   },
   "per_soort": {
+   "trial_resultaat": 38,
    "getal_herleiden": 85,
    "nieuwe_publicatie": 29,
    "nl_en_verschil": 16,
@@ -18,6 +20,348 @@
   }
  },
  "taken": [
+  {
+   "id": "6700ce5405",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "adrenal-ablatie",
+   "wat": "NCT05405101 (WAVE): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Minimally invasive techniques in benign and malignant adrenal tumors",
+   "nct": "NCT05405101",
+   "doi": "10.12998/wjcc.v10.i35.12812"
+  },
+  {
+   "id": "072edab1d9",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-cryo",
+   "wat": "NCT05806385 (LOGIC): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Leveraging cryoablation and checkpoint inhibitors for high-risk triple negative breast cancer",
+   "nct": "NCT05806385",
+   "doi": "10.3389/fimmu.2023.1258873"
+  },
+  {
+   "id": "651b9ffbfa",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-cryo",
+   "wat": "NCT05505643 (COOL-IT): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Breast Cancer Cryoablation in the Multidisciplinary Setting: Practical Guidelines for Patients and Physicians",
+   "nct": "NCT05505643",
+   "doi": "10.3390/life13081756"
+  },
+  {
+   "id": "8c79a202f4",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-lever",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Interventional Oncology for Colorectal Liver Metastases: From Local Cure to Salvage Therapy",
+   "nct": "NCT06486454",
+   "doi": "10.3390/biomedicines13092182"
+  },
+  {
+   "id": "0bdb8b9e18",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bot-ablatie",
+   "wat": "NCT06480955 (BOREALIS): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Curative-Intent Cryoablation for Bone Metastases: Study Protocol for BOREALIS, a Prospective Multicentre Observational Investigation",
+   "nct": "NCT06480955",
+   "doi": "10.1007/s00270-026-04550-z"
+  },
+  {
+   "id": "e1a164e2fb",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bot-ablatie",
+   "wat": "NCT04693377 (Cryoablation Combined With Stereotactic Body Radiation Therapy for the Treatment of Painful Bone Metastases, the CROME Trial): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Use of multikinase inhibitors/lenvatinib concomitant with locoregional therapies for the treatment of radioiodine‐refractory differentiated thyroid cancer",
+   "nct": "NCT04693377",
+   "doi": "10.1002/cam4.5108"
+  },
+  {
+   "id": "a5a9b356a3",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "cca-ablatie",
+   "wat": "NCT06304766 (OPTIMAL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Laparoscopic ablation for liver malignancies: initial experience at a Scandinavian high volume HPB center",
+   "nct": "NCT06304766",
+   "doi": "10.1007/s00464-024-11125-x"
+  },
+  {
+   "id": "e57241638a",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "cca-arterieel",
+   "wat": "NCT05422690 (The Purpose of This Research Study is to See if Combining Gemcitabine, Cisplatin and Durvalumab Chemotherapy Treatments With a Direct Tumor Therapy Yittrium-90 (Y-90) Will Work Better Together to Shrink Tumors and Control Cancer): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Overview of Ongoing Clinical Trials on Radioembolization",
+   "nct": "NCT05422690",
+   "doi": "10.1007/s00270-022-03270-4"
+  },
+  {
+   "id": "6f101a994b",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "cca-arterieel",
+   "wat": "NCT05286814 (PDS01ADC in Combination With Hepatic Artery Infusion Pump (HAIP) and Systemic Therapy for Subjects With Metastatic Colorectal Cancer, Intrahepatic Cholangiocarcinoma, or Metastatic Adrenocortical Carcinoma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Update on Locoregional Therapies for Cholangiocellular Carcinoma",
+   "nct": "NCT05286814",
+   "doi": "10.3390/cancers15082368"
+  },
+  {
+   "id": "b06bf0294b",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "cca-arterieel",
+   "wat": "NCT05655949 (Y-90 With Durvalumab/Gem/Cis in Intrahepatic Cholangio): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Update on Locoregional Therapies for Cholangiocellular Carcinoma",
+   "nct": "NCT05655949",
+   "doi": "10.3390/cancers15082368"
+  },
+  {
+   "id": "5a75a31b85",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "cca-biliair",
+   "wat": "NCT06671418 (TESLA RCT): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Primary percutaneous stenting above the ampulla versus endoscopic drainage for unresectable malignant hilar biliary obstruction (TESLA RCT): study protocol for a multicenter randomized controlled trial",
+   "nct": "NCT06671418",
+   "doi": "10.1186/s12885-025-14158-0"
+  },
+  {
+   "id": "914d173bfe",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-ablatie",
+   "wat": "NCT05129787 (NEW-COMET): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Curative-intent ablation margins (A0) for colorectal liver metastasis: more burning questions",
+   "nct": "NCT05129787",
+   "doi": "10.1093/bjs/znae184"
+  },
+  {
+   "id": "936953c55e",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-ablatie",
+   "wat": "NCT04081168 (COLLISION-XL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Efficacy of Thermal Ablation for Small-Size (0–3 cm) versus Intermediate-Size (3–5 cm) Colorectal Liver Metastases: Results from the Amsterdam Colorectal Liver Met Registry (AmCORE)",
+   "nct": "NCT04081168",
+   "doi": "10.3390/cancers15174346"
+  },
+  {
+   "id": "65ad857686",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-ire",
+   "wat": "NCT06185556 (COLDFIRE-III): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Consensus Guidelines of Irreversible Electroporation for Pancreatic Tumors: Protocol Standardization Using the Modified Delphi Technique",
+   "nct": "NCT06185556",
+   "doi": "10.1055/s-0044-1787164"
+  },
+  {
+   "id": "c780259dd4",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-tare",
+   "wat": "NCT05195710 (Preoperative Y-90 Radioembolization for Tumor Control and Future Liver Remnant Hypertrophy in Patients With Colorectal Liver Metastases): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Overview of Ongoing Clinical Trials on Radioembolization",
+   "nct": "NCT05195710",
+   "doi": "10.1007/s00270-022-03270-4"
+  },
+  {
+   "id": "3281dbf329",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "ect",
+   "wat": "NCT06388252 (Electrochemotherapy Changes in Tumor Microenvironment of Cutaneous and Subcutaneous Metastases in Melanoma Patients): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Review of Role of Surgery with Electroporation in Melanoma: Chemotherapy, Immunotherapy, and Gene Delivery",
+   "nct": "NCT06388252",
+   "doi": "10.3390/jcm13133828"
+  },
+  {
+   "id": "db9f6bfd4f",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "effusie-drainage",
+   "wat": "NCT03465774 (Indwelling Pleural Catheters With or Without Doxycycline in Treating Patients With Malignant Pleural Effusions): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: New drugs are not enough‑drug repositioning in oncology: An update",
+   "nct": "NCT03465774",
+   "doi": "10.3892/ijo.2020.4966"
+  },
+  {
+   "id": "8cae8846aa",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-ablatie",
+   "wat": "NCT04727307 (AB-LATE02): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Angiogenesis and targeted therapy in the tumour microenvironment: From basic to clinical practice",
+   "nct": "NCT04727307",
+   "doi": "10.1002/ctm2.70313"
+  },
+  {
+   "id": "b2fedf9116",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-tace",
+   "wat": "NCT04803994 (The ABC-HCC Trial: Atezolizumab Plus Bevacizumab vs. Transarterial Chemoembolization (TACE) in Intermediate-stage HepatoCellular Carcinoma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Current Insights into the Long-Term Management of HCC with Immunotherapy-Based Regimens",
+   "nct": "NCT04803994",
+   "doi": "10.65633/ch.2025.1.1.14"
+  },
+  {
+   "id": "2be78fcf60",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-tace",
+   "wat": "NCT05301842 (EMERALD-3): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Impact of Child Pugh B Stage for the Treatment of Advanced HCC",
+   "nct": "NCT05301842",
+   "doi": "10.2147/jhc.s579537"
+  },
+  {
+   "id": "7eaf605be5",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-tare",
+   "wat": "NCT05063565 (ROWAN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Review Article: Liver Transplantation for Hepatocellular Carcinoma in the Era of Immune Checkpoint Inhibitors",
+   "nct": "NCT05063565",
+   "doi": "10.1111/apt.70333"
+  },
+  {
+   "id": "efb4df65df",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-tare",
+   "wat": "NCT04069468 (PROACTIF): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Evaluating the Effectiveness of Yttrium-90 Glass Microspheres in the Treatment of Hepatocellular Carcinoma, Intrahepatic Cholangiocarcinoma, and Metastatic Colorectal Cancer in Practice: Protocol for the Prospective PROACTIF Phase IV Registry Study in France",
+   "nct": "NCT04069468",
+   "doi": "10.1007/s00270-021-03002-0"
+  },
+  {
+   "id": "f965ce27f1",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "ire-pancreas",
+   "wat": "NCT03899649 (DIRECT): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Multicenter randomized controlled trial and registry study to assess the safety and efficacy of the NanoKnife® system for the ablation of stage 3 pancreatic adenocarcinoma: overview of study protocols",
+   "nct": "NCT03899649",
+   "doi": "10.1186/s12885-021-08474-4"
+  },
+  {
+   "id": "c3e43f4d8d",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "ire-pancreas",
+   "wat": "NCT06205849 (Intra-tumoral Mitazalimab (CD40 Antibody) With Irreversible Electroporation (IRE) in Locally Advanced Pancreas Cancer): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Macrophage-centered therapy strategies: A promising weapon in cancer immunotherapy",
+   "nct": "NCT06205849",
+   "doi": "10.1016/j.ajps.2025.101063"
+  },
+  {
+   "id": "73a9dec36b",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "ire-pancreas",
+   "wat": "NCT03484299 (Chemotherapy and Irreversible Electroporation in the Treatment of Advanced Pancreatic Adenocarcinoma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Electrochemotherapy for Pancreatic Cancer: An Emerging Treatment Modality?",
+   "nct": "NCT03484299",
+   "doi": "10.1245/s10434-020-08791-1"
+  },
+  {
+   "id": "a2ac00da4e",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "leverperfusie",
+   "wat": "NCT07276386 (Phase 2 Combination of Melphalan/HDS Via PHP + Tebentafusp in Treating Metastatic Uveal Melanoma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Tebentafusp (IMCgp100), a first in class immune-mobilizing monoclonal T-cell receptors against cancer (ImmTAC) for HLA-A*02:01 positive uveal melanoma: Product review",
+   "nct": "NCT07276386",
+   "doi": "10.1080/21645515.2026.2675068"
+  },
+  {
+   "id": "7788ebc246",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "net-embolisatie",
+   "wat": "NCT04339036 (CapTemY90): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: The Evolving Role of Radioembolization in the Treatment of Neuroendocrine Liver Metastases",
+   "nct": "NCT04339036",
+   "doi": "10.3390/cancers14143415"
+  },
+  {
+   "id": "a3036574ac",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "net-embolisatie",
+   "wat": "NCT03457948 (Pembrolizumab With Liver-Directed or Peptide Receptor Radionuclide Therapy for Neuroendocrine Tumors and Liver Metastases): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: New Treatment Options for Pancreatic Neuroendocrine Tumors: A Narrative Review",
+   "nct": "NCT03457948",
+   "doi": "10.3390/cancers17233837"
+  },
+  {
+   "id": "85d3cb8067",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "neurolyse",
+   "wat": "NCT06160323 (Upfront EUS CGN/CPN vs Conventional Step up Approach for Inoperable Painful Pancreatic Cancer): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Emerging advances in drug delivery systems (DDSs) for optimizing cancer complications",
+   "nct": "NCT06160323",
+   "doi": "10.1016/j.mtbio.2024.101375"
+  },
+  {
+   "id": "9fae873173",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "neurolyse",
+   "wat": "NCT04951804 (EUS-NB): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Protocol for a randomized controlled trial of endoscopic ultrasound guided celiac plexus neurolysis (EUS-CPN) with vs without bupivacaine",
+   "nct": "NCT04951804",
+   "doi": "10.1186/s13063-023-07487-7"
+  },
+  {
+   "id": "e32948561d",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "pve",
+   "wat": "NCT06914648 (The Dragon PLC Trial (DRAGON-PLC)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Augmenting the Future Liver Remnant Prior to Major Hepatectomy: A Review of Options on the Menu",
+   "nct": "NCT06914648",
+   "doi": "10.1245/s10434-025-17607-z"
+  },
+  {
+   "id": "3506c5cd66",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "pve",
+   "wat": "NCT05714124 (LEATUM): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Combining Selective Internal Radiation Therapy (SIRT) and Systemic Therapy in Intrahepatic Cholangiocarcinoma",
+   "nct": "NCT05714124",
+   "doi": "10.3390/cancers18183017"
+  },
+  {
+   "id": "14407db887",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "pve",
+   "wat": "NCT05428735 (DRAGON 2): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Resectability of bilobar liver tumours after simultaneous portal and hepatic vein embolization versus portal vein embolization alone: meta-analysis",
+   "nct": "NCT05428735",
+   "doi": "10.1093/bjsopen/zrac141"
+  },
+  {
+   "id": "b3f2f69389",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "rcc-ablatie",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Early adoption of image-guided histotripsy therapy in interventional oncology: challenges and opportunities in the United Kingdom",
+   "nct": "NCT05820087",
+   "doi": "10.1093/bjr/tqag047"
+  },
+  {
+   "id": "6150d14cdb",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "sarcoom-lokaal",
+   "wat": "NCT03548428 (Stereosarc): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Outcome of lung oligometastatic patients treated with stereotactic body irradiation",
+   "nct": "NCT03548428",
+   "doi": "10.3389/fonc.2022.945189"
+  },
+  {
+   "id": "1363642afb",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "tumorbloeding",
+   "wat": "NCT05364502 ((HALT) Embrace Hydrogel Embolic System (HES) Study of Embolization in Peripheral Arterial Bleeds): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Hydrogels in the clinic: An update",
+   "nct": "NCT05364502",
+   "doi": "10.1002/btm2.10680"
+  },
+  {
+   "id": "7c6aaac1aa",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "vertebroplastiek",
+   "wat": "NCT04242589 (Trial of Combined Radiotherapy and Vertebroplasty for Patients With Painful Metastatic Spinal Lesions): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Use and Reporting of Patient-Reported Outcomes in Trials of Palliative Radiotherapy: A Systematic Review",
+   "nct": "NCT04242589",
+   "doi": "10.1001/jamanetworkopen.2022.31930"
+  },
+  {
+   "id": "36275eca38",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "wervel-ablatie",
+   "wat": "NCT04375891 (Radiation Therapy Alone Versus Radiation Therapy Plus Radiofrequency Ablation (RFA)/Vertebral Augmentation): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Radiation therapy alone versus radiation therapy plus radiofrequency ablation/vertebral augmentation for spine metastasis: study protocol for a randomized controlled trial",
+   "nct": "NCT04375891",
+   "doi": "10.1186/s13063-020-04895-x"
+  },
   {
    "id": "b6519d0200",
    "prioriteit": 2,
