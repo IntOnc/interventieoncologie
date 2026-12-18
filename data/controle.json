@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1593,
+  "paren": 1603,
   "nl_en_verschil": 18,
-  "publicaties": 529,
+  "publicaties": 535,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 214,
-  "regels": 284,
+  "zonder_abstract": 220,
+  "regels": 288,
   "regels_bron_onbekend": 103,
-  "regels_zonder_getal": 39,
-  "regels_geen_abstract": 79,
+  "regels_zonder_getal": 38,
+  "regels_geen_abstract": 83,
   "regels_geverifieerd": 48,
-  "regels_niet_herleid": 15
+  "regels_niet_herleid": 16
  },
  "bevindingen": [
   {
@@ -588,6 +588,18 @@
     "3.5"
    ],
    "van": 9
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "pve",
+   "veld": "results[4]",
+   "id": "471642b6a8",
+   "bron": "Liver regeneration after portal and hepatic vein embolization improves overall survival co",
+   "url": "https://doi.org/10.1093/bjs/znae087",
+   "niet_in_abstract": [
+    "90"
+   ],
+   "tekst": "PVE/HVE (DRAGON 1, prospectieve eenarmige trial in 43 centra, colorectale levermetastasen): geen mortaliteit door de embolisatie, resectie bij 90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% "
   },
   {
    "soort": "nl_en_getal",
@@ -2217,12 +2229,6 @@
   {
    "soort": "verouderd",
    "kaart": "desmoid-cryo",
-   "nieuwste": 202501,
-   "maanden": 23
-  },
-  {
-   "soort": "verouderd",
-   "kaart": "pve",
    "nieuwste": 202501,
    "maanden": 23
   },

@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1138,
+  "totaal": 1137,
   "per_prioriteit": {
    "1": 72,
-   "2": 799,
-   "3": 267
+   "2": 800,
+   "3": 265
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
-   "getal_herleiden": 89,
+   "getal_herleiden": 90,
    "nl_en_verschil": 18,
    "belasting_invullen": 40,
    "bron_koppelen": 103,
-   "getal_toevoegen": 39,
-   "verouderd": 11
+   "getal_toevoegen": 38,
+   "verouderd": 10
   }
  },
  "taken": [
@@ -1207,6 +1207,16 @@
    "veld": "results[4]",
    "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
    "uitkomst": "c2c2d8dc02"
+  },
+  {
+   "id": "941bfb7e9a",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "pve",
+   "wat": "Resultaatregel: ['90'] staat niet in het abstract van 'Liver regeneration after portal and hepatic vein embolization improves overall survival co'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1093/bjs/znae087",
+   "uitkomst": "471642b6a8"
   },
   {
    "id": "8059bb42af",
@@ -8941,8 +8951,8 @@
    "raakt": [
     "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
-    "Liver regeneration after portal and hepatic vein embolization improves"
+    "Liver regeneration after portal and hepatic vein embolization improves",
+    "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa"
    ],
    "lijkt_op": null
   },
@@ -8993,10 +9003,10 @@
    "doi": "10.3390/cancers18193169",
    "raakt": [
     "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
+    "Liver regeneration after portal and hepatic vein embolization improves",
     "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
     "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A",
-    "First-line selective internal radiotherapy plus chemotherapy versus ch",
-    "Liver regeneration after portal and hepatic vein embolization improves"
+    "First-line selective internal radiotherapy plus chemotherapy versus ch"
    ],
    "lijkt_op": null
   },
@@ -12611,14 +12621,6 @@
    "veld": "results[3]"
   },
   {
-   "id": "f8674f83f6",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "pve",
-   "wat": "Resultaatregel zonder getal: Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022).",
-   "veld": "results[3]"
-  },
-  {
    "id": "afbcf5838a",
    "prioriteit": 3,
    "soort": "getal_toevoegen",
@@ -12723,13 +12725,6 @@
    "soort": "verouderd",
    "kaart": "lymfe-interventies",
    "wat": "Nieuwste publicatie is 30 maanden oud (202406)."
-  },
-  {
-   "id": "1882217373",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "pve",
-   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
   },
   {
    "id": "c870b752a4",

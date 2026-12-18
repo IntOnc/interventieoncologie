@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "bron_onbekend": 103,
-  "zonder_getal": 39,
-  "geen_abstract": 79,
+  "zonder_getal": 38,
+  "geen_abstract": 83,
   "geverifieerd": 48,
-  "niet_herleid": 15
+  "niet_herleid": 16
  },
  "records": [
   {
@@ -1752,16 +1752,160 @@
    "status": "geen_abstract"
   },
   {
-   "id": "eb60acee0e",
+   "id": "6d24c83dea",
    "kaart": "pve",
    "regel": 3,
-   "tekst_nl": "Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022).",
-   "tekst_en": "Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022).",
+   "tekst_nl": "Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025).",
+   "tekst_en": "Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025).",
    "soort": "overig",
    "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "kerngetallen": [
+    "1.73"
+   ],
+   "getallen": [
+    "13",
+    "761",
+    "1.73",
+    "0.01",
+    "0.45",
+    "0.01"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/jcma.0000000000001313",
+    "url": "https://doi.org/10.1097/jcma.0000000000001313",
+    "titel": "Meta-analysis of liver venous deprivation vs portal vein embolization in treating liver cancer with an insufficient liver remnant",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 761
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "471642b6a8",
+   "kaart": "pve",
+   "regel": 4,
+   "tekst_nl": "PVE/HVE (DRAGON 1, prospectieve eenarmige trial in 43 centra, colorectale levermetastasen): geen mortaliteit door de embolisatie, resectie bij 90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% (7 van 86) en leverfalen graad B/C 22% (Korenblik et al., Lancet Reg Health Eur 2025).",
+   "tekst_en": "PVE/HVE (DRAGON 1, prospective single-arm trial in 43 centres, colorectal liver metastases): no embolization-related mortality, resection in 90% (86 of 96), but 90-day mortality after resection 8% (7 of 86) and grade B/C liver failure 22% (Korenblik et al., Lancet Reg Health Eur 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "90-dagen"
+   ],
+   "kerngetallen": [
+    "90"
+   ],
+   "getallen": [
+    "1",
+    "43",
+    "90",
+    "86",
+    "96",
+    "90",
+    "8",
+    "7",
+    "86",
+    "22"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1093/bjs/znae087",
+    "url": "https://doi.org/10.1093/bjs/znae087",
+    "titel": "Liver regeneration after portal and hepatic vein embolization improves overall survival compared with portal vein embolization alone: mid-term survival analysis of the multicentre DRAGON 0 cohort",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 199
+   },
+   "niet_in_abstract": [
+    "90"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "f3c6de13b2",
+   "kaart": "pve",
+   "regel": 5,
+   "tekst_nl": "PVE tegen ALPPS (meta-analyse van 24 retrospectieve studies, 1263 patiënten, overwegend ernstig risico op bias): ALPPS gaf een snellere groei en vaker voltooiing van de hepatectomie (OR 13,75), maar een slechtere ziektevrije overleving na 1 jaar (OR 0,45; p=0,03); LVD groeide sneller dan PVE (Fotiadou et al., HPB 2026).",
+   "tekst_en": "PVE versus ALPPS (meta-analysis of 24 retrospective studies, 1263 patients, mostly at serious risk of bias): ALPPS gave faster growth and more hepatectomy completion (OR 13.75), but worse 1-year disease-free survival (OR 0.45; p=0.03); LVD grew faster than PVE (Fotiadou et al., HPB 2026).",
+   "soort": "overleving",
+   "tijdstip": [
+    "1 jaar"
+   ],
+   "kerngetallen": [
+    "13.75"
+   ],
+   "getallen": [
+    "24",
+    "1263",
+    "13.75",
+    "1",
+    "0.45",
+    "0.03"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.hpb.2026.04.464",
+    "url": "https://doi.org/10.1016/j.hpb.2026.04.464",
+    "titel": "ALPPS VS PVE VS LVD: selecting the optimal liver hypertrophy method for patients with liver malignancies, before undergoing large scale hepatectomy; A systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 1263
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "a43f75208d",
+   "kaart": "pve",
+   "regel": 6,
+   "tekst_nl": "PVE tegen transarteriële embolisatie (onder meer radio-embolisatie) vóór grote hepatectomie (Amerikaans register, 1240 patiënten, niet gerandomiseerd): ernstig leverfalen na hepatectomie 11,2% versus 9,9% (p=0,695) en ernstige morbiditeit 36,6% versus 34,3% (p=0,618), niet significant verschillend (Hughes et al., Surgery 2026).",
+   "tekst_en": "PVE versus transarterial embolization (including radioembolization) before major hepatectomy (US registry, 1240 patients, not randomised): serious post-hepatectomy liver failure 11.2% versus 9.9% (p=0.695) and serious morbidity 36.6% versus 34.3% (p=0.618), not significantly different (Hughes et al., Surgery 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "11.2",
+    "9.9"
+   ],
+   "getallen": [
+    "1240",
+    "11.2",
+    "9.9",
+    "0695",
+    "36.6",
+    "34.3",
+    "0618"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.surg.2026.110614",
+    "url": "https://doi.org/10.1016/j.surg.2026.110614",
+    "titel": "Transarterial therapies versus portal vein embolization prior to major hepatectomy: A national comparison of perioperative outcomes",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 1240
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "62c41d3569",
+   "kaart": "pve",
+   "regel": 7,
+   "tekst_nl": "HCC: sequentiële TACE plus PVE tegen PVE alleen (meta-analyse van vijf studies): vaker een hepatectomie (OR 2,37; p=0,03) en een betere totale overleving (HR 0,55; p=0,001), zonder verschil in morbiditeit of leverfalen; zonder randomisatie kan selectie meespelen (Liao et al., Updates Surg 2023).",
+   "tekst_en": "HCC: sequential TACE plus PVE versus PVE alone (meta-analysis of five studies): more hepatectomies (OR 2.37; p=0.03) and better overall survival (HR 0.55; p=0.001), without differences in morbidity or liver failure; without randomisation, selection may play a role (Liao et al., Updates Surg 2023).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "2.37"
+   ],
+   "getallen": [
+    "2.37",
+    "0.03",
+    "0.55",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s13304-023-01571-y",
+    "url": "https://doi.org/10.1007/s13304-023-01571-y",
+    "titel": "Sequential transcatheter arterial chemoembolization and portal vein embolization before hepatectomy for the management of patients with hepatocellular carcinoma: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 411
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "3387a19dc3",
