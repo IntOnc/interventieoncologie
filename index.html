@@ -446,6 +446,27 @@
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  .popbalk{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:12.5px;color:var(--muted);margin:2px 0 8px}
+  .popbalk label{display:flex;align-items:center;gap:8px;flex-wrap:wrap} .popbalk b{color:var(--ink);font-size:14px;min-width:52px}
+  .popbalk input[type=range]{width:180px;accent-color:var(--brand)} .popbalk select{border:1px solid var(--line);border-radius:7px;padding:4px 6px;background:#fff;font:inherit}
+  .popsom{font-size:12.5px;color:var(--muted);margin:0 0 10px} .popsom b{color:var(--ink);font-size:15px}
+  .pop-schaal{position:relative;height:18px;margin:8px 18px 0;font-size:10.5px;color:var(--muted)} .pop-schaal span{position:absolute;transform:translateX(-50%)} .pop-schaal i{position:absolute;right:-14px;font-style:normal}
+  .poprij{padding:9px 18px 11px;border-top:1px solid #eef2f5;cursor:pointer} .poprij:hover{background:#f7fafa}
+  .poprij .ptitel{font-size:12.5px;font-weight:560;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .poprij.open .ptitel{-webkit-line-clamp:unset;display:block}
+  .pop-m{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin:3px 0 6px}
+  .pop-st{margin-left:auto;font-weight:600;font-size:11px;border-radius:999px;padding:1px 8px}
+  .poprij.in .pop-st{background:var(--brand-soft);color:var(--brand)} .poprij.uit .pop-st{background:#f1f3f5;color:#7b8794} .poprij.onb .pop-st{background:#fff6e5;color:#8a5a00}
+  .pop-as{position:relative;height:8px;border-radius:4px;background:#eef2f5}
+  .pop-b{position:absolute;top:0;height:8px;border-radius:4px;background:#b9c4cd} .poprij.in .pop-b{background:var(--brand)}
+  .pop-d{position:absolute;top:-2px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;border:2px solid #5b6b7c}
+  .pop-k{position:absolute;top:-5px;width:2px;height:18px;margin-left:-1px;background:var(--accent,#e8590c)}
+  .poprij .prsam{display:none;font-size:11.5px;color:#48586a;margin-top:9px;line-height:1.5} .poprij.open .prsam{display:block}
+  .rlblok{margin:0 0 8px} .rlblok summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfcfd}
+  .rlblok summary::-webkit-details-marker{display:none} .rlblok[open] summary{border-radius:10px 10px 0 0;border-bottom:0}
+  .rlblok .rl-t{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.35} .rlblok .rl-m{font-size:11.5px;color:var(--muted)} .rlblok .rl-m b{color:var(--brand)}
+  .rlblok .lijstblok{border-radius:0 0 14px 14px;box-shadow:none}
+  @media (max-width:640px){ .popbalk input[type=range]{width:150px} .poprij{padding:9px 13px 11px} .pop-schaal{margin:8px 13px 0} }
   .lijstblok{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .lijstblok .pubrij{border:0;border-radius:0;margin:0;padding:11px 18px;border-top:1px solid #eef2f5;background:#fff}
   .lijstblok .pubrij:first-child{border-top:0}
@@ -719,6 +740,8 @@
 
       <nav class="secnav" id="secnav" aria-label="Secties"></nav>
       <div class="sec" id="sec-bl"><h4 data-i="s1"></h4><div class="bottomline" id="c-bl"></div></div>
+      <div class="sec" id="sec-pop" style="display:none"><h4 id="c-popkop"></h4><div class="lead" id="c-poplead"></div><div id="c-pop"></div></div>
+      <div class="sec" id="sec-rl" style="display:none"><h4 id="c-rlkop"></h4><div class="lead" id="c-rllead"></div><div id="c-rl"></div></div>
       <div class="sec" id="sec-vgl" style="display:none"><h4 id="c-vglkop"></h4><div class="lead" id="c-vgllead"></div><div id="c-vgl"></div></div>
       <div class="sec" id="sec-pos"><h4 data-i="s_pos"></h4><div class="posbox" id="c-pos"></div></div>
       <div class="sec" id="sec-crit"><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div>
@@ -1611,7 +1634,7 @@ function renderCard(){
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
   document.getElementById('ov-guide').innerHTML=litHTML(d.guides,'guide');
-  renderLit(); renderVglKaart(); renderSecnav();
+  renderLit(); renderVglKaart(); renderPop(); renderSindsRichtlijn(); renderSecnav();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
 function techVanTekst(tekst){
@@ -1652,9 +1675,9 @@ function renderVerwant(){
 }
 function renderSecnav(){
   const items=lang==='nl'
-    ? [['sec-bl','Kernboodschap'],...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Vergelijkingen']]),['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
+    ? [['sec-bl','Kernboodschap'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Onderzochte populatie']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Sinds de richtlijn']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Vergelijkingen']]),['sec-pos','Positie'],['sec-crit','Wanneer geschikt'],['sec-res','Resultaten'],
        ['sec-lim','Beperkingen'],['sec-alt','Alternatieven'],['sec-rel','Verwant'],['sec-lit','Literatuur']]
-    : [['sec-bl','Bottom line'],...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Comparisons']]),['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
+    : [['sec-bl','Bottom line'],...(document.getElementById('sec-pop').style.display==='none'?[]:[['sec-pop','Studied population']]),...(document.getElementById('sec-rl').style.display==='none'?[]:[['sec-rl','Since the guideline']]),...(document.getElementById('sec-vgl').style.display==='none'?[]:[['sec-vgl','Comparisons']]),['sec-pos','Position'],['sec-crit','When suitable'],['sec-res','Results'],
        ['sec-lim','Limitations'],['sec-alt','Alternatives'],['sec-rel','Related'],['sec-lit','Literature']];
   document.getElementById('secnav').innerHTML=items.map(([id,t])=>
     `<a href="#" onclick="event.preventDefault();naarSectie('${id}')">${t}</a>`).join('');
@@ -2213,6 +2236,70 @@ document.addEventListener('keydown',e=>{
 // ── Vergelijkende studies ───────────────────────────────────────────
 // data/vergelijkingen.json: per publicatie welke behandelingen de studie zelf vergelijkt, en hoe zuiver.
 let VGL=null;
+let POP=null, popF={g:2.5,n:0};
+async function laadPop(){
+  try{ const r=await fetch('data/populatie.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
+    if(!r.ok) return; POP=(await r.json()).pubs||{};
+    if(document.getElementById('detail').style.display==='block'){ renderPop(); renderSecnav(); }
+  }catch(e){}
+}
+function popZet(k,v){ popF[k]=v; renderPop(true); }
+// Welke studies op deze pagina onderzochten tumoren van deze grootte en dit aantal? Zoekhulp, geen advies.
+function renderPop(alleenLijst){
+  const sec=document.getElementById('sec-pop'); if(!sec) return;
+  if(!POP||!CARDS[current]){ sec.style.display='none'; return; }
+  const rijen=litAlles().filter(x=>x.k!=='ongoing').map(x=>({x,v:POP[normUrl(x.p[2])]})).filter(r=>r.v&&(r.v.gmax||r.v.gmed));
+  if(rijen.length<3){ sec.style.display='none'; return; }
+  sec.style.display='';
+  const MAX=8, pct=v=>Math.min(100,Math.max(0,v/MAX*100));
+  const g=popF.g, n=popF.n;
+  const oordeel=v=>{
+    let binnen=null;
+    if(v.gmax) binnen=(g>=(v.gmin||0)&&g<=v.gmax);
+    if(binnen!==false && n && v.nmax) binnen=(n<=v.nmax)&&(binnen!==false)?(binnen===null?true:binnen):false;
+    return binnen; };
+  rijen.forEach(r=>r.o=oordeel(r.v));
+  const sterk=p=>{ const b=bewijs(p); return b?b.score:0; };
+  rijen.sort((a,b)=>((b.o===true)-(a.o===true))||((a.o===false)-(b.o===false))||sterk(b.x.p)-sterk(a.x.p));
+  const binnen=rijen.filter(r=>r.o===true).length, metCrit=rijen.filter(r=>r.o!==null).length;
+  document.getElementById('c-popkop').textContent=NE('Onderzochte populatie','Studied population');
+  document.getElementById('c-poplead').textContent=NE('Welke studies op deze pagina onderzochten tumoren van deze grootte? Zo zie je waar het bewijs over gaat en waar het ophoudt. Dit is een zoekhulp in de literatuur, geen advies voor een individuele patiënt.','Which studies on this page included tumours of this size? This shows what the evidence covers and where it stops. It is a literature search aid, not advice for an individual patient.');
+  const cm=v=>String(v).replace('.',lang==='nl'?',':'.')+' cm';
+  const kop=`<div class="popbalk"><label>${NE('Tumorgrootte','Tumour size')} <b>${cm(g)}</b>
+      <input type="range" min="0.5" max="${MAX}" step="0.5" value="${g}" oninput="popZet('g',+this.value)" aria-label="${NE('Tumorgrootte in cm','Tumour size in cm')}"></label>
+    <label>${NE('Aantal laesies','Number of lesions')} <select onchange="popZet('n',+this.value)">${[[0,NE('niet opgegeven','not specified')],[1,'1'],[2,'2'],[3,'3'],[5,'4–5'],[9,NE('meer dan 5','more than 5')]].map(([v,t])=>`<option value="${v}" ${n===v?'selected':''}>${t}</option>`).join('')}</select></label></div>
+    <div class="popsom"><b>${binnen}</b> ${NE('van de','of')} ${metCrit} ${NE('studies met een bekende grens onderzochten deze situatie','studies with a known limit included this situation')}${rijen.length>metCrit?NE(`; bij ${rijen.length-metCrit} is alleen een gemiddelde bekend`,`; for ${rijen.length-metCrit} only an average is known`):''}.</div>`;
+  const lijst=rijen.map(r=>{ const v=r.v, p=r.x.p;
+    const van=v.gmax?pct(v.gmin||0):0, tot=v.gmax?pct(v.gmax):0;
+    const label=v.gmax?((v.gmin?cm(v.gmin).replace(' cm','')+'–':'≤ ')+cm(v.gmax)):(NE('gemiddeld ','mean ')+cm(v.gmed));
+    const st=r.o===true?['in',NE('onderzocht','included')]:r.o===false?['uit',NE('buiten de studie','outside the study')]:['onb',NE('grens onbekend','limit unknown')];
+    return `<div class="poprij ${st[0]}" role="button" tabindex="0" onclick="klapUit(this)" onkeydown="if(event.key==='Enter'){klapUit(this)}">
+      <div class="pop-t"><span class="ptitel">${p[0]}</span></div>
+      <div class="pop-m">${kernChip(p)}<span class="pmeta">${label}${v.nmax?` · ${NE('max.','max.')} ${v.nmax} ${NE(v.nmax===1?'laesie':'laesies',v.nmax===1?'lesion':'lesions')}`:''}</span><span class="pop-st">${st[1]}</span></div>
+      <div class="pop-as"><span class="pop-b" style="left:${van}%;width:${Math.max(0,tot-van)}%"></span>${v.gmed?`<span class="pop-d" style="left:${pct(v.gmed)}%" title="${NE('gemiddelde of mediaan','mean or median')}"></span>`:''}<span class="pop-k" style="left:${pct(g)}%"></span></div>
+      <div class="prsam">${(v.bewijs||[]).length?`<div><b>${NE('Uit de publicatie','From the publication')}:</b> “…${hesc(v.bewijs[0])}…”</div>`:''}
+        <div class="evhint">${v.bron==='handmatig'?NE('Nagekeken bij de bron.','Checked against the source.'):NE('Automatisch uit titel en abstract gehaald; nog niet nagekeken.','Extracted automatically from title and abstract; not yet checked.')}</div>
+        <span class="prlinks"><a href="${p[2]}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar publicatie ↗','View publication ↗')}</a> ${fbBtn('publicatie','',String(p[0]).replace(/<[^>]+>/g,''),p[2])}</span></div></div>`; }).join('');
+  const as=`<div class="pop-schaal">${[0,2,4,6].map(v=>`<span style="left:${pct(v)}%">${v}</span>`).join('')}<span style="left:100%;transform:translateX(-100%)">8 cm</span></div>`;
+  if(alleenLijst && document.getElementById('pop-lijst')){ document.getElementById('pop-lijst').innerHTML=as+lijst; document.querySelector('#c-pop .popsom').outerHTML=kop.slice(kop.indexOf('<div class="popsom">')); document.querySelector('#c-pop .popbalk b').textContent=cm(g); return; }
+  document.getElementById('c-pop').innerHTML=kop+`<div class="lijstblok" id="pop-lijst">${as}${lijst}</div>`;
+}
+// Sinds de richtlijn: sterke studies op deze pagina die na het verschijnen van een richtlijn zijn gepubliceerd
+function renderSindsRichtlijn(){
+  const sec=document.getElementById('sec-rl'); if(!sec) return;
+  const d=CARDS[current]&&CARDS[current][lang]; if(!d){ sec.style.display='none'; return; }
+  const STERK={rct3:1,rct:1,meta_rct:1,meta:1};
+  const studies=litAlles().filter(x=>x.k!=='ongoing' && ((x.p[6]&&STERK[x.p[6].d])||(VGL&&vglVan(x.p[2]))));
+  const blokken=(d.guides||[]).filter(gl=>Number(gl[4])>0).sort((a,b)=>b[4]-a[4]).map(gl=>{
+    const na=studies.filter(x=>Number(x.p[4])>Number(gl[4])).sort((a,b)=>b.p[4]-a.p[4]);
+    return {gl,na}; }).filter(b=>b.na.length);
+  if(!blokken.length){ sec.style.display='none'; return; }
+  sec.style.display='';
+  document.getElementById('c-rlkop').textContent=NE('Sinds de richtlijn','Since the guideline');
+  document.getElementById('c-rllead').textContent=NE('Richtlijnen lopen achter op de literatuur. Per richtlijn staan hier de gerandomiseerde studies, meta-analyses en vergelijkende studies op deze pagina die na het verschijnen ervan zijn gepubliceerd. Of ze de aanbeveling veranderen, is aan de richtlijncommissie.','Guidelines lag behind the literature. For each guideline, these are the randomised trials, meta-analyses and comparative studies on this page published after it appeared. Whether they change the recommendation is for the guideline committee.');
+  document.getElementById('c-rl').innerHTML=blokken.map((b,i)=>`<details class="rlblok"${i===0?' open':''}><summary><span class="rl-t">${b.gl[0]}</span><span class="rl-m">${datumLabel(b.gl[4])} · <b>${b.na.length}</b> ${NE(b.na.length===1?'studie sindsdien':'studies sindsdien',b.na.length===1?'study since':'studies since')}</span></summary>
+    <div class="lijstblok">${b.na.map(x=>litRegel(x.p,x.k)).join('')}</div></details>`).join('');
+}
 async function laadVgl(){
   try{ const r=await fetch('data/vergelijkingen.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
     if(!r.ok) return; VGL=await r.json();
@@ -2509,7 +2596,7 @@ function showAuteur(id,zonderRoute){
   try { await laadInhoud(); } catch(e){ toonLaadfout(e); return; }
   render();
   leesRoute();
-  laadWeb(); laadVgl();
+  laadWeb(); laadVgl(); laadPop();
   if(window.innerWidth>860 && document.getElementById('home').style.display!=='none'){
     const q=document.getElementById('q'); if(q) q.focus();
   }

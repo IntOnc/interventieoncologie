@@ -63,3 +63,21 @@ het archief afgewerkt. Schrijf dat in `status.json` (`"archief": {"klaar": true,
 stuur een PushNotification "Archief afgewerkt" met de totalen, en zet daarna deze geplande taak
 uit met update_trigger (enabled: false). Niveau B en C komen daarna aan bod in de gewone
 kaartenronde, waar de kaart op een punt dun is.
+
+
+## Onderzochte populatie vastleggen
+
+De site toont per pagina welke tumorgrootte en welk aantal laesies elke studie onderzocht
+(`data/populatie.json`, sectie "Onderzochte populatie"). De automatische afleiding uit titel en abstract is
+grof en staat op de site als "nog niet nagekeken". Leg daarom bij elke publicatie die je opneemt, en bij
+elke publicatie die je toch al naleest, de populatie vast in `pipeline/populatie-correcties.json`:
+
+`{"pubs": {"<link zonder https:// en www., kleine letters>": {"gmin": 0, "gmax": 3.0, "gmed": 2.1, "nmax": 3, "bewijs": ["letterlijk fragment uit de publicatie"], "door": "ronde JJJJ-MM-DD"}}}`
+
+- `gmax`/`gmin`: het insluitcriterium voor tumorgrootte in cm (niet de marge, naald of ablatiezone);
+  `gmed`: gerapporteerde mediaan of gemiddelde; `nmax`: maximaal aantal laesies. Laat weg wat de
+  publicatie niet noemt; verzin of schat niets.
+- Bij een meta-analyse: de grens van de vraagstelling (bijvoorbeeld "HCC ≤3 cm"), niet die van losse studies.
+- Klopt de automatische waarde niet, dan corrigeer je haar hier; is er geen groottecriterium, leg dan
+  `{"geen": true}` vast zodat de automatische waarde vervalt.
+- Per run: alle publicaties die je opneemt, plus tien bestaande op je kaart(en) die nog `bron: auto` hebben.
