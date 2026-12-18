@@ -474,6 +474,13 @@
   @media(max-width:640px){.glkrij{display:block}.glk-n{display:block;font-size:12.5px;margin-bottom:1px}}
   #sec-pos .bottomline{margin-bottom:12px} #sec-pos .bottomline .meerlink{padding:4px 0 0}
   .minikop{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:16px 0 7px}
+  #reftip{position:absolute;z-index:60;display:none;background:#fff;border:1px solid #dfe7ea;border-top:3px solid var(--brand);border-radius:8px;box-shadow:0 10px 28px rgba(15,35,50,.13),0 2px 6px rgba(15,35,50,.06);padding:10px 13px 11px;pointer-events:none;animation:rtin .12s ease-out}
+  @keyframes rtin{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+  #reftip .rt-kop{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--brand);margin-bottom:5px}
+  #reftip .rt-jaar{color:#7a8a97;font-weight:600}
+  #reftip .rt-t{font-size:13px;line-height:1.42;color:#1f2d3a;font-weight:550;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  #reftip .rt-voet{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:7px;font-size:11.5px;color:#55687a}
+  #reftip .rt-opz{flex:none;background:#eef4f5;color:#35606a;border-radius:999px;padding:1px 8px;font-size:10.5px;font-weight:600}
   a.ref{color:inherit;text-decoration:underline dotted #8aa7ad;text-underline-offset:3px;cursor:pointer} a.ref:hover{color:var(--brand);text-decoration-style:solid}
   .vgstabel{border:1px solid var(--line);border-radius:10px;overflow:hidden}
   .vgsrij{display:flex;align-items:center;gap:10px;padding:8px 12px;border-top:1px solid #eef2f5;text-decoration:none;color:var(--ink);font-size:12.5px}
@@ -1638,7 +1645,7 @@ function refLinks(html){
   let h=String(html||''); const gehad=new Set();
   refIndex().forEach(r=>{ if(gehad.has(r.u)&&r.aut) return;
     const rx=new RegExp('(^|[^A-Za-z0-9>\\-])('+r.rx.replace(/[()\[\]+*?]/g,'\\$&').replace('et al\\\\.','et al\\.')+')(?![A-Za-z0-9\\-])(?![^<]*>)');
-    if(rx.test(h)){ h=h.replace(rx,(m,v,w)=>`${v}<a class="ref" href="#" title="${r.t.replace(/"/g,'&quot;')}" onclick="event.preventDefault();naarPub('${normUrl(r.u).replace(/'/g,'')}')">${w}</a>`); gehad.add(r.u); } });
+    if(rx.test(h)){ h=h.replace(rx,(m,v,w)=>`${v}<a class="ref" href="#" data-ref="${normUrl(r.u).replace(/"/g,'')}" onclick="event.preventDefault();naarPub('${normUrl(r.u).replace(/'/g,'')}')">${w}</a>`); gehad.add(r.u); } });
   return tijdschriftLinks(h);
 }
 // Verwijzing op tijdschrift en jaar, zoals '(JVIR 2024)' of '(Kim et al., Eur Radiol 2021)'
@@ -1664,9 +1671,46 @@ function tijdschriftLinks(h){
       if(aut&&new Set(hits.map(p=>normUrl(p[2]))).size>1) hits=hits.filter(p=>String(p[5]||'').startsWith(aut));
       const urls=[...new Set(hits.map(p=>normUrl(p[2])))]; if(urls.length!==1) return m;
       const t=String(hits[0][0]).replace(/<[^>]+>/g,'').replace(/"/g,'&quot;');
-      return `${voor}<a class="ref" href="#" title="${t}" onclick="event.preventDefault();naarPub('${urls[0].replace(/'/g,'')}')">${j} ${jr}</a>`; });
+      return `${voor}<a class="ref" href="#" data-ref="${urls[0].replace(/"/g,'')}" onclick="event.preventDefault();naarPub('${urls[0].replace(/'/g,'')}')">${j} ${jr}</a>`; });
     return '('+nieuw+')'; });
 }
+
+// Hoverkaartje bij een verwijzing: titel, eerste auteur, tijdschrift en jaar
+function pubVoorRef(u){
+  const d=CARDS[current]&&CARDS[current][lang]; if(!d) return null;
+  for(const k of ['core','latest','ongoing']) for(const p of (d[k]||[])) if(normUrl(p[2])===u) return p;
+  return null;
+}
+function refTipHTML(u){
+  const p=pubVoorRef(u); if(!p) return '';
+  const aut=(p[5]&&String(p[5]).trim())||autUitData(p[2])||'';
+  const blad=String(p[1]||'').split('·')[0].trim();
+  const jaar=(String(p[1]||'').match(/\b(19|20)\d\d\b/)||[''])[0];
+  const m=p[6]&&typeof p[6]==='object'?p[6]:null;
+  const OPZ={rct:NE('RCT','RCT'),meta_rct:NE('meta-analyse RCT\'s','meta-analysis of RCTs'),meta:NE('meta-analyse','meta-analysis'),gecorrigeerd:NE('gecorrigeerd cohort','adjusted cohort'),prosp:NE('prospectief','prospective'),retro:NE('retrospectief','retrospective')};
+  const opz=m&&OPZ[m.d]?OPZ[m.d]+(m.n?` · n=${m.n}`:''):'';
+  return `<div class="rt-kop"><span class="rt-blad">${hesc(blad)}</span>${jaar?`<span class="rt-jaar">${jaar}</span>`:''}</div>`
+    +`<div class="rt-t">${hesc(String(p[0]).replace(/<[^>]+>/g,''))}</div>`
+    +`<div class="rt-voet"><span class="rt-aut">${hesc(aut)}</span>${opz?`<span class="rt-opz">${hesc(opz)}</span>`:''}</div>`;
+}
+(function(){
+  if(!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  let tip=null, timer=null;
+  function toon(a){
+    const h=refTipHTML(a.dataset.ref); if(!h) return;
+    if(!tip){ tip=document.createElement('div'); tip.id='reftip'; document.body.appendChild(tip); }
+    tip.innerHTML=h; tip.style.display='block';
+    const r=a.getBoundingClientRect(), w=Math.min(340,window.innerWidth-24);
+    tip.style.width=w+'px';
+    let x=Math.min(Math.max(12,r.left+window.scrollX), window.scrollX+window.innerWidth-w-12);
+    let y=r.bottom+window.scrollY+8;
+    tip.style.left=x+'px'; tip.style.top=y+'px';
+    const th=tip.offsetHeight; if(r.bottom+th+16>window.innerHeight && r.top>th+16) tip.style.top=(r.top+window.scrollY-th-8)+'px';
+  }
+  document.addEventListener('mouseover',e=>{ const a=e.target.closest&&e.target.closest('a.ref[data-ref]'); if(!a) return; clearTimeout(timer); timer=setTimeout(()=>toon(a),120); });
+  document.addEventListener('mouseout',e=>{ const a=e.target.closest&&e.target.closest('a.ref[data-ref]'); if(!a) return; clearTimeout(timer); if(tip) tip.style.display='none'; });
+  window.addEventListener('scroll',()=>{ if(tip) tip.style.display='none'; },{passive:true});
+})();
 function naarPub(u){
   if(litFilter!=='alle'){ litFilter='alle'; renderLit(); }
   const st=PAG.kaartlit; if(!st) return;
