@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 2 * * *'   # elke nacht 02:17 UTC: nieuwe publicaties
     - cron: '47 2 1 * *'   # de 1e van de maand: alles verversen
+  push:
+    branches: [main]
+    paths: ['content.json']   # zodra een ronde publicaties toevoegt
   workflow_dispatch:
     inputs:
       volledig:
@@ -15,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: auteurs
+  group: data-commit
   cancel-in-progress: false
 
 jobs:

@@ -30,6 +30,11 @@ Neem daarnaast per ronde de overzichtsartikelen die sinds de vorige verkenning
 op de site zijn gekomen, en loop hun referenties na: welke primaire studies en
 welke tijdschriften noemen ze die de site nog niet volgt.
 
+Gebruik ook de uitvoer van de sneeuwbal-Action: `data/tijdschriften-kandidaten.json`
+(bladen die vaak opduiken en niet in de bronnenlijst staan, met voorbeelden) voor
+stap 2, en de kandidaten in `data/kandidaten.json` zonder passende kaart of met
+een onderwerp dat geen kaart heeft voor stap 3.
+
 ## 2. Nieuwe tijdschriften
 
 Een blad uit stap 1 dat niet in de lijsten van `gemeenschappelijk.md` staat, is

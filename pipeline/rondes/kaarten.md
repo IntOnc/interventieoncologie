@@ -14,7 +14,9 @@ op kaarten die achterlopen, ook als het ouder is.
 3. Sneeuwbal vanuit de sterkste publicatie op de kaart: haal via OpenAlex de
    artikelen op die haar citeren (`filter=cites:WID`, gesorteerd op citaties of
    op datum). Daar zitten de opvolgende studies.
-4. Controleer of een richtlijn in `guides` een nieuwere versie heeft.
+4. Neem uit `data/kandidaten.json` alle kandidaten waarvan `kaarten` een van je
+   zes kaarten noemt en die nog niet in `gezien.json` staan, en beoordeel ze.
+5. Controleer of een richtlijn in `guides` een nieuwere versie heeft.
 
 Verwerk volgens `gemeenschappelijk.md`. Overzicht als
 `ronde-kaarten-JJJJ-MM-DD.md`, met een blok KAARTEN ZONDER BEWEGING: kaarten

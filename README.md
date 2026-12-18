@@ -76,6 +76,16 @@ Op de site zijn auteurs en instituten klikbaar: wie met de muis over een naam
 gaat, ziet een kaartje met het aantal publicaties, de kaarten en het instituut;
 een instituut heeft een eigen pagina op `#/nl/instituut/<OpenAlex-id>`.
 
+## Sneeuwbal
+
+Een tweede GitHub Action (`.github/workflows/sneeuwbal.yml`, elke zondag) draait
+`pipeline/sneeuwbal.py`. Dat zoekt in OpenAlex rond alles wat op de site staat:
+artikelen die site-publicaties citeren of aanhalen, recent werk van auteurs met
+twee of meer publicaties op de site en van Nederlandse koepelinstituten. Wat over
+interventieradiologie bij kanker gaat en nog niet op de site staat, komt
+gerangschikt in `data/kandidaten.json`; bladen die vaak opduiken in
+`data/tijdschriften-kandidaten.json`. De Claude-rondes beoordelen die kandidaten.
+
 ## Adressen
 
 Elke kaart en elke techniekpagina heeft een eigen adres. In de applicatie is dat

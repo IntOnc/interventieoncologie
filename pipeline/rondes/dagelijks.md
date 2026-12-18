@@ -34,6 +34,12 @@ zegt alleen wat deze ronde anders doet.
 6. Kijk in `gezien.json` naar items met besluit `wacht_op_index` of `uitgesteld`
    en probeer die opnieuw.
 
+7. Kijk in `data/kandidaten.json` (wekelijks gevuld door de sneeuwbal-Action uit
+   OpenAlex: artikelen die site-publicaties citeren of aanhalen, en recent werk
+   van auteurs en instituten van de site). Neem de vijf hoogst gerangschikte
+   kandidaten die nog niet op de site of in `gezien.json` staan en beoordeel ze
+   als gewone kandidaten; het veld `kaarten` geeft de waarschijnlijke kaarten.
+
 ## Grenzen
 
 Maximaal 8 publicaties en 6 tekstwijzigingen per dag. Vind je meer, neem dan de

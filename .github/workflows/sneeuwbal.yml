@@ -1,0 +1,36 @@
+name: Sneeuwbal kandidaten
+
+on:
+  schedule:
+    - cron: '47 0 * * 0'   # elke zondag 00:47 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  sneeuwbal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 pipeline/sneeuwbal.py
+      - name: Committen als er iets veranderd is
+        run: |
+          git config user.name "sneeuwbal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/kandidaten.json data/tijdschriften-kandidaten.json
+          if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
+          git commit -m "Sneeuwbal: kandidaten bijgewerkt"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 20
+          done
+          exit 1
