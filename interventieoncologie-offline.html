@@ -27050,7 +27050,7 @@ function profielPubs(keys,positieVan){
   if(!rijen.length) return '';
   return pagineer('profiel',rijen.map(x=>{ const y={...x};
     if(positieVan){ const pos=positieVan(normUrl(x.url)); if(pos) y.aut=pos; }
-    return pubRij(y); }),keys.join('|').slice(0,200)+lang,25);
+    return pubRij(y); }),keys.join('|').slice(0,200)+lang,10);
 }
 function showAuteur(id,zonderRoute){
   verbergAlles(); hkVerberg(); huidigePagina='auteur'; renderNav();
