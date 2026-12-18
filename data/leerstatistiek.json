@@ -1,9 +1,120 @@
 {
  "bijgewerkt": "2026-12-18",
  "uitleg": "Geleerd uit pipeline/gezien.json. De ophaalronde weegt tijdschriften met minstens 15 besluiten: nooit opgenomen telt zwaar af, vaak opgenomen telt op. schrap_kandidaten: bladen die de verkenningsronde kan voorstellen om te schrappen.",
- "tijdschrift": {},
- "groep": {},
- "route": {},
+ "tijdschrift": {
+  "2235-1795": {
+   "naam": "Liver Cancer",
+   "opgenomen": 1,
+   "beoordeeld": 2,
+   "aandeel": 0.5
+  },
+  "1433-7339": {
+   "naam": "Support Care Cancer",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "1470-2045": {
+   "naam": "The Lancet Oncology",
+   "opgenomen": 1,
+   "beoordeeld": 1,
+   "aandeel": 1.0
+  },
+  "2772-9478": {
+   "naam": "ILIVER",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2468-1253": {
+   "naam": "The Lancet Gastroenterology &amp; Hepatology",
+   "opgenomen": 1,
+   "beoordeeld": 1,
+   "aandeel": 1.0
+  },
+  "1743-7563": {
+   "naam": "Asia Pac J Clin Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1437-2320": {
+   "naam": "Neurosurg Rev",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1863-2491": {
+   "naam": "J Robot Surg",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1432-1084": {
+   "naam": "Eur Radiol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1879-0887": {
+   "naam": "Radiother Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1365-182X": {
+   "naam": "HPB",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2234-943X": {
+   "naam": "Front Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2229-5097": {
+   "naam": "Surg Neurol Int",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  }
+ },
+ "groep": {
+  "pubmed": {
+   "opgenomen": 0,
+   "beoordeeld": 8,
+   "aandeel": 0.0
+  },
+  "groep_b": {
+   "opgenomen": 3,
+   "beoordeeld": 6,
+   "aandeel": 0.5
+  },
+  "mega": {
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  }
+ },
+ "route": {
+  "pubmed": {
+   "opgenomen": 3,
+   "beoordeeld": 15,
+   "aandeel": 0.2
+  },
+  "tijdschrift": {
+   "opgenomen": 3,
+   "beoordeeld": 5,
+   "aandeel": 0.6
+  },
+  "auteur": {
+   "opgenomen": 2,
+   "beoordeeld": 2,
+   "aandeel": 1.0
+  }
+ },
  "afwijsredenen": {
   "biomarker": 3,
   "benigne": 2,
