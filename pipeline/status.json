@@ -15,10 +15,10 @@
    "geslaagd": false,
    "venster_van": "2026-12-18",
    "venster_tot": "2026-12-18",
-   "bekeken": 54,
+   "bekeken": 0,
    "opgenomen": 0,
-   "tekstwijzigingen": 6,
-   "toelichting": "54 NCT-records via ichgcp.net. Niet leesbaar (client_error): NCT04242589, NCT05820087, NCT05286814, NCT05806385, NCT07291973, NCT04951804; NCT05618392 leeg; NCT04803994, NCT05063565, NCT06647342 afgekapt (staart niet verbatim). Daarom geslaagd=false. 6 statusregels bijgewerkt (max). Nog niet verwerkt vanwege de limiet: NCT04803994 en NCT05063565 laatste update, NCT07090122, NCT03465774, NCT06184321 updatedatum. 2 items toegevoegd aan verwacht.json."
+   "tekstwijzigingen": 0,
+   "toelichting": "Tweede run op 2026-12-18. ichgcp.net niet leesbaar: WebFetch gaf PROVENANCE_REQUIRED (toestemming onbeantwoord, niemand aanwezig). Geen NCT-records gecontroleerd, geen WebSearch-ontdekking, niets gewijzigd aan content.json of verwacht.json. Nog open uit de eerdere run: NCT04803994 en NCT05063565 laatste update, NCT07090122, NCT03465774, NCT06184321 updatedatum, en de zes onleesbare records (NCT04242589, NCT05820087, NCT05286814, NCT05806385, NCT07291973, NCT04951804). Volgende ronde begint opnieuw bij deze lijst."
   },
   "richtlijnen": {
    "datum": "2026-12-18",
