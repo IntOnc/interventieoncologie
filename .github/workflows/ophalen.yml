@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: data-commit
+  group: ophalen
   cancel-in-progress: false
 
 jobs:
@@ -38,7 +38,7 @@ jobs:
           git add data/bronnen data/radar.json
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Bronnen opgehaald: $(python3 -c "import json;v=json.load(open('data/bronnen/verslag.json'))['bronnen'];print(f\"{v.get('nieuw_vandaag',0)} nieuw, {v.get('nieuw_open',0)} open, {v.get('trials_gewijzigd',0)} trials gewijzigd\")")"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 20
           done

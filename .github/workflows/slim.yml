@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: data-commit
+  group: slim
   cancel-in-progress: false
 
 jobs:
@@ -37,7 +37,7 @@ jobs:
           git add content.json data/controle.json data/uitkomsten.json data/netwerk.json data/leerstatistiek.json data/taken.json data/vergelijkingen.json
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Zelfcontrole, uitkomsten en taken bijgewerkt"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 20
           done

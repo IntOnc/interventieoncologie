@@ -47,7 +47,7 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     concurrency:
-      group: data-commit
+      group: archief
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
@@ -70,7 +70,7 @@ jobs:
           git add data/archief
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Archief bijgewerkt"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 20
           done
