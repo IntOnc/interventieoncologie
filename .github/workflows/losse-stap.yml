@@ -1,0 +1,40 @@
+name: Losse ophaalstap
+
+# Eén onderdeel van ophalen.py los draaien (bijv. integriteit), met een eigen wachtrij.
+on:
+  workflow_dispatch:
+    inputs:
+      stap:
+        description: 'Stap(pen), komma-gescheiden: integriteit,links,richtlijnen,signalen,abstracts'
+        type: string
+        default: 'integriteit'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: losse-stap
+  cancel-in-progress: false
+
+jobs:
+  stap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 pipeline/ophalen.py --alles --alleen "${{ inputs.stap }}"
+      - name: Committen
+        run: |
+          git config user.name "ophalen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bronnen
+          if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
+          git commit -m "Losse ophaalstap: ${{ inputs.stap }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 30
+          done
+          exit 1
