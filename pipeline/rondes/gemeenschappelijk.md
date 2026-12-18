@@ -177,6 +177,17 @@ Past iets bij geen enkele kaart, dan is het een mogelijke nieuwe kaart.
 Zet elke beoordeelde DOI in `gezien.json`, ook wat je afwijst:
 `{"doi": "...", "datum": "JJJJ-MM-DD", "kaart": "id of null", "besluit": "opgenomen | afgewezen | wacht_op_index | nieuwe_kaart", "reden": "kort"}`.
 
+## 4b. Overzichtsartikelen
+
+Een narratieve review gebruik je om literatuur te vinden, niet voor harde
+uitspraken. Neem hem alleen op als overzichtsartikel volgens
+`pipeline/redactiegids.md` (bewijskracht `{"d":"review"}`, samenvatting zonder
+eigen getallen, maximaal drie per kaart). Haal altijd zijn referenties op via
+OpenAlex (`works/doi:DOI?select=referenced_works`, daarna de titels in kleine
+pagina's) en kijk of er primaire studies tussen zitten die de kaart mist; die
+beoordeel je als gewone kandidaten. Een getal uit een review gaat nooit in
+`bl`, `pos` of `results`; zoek het op in de primaire studie.
+
 ## 5. Raakt dit de kaarttekst
 
 Een nieuwe publicatie in de lijst zetten is niet genoeg als de tekst daardoor

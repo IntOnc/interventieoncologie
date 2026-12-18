@@ -155,6 +155,7 @@
   .lit .meta2{margin-left:auto;display:flex;align-items:center;gap:5px;flex:none;white-space:nowrap}
   .lit .aut{font-size:10.5px;color:#5b6b7c;font-weight:600;flex:none}
   .sp{color:#cbd5df;font-size:10px;flex:none}
+  .ovzpil{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:#475569;background:#eef2f6;border:1px solid #d6dee7;border-radius:999px;padding:1px 7px;cursor:help}
   .bwdot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none;cursor:help}
   .bwdot.hoog{background:#0b6b6b} .bwdot.mid{background:#d97706} .bwdot.laag{background:#c2ccd6}
   .bron{font-size:11px;color:var(--muted);margin-bottom:5px}
@@ -785,9 +786,10 @@ function nPunten(n){
   return 2;
 }
 function tierPunten(t){ return t==='A'?12:t==='B'?8:4; }
+function isOverzicht(p){ const m=p&&p[6]; return !!(m&&m.d==='review'); }
 function bewijs(p){
   const m=p&&p[6];
-  if(!m||!m.d) return null;
+  if(!m||!m.d||m.d==='review') return null;
   const on=[];
   const d=D_PT[m.d]||0;
   const n=nPunten(m.n); if(!m.n) on.push(lang==='nl'?'aantal niet vermeld':'sample size not stated');
@@ -804,6 +806,8 @@ function bewijs(p){
 }
 function bandVan(s){ return s>=70?'hoog':s>=45?'mid':'laag'; }
 function scorePil(p){
+  if(isOverzicht(p)){ const t=lang==='nl'?'Overzichtsartikel: context en literatuur, geen bewijsscore':'Review article: context and references, no evidence score';
+    return `<span class="ovzpil" title="${t}">${lang==='nl'?'Overzicht':'Review'}</span>`; }
   const b=bewijs(p);
   if(!b) return '';
   const bandtxt={hoog:lang==='nl'?'sterk':'strong',mid:lang==='nl'?'matig':'moderate',laag:lang==='nl'?'zwak':'weak'}[bandVan(b.score)];
@@ -811,6 +815,7 @@ function scorePil(p){
   return `<span class="bwdot ${bandVan(b.score)}" title="${tip.replace(/"/g,'&quot;')}" aria-label="${tip.replace(/"/g,'&quot;')}"></span>`;
 }
 function scoreUitleg(p){
+  if(isOverzicht(p)) return `<div class="bwuitleg"><b>${lang==='nl'?'Overzichtsartikel':'Review article'}:</b> ${lang==='nl'?'geeft context en verwijst naar de primaire studies; krijgt geen bewijsscore. Getallen staan op de kaart bij de oorspronkelijke studie.':'provides context and points to the primary studies; no evidence score. Figures on the card come from the original studies.'}</div>`;
   const b=bewijs(p);
   if(!b) return '';
   const kop=lang==='nl'?'Bewijskracht':'Strength of evidence';

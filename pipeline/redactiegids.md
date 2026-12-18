@@ -179,3 +179,21 @@ Nederlands is primair, Engels loopt parallel. De lijsten `guides`, `core`,
 dezelfde volgorde; de kernboodschap heeft in beide talen hetzelfde aantal
 alinea's. Een wijziging in de ene taal krijgt altijd meteen zijn tegenhanger in
 de andere.
+
+
+## Overzichtsartikelen (narratieve reviews)
+
+Een narratieve review is geen bewijs maar context. Onderscheid scherp:
+een systematische review of meta-analyse is bewijs (`meta` of `meta_rct`), een
+richtlijn of consensus hoort in `guides`, en een narratieve review is een
+overzichtsartikel (`d` is `review`). Voor overzichtsartikelen geldt:
+
+- De site geeft ze geen bewijsscore maar het label "Overzicht".
+- De samenvatting zegt in woorden waar het artikel over gaat, wat de conclusie is
+  en voor wie het nuttig is. Geen eigen getallen; een getal alleen met de
+  primaire studie erbij, en dan liefst die studie zelf opnemen.
+- Ze zijn nooit de basis voor `bl`, `pos` of `results`.
+- Hooguit twee tot drie per kaart: de recentste en de meest gezaghebbende
+  (expertgroep, standpunt van CIRSE of SIR).
+- Ze zijn wel een belangrijke ontdekkingsbron: hun referenties worden
+  nagelopen op primaire studies die de site mist.

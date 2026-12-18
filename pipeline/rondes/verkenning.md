@@ -26,6 +26,10 @@ Per kaart:
   gaat een daarvan over een techniek of indicatie die geen kaart heeft, dan is
   dat een kandidaat voor stap 3.
 
+Neem daarnaast per ronde de overzichtsartikelen die sinds de vorige verkenning
+op de site zijn gekomen, en loop hun referenties na: welke primaire studies en
+welke tijdschriften noemen ze die de site nog niet volgt.
+
 ## 2. Nieuwe tijdschriften
 
 Een blad uit stap 1 dat niet in de lijsten van `gemeenschappelijk.md` staat, is
