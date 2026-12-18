@@ -1,0 +1,2665 @@
+{
+ "bijgewerkt": "2026-12-18",
+ "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
+ "samenvatting": {
+  "totaal": 317,
+  "per_prioriteit": {
+   "2": 59,
+   "3": 258
+  },
+  "per_soort": {
+   "getal_herleiden": 85,
+   "nieuwe_publicatie": 29,
+   "nl_en_verschil": 16,
+   "belasting_invullen": 37,
+   "bron_koppelen": 95,
+   "getal_toevoegen": 42,
+   "verouderd": 13
+  }
+ },
+ "taken": [
+  {
+   "id": "b6519d0200",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bc-cryo",
+   "wat": "Resultaatregel: ['96.3'] staat niet in het abstract van 'Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 5-Year Ipsilateral B'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+   "uitkomst": "825aa35bc0"
+  },
+  {
+   "id": "47f6ada0ef",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bc-cryo",
+   "wat": "Resultaatregel: ['1.5'] staat niet in het abstract van 'A Phase II Trial Exploring the Success of Cryoablation Therapy in the Treatment of Invasiv'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27221361/",
+   "uitkomst": "588a7b7a55"
+  },
+  {
+   "id": "1dff8366d9",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel: ['7'] staat niet in het abstract van 'Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with l'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/",
+   "uitkomst": "6ccdfac25f"
+  },
+  {
+   "id": "bed20c7966",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bot-ablatie",
+   "wat": "Resultaatregel: ['92'] staat niet in het abstract van 'Cryoablation for Palliation of Painful Bone Metastases: The MOTION Multicenter Study'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101",
+   "uitkomst": "a862522198"
+  },
+  {
+   "id": "c53189887f",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "cca-ablatie",
+   "wat": "Resultaatregel: ['29'] staat niet in het abstract van 'Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: a systematic review '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
+   "uitkomst": "3387a19dc3"
+  },
+  {
+   "id": "6d275be69b",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ablatie",
+   "wat": "Resultaatregel: ['16.8', '8', '9.9'] staat niet in het abstract van 'Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://doi.org/10.1093/jnci/djx015",
+   "uitkomst": "a4d08870e1"
+  },
+  {
+   "id": "11ad722df3",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel: ['1.3'] staat niet in het abstract van 'Predictive Factors for Adverse Event Outcomes After Transarterial Radioembolization with Y'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://link.springer.com/article/10.1007/s00270-023-03391-4",
+   "uitkomst": "edbcf1a6e5"
+  },
+  {
+   "id": "f2900c5039",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "desmoid-cryo",
+   "wat": "Resultaatregel: ['85'] staat niet in het abstract van 'Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
+   "uitkomst": "066209de6c"
+  },
+  {
+   "id": "cb24c58b7b",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "desmoid-cryo",
+   "wat": "Resultaatregel: ['87'] staat niet in het abstract van 'Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
+   "uitkomst": "0233278abd"
+  },
+  {
+   "id": "d5ea1fb1fd",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel: ['14.5', '18.5', '27.5', '3.3', '9.1', '9.4'] staat niet in het abstract van 'Efficacy and Safety of the Melphalan/Hepatic Delivery System in Patients with Unresectable'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://link.springer.com/article/10.1245/s10434-024-15293-x",
+   "uitkomst": "1d4c2cbeeb"
+  },
+  {
+   "id": "0e91fad213",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel: ['47', '72'] staat niet in het abstract van 'Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
+   "uitkomst": "c2c2d8dc02"
+  },
+  {
+   "id": "8059bb42af",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "rcc-ablatie",
+   "wat": "Resultaatregel: ['14', '24'] staat niet in het abstract van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[6]",
+   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w",
+   "uitkomst": "469a616b1a"
+  },
+  {
+   "id": "7ee83b1990",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel: ['0.00001', '0.0004', '18'] staat niet in het abstract van 'Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://doi.org/10.1016/j.urology.2024.05.042",
+   "uitkomst": "3e1a3f7852"
+  },
+  {
+   "id": "2e91d5d5be",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel: ['34.7'] staat niet in het abstract van 'Predicting the failure of retrograde ureteral stent insertion for managing malignant urete'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://www.spandidos-publications.com/10.3892/ol.2015.3961",
+   "uitkomst": "f2efcd68d0"
+  },
+  {
+   "id": "87443737ea",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-cryo",
+   "wat": "Immune changes after chemoembolization may guide immunotherapy in hepatocellular carcinoma. (Front Med (Lausanne)): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fmed.2026.2027076",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "052d80db4a",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-cryo",
+   "wat": "Immune checkpoint inhibitor resistance in esophageal cancer: clinical phenotypes, evolving ecosystems, biomarkers, and therapeutic opportunities. (Front Immunol): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fimmu.2026.2000106",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "ed900a87dc",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-cryo",
+   "wat": "Clinical and Histologic Outcomes After Focal Ablation of Prostate Cancer. (JAMA Netw Open): gerandomiseerd of meta-analyse.",
+   "doi": "10.1001/jamanetworkopen.2026.48259",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "3ffc945dc5",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-cryo",
+   "wat": "Summary of the best evidence for image-guided ablation therapy of primary and metastatic liver tumors. (Front Oncol): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fonc.2026.1903044",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "af2228bda2",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-lever",
+   "wat": "Histotripsy for selected gastrointestinal liver metastases: Current evidence, patient selection and responsible adoption. (World J Gastrointest Pharmacol Ther): gerandomiseerd of meta-analyse.",
+   "doi": "10.4292/wjgpt.126397",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "98232ff36f",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-lever",
+   "wat": "Emerging Role of Histotripsy in the Management of Hepatic Malignancies: A Systematic Review. (J Clin Exp Hepatol): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.jceh.2026.103699",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "9d84a77adb",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "biopsie",
+   "wat": "Multimodal fusion-based deep learning model for predicting the response to immunotherapy combined with chemotherapy in cancer. (Gut): gerandomiseerd of meta-analyse.",
+   "doi": "10.1136/gutjnl-2026-339969",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "9fcdb82f8d",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "cca-biliair",
+   "wat": "Survival impact of repeated endobiliary radiofrequency ablation in patients undergoing durvalumab plus gemcitabine and cisplatin for extrahepatic cholangiocarcinoma (BRAVE trial): study protocol for an international multicenter randomized controlled trial. (Trials): gerandomiseerd of meta-analyse.",
+   "doi": "10.1186/s13063-026-10006-z",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "f92fd06813",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "cca-biliair",
+   "wat": "Endobiliary radiofrequency ablation for malignant biliary obstruction due to perihilar cholangiocarcinoma (RACCOON): study protocol for a randomised controlled trial (Trials): gerandomiseerd of meta-analyse.",
+   "doi": "10.1186/s13063-026-10070-5",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "68c3f1400b",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "cca-biliair",
+   "wat": "Cholangiocarcinoma with Radiofrequency Ablation or Photodynamic Therapy (CARP) study: study protocol for a multi-center, randomized, controlled trial comparing endobiliary radiofrequency ablation and photodynamic therapy in patients with advanced perihilar cholangiocarcinomas. (BMC Gastroenterol): gerandomiseerd of meta-analyse.",
+   "doi": "10.1186/s12876-026-05557-z",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "b5cabf9009",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "Transarterial chemoembolization combined with systemic therapy for intermediate-stage hepatocellular carcinoma: immune remodeling and clinical translation. (Front Immunol): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fimmu.2026.2025132",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "3a9b7a4688",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "1678RO Phase 3 LEAP-012 study of lenvatinib + pembrolizumab vs dual placebo with transarterial chemoembolization (TACE) for unresectable non-metastatic hepatocellular carcinoma: Long-term OS results (Annals of Oncology): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.annonc.2026.08.1969",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "593ef07db4",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tare",
+   "wat": "Transarterial Therapies Combined with Immune Checkpoint Inhibitor-Based Regimens for Unresectable Hepatocellular Carcinoma: An Evidence-Stratified, Phenotype-Matched Narrative Review (Journal of Hepatocellular Carcinoma): gerandomiseerd of meta-analyse.",
+   "doi": "10.2147/jhc.s642925",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "59dad1a751",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "ire-pancreas",
+   "wat": "Comparison of magnetic resonance imaging- and computed tomography-based target delineation in image-guided brachytherapy for cervical cancer: a systematic review and meta-analysis (Frontiers in Oncology): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fonc.2026.1950157",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "0792656e69",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "leverperfusie",
+   "wat": "Using liver-directed therapies as backbone for combination-treatments in metastatic uveal melanoma (ESMO Rare Cancers): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.esmorc.2026.100548",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "76f0e74077",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "lymfocele",
+   "wat": "Radiation dose escalation strategies for nodal metastases in locally advanced cervical cancer: current evidence and future directions. (Int J Gynecol Cancer): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.ijgc.2026.105703",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "0d80140e2c",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "pve",
+   "wat": "Portal vein stenting to treat malignant portovenous obstruction: a multicentre retrospective analysis (BMJ Supportive & Palliative Care): gerandomiseerd of meta-analyse.",
+   "doi": "10.1136/spcare-2026-006622",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "2740707810",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "rcc-ablatie",
+   "wat": "Tumor-derived UCHL1 promotes tolerogenic DC maturation and crosstalk with Tregs to suppress antitumor immunity. (J Clin Invest): gerandomiseerd of meta-analyse.",
+   "doi": "10.1172/jci205400",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "370b254d05",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "rcc-ablatie",
+   "wat": "Timing of transarterial chemoembolization combined with targeted therapy and immune checkpoint inhibitors for unresectable hepatocellular carcinoma: a systematic review and meta-analysis. (Front Oncol): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fonc.2026.2022107",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "befb85afc3",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "sarcoom-lokaal",
+   "wat": "PEACE-6 OligoPRESTO: Design and Rationale of a Randomized Phase 3 Trial Evaluating Metastasis-directed Therapy Within Contemporary Multimodal Management for Oligometastatic Hormone-sensitive Prostate Cancer. (Eur Urol): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.eururo.2026.11.019",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "93418cf312",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "thyroid-ablatie",
+   "wat": "Sequential prophylactic transarterial chemoembolization modulates recurrence dynamics and improves oncological outcomes after laparoscopic hepatectomy for high-risk hepatocellular carcinoma. (Am J Cancer Res): gerandomiseerd of meta-analyse.",
+   "doi": "10.62347/chgl9289",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "8587c4839d",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "thyroid-ablatie",
+   "wat": "Adjuvant Hepatic Arterial Infusion Pump Chemotherapy Without Systemic Therapy After Repeat Local Treatment for Patients With Liver-only Recurrence of Colorectal Cancer (Annals of Surgery): gerandomiseerd of meta-analyse.",
+   "doi": "10.1097/sla.0000000000007247",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "05ab97730d",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "urineweg-drainage",
+   "wat": "Synergy of Unsupervised Deep Learning and Radiomics in Precise Prostate Cancer Risk Profiling. (Cancers (Basel)): gerandomiseerd of meta-analyse.",
+   "doi": "10.3390/cancers18233795",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "bfc40dfa20",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "vcs-stent",
+   "wat": "Re: \"The Efficacy of Dexamethasone versus N-Acetylcysteine in Prevention of Post-Embolization Syndrome in Hepatocellular Carcinoma Patients: A Multicenter Randomized, Double-Blind, Double-Dummy, Non-Inferiority Trial\". (Asia Pac J Clin Oncol): gerandomiseerd of meta-analyse.",
+   "doi": "10.1111/ajco.70315",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "84cb48e014",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-ablatie",
+   "wat": "The Heat is On: Thermal Ablation as the New Standard of Care for Colorectal Liver Metastases (None): gerandomiseerd of meta-analyse.",
+   "doi": "10.5463/thesis.1910",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "c4926c7ff6",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-ablatie",
+   "wat": "Calibration-Aware Explainable Gradient Boosting for In-Hospital Mortality in Acute Pulmonary Embolism: Development, Internal Validation and Recalibration of an Admission-Based Model (Diagnostics): gerandomiseerd of meta-analyse.",
+   "doi": "10.3390/diagnostics16244174",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "2c72337f5e",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-embolisatie",
+   "wat": "Pooled analysis of randomized clinical trials of locoregional therapy in Metastatic breast cancer. (Crit Rev Oncol Hematol): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.critrevonc.2026.105766",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "fff9e3bcb8",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-embolisatie",
+   "wat": "Standalone embolization of intracranial meningiomas: evidence and technique. (J Neurointerv Surg): gerandomiseerd of meta-analyse.",
+   "doi": "10.1136/jnis-2026-025985",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "ed7bc3f3eb",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-embolisatie",
+   "wat": "Continuous glucose monitoring across the entire management spectrum of insulinoma: from screening and diagnosis to perioperative evaluation and long-term follow-up. (Front Endocrinol (Lausanne)): gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fendo.2026.2017002",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "13dc2ed2ed",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "cca-ablatie",
+   "wat": "core[5]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "core[5]"
+  },
+  {
+   "id": "b09f009d46",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "crc-ablatie",
+   "wat": "core[5]: getallen verschillen tussen NL [] en EN ['10'].",
+   "veld": "core[5]"
+  },
+  {
+   "id": "9678cde035",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "crc-ablatie",
+   "wat": "latest[11]: getallen verschillen tussen NL ['2'] en EN [].",
+   "veld": "latest[11]"
+  },
+  {
+   "id": "b509b90870",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "desmoid-cryo",
+   "wat": "latest[0]: getallen verschillen tussen NL [] en EN ['10'].",
+   "veld": "latest[0]"
+  },
+  {
+   "id": "d96054e179",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "ect",
+   "wat": "core[3]: getallen verschillen tussen NL ['1'] en EN [].",
+   "veld": "core[3]"
+  },
+  {
+   "id": "3f2031f498",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "gastrostomie",
+   "wat": "results[4]: getallen verschillen tussen NL ['51.2'] en EN [].",
+   "veld": "results[4]"
+  },
+  {
+   "id": "ba1a57388f",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "gastrostomie",
+   "wat": "core[3]: getallen verschillen tussen NL ['51.2'] en EN [].",
+   "veld": "core[3]"
+  },
+  {
+   "id": "508ad19b56",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-ablatie",
+   "wat": "core[7]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "core[7]"
+  },
+  {
+   "id": "ff4615cc49",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tare",
+   "wat": "core[8]: getallen verschillen tussen NL [] en EN ['3'].",
+   "veld": "core[8]"
+  },
+  {
+   "id": "c1b6b81b0e",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tare",
+   "wat": "latest[8]: getallen verschillen tussen NL ['1', '2'] en EN [].",
+   "veld": "latest[8]"
+  },
+  {
+   "id": "c4c78cb3e7",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "net-embolisatie",
+   "wat": "core[3]: getallen verschillen tussen NL ['2', '2'] en EN [].",
+   "veld": "core[3]"
+  },
+  {
+   "id": "ed912033cc",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "neurolyse",
+   "wat": "guides[0]: getallen verschillen tussen NL [] en EN ['6'].",
+   "veld": "guides[0]"
+  },
+  {
+   "id": "1f118653c1",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "rcc-ablatie",
+   "wat": "core[5]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "core[5]"
+  },
+  {
+   "id": "b540775ddf",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "rcc-ablatie",
+   "wat": "latest[7]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[7]"
+  },
+  {
+   "id": "2692c46610",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "rcc-ablatie",
+   "wat": "latest[8]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[8]"
+  },
+  {
+   "id": "3afec4403b",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "wervel-ablatie",
+   "wat": "ongoing[1]: getallen verschillen tussen NL [] en EN ['11'].",
+   "veld": "ongoing[1]"
+  },
+  {
+   "id": "8ddada13eb",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "adrenal-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "2b03c882d5",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "bc-cryo",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "d17e84909e",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "bc-lever",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "143bed3876",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "biopsie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "370aedd75c",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "bot-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "17af7f9f92",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "cca-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "ea02ac3d41",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "cca-arterieel",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "4784974bb1",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "cca-biliair",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "9074eafb73",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "conduit-enkelj",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "e118777606",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "crc-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "57564e3360",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "crc-ire",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "7578ef64cb",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "crc-tare",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "4f13efe71e",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "desmoid-cryo",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "6494bb729c",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "ect",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "00a20fbade",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "ect-wervel",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "ba906e6b53",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "effusie-drainage",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "c6f77717f9",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "gastrostomie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "583b6de75d",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "hcc-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "175225019f",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "hcc-tace",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "8ecd7392e9",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "hcc-tare",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "5434407e68",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "ire-pancreas",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "123c0bfaf0",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "leverperfusie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "011aeec3d8",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "long-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "e7eaff3acf",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "lymfe-interventies",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "79feb83481",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "lymfocele",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "8f587b9e7a",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "net-embolisatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "25663d5baf",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "neurolyse",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "31d7fdbddd",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "pve",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "40ef8aeb93",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "rcc-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "348b6f6d04",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "sarcoom-lokaal",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "6bb44bacf9",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "896670221b",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "tumorbloeding",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "02fd53a560",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "urineweg-drainage",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "67d55a5e72",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "vcs-stent",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "24f5814f8f",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "vertebroplastiek",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "25c58e955d",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "wervel-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "47da439124",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "wervel-embolisatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
+   "id": "fa011cef58",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "adrenal-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024).",
+   "veld": "results[0]"
+  },
+  {
+   "id": "9ab2c17f84",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Thermale ablatie (46 patiënten, 80 metastasen, Royal Marsden): primaire techniekeffectiviteit 95% en secundair 99%, lokale progressie bij 20% van de tumoren, me",
+   "veld": "results[0]"
+  },
+  {
+   "id": "65972ef631",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De enige directe vergelijking tussen chemo-embolisatie en radio-embolisatie bij deze ziekte (17 tegen 30 patiënten) gaf een mediane overleving van 4,6 maanden n",
+   "veld": "results[6]"
+  },
+  {
+   "id": "1e62d1ba40",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Systematische review over alle modaliteiten (Washington et al., Front Oncol 2021), met de expliciete vaststelling dat er geen gerandomiseerde studies werden gev",
+   "veld": "results[8]"
+  },
+  {
+   "id": "6677931add",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De maatstaf is verschoven: in DESTINY-Breast09 (1157 patiënten) haalde eerstelijns systemische therapie bij HER2-positieve ziekte een mediane progressievrije ov",
+   "veld": "results[9]"
+  },
+  {
+   "id": "59bef845c3",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Diagnostische opbrengst per lokalisatie: lever 84% conclusief in een serie van 339 laesies met een niet-diagnostisch percentage van 4,6% in een grotere serie va",
+   "veld": "results[0]"
+  },
+  {
+   "id": "616b27312d",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij weke delen haalt een core-biopsie bijna hetzelfde als een incisiebiopsie: maligniteitsdetectie 96% tegen 100%, subtype 87% tegen 89% (p=0,52) en gradering 8",
+   "veld": "results[1]"
+  },
+  {
+   "id": "017541fa3a",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij bot voorspelt niet de naalddikte maar het volume de opbrengst: drie cores geven een odds ratio van 2,78 en een totale corelengte van 20 mm een odds ratio va",
+   "veld": "results[2]"
+  },
+  {
+   "id": "e377cf9c42",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij scleroserend bot zijn de oude cijfers achterhaald. De veelgeciteerde 57% komt uit 2008; moderne series komen op 74 tot 78%. Bepalend is de dichtheid: bij mi",
+   "veld": "results[3]"
+  },
+  {
+   "id": "b30bbd9b0c",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Moleculaire adequaatheid is de nieuwe beperkende factor. In een gemengde serie van 153 patiënten was 69,9% van de biopten geschikt voor NGS, waarbij tweederde v",
+   "veld": "results[4]"
+  },
+  {
+   "id": "374a06866c",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nederlandse praktijkcijfers voor whole genome sequencing: succesvolle diagnostische rapportage bij 89% (793 van 888 monsters), met cytologie 57% tegen 91% voor ",
+   "veld": "results[5]"
+  },
+  {
+   "id": "fc65280f16",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het aantal benodigde cores hangt af van de naald: met een 20 gauge-naald steeg de moleculaire adequaatheid van 69% naar 92% (p&lt;0,001) door tien passages te n",
+   "veld": "results[6]"
+  },
+  {
+   "id": "92f9f9b672",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Cores zijn onderling zeer wisselend: in 5090 cores uit 1149 biopsieën bevatte 55,8% van de biopsieën ten minste één inadequate core en 18,5% uitsluitend inadequ",
+   "veld": "results[7]"
+  },
+  {
+   "id": "a9f30c36d1",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Extra cores kosten geen extra complicaties: in 827 coaxiale longbiopsieën was er geen enkel verband tussen het aantal cores en pneumothorax (p=0,81), thoraxdrai",
+   "veld": "results[8]"
+  },
+  {
+   "id": "5328c95f6e",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties, long: gepoolde pneumothorax 25,9% met thoraxdrain bij 6,9% over 23.104 procedures; majeure complicaties 5,7% bij core-biopsie. In een landelijke d",
+   "veld": "results[9]"
+  },
+  {
+   "id": "e62a1e63ef",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties, lever: in een landelijke dataset van 12.117 biopsieën waren de totale complicaties 1,9%, majeure complicaties 1,6%, bloeding 1,4% en de mortalitei",
+   "veld": "results[10]"
+  },
+  {
+   "id": "6041a3a502",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties, nier: in een registry van 5235 biopsieën uit 176 centra waren de totale complicaties 5,04%, waarvan majeur 0,74%.",
+   "veld": "results[11]"
+  },
+  {
+   "id": "d968de6444",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Naaldtractzaaiing is kleiner dan de reputatie. Bij hepatocellulair carcinoom kwam de klassieke 2,7% uit een meta-analyse van praktijk van vóór 2008; een meta-an",
+   "veld": "results[12]"
+  },
+  {
+   "id": "f8defbad10",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De uitzondering is echt: bij colorectale levermetastasen in operabele patiënten noemt CIRSE een zaaiingskans van 16 tot 19%, met invloed op de overleving. Daar ",
+   "veld": "results[13]"
+  },
+  {
+   "id": "d6a5c3441d",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bot-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In diezelfde studie bereikte 33,9% de maximale pijnverlichting al in week 1; bijwerkingen mogelijk gerelateerd aan de procedure bij 22% (14 van 65) en ernstige ",
+   "veld": "results[1]"
+  },
+  {
+   "id": "b04187f595",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bot-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte",
+   "veld": "results[4]"
+  },
+  {
+   "id": "d914fc9e1e",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bot-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS 4,2 naar 1,8 op 1 maand (p&lt;0,001), latere fractuur bij 5%, co",
+   "veld": "results[5]"
+  },
+  {
+   "id": "4a81b4f76f",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "bot-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (14",
+   "veld": "results[7]"
+  },
+  {
+   "id": "0ed71a5c1a",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "cca-arterieel",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: TARE bij niet-resectabel iCCA: mediane overleving rond 14 maanden in een systematische review en meta-analyse (JVIR 2022).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "5978ba16fa",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Incidentie bij ileumconduit specifiek (systematische review, 3 studies): 9,6% na open cystectomie (78 van 809), 12,4% na robotgeassisteerd met extracorporele di",
+   "veld": "results[0]"
+  },
+  {
+   "id": "3ed0882a1f",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Populatiegegevens (5816 patiënten, BladderBaSe): cumulatieve incidentie van een strictuur waarvoor interventie nodig was 5,6% na 1 jaar, 8,4% na 2 jaar en 19,7%",
+   "veld": "results[1]"
+  },
+  {
+   "id": "0299db1661",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Presentatie is vroeg en links: mediane tijd tot diagnose 3 tot 9 maanden in de conduitseries, met 75% binnen 2 jaar; links 53 tot 63%, rechts 20 tot 29% en bila",
+   "veld": "results[2]"
+  },
+  {
+   "id": "827a40d5a8",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Chirurgische reïmplantatie is de duurzame oplossing: robotgeassisteerd gepoold succes 91,7% met recidief 7,1% en Clavien 3 of hoger bij 9,5% (9 studies, 277 pat",
+   "veld": "results[9]"
+  },
+  {
+   "id": "4ce72c7496",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "3a9fff343b",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: EPOCH (fase 3, tweede lijn, 428 patiënten): progressievrije overleving 8,0 tegen 7,2 maanden (HR 0,69; 95% BI 0,54-0,88; p=0,0013) en hepatische progressievrije",
+   "veld": "results[0]"
+  },
+  {
+   "id": "2d1c050fa2",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Diezelfde trial: mediane totale overleving 14,0 tegen 14,4 maanden in het nadeel van TARE (HR 1,07; 95% BI 0,86-1,32; p=0,72). Graad 3 of hoger bijwerkingen 68,",
+   "veld": "results[1]"
+  },
+  {
+   "id": "ea04514982",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gecombineerde analyse van FOXFIRE, SIRFLOX en FOXFIRE-Global (1103 patiënten, eerste lijn): totale overleving 22,6 tegen 23,3 maanden (HR 1,04; 95% BI 0,90-1,19",
+   "veld": "results[2]"
+  },
+  {
+   "id": "3980aadfb2",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In diezelfde analyse steeg het resectiepercentage niet (17% tegen 16%; p=0,67), en waren ernstige bijwerkingen 54% tegen 43% met 8 tegen 3 behandelingsgerelatee",
+   "veld": "results[3]"
+  },
+  {
+   "id": "117ba36140",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "ect-wervel",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Objectieve respons 77% op 1 maand (waarvan 46% complete respons) en 66,5% op 3 maanden bij 40 patiënten (Deschamps et al., Eur J Cancer 2023).",
+   "veld": "results[0]"
+  },
+  {
+   "id": "6dda965ef0",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "ect-wervel",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Pijn daalde van NRS 7,0 naar 1,0 op 1 maand (p67% hield de pijnwinst op 3 maanden vast (Deschamps et al., Eur J Cancer 2023).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "b13f27868c",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "ect-wervel",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Neurologische verbetering bij 55% op 1 maand en 57% op 3 maanden (Deschamps et al., Eur J Cancer 2023).",
+   "veld": "results[2]"
+  },
+  {
+   "id": "cd89292e63",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: TIME2 (RCT, 106 patiënten): kortademigheid op 42 dagen 24,7 tegen 24,4 mm (verschil 0,16 mm; 95% BI -6,82 tot 7,15; p=0,96), dus gelijkwaardig; op 6 maanden jui",
+   "veld": "results[0]"
+  },
+  {
+   "id": "4276b414de",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: AMPLE (RCT, 144 patiënten): totale opnameduur mediaan 10 tegen 12 dagen (p=0,03) en effusie-gerelateerde opnameduur 1 tegen 4 dagen (p&lt;0,001); nieuwe pleural",
+   "veld": "results[1]"
+  },
+  {
+   "id": "af52306795",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De keerzijde: in TIME2 had 40% van de katheterpatiënten een bijwerking tegen 13% na talk (OR 4,70; 95% BI 1,75-12,60; p=0,002). In een meta-analyse van 4 RCT's ",
+   "veld": "results[2]"
+  },
+  {
+   "id": "9937d653ac",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Talk via de katheter maakt verwijdering vaker mogelijk: pleurodese op dag 35 bij 43% tegen 23% met placebo (HR 2,20; 95% BI 1,23-3,92; p=0,008) (IPC-PLUS, NEJM ",
+   "veld": "results[3]"
+  },
+  {
+   "id": "aec24fe919",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, technisch succes: 100% in vier onafhankelijke cohorten (137, 57, 51 en 56 patiënten).",
+   "veld": "results[4]"
+  },
+  {
+   "id": "e6d9cc4e80",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, ziekenhuisgebruik: opnames daalden met 1,4 per maand (p&lt;0,001), ziekenhuisdagen met 4,2 per maand (p=0,003) en spoedbezoeken met 0,9 per maa",
+   "veld": "results[5]"
+  },
+  {
+   "id": "3510d94480",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, symptomen: significante vermindering van buikklachten (p&lt;0,001), verminderde mobiliteit (p&lt;0,001), kortademigheid (p=0,02), misselijkheid",
+   "veld": "results[6]"
+  },
+  {
+   "id": "8075484b1e",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, complicaties: katheter-geassocieerde infectie bij 6,6% (9 van 137) met één katheter-gerelateerd overlijden (0,8%); graad 3-peritonitis bij 7% e",
+   "veld": "results[7]"
+  },
+  {
+   "id": "6f52f55abe",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De klassieke drieweg-vergelijking (5752 patiënten) gaf een succesvolle plaatsing bij 99,2% radiologisch tegen 95,7% endoscopisch (p&lt;0,001), majeure complicat",
+   "veld": "results[0]"
+  },
+  {
+   "id": "0ec809b47a",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Meta-analyse van de 30-daagse mortaliteit (15 studies, 2183 patiënten): 5,5% na endoscopische en 10,5% na radiologische plaatsing, met een odds ratio van 0,60 (",
+   "veld": "results[1]"
+  },
+  {
+   "id": "f2f4e640bd",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De hoofd-hals-specifieke meta-analyse spreekt dat tegen: over 1281 endoscopische en 1098 radiologische plaatsingen was de sterfte 2,2% tegen 1,8%, waren majeure",
+   "veld": "results[2]"
+  },
+  {
+   "id": "a158171a92",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De enige gerandomiseerde vergelijking bij volwassenen (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minuten), minder bijwerkin",
+   "veld": "results[3]"
+  },
+  {
+   "id": "388f39503e",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Stomametastasen, de zorg die specifiek bij hoofd-halskanker speelt: gepoolde incidentie 0,5% (95% BI 0,4-0,7) over 121 studies, met 0,56% na de pull-techniek te",
+   "veld": "results[4]"
+  },
+  {
+   "id": "ff13e92486",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Ontlastende gastrostomie bij maligne darmobstructie: technisch succes bij eerste poging 91% over 25 studies en 1194 patiënten, dalend naar 72 tot 81% in cohorte",
+   "veld": "results[5]"
+  },
+  {
+   "id": "6f582e202b",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Symptoomverlichting is de sterkste uitkomst: verlichting van misselijkheid en braken bij 77 tot 92%, consistent over de radiologische, endoscopische en transoes",
+   "veld": "results[6]"
+  },
+  {
+   "id": "d074e40eec",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Hervatten van orale intake: in dezelfde serie kon 91,1% weer iets per os, maar de gradiënt is belangrijk voor de voorlichting: vrijwel iedereen komt terug op he",
+   "veld": "results[7]"
+  },
+  {
+   "id": "aacf9f63c8",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties van ontlastende gastrostomie lopen uiteen van 13,7% tot 44,3%, met peristomale infectie 3,2 tot 14,1%, lekkage 1,4 tot 8,5%, dislocatie 2,7 tot 13,",
+   "veld": "results[8]"
+  },
+  {
+   "id": "1a529ee390",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover de chirurgische variant (meta-analyse, 8 studies, 292 patiënten): geen verschil in overleving (17,3 tegen 17,1 maanden; p=0,366) of progressievrije ov",
+   "veld": "results[5]"
+  },
+  {
+   "id": "009d639975",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Toxiciteit is aanzienlijk: graad 3 of 4 bijwerkingen bij 81,1% in FOCUS, met trombopenie graad 3-4 bij 54,7%, leukopenie bij 33,7%, anemie bij 32,6% en neutrope",
+   "veld": "results[6]"
+  },
+  {
+   "id": "e24e25c041",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Peroperatief is het een hemodynamisch ingrijpende procedure: na ballonocclusie trad hypotensie op bij 85% van de procedures en kreeg 100% noradrenaline, met een",
+   "veld": "results[7]"
+  },
+  {
+   "id": "87c6600801",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Behandelingsgerelateerde sterfte is met de tweedegeneratiefilter laag: nul in FOCUS (95 patiënten) en in meerdere series, met 1,1% tot 2,1% periprocedurele mort",
+   "veld": "results[8]"
+  },
+  {
+   "id": "d0ae26a068",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het toevoegen van immuuntherapie werkt wel: in de Nederlandse CHOPIN-trial (76 patiënten, LUMC) gaf percutane leverperfusie met ipilimumab en nivolumab een 1-ja",
+   "veld": "results[9]"
+  },
+  {
+   "id": "7285f39f7a",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De systemische maatstaf werkt precies andersom: tebentafusp gaf een objectieve respons van slechts 9,1% tegen 4,8% en een progressievrije overleving van 3,3 teg",
+   "veld": "results[10]"
+  },
+  {
+   "id": "be84cb8e65",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "lymfe-interventies",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen",
+   "veld": "results[0]"
+  },
+  {
+   "id": "ae970de1b9",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "lymfe-interventies",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd ",
+   "veld": "results[1]"
+  },
+  {
+   "id": "24f4bfad01",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "lymfe-interventies",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met ",
+   "veld": "results[2]"
+  },
+  {
+   "id": "15eebc1b2a",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Klinisch succes 97% met percutane drainage alleen en 100% met aanvullende povidonjood-sclerotherapie bij 64 patiënten/70 lymfoceles (CVIR 2013).",
+   "veld": "results[0]"
+  },
+  {
+   "id": "7f01799326",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: OK-432-sclerotherapie: technisch succes 100%, klinisch succes 93% (15/16), geen recidief bij gemiddeld 17 maanden follow-up; één ernstige complicatie (dunnedarm",
+   "veld": "results[1]"
+  },
+  {
+   "id": "1122b3ed30",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Meta-analyse van 16 studies (335 lymfoceles): ethanol toonde als scleroticum de meest consistente resultaten, met klinisch succes 97,4% en recidief 6,7%; milde ",
+   "veld": "results[2]"
+  },
+  {
+   "id": "8dfd5fad4a",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Wong (dubbelblinde RCT, 100 patiënten met niet-resectabel pancreascarcinoom): matige tot ernstige pijn (score 5 of hoger) in de eerste 6 weken bij 14% tegen 40%",
+   "veld": "results[0]"
+  },
+  {
+   "id": "af01a8e91b",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In diezelfde trial geen verschil in opiaatgebruik (p=0,93), geen verschil in de frequentie van opiaatbijwerkingen (alle p&gt;0,10), geen verschil in kwaliteit v",
+   "veld": "results[1]"
+  },
+  {
+   "id": "2fe2872d0d",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Cochrane-review van 6 RCT's met 358 patiënten: VAS-pijn op 4 weken -0,42 (95% BI -0,70 tot -0,13; p=0,004) en op 8 weken -0,44; opiaatgebruik hier wél significa",
+   "veld": "results[3]"
+  },
+  {
+   "id": "0ae41f8431",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeur",
+   "veld": "results[5]"
+  },
+  {
+   "id": "ab737f2b06",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "rcc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: cT1a, 5-jaars kankerspecifieke overleving: 96% na RFA (n=180) en 100% na cryoablatie (n=187) tegen 99% na partiële nefrectomie (n=1055). Bij cT1b loopt het uite",
+   "veld": "results[0]"
+  },
+  {
+   "id": "779c0b2559",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "rcc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Populatiestudie van 4310 patiënten van 66 jaar en ouder (T1a): 30-daagse niet-urologische complicaties bij 6% na ablatie tegen 29% na partiële en 30% na radical",
+   "veld": "results[1]"
+  },
+  {
+   "id": "1aaa5e882c",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "rcc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nierfunctie in dezelfde studie: acuut nierfalen bij minder dan 3% na ablatie tegen 7% en 11% na partiële respectievelijk radicale nefrectomie; nierinsufficiënti",
+   "veld": "results[2]"
+  },
+  {
+   "id": "e9026a7e7c",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "rcc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: 5-jaars kankerspecifieke overleving 95% tegen 98% tegenover partiële nefrectomie en 96% tegen 95% tegenover radicale nefrectomie. Het verschil in totale overlev",
+   "veld": "results[3]"
+  },
+  {
+   "id": "d203caf936",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "rcc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gepoolde analyse van 17 vergelijkende studies (2449 patiënten): complicaties OR 0,54 (p=0,0001), opname 2,13 dagen korter (p=0,0003), ingreepduur ongeveer 110 m",
+   "veld": "results[4]"
+  },
+  {
+   "id": "362aabd70b",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Cohort van 1613 patiënten met 1834 T1N0M0-tumoren, gemiddelde follow-up 58,5 maanden: complete verdwijning bij 85,3%, lokale progressie bij 4,3% (recidief 2,6%,",
+   "veld": "results[0]"
+  },
+  {
+   "id": "f5f3966c38",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Risicofactoren in dat cohort: subcapsulaire ligging binnen 2 mm van kapsel of trachea (HR 3,36; 95% BI 2,02-5,59; p&lt;0,001) en multifocaliteit (HR 2,27; 95% B",
+   "veld": "results[1]"
+  },
+  {
+   "id": "12f2b1bb5d",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tienjaarsdata (179 patiënten, gemiddelde follow-up 120,8 maanden): progressie bij 6,1%, ziektevrije overleving 93,9%, technisch succes 100% en tumorverdwijning ",
+   "veld": "results[2]"
+  },
+  {
+   "id": "21230928b4",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Prospectief multicentrisch onderzoek met microwave (461 deelnemers) toonde geen verschil in uitkomst tussen tumoren met en zonder echografische kapselinvasie: c",
+   "veld": "results[3]"
+  },
+  {
+   "id": "07c5292ec8",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover partiële thyreoïdectomie bij paratracheale microcarcinomen (183 gematchte paren): progressie 3,3% tegen 2,2% (p=0,79), 5-jaars progressievrije overlev",
+   "veld": "results[4]"
+  },
+  {
+   "id": "f644a5beba",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover heroperatie bij recidief kliermetastasen naast de zenuw (71 gematchte paren): permanente nervus-recurrensuitval 2,8% tegen 7,0%, totale zenuwgerelatee",
+   "veld": "results[5]"
+  },
+  {
+   "id": "c31e3cd62e",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het consensus rapporteert een gepoolde tumorprogressie van 1,61% over 60 studies en een gemiddelde majeure complicatiekans van 2,18% over 7965 procedures.",
+   "veld": "results[7]"
+  },
+  {
+   "id": "056b086991",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "tumorbloeding",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gastro-intestinale bloeding (systematische review, 32 artikelen, 1019 patiënten): technisch succes gemiddeld 97,7% (spreiding 62 tot 100%), klinisch succes gemi",
+   "veld": "results[1]"
+  },
+  {
+   "id": "faa11baca9",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "tumorbloeding",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald n",
+   "veld": "results[5]"
+  },
+  {
+   "id": "cf04acdb05",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "tumorbloeding",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: CIRSE noemt voor bronchiale arterie-embolisatie een technisch succes van 90 tot 100%, direct klinisch succes 82 tot 100% en langetermijn klinisch succes 70 tot ",
+   "veld": "results[6]"
+  },
+  {
+   "id": "4c0b301c96",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "tumorbloeding",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie",
+   "veld": "results[7]"
+  },
+  {
+   "id": "5eecc897b6",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (C",
+   "veld": "results[0]"
+  },
+  {
+   "id": "b33a07f367",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Double J-stent tegenover nefrostomie (meta-analyse, 10 vergelijkende studies): ingreepduur 10,3 minuten korter (95% BI -12,40 tot -8,02; p&lt;0,00001), opnamedu",
+   "veld": "results[1]"
+  },
+  {
+   "id": "e80ef7ca24",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij pyonefrose treedt septische shock op bij 7 tot 9% op het moment van de nefrostomie; onbehandelde geïnfecteerde obstructie kent een mortaliteit tot 19% (CIRS",
+   "veld": "results[5]"
+  },
+  {
+   "id": "57e3f877e1",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Overige majeure complicaties van nefrostomie (SIR-drempelwaarden): bloeding met transfusiebehoefte 4%, vaatletsel 1%, darmperforatie 1% en pleurale complicaties",
+   "veld": "results[6]"
+  },
+  {
+   "id": "dc1f134373",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nierfunctie herstelt vaak maar niet volledig: in een cohort van 62 patiënten verbeterde het creatinine bij 45,2% en het ureum bij 50,0%, maar bleef de waarde va",
+   "veld": "results[7]"
+  },
+  {
+   "id": "29b9a8b488",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "vcs-stent",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover chemotherapie of radiotherapie: verlichting binnen 24 tot 72 uur na stenting tegen 7 dagen tot 3 weken, met symptoomverlichting bij ongeveer 95% tegen",
+   "veld": "results[2]"
+  },
+  {
+   "id": "8c45968ba0",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "vcs-stent",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Recente praktijkdata (49 patiënten, 2016-2022): technisch succes 98%, 92% werd uit het ziekenhuis ontslagen, mediane overleving 2,4 maanden vanaf plaatsing; sys",
+   "veld": "results[5]"
+  },
+  {
+   "id": "997bdf3045",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "vcs-stent",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: CIRSE noemt in de kwaliteitsnormen een technisch succes van 95 tot 100%, effectiviteit van 87 tot 100% bij eerste presentatie, majeure complicaties rond 4%, min",
+   "veld": "results[6]"
+  },
+  {
+   "id": "dc49838ddb",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "vcs-stent",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Mediane overleving bij maligne VCS-obstructie blijft kort: ongeveer 8 tot 20 weken volgens CIRSE en 67 tot 180 dagen in een recente systematische review.",
+   "veld": "results[7]"
+  },
+  {
+   "id": "327133eef9",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Snelle pijnrespons, vaak binnen 1 tot 4 weken.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "f098cdd2de",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bc-cryo",
+   "wat": "Samenvatting van 'A Phase II Trial Exploring the Success of Cryoablation Therapy in the Treatment of Invasiv': ['1.5'] (van 1) niet in het abstract.",
+   "veld": "core[1]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27221361/"
+  },
+  {
+   "id": "227e6b290c",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Samenvatting van 'Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with l': ['13', '18.5', '208', '43', '44'] (van 10) niet in het abstract.",
+   "veld": "core[3]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/"
+  },
+  {
+   "id": "42fe2d4a30",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Samenvatting van 'Transarterial radioembolization for liver metastases of non-colorectal origin: safety and ': ['3.5', '5.3', '7.4', '95'] (van 23) niet in het abstract.",
+   "veld": "core[7]",
+   "url": "https://link.springer.com/article/10.1007/s44343-026-00039-1"
+  },
+  {
+   "id": "441c38919b",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Samenvatting van 'Survival Benefit of Surgical Treatment Added Into Systemic Treatment for Isolated Breast C': ['0.42', '0.46', '0.49', '0.5', '0.6', '7778', '95'] (van 7) niet in het abstract.",
+   "veld": "core[8]",
+   "url": "https://doi.org/10.3389/fsurg.2021.751906"
+  },
+  {
+   "id": "7604b1d11a",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Samenvatting van 'Nab-paclitaxel in conventional trans arterial chemoembolization for breast cancer liver me': ['30.8', '32', '54.2', '59', '60.6'] (van 25) niet in het abstract.",
+   "veld": "latest[4]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00006-2"
+  },
+  {
+   "id": "3ced4c4529",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "biopsie",
+   "wat": "Samenvatting van 'CT-guided Coaxial Lung Biopsy: Number of Cores and Association with Complications': ['0.26', '0.6', '0.63', '0.81', '778', '94.1'] (van 15) niet in het abstract.",
+   "veld": "core[3]",
+   "url": "https://pubs.rsna.org/doi/full/10.1148/radiol.232168"
+  },
+  {
+   "id": "43386e25ae",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "biopsie",
+   "wat": "Samenvatting van 'Complication rates of CT-guided transthoracic lung biopsy: meta-analysis': ['1.7', '12753', '18.8', '25.3', '4.1', '4.3', '5.6', '6.4'] (van 22) niet in het abstract.",
+   "veld": "core[5]",
+   "url": "https://link.springer.com/article/10.1007/s00330-016-4357-8"
+  },
+  {
+   "id": "c1698da5df",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "biopsie",
+   "wat": "Samenvatting van 'Complications of image-guided liver biopsies: Results of a nationwide database analysis': ['0.33', '37.2', '62.8', '98'] (van 15) niet in het abstract.",
+   "veld": "core[6]",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323695"
+  },
+  {
+   "id": "5bb90edbb1",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "biopsie",
+   "wat": "Samenvatting van 'Optimising CT-guided biopsies of sclerotic bone lesions in cancer patients': ['48', '74', '87'] (van 14) niet in het abstract.",
+   "veld": "core[7]",
+   "url": "https://link.springer.com/article/10.1007/s00330-022-09011-y"
+  },
+  {
+   "id": "8d5fd53dd9",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bot-ablatie",
+   "wat": "Samenvatting van 'Cryoablation for Palliation of Painful Bone Metastases: The MOTION Multicenter Study': ['13', '16', '22', '33.9', '36', '39', '4.6', '56.3', '59', '64', '92'] (van 21) niet in het abstract.",
+   "veld": "core[0]",
+   "url": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101"
+  },
+  {
+   "id": "59c09f9174",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bot-ablatie",
+   "wat": "Samenvatting van 'Radiofrequency Ablation Provides Rapid and Durable Pain Relief for the Palliative Treatmen': ['2.9', '264', '38', '43', '53', '59.8', '74', '83', '90', '97'] (van 17) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://link.springer.com/article/10.1007/s00270-023-03417-x"
+  },
+  {
+   "id": "0a1e4150b7",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bot-ablatie",
+   "wat": "Samenvatting van 'Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses': ['0.01', '111.1', '19', '24', '4.1', '42', '57.3', '57.8'] (van 13) niet in het abstract.",
+   "veld": "latest[1]",
+   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5"
+  },
+  {
+   "id": "d69ec17c8b",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bot-ablatie",
+   "wat": "Samenvatting van 'Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided': ['14', '229', '24', '91'] (van 11) niet in het abstract.",
+   "veld": "latest[3]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2"
+  },
+  {
+   "id": "e409fc5afb",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "cca-ablatie",
+   "wat": "Samenvatting van 'Radiofrequency Ablation vs. Surgical Resection for Small Early-Stage Primary Intrahepatic ': ['150', '34'] (van 7) niet in het abstract.",
+   "veld": "core[5]",
+   "url": "https://doi.org/10.3389/fonc.2020.540662"
+  },
+  {
+   "id": "fe1b487d0b",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "cca-biliair",
+   "wat": "Samenvatting van 'Percutaneous transhepatic cholangioscopy for complex biliary lesions: multicenter real-wor': ['13', '19.8'] (van 18) niet in het abstract.",
+   "veld": "latest[2]",
+   "url": "https://link.springer.com/article/10.1007/s44343-026-00045-3"
+  },
+  {
+   "id": "6ff39374e6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Samenvatting van 'Retrograde transileal conduit stent placement for obstructed uropathy: success of primary ': ['0012', '0022', '0023', '0032', '24'] (van 16) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/"
+  },
+  {
+   "id": "63ccc6cc6e",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Samenvatting van 'Treating benign ureteroenteric strictures: 27-year experience comparing endourological tec': ['0.17', '0.36', '0.74', '26.7', '36.4', '42.2'] (van 33) niet in het abstract.",
+   "veld": "core[4]",
+   "url": "https://link.springer.com/article/10.1007/s00345-018-2475-4"
+  },
+  {
+   "id": "3c6f9778e6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Samenvatting van 'Robotic-assisted ureteroenteric reimplantation for ureteroenteric stricture after radical ': ['0032', '0110', '0840', '0895', '0950', '16', '42.4', '95'] (van 27) niet in het abstract.",
+   "veld": "latest[2]",
+   "url": "https://link.springer.com/article/10.1007/s11701-025-02502-2"
+  },
+  {
+   "id": "d83ae91e46",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Samenvatting van 'Case report. Endo-ureterale ballonkatheter bij urinelekkage en ureterstricturen na urinede': ['12', '15', '18', '20'] (van 4) niet in het abstract.",
+   "veld": "latest[3]",
+   "url": "https://link.springer.com/article/10.1007/s13629-017-0173-4"
+  },
+  {
+   "id": "d4d9841012",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ablatie",
+   "wat": "Samenvatting van 'Thermal ablation versus surgical resection of small-size colorectal liver metastases (COLL': ['0.0001', '0.69', '0.83', '1.05', '1.3', '1.58', '10', '28.9'] (van 21) niet in het abstract.",
+   "veld": "core[0]",
+   "url": "https://doi.org/10.1016/S1470-2045(24)00660-0"
+  },
+  {
+   "id": "0783a527f5",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ablatie",
+   "wat": "Samenvatting van 'Radiofrequency and Microwave Ablation Compared to Systemic Chemotherapy and to Partial Hep': ['0.38', '0.58', '0.84', '0.88', '1.24', '1.35', '1.78', '1.84', '1824', '2.33', '35.9', '8.9', '95'] (van 16) niet in het abstract.",
+   "veld": "core[1]",
+   "url": "https://link.springer.com/article/10.1007/s00270-018-1959-3"
+  },
+  {
+   "id": "ce8dd9af39",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ablatie",
+   "wat": "Samenvatting van 'Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase': ['16.8', '40004', '9.9'] (van 10) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://doi.org/10.1093/jnci/djx015"
+  },
+  {
+   "id": "888d72123d",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ablatie",
+   "wat": "Samenvatting van '3D Quantitative Ablation Margins for Prediction of Ablation Site Recurrence After Stereota': ['10', '2.4'] (van 5) niet in het abstract.",
+   "veld": "latest[6]",
+   "url": "https://doi.org/10.3389/fonc.2021.757167"
+  },
+  {
+   "id": "655cfd0d6a",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ablatie",
+   "wat": "Samenvatting van 'Local Treatment of Colorectal Liver Metastases in the Presence of Extrahepatic Disease: Su': ['1.03', '1.48', '1.98', '2.12'] (van 11) niet in het abstract.",
+   "veld": "latest[10]",
+   "url": "https://doi.org/10.3390/cancers16061098"
+  },
+  {
+   "id": "0b7a7cc4de",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ire",
+   "wat": "Samenvatting van 'Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporation, and Stereotacti': ['26', '27', '39'] (van 8) niet in het abstract.",
+   "veld": "core[1]",
+   "url": "https://link.springer.com/article/10.1007/s11912-022-01248-6"
+  },
+  {
+   "id": "4ed51ce8ad",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "desmoid-cryo",
+   "wat": "Samenvatting van 'Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis': ['214', '234'] (van 7) niet in het abstract.",
+   "veld": "core[1]",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657"
+  },
+  {
+   "id": "8c588e540a",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "effusie-drainage",
+   "wat": "Samenvatting van 'Talc pleurodesis versus indwelling pleural catheter among patients with malignant pleural ': ['0.0001', '0.02', '0.11', '0.14', '0.8', '1.03', '1.26', '1.56', '1.82', '1.92', '12', '200', '203', '3.24', '403', '5.78', '56.4', '88', '95'] (van 21) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://link.springer.com/article/10.1186/s12957-020-01940-6"
+  },
+  {
+   "id": "067e25aa34",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "effusie-drainage",
+   "wat": "Samenvatting van 'Aggressive versus symptom-guided drainage of malignant pleural effusion via indwelling ple': ['11.4', '37.2'] (van 5) niet in het abstract.",
+   "veld": "core[5]",
+   "url": "https://doi.org/10.1016/S2213-2600(18)30288-1"
+  },
+  {
+   "id": "5c6db7b7aa",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "effusie-drainage",
+   "wat": "Samenvatting van 'Risk factors associated with complications of palliative drainage of ascites with tunneled': ['1.8', '100', '2.2', '21.1', '26.6', '36.4', '42.1', '43', '43.9', '8.8'] (van 13) niet in het abstract.",
+   "veld": "latest[2]",
+   "url": "https://journals.sagepub.com/doi/10.1177/17562848241310183"
+  },
+  {
+   "id": "100c358ae6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "gastrostomie",
+   "wat": "Samenvatting van 'A randomized trial comparing percutaneous endoscopic gastrostomy (PEG) and radiologically ': ['12', '13', '14.5', '25', '27', '29', '40', '53', '55'] (van 20) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://journals.sagepub.com/doi/full/10.1177/14574969231156354"
+  },
+  {
+   "id": "a0035780e9",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "gastrostomie",
+   "wat": "Samenvatting van 'Metastasis to gastrostomy sites from upper aerodigestive tract malignancies: a systematic ': ['0.15', '0.29', '0.4', '0.5', '0.55', '0.56', '0.7', '0.79'] (van 15) niet in het abstract.",
+   "veld": "core[3]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31926149/"
+  },
+  {
+   "id": "9b850f50a1",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "gastrostomie",
+   "wat": "Samenvatting van 'Short- and Long-Term Outcomes and Catheter Durability After Venting Percutaneous Transesop': ['100', '41', '91.1'] (van 11) niet in het abstract.",
+   "veld": "latest[0]",
+   "url": "https://journals.sagepub.com/doi/10.1177/08465371261437627"
+  },
+  {
+   "id": "080caf000e",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-ablatie",
+   "wat": "Samenvatting van 'Efficacy of microwave ablation versus radiofrequency ablation for the treatment of hepatoc': ['0.27', '0.66', '1.62', '3.94'] (van 12) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29503247/"
+  },
+  {
+   "id": "5eba631b25",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-ablatie",
+   "wat": "Samenvatting van 'Adjuvant sorafenib for hepatocellular carcinoma after resection or ablation (STORM): a pha': ['1134', '33.3', '33.7'] (van 14) niet in het abstract.",
+   "veld": "core[6]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26361969/"
+  },
+  {
+   "id": "920938eccc",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-ablatie",
+   "wat": "Samenvatting van 'Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for ': ['3.6', '47'] (van 19) niet in het abstract.",
+   "veld": "latest[3]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y"
+  },
+  {
+   "id": "fa58c6bf8d",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Sorafenib in combination with transarterial chemoembolisation in patients with unresectabl': ['0.94', '0.99'] (van 5) niet in het abstract.",
+   "veld": "core[4]",
+   "url": "https://doi.org/10.1016/S2468-1253(17)30156-5"
+  },
+  {
+   "id": "3cdbef2b01",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Lenvatinib Combined With Transarterial Chemoembolization as First-Line Treatment for Advan': ['20.8', '45.9'] (van 5) niet in het abstract.",
+   "veld": "core[5]",
+   "url": "https://doi.org/10.1200/JCO.22.00392"
+  },
+  {
+   "id": "3f3d82e3c6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Safety, efficacy, and survival of different transarterial chemoembolization techniques in ': ['0.44', '82.2', '95.2', '96.4'] (van 7) niet in het abstract.",
+   "veld": "latest[1]",
+   "url": "https://link.springer.com/article/10.1007/s00432-024-05722-5"
+  },
+  {
+   "id": "802cbf585b",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'High-concentration doxorubicin in cTACE: a retrospective cohort study of efficacy and safe': ['1.27', '1.35', '106', '12.7', '5.9', '51', '55', '57', '7.3'] (van 19) niet in het abstract.",
+   "veld": "latest[2]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00022-2"
+  },
+  {
+   "id": "47f2cd4054",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Durvalumab with or without bevacizumab with transarterial chemoembolisation in hepatocellu': ['0.77', '8.2'] (van 5) niet in het abstract.",
+   "veld": "latest[4]",
+   "url": "https://doi.org/10.1016/S0140-6736(24)02551-0"
+  },
+  {
+   "id": "978679c2bd",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tare",
+   "wat": "Samenvatting van 'Efficacy and safety of selective internal radiation therapy versus sorafenib in locally ad': ['0.18', '0042', '11.6', '40.7', '459', '63', '9.9'] (van 8) niet in het abstract.",
+   "veld": "latest[1]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29129443/"
+  },
+  {
+   "id": "899c5f72ee",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tare",
+   "wat": "Samenvatting van 'Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit': ['14', '16.1', '18.3'] (van 15) niet in het abstract.",
+   "veld": "latest[4]",
+   "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5"
+  },
+  {
+   "id": "a2f6cd93a7",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Samenvatting van 'Efficacy and Safety of the Melphalan/Hepatic Delivery System in Patients with Unresectable': ['13.9', '16.8', '17.7', '17.9', '25.3', '28.6', '29.5', '32.6', '33.7', '37.4', '43', '54.7', '72', '73.6', '81.1'] (van 30) niet in het abstract.",
+   "veld": "core[0]",
+   "url": "https://link.springer.com/article/10.1245/s10434-024-15293-x"
+  },
+  {
+   "id": "ff2e56262b",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Samenvatting van 'An Open-label, Randomized Study of Melphalan/Hepatic Delivery System Versus Best Alternati': ['34.4', '5.6', '85.4'] (van 18) niet in het abstract.",
+   "veld": "core[1]",
+   "url": "https://link.springer.com/article/10.1245/s10434-025-17231-x"
+  },
+  {
+   "id": "ca39b22fc1",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Samenvatting van 'Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan': ['10.3', '13', '13.7', '212', '26.3', '59.4', '7.7', '95'] (van 16) niet in het abstract.",
+   "veld": "core[5]",
+   "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9"
+  },
+  {
+   "id": "f7440743c6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Samenvatting van 'Subgroup analyses of the phase 3 FOCUS study of melphalan/hepatic delivery system in patie': ['20.5', '20.8', '35.3', '37.5'] (van 14) niet in het abstract.",
+   "veld": "latest[1]",
+   "url": "https://link.springer.com/article/10.1007/s00432-025-06291-x"
+  },
+  {
+   "id": "957d652901",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "long-ablatie",
+   "wat": "Samenvatting van 'Survival Rates after Thermal Ablation versus Stereotactic Radiation Therapy for Stage 1 No': ['0.69', '27732'] (van 10) niet in het abstract.",
+   "veld": "core[5]",
+   "url": "https://pubs.rsna.org/doi/10.1148/radiol.2018180979"
+  },
+  {
+   "id": "18e6e90137",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Samenvatting van 'Management of Postoperative Lymphoceles After Lymphadenectomy: Percutaneous Catheter Drain': ['46', '64'] (van 10) niet in het abstract.",
+   "veld": "core[0]",
+   "url": "https://doi.org/10.1007/s00270-012-0375-3"
+  },
+  {
+   "id": "4cf984fa0b",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Samenvatting van 'Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade': ['13', '15'] (van 9) niet in het abstract.",
+   "veld": "core[1]",
+   "url": "https://doi.org/10.1186/s42155-022-00332-z"
+  },
+  {
+   "id": "48867e55c3",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Samenvatting van 'Percutaneous Sclerotherapy of Postoperative Lymphoceles: A Systematic Review and Meta-anal': ['15', '16'] (van 12) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://link.springer.com/article/10.1007/s00270-026-04371-0"
+  },
+  {
+   "id": "85f8866729",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "net-embolisatie",
+   "wat": "Samenvatting van 'Trans-arterial embolization versus chemoembolization for neuroendocrine liver metastases: ': ['10.7', '29.3'] (van 10) niet in het abstract.",
+   "veld": "latest[3]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39271375/"
+  },
+  {
+   "id": "97fa4a8d34",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "neurolyse",
+   "wat": "Samenvatting van 'Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in ': ['0.01', '0.1', '0.26', '0.46', '0.93'] (van 8) niet in het abstract.",
+   "veld": "core[0]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/"
+  },
+  {
+   "id": "7f1eac45e0",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "neurolyse",
+   "wat": "Samenvatting van 'Randomized, double-blind, controlled trial of early endoscopic ultrasound-guided celiac pl': ['0.01', '96'] (van 3) niet in het abstract.",
+   "veld": "core[4]",
+   "url": "https://doi.org/10.1200/JCO.2010.32.2750"
+  },
+  {
+   "id": "34a8dd2c08",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "pve",
+   "wat": "Samenvatting van 'Future liver remnant hypertrophy and postoperative outcomes: segmental versus main right p': ['25.3', '71'] (van 9) niet in het abstract.",
+   "veld": "latest[0]",
+   "url": "https://cvirendovasc.springeropen.com/articles/10.1186/s42155-025-00537-y"
+  },
+  {
+   "id": "bbade1856f",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "pve",
+   "wat": "Samenvatting van 'Liver regeneration after portal and hepatic vein embolization improves overall survival co': ['2.5', '3.5'] (van 9) niet in het abstract.",
+   "veld": "latest[3]",
+   "url": "https://doi.org/10.1093/bjs/znae087"
+  },
+  {
+   "id": "170cf066bb",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "rcc-ablatie",
+   "wat": "Samenvatting van 'Percutaneous Cryoablation for Stage 1 Renal Cell Carcinoma: Outcomes from a 10-year Prospe': ['13090', '134', '3.7', '6645'] (van 13) niet in het abstract.",
+   "veld": "core[6]",
+   "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.2020192325"
+  },
+  {
+   "id": "4851775dc5",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "rcc-ablatie",
+   "wat": "Samenvatting van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer': ['14', '24'] (van 7) niet in het abstract.",
+   "veld": "latest[4]",
+   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w"
+  },
+  {
+   "id": "b05621f1ec",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "rcc-ablatie",
+   "wat": "Samenvatting van 'Percutaneous Ablation of T1 Renal Masses: Comparative Local Control and Complications afte': ['82', '90', '93.1', '97.9'] (van 11) niet in het abstract.",
+   "veld": "latest[5]",
+   "url": "https://doi.org/10.3390/diagnostics13193059"
+  },
+  {
+   "id": "546d337be7",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "rcc-ablatie",
+   "wat": "Samenvatting van 'MulticentRe rEal World outcomes of IrReversible Electroporation for complex small kiDney c': ['15.5', '88', '91', '98'] (van 22) niet in het abstract.",
+   "veld": "latest[8]",
+   "url": "https://link.springer.com/article/10.1007/s44343-026-00049-z"
+  },
+  {
+   "id": "64d0c074c0",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "rcc-ablatie",
+   "wat": "Samenvatting van 'Partial Nephrectomy versus Percutaneous Cryoablation of Small Renal Cell Carcinomas: A Com': ['0.15', '0.48', '0.98'] (van 10) niet in het abstract.",
+   "veld": "latest[11]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842025/"
+  },
+  {
+   "id": "da9586fb42",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "thyroid-ablatie",
+   "wat": "Samenvatting van 'Microwave Ablation for Papillary Thyroid Microcarcinoma with and without US-detected Capsu': ['0.18', '0.38', '0.82', '0.98', '39'] (van 13) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://pubs.rsna.org/doi/10.1148/radiol.220661"
+  },
+  {
+   "id": "8f8b8903d7",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "tumorbloeding",
+   "wat": "Samenvatting van 'Embolization for acute nonvariceal bleeding of upper and lower gastrointestinal tract: a s': ['1.13', '27', '5.6', '783', '9.77'] (van 15) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://link.springer.com/article/10.1186/s42155-023-00360-3"
+  },
+  {
+   "id": "7beb5be145",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "urineweg-drainage",
+   "wat": "Samenvatting van 'Predicting the failure of retrograde ureteral stent insertion for managing malignant urete': ['30', '34.7', '66.7', '70', '87.5'] (van 9) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://www.spandidos-publications.com/10.3892/ol.2015.3961"
+  },
+  {
+   "id": "e740fe09ed",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "urineweg-drainage",
+   "wat": "Samenvatting van 'Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant ': ['0.00001', '0.0004', '0.48', '0.93', '0.94', '18'] (van 9) niet in het abstract.",
+   "veld": "core[6]",
+   "url": "https://doi.org/10.1016/j.urology.2024.05.042"
+  },
+  {
+   "id": "527cf78376",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "urineweg-drainage",
+   "wat": "Samenvatting van 'Outcomes of nephrostomy and double J stent in malignant ureteral obstruction in the Palest': ['27.4', '3.2', '33', '4.8', '50', '6.5', '75'] (van 13) niet in het abstract.",
+   "veld": "latest[1]",
+   "url": "https://link.springer.com/article/10.1186/s12894-024-01640-3"
+  },
+  {
+   "id": "a2c711a3c6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "vcs-stent",
+   "wat": "Samenvatting van 'Endovascular Stenting in Superior Vena Cava Syndrome: A Systematic Review and Meta-analysi': ['24', '54'] (van 17) niet in het abstract.",
+   "veld": "core[0]",
+   "url": "https://link.springer.com/article/10.1007/s00270-022-03178-z"
+  },
+  {
+   "id": "1e69f46daf",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "vertebroplastiek",
+   "wat": "Samenvatting van 'Balloon kyphoplasty in malignant spinal fractures: a systematic review and meta-analysis': ['306', '741'] (van 3) niet in het abstract.",
+   "veld": "core[4]",
+   "url": "https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-8-12"
+  },
+  {
+   "id": "59dd4403b5",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-ablatie",
+   "wat": "Samenvatting van 'Microwave ablation combined with cementoplasty under real-time temperature monitoring in t': ['178.5', '24', '43.9'] (van 9) niet in het abstract.",
+   "veld": "latest[5]",
+   "url": "https://link.springer.com/article/10.1186/s12891-022-05999-y"
+  },
+  {
+   "id": "87808cd05d",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-embolisatie",
+   "wat": "Samenvatting van 'The role of preoperative transarterial embolization in spinal tumors: a large single-cente': ['0.28', '0.64'] (van 8) niet in het abstract.",
+   "veld": "core[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23218826/"
+  },
+  {
+   "id": "01db0baa94",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-embolisatie",
+   "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases: single-blind, random': ['0031', '0041', '0270'] (van 12) niet in het abstract.",
+   "veld": "core[3]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25636672/"
+  },
+  {
+   "id": "9642a8005c",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-embolisatie",
+   "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases originating from non-': ['0.32', '441'] (van 7) niet in het abstract.",
+   "veld": "latest[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35263662/"
+  },
+  {
+   "id": "58ad7c5739",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "adrenal-ablatie",
+   "wat": "Resultaatregel zonder getal: Meta-analyses ondersteunen een hoge lokale controle en een gunstige overleving bij geselecteerde patiënten (JVIR 2020; systematische review ",
+   "veld": "results[1]"
+  },
+  {
+   "id": "96a007ff66",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "adrenal-ablatie",
+   "wat": "Resultaatregel zonder getal: Intraprocedurele hypertensieve events komen voor en zijn te beheersen met alfa-blokkade en drukmonitoring (catecholamine-surge; JVIR 2016).",
+   "veld": "results[2]"
+  },
+  {
+   "id": "839d1461b7",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "adrenal-ablatie",
+   "wat": "Resultaatregel zonder getal: Bijniersparend, met behoud van functie bij unilaterale behandeling.",
+   "veld": "results[4]"
+  },
+  {
+   "id": "0653d520de",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "bc-cryo",
+   "wat": "Resultaatregel zonder getal: Gunstige langetermijnuitkomsten in de FROST-trial (6-jaars; Ann Surg Oncol 2025).",
+   "veld": "results[2]"
+  },
+  {
+   "id": "759a189a82",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "bc-cryo",
+   "wat": "Resultaatregel zonder getal: Goed verdragen en borstsparend, met hoge patiënttevredenheid en een goed cosmetisch resultaat.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "a81ac26ed9",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-ablatie",
+   "wat": "Resultaatregel zonder getal: Bruikbaar als herhaalbare lokale behandeling bij recidief na resectie.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "81750e1edc",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-arterieel",
+   "wat": "Resultaatregel zonder getal: Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023).",
+   "veld": "results[2]"
+  },
+  {
+   "id": "fee40cc3eb",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-arterieel",
+   "wat": "Resultaatregel zonder getal: TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "c789e16db3",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel zonder getal: Endobiliaire RFA plus stent verbetert de stent-doorgankelijkheid en geeft een overlevingsvoordeel ten opzichte van stent alleen (meta-analys",
+   "veld": "results[0]"
+  },
+  {
+   "id": "4a5b7772fc",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel zonder getal: In een gerandomiseerde studie verlengde endoscopische RFA de overleving bij niet-resectabel extrahepatisch CCA (Yang et al., Endoscopy 2018)",
+   "veld": "results[1]"
+  },
+  {
+   "id": "0c5d9726f8",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel zonder getal: Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst in oudere series.",
+   "veld": "results[2]"
+  },
+  {
+   "id": "c7185d92da",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel zonder getal: Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "2f1ab7d54b",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "crc-ablatie",
+   "wat": "Resultaatregel zonder getal: Minder complicaties, lagere mortaliteit en een kortere opnameduur dan resectie (COLLISION; van der Lei et al., Lancet Oncol 2025).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "3834dfecdb",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "crc-ire",
+   "wat": "Resultaatregel zonder getal: De laesies die met IRE worden behandeld zijn per definitie de moeilijkste; de lokale controle is daarom niet af te zetten tegen die van ther",
+   "veld": "results[4]"
+  },
+  {
+   "id": "a9db1d3757",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "ect",
+   "wat": "Resultaatregel zonder getal: Hoge lokale respons bij thoraxwand-recidief van mammacarcinoom in multicentrische series.",
+   "veld": "results[1]"
+  },
+  {
+   "id": "abffbe6c7d",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "ect",
+   "wat": "Resultaatregel zonder getal: Goede respons bij cutane melanoommetastasen in een systematische review en meta-analyse.",
+   "veld": "results[2]"
+  },
+  {
+   "id": "4af8635cc9",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "ect",
+   "wat": "Resultaatregel zonder getal: Snelle pijn- en symptoomverlichting met een gunstig veiligheidsprofiel.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "f8cc671e17",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel zonder getal: Overleving vergelijkbaar met resectie bij kleine HCC; recidiefvrije en totale overleving niet significant verschillend (SURF-trial; Takayama",
+   "veld": "results[0]"
+  },
+  {
+   "id": "9cfed36d10",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel zonder getal: Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "5aa22dfb55",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel zonder getal: Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA v",
+   "veld": "results[2]"
+  },
+  {
+   "id": "e0c4e74956",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel zonder getal: Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "094374a2d6",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel zonder getal: Behoud van leverfunctie en lage morbiditeit ten opzichte van resectie.",
+   "veld": "results[4]"
+  },
+  {
+   "id": "ff9ba8e49e",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel zonder getal: Overlevingswinst van TACE ten opzichte van ondersteunende zorg bij intermediair HCC (Llovet et al., Lancet 2002).",
+   "veld": "results[0]"
+  },
+  {
+   "id": "7e5588dede",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel zonder getal: DEB-TACE: vergelijkbare effectiviteit en betere verdraagbaarheid dan conventionele TACE (PRECISION V; Lammer et al., CVIR 2010).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "bede619127",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel zonder getal: Objectieve tumorrespons bij een groot deel van de patiënten; herhaalbaar bij respons.",
+   "veld": "results[2]"
+  },
+  {
+   "id": "8c354b09d6",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel zonder getal: Kan downstaging of bridging naar levertransplantatie mogelijk maken.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "bf4d1f6497",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "hcc-tare",
+   "wat": "Resultaatregel zonder getal: Doorgaans goed verdragen, met minder post-embolisatiesyndroom dan TACE.",
+   "veld": "results[4]"
+  },
+  {
+   "id": "5c3f2efb55",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "ire-pancreas",
+   "wat": "Resultaatregel zonder getal: Cohortstudies suggereren een overlevingswinst van IRE bovenop chemotherapie ten opzichte van chemotherapie alleen (Martin et al., Ann Surg).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "0a537e0705",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "long-ablatie",
+   "wat": "Resultaatregel zonder getal: RFA bevestigd veilig en effectief bij long-maligniteiten (RAPTURE; Lencioni et al., Lancet Oncol 2008).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "92cbd5bcc1",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "lymfe-interventies",
+   "wat": "Resultaatregel zonder getal: Ernstige complicaties zijn zeldzaam (in beide series één geval).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "a946734e82",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel zonder getal: Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "1fad892244",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "net-embolisatie",
+   "wat": "Resultaatregel zonder getal: Lever-progressievrije overleving gelijk voor bland embolisatie (TAE) en chemo-embolisatie (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0,2).",
+   "veld": "results[0]"
+  },
+  {
+   "id": "004baa7d20",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "net-embolisatie",
+   "wat": "Resultaatregel zonder getal: Hoge symptomatische respons bij functionele NET (carcinoïdsyndroom).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "f8674f83f6",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "pve",
+   "wat": "Resultaatregel zonder getal: Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "afbcf5838a",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "vertebroplastiek",
+   "wat": "Resultaatregel zonder getal: Gecombineerde RFA en cementaugmentatie: significante en aanhoudende pijnvermindering bij spinale metastasen (meta-analyse, N Am Spine Soc J ",
+   "veld": "results[2]"
+  },
+  {
+   "id": "7294dc57c4",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "vertebroplastiek",
+   "wat": "Resultaatregel zonder getal: Gunstig veiligheidsprofiel; cementlekkage komt voor maar is meestal asymptomatisch.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "002f67e9ef",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel zonder getal: Gecombineerde RFA en cementaugmentatie: significante, aanhoudende pijnvermindering met een gunstig veiligheidsprofiel (meta-analyse, N Am Sp",
+   "veld": "results[0]"
+  },
+  {
+   "id": "8c8358104d",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel zonder getal: RFA met augmentatie geeft een hoge lokale controle in prospectieve series (AJNR 2018).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "37ff8148ae",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "wervel-embolisatie",
+   "wat": "Resultaatregel zonder getal: Significant lager intraoperatief bloedverlies na preoperatieve embolisatie van hypervasculaire wervelmetastasen (systematische review en met",
+   "veld": "results[0]"
+  },
+  {
+   "id": "0ab93cd81c",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "wervel-embolisatie",
+   "wat": "Resultaatregel zonder getal: Het voordeel is vooral aangetoond bij angiografisch hypervasculaire tumoren, niet bij hypovasculaire (meta-analyse).",
+   "veld": "results[1]"
+  },
+  {
+   "id": "53640a5ad2",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "wervel-embolisatie",
+   "wat": "Resultaatregel zonder getal: Palliatieve embolisatie kan pijn en lokale tumorlast verminderen.",
+   "veld": "results[2]"
+  },
+  {
+   "id": "b719d9ece3",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "wervel-embolisatie",
+   "wat": "Resultaatregel zonder getal: Doorgaans goed verdragen, met een post-embolisatiesyndroom als meest voorkomende bijwerking.",
+   "veld": "results[3]"
+  },
+  {
+   "id": "39e6d0324e",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "bot-ablatie",
+   "wat": "Nieuwste publicatie is 14 maanden oud (202510)."
+  },
+  {
+   "id": "ef188857bd",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "conduit-enkelj",
+   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
+  },
+  {
+   "id": "e2c6fc6de1",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "crc-ire",
+   "wat": "Nieuwste publicatie is 24 maanden oud (202412)."
+  },
+  {
+   "id": "8ad94c8284",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "desmoid-cryo",
+   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
+  },
+  {
+   "id": "6082804ca7",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "ect",
+   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
+  },
+  {
+   "id": "14ea2e1ecc",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "ect-wervel",
+   "wat": "Nieuwste publicatie is 15 maanden oud (202509)."
+  },
+  {
+   "id": "351769d8fa",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "lymfe-interventies",
+   "wat": "Nieuwste publicatie is 30 maanden oud (202406)."
+  },
+  {
+   "id": "ce1aac6ca4",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "neurolyse",
+   "wat": "Nieuwste publicatie is 50 maanden oud (202210)."
+  },
+  {
+   "id": "1882217373",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "pve",
+   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
+  },
+  {
+   "id": "c870b752a4",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "urineweg-drainage",
+   "wat": "Nieuwste publicatie is 26 maanden oud (202410)."
+  },
+  {
+   "id": "7de5023458",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "vcs-stent",
+   "wat": "Nieuwste publicatie is 13 maanden oud (202511)."
+  },
+  {
+   "id": "0ffa20b2c9",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "vertebroplastiek",
+   "wat": "Nieuwste publicatie is 33 maanden oud (202403)."
+  },
+  {
+   "id": "f299dd7d04",
+   "prioriteit": 3,
+   "soort": "verouderd",
+   "kaart": "wervel-embolisatie",
+   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
+  }
+ ]
+}

@@ -1,0 +1,843 @@
+{
+ "uitleg": "Belastingprofiel per kaart: wat de behandeling voor de patient en het ziekenhuis betekent. Vier vaste velden, elk met een waarde uit een vaste lijst, een korte toelichting en een bron (DOI of URL) waar de waarde letterlijk in staat. Geen bron, dan leeg laten: een lege waarde wordt op de site niet getoond. De kaartenronde vult dit aan (taak belasting_invullen).",
+ "waarden": {
+  "opname": [
+   "dagbehandeling",
+   "1 nacht",
+   "2-3 nachten",
+   "langer"
+  ],
+  "verdoving": [
+   "lokaal",
+   "sedatie",
+   "narcose",
+   "wisselend"
+  ],
+  "herstel": [
+   "binnen enkele dagen",
+   "1-2 weken",
+   "langer"
+  ],
+  "herhaalbaar": [
+   "ja",
+   "beperkt",
+   "nee"
+  ]
+ },
+ "kaarten": {
+  "crc-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "net-embolisatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "vertebroplastiek": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "rcc-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "desmoid-cryo": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "hcc-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "hcc-tace": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "hcc-tare": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "pve": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "cca-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "cca-arterieel": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "cca-biliair": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "bc-cryo": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "wervel-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "wervel-embolisatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "adrenal-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "long-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "ire-pancreas": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "ect": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "ect-wervel": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "crc-tare": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "crc-ire": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "bot-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "thyroid-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "effusie-drainage": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "urineweg-drainage": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "vcs-stent": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "neurolyse": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "tumorbloeding": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "conduit-enkelj": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "leverperfusie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "bc-lever": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "biopsie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "gastrostomie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "lymfe-interventies": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "lymfocele": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  },
+  "sarcoom-lokaal": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   }
+  }
+ }
+}

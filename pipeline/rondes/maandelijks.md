@@ -15,6 +15,13 @@ ze maakt wat er staat beter.
    publicaties aanvullen, maximaal 25 per ronde.
 4. Dode links: `data/bronnen/links.json` (elke zondag alle links). Vervang elke
    link met `keer` van 2 of meer door de DOI-link of de nieuwe plek.
+5a. Lees `data/controle.json` en `data/uitkomsten.json`. Meld in het overzicht het
+   aandeel resultaatregels met status `geverifieerd` en hoe dat veranderde sinds
+   vorige maand (sla het getal op in `status.json` onder `rondes.maand.geverifieerd`).
+   Handel de oudste taken van soort `getal_herleiden` af, tot twintig.
+5b. Lees `data/leerstatistiek.json`: meld bladen bij `schrap_kandidaten` en de
+   meest voorkomende afwijsredenen. Past de PubMed-zoekvraag of het filter in
+   `pipeline/bronnen.json` beter, pas het dan aan en meld het.
 5. Steekproef op juistheid: kies tien willekeurige getallen uit `bl`, `pos` en
    `results` van verschillende kaarten en controleer ze opnieuw tegen het abstract
    van de bron in `data/bronnen/abstracts.json`. Wijkt er een af, corrigeer het en meld het; vind je er twee of

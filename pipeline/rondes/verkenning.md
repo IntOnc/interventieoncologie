@@ -29,6 +29,9 @@ Gebruik ook de uitvoer van de sneeuwbal-Action: `data/tijdschriften-kandidaten.j
 stap 2, en de kandidaten in `data/kandidaten.json` zonder passende kaart of met
 een onderwerp dat geen kaart heeft voor stap 3.
 
+Kijk ook in `data/leerstatistiek.json` naar `schrap_kandidaten`: bladen met
+minstens 15 besluiten en geen enkele opname. Meld ze onder SCHRAPPEN.
+
 ## 2. Nieuwe tijdschriften
 
 Een blad uit stap 1, uit `data/tijdschriften-kandidaten.json` of uit

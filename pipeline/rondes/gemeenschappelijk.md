@@ -66,6 +66,38 @@ toestemming hoeft te geven.
 - `data/bronnen/integriteit.json` en `data/bronnen/links.json` (zondag
   ververst): teruggetrokken publicaties op de site en links die niet meer werken.
 
+Na elke ophaalronde en na elke wijziging van `content.json` draait een tweede
+Action (`pipeline/slim.py`, zonder netwerk) die er een database van maakt:
+
+- `data/taken.json`: de takenlijst, belangrijkste eerst. Prioriteit 1 = vandaag
+  (teruggetrokken artikel, trialresultaat verschenen, richtlijn herzien, sterk
+  verbonden nieuwe RCT of meta-analyse). Een taak verdwijnt vanzelf als de
+  aanleiding weg is. Bekijk je een taak en laat je het bewust zo, zet dan
+  `{"id": "...", "datum": "JJJJ-MM-DD", "reden": "..."}` in
+  `pipeline/taken-afgehandeld.json` (bij een getal: waar het in de volledige tekst staat).
+- `data/controle.json`: zelfcontrole. Getallen op de site die niet in het abstract
+  van de bron staan, Nederlandse en Engelse tekst met verschillende getallen,
+  resultaatregels zonder herkenbare bron, verouderde kaarten.
+- `data/uitkomsten.json`: elke resultaatregel als record (kaart, bron, soort
+  uitkomst, tijdstip, getallen, status `geverifieerd` als alle kerngetallen in het
+  abstract van de bron staan).
+- `data/netwerk.json`: welke site-publicaties elkaar citeren, welke resultaatregels
+  op een publicatie steunen, waarop richtlijnen steunen; `gewicht` = hoe dragend
+  een publicatie is. Raakt een nieuwe studie een publicatie met hoog gewicht, kijk
+  dan extra goed of een getal op de kaart moet veranderen.
+- `data/leerstatistiek.json`: per tijdschrift, groep en route hoeveel er is
+  beoordeeld en opgenomen. De ophaalronde weegt hiermee; bladen die nooit iets
+  opleveren staan bij `schrap_kandidaten`.
+
+In `nieuw.json` staan sinds deze laag ook `citeert_site` (site-publicaties die het
+item aanhaalt), `kaart_scores` (koppeling op inhoud) en `lijkt_op` (sterke
+gelijkenis met een publicatie op de site: zelfde cohort, update of dubbele
+publicatie; neem dan hooguit de nieuwste op en noem het in de samenvatting).
+
+`pipeline/belasting.json` houdt per kaart het belastingprofiel bij: opname,
+verdoving, herstel en herhaalbaarheid, elk met een waarde uit de vaste lijst en
+een bron waarin die waarde letterlijk staat. Geen bron, dan leeg.
+
 De Action volgt de tijdschriften in `pipeline/bronnen.json` (de machineleesbare
 versie van paragraaf 3) en de PubMed-zoekvraag daarin. Een tijdschrift toevoegen
 doe je in dat bestand; paragraaf 3 houd je gelijk.
@@ -160,6 +192,13 @@ gastrostomy, neurolysis, celiac plexus, lymphatic, thoracic duct, pleural cathet
 stent bij een maligne indicatie. Gewone radiotherapie zonder interventieradiologische
 component hoort er niet in, tenzij het de vergelijkingsarm van een kaart is.
 
+## 3b. Takenlijst eerst
+
+Begin elke ronde met `data/taken.json`. Neem de taken met prioriteit 1 die bij je
+ronde passen (zie het bestand van je ronde), daarna die met prioriteit 2. Pas als
+die op zijn, ga je aan het eigen werk van de ronde. Noem in het overzicht welke
+taken je afhandelde.
+
 ## 4. Filteren en verifieren
 
 Sla over wat al op de kaart staat (titel en genormaliseerde link: https, www en
@@ -169,6 +208,15 @@ diermodellen, fantoomstudies en publicaties waarvan de cijfers niet te
 verifieren zijn. Rangschik: richtlijnwijziging, dan iets dat een bestaand getal
 tegenspreekt, dan gerandomiseerde trials, dan meta-analyses, dan cohortstudies.
 Past iets bij geen enkele kaart, dan is het een mogelijke nieuwe kaart.
+
+Vergelijkingen tussen behandelingen (ablatie tegenover chirurgie of SBRT) neem je
+alleen op uit studies die die vergelijking zelf maken: een gerandomiseerde trial,
+een vergelijkend cohort met correctie voor verschillen (propensity score) of een
+meta-analyse van zulke studies. Getallen van een chirurgische of radiotherapeutische
+serie zet je nooit als vergelijking naast een ablatieserie uit een andere studie;
+wel mogen ze apart staan als context, met hun eigen populatie erbij. Zoek
+vergelijkende studies even zorgvuldig uit waar ablatie slechter scoort als waar
+ze beter scoort.
 
 Zet elke beoordeelde DOI in `gezien.json`, ook wat je afwijst:
 `{"doi": "...", "titel": "...", "datum": "JJJJ-MM-DD", "kaart": "id of null", "besluit": "opgenomen | afgewezen | wacht_op_index | uitgesteld | nieuwe_kaart", "reden": "kort", "bron": "nieuw | kandidaten | trials | eigen"}`.

@@ -20,6 +20,12 @@ Schrijft naar data/bronnen/:
   signalen.json     (zaterdag) opkomende tijdschriften en onderwerpen buiten de site,
                     voor de verkenningsronde.
   verslag.json      wat er vannacht is opgehaald, per bron, met fouten.
+  historie.json     blijvend per DOI: tijdschrift, groep en routes, om van besluiten te leren.
+  verwijzingen.json (zondag) welke site-publicaties elkaar citeren, en waarop richtlijnen steunen.
+
+Kaarten worden op inhoud gekoppeld (TF-IDF over titel, trefwoorden, kernboodschap en
+abstracts van de kaart, pipeline/tekst.py). Items die sterk lijken op een publicatie
+die al op de site staat krijgen lijkt_op (zelfde cohort, update of dubbele publicatie).
 
 Gebruik: python3 pipeline/ophalen.py [--alles]   (--alles: ook de wekelijkse onderdelen)
 """
@@ -30,6 +36,7 @@ from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sneeuwbal import TERMEN, ONCO, OPZET, lees, norm_doi, kort  # noqa: E402
+import tekst  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BRON = os.path.join(ROOT, 'data', 'bronnen')
@@ -58,6 +65,12 @@ def haal(url, soort='json', pogingen=4, timeout=45, kop=None):
                 return data
         except urllib.error.HTTPError as e:
             if e.code in (400, 404, 410):
+                if e.code == 400:
+                    try:
+                        body = e.read()[:200].decode('utf-8', 'replace')
+                    except Exception:
+                        body = ''
+                    fout(f'400 bij {url[:120]}: {body}')
                 return None
             time.sleep(4 * (i + 1) + (20 if e.code == 429 else 0))
         except Exception:
@@ -216,7 +229,7 @@ def pubmed_details(ids):
 
 def openalex_per_doi(dois, extra_select=''):
     sel = ('id,doi,title,type,publication_date,publication_year,primary_location,abstract_inverted_index,ids,'
-           'cited_by_count,is_retracted,authorships' + extra_select)
+           'cited_by_count,is_retracted,authorships,referenced_works' + extra_select)
     uit = {}
     dois = [d for d in dois if d]
     for i in range(0, len(dois), 50):
@@ -246,7 +259,7 @@ def openalex_volg(veld, ids, sinds):
     return uit
 
 
-def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, site_dois):
+def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, site_dois, slim):
     pad = os.path.join(BRON, 'nieuw.json')
     oud = lees(pad, {'items': []})
     gezien_doi = {norm_doi(g.get('doi')) for g in gezien if g.get('doi')}
@@ -368,15 +381,47 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
             if it.get('pmid') == p['pmid'] and len(p['abstract']) > len(it.get('abstract') or ''):
                 it['abstract'] = p['abstract']
 
+    # site-publicaties die een item citeert (OpenAlex referenced_works)
     for it in items.values():
-        tekst = it['titel'] + ' ' + (it.get('abstract') or '')
-        it['kaarten'] = raad_kaarten(tekst, hints)
-        it['opzet'] = opzet_score(tekst)
+        w = oa.get(it.get('doi') or '')
+        if w:
+            refs = {kort(x) for x in w.get('referenced_works') or []}
+            it['citeert_site'] = sorted({slim['w_naar'][r] for r in refs if r in slim['w_naar']})
+    leer = slim['leer']
+    for it in items.values():
+        t = it['titel'] + ' ' + it['titel'] + ' ' + (it.get('abstract') or '')
+        best = slim['kaarten'].beste(t, top=3)
+        it['kaarten'] = [k for sc, k in best if sc >= max(0.06, best[0][0] * 0.6)] if best else []
+        it['kaart_scores'] = {k: sc for sc, k in best}
+        if not it['kaarten'] and it.get('citeert_site'):
+            it['kaarten'] = sorted({k for c in it['citeert_site'] for k in slim['pub_kaarten'].get(c, [])})[:3]
+        lijkt = slim['pubs'].beste(t, top=1)
+        if lijkt and lijkt[0][0] >= 0.45:
+            it['lijkt_op'] = {'publicatie': lijkt[0][1], 'gelijkenis': lijkt[0][0]}
+        else:
+            it.pop('lijkt_op', None)
+        it['opzet'] = opzet_score(t)
         it['richtlijn'] = bool(RICHTLIJN.search(it['titel']))
-        it['score'] = it['opzet'] + 2 * len(it['routes']) + (3 if it['groep'] == 'groep_a' else 0) + (2 if it['kaarten'] else 0) \
-            + (2 if it['richtlijn'] else 0) - (5 if it['groep'] == 'mega' else 0)
+        # leren: tijdschriften met minstens 15 besluiten wegen mee naar hun opname-aandeel
+        lt = (leer.get('tijdschrift') or {}).get(it.get('issn') or '')
+        leerpunten = 0
+        if lt and lt.get('beoordeeld', 0) >= 15:
+            leerpunten = round(6 * (lt['aandeel'] - 0.2), 1)
+        it['score'] = round(it['opzet'] + 2 * len(it['routes']) + (3 if it['groep'] == 'groep_a' else 0)
+                            + (2 if it['kaarten'] else 0) + (2 if it['richtlijn'] else 0)
+                            + 2 * min(len(it.get('citeert_site') or []), 5) + leerpunten
+                            - (5 if it['groep'] == 'mega' else 0), 1)
         if len(it.get('abstract') or '') > 4000:
             it['abstract'] = it['abstract'][:4000] + ' …'
+    # historie: blijvend per DOI waar een item vandaan kwam, om later van besluiten te leren
+    hpad = os.path.join(BRON, 'historie.json')
+    hist = lees(hpad, {})
+    for it in items.values():
+        if it.get('doi'):
+            h = hist.setdefault(it['doi'], {'eerst': it['eerst_gezien']})
+            h.update({'issn': it.get('issn'), 'tijdschrift': it.get('tijdschrift'), 'groep': it.get('groep'),
+                      'routes': sorted(set(h.get('routes', [])) | set(it['routes']))})
+    schrijf('historie.json', hist, compact=True)
     lijst_ = sorted(items.values(), key=lambda x: (-x['score'], x.get('eerst_gezien', '')))
     nieuw_vandaag = sum(1 for x in lijst_ if x['eerst_gezien'] == VANDAAG.isoformat())
     VERSLAG['bronnen']['nieuw_vandaag'] = nieuw_vandaag
@@ -396,12 +441,9 @@ def trials(content, verwacht, site_ncts):
             ncts.setdefault(n, set()).add((v.get('kaart') if isinstance(v, dict) else None) or 'verwacht')
     lijst_ = sorted(ncts)
     uit = []
-    velden = ('protocolSection.identificationModule.briefTitle,protocolSection.identificationModule.acronym,'
-              'protocolSection.statusModule,protocolSection.designModule.enrollmentInfo,'
-              'protocolSection.designModule.phases,hasResults')
     for i in range(0, len(lijst_), 100):
-        r = haal('https://clinicaltrials.gov/api/v2/studies?pageSize=100&filter.ids=' + ','.join(lijst_[i:i + 100])
-                 + '&fields=' + urllib.parse.quote(velden, safe=',.'))
+        r = haal('https://clinicaltrials.gov/api/v2/studies?format=json&pageSize=100&filter.ids=' + ','.join(lijst_[i:i + 100]),
+                 kop={'Accept': 'application/json'})
         for s in (r or {}).get('studies', []):
             ps = s.get('protocolSection', {})
             st = ps.get('statusModule', {})
@@ -526,8 +568,19 @@ def richtlijnen(site_urls):
 
 
 # ---------- 5. integriteit en links (wekelijks) ----------
-def integriteit(site_dois):
+def integriteit(site_dois, site_urls=()):
     oa = openalex_per_doi(sorted(site_dois))
+    # citatienetwerk binnen de site, en waarop richtlijnen met een DOI steunen
+    site_w = {kort(w.get('id')) for w in oa.values()}
+    verw = {'site': {}, 'richtlijnen': {}}
+    for d, w in oa.items():
+        refs = [kort(x) for x in w.get('referenced_works') or []]
+        verw['site'][kort(w.get('id'))] = sorted(set(refs) & site_w)
+    gl = {u for _, l, _, u in site_urls if l == 'guides'}
+    gdois = {doi: u for u in gl for doi in [norm_doi((re.search(r'(10\.\d{4,9}/[^\s?#"]+)', u) or [None])[0] or '')] if doi}
+    for d, w in openalex_per_doi(sorted(gdois)).items():
+        verw['richtlijnen'][gdois.get(d, d)] = sorted({kort(x) for x in w.get('referenced_works') or []} & site_w)
+    schrijf('verwijzingen.json', verw, compact=True)
     terug = [{'doi': d, 'titel': w.get('title')} for d, w in oa.items() if w.get('is_retracted')]
     VERSLAG['bronnen']['teruggetrokken'] = len(terug)
     schrijf('integriteit.json', {'bijgewerkt': VANDAAG.isoformat(), 'gecontroleerd': len(oa),
@@ -616,6 +669,29 @@ def signalen(content, bronnen):
                               'zonder_kaart': zonder})
 
 
+def slimme_context(content):
+    """Tekstprofielen per kaart en per site-publicatie, OpenAlex-id's van de site, en de leerstatistiek."""
+    ab = lees(os.path.join(BRON, 'abstracts.json'), {})
+    auteurs = lees(os.path.join(ROOT, 'data', 'auteurs.json'), {})
+
+    def abstract_van(url):
+        m = re.search(r'(10\.\d{4,9}/[^\s?#"]+)', url or '')
+        return (ab.get(m.group(1).lower().rstrip('/.')) or {}).get('abstract') if m else None
+    pubs, pub_kaarten, w_naar = {}, defaultdict(set), {}
+    for kid, kaart in content.get('cards', {}).items():
+        for l in ('core', 'latest'):
+            for rij in kaart.get('en', {}).get(l, []):
+                k = re.sub(r'^(https?://)?(www\.|dx\.)?', '', (rij[2] or '').lower()).rstrip('/')
+                pubs[k] = rij[0] + ' ' + rij[0] + ' ' + (abstract_van(rij[2]) or '')
+                pub_kaarten[k].add(kid)
+                w = (auteurs.get(k) or {}).get('openalex')
+                if w:
+                    w_naar[w] = k
+    return {'kaarten': tekst.Index(tekst.kaartprofielen(content, abstract_van)), 'pubs': tekst.Index(pubs),
+            'pub_kaarten': {k: sorted(v) for k, v in pub_kaarten.items()}, 'w_naar': w_naar,
+            'leer': lees(os.path.join(ROOT, 'data', 'leerstatistiek.json'), {})}
+
+
 def main():
     alles = '--alles' in sys.argv
     content = lees(os.path.join(ROOT, 'content.json'), {})
@@ -626,7 +702,8 @@ def main():
     instituten = lees(os.path.join(ROOT, 'data', 'instituten.json'), {})
     site_dois, site_urls, site_ncts = site_inventaris(content)
     hints = kaart_hints(content)
-    stappen = [('nieuw', lambda: nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, site_dois)),
+    slim = slimme_context(content)
+    stappen = [('nieuw', lambda: nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, site_dois, slim)),
                ('trials', lambda: trials(content, verwacht, site_ncts))]
     kand = lees(os.path.join(ROOT, 'data', 'kandidaten.json'), {}).get('kandidaten', [])[:100]
     stappen.append(('abstracts', lambda: abstracts(site_urls, [c['doi'] for c in kand if c.get('doi')])))
@@ -634,7 +711,7 @@ def main():
     if alles or wd == 0 or not os.path.exists(os.path.join(BRON, 'richtlijnen.json')):
         stappen.append(('richtlijnen', lambda: richtlijnen(site_urls)))
     if alles or wd == 6 or not os.path.exists(os.path.join(BRON, 'links.json')):
-        stappen.append(('integriteit', lambda: integriteit(site_dois)))
+        stappen.append(('integriteit', lambda: integriteit(site_dois, site_urls)))
         stappen.append(('links', lambda: links(site_urls)))
     if alles or wd == 5 or not os.path.exists(os.path.join(BRON, 'signalen.json')):
         stappen.append(('signalen', lambda: signalen(content, bronnen)))

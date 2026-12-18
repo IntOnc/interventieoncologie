@@ -5,6 +5,13 @@ Lees eerst `gemeenschappelijk.md`.
 De dagelijkse scan vangt wat nieuw verschijnt. Deze ronde zoekt wat de site mist
 op kaarten die achterlopen, ook als het ouder is.
 
+0. Lees `data/taken.json`. Handel af: alle taken van soort `getal_herleiden`,
+   `bron_koppelen` en `getal_toevoegen` op je zes kaarten, en tot tien van die
+   soort op andere kaarten (prioriteit 2 eerst). Daarnaast per ronde voor twee
+   kaarten `belasting_invullen`: vul `pipeline/belasting.json` met waarden die
+   letterlijk in een bron op de kaart staan (opnameduur, type verdoving, herstel,
+   herhaalbaarheid). Een getal dat wel in de volledige tekst staat maar niet in het
+   abstract: zet de taak in `taken-afgehandeld.json` met de vindplaats.
 1. Rangschik de kaarten op de nieuwste sorteersleutel in `core` en `latest`,
    oudste eerst. Neem de zes oudste.
 2. Neem uit `data/kandidaten.json` alle kandidaten waarvan `kaarten` een van je
@@ -20,7 +27,7 @@ op kaarten die achterlopen, ook als het ouder is.
    ontbrekende sleutelstudies. Lukt het niet, noteer het en ga door.
 5. Controleer in `data/bronnen/richtlijnen.json` of een richtlijn in `guides` van
    je kaarten `gewijzigd` of onbereikbaar is.
-6. Werk `pipeline/werklijst-getallen.json` af: resultatenregels zonder getal
+6. (Vervangen door taken van soort `getal_toevoegen`; `werklijst-getallen.json` blijft als archief.) Werk anders `pipeline/werklijst-getallen.json` af: resultatenregels zonder getal
    ("hoge respons", "vergelijkbare overleving"). Neem eerst de regels van je zes
    kaarten, daarna de oudste, tot tien regels per ronde. Zoek het getal in de
    publicatie waarnaar de regel verwijst: het abstract staat in

@@ -4,7 +4,8 @@ Lees eerst `gemeenschappelijk.md`.
 
 ## Lopende studies
 
-Lees `data/bronnen/trials.json`: daar staat voor elk NCT-nummer op de kaarten
+Handel eerst in `data/taken.json` de taken van soort `trial_status` en
+`trial_resultaat` af. Lees daarna `data/bronnen/trials.json`: daar staat voor elk NCT-nummer op de kaarten
 de actuele status, primaire en definitieve einddatum, laatste update, inclusie,
 of er resultaten gepost zijn, en welke publicaties het nummer noemen. Vergelijk
 dat met de regel op de kaart. Wijkt het af, werk de regel bij in beide talen. Staat een

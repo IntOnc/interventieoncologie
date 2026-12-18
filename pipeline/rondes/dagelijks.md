@@ -7,6 +7,10 @@ vannacht om 01:05 UTC alle bronnen opgehaald.
 
 ## Stappen
 
+0. Lees `data/taken.json` en handel de taken met prioriteit 1 af van de soorten
+   `teruggetrokken`, `trial_resultaat`, `nieuwe_publicatie` en `kandidaat`, daarna
+   `nl_en_verschil` (een verschil in getallen tussen de talen: zoek de juiste waarde
+   in het abstract en zet beide talen gelijk).
 1. Lees `data/bronnen/verslag.json`. Noteer onder BRONCONTROLE welke bronnen
    vannacht iets opleverden en welke fouten er waren.
 2. Lees `data/bronnen/nieuw.json`. Werk de items af van hoog naar laag `score`.

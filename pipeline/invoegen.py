@@ -40,7 +40,7 @@ def main(pad):
             rij_en = [v['titel'], venue, v['url'], v['en'], int(v['sk']), v.get('auteur', ''), v['score']]
             c['nl'][k].append(rij_nl); c['en'][k].append(rij_en)
             bestaand_u.add(nu); bestaand_t.add(nt); toegevoegd += 1
-    json.dump(d, open('content.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(d, open('content.json', 'w'), ensure_ascii=False, indent=1)
     print('toegevoegd:', toegevoegd)
     if overgeslagen:
         print('overgeslagen:', len(overgeslagen))

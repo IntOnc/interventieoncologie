@@ -4,6 +4,9 @@ Lees eerst `gemeenschappelijk.md`.
 
 Een gewijzigde richtlijn raakt de kaarten harder dan welke studie ook.
 
+0. Handel in `data/taken.json` alle taken van soort `richtlijn_gewijzigd` en
+   `link_kapot` af. Bij een herziene richtlijn noemt `steunt_op` de
+   site-publicaties waarop hij steunt.
 1. Lees `data/bronnen/richtlijnen.json` (op maandagnacht ververst). Elke link met
    `gewijzigd: true` (andere paginatitel of een nieuwer jaartal) bekijk je: is er
    een nieuwe versie, wat veranderde er voor de interventie? Links met

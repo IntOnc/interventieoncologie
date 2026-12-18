@@ -161,3 +161,18 @@ sneeuwbal, de volglijsten (die vanzelf groeien als er meer auteurs en instituten
 de site komen) en de verkenning, die nieuwe tijdschriften in `bronnen.json` zet.
 Elk besluit van de rondes komt in `pipeline/gezien.json`; daarvan leren de
 sneeuwbal (routegewichten) en de ophaalronde (beoordeelde items verdwijnen).
+
+
+## Slimme laag
+
+`pipeline/slim.py` (Action `slim.yml`, na elke ophaalronde en elke wijziging van
+`content.json`, zonder netwerk) maakt van de bestanden een database:
+zelfcontrole van alle getallen tegen de abstracts (`data/controle.json`),
+resultaatregels als records (`data/uitkomsten.json`), het bewijsnetwerk
+(`data/netwerk.json`), leerstatistiek uit de besluiten (`data/leerstatistiek.json`)
+en een takenlijst voor de rondes (`data/taken.json`). Nieuwe publicaties worden op
+inhoud aan kaarten gekoppeld (`pipeline/tekst.py`, TF-IDF) en gemarkeerd als ze
+sterk lijken op wat al op de site staat. `content.json` staat in een vaste opmaak met
+een sleutel per regel (`pipeline/opmaak.py`), zodat gelijktijdige wijzigingen
+samengevoegd kunnen worden. Het belastingprofiel per kaart staat in
+`pipeline/belasting.json`.

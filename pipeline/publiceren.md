@@ -49,7 +49,9 @@ elke geplande onderhoudsronde (STAP 2, BRONREGELS).
 ## Stappen
 
 1. Kloon het repo zoals hierboven beschreven, in een lege map.
-2. Pas `content.json` aan met een script, nooit met de hand. Het bestand is ruim
+2. Pas `content.json` aan met een script, nooit met de hand, en schrijf het terug
+   met `json.dump(d, f, ensure_ascii=False, indent=1)`: een sleutel per regel, zodat
+   git gelijktijdige wijzigingen kan samenvoegen. Het bestand is ruim
    1 MB en is opgeslagen zonder witruimte, dus laden met `json.load`, wijzigen,
    en terugschrijven met `ensure_ascii=False` en `separators=(',',':')`.
 3. Zet het veld `bijgewerkt` op de datum van vandaag.
