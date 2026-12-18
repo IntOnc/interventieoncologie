@@ -441,6 +441,21 @@
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  .lijstblok{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+  .lijstblok .pubrij{border:0;border-radius:0;margin:0;padding:11px 18px;border-top:1px solid #eef2f5;background:#fff}
+  .lijstblok .pubrij:first-child{border-top:0}
+  .lijstblok .pubrij:hover{background:#f7fafa}
+  .pubblok .lijstblok{border:0;border-radius:0;box-shadow:none;border-top:1px solid var(--line)}
+  @media (max-width:640px){ .lijstblok .pubrij{padding:10px 15px} }
+  .pager{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 18px;border-top:1px solid var(--line);background:#fbfcfd;font-size:12px;color:var(--muted)}
+  .pager .pg-knoppen{display:flex;gap:3px;margin:0 auto}
+  .pager .pg{min-width:28px;height:28px;border:1px solid transparent;border-radius:7px;background:none;color:var(--ink);font:inherit;font-variant-numeric:tabular-nums;cursor:pointer;padding:0 6px}
+  .pager .pg:hover:not([disabled]){border-color:var(--line);background:#fff}
+  .pager .pg.on{background:var(--brand);color:#fff;font-weight:600}
+  .pager .pg[disabled]{opacity:.35;cursor:default}
+  .pager .pg-gat{align-self:center;padding:0 2px}
+  .pager .pg-n{border:1px solid var(--line);border-radius:7px;background:#fff;font:inherit;color:var(--ink);padding:4px 6px}
+  @media (max-width:640px){ .pager{padding:10px 15px} .pager .pg-tel{order:2} .pager .pg-knoppen{order:1;width:100%;justify-content:center} .pager .pg-n{order:3;margin-left:auto} }
   .pubblok>.blokkop{margin:0;padding:13px 18px 9px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px}
   .pubblok>.blokkop .evhint{font-size:11px;font-weight:700;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:1px 8px;letter-spacing:0}
   .pubblok>.blokkop+.pubrij,.pubblok>.blokkop+.entrij{border-top:1px solid var(--line)}
@@ -638,7 +653,7 @@
   </section>
 
   <section id="tech" class="detail">
-    <button class="back" onclick="showHome()">← <span data-i="back"></span></button>
+    <button class="back" onclick="terug()">← <span data-i="back"></span></button>
     <div class="doccard">
       <div class="doc-head">
         <div class="crumb" id="t-crumb"></div>
@@ -653,7 +668,6 @@
   </section>
 
   <section id="wijzig" class="detail" style="display:none">
-    <button class="back" onclick="showHome()">← <span data-i="back"></span></button>
     <div class="doccard">
       <div class="doc-head"><h2 id="w-titel"></h2><div class="meta"><span class="pill" id="w-sub"></span></div></div>
       <div class="sec"><div id="w-lijst"></div></div>
@@ -668,12 +682,12 @@
   </section>
 
   <section id="instituut" class="detail" style="display:none">
-    <button class="back" onclick="history.length>1?history.back():showHome()">← <span data-i="back"></span></button>
+    <button class="back" onclick="terug()">← <span data-i="back"></span></button>
     <div class="doccard"><div id="inst-inhoud"></div></div>
   </section>
 
   <section id="detail" class="detail">
-    <button class="back" onclick="showHome()">← <span data-i="back"></span></button>
+    <button class="back" onclick="terug()">← <span data-i="back"></span></button>
     <div class="doccard">
       <div class="doc-head">
         <div class="crumb" id="c-crumb"></div>
@@ -1010,9 +1024,7 @@ function kernChip(p){
   return `<span class="kern">${d}</span>`;
 }
 function litRegel(p,kind){
-  const label=kind==='latest'?'':SOORT[kind][lang];
-  const linkTxt=lang==='nl'?'Naar publicatie ↗':'View publication ↗';
-  const flagTxt=lang==='nl'?'cijfers te verifiëren':'figures to verify';
+  // zelfde rij als overal op de site (pubRij); alleen de inhoud van het uitklapdeel is hier vollediger
   const flagTip=lang==='nl'?'Geen kwantitatieve uitkomst gevonden. Stuur de publicatie om de cijfers in te vullen'
                            :'No quantitative outcome found. Send the publication to fill in the figures';
   const RESSEG=/<b>\s*(?:Resultaten|Results)\s*:?\s*<\/b>([\s\S]*?)(?=<b>|$)/i;
@@ -1023,16 +1035,9 @@ function litRegel(p,kind){
   const narratief=NARRATIEF.test(p[0]) || NARRATIEF.test(plain);
   const needsData=(kind==='core'||kind==='latest') && claimtResultaat && !narratief;
   const flag=needsData?`<span class="flag ${kind==='core'?'hoog':'laag'}" title="${flagTip}">⚠</span>`:'';
-  const blad=(p[1]||'').replace(/\s*·\s*(?:[A-Za-zÀ-ÿ]{3,9}\.?\s+)?\d{4}\s*$/,'').replace(/\s*·\s*$/,'').trim();
-  const aut=p[5]?`<span class="aut">${eersteAuteur(p[2],p[5])}</span>`:'';
-  const mr=isMustRead(p)?mustBadge():'';
-  const venueSpan=`<span class="venue" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`;
-  const mid=[aut,kernChip(p),venueSpan].filter(Boolean).join('<span class="sp">·</span>');
-  return `<div class="lit ${kind}${needsData?' needsdata':''}" onclick="this.classList.toggle('open')">
-    <div class="lh"><span class="chev">▸</span>${label?`<span class="badge ${kind}">${label}</span>`:''}<span class="ttl">${p[0]}</span>${flag}
-      <span class="meta2">${mr}${scorePil(p)}${mid}<span class="dat">${datumLabel(p[4])}</span></span></div>
-    <div class="sum">${scoreUitleg(p)}${segLijnen(full)}${auteursRegel(p[2])}${institutenRegel(p[2])}${landenRegel(p[2])} <a href="${p[2]}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${linkTxt}</a> ${pubmedLink(p[2])} ${deelKnop(p[2], p[0])} ${fbBtn('literatuur',lang==='nl'?'Literatuur':'Literature',p[0],p[2])}</div>
-  </div>`;
+  const label=kind==='latest'?'':SOORT[kind][lang];
+  return pubRij({titel:p[0],venue:p[1],url:p[2],aut:p[5],rij:p,sk:p[4],kort:label,soort:'k-'+kind,id:current,kaart:'',
+    samHTML:segLijnen(full),flag,opKaart:true});
 }
 function litHTML(items,kind){
   return items.slice().sort((a,b)=>b[4]-a[4]).map(p=>litRegel(p,kind)).join('');
@@ -1066,7 +1071,7 @@ function renderLit(){
   document.getElementById('litcount').textContent=lang==='nl'
     ? zicht.length+' van '+alles.length+' getoond, '+hoe
     : zicht.length+' of '+alles.length+' shown, '+hoe;
-  document.getElementById('ov-all').innerHTML=zicht.map(x=>litRegel(x.p,x.k)).join('');
+  document.getElementById('ov-all').innerHTML=pagineer('kaartlit',zicht.map(x=>litRegel(x.p,x.k)),current+litFilter+litSort+lang,25);
 }
 let disAlle=false;
 function renderChips(){
@@ -1128,7 +1133,7 @@ function renderSuggest(){
   box.innerHTML=hits.map(h=>{
     const esc=h.t.replace(/'/g,"\\'").replace(/"/g,'&quot;');
     return `<div class="sopt" onmousedown="pickSuggest('${esc}')"><span class="stag">${h.c}</span><span>${h.t}</span></div>`;
-  }).join('')+ents.map(e=>`<div class="sopt" onmousedown="event.preventDefault();hideSuggest();location.hash='${e.href}'"><span class="stag">${e.soort}</span><span>${hesc(e.naam)}</span></div>`).join('');
+  }).join('')+ents.map(e=>`<div class="sopt" onmousedown="event.preventDefault();hideSuggest();NAVTEL++;location.hash='${e.href}'"><span class="stag">${e.soort}</span><span>${hesc(e.naam)}</span></div>`).join('');
   box.style.display='block';
 }
 function pickSuggest(term){
@@ -1190,21 +1195,50 @@ function pubRij(x){
   const dot=isOverzicht(x.rij)?'':scorePil(x.rij);
   return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" title="${x.kaart}"
     onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
-    <div class="pr-titel">${mr}<span class="ptitel">${x.titel}</span></div>
+    <div class="pr-titel">${mr}<span class="ptitel">${x.titel}</span>${x.flag||''}</div>
     <div class="pr-meta">
       <span class="pr-links">${dot}${v?`<span class="prvgl" title="${NE('Vergelijkt','Compares')} ${paarNaam(v)}">⇄ ${paarNaam(v)}</span><span class="sp">·</span>`:''}${links}</span>
-      <span class="pr-rechts"><span class="pkaart ${x.soort}">${x.kort}</span><span class="pdat">${datumLabel(x.sk)}</span></span>
+      <span class="pr-rechts">${x.kort?`<span class="pkaart ${x.soort}">${x.kort}</span>`:''}<span class="pdat">${datumLabel(x.sk)}</span></span>
     </div>
-    <div class="prsam">${scoreUitleg(x.rij)}${kortSam(x.sam)}${auteursRegel(x.url)}${institutenRegel(x.url)}${landenRegel(x.url)}
+    <div class="prsam">${scoreUitleg(x.rij)}${x.samHTML!=null?x.samHTML:kortSam(x.sam)}${auteursRegel(x.url)}${institutenRegel(x.url)}${landenRegel(x.url)}
       <span class="prlinks">
         <a href="${x.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${naarPub}</a>
         ${pubmedLink(x.url)}
-        <a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${x.id}')">${naarKaart}</a>
+        ${x.opKaart?'':`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${x.id}')">${naarKaart}</a>`}
         ${deelKnop(x.url, x.titel)}
       </span>
     </div>
   </div>`;
 }
+// ── Pagina's voor lange lijsten: zelfde bediening overal ──────────────
+const PAG={};
+function pagineer(key,rijen,sig,per){
+  let st=PAG[key];
+  if(!st||st.sig!==sig) st=PAG[key]={p:1,n:(st&&st.n!=null&&st.sig!==undefined&&st.keuze)?st.n:(per||25),keuze:st&&st.keuze,sig};
+  st.rijen=rijen;
+  return `<div class="pagwrap lijstblok" id="pw-${key}">${pagInhoud(key)}</div>`;
+}
+function pagInhoud(key){
+  const st=PAG[key], tot=st.rijen.length, n=st.n===0?tot:st.n;
+  const paginas=Math.max(1,Math.ceil(tot/n)); if(st.p>paginas) st.p=paginas;
+  const lijst=st.rijen.slice((st.p-1)*n,st.p*n).join('');
+  if(tot<=(st.n||Infinity) && !(st.n===0 && tot>10)) return lijst;
+  const knop=(p,t,uit)=>`<button class="pg${p===st.p&&!uit?' on':''}" ${uit?'disabled':''} onclick="pagGa('${key}',${p})">${t}</button>`;
+  const nrs=[]; for(let i=1;i<=paginas;i++){ if(i===1||i===paginas||Math.abs(i-st.p)<=1) nrs.push(i); else if(nrs[nrs.length-1]!=='…') nrs.push('…'); }
+  const keuze=[10,25,50,0].map(v=>`<option value="${v}" ${st.n===v?'selected':''}>${v===0?NE('alles','all'):v+' '+NE('per pagina','per page')}</option>`).join('');
+  const van=(st.p-1)*n+1, tot2=Math.min(st.p*n,tot);
+  return lijst+`<div class="pager"><span class="pg-tel">${van}–${tot2} ${NE('van','of')} ${tot}</span>
+    <span class="pg-knoppen">${paginas>1?knop(st.p-1,'‹',st.p===1)+nrs.map(i=>i==='…'?'<span class="pg-gat">…</span>':knop(i,i)).join('')+knop(st.p+1,'›',st.p===paginas):''}</span>
+    <select class="pg-n" onchange="pagN('${key}',+this.value)" aria-label="${NE('Aantal per pagina','Items per page')}">${keuze}</select></div>`;
+}
+function pagTeken(key,scroll){ const el=document.getElementById('pw-'+key); if(!el) return; el.innerHTML=pagInhoud(key);
+  if(scroll){ const y=el.getBoundingClientRect().top+window.scrollY-120; if(window.scrollY>y) window.scrollTo({top:y,behavior:'smooth'}); } }
+function pagGa(key,p){ PAG[key].p=p; pagTeken(key,true); }
+function pagN(key,n){ PAG[key].n=n; PAG[key].keuze=true; PAG[key].p=1; pagTeken(key,true); }
+// Terugknop: alleen op detailpagina's (kaart, techniek, auteur, instituut); overal hetzelfde gedrag
+var NAVTEL=0; // aantal stappen binnen de site, zodat 'terug' nooit de site verlaat
+document.addEventListener('click',e=>{ const a=e.target.closest&&e.target.closest('a[href^="#/"]'); if(a&&a.getAttribute('href')!==location.hash) NAVTEL++; },true);
+function terug(){ if(NAVTEL>0){ NAVTEL--; history.back(); } else showHome(); }
 // Rustige startpagina: korte lijsten, 3 regels op mobiel en 5 op breder scherm
 function startAantal(){ return (window.innerWidth||360)<=640 ? 3 : 5; }
 // ── Delen ────────────────────────────────────────────────────────────
@@ -1398,9 +1432,9 @@ function applyFilters(){
     });
     if(treffers.length){
       const kop=lang==='nl'?'Publicaties die hierop passen':'Matching publications';
-      const extra=treffers.length>12?(lang==='nl'?` (eerste 12 van ${treffers.length})`:` (first 12 of ${treffers.length})`):'';
+      const extra='';
       pb.innerHTML=`<div class="blokkop">${kop} <span class="evhint">${treffers.length}${extra}</span></div>`
-        + treffers.slice(0,12).map(pubRij).join('');
+        + pagineer('zoek',treffers.map(pubRij),tokens.join(' ')+lang,10);
       pb.style.display='block';
     } else { pb.style.display='none'; pb.innerHTML=''; }
   } else { pb.style.display='none'; pb.innerHTML=''; }
@@ -1620,7 +1654,7 @@ function toonPagina(id,zonderRoute){
   window.scrollTo(0,0);
   if(!zonderRoute){
     const h=id==='start'?('#/'+lang):('#/'+lang+'/'+id);
-    if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); }
+    if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); }
   }
   const t={start:'', literatuur:(lang==='nl'?'Literatuur':'Literature'), kaarten:(lang==='nl'?'Kaarten':'Cards'),
            technieken:(lang==='nl'?'Technieken':'Techniques'), trials:'Trials', wijzigingen:(lang==='nl'?'Wat is er veranderd':'What changed')}[id];
@@ -1733,7 +1767,7 @@ function litParse(qs){
   if(pr.periode) f.periode=pr.periode;
   if(pr.sort) f.sort=pr.sort;
 }
-function openLit(preset){ applyPreset(preset); toonPagina('literatuur',true); const h=litHash(); routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); }
+function openLit(preset){ applyPreset(preset); toonPagina('literatuur',true); const h=litHash(); routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); }
 function lpAlles(){
   const uit=[];
   INDEX.forEach(c=>{
@@ -1875,10 +1909,10 @@ function renderLitPagina(){
     || lpFilters.soort || lpFilters.minscore || (lpFilters.periode&&lpFilters.periode!=='alles') || (lpFilters.sort&&lpFilters.sort!=='datum');
   const clr=document.getElementById('lp-clear');
   if(clr){ clr.style.display=actief?'':'none'; clr.textContent=lang==='nl'?'alles wissen':'clear all'; }
-  document.getElementById('lp-lijst').innerHTML=zicht.slice(0,lpAantal).map(pubRij).join('')
+  document.getElementById('lp-lijst').innerHTML=(zicht.length?pagineer('lit',zicht.map(pubRij),JSON.stringify(lpFilters)+lpActivePreset+lang,25):'')
     || `<p class="noresults">${lang==='nl'?'Niets gevonden met deze filters.':'Nothing matches these filters.'}</p>`;
   const meer=document.getElementById('lp-meer');
-  meer.style.display = zicht.length>lpAantal ? 'inline-block':'none';
+  meer.style.display = 'none';
   meer.textContent = lang==='nl'?`nog ${Math.min(25,zicht.length-lpAantal)} tonen ↓`:`show ${Math.min(25,zicht.length-lpAantal)} more ↓`;
 }
 
@@ -1891,7 +1925,7 @@ function hashVan(soort,id){
 }
 function zetRoute(soort,id){
   const h=hashVan(soort,id);
-  if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); }
+  if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); }
   zetMeta(soort,id);
 }
 function tekstUit(html){ return (html||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(); }
@@ -2182,7 +2216,7 @@ function renderVglKaart(){
   document.getElementById('c-vgl').innerHTML=namen.map(n=>{
     const its=groepen[n].items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
     return `<div class="vglgroep"><div class="vglpaar">${n} <span class="n">${its.length}</span></div>`+
-      its.map(x=>litRegel(x.p,x.k).replace(/<span class="kern">[^<]*<\/span>/,kwalTekst(x.v)).replace('<span class="meta2">','<span class="meta2">'+(groepNaam(x.v)!==paarNaam(x.v)?'<span class="prvgl">⇄ '+paarNaam(x.v)+'</span><span class="sp">·</span>':''))).join('')+'</div>';
+      '<div class="lijstblok">'+its.map(x=>litRegel(x.p,x.k)).join('')+'</div></div>';
   }).join('');
   sec.style.display='';
 }
@@ -2229,7 +2263,7 @@ async function renderRadar(){
      <label><input type="checkbox" ${radarF.rct?'checked':''} onchange="radarZet('rct',this.checked)"> ${NE('gerandomiseerd','randomised')}</label></div>`;
   const lijst=R.trials.filter(t=>t.baan===radarF.baan&&pas(t));
   const leeg=`<p class="noresults">${NE('Geen trials met deze filters.','No trials match these filters.')}</p>`;
-  box.innerHTML=lijst.map(t=>{
+  const rijenR=lijst.map(t=>{
     const kaart=t.kaarten[0]&&CARDS[t.kaarten[0]]?(INDEX.find(c=>c.id===t.kaarten[0]).kort||{})[lang]||CARDS[t.kaarten[0]][lang].title:'';
     const datum=radarF.baan==='binnenkort'?(t.start?NE('start ','start ')+maandJaar(t.start):''):(t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'');
     const nl=t.nl_leiding?`<span class="trnl" title="${NE('Nederlandse leiding','Dutch lead')}">NL-leiding</span>`:(t.nl_centra.length?`<span class="trnl zacht" title="${t.nl_centra.join(', ').replace(/"/g,'&quot;')}">NL</span>`:'');
@@ -2249,7 +2283,8 @@ async function renderRadar(){
         <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a>
         ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de kaart →','Open the card →')}</a>`:''}</span>
       </div></div>`;
-  }).join('')||leeg;
+  });
+  box.innerHTML=rijenR.length?pagineer('radar',rijenR,JSON.stringify(radarF)+lang,25):leeg;
 }
 
 let WEB=null, PUBIDX=null;
@@ -2341,7 +2376,7 @@ function showInstituut(id,zonderRoute){
   verbergAlles(); hkVerberg(); huidigePagina='instituut';
   document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
   const doelEl=document.getElementById('inst-inhoud');
-  if(!zonderRoute){ const h='#/'+lang+'/instituut/'+id; if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); } }
+  if(!zonderRoute){ const h='#/'+lang+'/instituut/'+id; if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); } }
   if(!WEB){ doelEl.innerHTML=`<div class="sec">${NE('Laden…','Loading…')}</div>`; return; }
   const v=WEB.inst[id];
   if(!v){ doelEl.innerHTML=`<div class="sec">${NE('Instituut niet gevonden.','Institution not found.')}</div>`; return; }
@@ -2401,15 +2436,15 @@ function profielPubs(keys,positieVan){
   const rijen=pubIndex(false).filter(x=>set.has(normUrl(x.url))).filter(x=>{
     const k=(doiVan(x.url)||x.titel).toLowerCase(); if(gezien.has(k)) return false; gezien.add(k); return true; });
   if(!rijen.length) return '';
-  return rijen.map(x=>{ const y={...x};
+  return pagineer('profiel',rijen.map(x=>{ const y={...x};
     if(positieVan){ const pos=positieVan(normUrl(x.url)); if(pos) y.aut=pos; }
-    return pubRij(y); }).join('');
+    return pubRij(y); }),keys.join('|').slice(0,200)+lang,25);
 }
 function showAuteur(id,zonderRoute){
   verbergAlles(); hkVerberg(); huidigePagina='auteur';
   document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
   const doelEl=document.getElementById('inst-inhoud');
-  if(!zonderRoute){ const h='#/'+lang+'/auteur/'+id; if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); } }
+  if(!zonderRoute){ const h='#/'+lang+'/auteur/'+id; if(location.hash!==h){ routeBezig=true; NAVTEL++;location.hash=h; setTimeout(()=>routeBezig=false,0); } }
   if(!WEB){ doelEl.innerHTML=`<div class="sec">${NE('Laden…','Loading…')}</div>`; return; }
   const p=WEB.pers[id];
   if(!p){ doelEl.innerHTML=`<div class="sec">${NE('Auteur niet gevonden.','Author not found.')}</div>`; return; }
