@@ -230,6 +230,8 @@
   .entrij .em{font-size:12px;color:var(--muted);margin-left:auto;text-align:right}
   .ent{color:var(--brand);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;cursor:pointer;border-radius:3px}
   .ent:hover,.ent:focus-visible{background:var(--brand-soft);outline:none}
+  .ent.zk{color:inherit;text-decoration-color:#9aa8b6}
+  .ent.zk:hover{color:var(--brand)}
   .meerknop{border:0;background:none;color:var(--brand);font:inherit;font-size:11px;cursor:pointer;padding:0;text-decoration:underline}
   #hoverkaart{position:absolute;z-index:50;max-width:320px;background:#0f1e2e;color:#fff;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.45;box-shadow:0 10px 30px rgba(15,30,46,.28);display:none}
   #hoverkaart .hk-k{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#a9c7cc;margin-bottom:2px}
@@ -698,14 +700,33 @@ function normUrl(u){ return (u||'').toString().toLowerCase().replace(/^https?:\/
 function auteursVan(url){ const a=AUTEURS[normUrl(url)]; return (a&&a.length)?a:null; }
 function auteursRegel(url){ const w=WEB&&WEB.pubs[normUrl(url)]; if(w&&w.length) return webAuteursRegel(w);
   const a=auteursVan(url); if(!a) return '';
-  return `<div class="auteurs"><b>${lang==='nl'?'Auteurs':'Authors'}:</b> ${a.join(', ')}</div>`; }
+  return `<div class="auteurs"><b>${lang==='nl'?'Auteurs':'Authors'}:</b> ${a.map(persoonOfZoek).join(', ')}</div>`; }
+// Namen zonder koppeling in de auteursdatabase: zoek de persoon op achternaam en voorletter, anders een zoeklink.
+let PERSNAAM=null, INSTNAAM=null;
+function bouwNaamIndex(){
+  if(PERSNAAM||!WEB) return; PERSNAAM={}; INSTNAAM={};
+  for(const [id,p] of Object.entries(WEB.pers)){ const d=lpNorm(p[0]).replace(/[^a-z\s-]/g,'').trim().split(/\s+/); if(d.length<2) continue;
+    const k=d[d.length-1]+' '+d[0][0]; PERSNAAM[k]=(k in PERSNAAM && PERSNAAM[k]!==id)?null:id; }
+  for(const [id,v] of Object.entries(WEB.inst)) INSTNAAM[lpNorm(v.n).replace(/[^a-z0-9]/g,'')]=id;
+}
+function zoekLink(t){ const v=hesc(t); return `<a class="ent zk" href="#" title="${NE('Zoek op','Search for')} ${v}" onclick="event.preventDefault();event.stopPropagation();zoekOp(this.textContent)">${v}</a>`; }
+function zoekOp(t){ showHome(); const q=document.getElementById('q'); q.value=t; applyFilters(); window.scrollTo(0,0); }
+function persoonOfZoek(n){ bouwNaamIndex();
+  const m=(n||'').trim().match(/^(.+?)\s+([A-Z]{1,4})$/);
+  if(m&&PERSNAAM){ const id=PERSNAAM[lpNorm(m[1]).replace(/[^a-z\s-]/g,'').trim().split(/\s+/).pop()+' '+m[2][0].toLowerCase()];
+    if(id) return `<span class="ent" tabindex="0" data-p="${hesc(id)}">${hesc(n)}</span>`; }
+  return zoekLink(n); }
+function instituutOfZoek(n){ bouwNaamIndex(); const id=INSTNAAM&&INSTNAAM[lpNorm(n).replace(/[^a-z0-9]/g,'')];
+  return id?`<a class="ent" href="#/${lang}/instituut/${id}" data-i="${id}" onclick="event.stopPropagation()">${hesc(n)}</a>`:zoekLink(n); }
+function eersteAuteur(url,label){ const w=WEB&&WEB.pubs[normUrl(url)];
+  return (w&&w[0]&&w[0][0])?`<span class="ent" tabindex="0" data-p="${hesc(w[0][0])}">${label}</span>`:label; }
 function institutenVan(url){ const a=INSTITUTEN[normUrl(url)]; return (a&&a.length)?a:null; }
 function institutenRegel(url){ const w=WEB&&WEB.pubs[normUrl(url)]; if(w&&w.length){ const r=webInstitutenRegel(w); if(r) return r; }
   const a=institutenVan(url); if(!a) return '';
-  return `<div class="instituten"><b>${lang==='nl'?'Instituten':'Institutions'}:</b> ${a.join(' · ')}</div>`; }
+  return `<div class="instituten"><b>${lang==='nl'?'Instituten':'Institutions'}:</b> ${a.map(instituutOfZoek).join(' · ')}</div>`; }
 function landenVan(url){ const a=LANDEN[normUrl(url)]; return (a&&a.length)?a:null; }
 function landenRegel(url){ const a=landenVan(url); if(!a) return '';
-  return `<div class="landen"><b>${lang==='nl'?'Land':'Country'}:</b> ${a.join(' · ')}</div>`; }
+  return `<div class="landen"><b>${lang==='nl'?'Land':'Country'}:</b> ${a.map(zoekLink).join(' · ')}</div>`; }
 let editorialNL='', editorialEN='';
 
 async function laadInhoud(){
@@ -871,7 +892,7 @@ function litRegel(p,kind){
   const needsData=(kind==='core'||kind==='latest') && claimtResultaat && !narratief;
   const flag=needsData?`<span class="flag ${kind==='core'?'hoog':'laag'}" title="${flagTip}">⚠</span>`:'';
   const blad=(p[1]||'').replace(/\s*·\s*(?:[A-Za-zÀ-ÿ]{3,9}\.?\s+)?\d{4}\s*$/,'').replace(/\s*·\s*$/,'').trim();
-  const aut=p[5]?`<span class="aut">${p[5]}</span>`:'';
+  const aut=p[5]?`<span class="aut">${eersteAuteur(p[2],p[5])}</span>`:'';
   const mr=isMustRead(p)?mustBadge():'';
   const venueSpan=`<span class="venue" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`;
   const mid=[aut,kernChip(p),venueSpan].filter(Boolean).join('<span class="sp">·</span>');
@@ -1035,7 +1056,7 @@ function pubRij(x){
       <span class="pdat">${datumLabel(x.sk)}</span>
       <span class="pkaart ${x.soort}">${x.kort}</span>
       <span class="ptitel">${x.titel}</span>
-      <span class="pmetawrap">${isMustRead(x.rij)?mustBadge():''}${scorePil(x.rij)}${[x.aut?`<span class="paut">${x.aut}</span>`:'',kernChip(x.rij),`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`].filter(Boolean).join('<span class="sp">·</span>')}</span>
+      <span class="pmetawrap">${isMustRead(x.rij)?mustBadge():''}${scorePil(x.rij)}${[x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'',kernChip(x.rij),`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`].filter(Boolean).join('<span class="sp">·</span>')}</span>
     </div>
     <div class="prsam">${scoreUitleg(x.rij)}${kortSam(x.sam)}${auteursRegel(x.url)}${institutenRegel(x.url)}${landenRegel(x.url)}
       <span class="prlinks">
@@ -1980,7 +2001,7 @@ async function laadWeb(){
   try{
     const r=await fetch('data/web.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
     if(!r.ok) return;
-    WEB=await r.json();
+    WEB=await r.json(); PERSNAAM=null;
     const rr=(location.hash||'').match(/instituut\/([A-Za-z0-9]+)/), ra=(location.hash||'').match(/auteur\/([A-Za-z0-9]+)/);
     if(rr) showInstituut(rr[1],true);
     else if(ra) showAuteur(ra[1],true);
