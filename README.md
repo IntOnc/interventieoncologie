@@ -185,3 +185,12 @@ IR-oncologieliteratuur op uit PubMed en de interventieradiologische tijdschrifte
 filtert en koppelt die op inhoud aan de kaarten, en schrijft `data/archief/JJJJ.json`
 en `data/archief/overzicht.json` (per kaart wat er is en wat er nog mist). De
 kaartenronde put hieruit.
+
+## Later (bewust uitgesteld)
+
+- **Vergelijker**: pagina per ziektebeeld waar je twee behandelingen naast elkaar zet (uitkomsten uit
+  rechtstreekse vergelijkingen, complicaties, belasting voor de patiënt, richtlijnen). Wacht tot de
+  belastingprofielen (`pipeline/belasting.json`) gevuld zijn en het archief is verwerkt.
+- **Op de hoogte blijven**: volgen op het eigen apparaat, feeds per onderwerp, uiteindelijk een maandelijkse
+  e-mail. Wacht op de vulling van de site.
+- **Juridische toets (MDR)** van de zoekfunctie op situatie, voordat die actief wordt gedeeld.
