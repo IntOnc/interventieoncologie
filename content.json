@@ -347,6 +347,10 @@
   "SCLERO": {
    "nl": "Sclerotherapie",
    "en": "Sclerotherapy"
+  },
+  "HISTO": {
+   "nl": "Histotripsie",
+   "en": "Histotripsy"
   }
  },
  "index": [
@@ -544,6 +548,30 @@
    "kort": {
     "nl": "Ablatie HCC",
     "en": "Ablation HCC"
+   }
+  },
+  {
+   "id": "histotripsie",
+   "organ": "LIVER",
+   "dis": [
+    "HCC",
+    "CRC"
+   ],
+   "tech": [
+    "HISTO"
+   ],
+   "dot": "var(--grade-low)",
+   "sub": {
+    "nl": "gefocuste echografie, niet-invasief en niet-thermisch · opkomend",
+    "en": "focused ultrasound, non-invasive and non-thermal · emerging"
+   },
+   "kw": {
+    "nl": "histotripsie histotripsy gefocuste echografie focused ultrasound cavitatie niet-thermisch niet-invasief edison histosonics hope4liver levertumoren levermetastasen hcc",
+    "en": "histotripsy focused ultrasound cavitation non-thermal non-invasive edison histosonics hope4liver liver tumours liver metastases hcc"
+   },
+   "kort": {
+    "nl": "Histotripsie",
+    "en": "Histotripsy"
    }
   },
   {
@@ -21231,6 +21259,414 @@
      "https://link.springer.com/article/10.1007/s00270-022-03126-x": "In weight-bearing bone, consolidation belongs with ablation: ablation without cement or fixation raises the fracture risk there and should proceed only with caution and explicit consent."
     }
    }
+  },
+  "histotripsie": {
+   "nl": {
+    "crumb": "Interventieoncologie · Lever",
+    "title": "Histotripsie bij levertumoren",
+    "proc": "Behandeling: histotripsie (niet-invasieve, niet-thermische ablatie met gefocuste echografie)",
+    "grade": "Bewijs: Opkomend (eenarmige trials en cohorten, geen vergelijkende studies)",
+    "date": "Herzien: 18 dec 2026 · v1.0",
+    "bl": "Histotripsie vernietigt tumorweefsel van buitenaf met gefocuste echografie: cavitatie breekt het weefsel mechanisch af, zonder naald, warmte of straling. Sinds oktober 2023 is het in de Verenigde Staten toegelaten voor levertumoren; het bewijs bestaat uit eenarmige trials en cohorten met korte follow-up, en er is nog geen vergelijking met thermische ablatie, resectie of radiotherapie.\n\nIn de #HOPE4LIVER-trial (Mendiratta-Lala et al.) was het technisch succes hoog, maar sinds het brede gebruik verschijnen meldingen van nierschade, vaatcomplicaties en een opvallend hoge vroege sterfte, die vragen oproepen over de keuze van patiënten.",
+    "crit": [
+     "Primaire of secundaire levertumoren bij patiënten die niet in aanmerking komen voor standaardbehandelingen of daarvan afzien, zoals in de #HOPE4LIVER-trials; daar maximaal drie tumoren kleiner dan 3 cm.",
+     "Grotere tumoren en meerdere behandelingen in één sessie zijn alleen in cohorten beschreven; grote of overlappende behandelvolumes zijn geassocieerd met nierschade (Poe et al.).",
+     "Gezien de vroege sterfte in de Amerikaanse praktijk vraagt de keuze van patiënten met een voldoende lange levensverwachting extra aandacht (Sears et al.)."
+    ],
+    "results": [
+     "Technisch succes <b>95%</b> (42 van 44 tumoren) en ernstige complicaties bij <b>7%</b> (3 van 44 patiënten) bij tumoren tot 3 cm (#HOPE4LIVER; Mendiratta-Lala et al., Radiology 2024).",
+     "Lokale controle na 1 jaar <b>63,4%</b> volgens de primaire beoordeling en <b>90%</b> volgens de beoordeling achteraf door het kernlaboratorium (Ann Surg 2025).",
+     "Gepoold technisch succes <b>94,1%</b> over 10 studies en 553 patiënten (Wehrle et al., eClinicalMedicine 2026); in een tweede review technisch succes 97,0% tot 100% en vena porta-trombose bij tot <b>8,0%</b>, zonder gegevens over overleving (Kimura et al., HPB 2026).",
+     "Na de toelating, vier centra: 95% van 91 tumoren niet meer vitaal na 30 dagen en primaire effectiviteit <b>94%</b> na 90 dagen (Wehrle et al., JCO Oncol Pract 2025).",
+     "Acute nierschade na <b>6,2%</b> van 146 procedures in vijf centra, waarvan twee patiënten overleden (SIR-graad 5) (Poe et al., J Vasc Interv Radiol 2026).",
+     "Amerikaanse praktijk (972 patiënten): 69,8% behandeld voor metastasen, acute nierschade bij 1,2% en een <b>30-dagenmortaliteit van 11,1%</b> (Sears et al., JAMA Netw Open 2026).",
+     "Meldingen bij de FDA in de eerste 24 maanden: ernstig letsel in 86% en overlijden in 14% van de histotripsiemeldingen, tegen 20% en 2% bij microwave- en RF-ablatie; passieve meldingen zonder noemer (Kundu et al., Radiology 2026)."
+    ],
+    "lim": [
+     "Geen gerandomiseerde of vergelijkende studie tegenover thermische ablatie, resectie of radiotherapie; follow-up hooguit 1 jaar en geen gegevens over overleving.",
+     "De lokale controle hangt af van hoe de beeldvorming wordt gelezen: na 1 jaar 63,4% of 90%, afhankelijk van de beoordelingsmethode.",
+     "Sinds het brede gebruik worden ernstige complicaties gemeld die in de trials niet zichtbaar waren: nierschade (soms fataal), bloeding, vaatletsel en vena porta-trombose.",
+     "De trials werden door de fabrikant gesponsord; onafhankelijke en langetermijngegevens ontbreken nog."
+    ],
+    "alts": [
+     [
+      "Thermale ablatie (RFA/microwave)",
+      "De gevestigde percutane ablatie bij kleine levertumoren, met langetermijn- en vergelijkende gegevens; zie de pagina's over ablatie bij HCC en colorectale levermetastasen."
+     ],
+     [
+      "Resectie",
+      "Standaard bij resectabele ziekte en voldoende leverfunctie."
+     ],
+     [
+      "Stereotactische radiotherapie (SBRT)",
+      "Niet-invasief alternatief bij tumoren die moeilijk te ablateren zijn."
+     ],
+     [
+      "Trans-arteriële behandeling (TACE/TARE)",
+      "Bij multifocale of grotere tumoren."
+     ]
+    ],
+    "guides": [],
+    "core": [
+     [
+      "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary and Metastatic Liver Tumors",
+      "Radiology · sep 2024",
+      "https://doi.org/10.1148/radiol.233051",
+      "<b>Opzet:</b> parallelle prospectieve, multicentrische, eenarmige trials in de VS en Europa (14 centra), maximaal drie tumoren kleiner dan 3 cm; 44 patiënten met 49 tumoren, 41% HCC en 59% levermetastasen. <b>Resultaten:</b> tumordiameter gemiddeld 1,5 cm en behandelzone 3,6 cm; technisch succes bij 42 van 44 tumoren (95%; 95% BI 84-100); ernstige procedurecomplicaties bij 3 van 44 patiënten (7%; 95% BI 2-18). <b>Conclusie:</b> beide primaire eindpunten gehaald; de basis voor de Amerikaanse toelating.",
+      202409,
+      "Mendiratta-Lala et al.",
+      {
+       "d": "prosp",
+       "n": 44,
+       "t": "A"
+      }
+     ],
+     [
+      "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary and Metastatic Liver Tumors: One-year Update of Clinical Outcomes",
+      "Annals of Surgery · apr 2025",
+      "https://doi.org/10.1097/sla.0000000000006720",
+      "<b>Opzet:</b> 1-jaarsresultaten van de #HOPE4LIVER-trials; de patiënten kwamen niet in aanmerking voor standaardbehandelingen of zagen ervan af. Tumorcontrole werd door een kernlaboratorium beoordeeld, primair en daarnaast achteraf, om de leercurve bij het beoordelen van de beeldvorming na deze nieuwe techniek te verdisconteren. <b>Resultaten:</b> lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf. <b>Conclusie:</b> de lokale controle hangt sterk af van hoe de beeldvorming na histotripsie wordt gelezen; langere follow-up is nodig.",
+      202504,
+      null,
+      {
+       "d": "prosp",
+       "n": 44,
+       "t": "A"
+      }
+     ],
+     [
+      "Histotripsy for liver tumours: a systematic review and meta-analysis of current clinical evidence",
+      "eClinicalMedicine · mei 2026",
+      "https://doi.org/10.1016/j.eclinm.2026.103926",
+      "<b>Opzet:</b> eerste systematische review en meta-analyse van klinische studies naar histotripsie van primaire en secundaire levertumoren: 10 studies, 553 patiënten. <b>Resultaten:</b> gepoold technisch succes 94,1%. <b>Conclusie:</b> hoog technisch succes en een aanvaardbaar veiligheidsprofiel in vroege, overwegend eenarmige studies.",
+      202605,
+      "Wehrle et al.",
+      {
+       "d": "meta",
+       "n": 553,
+       "t": "A"
+      }
+     ],
+     [
+      "Clinical outcomes of histotripsy for liver malignancies: a systematic review of early clinical evidence",
+      "HPB (Oxford) · 2026",
+      "https://doi.org/10.1016/j.hpb.2026.06.015",
+      "<b>Opzet:</b> systematische review tot februari 2026: 6 studies, 414 patiënten en 679 behandelde tumoren, vooral colorectale levermetastasen en HCC. <b>Resultaten:</b> technisch succes 97,0% tot 100%; ernstige complicaties (Clavien-Dindo III of hoger) zeldzaam, maar vena porta-trombose bij tot 8,0%; geen gegevens over overleving of kwaliteit van leven. <b>Conclusie:</b> haalbaar en veilig op korte termijn; langetermijngegevens over werkzaamheid zijn dringend nodig.",
+      202607,
+      "Kimura et al.",
+      {
+       "d": "meta",
+       "n": 414,
+       "t": "A"
+      }
+     ],
+     [
+      "Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice",
+      "JAMA Network Open · 2026",
+      "https://doi.org/10.1001/jamanetworkopen.2026.27493",
+      "<b>Opzet:</b> landelijk cohort uit de Epic Cosmos-database, 972 volwassenen die tussen 2023 en 2026 histotripsie van de lever kregen. <b>Resultaten:</b> 69,8% werd behandeld voor levermetastasen, vooral van colorectaal (26,7%) en pancreascarcinoom (12,4%); acute nierschade bij 1,2%; 30-dagenmortaliteit 11,1%. <b>Conclusie:</b> de ingreep zelf gaf weinig toxiciteit, maar de hoge vroege sterfte wijst op twijfelachtige patiëntselectie; welke patiënten baat hebben moet beter worden bepaald. Eén auteur zat in een adviesraad van de fabrikant.",
+      202608,
+      "Sears et al.",
+      {
+       "d": "retro",
+       "n": 972,
+       "t": "B"
+      }
+     ],
+     [
+      "Histotripsy versus Established Thermal Ablation Technologies: A Comparative Analysis of FDA MAUDE Adverse Event Reporting Patterns",
+      "Radiology · nov 2026",
+      "https://doi.org/10.1148/radiol.261687",
+      "<b>Opzet:</b> retrospectieve analyse van meldingen in de FDA MAUDE-database over vergelijkbare periodes van 24 maanden na marktintroductie: 71 meldingen bij histotripsie (2024-2026) tegen 435 bij microwave- en RF-ablatie. <b>Resultaten:</b> ernstig letsel in 86% en overlijden in 14% van de histotripsiemeldingen, tegen 20% en 2% bij MWA en RFA; hogere meldingskans van nier- en urinewegcomplicaties en van bloeding en vaatletsel (p&lt;0,001). <b>Conclusie:</b> een ander bijwerkingenprofiel dan thermische ablatie in vroege meldingen; MAUDE is passieve surveillance zonder noemer, dus prospectief onderzoek is nodig.",
+      202611,
+      "Kundu et al.",
+      {
+       "d": "retro",
+       "n": 506,
+       "t": "B"
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "Local Tumor Control of Liver Tumors After Histotripsy: A Preliminary National Multicenter Study",
+      "JCO Oncology Practice · 2025",
+      "https://doi.org/10.1200/op-25-00550",
+      "<b>Opzet:</b> alle patiënten die na de Amerikaanse toelating (december 2023 tot december 2024) histotripsie kregen in vier centra; 47 patiënten met 91 levertumoren werden behandeld met de bedoeling alle tumor te vernietigen. <b>Resultaten:</b> 95% van de tumoren was na 30 dagen niet meer vitaal; primaire effectiviteit na 90 dagen 94% (80 van 85) en secundaire effectiviteit 96%; drie complicaties (twee huidirritaties en één bacteriëmie); controle vergelijkbaar bij primaire tumoren en metastasen. <b>Conclusie:</b> hoge lokale controle op 30 en 90 dagen; langere follow-up is nodig.",
+      202512,
+      "Wehrle et al.",
+      {
+       "d": "retro",
+       "n": 47,
+       "t": "B"
+      }
+     ],
+     [
+      "Histotripsy-Induced Acute Kidney Injury Following Liver Tumor Treatment: A Preliminary Report of 9 Cases",
+      "J Vasc Interv Radiol · 2026",
+      "https://doi.org/10.1016/j.jvir.2026.108882",
+      "<b>Opzet:</b> enquête in vijf centra naar acute nierschade binnen 30 dagen na histotripsie van levertumoren. <b>Resultaten:</b> bij 9 van 146 procedures (6,2%) acute nierschade, met SIR-graad 3 (4), 4 (2) of 5, overlijden (2); geassocieerd met meerdere overlappende behandelingen en een veel groter werkelijk dan gepland behandelvolume (58,3 tegen 22,3 mL). <b>Conclusie:</b> nierschade kan optreden; bruine urine na de behandeling en grote of overlappende behandelvolumes zijn mogelijke waarschuwingssignalen.",
+      202611,
+      "Poe et al.",
+      {
+       "d": "retro",
+       "n": 146,
+       "t": "B"
+      }
+     ],
+     [
+      "Prospective analysis on the outcomes of histotripsy for primary and metastatic liver tumors",
+      "International Journal of Surgery · nov 2025",
+      "https://doi.org/10.1097/js9.0000000000003856",
+      "<b>Opzet:</b> prospectieve studie in één centrum, 30 patiënten (19 HCC, 11 levermetastasen) met Child-Pugh A en tumoren kleiner dan 10 cm, behandeld onder algehele anesthesie; 60 tumoren met een mediane diameter van 1,8 cm. <b>Resultaten:</b> technisch succes na 36 uur 95% en effectiviteit na 1 maand 82,5%; alleen milde complicaties, geen graad III of hoger. <b>Conclusie:</b> veilig en effectief op korte termijn.",
+      202511,
+      "Chan et al.",
+      {
+       "d": "prosp",
+       "n": 30,
+       "t": "B"
+      }
+     ],
+     [
+      "Histotripsy of Liver Metastases: Short-Term Safety and Imaging Findings",
+      "Cardiovasc Intervent Radiol · 2025",
+      "https://doi.org/10.1007/s00270-025-04183-8",
+      "<b>Opzet:</b> retrospectieve studie in één centrum, 26 patiënten met 56 levermetastasen (vooral colorectaal en mamma). <b>Resultaten:</b> alle patiënten binnen 36 uur naar huis; de ablatiezone was direct na de behandeling groter dan de tumor en na 1 maand kleiner; één graad 3-complicatie (bacteriëmie met langere opname); geen sterfte binnen 30 dagen; bij twee patiënten reageerden ook onbehandelde metastasen. <b>Conclusie:</b> gunstig veiligheidsprofiel op korte termijn.",
+      202510,
+      "Mabud et al.",
+      {
+       "d": "retro",
+       "n": 26,
+       "t": "B"
+      }
+     ],
+     [
+      "First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasibility study",
+      "Int J Hyperthermia · 2022",
+      "https://doi.org/10.1080/02656736.2022.2112309",
+      "<b>Opzet:</b> eerste studie bij mensen, fase 1, 8 patiënten met uitgebreide multifocale niet-resectabele levertumoren, 11 tumoren met een gemiddelde diameter van 1,4 cm. <b>Resultaten:</b> het primaire eindpunt (de geplande zone vernietigd op MRI na 1 dag) werd bij alle procedures gehaald; geen bijwerkingen door het apparaat binnen 2 maanden. <b>Conclusie:</b> het weefsel wordt voorspelbaar vernietigd; grotere trials zijn nodig.",
+      202208,
+      null,
+      {
+       "d": "prosp",
+       "n": 8,
+       "t": "C"
+      }
+     ]
+    ],
+    "ongoing": [
+     [
+      "BOOMBOX: Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users",
+      "ClinicalTrials.gov · NCT06486454 · observationele studie",
+      "https://clinicaltrials.gov/study/NCT06486454",
+      "<b>Opzet:</b> prospectief eenarmig real-world register met 5000 geplande patienten die histotripsie van levertumoren ondergaan, met primaire levertumoren, secundaire of gemetastaseerde levertumoren en benigne levertumoren, primair eindpunt technisch succes op CT of MRI binnen 36 uur, met follow-up tot 5 jaar. <b>Doel:</b> vastleggen welke patient- en procedurekenmerken het resultaat van leverdirecte histotripsie bepalen in de dagelijkse praktijk, inclusief bij levermetastasen. <b>Status:</b> Recruiting, verwachte primaire einddatum november 2034, laatste registratie-update 6 november 2026. Let op: mammacarcinoom is geen aparte subgroep in dit register, dus de opbrengst voor deze kaart is indirect.",
+      202607
+     ]
+    ]
+   },
+   "en": {
+    "crumb": "Interventional oncology · Liver",
+    "title": "Histotripsy of liver tumours",
+    "proc": "Treatment: histotripsy (non-invasive, non-thermal ablation with focused ultrasound)",
+    "grade": "Evidence: Emerging (single-arm trials and cohorts, no comparative studies)",
+    "date": "Reviewed: 18 Dec 2026 · v1.0",
+    "bl": "Histotripsy destroys tumour tissue from outside the body with focused ultrasound: cavitation breaks the tissue down mechanically, without needle, heat or radiation. It has been authorised in the United States for liver tumours since October 2023; the evidence consists of single-arm trials and cohorts with short follow-up, and there is no comparison yet with thermal ablation, resection or radiotherapy.\n\nIn the #HOPE4LIVER trial (Mendiratta-Lala et al.) technical success was high, but since broad use reports of kidney injury, vascular complications and a strikingly high early mortality have appeared, raising questions about patient selection.",
+    "crit": [
+     "Primary or secondary liver tumours in patients ineligible for or opting out of standard therapies, as in the #HOPE4LIVER trials; there up to three tumours smaller than 3 cm.",
+     "Larger tumours and multiple treatments in one session have only been described in cohorts; large or overlapping treatment volumes are associated with kidney injury (Poe et al.).",
+     "Given the early mortality in US practice, selecting patients with sufficient life expectancy needs extra attention (Sears et al.)."
+    ],
+    "results": [
+     "Technical success <b>95%</b> (42 of 44 tumours) and major complications in <b>7%</b> (3 of 44 patients) for tumours up to 3 cm (#HOPE4LIVER; Mendiratta-Lala et al., Radiology 2024).",
+     "1-year local control <b>63.4%</b> by the primary assessment and <b>90%</b> by the post hoc core laboratory assessment (Ann Surg 2025).",
+     "Pooled technical success <b>94.1%</b> across 10 studies and 553 patients (Wehrle et al., eClinicalMedicine 2026); in a second review technical success 97.0% to 100% and portal vein thrombosis in up to <b>8.0%</b>, without survival data (Kimura et al., HPB 2026).",
+     "After authorisation, four centres: 95% of 91 tumours non-viable at 30 days and primary efficacy <b>94%</b> at 90 days (Wehrle et al., JCO Oncol Pract 2025).",
+     "Acute kidney injury after <b>6.2%</b> of 146 procedures at five centres, with two deaths (SIR grade 5) (Poe et al., J Vasc Interv Radiol 2026).",
+     "US practice (972 patients): 69.8% treated for metastases, acute kidney injury in 1.2% and a <b>30-day mortality of 11.1%</b> (Sears et al., JAMA Netw Open 2026).",
+     "FDA reports in the first 24 months: serious injury in 86% and death in 14% of histotripsy reports, versus 20% and 2% for microwave and RF ablation; passive reports without a denominator (Kundu et al., Radiology 2026)."
+    ],
+    "lim": [
+     "No randomised or comparative study against thermal ablation, resection or radiotherapy; follow-up at most 1 year and no survival data.",
+     "Local control depends on how imaging is read: at 1 year 63.4% or 90%, depending on the assessment method.",
+     "Since broad use, serious complications not seen in the trials have been reported: kidney injury (sometimes fatal), haemorrhage, vascular injury and portal vein thrombosis.",
+     "The trials were sponsored by the manufacturer; independent and long-term data are still lacking."
+    ],
+    "alts": [
+     [
+      "Thermal ablation (RFA/microwave)",
+      "The established percutaneous ablation for small liver tumours, with long-term and comparative data; see the pages on ablation of HCC and colorectal liver metastases."
+     ],
+     [
+      "Resection",
+      "Standard for resectable disease with sufficient liver function."
+     ],
+     [
+      "Stereotactic radiotherapy (SBRT)",
+      "Non-invasive alternative for tumours that are difficult to ablate."
+     ],
+     [
+      "Transarterial treatment (TACE/TARE)",
+      "For multifocal or larger tumours."
+     ]
+    ],
+    "guides": [],
+    "core": [
+     [
+      "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary and Metastatic Liver Tumors",
+      "Radiology · Sep 2024",
+      "https://doi.org/10.1148/radiol.233051",
+      "<b>Design:</b> parallel prospective, multicentre, single-arm trials in the US and Europe (14 sites), up to three tumours smaller than 3 cm; 44 patients with 49 tumours, 41% HCC and 59% liver metastases. <b>Results:</b> mean tumour diameter 1.5 cm and treatment zone 3.6 cm; technical success in 42 of 44 tumours (95%; 95% CI 84-100); major procedure-related complications in 3 of 44 patients (7%; 95% CI 2-18). <b>Conclusion:</b> both co-primary endpoints met; the basis for US marketing authorisation.",
+      202409,
+      "Mendiratta-Lala et al.",
+      {
+       "d": "prosp",
+       "n": 44,
+       "t": "A"
+      }
+     ],
+     [
+      "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary and Metastatic Liver Tumors: One-year Update of Clinical Outcomes",
+      "Annals of Surgery · Apr 2025",
+      "https://doi.org/10.1097/sla.0000000000006720",
+      "<b>Design:</b> 1-year results of the #HOPE4LIVER trials; patients were ineligible for or had opted out of standard therapies. Tumour control was assessed by a core laboratory, primarily and additionally post hoc, to allow for a learning curve in interpreting imaging after this new technique. <b>Results:</b> 1-year local control 63.4% by the primary assessment and 90% by the post hoc assessment. <b>Conclusion:</b> local control depends strongly on how imaging after histotripsy is read; longer follow-up is needed.",
+      202504,
+      null,
+      {
+       "d": "prosp",
+       "n": 44,
+       "t": "A"
+      }
+     ],
+     [
+      "Histotripsy for liver tumours: a systematic review and meta-analysis of current clinical evidence",
+      "eClinicalMedicine · May 2026",
+      "https://doi.org/10.1016/j.eclinm.2026.103926",
+      "<b>Design:</b> first systematic review and meta-analysis of clinical studies of histotripsy for primary and secondary liver tumours: 10 studies, 553 patients. <b>Results:</b> pooled technical success 94.1%. <b>Conclusion:</b> high technical success and an acceptable safety profile in early, mostly single-arm studies.",
+      202605,
+      "Wehrle et al.",
+      {
+       "d": "meta",
+       "n": 553,
+       "t": "A"
+      }
+     ],
+     [
+      "Clinical outcomes of histotripsy for liver malignancies: a systematic review of early clinical evidence",
+      "HPB (Oxford) · 2026",
+      "https://doi.org/10.1016/j.hpb.2026.06.015",
+      "<b>Design:</b> systematic review up to February 2026: 6 studies, 414 patients and 679 treated tumours, mainly colorectal liver metastases and HCC. <b>Results:</b> technical success 97.0% to 100%; major complications (Clavien-Dindo III or higher) rare, but portal vein thrombosis in up to 8.0%; no data on survival or quality of life. <b>Conclusion:</b> feasible and safe in the short term; long-term efficacy data are urgently needed.",
+      202607,
+      "Kimura et al.",
+      {
+       "d": "meta",
+       "n": 414,
+       "t": "A"
+      }
+     ],
+     [
+      "Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice",
+      "JAMA Network Open · 2026",
+      "https://doi.org/10.1001/jamanetworkopen.2026.27493",
+      "<b>Design:</b> national cohort from the Epic Cosmos database, 972 adults who underwent liver histotripsy between 2023 and 2026. <b>Results:</b> 69.8% were treated for liver metastases, mainly from colorectal (26.7%) and pancreatic cancer (12.4%); acute kidney injury in 1.2%; 30-day mortality 11.1%. <b>Conclusion:</b> the procedure itself caused little toxicity, but the high early mortality points to questionable patient selection; who benefits needs to be better defined. One author served on a manufacturer advisory board.",
+      202608,
+      "Sears et al.",
+      {
+       "d": "retro",
+       "n": 972,
+       "t": "B"
+      }
+     ],
+     [
+      "Histotripsy versus Established Thermal Ablation Technologies: A Comparative Analysis of FDA MAUDE Adverse Event Reporting Patterns",
+      "Radiology · Nov 2026",
+      "https://doi.org/10.1148/radiol.261687",
+      "<b>Design:</b> retrospective analysis of FDA MAUDE database reports over comparable 24-month post-market periods: 71 reports for histotripsy (2024-2026) versus 435 for microwave and RF ablation. <b>Results:</b> serious injury in 86% and death in 14% of histotripsy reports, versus 20% and 2% for MWA and RFA; higher reporting odds of renal and urinary complications and of haemorrhage and vascular injury (p&lt;0.001). <b>Conclusion:</b> a different adverse event profile from thermal ablation in early reports; MAUDE is passive surveillance without a denominator, so prospective study is needed.",
+      202611,
+      "Kundu et al.",
+      {
+       "d": "retro",
+       "n": 506,
+       "t": "B"
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "Local Tumor Control of Liver Tumors After Histotripsy: A Preliminary National Multicenter Study",
+      "JCO Oncology Practice · 2025",
+      "https://doi.org/10.1200/op-25-00550",
+      "<b>Design:</b> all patients treated with histotripsy after US clearance (December 2023 to December 2024) at four centres; 47 patients with 91 liver tumours treated with complete-treatment intent. <b>Results:</b> 95% of tumours non-viable at 30 days; primary efficacy at 90 days 94% (80 of 85) and secondary efficacy 96%; three complications (two skin irritations and one bacteraemia); control similar for primary tumours and metastases. <b>Conclusion:</b> high local control at 30 and 90 days; longer follow-up is needed.",
+      202512,
+      "Wehrle et al.",
+      {
+       "d": "retro",
+       "n": 47,
+       "t": "B"
+      }
+     ],
+     [
+      "Histotripsy-Induced Acute Kidney Injury Following Liver Tumor Treatment: A Preliminary Report of 9 Cases",
+      "J Vasc Interv Radiol · 2026",
+      "https://doi.org/10.1016/j.jvir.2026.108882",
+      "<b>Design:</b> survey of five centres for acute kidney injury within 30 days of liver tumour histotripsy. <b>Results:</b> acute kidney injury after 9 of 146 procedures (6.2%), with SIR grade 3 (4), 4 (2) or 5, death (2); associated with multiple overlapping treatments and a much larger actual than planned treatment volume (58.3 versus 22.3 mL). <b>Conclusion:</b> kidney injury can occur; brown urine after treatment and large or overlapping treatment volumes are possible warning signs.",
+      202611,
+      "Poe et al.",
+      {
+       "d": "retro",
+       "n": 146,
+       "t": "B"
+      }
+     ],
+     [
+      "Prospective analysis on the outcomes of histotripsy for primary and metastatic liver tumors",
+      "International Journal of Surgery · Nov 2025",
+      "https://doi.org/10.1097/js9.0000000000003856",
+      "<b>Design:</b> single-centre prospective study, 30 patients (19 HCC, 11 liver metastases) with Child-Pugh A and tumours smaller than 10 cm, treated under general anaesthesia; 60 tumours with a median diameter of 1.8 cm. <b>Results:</b> technical success at 36 hours 95% and efficacy at 1 month 82.5%; only mild complications, none grade III or higher. <b>Conclusion:</b> safe and effective in the short term.",
+      202511,
+      "Chan et al.",
+      {
+       "d": "prosp",
+       "n": 30,
+       "t": "B"
+      }
+     ],
+     [
+      "Histotripsy of Liver Metastases: Short-Term Safety and Imaging Findings",
+      "Cardiovasc Intervent Radiol · 2025",
+      "https://doi.org/10.1007/s00270-025-04183-8",
+      "<b>Design:</b> single-centre retrospective study, 26 patients with 56 liver metastases (mainly colorectal and breast). <b>Results:</b> all patients discharged within 36 hours; the ablation zone was larger than the tumour immediately after treatment and smaller at 1 month; one grade 3 complication (bacteraemia with prolonged stay); no deaths within 30 days; in two patients untreated metastases also responded. <b>Conclusion:</b> favourable short-term safety profile.",
+      202510,
+      "Mabud et al.",
+      {
+       "d": "retro",
+       "n": 26,
+       "t": "B"
+      }
+     ],
+     [
+      "First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasibility study",
+      "Int J Hyperthermia · 2022",
+      "https://doi.org/10.1080/02656736.2022.2112309",
+      "<b>Design:</b> first-in-human phase 1 study, 8 patients with extensive multifocal unresectable liver tumours, 11 tumours with a mean diameter of 1.4 cm. <b>Results:</b> the primary endpoint (planned zone destroyed on MRI at 1 day) was met in all procedures; no device-related adverse events within 2 months. <b>Conclusion:</b> tissue is destroyed predictably; larger trials are needed.",
+      202208,
+      null,
+      {
+       "d": "prosp",
+       "n": 8,
+       "t": "C"
+      }
+     ]
+    ],
+    "ongoing": [
+     [
+      "BOOMBOX: Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users",
+      "ClinicalTrials.gov · NCT06486454 · observational study",
+      "https://clinicaltrials.gov/study/NCT06486454",
+      "<b>Design:</b> prospective single-arm real-world registry with 5000 planned patients undergoing histotripsy of liver tumours, including primary liver cancers, secondary or metastatic liver tumours and benign liver tumours, primary endpoint technical success on CT or MRI within 36 hours, with follow-up to 5 years. <b>Aim:</b> to document which patient and procedural characteristics determine the outcome of liver-directed histotripsy in routine practice, including in liver metastases. <b>Status:</b> Recruiting, expected primary completion November 2034, last registry update 6 November 2026. Note that breast cancer is not a separate subgroup in this registry, so its yield for this card is indirect.",
+      202607
+     ]
+    ]
+   }
   }
  },
  "pos": {
@@ -21662,6 +22098,18 @@
    },
    "en": {
     "g": "No guideline gives percutaneous consolidation outside the spine its own recommendation; the Dutch guideline on bone metastases recommends surgical stabilisation for an impending fracture.",
+    "l": "",
+    "v": ""
+   }
+  },
+  "histotripsie": {
+   "nl": {
+    "g": "Nog in geen enkele richtlijn opgenomen. In de Verenigde Staten sinds oktober 2023 toegelaten voor levertumoren, op basis van de eenarmige #HOPE4LIVER-trials.",
+    "l": "",
+    "v": ""
+   },
+   "en": {
+    "g": "Not yet included in any guideline. Authorised in the United States for liver tumours since October 2023, based on the single-arm #HOPE4LIVER trials.",
     "l": "",
     "v": ""
    }

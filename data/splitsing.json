@@ -5,16 +5,17 @@
   "crc-ablatie": {
    "publicaties": 799,
    "families": {
-    "thermische ablatie": 527,
+    "thermische ablatie": 525,
     "HAI(C)": 20,
     "TACE": 15,
     "IRE": 8,
     "TARE": 7,
     "biopsie": 5,
-    "HIFU/histotripsie": 5,
     "brachytherapie/seeds": 5,
+    "HIFU": 3,
     "laserablatie": 3,
     "PVE": 2,
+    "histotripsie": 2,
     "elektrochemotherapie": 2,
     "embolisatie": 1,
     "ethanol/injectie": 1
@@ -58,14 +59,15 @@
   "rcc-ablatie": {
    "publicaties": 1095,
    "families": {
-    "thermische ablatie": 760,
+    "thermische ablatie": 758,
     "biopsie": 45,
     "IRE": 16,
     "embolisatie": 15,
-    "HIFU/histotripsie": 6,
     "TARE": 5,
     "TACE": 4,
     "brachytherapie/seeds": 4,
+    "histotripsie": 3,
+    "HIFU": 3,
     "drainage en stent": 3,
     "HAI(C)": 2,
     "ethanol/injectie": 2,
@@ -86,47 +88,41 @@
   "hcc-ablatie": {
    "publicaties": 3123,
    "families": {
-    "thermische ablatie": 2108,
+    "thermische ablatie": 2102,
     "TACE": 404,
     "ethanol/injectie": 51,
     "IRE": 38,
     "embolisatie": 22,
     "brachytherapie/seeds": 20,
-    "HIFU/histotripsie": 13,
     "laserablatie": 12,
     "HAI(C)": 10,
     "TARE": 8,
+    "HIFU": 7,
+    "histotripsie": 6,
     "biopsie": 6,
     "drainage en stent": 6,
     "gastrostomie": 1,
     "elektrochemotherapie": 1
    },
-   "signalen": [
-    {
-     "soort": "opkomend",
-     "familie": "HIFU/histotripsie",
-     "aantal": 13,
-     "laatste_3_jaar": 8,
-     "sterk": 5
-    }
-   ]
+   "signalen": []
   },
   "hcc-tace": {
    "publicaties": 4811,
    "families": {
     "TACE": 3312,
-    "thermische ablatie": 431,
+    "thermische ablatie": 430,
     "embolisatie": 147,
     "HAI(C)": 128,
     "TARE": 123,
     "brachytherapie/seeds": 41,
     "ethanol/injectie": 34,
-    "HIFU/histotripsie": 23,
+    "HIFU": 22,
     "drainage en stent": 19,
     "PVE": 17,
     "IRE": 2,
     "biopsie": 2,
     "neurolyse": 1,
+    "histotripsie": 1,
     "laserablatie": 1,
     "leverperfusie": 1
    },
@@ -145,11 +141,11 @@
    "families": {
     "TARE": 595,
     "TACE": 94,
-    "thermische ablatie": 19,
+    "thermische ablatie": 18,
     "embolisatie": 16,
     "PVE": 6,
     "brachytherapie/seeds": 2,
-    "HIFU/histotripsie": 1,
+    "histotripsie": 1,
     "HAI(C)": 1,
     "drainage en stent": 1,
     "leverperfusie": 1
@@ -173,7 +169,7 @@
     "TARE": 14,
     "embolisatie": 8,
     "thermische ablatie": 4,
-    "HIFU/histotripsie": 1
+    "HIFU": 1
    },
    "signalen": [
     {
@@ -227,7 +223,7 @@
     "TACE": 10,
     "PVE": 9,
     "biopsie": 7,
-    "HIFU/histotripsie": 5,
+    "HIFU": 5,
     "gastrostomie": 4,
     "IRE": 4,
     "embolisatie": 3,
@@ -249,7 +245,7 @@
    "publicaties": 224,
    "families": {
     "thermische ablatie": 133,
-    "HIFU/histotripsie": 3,
+    "HIFU": 3,
     "laserablatie": 3,
     "biopsie": 3,
     "sclerotherapie": 1
@@ -265,7 +261,7 @@
     "brachytherapie/seeds": 2,
     "elektrochemotherapie": 1,
     "IRE": 1,
-    "HIFU/histotripsie": 1,
+    "HIFU": 1,
     "schroeffixatie": 1,
     "TACE": 1
    },
@@ -368,7 +364,7 @@
     "biopsie": 4,
     "embolisatie": 3,
     "TARE": 2,
-    "HIFU/histotripsie": 2,
+    "HIFU": 2,
     "brachytherapie/seeds": 2,
     "sclerotherapie": 1,
     "TACE": 1
@@ -378,12 +374,12 @@
   "thyroid-ablatie": {
    "publicaties": 472,
    "families": {
-    "thermische ablatie": 322,
+    "thermische ablatie": 321,
     "laserablatie": 9,
     "ethanol/injectie": 3,
     "biopsie": 2,
     "drainage en stent": 1,
-    "HIFU/histotripsie": 1,
+    "histotripsie": 1,
     "sclerotherapie": 1
    },
    "signalen": []
@@ -423,7 +419,7 @@
     "neurolyse": 138,
     "thermische ablatie": 12,
     "TACE": 2,
-    "HIFU/histotripsie": 1,
+    "HIFU": 1,
     "biopsie": 1,
     "brachytherapie/seeds": 1,
     "IRE": 1
@@ -435,7 +431,7 @@
    "families": {
     "embolisatie": 256,
     "TACE": 23,
-    "thermische ablatie": 18,
+    "thermische ablatie": 17,
     "biopsie": 16,
     "drainage en stent": 11,
     "sclerotherapie": 5,
@@ -443,7 +439,7 @@
     "TARE": 2,
     "IRE": 2,
     "brachytherapie/seeds": 2,
-    "HIFU/histotripsie": 1,
+    "histotripsie": 1,
     "cementoplastiek": 1
    },
    "signalen": []
@@ -469,14 +465,15 @@
   "bc-lever": {
    "publicaties": 129,
    "families": {
-    "thermische ablatie": 42,
+    "thermische ablatie": 41,
     "TARE": 33,
     "TACE": 19,
-    "HIFU/histotripsie": 2,
     "laserablatie": 2,
     "HAI(C)": 1,
     "embolisatie": 1,
-    "ethanol/injectie": 1
+    "HIFU": 1,
+    "ethanol/injectie": 1,
+    "histotripsie": 1
    },
    "signalen": [
     {
@@ -546,6 +543,14 @@
     "cementoplastiek": 6,
     "schroeffixatie": 4,
     "thermische ablatie": 2
+   },
+   "signalen": []
+  },
+  "histotripsie": {
+   "publicaties": 11,
+   "families": {
+    "histotripsie": 11,
+    "thermische ablatie": 1
    },
    "signalen": []
   }

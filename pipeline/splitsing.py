@@ -18,7 +18,7 @@ sys.path.insert(0, HIER)
 from trialkoppeling import technieken, KAART  # noqa: E402
 
 FAMILIE = {'RFA': 'thermische ablatie', 'MWA': 'thermische ablatie', 'CRYO': 'thermische ablatie', 'ABL': 'thermische ablatie',
-           'LITT': 'laserablatie', 'HIFU': 'HIFU/histotripsie', 'IRE': 'IRE', 'ECT': 'elektrochemotherapie',
+           'LITT': 'laserablatie', 'HIFU': 'HIFU', 'HISTO': 'histotripsie', 'IRE': 'IRE', 'ECT': 'elektrochemotherapie',
            'TACE': 'TACE', 'TARE': 'TARE', 'EMBO': 'embolisatie', 'PVE': 'PVE', 'HAI': 'HAI(C)', 'BRACHY': 'brachytherapie/seeds',
            'INJ': 'ethanol/injectie', 'CEMENT': 'cementoplastiek', 'FIX': 'schroeffixatie', 'PHP': 'leverperfusie',
            'NEURO': 'neurolyse', 'DRAIN': 'drainage en stent', 'STENT': 'drainage en stent', 'BILIARY': 'drainage en stent', 'BIOP': 'biopsie',
