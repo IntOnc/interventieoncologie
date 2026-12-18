@@ -40,7 +40,7 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
 6. **Controle** voor publiceren: content.json is geldige JSON; elk getal in `bl`, `sterk`, `vgl_sam` en `results`
    staat in een bron op de pagina of in de repo; geen em-dashes; `node bouw-offline.js` en `node bouw-stubs.js`
    draaien zonder fout.
-7. **Vastleggen** in `pipeline/paginamodel.json`: `status` "af", `datum`, en in `notities` wat niet lukte
+7. **Vastleggen** in `pipeline/paginamodel.json` (en de datum in `pipeline/nagelopen.json`): `status` "af", `datum`, en in `notities` wat niet lukte
    (richtlijn niet te openen, geen getal voor Kracht van IR gevonden). Publiceer zoals in `gemeenschappelijk.md` §7.
    Status onder de sleutel `paginamodel` in `pipeline/status.json`.
 
@@ -52,5 +52,5 @@ deze run niet op (dat doen de andere rondes); ontbreekt er naar je oordeel een s
 
 Staat geen enkele pagina meer op `open`: zet `"klaar": true`, stuur een PushNotification "Inhaalslag
 paginamodel klaar" met het aantal pagina's en de open notities, en zet het schema van de geplande taak
-"interventieoncologie.nl - per kaart (wo)" terug naar wekelijks met update_trigger:
-`cron_expression: "CRON_TZ=Europe/Amsterdam 47 5 * * 3"`.
+"interventieoncologie.nl - per kaart (wo)" terug naar één keer per dag met update_trigger:
+`cron_expression: "CRON_TZ=Europe/Amsterdam 47 5 * * *"`.

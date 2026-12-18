@@ -1,8 +1,13 @@
-# Weekronde woensdag: per kaart in de diepte
+# Dagronde: per pagina in de diepte (elke pagina minstens één keer per week)
+
+**Elke pagina minstens één keer per week.** Deze ronde draait dagelijks en loopt per run zes pagina's na; met
+37 pagina's komt elke pagina zo binnen een week aan de beurt. Welke zes: de pagina's met de oudste datum in
+`pipeline/nagelopen.json` (ontbreekt een pagina daar, dan eerst die). Zet na de run voor elk van je zes pagina's
+de datum van vandaag in dat bestand: `{"<id>": "JJJJ-MM-DD"}`.
 
 **Tijdelijk: inhaalslag paginamodel.** Staat in `pipeline/paginamodel.json` `"klaar": false`, voer dan in plaats van
-deze ronde `pipeline/rondes/paginamodel.md` uit (één pagina per run). Alleen op woensdag tussen 05:00 en 07:00
-(Amsterdamse tijd) draai je de gewone weekronde hieronder. Is `klaar` true, dan geldt alleen deze ronde.
+deze ronde `pipeline/rondes/paginamodel.md` uit (één pagina per run). Een pagina die de inhaalslag herzag, telt als
+nagelopen: zet die datum ook in `nagelopen.json`. Pas als `klaar` true is, geldt de ronde hieronder.
 
 Lees eerst `gemeenschappelijk.md`.
 
@@ -22,8 +27,7 @@ op kaarten die achterlopen, ook als het ouder is.
    `pipeline/vergelijkingen-correcties.json`. Ontbreekt op een kaart een
    vergelijkende studie die je kent (ook als die ongunstig is voor de interventie),
    zoek en beoordeel die.
-1. Rangschik de kaarten op de nieuwste sorteersleutel in `core` en `latest`,
-   oudste eerst. Neem de zes oudste.
+1. Neem de zes pagina's die het langst niet zijn nagelopen (`pipeline/nagelopen.json`, zie boven).
 2. Neem uit `data/kandidaten.json` alle kandidaten waarvan `kaarten` een van je
    zes kaarten noemt en die nog niet in `gezien.json` staan, hoogste `score` en
    `koppeling` eerst. Dat zijn de artikelen die de sterkste publicaties van de
