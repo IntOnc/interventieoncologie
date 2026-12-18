@@ -62,7 +62,12 @@ run, sla dit onderdeel dan over; het mag de ronde nooit laten mislukken.
 
 ## Grenzen
 
-Maximaal 8 publicaties en 6 tekstwijzigingen per dag. Vind je meer, neem dan de
+Maximaal 8 publicaties en 6 tekstwijzigingen per run. Staan er meer dan 50 open items in
+`data/bronnen/nieuw.json` (achterstand, bijvoorbeeld na een inhaalrun), dan geldt tijdelijk een grens van
+20 publicaties en 12 tekstwijzigingen per run. De lat blijft dezelfde: elke opname bij de bron
+gecontroleerd, met cijfers in de resultaatregel; haal je dat voor een item niet, laat het dan staan
+voor de volgende run. Liever 12 goede dan 20 haastige. Werk bij achterstand per kaart (alle sterke
+kandidaten van één kaart achter elkaar), zodat dubbele cohorten en tegenstrijdige uitkomsten opvallen. Vind je meer, neem dan de
 sterkste op en zet de rest in `gezien.json` met besluit `uitgesteld`; ze blijven
 dan niet in `nieuw.json` staan, dus noem ze in het overzicht.
 
