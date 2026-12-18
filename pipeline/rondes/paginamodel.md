@@ -46,7 +46,7 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    als chirurgie of radiotherapie niet kan; kosten. Een punt komt alleen in `sterk` als een studie het onderbouwt,
    met de getallen van beide armen of, zonder vergelijking, het getal van de IR-behandeling met de studie bij naam.
    Spreekt het bewijs een voordeel tegen, of is het alternatief op een punt beter, zet dat dan als laatste punt
-   "<b>Kanttekening</b>" erbij. Leg in `notities` vast welke punten je zocht en niet kon onderbouwen. Pagina's die
+   "<b class=\"kant\">Kanttekening</b>" (grijs) erbij. Leg in `notities` vast welke punten je zocht en niet kon onderbouwen. Pagina's die
    al af zijn maar nog geen voordelencheck hebben (`voordelen` false in paginamodel.json), krijgen deze stap
    alsnog in een eigen run, vóór de volgende open pagina.
 4. **Ontdubbelen.** Loop de pagina van boven naar beneden volgens de tabel in de redactiegids:
