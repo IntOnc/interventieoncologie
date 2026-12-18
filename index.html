@@ -745,7 +745,8 @@
   </section>
 </main>
 <div class="foot" style="padding-bottom:22px"><p data-i="foot" style="display:none"></p>
-  <p><a href="#/nl/wijzigingen" id="wlink" onclick="event.preventDefault();showWijzig()"></a></p></div>
+  <p><a href="#/nl/wijzigingen" id="wlink" onclick="event.preventDefault();showWijzig()"></a>
+     · <a href="#" id="fblink" onclick="event.preventDefault();openFeedback('','','','')"></a></p></div>
 
 <div class="fboverlay" id="fboverlay" style="display:none" onclick="if(event.target===this)sluitFeedback()">
   <div class="fbkaart" role="dialog" aria-modal="true" aria-labelledby="fb-kop">
@@ -760,7 +761,8 @@
         <input id="fb-doi" class="fbveld" type="text" autocomplete="off">
       </div>
       <label class="fblab" id="fb-l-bericht"></label>
-      <textarea id="fb-bericht" class="fbveld" rows="4" required></textarea>
+      <textarea id="fb-bericht" class="fbveld" rows="4" required maxlength="3000"></textarea>
+      <input id="fb-website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;opacity:0">
       <div class="fbrij">
         <div><label class="fblab" id="fb-l-naam"></label><input id="fb-naam" class="fbveld" type="text" autocomplete="name"></div>
         <div><label class="fblab" id="fb-l-email"></label><input id="fb-email" class="fbveld" type="email" autocomplete="email"></div>
@@ -786,9 +788,9 @@ let AUTEURS={}, INSTITUTEN={}, LANDEN={};
 // Zonder endpoint valt het formulier terug op een e-mail (FEEDBACK_EMAIL).
 const FEEDBACK_ENDPOINT='https://formspree.io/f/xaewyowj';
 const FEEDBACK_EMAIL='';
-let fbCtx={};
-const FBT={nl:{kop:'Suggestie of correctie',over:'Over',type:'Soort',t_cor:'Correctie (iets klopt niet)',t_lit:'Literatuursuggestie',t_ov:'Overig',doi:'DOI of link (optioneel)',ber:'Je opmerking',naam:'Naam (optioneel)',mail:'E-mail (optioneel, voor terugkoppeling)',annul:'Annuleren',verstuur:'Versturen',bezig:'Versturen…',dank:'Dank je wel — je suggestie is verstuurd.',note:'Deel geen patiëntgegevens. Kaart, sectie en pagina worden automatisch meegestuurd.',sectie:'sectie',pub:'publicatie',algemeen:'deze kaart',fout:'Versturen lukte niet. Probeer het later opnieuw of mail ons.'},
-              en:{kop:'Suggestion or correction',over:'About',type:'Type',t_cor:'Correction (something is wrong)',t_lit:'Literature suggestion',t_ov:'Other',doi:'DOI or link (optional)',ber:'Your comment',naam:'Name (optional)',mail:'Email (optional, for follow-up)',annul:'Cancel',verstuur:'Send',bezig:'Sending…',dank:'Thank you — your suggestion has been sent.',note:'Do not share patient data. Card, section and page are included automatically.',sectie:'section',pub:'publication',algemeen:'this card',fout:'Sending failed. Please try again later or email us.'}};
+let fbCtx={}, fbTijd=0;
+const FBT={nl:{kop:'Suggestie of correctie',over:'Over',type:'Soort',t_cor:'Correctie (iets klopt niet)',t_lit:'Literatuursuggestie',t_ov:'Overig',doi:'DOI of link (optioneel)',ber:'Je opmerking',naam:'Naam (optioneel)',mail:'E-mail (optioneel, voor terugkoppeling)',annul:'Annuleren',verstuur:'Versturen',bezig:'Versturen…',dank:'Dank je wel — je suggestie is verstuurd.',note:'Je bericht wordt beoordeeld en nagekeken bij de bron voordat er iets op de site verandert. Vul geen patiëntgegevens in.',sectie:'sectie',pub:'publicatie',algemeen:'deze kaart',fout:'Versturen lukte niet. Probeer het later opnieuw of mail ons.'},
+              en:{kop:'Suggestion or correction',over:'About',type:'Type',t_cor:'Correction (something is wrong)',t_lit:'Literature suggestion',t_ov:'Other',doi:'DOI or link (optional)',ber:'Your comment',naam:'Name (optional)',mail:'Email (optional, for follow-up)',annul:'Cancel',verstuur:'Send',bezig:'Sending…',dank:'Thank you — your suggestion has been sent.',note:'Your message is reviewed and checked against the source before anything on the site changes. Do not enter patient data.',sectie:'section',pub:'publication',algemeen:'this card',fout:'Sending failed. Please try again later or email us.'}};
 function fbIcon(){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15V4a1 1 0 0 1 1-1h11l-2 4 2 4H5a1 1 0 0 0-1 1zM4 22v-7"/></svg>'; }
 function fbBtn(sectie,label,pubTitel,pubUrl){
   const lbl=lang==='nl'?'opmerking':'comment';
@@ -796,17 +798,20 @@ function fbBtn(sectie,label,pubTitel,pubUrl){
   return `<button class="fbknop" type="button" title="${lang==='nl'?'Suggestie of correctie':'Suggestion or correction'}" onclick="event.stopPropagation();openFeedback('${a[0]}','${a[1]}','${a[2]}','${a[3]}')">${fbIcon()}<span>${lbl}</span></button>`;
 }
 function openFeedback(sectie,label,pubTitel,pubUrl){
-  const T=FBT[lang]; const d=CARDS[current]?CARDS[current][lang]:null;
-  fbCtx={kaart:current||'', kaartTitel:d?d.title:document.title, sectie:sectie||'', sectieLabel:label||'', pub:pubTitel||'', pubUrl:pubUrl||'', lang:lang, url:location.href};
+  const T=FBT[lang]; const opKaart=document.getElementById('detail').style.display==='block';
+  const d=(opKaart&&CARDS[current])?CARDS[current][lang]:null;
+  const pagNaam=(PAGINAS.find(x=>x[0]===huidigePagina)||[])[lang==='nl'?1:2]||'';
+  fbTijd=Date.now();
+  fbCtx={kaart:d?current:'', kaartTitel:d?d.title:(sectie==='profiel'||sectie==='trial'?'':(pagNaam||'')), sectie:sectie||'', sectieLabel:label||'', pub:pubTitel||'', pubUrl:pubUrl||'', lang:lang, url:location.href};
   document.getElementById('fb-kop').textContent=T.kop;
-  let over=`<b>${fbCtx.kaartTitel||T.algemeen}</b>`;
-  if(fbCtx.pub) over+=` › ${T.pub}: ${deelEsc(fbCtx.pub)}`;
+  let over=fbCtx.kaartTitel?`<b>${fbCtx.kaartTitel}</b>`:(fbCtx.pub?'':`<b>${T.algemeen}</b>`);
+  if(fbCtx.pub) over+=`${over?' › ':''}${fbCtx.sectieLabel||T.pub}: ${deelEsc(fbCtx.pub)}`;
   else if(fbCtx.sectieLabel) over+=` › ${T.sectie}: ${deelEsc(fbCtx.sectieLabel)}`;
   document.getElementById('fb-over').innerHTML=`${T.over}: ${over}`;
   document.getElementById('fb-l-type').textContent=T.type;
   const sel=document.getElementById('fb-type');
   sel.innerHTML=`<option value="correctie">${T.t_cor}</option><option value="literatuur">${T.t_lit}</option><option value="overig">${T.t_ov}</option>`;
-  sel.value = fbCtx.pub ? 'literatuur' : 'correctie';
+  sel.value = (!fbCtx.pub && huidigePagina==='literatuur' && !d) ? 'literatuur' : 'correctie';
   document.getElementById('fb-l-doi').textContent=T.doi;
   document.getElementById('fb-l-bericht').textContent=T.ber;
   document.getElementById('fb-l-naam').textContent=T.naam;
@@ -815,7 +820,7 @@ function openFeedback(sectie,label,pubTitel,pubUrl){
   document.getElementById('fb-annul').textContent=T.annul;
   const vb=document.getElementById('fb-verstuur'); vb.textContent=T.verstuur; vb.disabled=false;
   document.getElementById('fb-bericht').value=''; document.getElementById('fb-doi').value='';
-  document.getElementById('fb-naam').value=''; document.getElementById('fb-email').value='';
+  document.getElementById('fb-naam').value=''; document.getElementById('fb-email').value=''; document.getElementById('fb-website').value='';
   if(fbCtx.pubUrl && !document.getElementById('fb-doi').value) document.getElementById('fb-doi').value=fbCtx.pubUrl;
   fbTypeWissel();
   document.getElementById('fb-form').style.display='';
@@ -823,6 +828,7 @@ function openFeedback(sectie,label,pubTitel,pubUrl){
   const ov=document.getElementById('fboverlay'); ov.style.display='flex';
   setTimeout(()=>document.getElementById('fb-bericht').focus(),50);
 }
+function fbVoetlink(){ const a=document.getElementById('fblink'); if(a) a.textContent=lang==='nl'?'Suggestie of correctie doorgeven':'Send a suggestion or correction'; }
 function fbTypeWissel(){ const t=document.getElementById('fb-type').value; document.getElementById('fb-doiwrap').style.display=(t==='literatuur')?'':'none'; }
 function sluitFeedback(){ document.getElementById('fboverlay').style.display='none'; }
 function verstuurFeedback(e){
@@ -837,6 +843,7 @@ function verstuurFeedback(e){
     kaart:fbCtx.kaart, kaart_titel:fbCtx.kaartTitel, sectie:fbCtx.sectieLabel||fbCtx.sectie, publicatie:fbCtx.pub, taal:fbCtx.lang, pagina:fbCtx.url
   };
   if(!data.bericht) return false;
+  if(document.getElementById('fb-website').value || Date.now()-fbTijd<3000){ sluitFeedback(); return false; }   // robots: stil negeren
   const vb=document.getElementById('fb-verstuur'); vb.disabled=true; vb.textContent=T.bezig;
   const klaar=()=>{ document.getElementById('fb-form').style.display='none'; const dk=document.getElementById('fb-dank'); dk.textContent=T.dank; dk.style.display='block'; setTimeout(sluitFeedback,1600); };
   const viaMail=()=>{
@@ -1241,6 +1248,7 @@ function pubRij(x){
         ${pubmedLink(x.url)}
         ${x.opKaart?'':`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${x.id}')">${naarKaart}</a>`}
         ${deelKnop(x.url, x.titel)}
+        ${fbBtn('publicatie','',String(x.titel).replace(/<[^>]+>/g,''),x.url)}
       </span>
     </div>
   </div>`;
@@ -1475,6 +1483,7 @@ function applyFilters(){
   } else { pb.style.display='none'; pb.innerHTML=''; }
 }
 function render(){
+  fbVoetlink();
   const s=SITE[lang];
   document.querySelectorAll('[data-i]').forEach(el=>{
     const k=el.getAttribute('data-i');
@@ -2315,7 +2324,7 @@ async function renderRadar(){
         <div><b>${NE('Landen','Countries')}:</b> ${t.landen.length>8?t.landen.slice(0,8).join(', ')+' +'+(t.landen.length-8):t.landen.join(', ')||'?'}</div>
         <div><b>Status:</b> ${t.status.toLowerCase().replace(/_/g,' ')}${t.start?' · start '+maandJaar(t.start):''}${t.primair_klaar?' · '+NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):''}
           · ${NE('registratie bijgewerkt ','registration updated ')}${maandJaar(t.laatste_update)}${t.verouderd?` <span class="trwaarsch">${NE('al ruim twee jaar niet bijgewerkt','not updated for over two years')}</span>`:''}</div>
-        <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a>
+        <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a> ${fbBtn('trial','Trial',(t.acroniem||t.titel||'')+' ('+t.nct+')','https://clinicaltrials.gov/study/'+t.nct)}
         ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de kaart →','Open the card →')}</a>`:''}</span>
       </div></div>`;
   });
@@ -2429,7 +2438,7 @@ function showInstituut(id,zonderRoute){
     <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${v.k.map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
     <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(v.p)}</div>
     <div class="sec"><h4>${NE('Auteurs van dit instituut','Authors from this institution')}</h4><div class="inst-aut">${aut.map(a=>`<div><span class="ent" tabindex="0" data-p="${hesc(a.p)}">${hesc(a.n)}</span> <span style="color:var(--muted);font-size:12px">${a.hier}</span></div>`).join('')}</div></div>
-    <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Telt alleen publicaties die op deze site staan, niet de hele productie van het instituut. Affiliaties volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Counts only publications on this site, not the institution\'s full output. Affiliations from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
+    <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Telt alleen publicaties die op deze site staan, niet de hele productie van het instituut. Affiliaties volgens OpenAlex; klopt er iets niet, meld het dan.','Counts only publications on this site, not the institution\'s full output. Affiliations from OpenAlex; if something is wrong, let us know.')} ${fbBtn('profiel',NE('Instituut','Institution'),v.n,location.href)}</div>`;
   document.title=v.n+' · Interventie Oncologie';
 }
 
@@ -2493,7 +2502,7 @@ function showAuteur(id,zonderRoute){
     ${inst?`<div class="sec"><h4>${NE('Instituten','Institutions')}</h4><div class="chiprij">${inst}</div></div>`:''}
     <div class="sec"><h4>${NE('Kaarten','Cards')}</h4><div class="chiprij">${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}" title="${hesc(kaartNaam(k))}">${hesc(kaartKort(k))}</a>`).join('')}</div></div>
     <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)),k=>{ const w=WEB.pubs[k]; const i=w.findIndex(a=>a[0]===id); return i<0?'':(i===0?NE('eerste auteur','first author'):i===w.length-1?NE('laatste auteur','last author'):NE(`auteur ${i+1} van ${w.length}`,`author ${i+1} of ${w.length}`)); })}</div>
-    <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Alleen publicaties die op deze site staan. Gegevens volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Only publications on this site. Data from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
+    <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Alleen publicaties die op deze site staan. Gegevens volgens OpenAlex; klopt er iets niet, meld het dan.','Only publications on this site. Data from OpenAlex; if something is wrong, let us know.')} ${fbBtn('profiel',NE('Auteur','Author'),p[0],location.href)}</div>`;
   document.title=p[0]+' · Interventie Oncologie';
 }
 (async function start(){
