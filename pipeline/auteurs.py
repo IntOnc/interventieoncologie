@@ -60,6 +60,49 @@ def schrijf(pad, data):
     os.replace(tmp, pad)
 
 
+def get_json(url, pogingen=4):
+    for i in range(pogingen):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            time.sleep(5 * (i + 1))
+        except (urllib.error.URLError, TimeoutError):
+            time.sleep(5 * (i + 1))
+    return None
+
+
+def norm_titel(t):
+    t = re.sub(r'<[^>]+>', ' ', t or '').lower()
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip()
+
+
+def zoek(pub):
+    """Zoekt het OpenAlex-record via DOI, PMID, PMCID of exacte titel."""
+    sel = '?select=id,doi,title,publication_year,authorships'
+    if pub.get('doi'):
+        return haal(pub['doi'])
+    if pub.get('pmid'):
+        return get_json('https://api.openalex.org/works/pmid:' + pub['pmid'] + sel)
+    if pub.get('pmcid'):
+        return get_json('https://api.openalex.org/works/pmcid:' + pub['pmcid'] + sel)
+    titel = pub.get('titel')
+    if titel and len(norm_titel(titel)) > 25:
+        q = urllib.parse.quote(re.sub(r'[,:;"]', ' ', re.sub(r'<[^>]+>', '', titel))[:200])
+        r = get_json('https://api.openalex.org/works?filter=title.search:' + q + '&per_page=5'
+                     + '&select=id,doi,title,publication_year,authorships')
+        doel = norm_titel(titel)
+        for w in (r or {}).get('results', []):
+            kand = norm_titel(w.get('title'))
+            if kand == doel or (len(doel) > 40 and (kand.startswith(doel) or doel.startswith(kand))):
+                if not pub.get('jaar') or not w.get('publication_year') or abs(w['publication_year'] - pub['jaar']) <= 1:
+                    return w
+    return None
+
+
 def haal(doi, pogingen=4):
     url = ('https://api.openalex.org/works/doi:' + urllib.parse.quote(doi, safe='/')
            + '?select=id,doi,publication_year,authorships')
@@ -155,10 +198,29 @@ def publicaties(content):
         for lijst in ('core', 'latest'):
             for rij in kaart.get('nl', {}).get(lijst, []):
                 url = rij[2] if len(rij) > 2 else ''
+                if not url:
+                    continue
+                k = sleutel(url)
+                rec = uit.setdefault(k, {'kaarten': set()})
+                rec['kaarten'].add(kaart_id)
+                if 'doi' in rec or 'pmid' in rec or 'pmcid' in rec or 'titel' in rec:
+                    continue
                 doi = doi_van(url)
+                pii = re.search(r'/(s\d{4}-\d{3}[\dx]\(\d{2}\)\d{5}-[\dx])', url, re.I)
+                pmid = re.search(r'pubmed\.ncbi\.nlm\.nih\.gov/(\d+)', url) or re.search(r'ncbi\.nlm\.nih\.gov/pubmed/(\d+)', url)
+                pmc = re.search(r'(pmc\d+)', url, re.I)
                 if doi:
-                    k = sleutel(url)
-                    uit.setdefault(k, {'doi': doi, 'kaarten': set()})['kaarten'].add(kaart_id)
+                    rec['doi'] = doi
+                elif pii:
+                    rec['doi'] = '10.1016/' + pii.group(1).upper()
+                elif pmid:
+                    rec['pmid'] = pmid.group(1)
+                elif pmc:
+                    rec['pmcid'] = pmc.group(1).upper()
+                else:
+                    rec['titel'] = rij[0]
+                    m = re.search(r'(19|20)\d{2}', rij[1] or '')
+                    rec['jaar'] = int(m.group(0)) if m else None
     return uit
 
 
@@ -293,10 +355,10 @@ def main():
     auteurs = lees(pad, {})
     auteurs = {k: v for k, v in auteurs.items() if k in pubs}  # weg van de site: weg hier
     te_doen = [k for k in pubs if volledig or k not in auteurs]
-    print(f'{len(pubs)} publicaties met DOI, {len(te_doen)} op te halen')
+    print(f'{len(pubs)} publicaties, {len(te_doen)} op te halen')
     gelukt = mis = 0
     for n, k in enumerate(te_doen, 1):
-        werk = haal(pubs[k]['doi'])
+        werk = zoek(pubs[k])
         if werk and werk.get('authorships') is not None:
             auteurs[k] = verwerk(werk)
             gelukt += 1
