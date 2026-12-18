@@ -3,16 +3,46 @@
  "uitleg": "Geleerd uit pipeline/gezien.json. De ophaalronde weegt tijdschriften met minstens 15 besluiten: nooit opgenomen telt zwaar af, vaak opgenomen telt op. schrap_kandidaten: bladen die de verkenningsronde kan voorstellen om te schrappen.",
  "tijdschrift": {
   "2234-943X": {
-   "naam": "Front Oncol",
+   "naam": "Frontiers in Oncology",
    "opgenomen": 0,
-   "beoordeeld": 7,
+   "beoordeeld": 8,
    "aandeel": 0.0
+  },
+  "2168-8184": {
+   "naam": "Cureus",
+   "opgenomen": 0,
+   "beoordeeld": 5,
+   "aandeel": 0.0
+  },
+  "2253-5969": {
+   "naam": "Journal of Hepatocellular Carcinoma",
+   "opgenomen": 0,
+   "beoordeeld": 4,
+   "aandeel": 0.0
+  },
+  "2235-1795": {
+   "naam": "Liver Cancer",
+   "opgenomen": 1,
+   "beoordeeld": 3,
+   "aandeel": 0.33
   },
   "1743-7563": {
    "naam": "Asia Pac J Clin Oncol",
    "opgenomen": 0,
    "beoordeeld": 3,
    "aandeel": 0.0
+  },
+  "1433-7339": {
+   "naam": "Support Care Cancer",
+   "opgenomen": 0,
+   "beoordeeld": 3,
+   "aandeel": 0.0
+  },
+  "2949-8198": {
+   "naam": "ESMO Gastrointest Oncol",
+   "opgenomen": 1,
+   "beoordeeld": 3,
+   "aandeel": 0.33
   },
   "2072-6694": {
    "naam": "Cancers",
@@ -26,14 +56,32 @@
    "beoordeeld": 3,
    "aandeel": 0.0
   },
-  "2235-1795": {
-   "naam": "Liver Cancer",
-   "opgenomen": 1,
-   "beoordeeld": 2,
-   "aandeel": 0.5
+  "2078-6891": {
+   "naam": "J Gastrointest Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 3,
+   "aandeel": 0.0
   },
-  "1433-7339": {
-   "naam": "Support Care Cancer",
+  "1432-086X": {
+   "naam": "CardioVascular and Interventional Radiology",
+   "opgenomen": 2,
+   "beoordeeld": 3,
+   "aandeel": 0.67
+  },
+  "1051-0443": {
+   "naam": "Journal of Vascular and Interventional Radiology",
+   "opgenomen": 0,
+   "beoordeeld": 3,
+   "aandeel": 0.0
+  },
+  "1432-1084": {
+   "naam": "European Radiology",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "2077-0383": {
+   "naam": "Journal of Clinical Medicine",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -50,20 +98,8 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
-  "1432-086X": {
-   "naam": "CardioVascular and Interventional Radiology",
-   "opgenomen": 2,
-   "beoordeeld": 2,
-   "aandeel": 1.0
-  },
-  "1051-0443": {
-   "naam": "Journal of Vascular and Interventional Radiology",
-   "opgenomen": 0,
-   "beoordeeld": 2,
-   "aandeel": 0.0
-  },
-  "2168-8184": {
-   "naam": "Cureus",
+  "1499-3872": {
+   "naam": "Hepatobiliary Pancreat Dis Int",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -98,12 +134,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "1432-1084": {
-   "naam": "Eur Radiol",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "1879-0887": {
    "naam": "Radiother Oncol",
    "opgenomen": 0,
@@ -128,12 +158,6 @@
    "beoordeeld": 1,
    "aandeel": 1.0
   },
-  "2949-8198": {
-   "naam": "ESMO Gastrointest Oncol",
-   "opgenomen": 1,
-   "beoordeeld": 1,
-   "aandeel": 1.0
-  },
   "2667-0054": {
    "naam": "J Natl Cancer Cent",
    "opgenomen": 1,
@@ -146,26 +170,8 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "2077-0383": {
-   "naam": "Journal of Clinical Medicine",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "2366-0058": {
    "naam": "Abdom Radiol (NY)",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2253-5969": {
-   "naam": "Journal of Hepatocellular Carcinoma",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2078-6891": {
-   "naam": "J Gastrointest Oncol",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -184,12 +190,6 @@
   },
   "2391-5463": {
    "naam": "Open Med (Wars)",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "1499-3872": {
-   "naam": "Hepatobiliary Pancreat Dis Int",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -253,45 +253,153 @@
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
+  },
+  "1663-9812": {
+   "naam": "Front Pharmacol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1471-230X": {
+   "naam": "BMC Gastroenterol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1477-7819": {
+   "naam": "World J Surg Oncol",
+   "opgenomen": 1,
+   "beoordeeld": 1,
+   "aandeel": 1.0
+  },
+  "1471-2342": {
+   "naam": "BMC Med Imaging",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1943-8141": {
+   "naam": "Am J Transl Res",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2730-664X": {
+   "naam": "Commun Med (Lond)",
+   "opgenomen": 1,
+   "beoordeeld": 1,
+   "aandeel": 1.0
+  },
+  "0168-8278": {
+   "naam": "Journal of Hepatology",
+   "opgenomen": 1,
+   "beoordeeld": 1,
+   "aandeel": 1.0
+  },
+  "1068-9265": {
+   "naam": "Annals of Surgical Oncology",
+   "opgenomen": 1,
+   "beoordeeld": 1,
+   "aandeel": 1.0
+  },
+  "2398-9238": {
+   "naam": "Endocrinol Diabetes Metab",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0253-3766": {
+   "naam": "Zhonghua Zhong Liu Za Zhi",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2589-5559": {
+   "naam": "JHEP Rep",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1479-6821": {
+   "naam": "Endocr Relat Cancer",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1873-2496": {
+   "naam": "Urol Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1432-2323": {
+   "naam": "World J Surg",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1792-1082": {
+   "naam": "Oncol Lett",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2164-554X": {
+   "naam": "Hum Vaccin Immunother",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0004-0614": {
+   "naam": "Arch Esp Urol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1756-2872": {
+   "naam": "Ther Adv Urol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
   }
  },
  "groep": {
   "pubmed": {
-   "opgenomen": 2,
-   "beoordeeld": 37,
-   "aandeel": 0.05
+   "opgenomen": 4,
+   "beoordeeld": 61,
+   "aandeel": 0.07
+  },
+  "groep_b": {
+   "opgenomen": 6,
+   "beoordeeld": 17,
+   "aandeel": 0.35
   },
   "mega": {
    "opgenomen": 1,
-   "beoordeeld": 11,
-   "aandeel": 0.09
-  },
-  "groep_b": {
-   "opgenomen": 4,
-   "beoordeeld": 9,
-   "aandeel": 0.44
+   "beoordeeld": 13,
+   "aandeel": 0.08
   },
   "groep_a": {
    "opgenomen": 2,
-   "beoordeeld": 4,
-   "aandeel": 0.5
+   "beoordeeld": 6,
+   "aandeel": 0.33
   }
  },
  "route": {
   "pubmed": {
-   "opgenomen": 9,
-   "beoordeeld": 60,
-   "aandeel": 0.15
+   "opgenomen": 13,
+   "beoordeeld": 95,
+   "aandeel": 0.14
   },
   "tijdschrift": {
-   "opgenomen": 7,
-   "beoordeeld": 18,
-   "aandeel": 0.39
+   "opgenomen": 9,
+   "beoordeeld": 29,
+   "aandeel": 0.31
   },
   "auteur": {
    "opgenomen": 2,
-   "beoordeeld": 2,
-   "aandeel": 1.0
+   "beoordeeld": 3,
+   "aandeel": 0.67
   }
  },
  "afwijsredenen": {

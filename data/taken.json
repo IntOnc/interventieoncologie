@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1187,
+  "totaal": 1188,
   "per_prioriteit": {
    "1": 132,
    "2": 799,
-   "3": 256
+   "3": 257
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
@@ -15,7 +15,7 @@
    "nl_en_verschil": 18,
    "trial_status": 1,
    "belasting_invullen": 37,
-   "bron_koppelen": 91,
+   "bron_koppelen": 92,
    "getal_toevoegen": 41,
    "verouderd": 13
   }
@@ -11696,6 +11696,14 @@
    "kaart": "biopsie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De uitzondering is echt: bij colorectale levermetastasen in operabele patiënten noemt CIRSE een zaaiingskans van 16 tot 19%, met invloed op de overleving. Daar ",
    "veld": "results[13]"
+  },
+  {
+   "id": "22f538360f",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het bewijs over recidief na transthoracale naaldbiopsie bij vroeg longcarcinoom is tegenstrijdig. Een meta-analyse van 8 cohortstudies (2760 patienten) vond ove",
+   "veld": "results[14]"
   },
   {
    "id": "d6a5c3441d",

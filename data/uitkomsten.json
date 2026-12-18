@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 91,
+  "bron_onbekend": 92,
   "zonder_getal": 41,
-  "geen_abstract": 34,
+  "geen_abstract": 35,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -800,11 +800,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "6c42d125a2",
+   "id": "d2997c0e6e",
    "kaart": "hcc-tace",
    "regel": 9,
-   "tekst_nl": "TARE tegen TACE: in een meta-analyse van 25 gerandomiseerde en observationele studies (8146 patienten) geen verschil in totale overleving (HR 0,99; 95%-BI 0,70 tot 1,39) of objectieve respons (RR 0,94), met vergelijkbare bijwerkingen (Gogna et al., Cancers 2026).",
-   "tekst_en": "TARE versus TACE: in a meta-analysis of 25 randomised and observational studies (8146 patients) no difference in overall survival (HR 0.99; 95% CI 0.70 to 1.39) or objective response (RR 0.94), with comparable adverse events (Gogna et al., Cancers 2026).",
+   "tekst_nl": "TARE tegen TACE: in een meta-analyse van 25 gerandomiseerde en observationele studies (8146 patienten) geen verschil in totale overleving (HR 0,99; 95%-BI 0,70 tot 1,39) of objectieve respons (RR 0,94), met vergelijkbare bijwerkingen (Gogna et al., Cancers 2026). In een meta-analyse van alleen gerandomiseerde trials (4 trials, 169 patienten) eveneens geen verschil in totale overleving (HR 0,82; 95%-BI 0,49 tot 1,35), met minder behandelingsgerelateerde bijwerkingen na TARE (OR 0,38; p=0,005) (Mirza et al., World J Surg Oncol 2026).",
+   "tekst_en": "TARE versus TACE: in a meta-analysis of 25 randomised and observational studies (8146 patients) no difference in overall survival (HR 0.99; 95% CI 0.70 to 1.39) or objective response (RR 0.94), with comparable adverse events (Gogna et al., Cancers 2026). A meta-analysis of randomised trials only (4 trials, 169 patients) also found no difference in overall survival (HR 0.82; 95% CI 0.49 to 1.35), with fewer treatment-related adverse events after TARE (OR 0.38; p=0.005) (Mirza et al., World J Surg Oncol 2026).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -817,28 +817,39 @@
     "95",
     "0.7",
     "1.39",
-    "0.94"
+    "0.94",
+    "4",
+    "169",
+    "0.82",
+    "95",
+    "0.49",
+    "1.35",
+    "0.38",
+    "0005"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3390/cancers18121985",
-    "url": "https://doi.org/10.3390/cancers18121985",
-    "titel": "Transarterial Chemoembolization Versus Transarterial Radioembolization in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis of Real-World and Clinical Trial Evidence",
+    "sleutel": "doi.org/10.1186/s12957-026-04380-w",
+    "url": "https://doi.org/10.1186/s12957-026-04380-w",
+    "titel": "Transarterial radioembolization versus transarterial chemoembolization for tumor control and survival outcomes in early to intermediate stage hepatocellular carcinoma: systematic review and meta-analysis",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 8146
+    "opzet": "meta_rct",
+    "n": 169
    },
    "status": "geen_abstract"
   },
   {
-   "id": "0c32b7843c",
+   "id": "ef72c60f90",
    "kaart": "hcc-tace",
    "regel": 10,
-   "tekst_nl": "Als downstaging of brug naar transplantatie gaven TARE en TACE in een meta-analyse van 12 niet-gerandomiseerde studies (10661 patienten) een vergelijkbaar downstagingpercentage (OR 0,96; p=0,88) en transplantatiepercentage (OR 0,89; p=0,47); TARE vergde minder sessies (Xie et al., CVIR 2026).",
-   "tekst_en": "As downstaging or bridging to transplantation, TARE and TACE gave a comparable downstaging rate (OR 0.96; p=0.88) and transplantation rate (OR 0.89; p=0.47) in a meta-analysis of 12 non-randomised studies (10661 patients); TARE needed fewer sessions (Xie et al., CVIR 2026).",
+   "tekst_nl": "Als downstaging of brug naar transplantatie gaven TARE en TACE in een meta-analyse van 12 niet-gerandomiseerde studies (10661 patienten) een vergelijkbaar downstagingpercentage (OR 0,96; p=0,88) en transplantatiepercentage (OR 0,89; p=0,47); TARE vergde minder sessies (Xie et al., CVIR 2026). In het Amerikaanse transplantatieregister (5677 kandidaten, gewogen voor patient- en tumorkenmerken) ging TARE als eerste behandeling wel samen met minder uitval van de wachtlijst dan TACE (HR 0,78; na 3 jaar 16,8% versus 22,1%) en vaker volledige necrose in het explantaat (35,3% versus 20,2%); niet gerandomiseerd (Kim et al., J Hepatol 2026).",
+   "tekst_en": "As downstaging or bridging to transplantation, TARE and TACE gave a comparable downstaging rate (OR 0.96; p=0.88) and transplantation rate (OR 0.89; p=0.47) in a meta-analysis of 12 non-randomised studies (10661 patients); TARE needed fewer sessions (Xie et al., CVIR 2026). In the US transplant registry (5677 candidates, weighted for patient and tumour characteristics), TARE as first treatment was associated with less waitlist dropout than TACE (HR 0.78; 16.8% versus 22.1% at 3 years) and more complete necrosis on explant (35.3% versus 20.2%); not randomised (Kim et al., J Hepatol 2026).",
    "soort": "overig",
-   "tijdstip": [],
+   "tijdstip": [
+    "3 jaar"
+   ],
    "kerngetallen": [
-    "0.96"
+    "0.96",
+    "0.78"
    ],
    "getallen": [
     "12",
@@ -846,15 +857,22 @@
     "0.96",
     "0.88",
     "0.89",
-    "0.47"
+    "0.47",
+    "5677",
+    "0.78",
+    "3",
+    "16.8",
+    "22.1",
+    "35.3",
+    "20.2"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00270-026-04379-6",
-    "url": "https://doi.org/10.1007/s00270-026-04379-6",
-    "titel": "Efficacy of Transarterial Radioembolization and Transarterial Chemoembolization as Downstaging or Bridging Strategies for Hepatocellular Carcinoma Before Liver Transplantation: A Systematic Review and Meta-Analysis",
+    "sleutel": "doi.org/10.1016/j.jhep.2026.01.008",
+    "url": "https://doi.org/10.1016/j.jhep.2026.01.008",
+    "titel": "Yttrium-90 radioembolization is associated with a lower risk of liver transplant waitlist dropout than chemoembolization in hepatocellular carcinoma",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 10661
+    "opzet": "retro",
+    "n": 5677
    },
    "status": "geen_abstract"
   },
@@ -889,6 +907,33 @@
     "lijst": "latest",
     "opzet": "meta",
     "n": 790
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "0be6470ad0",
+   "kaart": "hcc-tace",
+   "regel": 12,
+   "tekst_nl": "Neoadjuvante TACE plus tyrosinekinaseremmer en immuuncheckpointremmer voor resectabel intermediair of gevorderd HCC ging in een retrospectieve multicenterstudie (583 patienten) samen met een betere totale overleving dan directe hepatectomie (HR 0,70; 95%-BI 0,53 tot 0,92), met een complete pathologische respons van 34,0%. Dit ging ten koste van meer ernstige bijwerkingen en postoperatieve complicaties; gerandomiseerd bewijs ontbreekt (Yang et al., Commun Med 2026).",
+   "tekst_en": "Neoadjuvant TACE plus a tyrosine kinase inhibitor and an immune checkpoint inhibitor for resectable intermediate or advanced HCC was associated in a retrospective multicentre study (583 patients) with better overall survival than upfront hepatectomy (HR 0.70; 95% CI 0.53 to 0.92), with a complete pathological response of 34.0%. This came at the cost of more serious adverse events and postoperative complications; randomised evidence is lacking (Yang et al., Commun Med 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "583",
+    "0.7",
+    "95",
+    "0.53",
+    "0.92",
+    "34"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1038/s43856-025-01303-w",
+    "url": "https://doi.org/10.1038/s43856-025-01303-w",
+    "titel": "Neoadjuvant transarterial chemoembolization with tyrosine kinase and immune checkpoint inhibitors improves survival from resectable hepatocellular carcinoma in a multicenter, retrospective study (GUIDANCE002)",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 583
    },
    "status": "geen_abstract"
   },
@@ -5485,6 +5530,33 @@
    "getallen": [
     "16",
     "19"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "27eff98dc7",
+   "kaart": "biopsie",
+   "regel": 14,
+   "tekst_nl": "Het bewijs over recidief na transthoracale naaldbiopsie bij vroeg longcarcinoom is tegenstrijdig. Een meta-analyse van 8 cohortstudies (2760 patienten) vond over het geheel geen hoger risico op recidief, wel op pleuraal recidief bij subpleurale laesies (Li et al., BMC Pulm Med 2020). Een gematchte retrospectieve studie (416 tegen 416 patienten na lobectomie) vond na biopsie een 5-jaars cumulatieve incidentie van recidief van 21,1% versus 13,7% (SHR 1,851; p<0,001) (Ann Surg Oncol 2026).",
+   "tekst_en": "Evidence on recurrence after transthoracic needle biopsy in early lung cancer is conflicting. A meta-analysis of 8 cohort studies (2760 patients) found no overall increase in recurrence, but a higher risk of pleural recurrence for subpleural lesions (Li et al., BMC Pulm Med 2020). A matched retrospective study (416 versus 416 patients after lobectomy) found a 5-year cumulative incidence of recurrence of 21.1% versus 13.7% after biopsy (SHR 1.851; p<0.001) (Ann Surg Oncol 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "21.1",
+    "13.7"
+   ],
+   "getallen": [
+    "8",
+    "2760",
+    "416",
+    "416",
+    "5",
+    "21.1",
+    "13.7",
+    "1851",
+    "0001"
    ],
    "status": "bron_onbekend"
   },
