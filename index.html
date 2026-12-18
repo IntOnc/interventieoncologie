@@ -2226,12 +2226,13 @@ async function renderRadar(){
     const kaart=t.kaarten[0]&&CARDS[t.kaarten[0]]?(INDEX.find(c=>c.id===t.kaarten[0]).kort||{})[lang]||CARDS[t.kaarten[0]][lang].title:'';
     const datum=radarF.baan==='binnenkort'?(t.start?NE('start ','start ')+maandJaar(t.start):''):(t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'');
     const nl=t.nl_leiding?`<span class="trnl" title="${NE('Nederlandse leiding','Dutch lead')}">NL-leiding</span>`:(t.nl_centra.length?`<span class="trnl zacht" title="${t.nl_centra.join(', ').replace(/"/g,'&quot;')}">NL</span>`:'');
-    const links=[nl,t.fase?`<span class="kern">${t.fase}</span>`:'',t.gerandomiseerd?`<span class="kern q-rct">${NE('gerandomiseerd','randomised')}</span>`:'',
-      t.inclusie?`<span class="pmeta">n=${t.inclusie}</span>`:'',`<span class="pmeta" title="${(t.sponsor||'').replace(/"/g,'&quot;')}">${t.sponsor||''}</span>`].filter(Boolean).join('<span class="sp">·</span>');
+    const links=[nl,t.fase&&t.fase!=='n.v.t.'?`<span class="kern">${t.fase}</span>`:'',t.gerandomiseerd?`<span class="kern q-rct">${NE('gerandomiseerd','randomised')}</span>`:'',
+      t.inclusie?`<span class="pmeta">n=${t.inclusie}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
     return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
       <div class="pr-titel"><span class="ptitel">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</span></div>
       <div class="pr-meta"><span class="pr-links">${links}</span><span class="pr-rechts">${kaart?`<span class="pkaart">${kaart}</span>`:''}<span class="pdat">${datum}</span></span></div>
       <div class="prsam">
+        ${t.sponsor?`<div><b>${NE('Opdrachtgever','Sponsor')}:</b> ${hesc(t.sponsor)}</div>`:''}
         <div><b>${NE('Interventies','Interventions')}:</b> ${t.interventies.map(hesc).join('; ')}</div>
         <div><b>${NE('Aandoening','Condition')}:</b> ${t.aandoeningen.map(hesc).join('; ')}</div>
         ${t.nl_centra.length?`<div><b>${NE('Nederlandse centra','Dutch sites')}:</b> ${t.nl_centra.map(hesc).join('; ')}</div>`:''}
