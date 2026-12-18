@@ -1,0 +1,553 @@
+{
+ "bijgewerkt": "2026-12-18",
+ "uitleg": "Per pagina de techniekfamilies in de literatuur (pagina plus open archiefkandidaten A/B). Signaal \"meerdere_behandelingen\": een tweede familie op de pagina met een eigen flinke literatuur. Signaal \"opkomend\": een familie die niet bij de pagina hoort maar groeit, met RCT's of meta-analyses. De verkenningsronde beoordeelt de signalen; een splitsing gaat pas live na akkoord van Kenneth.",
+ "paginas": {
+  "crc-ablatie": {
+   "publicaties": 799,
+   "families": {
+    "thermische ablatie": 527,
+    "HAI(C)": 20,
+    "TACE": 15,
+    "IRE": 8,
+    "TARE": 7,
+    "biopsie": 5,
+    "HIFU/histotripsie": 5,
+    "brachytherapie/seeds": 5,
+    "laserablatie": 3,
+    "PVE": 2,
+    "elektrochemotherapie": 2,
+    "embolisatie": 1,
+    "ethanol/injectie": 1
+   },
+   "signalen": []
+  },
+  "net-embolisatie": {
+   "publicaties": 278,
+   "families": {
+    "TARE": 95,
+    "TACE": 76,
+    "embolisatie": 41,
+    "thermische ablatie": 5
+   },
+   "signalen": [
+    {
+     "soort": "meerdere_behandelingen",
+     "familie": "TACE",
+     "naast": "TARE",
+     "aantal": 76,
+     "aandeel": 0.27,
+     "sterk": 14
+    }
+   ]
+  },
+  "vertebroplastiek": {
+   "publicaties": 474,
+   "families": {
+    "cementoplastiek": 327,
+    "thermische ablatie": 62,
+    "biopsie": 16,
+    "brachytherapie/seeds": 8,
+    "schroeffixatie": 6,
+    "embolisatie": 2,
+    "elektrochemotherapie": 1,
+    "drainage en stent": 1,
+    "TACE": 1
+   },
+   "signalen": []
+  },
+  "rcc-ablatie": {
+   "publicaties": 1095,
+   "families": {
+    "thermische ablatie": 760,
+    "biopsie": 45,
+    "IRE": 16,
+    "embolisatie": 15,
+    "HIFU/histotripsie": 6,
+    "TARE": 5,
+    "TACE": 4,
+    "brachytherapie/seeds": 4,
+    "drainage en stent": 3,
+    "HAI(C)": 2,
+    "ethanol/injectie": 2,
+    "laserablatie": 1,
+    "sclerotherapie": 1,
+    "cementoplastiek": 1
+   },
+   "signalen": []
+  },
+  "desmoid-cryo": {
+   "publicaties": 36,
+   "families": {
+    "thermische ablatie": 24,
+    "IRE": 1
+   },
+   "signalen": []
+  },
+  "hcc-ablatie": {
+   "publicaties": 3123,
+   "families": {
+    "thermische ablatie": 2108,
+    "TACE": 404,
+    "ethanol/injectie": 51,
+    "IRE": 38,
+    "embolisatie": 22,
+    "brachytherapie/seeds": 20,
+    "HIFU/histotripsie": 13,
+    "laserablatie": 12,
+    "HAI(C)": 10,
+    "TARE": 8,
+    "biopsie": 6,
+    "drainage en stent": 6,
+    "gastrostomie": 1,
+    "elektrochemotherapie": 1
+   },
+   "signalen": [
+    {
+     "soort": "opkomend",
+     "familie": "HIFU/histotripsie",
+     "aantal": 13,
+     "laatste_3_jaar": 8,
+     "sterk": 5
+    }
+   ]
+  },
+  "hcc-tace": {
+   "publicaties": 4811,
+   "families": {
+    "TACE": 3312,
+    "thermische ablatie": 431,
+    "embolisatie": 147,
+    "HAI(C)": 128,
+    "TARE": 123,
+    "brachytherapie/seeds": 41,
+    "ethanol/injectie": 34,
+    "HIFU/histotripsie": 23,
+    "drainage en stent": 19,
+    "PVE": 17,
+    "IRE": 2,
+    "biopsie": 2,
+    "neurolyse": 1,
+    "laserablatie": 1,
+    "leverperfusie": 1
+   },
+   "signalen": [
+    {
+     "soort": "opkomend",
+     "familie": "HAI(C)",
+     "aantal": 128,
+     "laatste_3_jaar": 86,
+     "sterk": 71
+    }
+   ]
+  },
+  "hcc-tare": {
+   "publicaties": 815,
+   "families": {
+    "TARE": 595,
+    "TACE": 94,
+    "thermische ablatie": 19,
+    "embolisatie": 16,
+    "PVE": 6,
+    "brachytherapie/seeds": 2,
+    "HIFU/histotripsie": 1,
+    "HAI(C)": 1,
+    "drainage en stent": 1,
+    "leverperfusie": 1
+   },
+   "signalen": [
+    {
+     "soort": "opkomend",
+     "familie": "embolisatie",
+     "aantal": 16,
+     "laatste_3_jaar": 8,
+     "sterk": 6
+    }
+   ]
+  },
+  "pve": {
+   "publicaties": 335,
+   "families": {
+    "PVE": 189,
+    "TACE": 17,
+    "drainage en stent": 16,
+    "TARE": 14,
+    "embolisatie": 8,
+    "thermische ablatie": 4,
+    "HIFU/histotripsie": 1
+   },
+   "signalen": [
+    {
+     "soort": "opkomend",
+     "familie": "TARE",
+     "aantal": 14,
+     "laatste_3_jaar": 8,
+     "sterk": 5
+    }
+   ]
+  },
+  "cca-ablatie": {
+   "publicaties": 68,
+   "families": {
+    "thermische ablatie": 43,
+    "drainage en stent": 4,
+    "TACE": 1,
+    "IRE": 1,
+    "brachytherapie/seeds": 1
+   },
+   "signalen": []
+  },
+  "cca-arterieel": {
+   "publicaties": 173,
+   "families": {
+    "TARE": 66,
+    "TACE": 46,
+    "HAI(C)": 6,
+    "thermische ablatie": 3,
+    "embolisatie": 3,
+    "drainage en stent": 2,
+    "brachytherapie/seeds": 1
+   },
+   "signalen": [
+    {
+     "soort": "meerdere_behandelingen",
+     "familie": "TACE",
+     "naast": "TARE",
+     "aantal": 46,
+     "aandeel": 0.27,
+     "sterk": 15
+    }
+   ]
+  },
+  "cca-biliair": {
+   "publicaties": 656,
+   "families": {
+    "drainage en stent": 404,
+    "thermische ablatie": 147,
+    "brachytherapie/seeds": 18,
+    "TACE": 10,
+    "PVE": 9,
+    "biopsie": 7,
+    "HIFU/histotripsie": 5,
+    "gastrostomie": 4,
+    "IRE": 4,
+    "embolisatie": 3,
+    "TARE": 2,
+    "elektrochemotherapie": 1
+   },
+   "signalen": [
+    {
+     "soort": "meerdere_behandelingen",
+     "familie": "thermische ablatie",
+     "naast": "drainage en stent",
+     "aantal": 147,
+     "aandeel": 0.22,
+     "sterk": 51
+    }
+   ]
+  },
+  "bc-cryo": {
+   "publicaties": 224,
+   "families": {
+    "thermische ablatie": 133,
+    "HIFU/histotripsie": 3,
+    "laserablatie": 3,
+    "biopsie": 3,
+    "sclerotherapie": 1
+   },
+   "signalen": []
+  },
+  "wervel-ablatie": {
+   "publicaties": 198,
+   "families": {
+    "thermische ablatie": 134,
+    "cementoplastiek": 46,
+    "neurolyse": 2,
+    "brachytherapie/seeds": 2,
+    "elektrochemotherapie": 1,
+    "IRE": 1,
+    "HIFU/histotripsie": 1,
+    "schroeffixatie": 1,
+    "TACE": 1
+   },
+   "signalen": []
+  },
+  "wervel-embolisatie": {
+   "publicaties": 166,
+   "families": {
+    "embolisatie": 88,
+    "TACE": 5,
+    "cementoplastiek": 5,
+    "thermische ablatie": 1
+   },
+   "signalen": []
+  },
+  "adrenal-ablatie": {
+   "publicaties": 70,
+   "families": {
+    "thermische ablatie": 53,
+    "IRE": 2,
+    "TARE": 1,
+    "TACE": 1,
+    "ethanol/injectie": 1
+   },
+   "signalen": []
+  },
+  "long-ablatie": {
+   "publicaties": 834,
+   "families": {
+    "thermische ablatie": 605,
+    "biopsie": 13,
+    "brachytherapie/seeds": 9,
+    "TACE": 8,
+    "TARE": 7,
+    "laserablatie": 7,
+    "embolisatie": 5,
+    "cementoplastiek": 2,
+    "neurolyse": 2,
+    "drainage en stent": 2,
+    "IRE": 1,
+    "HAI(C)": 1,
+    "sclerotherapie": 1
+   },
+   "signalen": []
+  },
+  "ire-pancreas": {
+   "publicaties": 124,
+   "families": {
+    "IRE": 106,
+    "thermische ablatie": 16,
+    "elektrochemotherapie": 1,
+    "brachytherapie/seeds": 1
+   },
+   "signalen": []
+  },
+  "ect": {
+   "publicaties": 145,
+   "families": {
+    "elektrochemotherapie": 127,
+    "thermische ablatie": 2
+   },
+   "signalen": []
+  },
+  "ect-wervel": {
+   "publicaties": 16,
+   "families": {
+    "elektrochemotherapie": 15
+   },
+   "signalen": []
+  },
+  "crc-tare": {
+   "publicaties": 232,
+   "families": {
+    "TARE": 194,
+    "TACE": 6,
+    "HAI(C)": 4,
+    "thermische ablatie": 4,
+    "PVE": 3,
+    "laserablatie": 1,
+    "brachytherapie/seeds": 1,
+    "embolisatie": 1
+   },
+   "signalen": []
+  },
+  "crc-ire": {
+   "publicaties": 23,
+   "families": {
+    "IRE": 17,
+    "thermische ablatie": 6
+   },
+   "signalen": []
+  },
+  "bot-ablatie": {
+   "publicaties": 324,
+   "families": {
+    "thermische ablatie": 167,
+    "cementoplastiek": 23,
+    "schroeffixatie": 7,
+    "laserablatie": 4,
+    "biopsie": 4,
+    "embolisatie": 3,
+    "TARE": 2,
+    "HIFU/histotripsie": 2,
+    "brachytherapie/seeds": 2,
+    "sclerotherapie": 1,
+    "TACE": 1
+   },
+   "signalen": []
+  },
+  "thyroid-ablatie": {
+   "publicaties": 472,
+   "families": {
+    "thermische ablatie": 322,
+    "laserablatie": 9,
+    "ethanol/injectie": 3,
+    "biopsie": 2,
+    "drainage en stent": 1,
+    "HIFU/histotripsie": 1,
+    "sclerotherapie": 1
+   },
+   "signalen": []
+  },
+  "effusie-drainage": {
+   "publicaties": 87,
+   "families": {
+    "drainage en stent": 46,
+    "thermische ablatie": 20,
+    "gastrostomie": 3,
+    "biopsie": 2,
+    "ethanol/injectie": 1,
+    "TACE": 1,
+    "embolisatie": 1
+   },
+   "signalen": []
+  },
+  "urineweg-drainage": {
+   "publicaties": 107,
+   "families": {
+    "drainage en stent": 73,
+    "thermische ablatie": 8,
+    "biopsie": 1
+   },
+   "signalen": []
+  },
+  "vcs-stent": {
+   "publicaties": 22,
+   "families": {
+    "drainage en stent": 14
+   },
+   "signalen": []
+  },
+  "neurolyse": {
+   "publicaties": 180,
+   "families": {
+    "neurolyse": 138,
+    "thermische ablatie": 12,
+    "TACE": 2,
+    "HIFU/histotripsie": 1,
+    "biopsie": 1,
+    "brachytherapie/seeds": 1,
+    "IRE": 1
+   },
+   "signalen": []
+  },
+  "tumorbloeding": {
+   "publicaties": 594,
+   "families": {
+    "embolisatie": 256,
+    "TACE": 23,
+    "thermische ablatie": 18,
+    "biopsie": 16,
+    "drainage en stent": 11,
+    "sclerotherapie": 5,
+    "HAI(C)": 3,
+    "TARE": 2,
+    "IRE": 2,
+    "brachytherapie/seeds": 2,
+    "HIFU/histotripsie": 1,
+    "cementoplastiek": 1
+   },
+   "signalen": []
+  },
+  "conduit-enkelj": {
+   "publicaties": 26,
+   "families": {
+    "drainage en stent": 15
+   },
+   "signalen": []
+  },
+  "leverperfusie": {
+   "publicaties": 153,
+   "families": {
+    "leverperfusie": 80,
+    "TARE": 6,
+    "TACE": 6,
+    "HAI(C)": 5,
+    "embolisatie": 1
+   },
+   "signalen": []
+  },
+  "bc-lever": {
+   "publicaties": 129,
+   "families": {
+    "thermische ablatie": 42,
+    "TARE": 33,
+    "TACE": 19,
+    "HIFU/histotripsie": 2,
+    "laserablatie": 2,
+    "HAI(C)": 1,
+    "embolisatie": 1,
+    "ethanol/injectie": 1
+   },
+   "signalen": [
+    {
+     "soort": "meerdere_behandelingen",
+     "familie": "TARE",
+     "naast": "thermische ablatie",
+     "aantal": 33,
+     "aandeel": 0.26,
+     "sterk": 8
+    }
+   ]
+  },
+  "biopsie": {
+   "publicaties": 727,
+   "families": {
+    "biopsie": 718,
+    "thermische ablatie": 33,
+    "drainage en stent": 5,
+    "cementoplastiek": 5,
+    "sclerotherapie": 3,
+    "embolisatie": 2,
+    "schroeffixatie": 1,
+    "TACE": 1
+   },
+   "signalen": []
+  },
+  "gastrostomie": {
+   "publicaties": 315,
+   "families": {
+    "gastrostomie": 280,
+    "drainage en stent": 9
+   },
+   "signalen": []
+  },
+  "lymfe-interventies": {
+   "publicaties": 22,
+   "families": {
+    "embolisatie": 6,
+    "drainage en stent": 1
+   },
+   "signalen": []
+  },
+  "lymfocele": {
+   "publicaties": 11,
+   "families": {
+    "sclerotherapie": 5,
+    "embolisatie": 3,
+    "drainage en stent": 2,
+    "thermische ablatie": 1
+   },
+   "signalen": []
+  },
+  "sarcoom-lokaal": {
+   "publicaties": 114,
+   "families": {
+    "thermische ablatie": 60,
+    "elektrochemotherapie": 2,
+    "TARE": 1,
+    "biopsie": 1,
+    "laserablatie": 1
+   },
+   "signalen": []
+  },
+  "bot-consolidatie": {
+   "publicaties": 13,
+   "families": {
+    "cementoplastiek": 6,
+    "schroeffixatie": 4,
+    "thermische ablatie": 2
+   },
+   "signalen": []
+  }
+ }
+}

@@ -32,6 +32,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ophalen as O  # noqa: E402
 from sneeuwbal import TERMEN, ONCO, lees, norm_doi  # noqa: E402
 from trialkoppeling import kaarten_voor  # noqa: E402
+# geen IR in de oncologie: hart, gynaecologie, goedaardig, endoscopisch (voor de weesonderwerpen)
+NIET_IR_ONC = re.compile(r'atrial|arrhythm|cardiac|catheter ablation|pulmonary vein|endometri|cervical intraepithelial|\bCIN\b|\bHPV\b|barrett|varic|benign|thyroid nodul|goit|fibroid|leiomyom|menorrh|osteoid|endoscop|\bEUS\b|bronchoscop|chatbot|language model', re.I)
 from archief import tijdweging, GEWICHT, ARCH  # noqa: E402
 
 SCR = os.path.join(ARCH, 'screening')
@@ -238,7 +240,8 @@ def volledigheid():
                 grens.append(it)
             if it.get('tech') is not None and it.get('besluit') == 'uitsluiten':
                 for t in (it['tech'] or ['onbekend'])[:1]:
-                    wezen[(t, it.get('ziekte') or 'overig')].append(it)
+                    if not NIET_IR_ONC.search(it.get('titel') or ''):
+                        wezen[(t, it.get('ziekte') or 'overig')].append(it)
             if it['besluit'] != 'uitsluiten':
                 for k in it['kaarten'][:2]:
                     per_kaart[k].append(it)

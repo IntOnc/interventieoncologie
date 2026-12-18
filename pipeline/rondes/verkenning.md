@@ -109,3 +109,25 @@ sleutel `verkenning`.
   en vul de PubMed-zoekvraag in `bronnen.json` aan met termen die echt een IR-techniek beschrijven
   (geen algemene woorden). Noteer wat je aanpaste in je verslag; de maandronde controleert het effect
   op de recall (`data/archief/volledigheid.json`).
+
+
+## Splitsen en opkomende behandelingen binnen een pagina
+
+`data/splitsing.json` (dagelijks bijgewerkt) geeft per pagina de techniekfamilies in de literatuur en twee soorten
+signalen. Beoordeel elke week alle signalen als hoogleraar interventieradiologie:
+
+- **meerdere_behandelingen**: een pagina dekt twee behandelingen die elk een eigen literatuur, eigen indicaties of
+  een eigen vergelijkingsarm hebben (voorbeeld: ablatie tegenover cementoplastiek en schroeffixatie bij botmetastasen,
+  in december 2026 gesplitst). Splits alleen als de lezer daar beter van wordt: andere patiënten, andere
+  uitkomsten of andere richtlijnaanbevelingen. Twee varianten van dezelfde behandeling (zoals RFA en MWA, of drainage
+  en stent) blijven samen.
+- **opkomend**: een techniek die niet bij de pagina hoort, groeit in de literatuur van de pagina, met RCT's of
+  meta-analyses (voorbeelden: HAIC naast TACE bij HCC, histotripsie naast thermische ablatie). Is het een eigen
+  behandeling geworden met eigen bewijs, dan is het een kandidaat voor een eigen pagina.
+
+Leg elk signaal vast in `pipeline/verkenning.json` met `"type": "splitsing"` of `"type": "opkomend"`, de pagina, je
+oordeel en het bewijs (status `signaal`, `kandidaat`, `concept` of `afgewezen`, met reden), zodat het niet elke week
+opnieuw wordt beoordeeld. Bij een kandidaat schrijf je de conceptpagina('s) in `pipeline/conceptkaarten/` zoals bij
+een nieuwe kaart, en voor een splitsing ook welke publicaties, resultaten en richtlijnen naar welke pagina gaan.
+Niets gaat live zonder akkoord van Kenneth. Noem nieuwe kandidaten in het verslag onder SPLITSEN EN OPKOMEND en in de
+PushNotification.
