@@ -886,22 +886,44 @@
    "tech": [
     "RFA",
     "MWA",
-    "CRYO",
+    "CRYO"
+   ],
+   "dot": "var(--grade-mod)",
+   "sub": {
+    "nl": "RFA / microwave / cryoablatie · bekken, acetabulum, extremiteiten",
+    "en": "RFA / microwave / cryoablation · pelvis, acetabulum, extremities"
+   },
+   "kw": {
+    "nl": "botmetastasen bot pijn palliatie ablatie rfa microwave cryoablatie bekken acetabulum sacrum extremiteit rib motion",
+    "en": "bone metastases bone pain palliation ablation rfa microwave cryoablation pelvis acetabulum sacrum extremity rib motion"
+   },
+   "kort": {
+    "nl": "Ablatie bot",
+    "en": "Bone ablation"
+   }
+  },
+  {
+   "id": "bot-consolidatie",
+   "organ": "BONE",
+   "dis": [
+    "BMET"
+   ],
+   "tech": [
     "CEMENT",
     "FIX"
    ],
    "dot": "var(--grade-mod)",
    "sub": {
-    "nl": "ablatie ± cementoplastie en fixatie · bekken, acetabulum, extremiteiten",
-    "en": "ablation ± cementoplasty and fixation · pelvis, acetabulum, extremities"
+    "nl": "cementoplastiek en schroeffixatie · bekken, sacrum, acetabulum, femur",
+    "en": "cementoplasty and screw fixation · pelvis, sacrum, acetabulum, femur"
    },
    "kw": {
-    "nl": "botmetastasen bot pijn palliatie ablatie rfa microwave cryoablatie cementoplastie osteoplastie percutane fixatie schroef bekken acetabulum sacrum extremiteit femur pathologische fractuur opus motion",
-    "en": "bone metastases bone pain palliation ablation rfa microwave cryoablation cementoplasty osteoplasty percutaneous fixation screw pelvis acetabulum sacrum extremity femur pathological fracture opus motion"
+    "nl": "botmetastasen cementoplastiek osteoplastiek sacroplastiek acetabuloplastiek schroeffixatie gecementeerde schroef fics aorif consolidatie stabilisatie bekken sacrum acetabulum femurhals pathologische fractuur dreigende fractuur",
+    "en": "bone metastases cementoplasty osteoplasty sacroplasty acetabuloplasty screw fixation cemented screw fics aorif consolidation stabilisation pelvis sacrum acetabulum femoral neck pathological fracture impending fracture"
    },
    "kort": {
-    "nl": "Ablatie bot",
-    "en": "Bone ablation"
+    "nl": "Cement en schroeven bot",
+    "en": "Bone cement and screws"
    }
   },
   {
@@ -13341,15 +13363,15 @@
   "bot-ablatie": {
    "nl": {
     "crumb": "Interventieoncologie · Bot",
-    "title": "Ablatie, cementoplastie en percutane fixatie bij botmetastasen buiten de wervelkolom",
-    "proc": "Behandeling: RFA / microwave / cryoablatie ± cementoplastie ± schroeffixatie",
+    "title": "Percutane ablatie bij botmetastasen buiten de wervelkolom",
+    "proc": "Behandeling: RFA / microwave / cryoablatie, zo nodig met consolidatie",
     "grade": "Bewijs: Matig (prospectief eenarmig, geen RCT)",
     "date": "Herzien: 26 jul 2026 · v1.0",
-    "bl": "Bij pijnlijke botmetastasen in bekken, acetabulum, sacrum en extremiteiten geeft percutane ablatie snelle pijnvermindering; cementoplastie of schroeffixatie voegt mechanische stabiliteit toe.\n\nIn de prospectieve MOTION-studie (65 patiënten, overwegend rib, ilium en bekken) daalde de ergste pijnscore gemiddeld 2,61 punten op 8 weken en bereikte 92% palliatie. Een meta-analyse van ablatie met cementoplastie (21 studies, 661 casus) liet de pijnscore dalen van 7,60 naar 3,30 op dag 1 en 1,62 op 6 maanden, met 4% majeure complicaties.\n\nDe winst zit vooral in snelheid: waar radiotherapie doorgaans weken vraagt, is de respons hier binnen 1 tot 3 dagen meetbaar. De Nederlandse richtlijn Botmetastasen positioneert ablatie als tweede stap, bij pijn die refractair of ongeschikt is voor medicatie, radiotherapie of chirurgie.",
+    "bl": "Bij pijnlijke botmetastasen in bekken, acetabulum, sacrum en extremiteiten geeft percutane ablatie snelle pijnvermindering. Cementoplastiek en schroeffixatie, die het bot versterken, staan op een eigen pagina.\n\nIn de prospectieve MOTION-studie (65 patiënten, overwegend rib, ilium en bekken) daalde de ergste pijnscore gemiddeld 2,61 punten op 8 weken en bereikte 92% palliatie. Een meta-analyse van ablatie met cementoplastie (21 studies, 661 casus) liet de pijnscore dalen van 7,60 naar 3,30 op dag 1 en 1,62 op 6 maanden, met 4% majeure complicaties.\n\nDe winst zit vooral in snelheid: waar radiotherapie doorgaans weken vraagt, is de respons hier binnen 1 tot 3 dagen meetbaar. De Nederlandse richtlijn Botmetastasen positioneert ablatie als tweede stap, bij pijn die refractair of ongeschikt is voor medicatie, radiotherapie of chirurgie.",
     "crit": [
      "Pijnlijke botmetastase in <b>bekken, acetabulum, sacrum of extremiteit</b> die refractair is voor, of ongeschikt is voor, medicamenteuze behandeling, radiotherapie of chirurgie.",
      "In <b>dragende botten</b> ablatie combineren met cementoplastie of fixatie; CIRSE stelt dat ablatie zonder consolidatie daar het fractuurrisico verhoogt en alleen met terughoudendheid en expliciete consent mag doorgaan.",
-     "Bij een <b>dreigende of bestaande pathologische fractuur</b> percutane schroeffixatie met of zonder cement overwegen als alternatief voor open chirurgie.",
+     "Bij een <b>dreigende of bestaande pathologische fractuur</b> staat consolidatie voorop: zie de pagina over cementoplastiek en percutane schroeffixatie.",
      "Osteolytische of gemengde laesies zijn geschikt voor RFA; <b>sclerotische laesies beter met microwave</b>. Bij cryoablatie moet de ijsbal 5 tot 8 mm voorbij de tumorrand komen, met ten minste twee vries-dooicycli.",
      "Bij ablatie nabij zenuwen passieve monitoring of actieve thermobescherming; beoordeling in een MDO met orthopedie en radiotherapie, en uitvoering alleen in centra met ervaring in botablatie."
     ],
@@ -13358,8 +13380,6 @@
      "In diezelfde studie bereikte 33,9% de maximale pijnverlichting al in week 1; bijwerkingen mogelijk gerelateerd aan de procedure bij <b>22%</b> (14 van 65) en ernstige bijwerkingen bij <b>4,6%</b> (3 van 65), waaronder één graad 4-vrieswond die tot amputatie leidde. Pijnrecidief tot op of boven baseline bij 56,3%.",
      "Ablatie plus cementoplastie (meta-analyse, 21 studies, 661 casus): pijnscore <b>7,60 vooraf, 3,30 op dag 1, 2,58 op 1 week, 2,02 op 1 maand en 1,62 op 6 maanden</b>, met majeure complicaties bij <b>4%</b> (95% BI 2-6%) (Matsumoto et al., Int J Clin Oncol 2024).",
      "Bekken-specifiek (microwave plus osteoplastie, 20 patiënten): VAS <b>7,20 naar 3,60 op dag 1</b> en 2,40 op 3 maanden, pijnverlichting bij 90% binnen één dag, MSTS-functiescore van 14,80 naar 19,75 op 3 maanden, cementlekkage 20% en lokaal recidief 20% (Wang et al., Br J Radiol 2024).",
-     "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij <b>2,8%</b> en radiografische consolidatie bij <b>85,1%</b> van de patiënten die zich met een pathologische fractuur presenteerden (JBJS Am 2025).",
-     "Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS <b>4,2 naar 1,8</b> op 1 maand (p&lt;0,001), latere fractuur bij 5%, conversie naar totale heupprothese bij 3% en langetermijnconsolidatie bij <b>92%</b> (Dassa et al., Radiology 2020).",
      "Tegenover radiotherapie: bij solitaire pijnlijke botmetastasen was de complete respons op 12 weken <b>11,2% na radiotherapie alleen, 32% na cryoablatie en 72% na cryoablatie gevolgd door radiotherapie</b>, met narcotica-onafhankelijkheid van 13,6%, 36% en 76% (propensity-matched, 175 patiënten; Di Staso et al., PLOS One 2015).",
      "Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties <b>25,0%</b> en de 30-daagse mortaliteit <b>9,3%</b> (140 patiënten, J Bone Oncol 2022). Dit is een ander cohort dan de percutane series en dus geen directe vergelijking."
     ],
@@ -13380,7 +13400,7 @@
       "Standaard bij grote destructie of instabiliteit die percutaan niet te overbruggen is; 30-daagse complicaties 25,0% en mortaliteit 9,3% in een cohort van 140 patiënten."
      ],
      [
-      "Cementoplastie alleen",
+      "Cementoplastiek en schroeffixatie",
       "Bij mechanische pijn zonder noodzaak tot tumorcontrole; pijnscore van 6,1 naar 2,4 op 1 maand in 201 bekkenlaesies, met asymptomatische cementembolie bij 11%."
      ],
      [
@@ -13476,19 +13496,6 @@
       }
      ],
      [
-      "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvis: Outcomes of 107 Cases",
-      "J Bone Joint Surg Am · 2025",
-      "https://pubmed.ncbi.nlm.nih.gov/39977531/",
-      "<b>Opzet:</b> retrospectieve review van 107 percutane schroeffixatieprocedures bij 103 patiënten met bekkenmetastasen, mediane follow-up 14,4 maanden. <b>Resultaten:</b> pijnscore, ECOG en functiescore verbeterden op alle tijdstippen (p&lt;0,001); radiografische consolidatie bij 85,1% (57 van 67) van de patiënten die zich met een pathologische fractuur presenteerden; complicaties bij 2,8% (3 casus); 6 heupen werden geconverteerd naar een totale heupprothese. Uitblijvende consolidatie hing samen met langduriger opiaatgebruik (p&lt;0,001). <b>Conclusie:</b> de grootste serie percutane bekkenfixatie, met een complicatiekans die ver onder die van open chirurgie ligt.",
-      202504,
-      "Goker et al.",
-      {
-       "d": "retro",
-       "n": 103,
-       "t": "C"
-      }
-     ],
-     [
       "Percutaneous image-guided radiofrequency ablation of painful metastases involving bone: a multicenter study",
       "Journal of Clinical Oncology · 2004",
       "https://doi.org/10.1200/JCO.2004.03.097",
@@ -13550,19 +13557,6 @@
       }
      ],
      [
-      "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Assessment of Pain and Quality of Life on Long Term Follow-up",
-      "Cardiovasc Intervent Radiol · 2024",
-      "https://link.springer.com/article/10.1007/s00270-024-03746-5",
-      "<b>Opzet:</b> retrospectieve exploratieve analyse van 18 patiënten en 19 procedures met percutane fixatie met gecementeerde schroeven voor osteolytische iliacale metastasen, onder CT- en fluoroscopiegeleiding. <b>Resultaten:</b> pijnscore van 8,4 naar 2,2 op 1 maand (p&lt;0,01) en tussen 1,3 en 4,1 tot 24 maanden; kwaliteit van leven (EQ VAS) van 42,0 naar 57,3 op 1 maand (p&lt;0,01); opiaatgebruik van 111,1 naar 57,8 mg per dag (niet significant); geen late complicaties gerapporteerd. <b>Betekenis:</b> laat zien dat de winst van percutane fixatie ook op langere termijn standhoudt.",
-      202405,
-      "Letty et al.",
-      {
-       "d": "retro",
-       "n": 19,
-       "t": "B"
-      }
-     ],
-     [
       "Radiofrequency Ablation and Cryoablation in Treating Painful Bone Metastasis: A Comprehensive Systematic Review and Separate Single-Arm Meta-analysis",
       "Orthopedic Reviews · 2025",
       "https://orthopedicreviews.openmedicalpublishing.org/article/150315-radiofrequency-ablation-and-cryoablation-in-treating-painful-bone-metastasis-a-comprehensive-systematic-review-and-separate-single-arm-meta-analysis",
@@ -13617,15 +13611,15 @@
    },
    "en": {
     "crumb": "Interventional oncology · Bone",
-    "title": "Ablation, cementoplasty and percutaneous fixation for extraspinal bone metastases",
-    "proc": "Treatment: RFA / microwave / cryoablation ± cementoplasty ± screw fixation",
+    "title": "Percutaneous ablation of bone metastases outside the spine",
+    "proc": "Treatment: RFA / microwave / cryoablation, with consolidation if needed",
     "grade": "Evidence: Moderate (prospective single arm, no RCT)",
     "date": "Reviewed: 26 Jul 2026 · v1.0",
-    "bl": "For painful bone metastases in the pelvis, acetabulum, sacrum and extremities, percutaneous ablation gives rapid pain reduction; cementoplasty or screw fixation adds mechanical stability.\n\nIn the prospective MOTION study (65 patients, mostly rib, ilium and pelvis) the worst pain score fell by a mean 2.61 points at 8 weeks and 92% achieved palliation. A meta-analysis of ablation with cementoplasty (21 studies, 661 cases) lowered the pain score from 7.60 to 3.30 at day 1 and 1.62 at 6 months, with 4% major complications.\n\nThe main advantage is speed: where radiotherapy usually needs weeks, the response here is measurable within 1 to 3 days. The Dutch bone metastases guideline positions ablation as a second step, for pain refractory to or unsuitable for medication, radiotherapy or surgery.",
+    "bl": "For painful bone metastases in the pelvis, acetabulum, sacrum and extremities, percutaneous ablation gives rapid pain reduction. Cementoplasty and screw fixation, which reinforce the bone, have their own page.\n\nIn the prospective MOTION study (65 patients, mostly rib, ilium and pelvis) the worst pain score fell by a mean 2.61 points at 8 weeks and 92% achieved palliation. A meta-analysis of ablation with cementoplasty (21 studies, 661 cases) lowered the pain score from 7.60 to 3.30 at day 1 and 1.62 at 6 months, with 4% major complications.\n\nThe main advantage is speed: where radiotherapy usually needs weeks, the response here is measurable within 1 to 3 days. The Dutch bone metastases guideline positions ablation as a second step, for pain refractory to or unsuitable for medication, radiotherapy or surgery.",
     "crit": [
      "Painful bone metastasis in the <b>pelvis, acetabulum, sacrum or an extremity</b> that is refractory to, or unsuitable for, medication, radiotherapy or surgery.",
      "In <b>weight-bearing bone</b>, combine ablation with cementoplasty or fixation; CIRSE states that ablation without consolidation raises the fracture risk there and should proceed only with caution and explicit consent.",
-     "With an <b>impending or established pathological fracture</b>, consider percutaneous screw fixation with or without cement as an alternative to open surgery.",
+     "In an <b>impending or established pathological fracture</b>, consolidation comes first: see the page on cementoplasty and percutaneous screw fixation.",
      "Osteolytic or mixed lesions suit RFA; <b>sclerotic lesions are better treated with microwave</b>. With cryoablation the ice ball should extend 5 to 8 mm beyond the tumour margin, with at least two freeze-thaw cycles.",
      "Passive monitoring or active thermoprotection when ablating near nerves; tumour board assessment with orthopaedics and radiation oncology, and treatment only in centres experienced in bone ablation."
     ],
@@ -13634,8 +13628,6 @@
      "In the same study 33.9% reached maximal pain relief as early as week 1; adverse events possibly related to the procedure in <b>22%</b> (14 of 65) and serious adverse events in <b>4.6%</b> (3 of 65), including one grade 4 frostbite injury leading to amputation. Pain recurrence to or above baseline in 56.3%.",
      "Ablation plus cementoplasty (meta-analysis, 21 studies, 661 cases): pain score <b>7.60 before, 3.30 at day 1, 2.58 at 1 week, 2.02 at 1 month and 1.62 at 6 months</b>, with major complications in <b>4%</b> (95% CI 2-6%) (Matsumoto et al., Int J Clin Oncol 2024).",
      "Pelvis-specific (microwave plus osteoplasty, 20 patients): VAS <b>7.20 to 3.60 at day 1</b> and 2.40 at 3 months, pain relief in 90% within one day, MSTS function score from 14.80 to 19.75 at 3 months, cement leakage 20% and local recurrence 20% (Wang et al., Br J Radiol 2024).",
-     "Percutaneous screw fixation of pelvic metastases (107 procedures in 103 patients): complications in <b>2.8%</b> and radiographic healing in <b>85.1%</b> of patients presenting with a pathological fracture (JBJS Am 2025).",
-     "Percutaneous fixation with internal cemented screws for impending femoral neck fracture (61 patients): VAS <b>4.2 to 1.8</b> at 1 month (p&lt;0.001), subsequent fracture in 5%, conversion to total hip arthroplasty in 3% and long-term consolidation in <b>92%</b> (Dassa et al., Radiology 2020).",
      "Against radiotherapy: in solitary painful bone metastases, complete response at 12 weeks was <b>11.2% after radiotherapy alone, 32% after cryoablation and 72% after cryoablation followed by radiotherapy</b>, with narcotic independence of 13.6%, 36% and 76% (propensity matched, 175 patients; Di Staso et al., PLOS One 2015).",
      "Against open surgery: after surgery for extremity and pelvic bone metastases, 30-day complications were <b>25.0%</b> and 30-day mortality <b>9.3%</b> (140 patients, J Bone Oncol 2022). This is a different cohort from the percutaneous series and therefore not a direct comparison."
     ],
@@ -13656,7 +13648,7 @@
       "Standard for extensive destruction or instability that cannot be bridged percutaneously; 30-day complications 25.0% and mortality 9.3% in a cohort of 140 patients."
      ],
      [
-      "Cementoplasty alone",
+      "Cementoplasty and screw fixation",
       "For mechanical pain without a need for tumour control; pain score 6.1 to 2.4 at 1 month in 201 pelvic lesions, with asymptomatic cement embolism in 11%."
      ],
      [
@@ -13752,19 +13744,6 @@
       }
      ],
      [
-      "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvis: Outcomes of 107 Cases",
-      "J Bone Joint Surg Am · 2025",
-      "https://pubmed.ncbi.nlm.nih.gov/39977531/",
-      "<b>Design:</b> retrospective review of 107 percutaneous screw fixation procedures in 103 patients with pelvic metastases, median follow-up 14.4 months. <b>Results:</b> pain score, ECOG and function score improved at all timepoints (p&lt;0.001); radiographic healing in 85.1% (57 of 67) of patients presenting with a pathological fracture; complications in 2.8% (3 cases); 6 hips were converted to total hip arthroplasty. Lack of radiographic healing was associated with a prolonged need for narcotics (p&lt;0.001). <b>Conclusion:</b> the largest series of percutaneous pelvic fixation, with a complication rate far below that of open surgery.",
-      202504,
-      "Goker et al.",
-      {
-       "d": "retro",
-       "n": 103,
-       "t": "C"
-      }
-     ],
-     [
       "Percutaneous image-guided radiofrequency ablation of painful metastases involving bone: a multicenter study",
       "Journal of Clinical Oncology · 2004",
       "https://doi.org/10.1200/JCO.2004.03.097",
@@ -13823,19 +13802,6 @@
        "n": 20,
        "mc": 0,
        "t": "C"
-      }
-     ],
-     [
-      "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Assessment of Pain and Quality of Life on Long Term Follow-up",
-      "Cardiovasc Intervent Radiol · 2024",
-      "https://link.springer.com/article/10.1007/s00270-024-03746-5",
-      "<b>Design:</b> retrospective exploratory analysis of 18 patients and 19 procedures of percutaneous fixation with internal cemented screws for iliac osteolytic metastases, under CT and fluoroscopic guidance. <b>Results:</b> pain score from 8.4 to 2.2 at 1 month (p&lt;0.01) and between 1.3 and 4.1 out to 24 months; quality of life (EQ VAS) from 42.0 to 57.3 at 1 month (p&lt;0.01); opioid use from 111.1 to 57.8 mg per day (not significant); no late adverse events reported. <b>Significance:</b> shows that the benefit of percutaneous fixation holds up over the longer term.",
-      202405,
-      "Letty et al.",
-      {
-       "d": "retro",
-       "n": 19,
-       "t": "B"
       }
      ],
      [
@@ -20759,6 +20725,512 @@
     ],
     "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027."
    }
+  },
+  "bot-consolidatie": {
+   "nl": {
+    "crumb": "Interventieoncologie · Bot",
+    "title": "Cementoplastiek en percutane schroeffixatie bij botmetastasen buiten de wervelkolom",
+    "proc": "Behandeling: cementoplastiek (osteoplastiek, sacroplastiek, acetabuloplastiek) en percutane schroeffixatie, al dan niet gecementeerd",
+    "grade": "Bewijs: Matig (retrospectieve series en niet-gerandomiseerde vergelijkingen, geen RCT)",
+    "date": "Herzien: 18 dec 2026 · v1.0",
+    "bl": "Bij botmetastasen buiten de wervelkolom met mechanische pijn of een (dreigende) pathologische fractuur, vooral in bekken, sacrum, acetabulum en proximaal femur, versterkt percutane consolidatie het bot: cementoplastiek, schroeffixatie of beide. Het doel is snel minder pijn en weer kunnen belasten, met een korte opname en zonder de systemische behandeling lang te onderbreken.\n\nHet bewijs bestaat uit retrospectieve series en enkele kleine, niet-gerandomiseerde vergelijkingen; een gerandomiseerde vergelijking met orthopedische chirurgie ontbreekt.",
+    "crit": [
+     "Pijnlijke osteolytische of gemengde metastase in <b>bekken, sacrum, acetabulum of proximaal femur</b> met mechanische pijn of een <b>dreigende of bestaande pathologische fractuur</b>.",
+     "Vooral bij patiënten voor wie open chirurgie te belastend is, of bij wie de systemische behandeling of radiotherapie niet lang onderbroken mag worden.",
+     "<b>Cement alleen</b> vooral in spongieus bot onder drukbelasting, zoals het acetabulumdak en het sacrum; bij torsie- en buigkrachten, zoals in de femurhals en lange pijpbeenderen, schroeven of andere interne versterking toevoegen (Tian et al., Cardiovasc Intervent Radiol 2015).",
+     "Beoordeling in een multidisciplinair overleg met orthopedie en radiotherapie; bij een pijnlijke laesie die ook tumorcontrole vraagt, combineren met ablatie."
+    ],
+    "results": [
+     "Bekkenring (143 procedures, multicentrisch): belast lopen na de ingreep bij <b>99%</b>, bij 82% binnen 24 uur; 57% binnen 24 uur naar huis en consolidatie op lange termijn bij <b>96,5%</b> (Dien et al., Eur Radiol 2024).",
+     "Gecementeerde schroeven bij pathologische bekkenfracturen (107 procedures): technisch succes <b>97,2%</b>, pijnscore van <b>6,1 naar 2,1</b> op 6 weken en minder opiaatgebruik (Radiology 2018).",
+     "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij <b>2,8%</b> en radiografische consolidatie bij <b>85,1%</b> van de patiënten die zich met een pathologische fractuur presenteerden (JBJS Am 2025).",
+     "Percutane fixatie met gecementeerde schroeven bij dreigende collumfracturen (61 patiënten): VAS <b>4,2 naar 1,8</b> op 1 maand (p&lt;0,001), latere fractuur bij 5%, conversie naar totale heupprothese bij 3% en langetermijnconsolidatie bij <b>92%</b> (Dassa et al., Radiology 2020).",
+     "Cementoplastiek van het bekken (178 patiënten, 201 laesies): pijnscore van <b>6,1 naar 2,4</b> op 1 maand; longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%, allen zonder klachten (Park et al., Ann Surg Oncol 2021).",
+     "Cementoplastiek van lange pijpbeenderen (systematische review, 196 patiënten): sterke pijnvermindering bij <b>68,2%</b> en secundaire fracturen bij <b>8%</b> (Cazzato et al., Cardiovasc Intervent Radiol 2015).",
+     "Tegenover orthopedische chirurgie, femurkop en -hals (67 patiënten, niet gerandomiseerd): de grootste vroege verbetering van pijn en lopen na percutane AORIF (3,0 punten; tegen intramedullaire pen p=0,0008), maar revisie bij <b>16%</b> na AORIF tegen 5% na een pen en 0% na hemiartroplastiek (Jiang et al., Cardiovasc Intervent Radiol 2023).",
+     "Tegenover orthopedische chirurgie, uitgebreide periacetabulaire destructie (28 patiënten): <b>meer pijnvermindering en betere loopfunctie na open reconstructie</b> op 3 maanden dan na cement-acetabuloplastiek alleen (3,6 tegen 1,5 punten, p=0,04) (Colman et al., J Arthroplasty 2015).",
+     "Cement met of zonder fixatie, proximaal femur (40 patiënten, prospectief, niet gerandomiseerd): goede tot uitstekende pijnverlichting bij <b>89% met fixatie</b> tegen 57% met cement alleen (p=0,034) (Tian et al., Cardiovasc Intervent Radiol 2015)."
+    ],
+    "lim": [
+     "Er is geen gerandomiseerde trial tegenover orthopedische chirurgie; de vergelijkingen zijn klein, retrospectief of niet gerandomiseerd, en selectie kan de verschillen verklaren.",
+     "Bij uitgebreide periacetabulaire destructie gaf open reconstructie in de enige vergelijking betere pijnverlichting en mobiliteit dan cement alleen.",
+     "Cementlekkage buiten het bot komt vaak voor (27,78% in een bekkenserie) en longcementembolie bij ongeveer 1 op de 10, meestal zonder klachten.",
+     "Na percutane AORIF van de femurhals was vaker een revisie nodig dan na een intramedullaire pen (16% tegen 5%)."
+    ],
+    "alts": [
+     [
+      "Orthopedische chirurgie",
+      "Intramedullaire penfixatie, (hemi)artroplastiek of open reconstructie; de standaard bij grote destructie, instabiliteit die percutaan niet te overbruggen is, of als langdurige belastbaarheid nodig is. Zie de Nederlandse richtlijn Botmetastasen, module type chirurgie."
+     ],
+     [
+      "Percutane ablatie",
+      "Bij een pijnlijke metastase die ook lokale tumorcontrole vraagt, vaak in dezelfde sessie gecombineerd met cementoplastiek of fixatie."
+     ],
+     [
+      "Palliatieve radiotherapie",
+      "Standaard eerste stap bij pijnlijke botmetastasen. Overall pijnrespons ongeveer 60% na eenmalig 8 Gy, met 41% respons pas op dag 10 en herbehandeling bij 21%. Werkt langzamer en herstelt geen stabiliteit."
+     ],
+     [
+      "Botversterkende medicatie",
+      "Bisfosfonaten of denosumab voor het skelet als geheel; complementair en niet lokaal."
+     ]
+    ],
+    "guides": [
+     [
+      "Richtlijn Botmetastasen - Chirurgie bij dreigende fracturen",
+      "Richtlijnendatabase (NL) · 2024",
+      "https://richtlijnendatabase.nl/richtlijn/botmetastasen/chirurgie_bij_dreigende_fracturen_bij_rl_botmetstasen.html",
+      "<b>Bron:</b> de Nederlandse richtlijn Botmetastasen (initiatief NOV), module chirurgie bij dreigende fracturen. <b>Standpunt:</b> overweeg bij een dreigende pathologische fractuur van de extremiteiten laagdrempelig chirurgische stabilisatie, ondersteund door predictiemodellen voor levensverwachting en fractuurkans. <b>Betekenis:</b> de nationale referentie voor stabilisatie; percutane consolidatie wordt in deze aanbeveling niet apart genoemd.",
+      202411
+     ],
+     [
+      "Richtlijn Botmetastasen - Type chirurgie",
+      "Richtlijnendatabase (NL) · 2024",
+      "https://richtlijnendatabase.nl/richtlijn/botmetastasen/type_chirurgie_bij_rl_botmetastasen.html",
+      "<b>Bron:</b> de Nederlandse richtlijn Botmetastasen, module type chirurgie. <b>Standpunt:</b> overweeg een oncologische resectie met langdurig belastbare reconstructie als curatie of langdurige ziektevrije overleving haalbaar lijkt, in overleg met een orthopedisch oncologisch centrum; de module bespreekt per lokalisatie de chirurgische opties, waaronder cementgeaugmenteerde intramedullaire penfixatie. <b>Betekenis:</b> beschrijft het orthopedische alternatief waartegen percutane consolidatie wordt afgewogen.",
+      202411
+     ],
+     [
+      "CIRSE Standards of Practice on Thermal Ablation of Bone Tumours",
+      "Cardiovasc Intervent Radiol · 2022",
+      "https://link.springer.com/article/10.1007/s00270-022-03126-x",
+      "<b>Bron:</b> de praktijkstandaard van CIRSE voor thermale ablatie van bottumoren. <b>Standpunt:</b> bij laesies in dragend bot moet ablatie gecombineerd worden met consolidatie of augmentatie wegens het verhoogde fractuurrisico, en als stabilisatie niet mogelijk is mag ablatie alleen met terughoudendheid en consent doorgaan; ablatie en consolidatie kunnen nuttig gecombineerd worden in wervels, femurkop en -hals en acetabulum; insluiting van het periost in de ablatiezone draagt significant bij aan pijnverlichting; bij ablatie nabij neurale structuren is monitoring of actieve bescherming sterk aanbevolen. <b>Cijfers in het document:</b> klinisch significante complicaties ongeveer 2,3% na RFA (fractuur 1,8%) en 2,5% na cryoablatie (secundaire fractuur 1,2%); pijnverlichting binnen 48 tot 72 uur. <b>Betekenis:</b> de technische standaard, en de basis voor de regel dat dragend bot geconsolideerd hoort te worden.",
+      202205,
+      "Ryan et al."
+     ]
+    ],
+    "core": [
+     [
+      "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvis: Outcomes of 107 Cases",
+      "J Bone Joint Surg Am · 2025",
+      "https://pubmed.ncbi.nlm.nih.gov/39977531/",
+      "<b>Opzet:</b> retrospectieve review van 107 percutane schroeffixatieprocedures bij 103 patiënten met bekkenmetastasen, mediane follow-up 14,4 maanden. <b>Resultaten:</b> pijnscore, ECOG en functiescore verbeterden op alle tijdstippen (p&lt;0,001); radiografische consolidatie bij 85,1% (57 van 67) van de patiënten die zich met een pathologische fractuur presenteerden; complicaties bij 2,8% (3 casus); 6 heupen werden geconverteerd naar een totale heupprothese. Uitblijvende consolidatie hing samen met langduriger opiaatgebruik (p&lt;0,001). <b>Conclusie:</b> de grootste serie percutane bekkenfixatie, met een complicatiekans die ver onder die van open chirurgie ligt.",
+      202504,
+      "Goker et al.",
+      {
+       "d": "retro",
+       "n": 103,
+       "t": "C"
+      }
+     ],
+     [
+      "Restoring mobility: roles of percutaneous consolidation for pelvic ring bone lesions-a multicenter study",
+      "European Radiology · 2024",
+      "https://doi.org/10.1007/s00330-024-11193-6",
+      "<b>Opzet:</b> multicentrische retrospectieve studie, 143 procedures bij 138 patiënten met tumorlaesies van de bekkenring (primair of metastatisch), behandeld met cementoplastiek, schroeffixatie of beide, profylactisch of bij een pathologische fractuur. <b>Resultaten:</b> belast lopen na de ingreep bij 99% (142 van 143), bij 82% binnen 24 uur; 57% ging binnen 24 uur naar huis; consolidatie op lange termijn bij 96,5% (133 van 138); 19 bijwerkingen, waarvan 10 zonder klachten, en 3 late infecties (eenmaal schroefverwijdering). <b>Conclusie:</b> percutane consolidatie van het bekken geeft snel belastbaarheid en is duurzaam.",
+      202411,
+      "Dien et al.",
+      {
+       "d": "retro",
+       "n": 143,
+       "t": "B"
+      }
+     ],
+     [
+      "Fluoroscopy and Cone-Beam CT–guided Fixation by Internal Cemented Screw for Pathologic Pelvic Fractures",
+      "Radiology · 2018",
+      "https://doi.org/10.1148/radiol.2018181105",
+      "<b>Opzet:</b> retrospectieve studie in één centrum, 107 procedures met gecementeerde schroeven (FICS) bij 100 patiënten met 141 pathologische bekkenfracturen. <b>Resultaten:</b> technisch succes 97,2%; opname na de ingreep gemiddeld 2 dagen; pijnscore van 6,1 naar 2,1 op 6 weken (p&lt;0,001) en minder opiaatgebruik (p=0,04); complicaties bij 14 patiënten, onder meer hematoom (3), fractuurprogressie ondanks fixatie (2) en schroefverplaatsing (2). <b>Conclusie:</b> percutane FICS van pathologische bekkenfracturen is veilig en vermindert pijn en opiaatgebruik.",
+      201811,
+      null,
+      {
+       "d": "retro",
+       "n": 100,
+       "t": "B"
+      }
+     ],
+     [
+      "Image-guided Percutaneous Fixation with Internal Cemented Screws of Impending Femoral Neck Pathologic Fractures in Patients with Metastatic Cancer: Safety, Efficacy, and Durability",
+      "Radiology · 2020",
+      "https://doi.org/10.1148/radiol.2020201341",
+      "<b>Opzet:</b> retrospectieve studie in één centrum, 61 opeenvolgende patiënten met een dreigende pathologische femurhalsfractuur behandeld met CT-geleide percutane fixatie met gecementeerde schroeven, gemiddelde follow-up 533 dagen. <b>Resultaten:</b> zie de resultaatregel op deze pagina voor pijn, latere fracturen en consolidatie. <b>Conclusie:</b> een veilige niet-chirurgische behandeling met blijvende preventie van een femurhalsfractuur.",
+      202012,
+      "Dassa et al.",
+      {
+       "d": "retro",
+       "n": 61,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison of Percutaneous Interventional Ablation-Osteoplasty-Reinforcement-Internal Fixation (AORIF), Long Intramedullary Nailing, and Hemiarthroplasty for the Treatment of Focal Metastatic Osteolytic Lesions in the Femoral Head and Neck",
+      "Cardiovasc Intervent Radiol · 2023",
+      "https://doi.org/10.1007/s00270-023-03425-x",
+      "<b>Opzet:</b> retrospectieve vergelijking in één centrum, 67 patiënten met osteolytische metastasen in femurkop en -hals: lange intramedullaire pen (40), percutane AORIF (19) of hemiartroplastiek (8); niet gerandomiseerd. <b>Resultaten:</b> AORIF gaf de grootste vroege verbetering van de gecombineerde pijn- en loopscore, 3,0 punten (tegen pen p=0,0008, tegen hemiartroplastiek p=0,019); revisie nodig bij 16% na AORIF, 5% na pen en 0% na hemiartroplastiek; de kans op postoperatieve complicaties was 10,3 keer hoger na hemiartroplastiek dan na pen. <b>Conclusie:</b> AORIF kan een alternatief zijn met sneller herstel, maar met meer revisies; selectie kan het verschil deels verklaren.",
+      202306,
+      "Jiang et al.",
+      {
+       "d": "retro",
+       "n": 67,
+       "t": "B"
+      }
+     ],
+     [
+      "Percutaneous Acetabuloplasty Compared With Open Reconstruction for Extensive Periacetabular Carcinoma Metastases",
+      "J Arthroplasty · 2015",
+      "https://doi.org/10.1016/j.arth.2015.02.022",
+      "<b>Opzet:</b> retrospectieve vergelijking, 28 opeenvolgende patiënten met uitgebreide periacetabulaire metastasen (Harrington graad II of III): open reconstructie (17) of percutane cement-acetabuloplastiek (11). <b>Resultaten:</b> meer pijnvermindering na open reconstructie op 3 maanden (3,6 tegen 1,5 punten, p=0,04) en een trend bij de laatste follow-up (3,8 tegen 1,4, p=0,06); betere loopfunctie na open reconstructie op 3 maanden (p=0,03). <b>Conclusie:</b> bij uitgebreide periacetabulaire destructie gaf open reconstructie in deze kleine serie betere pijnverlichting en mobiliteit dan cement alleen.",
+      201509,
+      "Colman et al.",
+      {
+       "d": "retro",
+       "n": 28,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison of Percutaneous Cementoplasty with and Without Interventional Internal Fixation for Impending Malignant Pathological Fracture of the Proximal Femur",
+      "Cardiovasc Intervent Radiol · 2015",
+      "https://doi.org/10.1007/s00270-015-1133-0",
+      "<b>Opzet:</b> prospectieve, niet-gerandomiseerde vergelijking, 40 patiënten met een dreigende maligne pathologische fractuur van het proximale femur: cementoplastiek met interne fixatie (19) of cementoplastiek alleen (21). <b>Resultaten:</b> goede tot uitstekende pijnverlichting bij 89% met fixatie tegen 57% zonder (p=0,034); grotere verbetering van pijn en functie op 1, 3, 6 en 12 maanden en een stabieler femur met fixatie (p&lt;0,05). <b>Conclusie:</b> interne fixatie bovenop cement geeft in het proximale femur meer pijnverlichting en stabiliteit.",
+      201510,
+      "Tian et al.",
+      {
+       "d": "prosp",
+       "n": 40,
+       "t": "A"
+      }
+     ],
+     [
+      "Percutaneous Long Bone Cementoplasty for Palliation of Malignant Lesions of the Limbs: A Systematic Review",
+      "Cardiovasc Intervent Radiol · 2015",
+      "https://doi.org/10.1007/s00270-015-1082-7",
+      "<b>Opzet:</b> systematische review van 13 studies met 196 patiënten met cementoplastiek van lange pijpbeenderen. <b>Resultaten:</b> sterke pijnvermindering bij 68,2% en matige bij 27,4%; sterke functieverbetering bij 71,9%; secundaire fracturen bij 8% en overige complicaties bij 2%; aanvullende percutane stabilisatie bij 17%, zonder aantoonbaar minder fracturen (p=0,08). <b>Conclusie:</b> veilig en effectief voor pijn en functie, maar er is geen bewijs dat stabilisatie bovenop cement beter is dan cement alleen.",
+      201508,
+      "Cazzato et al.",
+      {
+       "d": "meta",
+       "n": 196,
+       "t": "A"
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Assessment of Pain and Quality of Life on Long Term Follow-up",
+      "Cardiovasc Intervent Radiol · 2024",
+      "https://link.springer.com/article/10.1007/s00270-024-03746-5",
+      "<b>Opzet:</b> retrospectieve exploratieve analyse van 18 patiënten en 19 procedures met percutane fixatie met gecementeerde schroeven voor osteolytische iliacale metastasen, onder CT- en fluoroscopiegeleiding. <b>Resultaten:</b> pijnscore van 8,4 naar 2,2 op 1 maand (p&lt;0,01) en tussen 1,3 en 4,1 tot 24 maanden; kwaliteit van leven (EQ VAS) van 42,0 naar 57,3 op 1 maand (p&lt;0,01); opiaatgebruik van 111,1 naar 57,8 mg per dag (niet significant); geen late complicaties gerapporteerd. <b>Betekenis:</b> laat zien dat de winst van percutane fixatie ook op langere termijn standhoudt.",
+      202405,
+      "Letty et al.",
+      {
+       "d": "retro",
+       "n": 19,
+       "t": "B"
+      }
+     ],
+     [
+      "Percutaneous Ablation, Osteoplasty, Reinforcement, and Internal Fixation for Pain and Ambulatory Function in Periacetabular Osteolytic Malignancies",
+      "Radiology · 2023",
+      "https://doi.org/10.1148/radiol.221401",
+      "<b>Opzet:</b> retrospectieve observationele studie, 50 patiënten met osteolytische periacetabulaire metastasen of myeloom behandeld met AORIF (ablatie, osteoplastiek, versterking en interne fixatie), mediane follow-up 11 maanden. <b>Resultaten:</b> gecombineerde pijn- en loopscore van 4,5 naar 7,8 binnen 2 weken (p&lt;0,001); ECOG mediaan van 3 naar 1; 19 van 22 niet-mobiele patiënten liepen weer bij het eerste controlebezoek; het effect hield aan tot 40 maanden. <b>Conclusie:</b> AORIF geeft snel en blijvend minder pijn en meer mobiliteit bij periacetabulaire metastasen.",
+      202306,
+      "Dussik et al.",
+      {
+       "d": "retro",
+       "n": 50,
+       "t": "B"
+      }
+     ],
+     [
+      "Sacroplasty with or without screw fixation for sacral metastatic tumors",
+      "Frontiers in Oncology · 2025",
+      "https://doi.org/10.3389/fonc.2025.1494377",
+      "<b>Opzet:</b> retrospectieve vergelijking in één centrum, 30 patiënten met sacrummetastasen: sacroplastiek met of zonder ablatie, al dan niet met percutane schroeffixatie. <b>Resultaten:</b> bij een pathologische fractuur een hogere functiescore (MSTS) na schroeffixatie plus sacroplastiek dan na sacroplastiek alleen (51% tegen 25%, p=0,005); bij een dreigende fractuur geen significant verschil (38% tegen 32%, p=0,72). <b>Conclusie:</b> schroeffixatie lijkt vooral iets toe te voegen bij een bestaande fractuur; een kleine retrospectieve serie.",
+      202503,
+      "Cox et al.",
+      {
+       "d": "retro",
+       "n": 30,
+       "t": "B"
+      }
+     ],
+     [
+      "Percutaneous Cementoplasty for the Pelvis in Bone Metastasis: 12-Year Experience",
+      "Ann Surg Oncol · 2021",
+      "https://doi.org/10.1245/s10434-021-10640-8",
+      "<b>Opzet:</b> retrospectieve studie, 178 patiënten met 201 bekkenmetastasen behandeld met percutane cementoplastiek, gemiddelde follow-up 12,6 maanden. <b>Resultaten:</b> pijnscore van 6,1 naar 2,4 op 1 maand; bij langlevenden na meer dan 12 maanden geen radiologische verandering en toenemende pijn bij 9%; longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%, allen zonder klachten. <b>Conclusie:</b> cementoplastiek van het bekken is haalbaar en veilig voor pijnvermindering en behoud van loopfunctie.",
+      202112,
+      "Park et al.",
+      {
+       "d": "retro",
+       "n": 178,
+       "t": "B"
+      }
+     ],
+     [
+      "Application of Percutaneous Osteoplasty in Treating Pelvic Bone Metastases: Efficacy and Safety",
+      "Cardiovasc Intervent Radiol · 2019",
+      "https://doi.org/10.1007/s00270-019-02320-8",
+      "<b>Opzet:</b> retrospectieve studie, 126 patiënten met 178 osteolytische bekkenmetastasen behandeld met percutane osteoplastiek. <b>Resultaten:</b> technisch succes bij alle patiënten; VAS van 6,87 naar 3,33 op dag 3 en 1,49 op 12 maanden; pijnverlichting bij 93,65%; cementlekkage buiten het bot bij 27,78%, zonder klinische complicaties. <b>Conclusie:</b> osteoplastiek is een veilige en effectieve optie bij pijnlijke osteolytische bekkenmetastasen.",
+      201909,
+      "Liu et al.",
+      {
+       "d": "retro",
+       "n": 126,
+       "t": "B"
+      }
+     ]
+    ],
+    "ongoing": [],
+    "gl_kort": {
+     "https://richtlijnendatabase.nl/richtlijn/botmetastasen/chirurgie_bij_dreigende_fracturen_bij_rl_botmetstasen.html": "Overweeg bij een dreigende pathologische fractuur van de extremiteiten laagdrempelig chirurgische stabilisatie, met hulp van predictiemodellen voor levensverwachting en fractuurkans. Percutane consolidatie wordt in deze aanbeveling niet apart genoemd.",
+     "https://richtlijnendatabase.nl/richtlijn/botmetastasen/type_chirurgie_bij_rl_botmetastasen.html": "Overweeg een resectie met langdurig belastbare reconstructie als curatie of langdurige ziektevrije overleving haalbaar lijkt, via een orthopedisch oncologisch centrum; bespreekt per lokalisatie de chirurgische opties, waaronder cementgeaugmenteerde penfixatie.",
+     "https://link.springer.com/article/10.1007/s00270-022-03126-x": "In dragend bot hoort consolidatie bij ablatie: ablatie zonder cement of fixatie verhoogt daar het fractuurrisico en mag alleen met terughoudendheid en expliciete toestemming."
+    }
+   },
+   "en": {
+    "crumb": "Interventional oncology · Bone",
+    "title": "Cementoplasty and percutaneous screw fixation of bone metastases outside the spine",
+    "proc": "Treatment: cementoplasty (osteoplasty, sacroplasty, acetabuloplasty) and percutaneous screw fixation, cemented or not",
+    "grade": "Evidence: Moderate (retrospective series and non-randomised comparisons, no RCT)",
+    "date": "Reviewed: 18 Dec 2026 · v1.0",
+    "bl": "In bone metastases outside the spine with mechanical pain or an (impending) pathological fracture, mainly in the pelvis, sacrum, acetabulum and proximal femur, percutaneous consolidation reinforces the bone: cementoplasty, screw fixation or both. The aim is rapid pain relief and return to weight-bearing, with a short stay and without a long interruption of systemic treatment.\n\nThe evidence consists of retrospective series and a few small, non-randomised comparisons; a randomised comparison with orthopaedic surgery is lacking.",
+    "crit": [
+     "Painful osteolytic or mixed metastasis in the <b>pelvis, sacrum, acetabulum or proximal femur</b> with mechanical pain or an <b>impending or established pathological fracture</b>.",
+     "Mainly in patients for whom open surgery is too burdensome, or whose systemic treatment or radiotherapy should not be interrupted for long.",
+     "<b>Cement alone</b> mainly in cancellous bone under compression, such as the acetabular roof and the sacrum; under torsional and bending forces, such as in the femoral neck and long bones, add screws or other internal reinforcement (Tian et al., Cardiovasc Intervent Radiol 2015).",
+     "Assessment in a multidisciplinary meeting with orthopaedics and radiotherapy; for a painful lesion that also needs tumour control, combine with ablation."
+    ],
+    "results": [
+     "Pelvic ring (143 procedures, multicentre): weight-bearing ambulation after the procedure in <b>99%</b>, within 24 hours in 82%; 57% discharged within 24 hours and long-term consolidation in <b>96.5%</b> (Dien et al., Eur Radiol 2024).",
+     "Cemented screws for pathological pelvic fractures (107 procedures): technical success <b>97.2%</b>, pain score from <b>6.1 to 2.1</b> at 6 weeks and lower opioid use (Radiology 2018).",
+     "Percutaneous screw fixation of pelvic metastases (107 procedures in 103 patients): complications in <b>2.8%</b> and radiographic healing in <b>85.1%</b> of patients presenting with a pathological fracture (JBJS Am 2025).",
+     "Percutaneous fixation with internal cemented screws for impending femoral neck fracture (61 patients): VAS <b>4.2 to 1.8</b> at 1 month (p&lt;0.001), subsequent fracture in 5%, conversion to total hip arthroplasty in 3% and long-term consolidation in <b>92%</b> (Dassa et al., Radiology 2020).",
+     "Pelvic cementoplasty (178 patients, 201 lesions): pain score from <b>6.1 to 2.4</b> at 1 month; pulmonary cement embolism in 11% and bone cement implantation syndrome in 10%, all asymptomatic (Park et al., Ann Surg Oncol 2021).",
+     "Long bone cementoplasty (systematic review, 196 patients): high pain improvement in <b>68.2%</b> and secondary fractures in <b>8%</b> (Cazzato et al., Cardiovasc Intervent Radiol 2015).",
+     "Versus orthopaedic surgery, femoral head and neck (67 patients, not randomised): the largest early improvement in pain and ambulation after percutaneous AORIF (3.0 points; versus intramedullary nail p=0.0008), but revision in <b>16%</b> after AORIF versus 5% after nailing and 0% after hemiarthroplasty (Jiang et al., Cardiovasc Intervent Radiol 2023).",
+     "Versus orthopaedic surgery, extensive periacetabular destruction (28 patients): <b>more pain reduction and better ambulation after open reconstruction</b> at 3 months than after cement acetabuloplasty alone (3.6 versus 1.5 points, p=0.04) (Colman et al., J Arthroplasty 2015).",
+     "Cement with or without fixation, proximal femur (40 patients, prospective, not randomised): good to excellent pain relief in <b>89% with fixation</b> versus 57% with cement alone (p=0.034) (Tian et al., Cardiovasc Intervent Radiol 2015)."
+    ],
+    "lim": [
+     "There is no randomised trial against orthopaedic surgery; the comparisons are small, retrospective or non-randomised, and selection may explain the differences.",
+     "In extensive periacetabular destruction, open reconstruction gave better pain relief and mobility than cement alone in the only comparison.",
+     "Extraosseous cement leakage is common (27.78% in a pelvic series) and pulmonary cement embolism occurs in about 1 in 10, mostly asymptomatic.",
+     "After percutaneous AORIF of the femoral neck, revision was needed more often than after an intramedullary nail (16% versus 5%)."
+    ],
+    "alts": [
+     [
+      "Orthopaedic surgery",
+      "Intramedullary nailing, (hemi)arthroplasty or open reconstruction; the standard for large destruction, instability that cannot be bridged percutaneously, or when durable weight-bearing is needed. See the Dutch guideline on bone metastases, module on type of surgery."
+     ],
+     [
+      "Percutaneous ablation",
+      "For a painful metastasis that also needs local tumour control, often combined with cementoplasty or fixation in the same session."
+     ],
+     [
+      "Palliative radiotherapy",
+      "Standard first step for painful bone metastases. Overall pain response about 60% after a single 8 Gy fraction, with 41% responding only by day 10 and retreatment in 21%. Works more slowly and does not restore stability."
+     ],
+     [
+      "Bone-modifying drugs",
+      "Bisphosphonates or denosumab for the skeleton as a whole; complementary and not local."
+     ]
+    ],
+    "guides": [
+     [
+      "Richtlijn Botmetastasen - Chirurgie bij dreigende fracturen",
+      "Richtlijnendatabase (NL) · 2024",
+      "https://richtlijnendatabase.nl/richtlijn/botmetastasen/chirurgie_bij_dreigende_fracturen_bij_rl_botmetstasen.html",
+      "<b>Source:</b> the Dutch guideline on bone metastases (initiated by the Netherlands Orthopaedic Association), module on surgery for impending fractures. <b>Position:</b> consider surgical stabilisation readily in an impending pathological fracture of the extremities, supported by prediction models for life expectancy and fracture risk. <b>Meaning:</b> the national reference for stabilisation; percutaneous consolidation is not named separately in this recommendation.",
+      202411
+     ],
+     [
+      "Richtlijn Botmetastasen - Type chirurgie",
+      "Richtlijnendatabase (NL) · 2024",
+      "https://richtlijnendatabase.nl/richtlijn/botmetastasen/type_chirurgie_bij_rl_botmetastasen.html",
+      "<b>Source:</b> the Dutch guideline on bone metastases, module on type of surgery. <b>Position:</b> consider oncological resection with a durable weight-bearing reconstruction if cure or long disease-free survival seems achievable, in consultation with an orthopaedic oncology centre; the module discusses surgical options per site, including cement-augmented intramedullary nailing. <b>Meaning:</b> describes the orthopaedic alternative against which percutaneous consolidation is weighed.",
+      202411
+     ],
+     [
+      "CIRSE Standards of Practice on Thermal Ablation of Bone Tumours",
+      "Cardiovasc Intervent Radiol · 2022",
+      "https://link.springer.com/article/10.1007/s00270-022-03126-x",
+      "<b>Source:</b> the CIRSE practice standard for thermal ablation of bone tumours. <b>Position:</b> in weight-bearing bone, ablation should be combined with consolidation or augmentation because of the increased fracture risk, and if stabilisation is not possible ablation should proceed only with caution and consent; ablation and consolidation can usefully be combined in vertebrae, femoral head and neck and acetabulum; inclusion of the periosteum in the ablation zone contributes significantly to pain relief; when ablating near neural structures, monitoring or active protection is strongly recommended. <b>Figures in the document:</b> clinically significant complications about 2.3% after RFA (fracture 1.8%) and 2.5% after cryoablation (secondary fracture 1.2%); pain relief within 48 to 72 hours. <b>Significance:</b> the technical standard, and the basis for the rule that weight-bearing bone should be consolidated.",
+      202205,
+      "Ryan et al."
+     ]
+    ],
+    "core": [
+     [
+      "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvis: Outcomes of 107 Cases",
+      "J Bone Joint Surg Am · 2025",
+      "https://pubmed.ncbi.nlm.nih.gov/39977531/",
+      "<b>Design:</b> retrospective review of 107 percutaneous screw fixation procedures in 103 patients with pelvic metastases, median follow-up 14.4 months. <b>Results:</b> pain score, ECOG and function score improved at all timepoints (p&lt;0.001); radiographic healing in 85.1% (57 of 67) of patients presenting with a pathological fracture; complications in 2.8% (3 cases); 6 hips were converted to total hip arthroplasty. Lack of radiographic healing was associated with a prolonged need for narcotics (p&lt;0.001). <b>Conclusion:</b> the largest series of percutaneous pelvic fixation, with a complication rate far below that of open surgery.",
+      202504,
+      "Goker et al.",
+      {
+       "d": "retro",
+       "n": 103,
+       "t": "C"
+      }
+     ],
+     [
+      "Restoring mobility: roles of percutaneous consolidation for pelvic ring bone lesions-a multicenter study",
+      "European Radiology · 2024",
+      "https://doi.org/10.1007/s00330-024-11193-6",
+      "<b>Design:</b> multicentre retrospective study, 143 procedures in 138 patients with pelvic ring tumour lesions (primary or metastatic), treated with cementoplasty, screw fixation or both, prophylactically or for a pathological fracture. <b>Results:</b> weight-bearing ambulation after the procedure in 99% (142 of 143), within 24 hours in 82%; 57% discharged within 24 hours; long-term consolidation in 96.5% (133 of 138); 19 adverse events, 10 asymptomatic, and 3 delayed infections (one screw removal). <b>Conclusion:</b> percutaneous pelvic consolidation gives fast weight-bearing and is durable.",
+      202411,
+      "Dien et al.",
+      {
+       "d": "retro",
+       "n": 143,
+       "t": "B"
+      }
+     ],
+     [
+      "Fluoroscopy and Cone-Beam CT–guided Fixation by Internal Cemented Screw for Pathologic Pelvic Fractures",
+      "Radiology · 2018",
+      "https://doi.org/10.1148/radiol.2018181105",
+      "<b>Design:</b> single-centre retrospective study, 107 fixation-by-internal-cemented-screw (FICS) procedures in 100 patients with 141 pathological pelvic fractures. <b>Results:</b> technical success 97.2%; mean post-procedure stay 2 days; pain score from 6.1 to 2.1 at 6 weeks (p&lt;0.001) and lower opioid use (p=0.04); complications in 14 patients, including haematoma (3), fracture progression despite fixation (2) and screw displacement (2). <b>Conclusion:</b> percutaneous FICS of pathological pelvic fractures is safe and reduces pain and opioid use.",
+      201811,
+      null,
+      {
+       "d": "retro",
+       "n": 100,
+       "t": "B"
+      }
+     ],
+     [
+      "Image-guided Percutaneous Fixation with Internal Cemented Screws of Impending Femoral Neck Pathologic Fractures in Patients with Metastatic Cancer: Safety, Efficacy, and Durability",
+      "Radiology · 2020",
+      "https://doi.org/10.1148/radiol.2020201341",
+      "<b>Design:</b> single-centre retrospective study, 61 consecutive patients with an impending pathological femoral neck fracture treated with CT-guided percutaneous fixation with internal cemented screws, mean follow-up 533 days. <b>Results:</b> see the results line on this page for pain, later fractures and consolidation. <b>Conclusion:</b> a safe non-surgical treatment with durable prevention of femoral neck fracture.",
+      202012,
+      "Dassa et al.",
+      {
+       "d": "retro",
+       "n": 61,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison of Percutaneous Interventional Ablation-Osteoplasty-Reinforcement-Internal Fixation (AORIF), Long Intramedullary Nailing, and Hemiarthroplasty for the Treatment of Focal Metastatic Osteolytic Lesions in the Femoral Head and Neck",
+      "Cardiovasc Intervent Radiol · 2023",
+      "https://doi.org/10.1007/s00270-023-03425-x",
+      "<b>Design:</b> single-centre retrospective comparison, 67 patients with osteolytic metastases of the femoral head and neck: long intramedullary nail (40), percutaneous AORIF (19) or hemiarthroplasty (8); not randomised. <b>Results:</b> AORIF gave the largest early improvement in the combined pain and ambulation score, 3.0 points (versus nail p=0.0008, versus hemiarthroplasty p=0.019); revision needed in 16% after AORIF, 5% after nailing and 0% after hemiarthroplasty; odds of postoperative complications 10.3 times higher after hemiarthroplasty than after nailing. <b>Conclusion:</b> AORIF may be an alternative with faster recovery, but with more revisions; selection may partly explain the difference.",
+      202306,
+      "Jiang et al.",
+      {
+       "d": "retro",
+       "n": 67,
+       "t": "B"
+      }
+     ],
+     [
+      "Percutaneous Acetabuloplasty Compared With Open Reconstruction for Extensive Periacetabular Carcinoma Metastases",
+      "J Arthroplasty · 2015",
+      "https://doi.org/10.1016/j.arth.2015.02.022",
+      "<b>Design:</b> retrospective comparison, 28 consecutive patients with extensive periacetabular metastases (Harrington grade II or III): open reconstruction (17) or percutaneous cement acetabuloplasty (11). <b>Results:</b> greater pain reduction after open reconstruction at 3 months (3.6 versus 1.5 points, p=0.04) and a trend at last follow-up (3.8 versus 1.4, p=0.06); better ambulation after open reconstruction at 3 months (p=0.03). <b>Conclusion:</b> in extensive periacetabular destruction, open reconstruction gave better pain relief and mobility than cement alone in this small series.",
+      201509,
+      "Colman et al.",
+      {
+       "d": "retro",
+       "n": 28,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison of Percutaneous Cementoplasty with and Without Interventional Internal Fixation for Impending Malignant Pathological Fracture of the Proximal Femur",
+      "Cardiovasc Intervent Radiol · 2015",
+      "https://doi.org/10.1007/s00270-015-1133-0",
+      "<b>Design:</b> prospective, non-randomised comparison, 40 patients with an impending malignant pathological fracture of the proximal femur: cementoplasty with internal fixation (19) or cementoplasty alone (21). <b>Results:</b> good to excellent pain relief in 89% with fixation versus 57% without (p=0.034); greater improvement in pain and function at 1, 3, 6 and 12 months and a more stable femur with fixation (p&lt;0.05). <b>Conclusion:</b> internal fixation on top of cement gives more pain relief and stability in the proximal femur.",
+      201510,
+      "Tian et al.",
+      {
+       "d": "prosp",
+       "n": 40,
+       "t": "A"
+      }
+     ],
+     [
+      "Percutaneous Long Bone Cementoplasty for Palliation of Malignant Lesions of the Limbs: A Systematic Review",
+      "Cardiovasc Intervent Radiol · 2015",
+      "https://doi.org/10.1007/s00270-015-1082-7",
+      "<b>Design:</b> systematic review of 13 studies with 196 patients undergoing long bone cementoplasty. <b>Results:</b> high pain improvement in 68.2% and mild in 27.4%; high functional improvement in 71.9%; secondary fractures in 8% and other complications in 2%; additional percutaneous stabilisation in 17%, without demonstrably fewer fractures (p=0.08). <b>Conclusion:</b> safe and effective for pain and function, but no evidence that stabilisation on top of cement beats cement alone.",
+      201508,
+      "Cazzato et al.",
+      {
+       "d": "meta",
+       "n": 196,
+       "t": "A"
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Assessment of Pain and Quality of Life on Long Term Follow-up",
+      "Cardiovasc Intervent Radiol · 2024",
+      "https://link.springer.com/article/10.1007/s00270-024-03746-5",
+      "<b>Design:</b> retrospective exploratory analysis of 18 patients and 19 procedures of percutaneous fixation with internal cemented screws for iliac osteolytic metastases, under CT and fluoroscopic guidance. <b>Results:</b> pain score from 8.4 to 2.2 at 1 month (p&lt;0.01) and between 1.3 and 4.1 out to 24 months; quality of life (EQ VAS) from 42.0 to 57.3 at 1 month (p&lt;0.01); opioid use from 111.1 to 57.8 mg per day (not significant); no late adverse events reported. <b>Significance:</b> shows that the benefit of percutaneous fixation holds up over the longer term.",
+      202405,
+      "Letty et al.",
+      {
+       "d": "retro",
+       "n": 19,
+       "t": "B"
+      }
+     ],
+     [
+      "Percutaneous Ablation, Osteoplasty, Reinforcement, and Internal Fixation for Pain and Ambulatory Function in Periacetabular Osteolytic Malignancies",
+      "Radiology · 2023",
+      "https://doi.org/10.1148/radiol.221401",
+      "<b>Design:</b> retrospective observational study, 50 patients with osteolytic periacetabular metastases or myeloma treated with AORIF (ablation, osteoplasty, reinforcement and internal fixation), median follow-up 11 months. <b>Results:</b> combined pain and ambulation score from 4.5 to 7.8 within 2 weeks (p&lt;0.001); median ECOG from 3 to 1; 19 of 22 non-ambulatory patients walked at the first follow-up visit; the effect lasted up to 40 months. <b>Conclusion:</b> AORIF gives fast and lasting pain relief and mobility in periacetabular metastases.",
+      202306,
+      "Dussik et al.",
+      {
+       "d": "retro",
+       "n": 50,
+       "t": "B"
+      }
+     ],
+     [
+      "Sacroplasty with or without screw fixation for sacral metastatic tumors",
+      "Frontiers in Oncology · 2025",
+      "https://doi.org/10.3389/fonc.2025.1494377",
+      "<b>Design:</b> single-centre retrospective comparison, 30 patients with sacral metastases: sacroplasty with or without ablation, with or without percutaneous screw fixation. <b>Results:</b> in pathological fracture, a higher functional score (MSTS) after screw fixation plus sacroplasty than after sacroplasty alone (51% versus 25%, p=0.005); in impending fracture no significant difference (38% versus 32%, p=0.72). <b>Conclusion:</b> screw fixation seems to add mainly in an established fracture; a small retrospective series.",
+      202503,
+      "Cox et al.",
+      {
+       "d": "retro",
+       "n": 30,
+       "t": "B"
+      }
+     ],
+     [
+      "Percutaneous Cementoplasty for the Pelvis in Bone Metastasis: 12-Year Experience",
+      "Ann Surg Oncol · 2021",
+      "https://doi.org/10.1245/s10434-021-10640-8",
+      "<b>Design:</b> retrospective study, 178 patients with 201 pelvic metastases treated with percutaneous cementoplasty, mean follow-up 12.6 months. <b>Results:</b> pain score from 6.1 to 2.4 at 1 month; in long-term survivors beyond 12 months no radiographic change and worsening pain in 9%; pulmonary cement embolism in 11% and bone cement implantation syndrome in 10%, all asymptomatic. <b>Conclusion:</b> pelvic cementoplasty is feasible and safe for pain relief and preserving ambulation.",
+      202112,
+      "Park et al.",
+      {
+       "d": "retro",
+       "n": 178,
+       "t": "B"
+      }
+     ],
+     [
+      "Application of Percutaneous Osteoplasty in Treating Pelvic Bone Metastases: Efficacy and Safety",
+      "Cardiovasc Intervent Radiol · 2019",
+      "https://doi.org/10.1007/s00270-019-02320-8",
+      "<b>Design:</b> retrospective study, 126 patients with 178 osteolytic pelvic metastases treated with percutaneous osteoplasty. <b>Results:</b> technical success in all patients; VAS from 6.87 to 3.33 at day 3 and 1.49 at 12 months; pain relief in 93.65%; extraosseous cement leakage in 27.78%, without clinical complications. <b>Conclusion:</b> osteoplasty is a safe and effective option for painful osteolytic pelvic metastases.",
+      201909,
+      "Liu et al.",
+      {
+       "d": "retro",
+       "n": 126,
+       "t": "B"
+      }
+     ]
+    ],
+    "ongoing": [],
+    "gl_kort": {
+     "https://richtlijnendatabase.nl/richtlijn/botmetastasen/chirurgie_bij_dreigende_fracturen_bij_rl_botmetstasen.html": "Consider surgical stabilisation readily in an impending pathological fracture of the extremities, supported by prediction models for life expectancy and fracture risk. Percutaneous consolidation is not named separately in this recommendation.",
+     "https://richtlijnendatabase.nl/richtlijn/botmetastasen/type_chirurgie_bij_rl_botmetastasen.html": "Consider resection with a durable weight-bearing reconstruction if cure or long disease-free survival seems achievable, via an orthopaedic oncology centre; discusses surgical options per site, including cement-augmented nailing.",
+     "https://link.springer.com/article/10.1007/s00270-022-03126-x": "In weight-bearing bone, consolidation belongs with ablation: ablation without cement or fixation raises the fracture risk there and should proceed only with caution and explicit consent."
+    }
+   }
   }
  },
  "pos": {
@@ -21030,12 +21502,12 @@
    "nl": {
     "g": "Tweede stap na medicatie, radiotherapie en chirurgie. De Nederlandse richtlijn Botmetastasen beveelt ablatie aan bij pijn die refractair is voor of ongeschikt is voor die opties, alleen in centra met uitgebreide ervaring, en geeft geen GRADE-beoordeling wegens het ontbreken van goede vergelijkende studies.",
     "l": "Geen grootte-grens maar een locatieregel: in dragend bot (wervel, femurkop en -hals, acetabulum) moet ablatie gecombineerd worden met cementoplastie of fixatie, want anders stijgt het fractuurrisico. CIRSE stelt dat ablatie zonder mogelijkheid tot stabilisatie daar alleen met terughoudendheid en consent mag doorgaan. Bij cryoablatie 5 tot 8 mm marge voorbij de tumorrand, ten minste 2 vries-dooicycli.",
-    "v": "Tegenover radiotherapie: complete respons op 12 weken 11,2% na bestraling alleen tegen 32% na cryoablatie en 72% na de combinatie, met narcotica-onafhankelijkheid van 13,6%, 36% en 76% (propensity-matched, 175 patiënten). Snelheid is het sterkste argument: pijnverlichting binnen 1 tot 3 dagen (VAS 7,60 naar 3,30 op dag 1) tegen 41% respons pas op dag 10 na eenmalig 8 Gy. Tegenover open chirurgie: percutane bekkenfixatie gaf complicaties bij 2,8% tegen 25,0% 30-daagse complicaties en 9,3% mortaliteit na chirurgie, maar dat zijn verschillende cohorten en geen directe vergelijking."
+    "v": "Tegenover radiotherapie: complete respons op 12 weken 11,2% na bestraling alleen tegen 32% na cryoablatie en 72% na de combinatie, met narcotica-onafhankelijkheid van 13,6%, 36% en 76% (propensity-matched, 175 patiënten). Snelheid is het sterkste argument: pijnverlichting binnen 1 tot 3 dagen (VAS 7,60 naar 3,30 op dag 1) tegen 41% respons pas op dag 10 na eenmalig 8 Gy."
    },
    "en": {
     "g": "A second step after medication, radiotherapy and surgery. The Dutch bone metastases guideline recommends ablation for pain refractory to or unsuitable for those options, only in centres with extensive experience, and gives no GRADE rating because of the lack of good comparative studies.",
     "l": "No size threshold but a location rule: in weight-bearing bone (vertebra, femoral head and neck, acetabulum) ablation must be combined with cementoplasty or fixation, otherwise the fracture risk rises. CIRSE states that where stabilisation is not possible, ablation should proceed only with caution and consent. With cryoablation, a 5 to 8 mm margin beyond the tumour edge and at least 2 freeze-thaw cycles.",
-    "v": "Against radiotherapy: complete response at 12 weeks 11.2% after irradiation alone versus 32% after cryoablation and 72% after the combination, with narcotic independence of 13.6%, 36% and 76% (propensity matched, 175 patients). Speed is the strongest argument: pain relief within 1 to 3 days (VAS 7.60 to 3.30 at day 1) against 41% response only by day 10 after a single 8 Gy fraction. Against open surgery: percutaneous pelvic fixation gave complications in 2.8% versus 25.0% 30-day complications and 9.3% mortality after surgery, but these are different cohorts and not a direct comparison."
+    "v": "Against radiotherapy: complete response at 12 weeks 11.2% after irradiation alone versus 32% after cryoablation and 72% after the combination, with narcotic independence of 13.6%, 36% and 76% (propensity matched, 175 patients). Speed is the strongest argument: pain relief within 1 to 3 days (VAS 7.60 to 3.30 at day 1) against 41% response only by day 10 after a single 8 Gy fraction."
    }
   },
   "thyroid-ablatie": {
@@ -21180,6 +21652,18 @@
     "g": "Local option alongside metastasectomy and SBRT. ESMO calls surgery standard for resectable lung metastases [IV, B] and allows other local techniques; percutaneous ablation is not named.",
     "l": "Strongest data for 1 to 5 lesions up to about 2 cm, in lung and liver, with a disease-free interval of at least 12 months. Larger lesions have clearly more local progression.",
     "v": "Against metastasectomy and SBRT: comparable local control in retrospective series (ablation 80 to 95%, SBRT 91% at 2 years, surgery 89.6% at 3 years), without randomised comparison."
+   }
+  },
+  "bot-consolidatie": {
+   "nl": {
+    "g": "Geen richtlijn geeft percutane consolidatie buiten de wervelkolom een eigen aanbeveling; de Nederlandse richtlijn Botmetastasen beveelt bij een dreigende fractuur chirurgische stabilisatie aan.",
+    "l": "",
+    "v": ""
+   },
+   "en": {
+    "g": "No guideline gives percutaneous consolidation outside the spine its own recommendation; the Dutch guideline on bone metastases recommends surgical stabilisation for an impending fracture.",
+    "l": "",
+    "v": ""
    }
   }
  },
