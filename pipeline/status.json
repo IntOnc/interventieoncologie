@@ -3,12 +3,13 @@
  "rondes": {
   "dagelijks": {
    "datum": "2026-12-18",
-   "geslaagd": false,
+   "geslaagd": true,
    "venster_van": "2026-11-18",
-   "bekeken": 0,
-   "opgenomen": 0,
-   "tekstwijzigingen": 0,
-   "toelichting": "Tweede run op 2026-12-18. Crossref (api.crossref.org) en OpenAlex (api.openalex.org) niet leesbaar: WebFetch gaf PROVENANCE_REQUIRED (permissie onbeantwoord, geen onbeheerde toestemming). Niets gescand of gepubliceerd. Volgende ronde begint bij venster_van 2026-11-18. data/kandidaten.json bestaat niet."
+   "venster_tot": "2026-12-18",
+   "bekeken": 62,
+   "opgenomen": 15,
+   "tekstwijzigingen": 5,
+   "toelichting": "Avondrun op de bestanden in data/bronnen (verslag 2026-12-18, 7474 open items, achterstandsgrens 20/12). 15 opgenomen (o.a. LAVA-CRLM, RFA tegen microwave long-RCT, PHP-meta-analyse, PROACTIF, SPARTA, FIRST), 9 afgewezen of uitgesteld, 38 trial_resultaat-taken afgehandeld (geen resultatenpublicaties). Tekst: crc-ablatie alts SBRT, results long-ablatie, leverperfusie, neurolyse, thyroid-ablatie. data/kandidaten.json ontbreekt; 6 OpenAlex-auteur/instituutpagina's faalden in de ophaalronde. Gmail: geen literatuursuggesties."
   },
   "studies": {
    "datum": "2026-12-18",
