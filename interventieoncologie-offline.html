@@ -25518,7 +25518,7 @@ function renderLit(){
   document.getElementById('litcount').textContent=lang==='nl'
     ? zicht.length+' van '+alles.length+' getoond, '+hoe
     : zicht.length+' of '+alles.length+' shown, '+hoe;
-  document.getElementById('ov-all').innerHTML=pagineer('kaartlit',zicht.map(x=>litRegel(x.p,x.k)),current+litFilter+litSort+lang,25);
+  document.getElementById('ov-all').innerHTML=pagineer('kaartlit',zicht.map(x=>litRegel(x.p,x.k)),current+litFilter+litSort+lang,10);
 }
 let disAlle=false;
 function renderChips(){
@@ -25681,7 +25681,7 @@ function pubRij(x){
 const PAG={};
 function pagineer(key,rijen,sig,per){
   let st=PAG[key];
-  if(!st||st.sig!==sig) st=PAG[key]={p:1,n:(st&&st.n!=null&&st.sig!==undefined&&st.keuze)?st.n:(per||25),keuze:st&&st.keuze,sig};
+  if(!st||st.sig!==sig) st=PAG[key]={p:1,n:(st&&st.n!=null&&st.sig!==undefined&&st.keuze)?st.n:(per||10),keuze:st&&st.keuze,sig};
   st.rijen=rijen;
   return `<div class="pagwrap lijstblok" id="pw-${key}">${pagInhoud(key)}</div>`;
 }
@@ -26436,7 +26436,7 @@ function renderLitPagina(){
     || lpFilters.soort || lpFilters.minscore || (lpFilters.periode&&lpFilters.periode!=='alles') || (lpFilters.sort&&lpFilters.sort!=='datum');
   const clr=document.getElementById('lp-clear');
   if(clr){ clr.style.display=actief?'':'none'; clr.textContent=lang==='nl'?'alles wissen':'clear all'; }
-  document.getElementById('lp-lijst').innerHTML=(zicht.length?pagineer('lit',zicht.map(pubRij),JSON.stringify(lpFilters)+lpActivePreset+lang,25):'')
+  document.getElementById('lp-lijst').innerHTML=(zicht.length?pagineer('lit',zicht.map(pubRij),JSON.stringify(lpFilters)+lpActivePreset+lang,10):'')
     || `<p class="noresults">${lang==='nl'?'Niets gevonden met deze filters.':'Nothing matches these filters.'}</p>`;
   const meer=document.getElementById('lp-meer');
   meer.style.display = 'none';
@@ -26668,7 +26668,7 @@ async function renderWijzig(){
         <div class="pr-meta"><span class="pr-links">${lit?scorePil(lit):''}<span class="kern">${WTYPE[r.type][lang]}</span></span>
         <span class="pr-rechts"><span class="pkaart">${r.kort||r.kaart}</span><span class="pdat">${Number(r.datum.slice(8))} ${MND[lang][Number(r.datum.slice(5,7))-1]}</span></span></div>${binnen}</div>`;
     })()); }));
-  lijst.innerHTML=balk+(rijenW.length?pagineer('wijzig',rijenW,wFilter+lang,25)
+  lijst.innerHTML=balk+(rijenW.length?pagineer('wijzig',rijenW,wFilter+lang,10)
     : `<p class="noresults">${lang==='nl'?'Niets gevonden.':'Nothing found.'}</p>`);
 }
 
@@ -26896,7 +26896,7 @@ async function renderRadar(){
         ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de stand van zaken →','Open the overview →')}</a>`:''}</span>
       </div></div>`;
   });
-  box.innerHTML=rijenR.length?pagineer('radar',rijenR,JSON.stringify(radarF)+lang,25):leeg;
+  box.innerHTML=rijenR.length?pagineer('radar',rijenR,JSON.stringify(radarF)+lang,10):leeg;
 }
 
 let WEB=null, PUBIDX=null;
