@@ -3,11 +3,12 @@
  "rondes": {
   "dagelijks": {
    "datum": "2026-12-18",
-   "geslaagd": true,
-   "opgenomen": 7,
-   "tekstwijzigingen": 2,
-   "venster_van": "2026-12-15",
-   "toelichting": "Venster op publicatiedatum vanaf 2026-12-15 (oude instructie; nieuwe regel met from-created-date en 30 dagen kwam tijdens de run binnen, daarom geen venster_tot: volgende run neemt 30 dagen). STEREO (JCO) naar core hcc-ablatie met results- en alts-regel; 6 latest-items. Crossref faalde voor 1068-9265 en 0360-3016, via OpenAlex aangevuld (0 relevant)."
+   "geslaagd": false,
+   "venster_van": "2026-11-18",
+   "bekeken": 0,
+   "opgenomen": 0,
+   "tekstwijzigingen": 0,
+   "toelichting": "Tweede run op 2026-12-18. Crossref (api.crossref.org) en OpenAlex (api.openalex.org) niet leesbaar: WebFetch gaf PROVENANCE_REQUIRED (permissie onbeantwoord, geen onbeheerde toestemming). Niets gescand of gepubliceerd. Volgende ronde begint bij venster_van 2026-11-18. data/kandidaten.json bestaat niet."
   },
   "studies": {
    "datum": "2026-12-18",
