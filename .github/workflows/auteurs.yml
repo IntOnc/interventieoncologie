@@ -37,11 +37,13 @@ jobs:
           else
             python3 pipeline/auteurs.py
           fi
+      - name: Ontbrekende eerste auteurs aanvullen (Crossref, op titel)
+        run: python3 pipeline/auteurs_aanvullen.py || echo "aanvullen overgeslagen"
       - name: Committen als er iets veranderd is
         run: |
           git config user.name "auteurs-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ content.json
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Auteurs en instituten bijgewerkt uit OpenAlex"
           for i in 1 2 3 4 5; do

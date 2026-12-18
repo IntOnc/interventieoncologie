@@ -878,6 +878,23 @@ function persoonOfZoek(n){ bouwNaamIndex();
   return zoekLink(n); }
 function instituutOfZoek(n){ bouwNaamIndex(); const id=INSTNAAM&&INSTNAAM[lpNorm(n).replace(/[^a-z0-9]/g,'')];
   return id?`<a class="ent" href="#/${lang}/instituut/${id}" data-i="${id}" onclick="event.stopPropagation()">${hesc(n)}</a>`:zoekLink(n); }
+// Eerste auteur als die niet in de kaartgegevens staat: uit de auteursdatabase (OpenAlex) of de auteurslijst
+const TUSSENV=/^(van|von|de|der|den|du|da|di|del|della|le|la|ter|ten|het)$/i;
+function achternaam(nm){
+  nm=String(nm||'').trim(); if(!nm) return '';
+  if(nm.includes(',')) return nm.split(',')[0].trim();
+  const t=nm.split(/\s+/); let i=t.length-1;
+  if(t.length>1 && /^[A-Z]{1,3}\.?$/.test(t[i])) return t.slice(0,i).join(' ');   // PubMed-stijl: "Wang Z"
+  let j=i; while(j>1 && TUSSENV.test(t[j-1])) j--;
+  return t.slice(j).join(' ');
+}
+function autUitData(url){
+  const w=WEB&&WEB.pubs[normUrl(url)];
+  if(w&&w.length&&w[0][1]) return achternaam(w[0][1])+(w.length>1?' et al.':'');
+  const a=(typeof auteursVan==='function')&&auteursVan(url);
+  if(a&&a.length) return achternaam(a[0])+(a.length>1?' et al.':'');
+  return '';
+}
 function eersteAuteur(url,label){ const w=WEB&&WEB.pubs[normUrl(url)];
   return (w&&w[0]&&w[0][0])?`<span class="ent" tabindex="0" data-p="${hesc(w[0][0])}">${label}</span>`:label; }
 function institutenVan(url){ const a=INSTITUTEN[normUrl(url)]; return (a&&a.length)?a:null; }
@@ -1203,7 +1220,8 @@ function pubRij(x){
   const naarKaart=lang==='nl'?'Naar de kaart →':'Open the card →';
   const v=VGL&&vglVan(x.url);
   const mr=isMustRead(x.rij)?`<span class="prster" title="${lang==='nl'?'Must read: sterke, recente evidence':'Must read: strong, recent evidence'}">★</span>`:'';
-  const aut=x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'';
+  const autL=x.aut||autUitData(x.url);
+  const aut=autL?`<span class="paut">${/et al|^[A-Z]/.test(autL)?eersteAuteur(x.url,autL):autL}</span>`:'';
   const opz=v?kwalTekst(v):(isOverzicht(x.rij)?`<span class="kern">${lang==='nl'?'overzicht':'review'}</span>`:kernChip(x.rij));
   const links=[aut,opz,blad?`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
   const dot=isOverzicht(x.rij)?'':scorePil(x.rij);

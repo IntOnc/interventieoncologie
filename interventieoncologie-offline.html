@@ -25574,7 +25574,8 @@ function pubRij(x){
   const naarKaart=lang==='nl'?'Naar de kaart →':'Open the card →';
   const v=VGL&&vglVan(x.url);
   const mr=isMustRead(x.rij)?`<span class="prster" title="${lang==='nl'?'Must read: sterke, recente evidence':'Must read: strong, recent evidence'}">★</span>`:'';
-  const aut=x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'';
+  const autL=x.aut||autUitData(x.url);
+  const aut=autL?`<span class="paut">${/et al|^[A-Z]/.test(autL)?eersteAuteur(x.url,autL):autL}</span>`:'';
   const opz=v?kwalTekst(v):(isOverzicht(x.rij)?`<span class="kern">${lang==='nl'?'overzicht':'review'}</span>`:kernChip(x.rij));
   const links=[aut,opz,blad?`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
   const dot=isOverzicht(x.rij)?'':scorePil(x.rij);
