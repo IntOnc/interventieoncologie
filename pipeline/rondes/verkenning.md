@@ -1,0 +1,84 @@
+# Weekronde zaterdag: verkenning van nieuwe grond
+
+Lees eerst `gemeenschappelijk.md`.
+
+De andere rondes houden de bestaande kaarten bij. Deze ronde kijkt verder: welke
+tijdschriften, technieken, ziektebeelden en indicaties worden in de literatuur
+beschreven voor interventieradiologie in de oncologie, die de site nog niet
+volgt. Ze voegt geen publicaties toe aan bestaande kaarten; dat doen de andere
+rondes.
+
+## 1. Sneeuwbal vooruit en terug
+
+Houd in `status.json` onder `rondes.verkenning.laatste_kaarten` bij welke kaarten
+je de vorige keer deed, en neem nu de volgende zes (in de volgorde van `index`),
+zodat alle kaarten in zes weken langskomen.
+
+Per kaart:
+- Neem de sterkste publicatie (hoogste bewijskracht, daarna grootste `n`) en haal
+  haar OpenAlex-id op (`works/doi:DOI?select=id`).
+- Vooruit: `works?filter=cites:WID,from_publication_date:JJJJ-MM-DD&group_by=primary_location.source.id`
+  met een venster van twee jaar. Dat zegt in welke bladen het vervolgwerk verschijnt.
+- Terug: `works?filter=cited_by:WID&group_by=primary_location.source.id`. Dat zegt
+  op welke bladen het veld steunt.
+- Bekijk ook de vijf meest geciteerde citerende artikelen van de afgelopen twee
+  jaar (`filter=cites:WID,from_publication_date:...&sort=cited_by_count:desc&per_page=5`):
+  gaat een daarvan over een techniek of indicatie die geen kaart heeft, dan is
+  dat een kandidaat voor stap 3.
+
+## 2. Nieuwe tijdschriften
+
+Een blad uit stap 1 dat niet in de lijsten van `gemeenschappelijk.md` staat, is
+een kandidaat. Neem het zelf op als het aan alle drie voldoet:
+- ten minste drie artikelen over interventieradiologie in de oncologie in de
+  afgelopen twaalf maanden (controleer met een OpenAlex-zoekopdracht op de
+  interventietermen binnen dat blad);
+- peer-reviewed en geindexeerd (OpenAlex-bron met ISSN; bij open access in DOAJ,
+  zie `is_in_doaj`); geen congresboek, preprintserver of eBook-reeks;
+- geen roofuitgever (twijfel je, niet opnemen, wel melden).
+
+Zet een opgenomen blad in `gemeenschappelijk.md` onder de kop "Toegevoegd door de
+verkenning" (maak die kop aan als hij er nog niet is), met ISSN, naam, groep A of
+B, de datum en in een zin waarom. Maximaal drie per ronde. Een blad dat al twaalf
+maanden in de lijst staat maar in `gezien.json` geen enkel opgenomen artikel heeft
+opgeleverd, meld je als kandidaat om te schrappen; schrap het niet zelf.
+
+## 3. Nieuwe technieken, ziektebeelden en indicaties
+
+Vergelijk wat er gepubliceerd wordt met `organs`, `diseases` en `techs` in
+`content.json` en met de bestaande kaarten. Zoek op:
+- OpenAlex, afgelopen twaalf maanden, met brede termen (interventional oncology,
+  image-guided, percutaneous ablation, transarterial, embolization, histotripsy,
+  intratumoral, locoregional therapy) en `group_by=topics.id` of op titels, om
+  onderwerpen te zien die vaak voorkomen maar geen kaart hebben;
+- trialregisters via WebSearch: nieuwe gerandomiseerde trials met een
+  interventieradiologische arm in een indicatie zonder kaart (verifieer via
+  ichgcp.net);
+- programma's en late-breaking sessies van CIRSE, SIO, ECIO, SIR en ESMO, en
+  nieuwe CE- of FDA-goedkeuringen van IR-technieken (WebSearch).
+
+Een onderwerp is een kandidaat voor een nieuwe kaart als er ten minste een
+gerandomiseerde trial of meta-analyse is, of drie cohorten van elk 50 patienten of
+meer, die je zelf hebt geverifieerd. Houd alle kandidaten bij in
+`pipeline/verkenning.json`:
+`{"onderwerp": "...", "orgaan": "...", "techniek": "...", "status": "signaal | kandidaat | concept | afgewezen", "bewijs": [{"titel": "...", "doi": "...", "opzet": "...", "n": 0}], "eerst_gezien": "JJJJ-MM-DD", "bijgewerkt": "JJJJ-MM-DD", "toelichting": "..."}`.
+Een onderwerp met te weinig bewijs blijft `signaal` en wordt elke ronde opnieuw
+bekeken.
+
+## 4. Conceptkaart
+
+Schrijf per ronde voor de sterkste kandidaat een volledige conceptkaart in
+`pipeline/conceptkaarten/ID.json`, in exact het formaat van een kaart in
+`content.json` (`index`, `cards` met `nl` en `en`, `pos`), volgens
+`pipeline/redactiegids.md` en met alleen geverifieerde getallen. Zet de status in
+`verkenning.json` op `concept`. Een conceptkaart gaat NIET in `content.json`:
+Kenneth beslist of hij live gaat. Zegt hij ja, dan voegt een volgende sessie hem
+toe.
+
+## Melden
+
+Overzicht als `verkenning-JJJJ-MM-DD.md` met de blokken NIEUWE TIJDSCHRIFTEN
+(opgenomen en kandidaat), NIEUWE ONDERWERPEN (kandidaten en signalen, met het
+bewijs), CONCEPTKAART (welke, en een samenvatting in vijf regels) en SCHRAPPEN
+(kandidaten). Stuur altijd een PushNotification met de kern. Status onder de
+sleutel `verkenning`.
