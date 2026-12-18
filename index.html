@@ -519,6 +519,36 @@
   .vglpaar .n{font-weight:600;color:#7b8a99;font-size:11px;background:#eef2f5;border-radius:999px;padding:0 7px}
   .vglpaarmini{font-size:10.5px;font-weight:700;color:var(--brand);margin-right:4px;white-space:nowrap}
   #sec-vgl .lead{margin-bottom:10px}
+
+  /* Publicatierij, dec 2026: één vaste opbouw overal */
+  .pubrij{padding:10px 14px}
+  .pubrij .pr-titel{display:flex;align-items:baseline;gap:6px}
+  .pubrij .ptitel{font-weight:650;font-size:13.5px;line-height:1.4;color:var(--ink);flex:1 1 auto;min-width:0;white-space:normal;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .pubrij.open .ptitel{-webkit-line-clamp:unset;display:block}
+  .pubrij .prster{color:#c58a00;font-size:12px;flex:none;line-height:1}
+  .pubrij .pr-meta{display:flex;align-items:center;gap:12px;margin-top:5px;font-size:11.5px;color:var(--muted)}
+  .pubrij .pr-links{display:flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden}
+  .pubrij .pr-rechts{display:flex;align-items:center;gap:10px;flex:none}
+  .pubrij .pr-links>*{flex:none}
+  .pubrij .pr-links .pmeta{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:11.5px}
+  .pubrij .paut{font-size:11.5px;font-weight:600;color:#4a5a6b}
+  .pubrij .kern{font-size:11.5px;font-weight:600;color:#4a5a6b}
+  .pubrij .pdat{font-size:11px;min-width:0;color:var(--muted)}
+  .pubrij .pkaart,.pubrij .pkaart.core,.pubrij .pkaart.latest{background:none;color:var(--brand);font-weight:600;font-size:11px;padding:0;border-radius:0}
+  .pubrij .pkaart.ongoing{background:none;color:#1d4ed8}
+  .pubrij .sp{color:#c3ccd6}
+  .prvgl{color:var(--brand);font-weight:700;font-size:11.5px;white-space:nowrap}
+  .kern.q-rct,.kern.q-meta_rct{color:var(--brand)!important;font-weight:700!important}
+  .kern.q-meta{color:var(--brand)!important}
+  .kern.q-ongecorrigeerd{color:#94a3b8!important;font-style:italic}
+  #inst-inhoud .pubrij .pr-meta{flex-wrap:nowrap}
+  @media(max-width:640px){
+    .pubrij{padding:10px 12px}
+    .pubrij .pr-meta{flex-direction:column;align-items:flex-start;gap:3px}
+    .pubrij .pr-links{width:100%}
+    .pubrij .pr-rechts{width:100%;justify-content:space-between}
+  }
 </style>
 </head>
 <body>
@@ -1134,13 +1164,18 @@ function pubRij(x){
   const blad=(x.venue||'').replace(/\s*·\s*(?:[A-Za-zÀ-ÿ]{3,9}\.?\s+)?\d{4}\s*$/,'').replace(/\s*·\s*$/,'').trim();
   const naarPub=lang==='nl'?'Naar publicatie ↗':'View publication ↗';
   const naarKaart=lang==='nl'?'Naar de kaart →':'Open the card →';
+  const v=VGL&&vglVan(x.url);
+  const mr=isMustRead(x.rij)?`<span class="prster" title="${lang==='nl'?'Must read: sterke, recente evidence':'Must read: strong, recent evidence'}">★</span>`:'';
+  const aut=x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'';
+  const opz=v?kwalTekst(v):(isOverzicht(x.rij)?`<span class="kern">${lang==='nl'?'overzicht':'review'}</span>`:kernChip(x.rij));
+  const links=[aut,opz,blad?`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
+  const dot=isOverzicht(x.rij)?'':scorePil(x.rij);
   return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" title="${x.kaart}"
     onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
-    <div class="prkop">
-      <span class="pdat">${datumLabel(x.sk)}</span>
-      <span class="pkaart ${x.soort}">${x.kort}</span>
-      <span class="ptitel">${x.titel}</span>
-      <span class="pmetawrap">${(()=>{const v=VGL&&vglVan(x.url); return v&&!x.v?'<span class="vglpaarmini">'+paarNaam(v)+'</span>'+kwalPil(v):'';})()}${isMustRead(x.rij)?mustBadge():''}${scorePil(x.rij)}${[x.aut?`<span class="paut">${/et al|^[A-Z]/.test(x.aut)?eersteAuteur(x.url,x.aut):x.aut}</span>`:'',kernChip(x.rij),`<span class="pmeta" title="${blad.replace(/"/g,'&quot;')}">${kortBlad(blad)}</span>`].filter(Boolean).join('<span class="sp">·</span>')}</span>
+    <div class="pr-titel">${mr}<span class="ptitel">${x.titel}</span></div>
+    <div class="pr-meta">
+      <span class="pr-links">${dot}${v?`<span class="prvgl" title="${NE('Vergelijkt','Compares')} ${paarNaam(v)}">⇄ ${paarNaam(v)}</span><span class="sp">·</span>`:''}${links}</span>
+      <span class="pr-rechts"><span class="pkaart ${x.soort}">${x.kort}</span><span class="pdat">${datumLabel(x.sk)}</span></span>
     </div>
     <div class="prsam">${scoreUitleg(x.rij)}${kortSam(x.sam)}${auteursRegel(x.url)}${institutenRegel(x.url)}${landenRegel(x.url)}
       <span class="prlinks">
@@ -1600,11 +1635,9 @@ async function renderGewijzigd(){
     box.innerHTML=kopH
       + rijen.map(r=>{
           const klik=CARDS[r.kaart]?`onclick="showCard('${r.kaart}')" role="link" tabindex="0"`:'';
-          return `<div class="pubrij" ${klik}><div class="prkop">
-            <span class="pdat">${Number(r.datum.slice(8))} ${MND[lang][Number(r.datum.slice(5,7))-1]}</span>
-            <span class="pkaart ${WTYPE[r.type]?WTYPE[r.type].kl:''}">${r.kort||r.kaart}</span>
-            <span class="ptitel">${r.wat}</span>
-            <span class="pmeta">${WTYPE[r.type]?WTYPE[r.type][lang]:r.type}</span></div></div>`;
+          return `<div class="pubrij" ${klik}><div class="pr-titel"><span class="ptitel">${r.wat}</span></div>
+            <div class="pr-meta"><span class="pr-links"><span class="kern">${WTYPE[r.type]?WTYPE[r.type][lang]:r.type}</span></span>
+            <span class="pr-rechts"><span class="pkaart">${r.kort||r.kaart}</span><span class="pdat">${Number(r.datum.slice(8))} ${MND[lang][Number(r.datum.slice(5,7))-1]}</span></span></div></div>`;
         }).join('')
       + `<button class="meerlink" onclick="toonPagina('wijzigingen')">${meer}</button>`;
     return;
@@ -1617,9 +1650,9 @@ async function renderGewijzigd(){
     return beste?{id:c.id, kort:(c.kort?c.kort[lang]:d.title), titel:d.title, sk:Number(beste[4])||0, wat:beste[0]}:null;
   }).filter(Boolean).sort((a,b)=>b.sk-a.sk).slice(0,startAantal());
   box.innerHTML=kopH+rijen.map(r=>
-    `<div class="pubrij" role="link" tabindex="0" onclick="showCard('${r.id}')"><div class="prkop">
-      <span class="pdat">${datumLabel(r.sk)}</span><span class="pkaart core">${r.kort}</span>
-      <span class="ptitel">${r.titel}</span><span class="pmeta">${r.wat.slice(0,70)}</span></div></div>`).join('');
+    `<div class="pubrij" role="link" tabindex="0" onclick="showCard('${r.id}')"><div class="pr-titel"><span class="ptitel">${r.titel}</span></div>
+      <div class="pr-meta"><span class="pr-links"><span class="pmeta">${r.wat.slice(0,90)}</span></span>
+      <span class="pr-rechts"><span class="pkaart">${r.kort}</span><span class="pdat">${datumLabel(r.sk)}</span></span></div></div>`).join('');
 }
 
 // ── Literatuurpagina met filters ─────────────────────────────────────
@@ -2052,11 +2085,9 @@ async function renderWijzig(){
         +`<span class="prlinks">${bronLink}${kaartLink}</span></div>`;
       return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false"
         onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
-        <div class="prkop">
-        <span class="pdat">${Number(r.datum.slice(8))} ${MND[lang][Number(r.datum.slice(5,7))-1]}</span>
-        <span class="pkaart ${WTYPE[r.type].kl}">${r.kort||r.kaart}</span>
-        <span class="ptitel">${r.wat}</span>
-        <span class="pmeta">${WTYPE[r.type][lang]}</span>${lit?scorePil(lit):''}</div>${binnen}</div>`;
+        <div class="pr-titel"><span class="ptitel">${r.wat}</span></div>
+        <div class="pr-meta"><span class="pr-links">${lit?scorePil(lit):''}<span class="kern">${WTYPE[r.type][lang]}</span></span>
+        <span class="pr-rechts"><span class="pkaart">${r.kort||r.kaart}</span><span class="pdat">${Number(r.datum.slice(8))} ${MND[lang][Number(r.datum.slice(5,7))-1]}</span></span></div>${binnen}</div>`;
     }).join('')).join('')
     || `<p class="noresults">${lang==='nl'?'Niets gevonden.':'Nothing found.'}</p>`);
 }
@@ -2110,6 +2141,11 @@ function kwalPil(v){
   const k=VGL.kwaliteit[v.kwaliteit]||{}; const kort={rct:'RCT',meta_rct:'meta-RCT',meta:'meta',gecorrigeerd:NE('gecorrigeerd','adjusted'),ongecorrigeerd:NE('ongecorrigeerd','unadjusted')}[v.kwaliteit];
   return `<span class="kwpil k-${v.kwaliteit}" title="${(k[lang]||'').replace(/"/g,'&quot;')}">${kort}</span>`;
 }
+function kwalTekst(v){
+  const k=VGL.kwaliteit[v.kwaliteit]||{};
+  const kort={rct:'RCT',meta_rct:'meta-analyse RCT\'s',meta:NE('meta-analyse','meta-analysis'),gecorrigeerd:NE('gecorrigeerd cohort','adjusted cohort'),ongecorrigeerd:NE('ongecorrigeerd cohort','unadjusted cohort')}[v.kwaliteit];
+  return `<span class="kern q-${v.kwaliteit}" title="${(k[lang]||'').replace(/"/g,'&quot;')}">${kort}</span>`;
+}
 function vglUitleg(){ return NE('Alleen studies die de behandelingen zelf met elkaar vergelijken, de zuiverste eerst. Een ongecorrigeerde vergelijking toont een verschil, maar selectie van patiënten kan dat verklaren.',
   'Only studies that compare the treatments themselves, the most rigorous first. An unadjusted comparison shows a difference, but patient selection may explain it.'); }
 function renderVglKaart(){
@@ -2127,7 +2163,7 @@ function renderVglKaart(){
   document.getElementById('c-vgl').innerHTML=namen.map(n=>{
     const its=groepen[n].items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
     return `<div class="vglgroep"><div class="vglpaar">${n} <span class="n">${its.length}</span></div>`+
-      its.map(x=>zonderDubbel(litRegel(x.p,x.k),x.v).replace('<span class="meta2">','<span class="meta2">'+kwalPil(x.v)+(groepNaam(x.v)!==paarNaam(x.v)?'<span class="vglpaarmini">'+paarNaam(x.v)+'</span>':''))).join('')+'</div>';
+      its.map(x=>litRegel(x.p,x.k).replace(/<span class="kern">[^<]*<\/span>/,kwalTekst(x.v)).replace('<span class="meta2">','<span class="meta2">'+(groepNaam(x.v)!==paarNaam(x.v)?'<span class="prvgl">⇄ '+paarNaam(x.v)+'</span><span class="sp">·</span>':''))).join('')+'</div>';
   }).join('');
   sec.style.display='';
 }
@@ -2143,7 +2179,7 @@ function renderVergelijk(){
   if(!vergelijkOpen){ box.innerHTML=`<div class="klapkop" role="button" tabindex="0" onclick="toggleVergelijk()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleVergelijk()}">${kop} <span class="evhint">${alles.length}</span><span class="klapchev" aria-hidden="true"></span></div>`; return; }
   const hint=NE('interventie tegenover chirurgie, radiotherapie of systemische therapie, uit gerandomiseerde, meta-analytische of gecorrigeerde studies','interventional treatment against surgery, radiotherapy or systemic therapy, from randomised, meta-analytic or adjusted studies');
   box.innerHTML=klapkopOpen(kop,hint,'toggleVergelijk')
-    + alles.slice(0,startAantal()).map(x=>zonderDubbel(pubRij(x),x.v).replace('<span class="pmetawrap">','<span class="pmetawrap"><span class="vglpaarmini">'+paarNaam(x.v)+'</span>'+kwalPil(x.v))).join('')
+    + alles.slice(0,startAantal()).map(pubRij).join('')
     + `<button class="meerlink" onclick="openLit('vergelijkend')">${NE('alle vergelijkende studies →','all comparative studies →')}</button>`;
 }
 
