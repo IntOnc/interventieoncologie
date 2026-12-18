@@ -3,6 +3,108 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "tekst",
+   "wat": "Percutane ablatie van niercelcarcinoom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Overall Survival and Short-term Outcomes of Thermal Ablation Compared to Surgical Resection in T1bN0M0 Renal Cell Carcinoma: A Propensity Score-Matched National Cancer Database Analysis",
+     "bron": "https://doi.org/10.1007/s00270-026-04712-z"
+    },
+    {
+     "wat": "Thermal Ablation Modalities That Best Compete with Partial Nephrectomy for T1A and T1B Renal Cell Carcinoma: A Network Meta-Analysis",
+     "bron": "https://doi.org/10.1016/j.jvir.2025.05.032"
+    },
+    {
+     "wat": "Oncologic outcomes and renal function preservation after stereotactic ablative body radiotherapy versus radiofrequency ablation in stage I renal cell carcinoma",
+     "bron": "https://doi.org/10.1016/j.ctro.2026.101193"
+    },
+    {
+     "wat": "Iceball Margin < 5 mm Is Associated with Local Failure after CT-Guided Cryoablation of cT1a Renal Cell Carcinoma",
+     "bron": "https://doi.org/10.1016/j.jvir.2026.108905"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "cT1a, 5-jaars kankerspecifieke overleving: 96% na RFA (n=180) en 100% na cryoablatie (n=187) tegen 99% na partiële nefrectomie (n=1055). Bij cT1b loopt het uiteen: 91% na cryoablatie (n=52) tegen 98% na partiële nefrectomie (n=324) (Andrews et al., Eur Urol 2019). • Populatiestudie van 4310 patiënten van 66 jaar en ouder (T1a): 30-daagse niet-urologische complicaties bij 6% na ablatie tegen 29% na partiële en 30% na radicale nefrectomie (Uhlig et al., Ann Intern Med 2018). • Nierfunctie in dezelfde studie: acuut nierfalen bij minder dan 3% na ablatie tegen 7% en 11% na partiële respectievelijk radicale nefrectomie; nierinsufficiëntie tussen dag 31 en 365 bij 11% tegen 9% en 18% (Uhlig et al., Ann Intern Med 2018). • 5-jaars kankerspecifieke overleving 95% tegen 98% tegenover partiële nefrectomie en 96% tegen 95% tegenover radicale nefrectomie. Het verschil in totale overleving (77% tegen 86% versus partiële nefrectomie) is sterk vertekend doordat ablatiepatiënten ouder en zieker waren (Uhlig et al., Ann Intern Med 2018). • Gepoolde analyse van 17 vergelijkende studies (2449 patiënten): complicaties OR 0,54 (p=0,0001), opname 2,13 dagen korter (p=0,0003), ingreepduur ongeveer 110 minuten korter, gelijke eGFR-daling en gelijke totale en recidiefvrije overleving, maar lokaal recidief OR 3,81 (p100% vrijheid van lokale progressie op 36, 60 en 84 maanden en een kankerspecifieke overleving van 100%, met graad 3-bijwerkingen bij 10% en geen graad 4 of 5 (71 patiënten, mediane follow-up 62 maanden; FASTRACK II langetermijnanalyse, Lancet Oncol 2026). • De keerzijde van SABR is nier…",
+      "en": "cT1a, 5-year cancer-specific survival: 96% after RFA (n=180) and 100% after cryoablation (n=187) versus 99% after partial nephrectomy (n=1055). In cT1b the curves separate: 91% after cryoablation (n=52) versus 98% after partial nephrectomy (n=324) (Andrews et al., Eur Urol 2019). • Population-based study of 4310 patients aged 66 and over (T1a): 30-day non-urologic complications in 6% after ablation versus 29% after partial and 30% after radical nephrectomy (Uhlig et al., Ann Intern Med 2018). • Kidney function in the same study: acute renal failure in under 3% after ablation versus 7% and 11% after partial and radical nephrectomy; renal insufficiency between day 31 and 365 in 11% versus 9% and 18% (Uhlig et al., Ann Intern Med 2018). • 5-year cancer-specific survival 95% versus 98% against partial nephrectomy and 96% versus 95% against radical nephrectomy. The overall survival gap (77% versus 86% against partial nephrectomy) is heavily confounded because ablation patients were older and sicker (Uhlig et al., Ann Intern Med 2018). • Pooled analysis of 17 comparative studies (2449 patients): complications OR 0.54 (p=0.0001), hospital stay 2.13 days shorter (p=0.0003), procedure time about 110 minutes shorter, equal eGFR decline and equal overall and recurrence-free survival, but local recurrence OR 3.81 (p100% freedom from local progression at 36, 60 and 84 months and cancer-specific survival of 100%, with grade 3 adverse events in 10% and no grade 4 or 5 (71 patients, median follow-up 62 months; FASTRACK II long-term analysis, Lancet Oncol 2026). • The trade-off with SABR is…"
+     },
+     "nieuw": {
+      "nl": "cT1a, 5-jaars kankerspecifieke overleving: 96% na RFA (n=180) en 100% na cryoablatie (n=187) tegen 99% na partiële nefrectomie (n=1055). Bij cT1b loopt het uiteen: 91% na cryoablatie (n=52) tegen 98% na partiële nefrectomie (n=324) (Andrews et al., Eur Urol 2019). • cT1b in de National Cancer Database (123508 patienten, propensity-matching): ablatie tegen partiele nefrectomie, 5-jaars totale overleving 59% versus 75% (934 paren; aangepaste HR 0,779 in het voordeel van partiele nefrectomie; p64% versus 76%, na correctie niet significant (HR 0,902; p=0,073). Gelijke 30- en 90-daagse mortaliteit, mediane opname 1 versus 3 tot 4 dagen (p6% na ablatie tegen 29% na partiële en 30% na radicale nefrectomie (Uhlig et al., Ann Intern Med 2018). • Nierfunctie in dezelfde studie: acuut nierfalen bij minder dan 3% na ablatie tegen 7% en 11% na partiële respectievelijk radicale nefrectomie; nierinsufficiëntie tussen dag 31 en 365 bij 11% tegen 9% en 18% (Uhlig et al., Ann Intern Med 2018). • 5-jaars kankerspecifieke overleving 95% tegen 98% tegenover partiële nefrectomie en 96% tegen 95% tegenover radicale nefrectomie. Het verschil in totale overleving (77% tegen 86% versus partiële nefrectomie) is sterk vertekend doordat ablatiepatiënten ouder en zieker waren (Uhlig et al., Ann Intern Med 2018). • Gepoolde analyse van 17 vergelijkende studies (2449 patiënten): complicaties OR 0,54 (p=0,0001), opname 2,13 dagen korter (p=0,0003), ingreepduur ongeveer 110 minuten korter, gelijke eGFR-daling en gelijke totale en recidiefvrije overleving, maar lokaal recidief OR 3,81 (p93,2% onder lokale ve…",
+      "en": "cT1a, 5-year cancer-specific survival: 96% after RFA (n=180) and 100% after cryoablation (n=187) versus 99% after partial nephrectomy (n=1055). In cT1b the curves separate: 91% after cryoablation (n=52) versus 98% after partial nephrectomy (n=324) (Andrews et al., Eur Urol 2019). • cT1b in the National Cancer Database (123508 patients, propensity matching): ablation versus partial nephrectomy, 5-year overall survival 59% versus 75% (934 pairs; adjusted HR 0.779 favouring partial nephrectomy; p64% versus 76%, not significant after adjustment (HR 0.902; p=0.073). Similar 30- and 90-day mortality, median stay 1 versus 3 to 4 days (p6% after ablation versus 29% after partial and 30% after radical nephrectomy (Uhlig et al., Ann Intern Med 2018). • Kidney function in the same study: acute renal failure in under 3% after ablation versus 7% and 11% after partial and radical nephrectomy; renal insufficiency between day 31 and 365 in 11% versus 9% and 18% (Uhlig et al., Ann Intern Med 2018). • 5-year cancer-specific survival 95% versus 98% against partial nephrectomy and 96% versus 95% against radical nephrectomy. The overall survival gap (77% versus 86% against partial nephrectomy) is heavily confounded because ablation patients were older and sicker (Uhlig et al., Ann Intern Med 2018). • Pooled analysis of 17 comparative studies (2449 patients): complications OR 0.54 (p=0.0001), hospital stay 2.13 days shorter (p=0.0003), procedure time about 110 minutes shorter, equal eGFR decline and equal overall and recurrence-free survival, but local recurrence OR 3.81 (p93.2% under local anae…"
+     }
+    }
+   ],
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Association between prophylactic antibiotics and post-ablation infections in renal cell carcinoma patients: a retrospective multicenter cohort study",
+   "bron": "https://doi.org/10.1097/js9.0000000000002952",
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radiofrequency Ablation Versus Robotic Partial Nephrectomy for T1a Renal Masses: Analysis Outcome in a Propensity Score-Matched Cohort",
+   "bron": "https://doi.org/10.3390/cancers18233827",
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Iceball Margin < 5 mm Is Associated with Local Failure after CT-Guided Cryoablation of cT1a Renal Cell Carcinoma",
+   "bron": "https://doi.org/10.1016/j.jvir.2026.108905",
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Oncologic outcomes and renal function preservation after stereotactic ablative body radiotherapy versus radiofrequency ablation in stage I renal cell carcinoma",
+   "bron": "https://doi.org/10.1016/j.ctro.2026.101193",
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Thermal Ablation Modalities That Best Compete with Partial Nephrectomy for T1A and T1B Renal Cell Carcinoma: A Network Meta-Analysis",
+   "bron": "https://doi.org/10.1016/j.jvir.2025.05.032",
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Overall Survival and Short-term Outcomes of Thermal Ablation Compared to Surgical Resection in T1bN0M0 Renal Cell Carcinoma: A Propensity Score-Matched National Cancer Database Analysis",
+   "bron": "https://doi.org/10.1007/s00270-026-04712-z",
+   "reden": "Archiefronde rcc-ablatie: 40 beoordeeld, 6 opgenomen (NCDB T1b PSM, netwerk-meta-analyse T1a/T1b, SABR tegen RFA, ijsbolmarge cryoablatie, RFA tegen robot-PN, antibioticaprofylaxe), 6 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "pve",
    "kort": "PVE",
    "type": "tekst",
