@@ -465,6 +465,12 @@
   #sec-pos .posrow{display:block;border:0;border-left:3px solid #cbd5e1;padding:1px 0 1px 13px}
   #sec-pos .poslab{display:block;background:none;border:0;padding:0 0 2px;font-size:11px}
   #sec-pos .posval{padding:0}
+  .glk .minikop{margin-bottom:6px}
+  .glkrij{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5}
+  .glk .minikop+.glkrij{border-top:0;padding-top:0}
+  .glk-n{font-weight:650;color:var(--brand);text-decoration:none;white-space:nowrap} .glk-n:hover{text-decoration:underline}
+  .glk-t{color:#22323f}
+  @media(max-width:640px){.glkrij{display:block}.glk-n{display:block;font-size:12.5px;margin-bottom:1px}}
   #sec-pos .bottomline{margin-bottom:12px} #sec-pos .bottomline .meerlink{padding:4px 0 0}
   .minikop{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:16px 0 7px}
   a.ref{color:inherit;text-decoration:underline dotted #8aa7ad;text-underline-offset:3px;cursor:pointer} a.ref:hover{color:var(--brand);text-decoration-style:solid}
@@ -1658,6 +1664,29 @@ function openVglGroep(naam){
   const d=[...document.querySelectorAll('#c-vgl details')].find(e=>(e.dataset.g||'').replace(/'/g,'')===naam);
   if(d){ d.open=true; const y=d.parentElement.getBoundingClientRect().top+window.scrollY-130; window.scrollTo({top:y,behavior:'smooth'}); } else naarSectie('sec-res');
 }
+// Per richtlijn één regel: wie zegt wat over de plaats van deze behandeling. Volgorde: internationale
+// klinische richtlijnen, dan Nederlandse, dan standaarden van de eigen beroepsgroep, dan overig; binnen een groep de nieuwste eerst.
+const GL_ORG=[[/ESMO/,'ESMO',1],[/NCCN/,'NCCN',1],[/EASL/,'EASL',1],[/AASLD/,'AASLD',1],[/\bEAU\b|European Association of Urology/,'EAU',1],[/\bAUA\b/,'AUA',1],[/ASCO/,'ASCO',1],[/ENETS/,'ENETS',1],
+  [/American Thyroid Association/,'ATA',1],[/European Thyroid Association/,'ETA',1],[/British Thoracic Society/,'BTS',1],[/Am J Respir Crit Care Med/,'ATS',1],[/\bERS\b/,'ERS',1],[/\bWHO\b|World Health Organization/,'WHO',1],[/NICE/,'NICE',1],[/BCLC/,'BCLC',1],[/Practical Radiation Oncology|ASTRO/,'ASTRO',1],
+  [/Zorginstituut/,'Zorginstituut',2],[/Richtlijnendatabase|IKNL|Landelijke richtlijn|Nederlandse/,'NL-richtlijn',2],
+  [/CIRSE/,'CIRSE',3],[/\(SIR\)|J Vasc Interv Radiol/,'SIR',3],[/\bACR\b/,'ACR',3],[/EANM/,'EANM',3],[/Food and Drug/,'FDA',3]];
+function glMeta(g){
+  const tj=g[0]+' '+g[1]; const m=GL_ORG.find(o=>o[0].test(tj));
+  let jr=g[4]?Math.floor(g[4]/100):0; if(!jr){ const y=tj.match(/\b(20[0-3]\d)\b/); if(y) jr=+y[1]; }
+  const naam=m?m[1]:String(g[1]||'').split('·')[0].trim();
+  return {naam:(lang==='en'&&naam==='NL-richtlijn'?'Dutch guideline':naam),jr,rang:m?m[2]:4};
+}
+function glKortHTML(d){
+  const gs=(d.guides||[]).map(g=>({g,m:glMeta(g)})).sort((a,b)=>a.m.rang-b.m.rang||b.m.jr-a.m.jr);
+  const kort=d.gl_kort||{};
+  const rijen=gs.map(({g,m})=>{
+    let t=kort[g[2]]; if(!t){ const delen=String(g[3]||'').split(/<b>[^<]+:<\/b>/); t=(delen[2]||'').trim(); }
+    if(!t) return '';
+    t=t.charAt(0).toUpperCase()+t.slice(1);
+    return `<div class="glkrij"><a class="glk-n" href="${g[2]}" target="_blank" rel="noopener" title="${String(g[0]).replace(/"/g,'&quot;')}">${m.naam}${m.jr?' '+m.jr:''}</a><span class="glk-t">${t}</span></div>`; }).filter(Boolean);
+  if(!rijen.length) return '';
+  return `<div class="glk"><div class="minikop">${NE('Plaats in de richtlijnen','Place in the guidelines')}</div>${rijen.join('')}</div>`;
+}
 function posHTML(id){
   const p=(POS[id]||{})[lang];
   const L=SITE[lang];
@@ -1678,6 +1707,8 @@ function posHTML(id){
   const flagTxt=lang==='nl'?'cijfers te verifiëren':'figures to verify';
   const flagTip=lang==='nl'?'Cijfers nog niet volledig na te trekken. Stuur de publicatie om deze regel af te maken'
                            :'Figures not fully traceable yet. Send the publication to complete this row';
+  const glk=glKortHTML((CARDS[id]&&CARDS[id][lang])||{});
+  if(glk) return callout+glk;
   return callout + [['p_g',p.g]].map(([k,raw])=>{
     const marked=/\[\[verify\]\]/.test(raw||'');
     const txt=String(raw||'').replace(/\s*\[\[verify\]\]\s*/g,' ').trim();

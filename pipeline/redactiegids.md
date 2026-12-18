@@ -328,3 +328,20 @@ boven "Wanneer geschikt", `pos.v` boven de resultaten zolang er geen `vgl_sam` i
 de inhoud dekken, maak je `pos.l` leeg en vervalt `pos.v` vanzelf in de weergave. Loop bij elke herziening de
 pagina van boven naar beneden door en schrap wat al hoger staat. De pagina over ablatie bij colorectale
 levermetastasen (`crc-ablatie`) is het voorbeeld.
+
+## Plaats in de richtlijnen: per richtlijn één regel (`gl_kort`)
+
+In "Positie en kracht" staat per richtlijn één korte regel: wat de richtlijn over deze behandeling zegt en welke
+plaats de behandeling krijgt. Veld: `gl_kort` op de kaart (NL en EN), een object met de URL van de richtlijn uit
+`guides` als sleutel. Ontbreekt de regel, dan toont de site het deel "Standpunt" uit `guides`; schrijf dan een
+`gl_kort`.
+
+- Concreet: de aanbeveling zelf (overweeg / pas toe / niet aanbevolen), de indicatie, grenzen (grootte, aantal,
+  marge), contra-indicaties, en waar van toepassing de vergoeding. Geen algemeenheden als "positioneert binnen de
+  zorgstandaard".
+- Alleen wat in de richtlijn zelf staat: open de bron en lees de aanbeveling na. Staat er niets concreets over deze
+  behandeling, schrijf dat dan ("noemt deze behandeling niet").
+- Ook beperkingen en ongunstige punten horen erin (bijvoorbeeld: alleen vergoed bij niet-resectabele ziekte).
+- Eén tot drie zinnen. De volgorde bepaalt de site: internationale klinische richtlijnen, dan Nederlandse, dan
+  standaarden van de eigen beroepsgroep (CIRSE, SIR), dan overig; binnen een groep de nieuwste eerst.
+- Voorbeeld: crc-ablatie.

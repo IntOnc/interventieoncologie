@@ -115,3 +115,9 @@ actualiseer die samenvatting voor elke vergelijking op je kaart(en) met minstens
 
 Loop bij elke run de teksten van je kaart(en) na op te stellige formuleringen (redactiegids, "Toon: voorzichtig
 waar het bewijs dat is") en zwak ze af tot wat het bewijs draagt. Dit telt als tekstwijziging.
+
+## Plaats in de richtlijnen (`gl_kort`)
+
+Schrijf per ronde voor de behandelde kaart een `gl_kort` volgens de redactiegids (sectie "Plaats in de richtlijnen").
+Lees elke richtlijn na bij de bron; werk daarbij ook het "Standpunt" en de datum in `guides` bij als die verouderd
+of te algemeen zijn.
