@@ -3,24 +3,21 @@
 Lees eerst `gemeenschappelijk.md`. Deze ronde voegt geen nieuwe literatuur toe;
 ze maakt wat er staat beter.
 
-1. Teruggetrokken en gecorrigeerde artikelen. Haal voor elke DOI op de site het
-   Crossref-record op (`api.crossref.org/works/DOI`) en kijk naar `update-to`,
-   `relation` en de velden voor retraction, correction en erratum. Een
-   teruggetrokken artikel gaat van de kaart, met een melding. Bij een erratum
-   controleer je of de getallen in de samenvatting nog kloppen. Dit zijn
-   ruim 400 DOI's: verdeel ze over de maanden, ten minste 100 per ronde, en houd
-   in `status.json` bij waar je gebleven bent.
+1. Teruggetrokken artikelen: `data/bronnen/integriteit.json` (elke zondag
+   ververst, alle DOI's op de site, via OpenAlex en Retraction Watch). Een
+   teruggetrokken artikel gaat van de kaart, met een melding. Correcties en errata
+   staan daar niet in; controleer die alleen als WebFetch werkt, via
+   `api.crossref.org/works/DOI` (`update-to`, `relation`), 50 per ronde.
 2. Items met het ⚠-signaal: samenvattingen zonder getal in het Resultaten-deel.
-   Werk er maximaal 15 af door het abstract op te halen en de getallen toe te
-   voegen, of markeer ze als review of richtlijn waar een getal niet te
+   Werk er maximaal 15 af met het abstract uit `data/bronnen/abstracts.json`, of markeer ze als review of richtlijn waar een getal niet te
    verwachten is.
 3. Ontbrekende bewijskracht, auteurs, instituten en landen bij bestaande
    publicaties aanvullen, maximaal 25 per ronde.
-4. Dode links: controleer de URL's van 50 publicaties per ronde; vervang een
-   dode link door de DOI-link.
+4. Dode links: `data/bronnen/links.json` (elke zondag alle links). Vervang elke
+   link met `keer` van 2 of meer door de DOI-link of de nieuwe plek.
 5. Steekproef op juistheid: kies tien willekeurige getallen uit `bl`, `pos` en
    `results` van verschillende kaarten en controleer ze opnieuw tegen het abstract
-   van de bron. Wijkt er een af, corrigeer het en meld het; vind je er twee of
+   van de bron in `data/bronnen/abstracts.json`. Wijkt er een af, corrigeer het en meld het; vind je er twee of
    meer, controleer dan alle getallen op die kaarten.
 6. Werk `pipeline/staleness.json` en `pipeline/watchlist.json` bij uit de
    huidige `content.json`.

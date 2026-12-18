@@ -31,62 +31,62 @@ Per kaart staan in `content.json` onder `index` de id, facetten en zoektermen
 `pos` de drie regels `g`, `l` en `v` van Positie en kracht. Een literatuurrij is
 `[titel, "tijdschrift · jaar", url, samenvatting, JJJJMM, auteur, bewijskracht]`.
 
-## 2. Bronregels (uitgetest)
+## 2. Bronnen: bestanden in het repo
 
-Alle externe bronnen haal je op met WebFetch; de shell kan ze niet bereiken.
+Je haalt zelf geen websites op om te zoeken. Een GitHub Action
+(`pipeline/ophalen.py`, elke nacht om 01:05 UTC) haalt alle bronnen op en zet ze
+in `data/bronnen/`. Je leest ze met een script uit je kloon, net als
+`content.json`. Zo werkt een ronde ook om vijf uur 's nachts zonder dat iemand
+toestemming hoeft te geven.
 
-- Ontdekken op onderwerp, over alle tijdschriften: OpenAlex.
-  `https://api.openalex.org/works?search=ZOEKTERMEN&filter=from_publication_date:JJJJ-MM-DD,type:article&sort=publication_date:desc&per_page=50&select=title,doi,publication_date,primary_location,type`
-  Gebruik de Engelse zoektermen van de kaart, in twee of drie korte combinaties
-  (techniek plus ziektebeeld), niet de hele lijst in een keer.
-- Nieuw verschenen per tijdschrift: OpenAlex met
-  `filter=primary_location.source.issn:ISSN,from_publication_date:JJJJ-MM-DD`
-  of Crossref
-  `https://api.crossref.org/journals/ISSN/works?filter=from-pub-date:JJJJ-MM-DD,type:journal-article&rows=200&select=title,published,DOI&sort=published&order=desc`.
-  Geeft een ISSN nul resultaten terwijl je die niet verwacht, zoek het juiste
-  ISSN op via `https://api.openalex.org/sources?search=TIJDSCHRIFTNAAM` en meld het.
-- Aanvullend ontdekken: WebSearch.
-- Exacte citatie bij een DOI: `https://api.crossref.org/works/DOI`.
-- Abstract met letterlijke getallen bij een PMID:
-  `https://www.ncbi.nlm.nih.gov/research/pubtator3-api/publications/export/biocjson?pmids=PMID`.
-- Terugval voor het abstract: geeft Crossref geen abstract bij een doorgaans
-  toegankelijke uitgever (link.springer.com, mdpi.com, nature.com,
-  frontiersin.org, karger.com, academic.oup.com, pubs.rsna.org, dirjournal.org,
-  tandfonline.com, jamanetwork.com), haal dan de artikelpagina zelf op en lees het
-  abstract daar. Elsevier-bladen en Lancet-titels gaan via Crossref plus
-  PubTator3. Staat een artikel nog niet in PubMed, zet het dan in `gezien.json`
-  met besluit `wacht_op_index`, zodat een volgende ronde het oppakt.
-- Registratierecord van een studie bij een NCT-nummer:
-  `https://ichgcp.net/clinical-trials-registry/NCTnummer`.
-- Niet gebruiken: pubmed.ncbi.nlm.nih.gov, pmc.ncbi.nlm.nih.gov,
-  eutils.ncbi.nlm.nih.gov en de Europe PMC-endpoint op ebi.ac.uk. Doorgaans
-  geblokkeerd: sciencedirect.com, thelancet.com, nejm.org, jvir.org,
-  ascopubs.org, annalsofoncology.org.
-- Snelheid: Crossref-, OpenAlex- en ichgcp.net-verzoeken een voor een, nooit
-  parallel, met enkele seconden ertussen. Bij een 429: 60 seconden wachten, maximaal
-  twee pogingen, daarna noteren onder BRONCONTROLE en doorgaan.
+- `data/bronnen/verslag.json`: wat er vannacht is opgehaald, per bron, met
+  fouten. Lees dit eerst. Is `datum` ouder dan twee dagen, of staat een bron op 0
+  terwijl dat niet te verwachten is, meld dat onder BRONCONTROLE.
+- `data/bronnen/nieuw.json`: alle nog niet beoordeelde nieuwe publicaties, hoogste
+  `score` eerst. Per item: `doi`, `pmid`, `titel`, `tijdschrift`, `groep`
+  (`groep_a`, `groep_b`, `mega`, `pubmed`, `overig`), `routes` (via welke bron
+  gevonden: `tijdschrift` via Crossref, `pubmed`, `auteur` of `instituut` voor
+  gevolgde auteurs en Nederlandse instituten), `abstract` (letterlijk, uit
+  PubMed, OpenAlex of Crossref), `type`, `datum`, `kaarten` (vermoedelijke
+  kaarten op trefwoorden; een hint, geen besluit), `opzet` en `richtlijn` (titel
+  lijkt op een richtlijn of consensus). Een item verdwijnt vanzelf zodra het in
+  `gezien.json` staat of 60 dagen oud is.
+- `data/kandidaten.json`: wekelijks van de sneeuwbal-Action (artikelen die
+  site-publicaties citeren of aanhalen, werk van auteurs en instituten van de site,
+  publicaties bij NCT-nummers), met `koppeling` (aantal site-publicaties waarmee
+  het verbonden is) en `routes`.
+- `data/bronnen/abstracts.json`: abstracts van alle publicaties op de site en van
+  de beste kandidaten, per DOI (of `pmid:NUMMER`). Hier controleer je getallen.
+- `data/bronnen/trials.json`: per NCT op de kaarten en in `verwacht.json` de
+  actuele status, data, inclusie, `resultaten_gepost`, `wijzigingen` en
+  `publicaties` die het NCT-nummer noemen, met de vlaggen
+  `gewijzigd_sinds_vorige` en `nieuwe_publicatie`.
+- `data/bronnen/richtlijnen.json` (maandag ververst): per richtlijnlink of hij
+  bereikbaar is, de paginatitel, jaartallen op de pagina en de vlag `gewijzigd`.
+- `data/bronnen/integriteit.json` en `data/bronnen/links.json` (zondag
+  ververst): teruggetrokken publicaties op de site en links die niet meer werken.
 
-## 2b. Betrouwbaar lezen via WebFetch
+De Action volgt de tijdschriften in `pipeline/bronnen.json` (de machineleesbare
+versie van paragraaf 3) en de PubMed-zoekvraag daarin. Een tijdschrift toevoegen
+doe je in dat bestand; paragraaf 3 houd je gelijk.
 
-WebFetch geeft een samenvatting van de pagina, geen letterlijke tekst. Daarom:
+## 2b. Aanvullend en terugval
 
-- Vraag lijsten in kleine pagina's op: Crossref `rows=40` met `offset`, OpenAlex
-  `per_page=40` met `page`. Vraag in de WebFetch-opdracht om elke titel en DOI
-  letterlijk, zonder iets weg te laten, plus het totaal (`total-results` of
-  `meta.count`). Blader door tot je alle resultaten hebt en controleer dat het
-  aantal klopt met het totaal. Klopt het niet, haal die pagina opnieuw op.
-- Houd URL's kort (onder ongeveer 300 tekens); langere worden geweigerd. Een
-  OR-lijst met `|` werkt via WebFetch niet; Crossref accepteert wel meerdere
-  `issn:`-filters na elkaar, gescheiden door komma's. Combineer zo vijf of zes
-  tijdschriften per opvraag:
-  `https://api.crossref.org/works?filter=issn:A,issn:B,issn:C,issn:D,issn:E,from-created-date:JJJJ-MM-DD,type:journal-article&rows=40&select=DOI,title,container-title,created`
-- Vraag voor getallen het Resultaten-deel van het abstract letterlijk op ("geef de
-  zinnen met resultaten woordelijk"). Komt een getal in `bl`, `pos` of `results`,
-  bevestig het dan in een tweede bron (Crossref-abstract, PubTator3 of de
-  uitgeverspagina). Lukt dat niet, dan mag het in de samenvatting van het item,
-  niet in de kaarttekst.
-- Het PMID vind je via OpenAlex: `https://api.openalex.org/works/doi:DOI?select=ids,title`
-  (veld `ids.pmid`). Met dat PMID haal je het abstract op via PubTator3.
+WebFetch en WebSearch zijn een aanvulling, nooit een voorwaarde:
+
+- Gebruik ze alleen voor wat niet in de bestanden staat: een richtlijnpagina die
+  `gewijzigd` meldt, het volledige artikel als het abstract een getal mist,
+  congresnieuws voor `verwacht.json`.
+- Wordt een ophaalpoging geweigerd, vraagt hij om toestemming of komt er niets
+  terug: niet wachten en niet opnieuw proberen. Noteer het onder BRONCONTROLE en
+  ga verder met de bestanden. Een ronde is geslaagd als de bestanden gelezen en
+  verwerkt zijn; een mislukte aanvullende bron maakt hem niet mislukt.
+- Getallen voor `bl`, `pos` en `results` komen uit het letterlijke abstract in
+  `nieuw.json` of `abstracts.json` (of de artikelpagina). Staat een getal daar niet
+  in, dan gaat het niet in de kaarttekst. Een samenvatting maakt WebFetch, dus
+  een getal dat je alleen via WebFetch zag bevestig je in een tweede bron.
+- Een publicatie zonder abstract in de bestanden zet je in `gezien.json` met
+  besluit `wacht_op_index`; de Action probeert het abstract elke nacht opnieuw.
 
 ## 3. Tijdschriften
 
@@ -149,10 +149,6 @@ Grote open-access bladen met veel volume en wisselende kwaliteit (Cancers
 zoekopdracht op onderwerp in OpenAlex, met de gewone filter en extra kritisch op
 opzet en aantal.
 
-OpenAlex via WebFetch heeft een gedeelde limiet. Haal OpenAlex-pagina's een voor
-een op, en bij een melding dat de limiet bereikt is: eerst een andere stap doen,
-dan een keer opnieuw.
-
 Interventietermen voor groep B: ablation, ablative, radiofrequency, microwave,
 cryoablation, electroporation, electrochemotherapy, embolization, embolisation,
 chemoembolization, radioembolization, SIRT, yttrium, TACE, TARE, transarterial,
@@ -175,7 +171,12 @@ tegenspreekt, dan gerandomiseerde trials, dan meta-analyses, dan cohortstudies.
 Past iets bij geen enkele kaart, dan is het een mogelijke nieuwe kaart.
 
 Zet elke beoordeelde DOI in `gezien.json`, ook wat je afwijst:
-`{"doi": "...", "datum": "JJJJ-MM-DD", "kaart": "id of null", "besluit": "opgenomen | afgewezen | wacht_op_index | nieuwe_kaart", "reden": "kort"}`.
+`{"doi": "...", "titel": "...", "datum": "JJJJ-MM-DD", "kaart": "id of null", "besluit": "opgenomen | afgewezen | wacht_op_index | uitgesteld | nieuwe_kaart", "reden": "kort", "bron": "nieuw | kandidaten | trials | eigen"}`.
+Heeft een item geen DOI, zet dan `"pmid"` en de titel erin. Dit bestand is het
+geheugen van de database: de Action haalt beoordeelde items uit `nieuw.json` en
+de sneeuwbal leert eruit welke routes tot opname leiden. Geef bij afwijzen een
+herkenbare reden (`geen oncologie`, `case report`, `buiten IR`, `dubbel`, `zwak
+bewijs`, `geen getallen`), zodat later te zien is welke bronnen ruis geven.
 
 ## 4b. Overzichtsartikelen
 
@@ -230,9 +231,11 @@ handbewerking.
 Werk aan het eind van elke ronde, ook als je niets vond, `pipeline/status.json`
 bij, onder `rondes` en dan de sleutel van jouw ronde:
 `{"datum": "JJJJ-MM-DD", "geslaagd": true, "venster_van": "JJJJ-MM-DD", "venster_tot": "JJJJ-MM-DD", "bekeken": n, "opgenomen": n, "tekstwijzigingen": n, "toelichting": "..."}`.
-Zet `geslaagd` alleen op true als alle bronnen zijn doorlopen. Kon je een bron
-niet lezen (limiet, fout), zet het dan op false en noem de bron; de volgende
-ronde begint dan bij jouw `venster_van`. Commit en
+Zet `geslaagd` op true als je de bestanden in `data/bronnen/` hebt doorlopen en
+verwerkt. Een aanvullende webbron die niet lukte noem je in de toelichting, maar
+die maakt de ronde niet mislukt. Op false alleen als je de bestanden niet kon
+verwerken (kloon mislukt, `verslag.json` ouder dan twee dagen, content.json
+onleesbaar). Commit en
 push dat bestand samen met `gezien.json`. De bewakingstaak kijkt hiernaar.
 
 Lever het beoordelingsoverzicht als markdown-bestand met SendUserFile, met de

@@ -63,11 +63,11 @@ def get(url, pogingen=4):
     return None
 
 
-def lijst(filter_, max_pag=2, extra=''):
+def lijst(filter_, max_pag=2, extra='', sel=None):
     uit, cursor = [], '*'
     for _ in range(max_pag):
         url = ('https://api.openalex.org/works?filter=' + urllib.parse.quote(filter_, safe=':,|<>-.')
-               + '&per_page=200&select=' + SEL + '&cursor=' + cursor + extra)
+               + '&per_page=200&select=' + (sel or SEL) + '&cursor=' + cursor + extra)
         r = get(url)
         if not r:
             break
@@ -192,33 +192,53 @@ def main():
         if bron_w and len(c['via']) < 5 and bron_w not in c['via']:
             c['via'].append(bron_w)
 
-    # 1. vooruit en terug per site-publicatie
-    for n, w in enumerate(sorted(site_w), 1):
-        kaarten = pub_kaarten.get(w, [])
-        for werk in lijst(f'cites:{w},from_publication_date:{twee_jaar}', max_pag=1):
-            voeg(werk, 'vooruit', w, kaarten)
-        r = get(f'https://api.openalex.org/works/{w}?select=referenced_works')
-        refs = [kort(x) for x in (r or {}).get('referenced_works', [])]
-        for i in range(0, len(refs), 50):
-            for werk in lijst('openalex_id:' + '|'.join(refs[i:i + 50]), max_pag=1):
-                voeg(werk, 'terug', w, kaarten)
-        if n % 25 == 0:
-            print(f'  {n}/{len(site_w)} site-publicaties')
-        time.sleep(0.1)
+    # 1. vooruit: artikelen die site-publicaties citeren, gebundeld per 40 (referenced_works zegt welke)
+    site_l = sorted(site_w)
+    for i in range(0, len(site_l), 40):
+        blok = set(site_l[i:i + 40])
+        for werk in lijst('cites:' + '|'.join(sorted(blok)) + f',from_publication_date:{twee_jaar}', max_pag=10,
+                          sel=SEL + ',referenced_works'):
+            for w in {kort(x) for x in werk.get('referenced_works', [])} & blok:
+                voeg(werk, 'vooruit', w, pub_kaarten.get(w, []))
+        print(f'  vooruit {min(i + 40, len(site_l))}/{len(site_l)}')
 
-    # 2. auteurs met minstens twee publicaties op de site
-    for pid, p in personen.items():
-        if len(p.get('publicaties', [])) >= 2 and not p.get('groep'):
-            for werk in lijst(f'author.id:{pid},from_publication_date:{jaar}', max_pag=1):
-                voeg(werk, 'auteur', None, p.get('kaarten', []))
-            time.sleep(0.1)
+    # terug: wat de site-publicaties zelf aanhalen, eerst hun referentielijsten, dan de metadata
+    door = defaultdict(set)
+    for i in range(0, len(site_l), 50):
+        for werk in lijst('openalex_id:' + '|'.join(site_l[i:i + 50]), max_pag=1, sel='id,referenced_works'):
+            for x in werk.get('referenced_works', []):
+                door[kort(x)].add(kort(werk.get('id')))
+    refs = sorted(door)
+    print(f'  terug: {len(refs)} referenties')
+    for i in range(0, len(refs), 50):
+        for werk in lijst('openalex_id:' + '|'.join(refs[i:i + 50]), max_pag=1):
+            for w in door.get(kort(werk.get('id')), ()):
+                voeg(werk, 'terug', w, pub_kaarten.get(w, []))
 
-    # 3. Nederlandse koepelinstituten met minstens drie publicaties
-    for iid, v in instituten.items():
-        if v.get('land') == 'NL' and len(v.get('publicaties', [])) >= 3:
-            for werk in lijst(f'institutions.id:{iid},from_publication_date:{jaar}', max_pag=2):
-                voeg(werk, 'instituut', None, v.get('kaarten', []))
-            time.sleep(0.1)
+    # 2. auteurs met minstens twee publicaties op de site, gebundeld
+    kaart_auteur = {pid: p.get('kaarten', []) for pid, p in personen.items()
+                    if len(p.get('publicaties', [])) >= 2 and not p.get('groep')}
+    aids = sorted(kaart_auteur)
+    for i in range(0, len(aids), 40):
+        blok = set(aids[i:i + 40])
+        for werk in lijst('authorships.author.id:' + '|'.join(sorted(blok)) + f',from_publication_date:{jaar}', max_pag=5,
+                          sel=SEL + ',authorships'):
+            ks = [k for a in werk.get('authorships', []) if kort((a.get('author') or {}).get('id')) in blok
+                  for k in kaart_auteur.get(kort(a['author']['id']), [])]
+            voeg(werk, 'auteur', None, ks)
+    print(f'  auteurs: {len(aids)}')
+
+    # 3. Nederlandse koepelinstituten met minstens drie publicaties, gebundeld
+    iids = sorted(iid for iid, v in instituten.items() if v.get('land') == 'NL' and len(v.get('publicaties', [])) >= 3)
+    ikaart = {iid: instituten[iid].get('kaarten', []) for iid in iids}
+    for i in range(0, len(iids), 40):
+        blok = set(iids[i:i + 40])
+        for werk in lijst('authorships.institutions.lineage:' + '|'.join(sorted(blok)) + f',from_publication_date:{jaar}',
+                          max_pag=10, sel=SEL + ',authorships'):
+            ks = {k for a in werk.get('authorships', []) for inst in a.get('institutions', [])
+                  for l in inst.get('lineage', []) if kort(l) in blok for k in ikaart.get(kort(l), [])}
+            voeg(werk, 'instituut', None, sorted(ks))
+    print(f'  instituten: {len(iids)}')
 
     # 4. publicaties bij lopende studies op de kaarten (NCT-nummer)
     nct_kaarten = defaultdict(set)

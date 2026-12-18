@@ -14,17 +14,11 @@ Houd in `status.json` onder `rondes.verkenning.laatste_kaarten` bij welke kaarte
 je de vorige keer deed, en neem nu de volgende zes (in de volgorde van `index`),
 zodat alle kaarten in zes weken langskomen.
 
-Per kaart:
-- Neem de sterkste publicatie (hoogste bewijskracht, daarna grootste `n`) en haal
-  haar OpenAlex-id op (`works/doi:DOI?select=id`).
-- Vooruit: `works?filter=cites:WID,from_publication_date:JJJJ-MM-DD&group_by=primary_location.source.id`
-  met een venster van twee jaar. Dat zegt in welke bladen het vervolgwerk verschijnt.
-- Terug: `works?filter=cited_by:WID&group_by=primary_location.source.id`. Dat zegt
-  op welke bladen het veld steunt.
-- Bekijk ook de vijf meest geciteerde citerende artikelen van de afgelopen twee
-  jaar (`filter=cites:WID,from_publication_date:...&sort=cited_by_count:desc&per_page=5`):
-  gaat een daarvan over een techniek of indicatie die geen kaart heeft, dan is
-  dat een kandidaat voor stap 3.
+Per kaart: kijk in `data/kandidaten.json` welke kandidaten deze kaart noemen
+(de sneeuwbal heeft vooruit en terug al gedaan vanaf alle publicaties op de site).
+Gaat een kandidaat over een techniek of indicatie die geen kaart heeft, dan is dat
+een kandidaat voor stap 3. Welke bladen daarbij vaak opduiken, staat in
+`data/tijdschriften-kandidaten.json`.
 
 Neem daarnaast per ronde de overzichtsartikelen die sinds de vorige verkenning
 op de site zijn gekomen, en loop hun referenties na: welke primaire studies en
@@ -37,32 +31,37 @@ een onderwerp dat geen kaart heeft voor stap 3.
 
 ## 2. Nieuwe tijdschriften
 
-Een blad uit stap 1 dat niet in de lijsten van `gemeenschappelijk.md` staat, is
-een kandidaat. Neem het zelf op als het aan alle drie voldoet:
+Een blad uit stap 1, uit `data/tijdschriften-kandidaten.json` of uit
+`tijdschriften` in `data/bronnen/signalen.json` (elke zaterdagnacht ververst:
+bladen buiten de bronnenlijst met de meeste IR-oncologietreffers in twaalf
+maanden, met DOAJ-status en uitgever) is een kandidaat. Neem het zelf op als het aan alle drie voldoet:
 - ten minste drie artikelen over interventieradiologie in de oncologie in de
-  afgelopen twaalf maanden (controleer met een OpenAlex-zoekopdracht op de
-  interventietermen binnen dat blad);
+  afgelopen twaalf maanden (`treffers_12m` in `signalen.json` of `aantal` in
+  `tijdschriften-kandidaten.json`);
 - peer-reviewed en geindexeerd (OpenAlex-bron met ISSN; bij open access in DOAJ,
   zie `is_in_doaj`); geen congresboek, preprintserver of eBook-reeks;
 - geen roofuitgever (twijfel je, niet opnemen, wel melden).
 
-Zet een opgenomen blad in `gemeenschappelijk.md` onder de kop "Toegevoegd door de
-verkenning" (maak die kop aan als hij er nog niet is), met ISSN, naam, groep A of
-B, de datum en in een zin waarom. Maximaal drie per ronde. Een blad dat al twaalf
+Zet een opgenomen blad in `pipeline/bronnen.json` (in `groep_a` of `groep_b`, met
+`issn`, `naam`, `toegevoegd` en `reden`): vanaf de volgende nacht haalt de Action
+het op. Zet het ook in `gemeenschappelijk.md` onder de kop "Toegevoegd door de
+verkenning" (maak die kop aan als hij er nog niet is), met ISSN, naam, groep, de
+datum en in een zin waarom. Maximaal drie per ronde. Een blad dat al twaalf
 maanden in de lijst staat maar in `gezien.json` geen enkel opgenomen artikel heeft
 opgeleverd, meld je als kandidaat om te schrappen; schrap het niet zelf.
 
 ## 3. Nieuwe technieken, ziektebeelden en indicaties
 
 Vergelijk wat er gepubliceerd wordt met `organs`, `diseases` en `techs` in
-`content.json` en met de bestaande kaarten. Zoek op:
-- OpenAlex, afgelopen twaalf maanden, met brede termen (interventional oncology,
-  image-guided, percutaneous ablation, transarterial, embolization, histotripsy,
-  intratumoral, locoregional therapy) en `group_by=topics.id` of op titels, om
-  onderwerpen te zien die vaak voorkomen maar geen kaart hebben;
-- trialregisters via WebSearch: nieuwe gerandomiseerde trials met een
-  interventieradiologische arm in een indicatie zonder kaart (verifieer via
-  ichgcp.net);
+`content.json` en met de bestaande kaarten. Bronnen:
+- `data/bronnen/signalen.json`: `onderwerpen` (OpenAlex-topics met de meeste
+  IR-oncologietreffers in twaalf maanden) en `zonder_kaart` (nieuwe publicaties die
+  bij geen kaart passen). Een onderwerp dat vaak terugkomt maar geen kaart heeft,
+  is een signaal;
+- als WebSearch werkt (zie `gemeenschappelijk.md`, 2b; anders overslaan en
+  noemen): trialregisters via WebSearch: nieuwe gerandomiseerde trials met een
+  interventieradiologische arm in een indicatie zonder kaart (zet het NCT-nummer
+  in `verwacht.json`, dan haalt de Action het record op);
 - programma's en late-breaking sessies van CIRSE, SIO, ECIO, SIR en ESMO, en
   nieuwe CE- of FDA-goedkeuringen van IR-technieken (WebSearch).
 

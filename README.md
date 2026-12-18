@@ -136,3 +136,28 @@ ontwerp en de watchlist.
 De inhoud is een samenvatting van gepubliceerde evidentie en vervangt geen
 klinisch oordeel. Bij elke verwijzing staat de directe link naar de bron, zodat
 elk getal terug te voeren is op de publicatie waar het uit komt.
+
+
+## Bronnen ophalen
+
+`pipeline/ophalen.py` draait elke nacht om 01:05 UTC als GitHub Action
+(`.github/workflows/ophalen.yml`) en haalt alle bronnen op waar de Claude-rondes
+van leven, zodat die zelf geen websites hoeven op te halen:
+
+- nieuwe publicaties uit de tijdschriften in `pipeline/bronnen.json` (Crossref),
+  uit PubMed op onderwerp, en recent werk van gevolgde auteurs (3+ publicaties op
+  de site) en Nederlandse instituten (OpenAlex), met abstract, opzet en
+  vermoedelijke kaarten: `data/bronnen/nieuw.json`;
+- de status van elke lopende studie op de kaarten (ClinicalTrials.gov) en
+  publicaties die het NCT-nummer noemen: `data/bronnen/trials.json`;
+- abstracts van alle publicaties op de site en de beste kandidaten:
+  `data/bronnen/abstracts.json`;
+- op maandag de richtlijnlinks, op zaterdag signalen voor de verkenning
+  (opkomende bladen en onderwerpen), op zondag teruggetrokken artikelen en dode
+  links.
+
+De database groeit zo op vier manieren: de nachtelijke ophaalronde, de wekelijkse
+sneeuwbal, de volglijsten (die vanzelf groeien als er meer auteurs en instituten op
+de site komen) en de verkenning, die nieuwe tijdschriften in `bronnen.json` zet.
+Elk besluit van de rondes komt in `pipeline/gezien.json`; daarvan leren de
+sneeuwbal (routegewichten) en de ophaalronde (beoordeelde items verdwijnen).
