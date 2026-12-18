@@ -220,6 +220,8 @@ def bouw_indexen(auteurs, pubs, correcties, cache, icorr):
             for i in a.get('instituten', []):
                 kid_ = koepel(i['id'], cache, icorr)
                 if kid_ in gedaan:
+                    if i['id'] not in instituten[kid_]['leden']:
+                        instituten[kid_]['leden'].append(i['id'])
                     onder = cache.get(i['id'], {}).get('naam') or i['naam']
                     if i['id'] != kid_ and onder and onder not in instituten[kid_]['onderdelen']:
                         instituten[kid_]['onderdelen'].append(onder)
@@ -233,7 +235,9 @@ def bouw_indexen(auteurs, pubs, correcties, cache, icorr):
                 inst = instituten.setdefault(kid_, {'naam': icorr.get('naam', {}).get(kid_) or meta.get('naam') or i['naam'],
                                                     'ror': meta.get('ror') or i['ror'], 'land': meta.get('land') or i['land'],
                                                     'stad': meta.get('stad'), 'type': meta.get('type') or i['type'],
-                                                    'onderdelen': [], 'publicaties': [], 'kaarten': [], 'personen': []})
+                                                    'onderdelen': [], 'leden': [], 'publicaties': [], 'kaarten': [], 'personen': []})
+                if i['id'] not in inst['leden']:
+                    inst['leden'].append(i['id'])
                 if i['id'] != kid_:
                     onder = cache.get(i['id'], {}).get('naam') or i['naam']
                     if onder and onder not in inst['onderdelen']:
@@ -250,10 +254,34 @@ def bouw_indexen(auteurs, pubs, correcties, cache, icorr):
             personen[pid]['naam'] = nieuw
     for coll in (personen, instituten):
         for v in coll.values():
-            for veld in ('publicaties', 'kaarten', 'personen', 'varianten', 'onderdelen'):
+            for veld in ('publicaties', 'kaarten', 'personen', 'varianten', 'onderdelen', 'leden'):
                 if veld in v:
                     v[veld].sort()
     return personen, instituten
+
+
+def schrijf_web(auteurs, personen, instituten, cache, icorr):
+    """Compact bestand voor de site: data/web.json."""
+    pubs = {}
+    for k, rec in auteurs.items():
+        rij = []
+        for a in rec.get('auteurs', []):
+            ks = []
+            for i in a.get('instituten', []):
+                kid_ = koepel(i['id'], cache, icorr)
+                if kid_ in instituten and kid_ not in ks:
+                    ks.append(kid_)
+            rij.append([a.get('id') or '', a.get('naam') or '', ks])
+        pubs[k] = rij
+    pers = {pid: [p['naam'], p.get('orcid') or '', sorted(p['instituten'], key=lambda x: -max(p['instituten'][x] or [0])),
+                  len(p['publicaties']), p['kaarten']] for pid, p in personen.items()}
+    inst = {}
+    for iid, v in instituten.items():
+        top = sorted(v['personen'], key=lambda x: -len(personen.get(x, {}).get('publicaties', [])))
+        inst[iid] = {'n': v['naam'], 's': v.get('stad') or '', 'l': v.get('land') or '', 'o': v['onderdelen'],
+                     'p': v['publicaties'], 'k': v['kaarten'], 'a': top}
+    with open(os.path.join(DATA, 'web.json'), 'w', encoding='utf-8') as f:
+        json.dump({'pubs': pubs, 'pers': pers, 'inst': inst}, f, ensure_ascii=False, separators=(',', ':'))
 
 
 def main():
@@ -289,6 +317,7 @@ def main():
     personen, instituten = bouw_indexen(auteurs, pubs, correcties, cache, icorr)
     schrijf(os.path.join(DATA, 'personen.json'), personen)
     schrijf(os.path.join(DATA, 'instituten.json'), instituten)
+    schrijf_web(auteurs, personen, instituten, cache, icorr)
     print(f'klaar: {gelukt} opgehaald, {mis} niet gevonden in OpenAlex; '
           f'{len(auteurs)} publicaties, {len(personen)} personen, {len(instituten)} instituten')
 

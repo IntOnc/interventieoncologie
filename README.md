@@ -62,6 +62,20 @@ De samenvatting gebruikt `<b>Opzet:</b>`, `<b>Resultaten:</b>` en
 in het Engels. Het ⚠-signaal kijkt naar het Resultaten-segment: staat daar geen
 getal in, dan wordt het item gemarkeerd als "cijfers te verifiëren".
 
+## Auteurs en instituten
+
+Een GitHub Action (`.github/workflows/auteurs.yml`) draait elke nacht
+`pipeline/auteurs.py`. Dat haalt per publicatie met een DOI de volledige
+auteurslijst uit OpenAlex en telt instituten op tot hun koepel (de locaties van
+Amsterdam UMC tot Amsterdam UMC). Het schrijft `data/auteurs.json`,
+`data/personen.json`, `data/instituten.json` en het compacte `data/web.json`
+dat de site laadt. Correcties staan in `pipeline/personen-correcties.json` en
+`pipeline/instituten-correcties.json`.
+
+Op de site zijn auteurs en instituten klikbaar: wie met de muis over een naam
+gaat, ziet een kaartje met het aantal publicaties, de kaarten en het instituut;
+een instituut heeft een eigen pagina op `#/nl/instituut/<OpenAlex-id>`.
+
 ## Adressen
 
 Elke kaart en elke techniekpagina heeft een eigen adres. In de applicatie is dat

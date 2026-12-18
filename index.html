@@ -223,6 +223,25 @@
     border-top:1px solid var(--line)}
   .pubrij.open .prsam{display:block}
   .pubrij.open .ptitel{white-space:normal;overflow:visible;-webkit-line-clamp:unset;display:block}
+  .ent{color:var(--brand);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;cursor:pointer;border-radius:3px}
+  .ent:hover,.ent:focus-visible{background:var(--brand-soft);outline:none}
+  .meerknop{border:0;background:none;color:var(--brand);font:inherit;font-size:11px;cursor:pointer;padding:0;text-decoration:underline}
+  #hoverkaart{position:absolute;z-index:50;max-width:320px;background:#0f1e2e;color:#fff;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.45;box-shadow:0 10px 30px rgba(15,30,46,.28);display:none}
+  #hoverkaart .hk-k{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#a9c7cc;margin-bottom:2px}
+  #hoverkaart .hk-n{font-weight:700;font-size:15px;margin-bottom:6px}
+  #hoverkaart .hk-c{display:flex;gap:16px;margin:6px 0}
+  #hoverkaart .hk-c b{display:block;font-size:18px}
+  #hoverkaart .hk-s{color:#d3dde6;font-size:12px;margin:4px 0}
+  #hoverkaart a{color:#fff;font-weight:600}
+  .inst-stats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
+  .inst-stats div{background:var(--brand-soft);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
+  .inst-stats b{display:block;font-size:22px;color:var(--ink)}
+  .inst-chip{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:13px;text-decoration:none;margin:0 6px 6px 0}
+  .inst-pub{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+  .inst-pub .m{font-size:12px;color:var(--muted)}
+  .inst-aut{columns:2;column-gap:24px;font-size:14px}
+  .inst-aut div{break-inside:avoid;padding:2px 0}
+  @media(max-width:600px){.inst-aut{columns:1}}
   .auteurs{font-size:11px;color:var(--muted);line-height:1.5;margin:7px 0 2px;padding-top:6px;border-top:1px solid var(--line)}
   .auteurs b{color:#5b6b7c;font-weight:700}
   .instituten{font-size:11px;color:var(--muted);line-height:1.5;margin:3px 0 2px}
@@ -506,6 +525,11 @@
     </div>
   </section>
 
+  <section id="instituut" class="detail" style="display:none">
+    <button class="back" onclick="history.length>1?history.back():showHome()">← <span data-i="back"></span></button>
+    <div class="doccard"><div id="inst-inhoud"></div></div>
+  </section>
+
   <section id="detail" class="detail">
     <button class="back" onclick="showHome()">← <span data-i="back"></span></button>
     <div class="doccard">
@@ -663,10 +687,12 @@ function plaatsSectieKnoppen(){
 let SITE={}, ORGANS={}, DISEASES={}, TECHS={}, INDEX=[], CARDS={}, POS={}, TECHPAGES=[];
 function normUrl(u){ return (u||'').toString().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/^dx\./,'').replace(/\/$/,''); }
 function auteursVan(url){ const a=AUTEURS[normUrl(url)]; return (a&&a.length)?a:null; }
-function auteursRegel(url){ const a=auteursVan(url); if(!a) return '';
+function auteursRegel(url){ const w=WEB&&WEB.pubs[normUrl(url)]; if(w&&w.length) return webAuteursRegel(w);
+  const a=auteursVan(url); if(!a) return '';
   return `<div class="auteurs"><b>${lang==='nl'?'Auteurs':'Authors'}:</b> ${a.join(', ')}</div>`; }
 function institutenVan(url){ const a=INSTITUTEN[normUrl(url)]; return (a&&a.length)?a:null; }
-function institutenRegel(url){ const a=institutenVan(url); if(!a) return '';
+function institutenRegel(url){ const w=WEB&&WEB.pubs[normUrl(url)]; if(w&&w.length){ const r=webInstitutenRegel(w); if(r) return r; }
+  const a=institutenVan(url); if(!a) return '';
   return `<div class="instituten"><b>${lang==='nl'?'Instituten':'Institutions'}:</b> ${a.join(' · ')}</div>`; }
 function landenVan(url){ const a=LANDEN[normUrl(url)]; return (a&&a.length)?a:null; }
 function landenRegel(url){ const a=landenVan(url); if(!a) return '';
@@ -1402,7 +1428,7 @@ function renderNav(){
   }).join('')+'</div>';
 }
 function verbergAlles(){
-  ['home','detail','tech','wijzig','kaarten','literatuur','technieken'].forEach(id=>{
+  ['home','detail','tech','wijzig','kaarten','literatuur','technieken','instituut'].forEach(id=>{
     const el=document.getElementById(id); if(el) el.style.display='none';
   });
 }
@@ -1732,6 +1758,7 @@ function leesRoute(){
     render(); }
   if(dl[0]==='kaart' && CARDS[dl[1]]) showCard(dl[1],true);
   else if(dl[0]==='techniek' && TECHPAGES.some(t=>t.id===dl[1])) showTech(dl[1],true);
+  else if(dl[0]==='instituut' && dl[1]) showInstituut(dl[1],true);
   else if(dl[0]==='literatuur'){ litParse(query); toonPagina('literatuur',true); }
   else if(['kaarten','technieken','wijzigingen'].includes(dl[0])) toonPagina(dl[0],true);
   else toonPagina('start',true);
@@ -1926,10 +1953,122 @@ document.addEventListener('keydown',e=>{
     if(i>=0){ e.preventDefault(); const j=e.key==='ArrowDown'?Math.min(i+1,rijen.length-1):Math.max(i-1,0); rijen[j].focus(); }
   }
 });
+
+// ── Auteurs en instituten: hoverkaarten en instituutspagina's ─────────
+// Bron: data/web.json, gevuld door de GitHub Action pipeline/auteurs.py (OpenAlex).
+let WEB=null, PUBIDX=null;
+function NE(nl,en){ return lang==='nl'?nl:en; }
+function landNaam(c){ try{ return c?new Intl.DisplayNames([lang],{type:'region'}).of(c):''; }catch(e){ return c||''; } }
+const hesc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+async function laadWeb(){
+  try{
+    const r=await fetch('data/web.json?v='+(document.getElementById('bijgewerkt')||{}).textContent);
+    if(!r.ok) return;
+    WEB=await r.json();
+    const rr=(location.hash||'').match(/instituut\/([A-Za-z0-9]+)/);
+    if(rr) showInstituut(rr[1],true);
+    else if(huidigePagina==='literatuur') renderLitPagina();
+    else if(document.getElementById('detail').style.display==='block') renderCard();
+  }catch(e){}
+}
+function webPubIdx(){
+  if(PUBIDX) return PUBIDX; PUBIDX={};
+  for(const id of Object.keys(CARDS)){ const c=CARDS[id][lang]||CARDS[id].nl;
+    for(const l of ['core','latest']) for(const p of (c[l]||[])){ const k=normUrl(p[2]);
+      if(!PUBIDX[k]) PUBIDX[k]={t:p[0],v:p[1],u:p[2],s:p[4]||0,kaarten:[]};
+      if(!PUBIDX[k].kaarten.includes(id)) PUBIDX[k].kaarten.push(id); } }
+  return PUBIDX;
+}
+function kaartNaam(id){ const c=CARDS[id]; return c?(c[lang]||c.nl).title:id; }
+function kaartKort(id){ const x=(INDEX||[]).find(i=>i.id===id); return (x&&x.kort&&(x.kort[lang]||x.kort.nl))||kaartNaam(id); }
+function webAuteursRegel(w){
+  const naam=a=>a[0]?`<span class="ent" tabindex="0" data-p="${hesc(a[0])}">${hesc(a[1])}</span>`:hesc(a[1]);
+  const kort=w.slice(0,8).map(naam).join(', ');
+  const rest=w.length>8?`<span class="meer" hidden>, ${w.slice(8).map(naam).join(', ')}</span> <button class="meerknop" onclick="event.stopPropagation();this.previousElementSibling.hidden=false;this.remove()">+${w.length-8} ${NE('meer','more')}</button>`:'';
+  return `<div class="auteurs"><b>${NE('Auteurs','Authors')}:</b> ${kort}${rest}</div>`;
+}
+function webInstitutenRegel(w){
+  const ids=[]; for(const a of w) for(const i of a[2]) if(!ids.includes(i)) ids.push(i);
+  if(!ids.length) return '';
+  const tel={}; for(const a of w) for(const i of a[2]) tel[i]=(tel[i]||0)+1;
+  ids.sort((x,y)=>tel[y]-tel[x]);
+  return `<div class="instituten"><b>${NE('Instituten','Institutions')}:</b> ${ids.map(i=>{const v=WEB.inst[i];
+    return v?`<a class="ent" href="#/${lang}/instituut/${i}" data-i="${i}" onclick="event.stopPropagation()">${hesc(v.n)}</a>`:'';}).filter(Boolean).join(' · ')}</div>`;
+}
+function hoverInhoud(el){
+  if(!WEB) return '';
+  if(el.dataset.i){ const v=WEB.inst[el.dataset.i]; if(!v) return '';
+    const plek=[v.s,landNaam(v.l)].filter(Boolean).join(' · ');
+    const top=v.a.slice(0,3).map(p=>WEB.pers[p]?WEB.pers[p][0]:'').filter(Boolean);
+    return `<div class="hk-k">${NE('Instituut','Institution')}${plek?' · '+hesc(plek):''}</div><div class="hk-n">${hesc(v.n)}</div>
+      <div class="hk-c"><span><b>${v.p.length}</b>${NE('publicaties','publications')}</span><span><b>${v.k.length}</b>${NE('kaarten','cards')}</span><span><b>${v.a.length}</b>${NE('auteurs','authors')}</span></div>
+      <div class="hk-s">${v.k.slice(0,4).map(kaartKort).map(hesc).join(', ')}${v.k.length>4?' …':''}</div>
+      ${top.length?`<div class="hk-s">${NE('Onder meer','Including')}: ${top.map(hesc).join(', ')}</div>`:''}
+      <a href="#/${lang}/instituut/${el.dataset.i}">${NE('Bekijk instituut','View institution')} →</a>`; }
+  if(el.dataset.p){ const p=WEB.pers[el.dataset.p]; if(!p) return '';
+    const inst=p[2].slice(0,2).map(i=>WEB.inst[i]?`<a href="#/${lang}/instituut/${i}">${hesc(WEB.inst[i].n)}</a>`:'').filter(Boolean).join(', ');
+    return `<div class="hk-k">${NE('Auteur','Author')}</div><div class="hk-n">${hesc(p[0])}</div>
+      ${inst?`<div class="hk-s">${inst}</div>`:''}
+      <div class="hk-c"><span><b>${p[3]}</b>${NE('publicaties op de site','publications on the site')}</span></div>
+      <div class="hk-s">${p[4].slice(0,4).map(kaartKort).map(hesc).join(', ')}</div>
+      ${p[1]?`<a href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID</a>`:''}`; }
+  return '';
+}
+let hkTimer=null, hkVoor=null;
+function hkToon(el){
+  const box=document.getElementById('hoverkaart'); const h=hoverInhoud(el); if(!h) return;
+  box.innerHTML=h; box.style.display='block'; hkVoor=el;
+  const r=el.getBoundingClientRect(); const bw=Math.min(320,window.innerWidth-16);
+  let x=r.left+window.scrollX; x=Math.max(8,Math.min(x,window.scrollX+window.innerWidth-bw-8));
+  let y=r.bottom+window.scrollY+6;
+  if(r.bottom+box.offsetHeight+12>window.innerHeight) y=r.top+window.scrollY-box.offsetHeight-6;
+  box.style.left=x+'px'; box.style.top=y+'px';
+}
+function hkVerberg(){ const box=document.getElementById('hoverkaart'); if(box) box.style.display='none'; hkVoor=null; }
+(function(){
+  const box=document.createElement('div'); box.id='hoverkaart'; box.setAttribute('role','tooltip'); document.body.appendChild(box);
+  const doel=t=>t&&t.closest&&t.closest('[data-i],[data-p]');
+  const fijn=window.matchMedia('(hover:hover)').matches;
+  document.addEventListener('mouseover',e=>{ if(!fijn) return; const el=doel(e.target);
+    if(el){ clearTimeout(hkTimer); hkTimer=setTimeout(()=>hkToon(el),250); }
+    else if(!e.target.closest('#hoverkaart')){ clearTimeout(hkTimer); hkTimer=setTimeout(hkVerberg,200); } });
+  document.addEventListener('focusin',e=>{ const el=doel(e.target); if(el) hkToon(el); });
+  document.addEventListener('click',e=>{ const el=doel(e.target);
+    if(el&&el.dataset.p){ e.stopPropagation(); if(hkVoor===el) hkVerberg(); else hkToon(el); return; }
+    if(!e.target.closest('#hoverkaart')) hkVerberg(); },true);
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape') hkVerberg(); });
+  window.addEventListener('hashchange',hkVerberg);
+})();
+function showInstituut(id,zonderRoute){
+  verbergAlles(); hkVerberg(); huidigePagina='instituut';
+  document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
+  const doelEl=document.getElementById('inst-inhoud');
+  if(!zonderRoute){ const h='#/'+lang+'/instituut/'+id; if(location.hash!==h){ routeBezig=true; location.hash=h; setTimeout(()=>routeBezig=false,0); } }
+  if(!WEB){ doelEl.innerHTML=`<div class="sec">${NE('Laden…','Loading…')}</div>`; return; }
+  const v=WEB.inst[id];
+  if(!v){ doelEl.innerHTML=`<div class="sec">${NE('Instituut niet gevonden.','Institution not found.')}</div>`; return; }
+  const idx=webPubIdx();
+  const pubs=v.p.map(k=>idx[k]).filter(Boolean).sort((a,b)=>b.s-a.s);
+  const aut=v.a.map(p=>{ const pp=WEB.pers[p]; if(!pp) return null;
+    const hier=v.p.filter(k=>(WEB.pubs[k]||[]).some(a=>a[0]===p&&a[2].includes(id))).length;
+    return {p,n:pp[0],hier}; }).filter(x=>x&&x.hier).sort((a,b)=>b.hier-a.hier||a.n.localeCompare(b.n));
+  const plek=[v.s,landNaam(v.l)].filter(Boolean).join(' · ');
+  doelEl.innerHTML=`<div class="doc-head"><h2>${hesc(v.n)}</h2><div class="meta"><span class="pill">${NE('Instituut','Institution')}${plek?' · '+hesc(plek):''}</span></div></div>
+    <div class="sec">
+      ${v.o.length?`<p style="font-size:13px;color:var(--muted);margin:0">${NE('Inclusief','Including')}: ${v.o.map(hesc).join(', ')}</p>`:''}
+      <div class="inst-stats"><div><b>${pubs.length}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${v.k.length}</b>${NE('kaarten','cards')}</div><div><b>${aut.length}</b>${NE('auteurs','authors')}</div></div>
+    </div>
+    <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${v.k.map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
+    <div class="sec"><h4>${NE('Publicaties','Publications')}</h4>${pubs.map(x=>`<div class="inst-pub"><a href="${hesc(x.u)}" target="_blank" rel="noopener">${x.t}</a><div class="m">${hesc(x.v)} · ${x.kaarten.map(k=>`<a href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join(', ')}</div></div>`).join('')}</div>
+    <div class="sec"><h4>${NE('Auteurs van dit instituut','Authors from this institution')}</h4><div class="inst-aut">${aut.map(a=>`<div><span class="ent" tabindex="0" data-p="${hesc(a.p)}">${hesc(a.n)}</span> <span style="color:var(--muted);font-size:12px">${a.hier}</span></div>`).join('')}</div></div>
+    <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Telt alleen publicaties die op deze site staan, niet de hele productie van het instituut. Affiliaties volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Counts only publications on this site, not the institution\'s full output. Affiliations from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
+  document.title=v.n+' · Interventie Oncologie';
+}
 (async function start(){
   try { await laadInhoud(); } catch(e){ toonLaadfout(e); return; }
   render();
   leesRoute();
+  laadWeb();
   if(window.innerWidth>860 && document.getElementById('home').style.display!=='none'){
     const q=document.getElementById('q'); if(q) q.focus();
   }
