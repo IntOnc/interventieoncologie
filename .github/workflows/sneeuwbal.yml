@@ -30,7 +30,8 @@ jobs:
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Sneeuwbal: kandidaten bijgewerkt"
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep 20
           done
           exit 1

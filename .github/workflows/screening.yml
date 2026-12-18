@@ -76,7 +76,8 @@ jobs:
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Archief gescreend op abstract: $(python3 -c "import json;d=json.load(open('data/archief/overzicht.json'))['kaarten'];print(sum(v['per_niveau'].get('A',0) for v in d.values()),'niveau A,',sum(v['te_beoordelen'] for v in d.values()),'te beoordelen')")"
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep 30
           done
           exit 1
