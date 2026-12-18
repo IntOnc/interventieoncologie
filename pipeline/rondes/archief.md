@@ -23,11 +23,17 @@ het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie
 
 ## Werkwijze per run
 
-1. **Kies de kaart** met de meeste open niveau-A-items (na aftrek van `gezien.json`). Werk
-   in deze run alleen aan die kaart; zo blijft de beoordeling consistent en zie je dubbele
-   cohorten en tegenstrijdige resultaten naast elkaar.
-2. **Beoordeel tot 40 items van niveau A** van die kaart, oudste-score-eerst zoals het overzicht
-   ze sorteert. Per item:
+1. **Van nieuw naar oud.** De recentste literatuur moet het eerst op de site staan. Bepaal over
+   alle kaarten het meest recente publicatiejaar waarin nog open niveau-A-items staan (na aftrek
+   van `gezien.json`). **Kies de kaart** met de meeste open niveau-A-items in dat jaar. Werk in
+   deze run alleen aan die kaart; zo blijft de beoordeling consistent en zie je dubbele cohorten
+   en tegenstrijdige resultaten naast elkaar. Pas als een jaar over alle kaarten is afgewerkt,
+   ga je naar het jaar ervoor.
+2. **Beoordeel tot 40 items van niveau A** van die kaart, nieuwste jaar eerst (zo sorteert het
+   overzicht ze; binnen een jaar de hoogste score eerst). Heeft de kaart in het gekozen jaar
+   minder dan 40 open items, ga dan op dezelfde kaart door met het jaar ervoor. Een oudere studie
+   die je daarbij tegenkomt als bron van een nieuwere (de oorspronkelijke RCT achter een
+   meta-analyse of een langetermijnrapportage) mag je meteen meenemen. Per item:
    - Klopt de automatische screening? Opzet, n, kaart en of het echt over de interventie
      van de kaart gaat. Corrigeer in je besluit als dat niet zo is.
    - Beoordeel de studie (opzet, selectie en confounding, vergelijkingsarm, eindpunten,
@@ -45,7 +51,7 @@ het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie
      - `afgewezen`: methodologisch te zwak, verkeerde populatie of interventie (reden).
    - Leg elk besluit vast in `gezien.json` met `"bron": "archief"`.
 3. **Grensgevallen**: beoordeel daarna tot 20 items uit `grens.json` (eerst
-   "sterke opzet maar geen kaart op regels"). Hoort het bij een kaart, beoordeel het dan als
+   "sterke opzet maar geen kaart op regels", en daarbinnen de nieuwste eerst). Hoort het bij een kaart, beoordeel het dan als
    in stap 2; hoort het bij geen kaart, zet het in `gezien.json` als `afgewezen` met reden
    `geen kaart: <onderwerp>` (de verkenningsronde telt die).
 4. **Grenzen per run**: maximaal 6 publicaties opnemen en 6 tekstwijzigingen. Nieuwe kaarten

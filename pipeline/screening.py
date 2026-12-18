@@ -319,7 +319,8 @@ def volledigheid():
             if it.get('zelfde_cohort'):
                 c['mogelijk_zelfde_cohort_als'] = it['zelfde_cohort']
             kand.append(c)
-        kand.sort(key=lambda x: (rang.get(x.get('niveau')), -x['score'], -x['jaar']))
+        # nieuwste eerst: de recentste literatuur komt het eerst op de site
+        kand.sort(key=lambda x: (rang.get(x.get('niveau')), -x['jaar'], -x['score']))
         kaarten[k] = {'ingesloten': len(dubbel), 'op_site': op_site, 'te_beoordelen': len(kand),
                       'per_niveau': dict(Counter(x.get('niveau') or '?' for x in kand)),
                       'volledigheid': {x: vol.get(k, {}).get(x) for x in ('recall', 'relevant_via_sneeuwbal', 'al_gevonden')},
