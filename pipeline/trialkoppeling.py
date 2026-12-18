@@ -58,7 +58,7 @@ KAART = {
     'bc-lever': ({'RFA', 'MWA', 'ABL', 'TACE', 'TARE'}, [r'breast', LEVER], None),
     'bc-cryo': ({'CRYO', 'ABL'}, [r'breast'], LEVER + r'|metasta'),
     'rcc-ablatie': ({'CRYO', 'RFA', 'MWA', 'ABL'}, [r'renal|kidney|\bRCC\b|nephr'], r'renal denervation'),
-    'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bNSCLC\b|thoracic'], r'bronchoscop|endobronch'),
+    'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bN?SCLC\b'], r'bronchoscop|endobronch|vertebr|spin(?:e|al)\b'),
     'adrenal-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'adrenal'], None),
     'ire-pancreas': ({'IRE'}, [r'pancrea'], None),
     'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|low[- ]iodine'),
@@ -82,6 +82,53 @@ KAART = {
     'lymfe-interventies': ({'EMBO', 'DRAIN'}, [r'chyl|lymph(?:atic)? leak|thoracic duct'], None),
     'lymfocele': ({'DRAIN', 'SCLERO'}, [r'lymphocel'], None),
 }
+
+# Brede uitsluitingen: geen percutane tumorbehandeling, of een goedaardige of andere indicatie.
+ABLATIEKAARTEN = {'crc-ablatie', 'crc-ire', 'hcc-ablatie', 'cca-ablatie', 'bc-lever', 'bc-cryo', 'rcc-ablatie', 'long-ablatie',
+                  'adrenal-ablatie', 'ire-pancreas', 'thyroid-ablatie', 'desmoid-cryo', 'sarcoom-lokaal', 'wervel-ablatie',
+                  'bot-ablatie'}
+NIET_PERCUTAAN = R(r'endoscopic ultrasound|\bEUS\b|EUS[- ]guided|endoscopic (?:radio|ablation|hemithyroid|thyroid)|endoluminal|bronchoscop|'
+                   r'transurethral|transrectal|transperineal')
+PIJN = R(r'nerve block|intercostal|cryoneuro|cryo[- ]?analges|neurolys|ganglion|post[- ]?operative pain|an(?:a)?esthe|analges|'
+         r'lidocaine|bupivacaine|pilonid')
+PROSTAAT_LOKAAL = R(r'prostat')
+METASTASE = R(r'metasta|bone|skelet|osseous')
+GOEDAARDIG = {
+    'thyroid-ablatie': (R(r'benign|nodul|goit(?:er|re)|cyst'), R(r'carcinom|cancer|malignan|\bPTC\b|papillary|microcarcinoma')),
+    'bc-cryo': (R(r'fibroadenom|benign'), R(r'carcinom|cancer|malignan')),
+    'bot-ablatie': (R(r'osteoid osteom|thyroid nodul'), R(r'metasta|myeloma|malignan')),
+    'adrenal-ablatie': (R(r'aldosteron|adenoma|cushing'), R(r'metasta|carcinom|malignan')),
+}
+ANDERE_BLOEDING = R(r'varic|\bTIPS\b|portal hypertension')
+
+
+def uitgesloten(k, alles):
+    if k in ABLATIEKAARTEN or k in ('hcc-tace', 'hcc-tare', 'crc-tare', 'cca-arterieel', 'net-embolisatie', 'pve', 'leverperfusie',
+                                    'effusie-drainage', 'lymfocele', 'lymfe-interventies', 'tumorbloeding', 'vcs-stent'):
+        if NIET_PERCUTAAN.search(alles) and not re.search(r'percutan|radiolog|CT[- ]guided|image[- ]guided', alles, re.I):
+            return True
+    if k != 'neurolyse' and PIJN.search(alles):
+        return True
+    if k in ABLATIEKAARTEN and re.search(r'hyperthermi', alles, re.I):
+        return True
+    if k not in ('biopsie', 'bot-ablatie', 'wervel-ablatie', 'wervel-embolisatie', 'vertebroplastiek', 'ect-wervel',
+                 'urineweg-drainage', 'conduit-enkelj', 'lymfocele', 'lymfe-interventies') \
+            and PROSTAAT_LOKAAL.search(alles) and not METASTASE.search(alles):
+        return True
+    if k in GOEDAARDIG:
+        goed, kwaad = GOEDAARDIG[k]
+        if goed.search(alles) and not kwaad.search(alles):
+            return True
+    if k == 'tumorbloeding' and ANDERE_BLOEDING.search(alles):
+        return True
+    if k == 'cca-biliair' and re.search(r'endoscop|\bEUS\b', alles, re.I) and not re.search(r'percutan|radiolog', alles, re.I):
+        return True
+    if k == 'gastrostomie' and re.search(r'endoscopic gastro|\bPEG\b', alles, re.I) and \
+            not re.search(r'radiolog|fluoroscop|\bRIG\b|\bPRG\b', alles, re.I):
+        return True
+    return False
+
+
 _KAART = {k: (t, [R(p) for p in eis], R(uit) if uit else None) for k, (t, eis, uit) in KAART.items()}
 
 
@@ -117,6 +164,8 @@ def kaarten_voor(titel, aandoeningen, iv_tekst, trefwoorden='', geldig=None, sco
         if not all(rx.search(ziekte_tekst) for rx in eisen):
             continue
         if uitsl and uitsl.search(alles):
+            continue
+        if uitgesloten(k, alles):
             continue
         if k == 'biopsie' and not re.search(r'biops', titel, re.I):
             continue
