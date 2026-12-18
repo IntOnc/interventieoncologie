@@ -1,5 +1,8 @@
 # Publiceren (autonoom)
 
+De geplande rondes staan beschreven in `pipeline/rondes/`. Elke ronde leest eerst
+`pipeline/rondes/gemeenschappelijk.md` en daarna haar eigen bestand.
+
 Dit is de werkwijze voor een onderhoudsronde die autonoom draait: zij beslist zelf
 welke geverifieerde voorstellen erin gaan, publiceert zelf en stuurt achteraf een
 korte samenvatting. Kenneth hoeft niets goed te keuren en uploadt niets. Neem elk
