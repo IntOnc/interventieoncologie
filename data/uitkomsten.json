@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 91,
   "zonder_getal": 41,
-  "geen_abstract": 29,
+  "geen_abstract": 34,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -657,17 +657,19 @@
    "status": "geverifieerd"
   },
   {
-   "id": "2460010334",
+   "id": "8c6054c27b",
    "kaart": "hcc-tace",
    "regel": 5,
-   "tekst_nl": "TACE plus systeemtherapie verlengde in fase 3-trials de progressievrije overleving, maar nog niet de totale overleving: EMERALD-3 13,0 versus 9,8 maanden PFS (HR 0,70) met OS HR 0,84 (p=0,18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11,30 versus 7,03 maanden (HR 0,71) met OS HR 0,96 bij de interimanalyse (Kudo et al., Lancet Gastroenterol Hepatol 2026). Over 10 trials samen was de totale overleving wel langer (HR 0,83; Liu et al., Liver Cancer 2026).",
-   "tekst_en": "In phase 3 trials TACE plus systemic therapy prolonged progression-free survival but not yet overall survival: EMERALD-3 13.0 versus 9.8 months PFS (HR 0.70) with OS HR 0.84 (p=0.18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11.30 versus 7.03 months (HR 0.71) with OS HR 0.96 at interim analysis (Kudo et al., Lancet Gastroenterol Hepatol 2026). Pooled across 10 trials overall survival was longer (HR 0.83; Liu et al., Liver Cancer 2026).",
-   "soort": "overleving",
+   "tekst_nl": "TACE plus systeemtherapie verlengde in fase 3-trials de progressievrije overleving, maar nog niet de totale overleving: EMERALD-3 13,0 versus 9,8 maanden PFS (HR 0,70) met OS HR 0,84 (p=0,18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11,30 versus 7,03 maanden (HR 0,71) met OS HR 0,96 bij de interimanalyse (Kudo et al., Lancet Gastroenterol Hepatol 2026). Over 10 trials samen was de totale overleving wel langer (HR 0,83; Liu et al., Liver Cancer 2026). Over alleen de 5 fase 3-trials (2414 patienten) was de totale overleving niet significant langer (HR 0,88; 95%-BI 0,78 tot 1,00), met meer graad 3 tot 4 bijwerkingen (RR 2,49; Trovato et al., ESMO Gastrointest Oncol 2026).",
+   "tekst_en": "In phase 3 trials TACE plus systemic therapy prolonged progression-free survival but not yet overall survival: EMERALD-3 13.0 versus 9.8 months PFS (HR 0.70) with OS HR 0.84 (p=0.18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11.30 versus 7.03 months (HR 0.71) with OS HR 0.96 at interim analysis (Kudo et al., Lancet Gastroenterol Hepatol 2026). Pooled across 10 trials overall survival was longer (HR 0.83; Liu et al., Liver Cancer 2026). Across the 5 phase 3 trials alone (2414 patients) overall survival was not significantly longer (HR 0.88; 95% CI 0.78 to 1.00), with more grade 3 to 4 adverse events (RR 2.49; Trovato et al., ESMO Gastrointest Oncol 2026).",
+   "soort": "veiligheid",
    "tijdstip": [
     "9,8 maanden",
     "7,03 maanden"
    ],
-   "kerngetallen": [],
+   "kerngetallen": [
+    "0.88"
+   ],
    "getallen": [
     "3",
     "13",
@@ -679,15 +681,25 @@
     "7.03",
     "0.71",
     "0.96",
-    "10"
+    "10",
+    "0.83",
+    "5",
+    "3",
+    "2414",
+    "0.88",
+    "95",
+    "0.78",
+    "1",
+    "3",
+    "4"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1159/000552229",
-    "url": "https://doi.org/10.1159/000552229",
-    "titel": "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolization alone for Unresectable, Nonmetastatic Hepatocellular Carcinoma: Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
+    "sleutel": "doi.org/10.1016/j.esmogo.2026.100445",
+    "url": "https://doi.org/10.1016/j.esmogo.2026.100445",
+    "titel": "Transarterial chemoembolization combined with immunotherapy-based treatments versus TACE alone in unresectable hepatocellular carcinoma: a systematic review and network meta-analysis",
     "lijst": "latest",
     "opzet": "meta_rct",
-    "n": 2296
+    "n": 2414
    },
    "status": "geen_abstract"
   },
@@ -713,6 +725,170 @@
     "lijst": "latest",
     "opzet": "meta_rct",
     "n": 683
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "d30de28fe5",
+   "kaart": "hcc-tace",
+   "regel": 7,
+   "tekst_nl": "In de gerandomiseerde fase 2-trial CHANCE2005 (200 patienten) gaf TACE plus camrelizumab en rivoceranib tegen TACE alleen een mediane progressievrije overleving van 10,8 versus 3,2 maanden (HR 0,34; p<0,001), met graad 3 of hoger bijwerkingen bij 74,5% versus 22,3%; totale overleving nog niet gerapporteerd (Zhu et al., J Clin Oncol 2026).",
+   "tekst_en": "In the randomised phase 2 trial CHANCE2005 (200 patients), TACE plus camrelizumab and rivoceranib versus TACE alone gave a median progression-free survival of 10.8 versus 3.2 months (HR 0.34; p<0.001), with grade 3 or higher adverse events in 74.5% versus 22.3%; overall survival not yet reported (Zhu et al., J Clin Oncol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "3,2 maanden"
+   ],
+   "kerngetallen": [
+    "10.8",
+    "3.2"
+   ],
+   "getallen": [
+    "2",
+    "200",
+    "10.8",
+    "3.2",
+    "0.34",
+    "0001",
+    "3",
+    "74.5",
+    "22.3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1200/jco-25-01796",
+    "url": "https://doi.org/10.1200/jco-25-01796",
+    "titel": "Transarterial Chemoembolization Combined With Camrelizumab and Rivoceranib for Unresectable Hepatocellular Carcinoma (CHANCE2005/CARES-005): A Randomized Phase II Trial",
+    "lijst": "latest",
+    "opzet": "rct",
+    "n": 200
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "e9d88a117b",
+   "kaart": "hcc-tace",
+   "regel": 8,
+   "tekst_nl": "Bij gevorderd HCC gaf sorafenib plus HAIC tegen sorafenib plus TACE in een gerandomiseerde fase 3-trial (207 patienten) een langere mediane totale overleving: 15,7 versus 11,2 maanden (HR 0,58; p<0,001), met minder graad 3 tot 4 bijwerkingen (39,3% versus 56,7%) (Lai et al., J Natl Cancer Cent 2026).",
+   "tekst_en": "In advanced HCC, sorafenib plus HAIC versus sorafenib plus TACE gave longer median overall survival in a randomised phase 3 trial (207 patients): 15.7 versus 11.2 months (HR 0.58; p<0.001), with fewer grade 3 to 4 adverse events (39.3% versus 56.7%) (Lai et al., J Natl Cancer Cent 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "11,2 maanden"
+   ],
+   "kerngetallen": [
+    "15.7",
+    "11.2"
+   ],
+   "getallen": [
+    "3",
+    "207",
+    "15.7",
+    "11.2",
+    "0.58",
+    "0001",
+    "3",
+    "4",
+    "39.3",
+    "56.7"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jncc.2026.04.002",
+    "url": "https://doi.org/10.1016/j.jncc.2026.04.002",
+    "titel": "Sorafenib plus hepatic arterial infusion chemotherapy versus sorafenib plus transarterial chemoembolization in advanced hepatocellular carcinoma: a phase III trial and biomarker analyses",
+    "lijst": "latest",
+    "opzet": "rct3",
+    "n": 207
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "6c42d125a2",
+   "kaart": "hcc-tace",
+   "regel": 9,
+   "tekst_nl": "TARE tegen TACE: in een meta-analyse van 25 gerandomiseerde en observationele studies (8146 patienten) geen verschil in totale overleving (HR 0,99; 95%-BI 0,70 tot 1,39) of objectieve respons (RR 0,94), met vergelijkbare bijwerkingen (Gogna et al., Cancers 2026).",
+   "tekst_en": "TARE versus TACE: in a meta-analysis of 25 randomised and observational studies (8146 patients) no difference in overall survival (HR 0.99; 95% CI 0.70 to 1.39) or objective response (RR 0.94), with comparable adverse events (Gogna et al., Cancers 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.99"
+   ],
+   "getallen": [
+    "25",
+    "8146",
+    "0.99",
+    "95",
+    "0.7",
+    "1.39",
+    "0.94"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3390/cancers18121985",
+    "url": "https://doi.org/10.3390/cancers18121985",
+    "titel": "Transarterial Chemoembolization Versus Transarterial Radioembolization in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis of Real-World and Clinical Trial Evidence",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 8146
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "0c32b7843c",
+   "kaart": "hcc-tace",
+   "regel": 10,
+   "tekst_nl": "Als downstaging of brug naar transplantatie gaven TARE en TACE in een meta-analyse van 12 niet-gerandomiseerde studies (10661 patienten) een vergelijkbaar downstagingpercentage (OR 0,96; p=0,88) en transplantatiepercentage (OR 0,89; p=0,47); TARE vergde minder sessies (Xie et al., CVIR 2026).",
+   "tekst_en": "As downstaging or bridging to transplantation, TARE and TACE gave a comparable downstaging rate (OR 0.96; p=0.88) and transplantation rate (OR 0.89; p=0.47) in a meta-analysis of 12 non-randomised studies (10661 patients); TARE needed fewer sessions (Xie et al., CVIR 2026).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.96"
+   ],
+   "getallen": [
+    "12",
+    "10661",
+    "0.96",
+    "0.88",
+    "0.89",
+    "0.47"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-026-04379-6",
+    "url": "https://doi.org/10.1007/s00270-026-04379-6",
+    "titel": "Efficacy of Transarterial Radioembolization and Transarterial Chemoembolization as Downstaging or Bridging Strategies for Hepatocellular Carcinoma Before Liver Transplantation: A Systematic Review and Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 10661
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "4e7e466b4c",
+   "kaart": "hcc-tace",
+   "regel": 11,
+   "tekst_nl": "Na superselectieve conventionele TACE was de 5-jaarsoverleving in een meta-analyse van 6 observationele cohorten (790 patienten) 55,6% (95%-BI 41,6 tot 68,8%), en 27,1% bij 32 patienten met Child-Pugh C; de cohorten zijn geselecteerd en hebben geen vergelijkingsarm (Okumura et al., CVIR 2026).",
+   "tekst_en": "After superselective conventional TACE, five-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of 6 observational cohorts (790 patients), and 27.1% in 32 patients with Child-Pugh C; the cohorts are selected and have no comparator arm (Okumura et al., CVIR 2026).",
+   "soort": "overleving",
+   "tijdstip": [
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "55.6"
+   ],
+   "getallen": [
+    "5",
+    "6",
+    "790",
+    "55.6",
+    "95",
+    "41.6",
+    "68.8",
+    "27.1",
+    "32"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-026-04688-w",
+    "url": "https://doi.org/10.1007/s00270-026-04688-w",
+    "titel": "Five-year Survival after Conventional Transarterial Chemoembolization for Hepatocellular Carcinoma: Systematic Review and Meta-analysis of Observational Cohorts",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 790
    },
    "status": "geen_abstract"
   },

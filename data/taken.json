@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1185,
+  "totaal": 1187,
   "per_prioriteit": {
    "1": 132,
-   "2": 797,
+   "2": 799,
    "3": 256
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
    "trial_resultaat": 38,
    "getal_herleiden": 88,
-   "nl_en_verschil": 16,
+   "nl_en_verschil": 18,
    "trial_status": 1,
    "belasting_invullen": 37,
    "bron_koppelen": 91,
@@ -11197,6 +11197,22 @@
    "kaart": "hcc-ablatie",
    "wat": "core[7]: getallen verschillen tussen NL ['5'] en EN [].",
    "veld": "core[7]"
+  },
+  {
+   "id": "5988e0b976",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "results[11]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "results[11]"
+  },
+  {
+   "id": "14c4c8b419",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[19]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[19]"
   },
   {
    "id": "ff4615cc49",
