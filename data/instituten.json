@@ -104,30 +104,6 @@
   "stad": "Linköping",
   "type": "education"
  },
- "I102322142": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I4390039325",
-   "I4402554120"
-  ],
-  "naam": "Rutgers, The State University of New Jersey",
-  "onderdelen": [
-   "Rutgers Cancer Institute",
-   "Rutgers New Jersey Medical School"
-  ],
-  "personen": [
-   "A5113991622"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "05vt9qd57",
-  "stad": "New Brunswick",
-  "type": "education"
- },
  "I102669525": {
   "kaarten": [
    "wervel-ablatie"
@@ -494,7 +470,6 @@
    "A5028184921",
    "A5029706633",
    "A5033464248",
-   "A5033948459",
    "A5034174603",
    "A5035897018",
    "A5036972230",
@@ -534,7 +509,6 @@
    "doi.org/10.1200/jco.2004.03.097",
    "doi.org/10.1200/jco.2004.06.154",
    "doi.org/10.1245/s10434-013-3127-y",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubmed.ncbi.nlm.nih.gov/33739462"
   ],
   "ror": "000e0be47",
@@ -599,7 +573,7 @@
    "A5084500796"
   ],
   "publicaties": [
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4"
   ],
   "ror": "03f0f6041",
   "stad": "Sydney",
@@ -656,9 +630,9 @@
    "A5104582189"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "doi.org/10.1093/bjs/znae087",
    "link.springer.com/article/10.1007/s00330-009-1525-0",
-   "pubmed.ncbi.nlm.nih.gov/19908093",
    "pubmed.ncbi.nlm.nih.gov/24055389"
   ],
   "ror": "04cvxnb49",
@@ -1130,10 +1104,10 @@
    "A5113596862"
   ],
   "publicaties": [
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
    "doi.org/10.1097/sla.0000000000002511",
    "doi.org/10.1111/ddg.14699",
-   "pubmed.ncbi.nlm.nih.gov/35842025",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "pubmed.ncbi.nlm.nih.gov/35842025"
   ],
   "ror": "035b05819",
   "stad": "Copenhagen",
@@ -1143,6 +1117,7 @@
   "kaarten": [
    "biopsie",
    "crc-ablatie",
+   "crc-tare",
    "ect",
    "effusie-drainage",
    "hcc-tace",
@@ -1159,12 +1134,14 @@
    "I165862685",
    "I166337079",
    "I183935753",
+   "I4210138523",
    "I45129253"
   ],
   "naam": "University of London",
   "onderdelen": [
    "Institute of Cancer Research",
    "King's College London",
+   "NIHR UCLH Biomedical Research Centre",
    "Queen Mary University of London",
    "St George's, University of London",
    "University College London"
@@ -1172,10 +1149,12 @@
   "personen": [
    "A5002724561",
    "A5009723662",
+   "A5010037506",
    "A5016890529",
    "A5019134004",
    "A5019819865",
    "A5022068410",
+   "A5024881638",
    "A5025699073",
    "A5032112072",
    "A5035054812",
@@ -1208,6 +1187,7 @@
    "ajnr.org/content/39/7/1376",
    "doi.org/10.1007/s00270-013-0644-9",
    "doi.org/10.1016/j.ctro.2025.101097",
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1016/s2468-1253(17)30156-5",
    "doi.org/10.1056/nejmoa1716883",
    "doi.org/10.1093/jnci/djx015",
@@ -1336,8 +1316,8 @@
    "A5089777560"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
-   "doi.org/10.1002/cncr.24837"
+   "doi.org/10.1002/cncr.24837",
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "036jqmy94",
   "stad": "Iowa City",
@@ -1451,7 +1431,7 @@
    "A5028592995"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "pubmed.ncbi.nlm.nih.gov/33958537"
   ],
   "ror": "02pammg90",
@@ -1613,8 +1593,7 @@
  "I1292894508": {
   "kaarten": [
    "conduit-enkelj",
-   "crc-tare",
-   "hcc-tare"
+   "crc-tare"
   ],
   "land": "US",
   "leden": [
@@ -1626,13 +1605,11 @@
    "A5010264762",
    "A5028309294",
    "A5041497751",
-   "A5067824015",
-   "A5113962365"
+   "A5067824015"
   ],
   "publicaties": [
    "doi.org/10.1007/s00345-024-05435-x",
-   "doi.org/10.1148/radiol.220387",
-   "pubmed.ncbi.nlm.nih.gov/29129443"
+   "doi.org/10.1148/radiol.220387"
   ],
   "ror": "0499dwk57",
   "stad": "Buffalo",
@@ -1771,6 +1748,7 @@
   ],
   "personen": [
    "A5003233395",
+   "A5009242334",
    "A5016864528",
    "A5030455508",
    "A5033121336",
@@ -1780,21 +1758,23 @@
    "A5082155887",
    "A5086885079",
    "A5089639127",
+   "A5103738370",
    "A5106405337",
    "A5112526338",
    "A5119538726"
   ],
   "publicaties": [
    "academic.oup.com/bjr/article/98/1170/828/7997703",
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
+   "doi.org/10.1016/s1470-2045(17)30683-6",
+   "doi.org/10.1016/s2468-1253(20)30290-9",
    "link.springer.com/article/10.1007/s00270-011-0310-z",
    "link.springer.com/article/10.1007/s00270-019-02316-4",
    "link.springer.com/article/10.1007/s00270-023-03657-x",
    "link.springer.com/article/10.1007/s44343-026-00035-5",
    "link.springer.com/article/10.1186/s41747-025-00607-9",
    "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/32750212",
-   "pubmed.ncbi.nlm.nih.gov/33166497",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "pubmed.ncbi.nlm.nih.gov/32750212"
   ],
   "ror": "02feahw73",
   "stad": "Paris",
@@ -1819,6 +1799,27 @@
   "ror": "027zt9171",
   "stad": "Houston",
   "type": "healthcare"
+ },
+ "I129604602": {
+  "kaarten": [
+   "crc-tare"
+  ],
+  "land": "AU",
+  "leden": [
+   "I129604602"
+  ],
+  "naam": "The University of Sydney",
+  "onderdelen": [],
+  "personen": [
+   "A5021336715",
+   "A5023743013"
+  ],
+  "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6"
+  ],
+  "ror": "0384j8v12",
+  "stad": "Sydney",
+  "type": "education"
  },
  "I1297058315": {
   "kaarten": [
@@ -2078,8 +2079,8 @@
    "A5067776208"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1016/j.ctro.2025.101097",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1093/oncolo/oyag152"
   ],
   "ror": "0281dp749",
@@ -2222,7 +2223,7 @@
    "A5028034211"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "03s4khd80",
   "stad": "Brussels",
@@ -2551,7 +2552,6 @@
   "kaarten": [
    "biopsie",
    "hcc-tace",
-   "hcc-tare",
    "leverperfusie",
    "net-embolisatie",
    "rcc-ablatie"
@@ -2605,11 +2605,10 @@
    "A5112939896"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1001/jamanetworkopen.2023.25332",
    "doi.org/10.1016/s0140-6736(24)02575-3",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.3747/co.27.6205",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "thelancet.com/journals/lanonc/article/piis1470-2045(24)00731-9/abstract"
   ],
   "ror": "042xt5161",
@@ -2795,18 +2794,22 @@
   "land": "GB",
   "leden": [
    "I1334287468",
+   "I2802921333",
    "I4210146512"
   ],
   "naam": "Nottingham University Hospitals NHS Trust",
   "onderdelen": [
-   "Nottingham Biomedical Research Centre"
+   "Nottingham Biomedical Research Centre",
+   "Nottingham City Hospital"
   ],
   "personen": [
    "A5012984524",
+   "A5024745776",
    "A5103283707"
   ],
   "publicaties": [
    "ascopost.com/issues/november-25-2021/for-liver-metastases-transarterial-radioembolization-with-yttrium-90-plus-chemotherapy-may-delay-disease-progression",
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1016/s2468-1253(17)30156-5"
   ],
   "ror": "05y3qh794",
@@ -2985,27 +2988,27 @@
    "A5124831925"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "acpjournals.org/doi/10.7326/m17-0585",
-   "apm.amegroups.org/article/view/123283/html",
    "ascopost.com/issues/november-25-2021/for-liver-metastases-transarterial-radioembolization-with-yttrium-90-plus-chemotherapy-may-delay-disease-progression",
    "doi.org/10.1001/jamaoncol.2019.3718",
    "doi.org/10.1002/cncr.27793",
    "doi.org/10.1007/s00270-012-0375-3",
    "doi.org/10.1007/s00270-025-04130-7",
    "doi.org/10.1016/j.cllc.2024.11.008",
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "doi.org/10.1016/j.jvir.2024.02.015",
    "doi.org/10.1016/j.jvir.2025.01.048",
    "doi.org/10.1016/s0140-6736(24)02551-0",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-013-3127-y",
    "doi.org/10.1245/s10434-020-08258-3",
+   "doi.org/10.21037/apm-23-573",
    "link.springer.com/article/10.1007/s00270-025-04175-8",
    "link.springer.com/article/10.1007/s00330-025-11973-8",
    "pubmed.ncbi.nlm.nih.gov/18941097",
    "pubmed.ncbi.nlm.nih.gov/31926149",
    "pubmed.ncbi.nlm.nih.gov/32151777",
    "pubmed.ncbi.nlm.nih.gov/34269943",
-   "pubmed.ncbi.nlm.nih.gov/42331230",
    "thelancet.com/journals/lanonc/article/piis1470-2045(24)00731-9/abstract"
   ],
   "ror": "02yrq0923",
@@ -3357,7 +3360,6 @@
  "I135310074": {
   "kaarten": [
    "bot-ablatie",
-   "hcc-tare",
    "ire-pancreas"
   ],
   "land": "US",
@@ -3367,14 +3369,12 @@
   "naam": "University of Wisconsin–Madison",
   "onderdelen": [],
   "personen": [
-   "A5002970130",
    "A5089157419",
    "A5100668947"
   ],
   "publicaties": [
    "doi.org/10.1002/cncr.27793",
-   "doi.org/10.31744/einstein_journal/2026rw1656",
-   "pubmed.ncbi.nlm.nih.gov/29129443"
+   "doi.org/10.31744/einstein_journal/2026rw1656"
   ],
   "ror": "01y2jtd41",
   "stad": "Madison",
@@ -3386,7 +3386,6 @@
    "bc-lever",
    "cca-arterieel",
    "hcc-tace",
-   "hcc-tare",
    "neurolyse",
    "sarcoom-lokaal",
    "tumorbloeding",
@@ -3407,7 +3406,6 @@
    "A5011643610",
    "A5012368861",
    "A5017417625",
-   "A5018666301",
    "A5022056595",
    "A5023742645",
    "A5024598104",
@@ -3442,7 +3440,6 @@
    "link.springer.com/article/10.1007/s44343-026-00039-1",
    "ncbi.nlm.nih.gov/books/nbk66341",
    "pubmed.ncbi.nlm.nih.gov/23218826",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubmed.ncbi.nlm.nih.gov/35263662"
   ],
   "ror": "03vek6s52",
@@ -3543,10 +3540,10 @@
    "A5096066870"
   ],
   "publicaties": [
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "doi.org/10.1111/bjd.15340",
    "link.springer.com/article/10.1007/s10585-025-10350-5",
-   "mdpi.com/2075-4418/14/9/936/htm",
-   "pubmed.ncbi.nlm.nih.gov/42331230"
+   "mdpi.com/2075-4418/14/9/936/htm"
   ],
   "ror": "00240q980",
   "stad": "Padua",
@@ -4029,8 +4026,8 @@
   ],
   "publicaties": [
    "academic.oup.com/bjsopen/article/8/3/zrae050/7673142",
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1016/s2468-1253(17)30156-5",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
    "link.springer.com/article/10.1245/s10434-025-17231-x",
@@ -4042,7 +4039,6 @@
  },
  "I149251103": {
   "kaarten": [
-   "hcc-tare",
    "leverperfusie",
    "tumorbloeding",
    "vertebroplastiek"
@@ -4057,15 +4053,13 @@
    "A5009142068",
    "A5014892446",
    "A5034349977",
-   "A5041226344",
-   "A5091814701"
+   "A5041226344"
   ],
   "publicaties": [
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1186/s13017-019-0223-8",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
    "link.springer.com/article/10.1245/s10434-025-17231-x",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubmed.ncbi.nlm.nih.gov/29283901"
   ],
   "ror": "00ysqcn41",
@@ -4075,7 +4069,6 @@
  "I150468666": {
   "kaarten": [
    "bot-ablatie",
-   "hcc-tare",
    "leverperfusie",
    "long-ablatie",
    "vertebroplastiek",
@@ -4098,17 +4091,15 @@
    "A5058301950",
    "A5072862438",
    "A5076082888",
-   "A5088178599",
    "A5112325555"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1016/j.acra.2021.07.009",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1007/s00270-023-03417-x",
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
    "link.springer.com/article/10.1245/s10434-025-17231-x",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubs.rsna.org/doi/abs/10.1148/rycan.2021200101",
    "pubs.rsna.org/doi/full/10.1148/rycan.2021200101"
   ],
@@ -4139,6 +4130,7 @@
  "I153355300": {
   "kaarten": [
    "cca-biliair",
+   "crc-tare",
    "vcs-stent"
   ],
   "land": "GB",
@@ -4156,6 +4148,7 @@
    "A5009045222",
    "A5036962478",
    "A5058058046",
+   "A5063738443",
    "A5073394891",
    "A5083653531",
    "A5101440797",
@@ -4163,6 +4156,7 @@
    "A5120605243"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "link.springer.com/article/10.1007/s00270-022-03178-z",
    "link.springer.com/article/10.1007/s00270-026-04461-z"
   ],
@@ -4187,8 +4181,8 @@
    "A5081055794"
   ],
   "publicaties": [
-   "doi.org/10.1016/j.ejso.2012.08.016",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
+   "doi.org/10.1016/j.ejso.2012.08.016"
   ],
   "ror": "05njb9z20",
   "stad": "Ljubljana",
@@ -4242,6 +4236,31 @@
   "stad": "Jinan",
   "type": "education"
  },
+ "I154130895": {
+  "kaarten": [
+   "crc-tare"
+  ],
+  "land": "NZ",
+  "leden": [
+   "I154130895"
+  ],
+  "naam": "University of Auckland",
+  "onderdelen": [],
+  "personen": [
+   "A5021075431",
+   "A5059365988",
+   "A5069690249",
+   "A5082235252",
+   "A5103842778",
+   "A5109981275"
+  ],
+  "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6"
+  ],
+  "ror": "03b94tp07",
+  "stad": "Auckland",
+  "type": "education"
+ },
  "I154387261": {
   "kaarten": [
    "hcc-tace",
@@ -4264,26 +4283,6 @@
   ],
   "ror": "01gmqr298",
   "stad": "Milan",
-  "type": "education"
- },
- "I154425047": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "CA",
-  "leden": [
-   "I154425047"
-  ],
-  "naam": "University of Alberta",
-  "onderdelen": [],
-  "personen": [
-   "A5007323225"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "0160cpw27",
-  "stad": "Edmonton",
   "type": "education"
  },
  "I154526488": {
@@ -4321,6 +4320,8 @@
   ],
   "personen": [
    "A5003233395",
+   "A5007684263",
+   "A5009242334",
    "A5014996045",
    "A5016647542",
    "A5019420341",
@@ -4337,9 +4338,11 @@
    "A5063649167",
    "A5066083328",
    "A5069522018",
+   "A5070371776",
    "A5070418195",
    "A5071983387",
    "A5074346281",
+   "A5077306340",
    "A5079013335",
    "A5079992976",
    "A5080556592",
@@ -4348,11 +4351,14 @@
    "A5087256137",
    "A5090426039",
    "A5102912501",
+   "A5103738370",
    "A5106405337",
    "A5107441933",
    "A5112526338"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30683-6",
+   "doi.org/10.1016/s2468-1253(20)30290-9",
    "doi.org/10.1111/liv.70332",
    "link.springer.com/article/10.1007/s00270-011-0310-z",
    "link.springer.com/article/10.1007/s00270-023-03391-4",
@@ -4360,8 +4366,7 @@
    "link.springer.com/article/10.1007/s00270-025-04077-9",
    "link.springer.com/article/10.1007/s44343-026-00035-5",
    "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/32750212",
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "pubmed.ncbi.nlm.nih.gov/32750212"
   ],
   "ror": "02vjkv261",
   "stad": "Paris",
@@ -4661,8 +4666,8 @@
    "A5076182991"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1007/s00345-024-05435-x",
+   "doi.org/10.1056/nejmoa2103485",
    "pubmed.ncbi.nlm.nih.gov/12049862"
   ],
   "ror": "01bg62x04",
@@ -4988,8 +4993,8 @@
    "A5054520446"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "00rqy9422",
   "stad": "Brisbane",
@@ -5065,9 +5070,9 @@
    "A5136351273"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
-   "link.springer.com/article/10.1186/s13014-024-02413-w",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "link.springer.com/article/10.1186/s13014-024-02413-w"
   ],
   "ror": "01ej9dk98",
   "stad": "Melbourne",
@@ -5278,7 +5283,7 @@
    "A5110680781"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-013-3127-y",
    "doi.org/10.21037/tcr-2025-1726",
    "link.springer.com/article/10.1245/s10434-015-4968-3"
@@ -5308,8 +5313,8 @@
    "A5090769354"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1001/jamaoncol.2019.3718",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-023-13872-y",
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
@@ -5441,6 +5446,7 @@
  },
  "I177877127": {
   "kaarten": [
+   "crc-tare",
    "effusie-drainage"
   ],
   "land": "AU",
@@ -5450,6 +5456,7 @@
   "naam": "The University of Western Australia",
   "onderdelen": [],
   "personen": [
+   "A5009654018",
    "A5019854589",
    "A5020443919",
    "A5037464378",
@@ -5464,6 +5471,7 @@
    "A5087099593"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1016/s2213-2600(18)30288-1",
    "doi.org/10.1056/nejmoa1716883",
    "jamanetwork.com/journals/jama/fullarticle/2664042"
@@ -5832,7 +5840,7 @@
   ],
   "publicaties": [
    "apm.amegroups.org/article/view/112590/html",
-   "apm.amegroups.org/article/view/123283/html",
+   "doi.org/10.21037/apm-23-573",
    "journals.sagepub.com/doi/10.1177/08465371261437627",
    "pubmed.ncbi.nlm.nih.gov/31926149",
    "pubmed.ncbi.nlm.nih.gov/37819699",
@@ -6059,8 +6067,8 @@
    "A5087531145"
   ],
   "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/35263662",
-   "pubmed.ncbi.nlm.nih.gov/42331230"
+   "doi.org/10.1016/j.jhep.2026.06.022",
+   "pubmed.ncbi.nlm.nih.gov/35263662"
   ],
   "ror": "04pp8hn57",
   "stad": "Utrecht",
@@ -6186,8 +6194,8 @@
    "A5111611414"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "doi.org/10.3390/cancers13225659",
-   "pubmed.ncbi.nlm.nih.gov/19908093",
    "sciencedirect.com/science/article/pii/s2772529423010007"
   ],
   "ror": "023b0x485",
@@ -6218,8 +6226,7 @@
  },
  "I19772626": {
   "kaarten": [
-   "bot-ablatie",
-   "hcc-tare"
+   "bot-ablatie"
   ],
   "land": "US",
   "leden": [
@@ -6237,12 +6244,9 @@
    "A5073121837",
    "A5075421989",
    "A5077636119",
-   "A5086701461",
-   "A5108481953",
-   "A5113894588"
+   "A5086701461"
   ],
   "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubmed.ncbi.nlm.nih.gov/39977531"
   ],
   "ror": "045x93337",
@@ -6292,7 +6296,7 @@
    "A5106405337"
   ],
   "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "doi.org/10.1016/s2468-1253(20)30290-9"
   ],
   "ror": "051escj72",
   "stad": "Montpellier",
@@ -6442,8 +6446,8 @@
    "A5072221771"
   ],
   "publicaties": [
-   "link.springer.com/article/10.1007/s44343-026-00045-3",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "doi.org/10.1007/s00270-009-9711-7",
+   "link.springer.com/article/10.1007/s44343-026-00045-3"
   ],
   "ror": "04gnjpq42",
   "stad": "Athens",
@@ -6578,26 +6582,6 @@
   ],
   "ror": "02crff812",
   "stad": "Zurich",
-  "type": "education"
- },
- "I20388574": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I20388574"
-  ],
-  "naam": "SUNY Upstate Medical University",
-  "onderdelen": [],
-  "personen": [
-   "A5006274190"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "040kfrw16",
-  "stad": "Syracuse",
   "type": "education"
  },
  "I203951103": {
@@ -6737,10 +6721,10 @@
   ],
   "publicaties": [
    "doi.org/10.1001/jamaoncol.2019.3718",
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "link.springer.com/article/10.1007/s00330-021-08477-6",
    "link.springer.com/article/10.1007/s00330-024-10663-1",
    "link.springer.com/article/10.1007/s44343-025-00014-2",
-   "pubmed.ncbi.nlm.nih.gov/42331230",
    "pubs.rsna.org/doi/abs/10.1148/rycan.2021200101",
    "pubs.rsna.org/doi/full/10.1148/rycan.2021200101"
   ],
@@ -6752,24 +6736,35 @@
   "kaarten": [
    "biopsie",
    "cca-arterieel",
+   "crc-tare",
    "hcc-tare"
   ],
   "land": "FR",
   "leden": [
    "I204730241",
+   "I4210091437",
+   "I4387154366",
    "I4387156284"
   ],
   "naam": "Université Paris Cité",
   "onderdelen": [
-   "Université Paris Descartes"
+   "Sorbonne Paris Cité",
+   "Université Paris Descartes",
+   "Université Paris Diderot"
   ],
   "personen": [
    "A5003233395",
+   "A5009242334",
+   "A5024180743",
    "A5037964830",
    "A5048632906",
-   "A5086885079"
+   "A5070371776",
+   "A5086885079",
+   "A5103738370"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
+   "doi.org/10.1016/s1470-2045(17)30683-6",
    "link.springer.com/article/10.1007/s00270-023-03657-x",
    "link.springer.com/article/10.1007/s44343-026-00035-5",
    "pubmed.ncbi.nlm.nih.gov/32750212"
@@ -6793,9 +6788,9 @@
    "A5038831861"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
-   "link.springer.com/article/10.1186/s13014-024-02413-w",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "link.springer.com/article/10.1186/s13014-024-02413-w"
   ],
   "ror": "00jtmb277",
   "stad": "Wollongong",
@@ -6915,6 +6910,7 @@
  "I21491767": {
   "kaarten": [
    "hcc-tace",
+   "hcc-tare",
    "long-ablatie",
    "rcc-ablatie"
   ],
@@ -6935,11 +6931,18 @@
   ],
   "personen": [
    "A5068958718",
+   "A5077797776",
+   "A5084286056",
    "A5085022755",
-   "A5104051694"
+   "A5088674104",
+   "A5104051694",
+   "A5108105467",
+   "A5109072234",
+   "A5110624365"
   ],
   "publicaties": [
    "doi.org/10.1016/s0140-6736(24)02575-3",
+   "doi.org/10.1016/s1470-2045(17)30683-6",
    "link.springer.com/article/10.1007/s00270-026-04482-8",
    "pubmed.ncbi.nlm.nih.gov/25688058"
   ],
@@ -6997,7 +7000,7 @@
    "A5075156540"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1093/oncolo/oyag152",
    "doi.org/10.3390/cancers13225659"
   ],
@@ -7371,7 +7374,7 @@
    "A5112280005"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "pubmed.ncbi.nlm.nih.gov/32750212"
   ],
   "ror": "013cjyk83",
@@ -7435,12 +7438,12 @@
   ],
   "publicaties": [
    "academic.oup.com/bjr/article/98/1170/828/7997703",
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
+   "doi.org/10.1016/s2468-1253(20)30290-9",
    "link.springer.com/article/10.1007/s00270-019-02316-4",
    "link.springer.com/article/10.1007/s00270-025-04077-9",
    "link.springer.com/article/10.1186/s41747-025-00607-9",
-   "pubmed.ncbi.nlm.nih.gov/32750212",
-   "pubmed.ncbi.nlm.nih.gov/33166497",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "pubmed.ncbi.nlm.nih.gov/32750212"
   ],
   "ror": "03xjwb503",
   "stad": "Gif-sur-Yvette",
@@ -7725,7 +7728,7 @@
    "A5102829774"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1245/s10434-021-10501-4",
    "link.springer.com/article/10.1245/s10434-024-16181-0"
   ],
@@ -8381,10 +8384,12 @@
    "Université Paris-Est Créteil"
   ],
   "personen": [
+   "A5007684263",
    "A5087256137"
   ],
   "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "doi.org/10.1016/s1470-2045(17)30683-6",
+   "doi.org/10.1016/s2468-1253(20)30290-9"
   ],
   "ror": "0268ecp52",
   "stad": "Champs-sur-Marne",
@@ -8473,9 +8478,9 @@
    "A5136351273"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
-   "link.springer.com/article/10.1186/s13014-024-02413-w",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "link.springer.com/article/10.1186/s13014-024-02413-w"
   ],
   "ror": "02a8bt934",
   "stad": "Melbourne",
@@ -8552,8 +8557,8 @@
    "A5012629212"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "03zzzks34",
   "stad": "Liverpool",
@@ -8810,6 +8815,7 @@
   "kaarten": [
    "crc-ablatie",
    "crc-tare",
+   "hcc-tare",
    "ire-pancreas",
    "rcc-ablatie"
   ],
@@ -8821,6 +8827,10 @@
   "onderdelen": [],
   "personen": [
    "A5001010553",
+   "A5006812658",
+   "A5007221089",
+   "A5008360462",
+   "A5012850918",
    "A5015076780",
    "A5016173075",
    "A5017926406",
@@ -8830,13 +8840,18 @@
    "A5038546625",
    "A5046583627",
    "A5048828096",
+   "A5050153421",
    "A5050447247",
+   "A5051854606",
+   "A5052143928",
    "A5055152908",
    "A5055156828",
    "A5057557133",
    "A5059373658",
    "A5060058983",
+   "A5061897888",
    "A5069459582",
+   "A5071946143",
    "A5074670723",
    "A5076365438",
    "A5076399682",
@@ -8845,10 +8860,11 @@
   ],
   "publicaties": [
    "doi.org/10.1016/s1470-2045(24)00660-0",
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
+   "doi.org/10.1148/radiol.211806",
    "doi.org/10.1200/jco.2010.28.5643",
-   "doi.org/10.3390/curroncol32100574",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.3390/curroncol32100574"
   ],
   "ror": "00xmkp704",
   "stad": "Ghent",
@@ -8931,8 +8947,8 @@
    "A5111953697"
   ],
   "publicaties": [
-   "doi.org/10.1016/s2468-1253(17)30156-5",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "doi.org/10.1007/s00270-009-9711-7",
+   "doi.org/10.1016/s2468-1253(17)30156-5"
   ],
   "ror": "03jrh3t05",
   "stad": "Exeter",
@@ -8963,10 +8979,10 @@
    "A5090988949"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
    "doi.org/10.1016/s2213-2600(18)30288-1",
-   "jamanetwork.com/journals/jama/fullarticle/2664042",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "jamanetwork.com/journals/jama/fullarticle/2664042"
   ],
   "ror": "037405308",
   "stad": "Brisbane",
@@ -8996,26 +9012,32 @@
   "kaarten": [
    "biopsie",
    "crc-ablatie",
+   "crc-tare",
    "hcc-tace"
   ],
   "land": "GB",
   "leden": [
    "I2801316944",
+   "I4210106471",
    "I4210135017"
   ],
   "naam": "Cancer Research UK",
   "onderdelen": [
+   "CRUK/MRC Oxford Institute for Radiation Oncology",
    "Cancer Research UK Clinical Trials Unit"
   ],
   "personen": [
    "A5009972599",
+   "A5010037506",
    "A5019134004",
+   "A5024881638",
    "A5040106089",
    "A5056339622",
    "A5079383798",
    "A5109383144"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1016/s2468-1253(17)30156-5",
    "doi.org/10.1093/jnci/djx015",
    "link.springer.com/article/10.1007/s00330-022-09011-y"
@@ -9098,6 +9120,29 @@
   ],
   "ror": "019xm3p48",
   "stad": "Seoul",
+  "type": "government"
+ },
+ "I2801453606": {
+  "kaarten": [
+   "crc-tare"
+  ],
+  "land": "AU",
+  "leden": [
+   "I42131985"
+  ],
+  "naam": "Australian Government",
+  "onderdelen": [
+   "National Health and Medical Research Council"
+  ],
+  "personen": [
+   "A5021336715",
+   "A5023743013"
+  ],
+  "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6"
+  ],
+  "ror": "0314h5y94",
+  "stad": "Canberra",
   "type": "government"
  },
  "I2801498763": {
@@ -9336,17 +9381,17 @@
   ],
   "publicaties": [
    "academic.oup.com/bjr/article/98/1170/828/7997703",
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
    "doi.org/10.1016/j.esmoop.2025.105508",
+   "doi.org/10.1016/s2468-1253(20)30290-9",
    "doi.org/10.1093/jnci/djx015",
    "link.springer.com/article/10.1007/s00270-019-02316-4",
    "link.springer.com/article/10.1007/s00270-025-04077-9",
    "link.springer.com/article/10.1186/s41747-025-00607-9",
    "pubmed.ncbi.nlm.nih.gov/25688058",
    "pubmed.ncbi.nlm.nih.gov/32151777",
-   "pubmed.ncbi.nlm.nih.gov/33166497",
    "pubs.rsna.org/doi/abs/10.1148/rycan.2021200101",
-   "pubs.rsna.org/doi/full/10.1148/rycan.2021200101",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "pubs.rsna.org/doi/full/10.1148/rycan.2021200101"
   ],
   "ror": "0321g0743",
   "stad": "Villejuif",
@@ -9444,10 +9489,10 @@
   "publicaties": [
    "ascopost.com/news/march-2026/metastatic-uveal-melanoma-nivoluma-and-ipilimumab-plus-percutaneous-hepatic-perfusion",
    "doi.org/10.1016/j.hpb.2023.09.012",
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "doi.org/10.1016/s1470-2045(24)00660-0",
    "doi.org/10.1016/s2468-1253(18)30234-6",
-   "doi.org/10.1245/s10434-020-08258-3",
-   "pubmed.ncbi.nlm.nih.gov/42331230"
+   "doi.org/10.1245/s10434-020-08258-3"
   ],
   "ror": "018906e22",
   "stad": "Rotterdam",
@@ -9531,7 +9576,7 @@
    "A5067776208"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "jnm.snmjournals.org/content/63/5/679"
   ],
   "ror": "013czdx64",
@@ -9633,10 +9678,10 @@
    "A5086532553"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "link.springer.com/article/10.1007/s00270-023-03391-4",
    "link.springer.com/article/10.1007/s00270-023-03657-x",
    "link.springer.com/article/10.1007/s44343-026-00035-5",
-   "pubmed.ncbi.nlm.nih.gov/19908093",
    "pubmed.ncbi.nlm.nih.gov/29503247"
   ],
   "ror": "05a353079",
@@ -9755,6 +9800,7 @@
   "kaarten": [
    "bc-lever",
    "crc-ire",
+   "crc-tare",
    "effusie-drainage",
    "tumorbloeding",
    "vertebroplastiek"
@@ -9770,14 +9816,17 @@
   ],
   "personen": [
    "A5011966344",
+   "A5029557586",
    "A5029704997",
    "A5035539374",
    "A5036979571",
    "A5042879806",
+   "A5058848268",
    "A5075850776",
    "A5109072494"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1056/nejmoa1716883",
    "link.springer.com/article/10.1007/s00270-013-0624-0",
    "link.springer.com/article/10.1186/s13017-019-0223-8",
@@ -9888,11 +9937,11 @@
    "A5113596862"
   ],
   "publicaties": [
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
    "doi.org/10.1097/sla.0000000000002511",
    "doi.org/10.1111/bjd.15340",
    "ncbi.nlm.nih.gov/pmc/articles/pmc10414734",
-   "pubmed.ncbi.nlm.nih.gov/25636672",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "pubmed.ncbi.nlm.nih.gov/25636672"
   ],
   "ror": "05bpbnx46",
   "stad": "Copenhagen",
@@ -10080,10 +10129,10 @@
   ],
   "publicaties": [
    "brieflands.com/journals/ijradiology/articles/129097",
+   "doi.org/10.1001/jamaoto.2024.3229",
    "doi.org/10.1089/thy.2021.0100",
    "doi.org/10.1148/radiol.243254",
    "doi.org/10.1186/s12916-026-04767-2",
-   "jamanetwork.com/journals/jamaotolaryngology/fullarticle/2825771",
    "jamanetwork.com/journals/jamasurgery/fullarticle/2810897",
    "link.springer.com/article/10.1007/s00330-024-11326-x",
    "pubs.rsna.org/doi/10.1148/radiol.220661",
@@ -10181,24 +10230,6 @@
   "stad": "Salt Lake City",
   "type": "healthcare"
  },
- "I2803035300": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "IE",
-  "leden": [
-   "I2803035300"
-  ],
-  "naam": "Tallaght University Hospital",
-  "onderdelen": [],
-  "personen": [],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "01fvmtt37",
-  "stad": "Dublin",
-  "type": "healthcare"
- },
  "I28166907": {
   "kaarten": [
    "conduit-enkelj",
@@ -10273,9 +10304,9 @@
    "A5112689629"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "ascopost.com/issues/november-25-2021/for-liver-metastases-transarterial-radioembolization-with-yttrium-90-plus-chemotherapy-may-delay-disease-progression",
    "doi.org/10.1016/s2468-1253(17)30156-5",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
    "link.springer.com/article/10.1245/s10434-025-17231-x"
@@ -10497,6 +10528,7 @@
    "academic.oup.com/oncolo/article/29/8/681/7710649",
    "doi.org/10.1007/s00259-022-05774-0",
    "doi.org/10.1016/j.hpb.2023.09.012",
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "doi.org/10.1016/s1470-2045(24)00660-0",
    "doi.org/10.1093/bjr/tqag282",
    "doi.org/10.1093/jnci/djx015",
@@ -10508,8 +10540,7 @@
    "nature.com/articles/s41591-026-04280-2",
    "pubmed.ncbi.nlm.nih.gov/28807245",
    "pubmed.ncbi.nlm.nih.gov/30603975",
-   "pubmed.ncbi.nlm.nih.gov/35263662",
-   "pubmed.ncbi.nlm.nih.gov/42331230"
+   "pubmed.ncbi.nlm.nih.gov/35263662"
   ],
   "ror": "0575yy874",
   "stad": "Utrecht",
@@ -10534,8 +10565,8 @@
    "A5069821135"
   ],
   "publicaties": [
-   "link.springer.com/article/10.1007/s00270-026-04482-8",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "doi.org/10.1007/s00270-009-9711-7",
+   "link.springer.com/article/10.1007/s00270-026-04482-8"
   ],
   "ror": "02ppyfa04",
   "stad": "Lille",
@@ -10561,8 +10592,8 @@
    "A5027939495"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "link.springer.com/article/10.1007/s00270-026-04482-8",
-   "pubmed.ncbi.nlm.nih.gov/19908093",
    "pubmed.ncbi.nlm.nih.gov/25688058"
   ],
   "ror": "05qsjq305",
@@ -10689,9 +10720,9 @@
    "A5082272086"
   ],
   "publicaties": [
+   "doi.org/10.1016/j.ejcsup.2006.08.002",
    "doi.org/10.1016/j.ejso.2012.08.016",
-   "doi.org/10.1111/ddg.14699",
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "doi.org/10.1111/ddg.14699"
   ],
   "ror": "00y5zsg21",
   "stad": "Ljubljana",
@@ -10857,10 +10888,10 @@
    "A5109662935"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
    "link.springer.com/article/10.1007/s00432-013-1564-4",
-   "pubmed.ncbi.nlm.nih.gov/18565793",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "pubmed.ncbi.nlm.nih.gov/18565793"
   ],
   "ror": "03r8z3t63",
   "stad": "Sydney",
@@ -10891,6 +10922,7 @@
  },
  "I32597200": {
   "kaarten": [
+   "hcc-tare",
    "ire-pancreas"
   ],
   "land": "BE",
@@ -10900,9 +10932,12 @@
   "naam": "Ghent University",
   "onderdelen": [],
   "personen": [
+   "A5015076780",
+   "A5041843585",
    "A5117605251"
   ],
   "publicaties": [
+   "doi.org/10.1148/radiol.211806",
    "doi.org/10.3390/curroncol32100574"
   ],
   "ror": "00cv9y106",
@@ -11080,10 +11115,12 @@
  },
  "I34931013": {
   "kaarten": [
+   "crc-tare",
    "effusie-drainage"
   ],
   "land": "GB",
   "leden": [
+   "I34931013",
    "I4210088942"
   ],
   "naam": "National Institute for Health and Care Research",
@@ -11091,9 +11128,12 @@
    "NIHR Oxford Biomedical Research Centre"
   ],
   "personen": [
+   "A5010037506",
+   "A5024881638",
    "A5059272486"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1056/nejmoa1716883"
   ],
   "ror": "0187kwz08",
@@ -11339,6 +11379,7 @@
  },
  "I40120149": {
   "kaarten": [
+   "crc-tare",
    "effusie-drainage"
   ],
   "land": "GB",
@@ -11348,10 +11389,23 @@
   "naam": "University of Oxford",
   "onderdelen": [],
   "personen": [
+   "A5002251709",
+   "A5010037506",
+   "A5024881638",
+   "A5027337947",
+   "A5035418368",
    "A5048009571",
-   "A5059272486"
+   "A5052024539",
+   "A5052823826",
+   "A5054312745",
+   "A5054546157",
+   "A5059272486",
+   "A5069483430",
+   "A5081023613",
+   "A5108098384"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1056/nejmoa1716883"
   ],
   "ror": "052gg0110",
@@ -11654,8 +11708,8 @@
    "A5085333470"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1007/s00270-022-03152-9",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1007/s00432-013-1564-4"
   ],
   "ror": "000ed3w25",
@@ -12156,8 +12210,8 @@
    "A5152783466"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
-   "doi.org/10.1016/s0140-6736(24)02551-0"
+   "doi.org/10.1016/s0140-6736(24)02551-0",
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "00ab9fg88",
   "stad": "Moscow",
@@ -12328,26 +12382,38 @@
   "land": "FR",
   "leden": [
    "I4210093292",
+   "I4210112060",
+   "I4210143740",
    "I4210147545"
   ],
   "naam": "Centre Hospitalier Universitaire de Montpellier",
   "onderdelen": [
-   "Hôpital Arnaud de Villeneuve"
+   "Hôpital Arnaud de Villeneuve",
+   "Hôpital Gui de Chauliac",
+   "Hôpital Saint Eloi"
   ],
   "personen": [
+   "A5006848714",
    "A5009023321",
    "A5018125034",
+   "A5030179336",
+   "A5031298889",
+   "A5039048699",
    "A5039119608",
    "A5044655520",
+   "A5052064056",
    "A5052819937",
    "A5075498264",
-   "A5106405337"
+   "A5086264224",
+   "A5106405337",
+   "A5162487444"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30683-6",
+   "doi.org/10.1016/s2468-1253(20)30290-9",
    "link.springer.com/article/10.1007/s00270-011-0310-z",
    "pubmed.ncbi.nlm.nih.gov/29503247",
-   "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "00mthsf17",
   "stad": "Montpellier",
@@ -12764,13 +12830,21 @@
   "personen": [
    "A5000128417",
    "A5003233395",
+   "A5007684263",
+   "A5009242334",
+   "A5009481588",
    "A5012882107",
+   "A5015037000",
    "A5016344773",
    "A5016647542",
+   "A5018129015",
+   "A5018736127",
    "A5020985866",
    "A5021485424",
    "A5023383248",
+   "A5024180743",
    "A5025554009",
+   "A5027865128",
    "A5029727859",
    "A5038626624",
    "A5040499391",
@@ -12780,11 +12854,15 @@
    "A5048632906",
    "A5054436603",
    "A5057034038",
+   "A5059508363",
    "A5061500879",
    "A5062577821",
    "A5064369229",
    "A5064914239",
    "A5066083328",
+   "A5069897904",
+   "A5070371776",
+   "A5077306340",
    "A5079013335",
    "A5079979267",
    "A5079992976",
@@ -12792,18 +12870,26 @@
    "A5081798624",
    "A5083719549",
    "A5086532553",
+   "A5086562558",
    "A5086885079",
    "A5087256137",
+   "A5103738370",
+   "A5106033733",
    "A5106145016",
    "A5107441933",
    "A5107639931",
    "A5109789704",
    "A5110184932",
-   "A5110245107"
+   "A5110245107",
+   "A5159474954"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "doi.org/10.1016/j.jhep.2019.08.006",
    "doi.org/10.1016/s0140-6736(24)02551-0",
+   "doi.org/10.1016/s1470-2045(17)30457-6",
+   "doi.org/10.1016/s1470-2045(17)30683-6",
+   "doi.org/10.1016/s2468-1253(20)30290-9",
    "doi.org/10.1093/jnci/djx015",
    "doi.org/10.1097/01.sla.0000048447.16651.7b",
    "doi.org/10.1111/liv.70332",
@@ -12813,9 +12899,7 @@
    "link.springer.com/article/10.1007/s00270-023-03657-x",
    "link.springer.com/article/10.1007/s00270-026-04482-8",
    "link.springer.com/article/10.1007/s44343-026-00035-5",
-   "pubmed.ncbi.nlm.nih.gov/19908093",
-   "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "00pg5jh14",
   "stad": "Paris",
@@ -12945,9 +13029,9 @@
    "A5112155879"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "link.springer.com/article/10.1007/s00270-022-03116-z",
-   "link.springer.com/article/10.1186/s13014-024-02413-w",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "link.springer.com/article/10.1186/s13014-024-02413-w"
   ],
   "ror": "012nkbb42",
   "stad": "Melbourne",
@@ -13086,7 +13170,8 @@
  },
  "I4210100260": {
   "kaarten": [
-   "cca-arterieel"
+   "cca-arterieel",
+   "hcc-tare"
   ],
   "land": "FR",
   "leden": [
@@ -13095,9 +13180,15 @@
   "naam": "Centre Hospitalier Régional et Universitaire de Nancy",
   "onderdelen": [],
   "personen": [
-   "A5034327378"
+   "A5012357570",
+   "A5034327378",
+   "A5106082575",
+   "A5108094290",
+   "A5110044180",
+   "A5113845374"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30683-6",
    "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "016ncsr12",
@@ -13129,14 +13220,14 @@
    "A5114337924"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1007/s00270-009-9711-7",
    "doi.org/10.1016/j.ctro.2025.101097",
    "doi.org/10.1016/j.esmoop.2025.105508",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1007/s44343-026-00039-1",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
-   "link.springer.com/article/10.1245/s10434-025-17231-x",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "link.springer.com/article/10.1245/s10434-025-17231-x"
   ],
   "ror": "01462r250",
   "stad": "Zurich",
@@ -13165,9 +13256,9 @@
    "A5113516467"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "karger.com/nen/article/96/4/294/227190",
-   "link.springer.com/article/10.1007/s00270-026-04482-8",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "link.springer.com/article/10.1007/s00270-026-04482-8"
   ],
   "ror": "01502ca60",
   "stad": "Lyon",
@@ -13190,7 +13281,7 @@
    "A5111607039"
   ],
   "publicaties": [
-   "sciencedirect.com/science/article/abs/pii/s1359634906001868"
+   "doi.org/10.1016/j.ejcsup.2006.08.002"
   ],
   "ror": "017q2rt66",
   "stad": "Cork",
@@ -13346,6 +13437,7 @@
  "I4210102047": {
   "kaarten": [
    "crc-ablatie",
+   "crc-tare",
    "ire-pancreas"
   ],
   "land": "BE",
@@ -13357,12 +13449,17 @@
   "personen": [
    "A5000953666",
    "A5004617280",
+   "A5018801762",
+   "A5020551368",
+   "A5024390084",
    "A5053103753",
    "A5064708716",
+   "A5067170645",
    "A5069459582",
    "A5109377974"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1016/s1470-2045(24)00660-0",
    "doi.org/10.3390/curroncol32100574"
   ],
@@ -13389,24 +13486,6 @@
   "ror": "01jh1mm11",
   "stad": "Istanbul",
   "type": "healthcare"
- },
- "I4210103332": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "IE",
-  "leden": [
-   "I4210103332"
-  ],
-  "naam": "Cancer Trials Ireland",
-  "onderdelen": [],
-  "personen": [],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "01dpkyq75",
-  "stad": "Dublin",
-  "type": "facility"
  },
  "I4210103346": {
   "kaarten": [
@@ -13524,7 +13603,7 @@
    "A5112689629"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "014xzez86",
   "stad": "Abingdon",
@@ -13808,8 +13887,8 @@
    "A5108749774"
   ],
   "publicaties": [
-   "doi.org/10.1016/j.esmoop.2025.105508",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "doi.org/10.1007/s00270-009-9711-7",
+   "doi.org/10.1016/j.esmoop.2025.105508"
   ],
   "ror": "01m1pv723",
   "stad": "Geneva",
@@ -13892,7 +13971,6 @@
  },
  "I4210106595": {
   "kaarten": [
-   "hcc-tare",
    "leverperfusie"
   ],
   "land": "US",
@@ -13902,12 +13980,10 @@
   "naam": "Sidney Kimmel Cancer Center",
   "onderdelen": [],
   "personen": [
-   "A5034349977",
-   "A5091814701"
+   "A5034349977"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
-   "pubmed.ncbi.nlm.nih.gov/29129443"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "010h6g454",
   "stad": "Philadelphia",
@@ -13979,7 +14055,7 @@
    "A5019869973"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "01j1eb875",
   "stad": "Barcelona",
@@ -14001,7 +14077,7 @@
   ],
   "publicaties": [
    "apm.amegroups.org/article/view/112590/html",
-   "apm.amegroups.org/article/view/123283/html"
+   "doi.org/10.21037/apm-23-573"
   ],
   "ror": "01m7v2988",
   "stad": "New York",
@@ -14340,8 +14416,8 @@
    "academic.oup.com/oncolo/article/29/8/681/7710649",
    "ascopost.com/issues/november-25-2021/for-liver-metastases-transarterial-radioembolization-with-yttrium-90-plus-chemotherapy-may-delay-disease-progression",
    "doi.org/10.1007/s00259-022-05774-0",
-   "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "doi.org/10.1016/s2468-1253(20)30290-9",
+   "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "01yezas83",
   "stad": "Rennes",
@@ -14398,7 +14474,8 @@
  },
  "I4210111187": {
   "kaarten": [
-   "cca-arterieel"
+   "cca-arterieel",
+   "hcc-tare"
   ],
   "land": "FR",
   "leden": [
@@ -14407,9 +14484,15 @@
   "naam": "Centre Hospitalier Universitaire de Poitiers",
   "onderdelen": [],
   "personen": [
-   "A5040688022"
+   "A5014777738",
+   "A5015975130",
+   "A5028181447",
+   "A5040688022",
+   "A5058588231",
+   "A5061787731"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30683-6",
    "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "029s6hd13",
@@ -14455,28 +14538,6 @@
   ],
   "ror": "01h65nt31",
   "stad": "Salt Lake City",
-  "type": "healthcare"
- },
- "I4210111876": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I2801887358"
-  ],
-  "naam": "Einstein Healthcare Network",
-  "onderdelen": [
-   "Jefferson Einstein Philadelphia Hospital"
-  ],
-  "personen": [
-   "A5081885325"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "01bh2s525",
-  "stad": "Philadelphia",
   "type": "healthcare"
  },
  "I4210111998": {
@@ -14556,26 +14617,6 @@
   "stad": "Poznan",
   "type": "other"
  },
- "I4210112655": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I4210112655"
-  ],
-  "naam": "Southeast Clinical Oncology Research Consortium",
-  "onderdelen": [],
-  "personen": [
-   "A5004202609"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "024j7f958",
-  "stad": "Winston-Salem",
-  "type": "other"
- },
  "I4210112713": {
   "kaarten": [
    "rcc-ablatie"
@@ -14599,6 +14640,7 @@
  "I4210112910": {
   "kaarten": [
    "hcc-ablatie",
+   "hcc-tare",
    "rcc-ablatie"
   ],
   "land": "FR",
@@ -14608,10 +14650,19 @@
   "naam": "Centre Hospitalier Universitaire d'Angers",
   "onderdelen": [],
   "personen": [
+   "A5021098221",
+   "A5025235110",
    "A5046751920",
+   "A5048632906",
+   "A5052610504",
+   "A5054670129",
+   "A5068656298",
+   "A5071757923",
+   "A5075393352",
    "A5077349249"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30683-6",
    "link.springer.com/article/10.1007/s00270-026-04482-8",
    "pubmed.ncbi.nlm.nih.gov/29503247"
   ],
@@ -14750,7 +14801,7 @@
    "A5077251791"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "link.springer.com/article/10.1245/s10434-021-10501-4",
    "link.springer.com/article/10.1245/s10434-024-16181-0"
   ],
@@ -14936,6 +14987,7 @@
  },
  "I4210116486": {
   "kaarten": [
+   "crc-tare",
    "long-ablatie"
   ],
   "land": "AU",
@@ -14951,9 +15003,11 @@
   "personen": [
    "A5018995860",
    "A5039378096",
+   "A5047478386",
    "A5048076714"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "link.springer.com/article/10.1007/s00270-022-03116-z"
   ],
   "ror": "02p4mwa83",
@@ -15086,26 +15140,6 @@
   "stad": "Bhubaneswar",
   "type": "education"
  },
- "I4210117453": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I4210117453"
-  ],
-  "naam": "Dana-Farber Cancer Institute",
-  "onderdelen": [],
-  "personen": [
-   "A5018666301"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "02jzgtq86",
-  "stad": "Boston",
-  "type": "facility"
- },
  "I4210117499": {
   "kaarten": [
    "bc-cryo",
@@ -15203,26 +15237,6 @@
   ],
   "ror": "029wq9x81",
   "stad": "Chengdu",
-  "type": "healthcare"
- },
- "I4210118753": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I4210118753"
-  ],
-  "naam": "Heartland Cancer Research",
-  "onderdelen": [],
-  "personen": [
-   "A5040180995"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "03fg03m71",
-  "stad": "Decatur",
   "type": "healthcare"
  },
  "I4210119015": {
@@ -15391,8 +15405,8 @@
    "A5160350544"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "02cyrpr98",
   "stad": "Newcastle",
@@ -15481,26 +15495,6 @@
   ],
   "ror": "02gm5zw39",
   "stad": "Aachen",
-  "type": "healthcare"
- },
- "I4210121012": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I4210121012"
-  ],
-  "naam": "Regional Cancer Center",
-  "onderdelen": [],
-  "personen": [
-   "A5031189394"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "02h5f8v93",
-  "stad": "Erie",
   "type": "healthcare"
  },
  "I4210121067": {
@@ -15615,7 +15609,7 @@
    "A5112689629"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "02ryc4y44",
   "stad": "Stevenage",
@@ -16744,7 +16738,7 @@
    "A5102011472"
   ],
   "publicaties": [
-   "jamanetwork.com/journals/jamaotolaryngology/fullarticle/2825771"
+   "doi.org/10.1001/jamaoto.2024.3229"
   ],
   "ror": "039713658",
   "stad": "Beijing",
@@ -17046,7 +17040,7 @@
    "A5110680781"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-013-3127-y",
    "doi.org/10.21037/tcr-2025-1726",
    "link.springer.com/article/10.1245/s10434-015-4968-3"
@@ -17503,7 +17497,8 @@
  },
  "I4210138551": {
   "kaarten": [
-   "bc-lever"
+   "bc-lever",
+   "crc-tare"
   ],
   "land": "DE",
   "leden": [
@@ -17512,9 +17507,11 @@
   "naam": "University Hospital Magdeburg",
   "onderdelen": [],
   "personen": [
-   "A5046852939"
+   "A5046852939",
+   "A5057700552"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "link.springer.com/article/10.1007/s44343-026-00039-1"
   ],
   "ror": "03m04df46",
@@ -17724,7 +17721,7 @@
    "A5086477206"
   ],
   "publicaties": [
-   "jamanetwork.com/journals/jamaotolaryngology/fullarticle/2825771",
+   "doi.org/10.1001/jamaoto.2024.3229",
    "pubs.rsna.org/doi/10.1148/radiol.220661"
   ],
   "ror": "055w74b96",
@@ -18416,8 +18413,8 @@
    "A5065206614"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "04kbz1397",
   "stad": "Waratah",
@@ -18550,14 +18547,18 @@
    "A5048009571",
    "A5051595729",
    "A5059272486",
+   "A5060994391",
    "A5062875482",
    "A5067778141",
+   "A5072891727",
    "A5080059869",
+   "A5103693066",
    "A5109065711",
    "A5111526215"
   ],
   "publicaties": [
    "ascopost.com/issues/november-25-2021/for-liver-metastases-transarterial-radioembolization-with-yttrium-90-plus-chemotherapy-may-delay-disease-progression",
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "doi.org/10.1056/nejmoa1716883",
    "pubmed.ncbi.nlm.nih.gov/24698196"
   ],
@@ -18768,6 +18769,7 @@
  },
  "I4210150365": {
   "kaarten": [
+   "hcc-tare",
    "rcc-ablatie"
   ],
   "land": "FR",
@@ -18777,9 +18779,14 @@
   "naam": "Institut Paoli-Calmettes",
   "onderdelen": [],
   "personen": [
-   "A5009497129"
+   "A5000729677",
+   "A5009497129",
+   "A5079660535",
+   "A5090701850",
+   "A5112525327"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30683-6",
    "link.springer.com/article/10.1007/s00270-026-04482-8"
   ],
   "ror": "04s3t1g37",
@@ -18804,7 +18811,7 @@
    "A5074975947"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1111/bjd.15340",
    "pubmed.ncbi.nlm.nih.gov/30537762"
   ],
@@ -18974,6 +18981,7 @@
    "doi.org/10.1007/s00330-014-3259-x",
    "doi.org/10.1016/j.hpb.2023.09.012",
    "doi.org/10.1016/j.jhep.2019.08.006",
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "doi.org/10.1016/j.jvir.2024.08.021",
    "doi.org/10.1016/s1470-2045(24)00660-0",
    "doi.org/10.1016/s2468-1253(18)30234-6",
@@ -18986,7 +18994,6 @@
    "link.springer.com/article/10.1007/s00270-018-1959-3",
    "link.springer.com/article/10.1007/s11912-022-01248-6",
    "pmc.ncbi.nlm.nih.gov/articles/pmc8382618",
-   "pubmed.ncbi.nlm.nih.gov/42331230",
    "pubs.rsna.org/doi/abs/10.1148/radiol.2016152835",
    "pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
    "pubs.rsna.org/doi/full/10.1148/radiol.2021203089"
@@ -19009,7 +19016,7 @@
    "A5041838173"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "05hmfw828",
   "stad": "Nice",
@@ -19279,8 +19286,8 @@
    "A5085333470"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
-   "doi.org/10.1007/s00270-022-03152-9"
+   "doi.org/10.1007/s00270-022-03152-9",
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "04fw0fr46",
   "stad": "Sydney",
@@ -19357,7 +19364,7 @@
    "A5135782961"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1093/oncolo/oyag152",
    "doi.org/10.2214/ajr.21.26551"
   ],
@@ -19515,8 +19522,8 @@
    "A5109902217"
   ],
   "publicaties": [
-   "link.springer.com/article/10.1007/s44343-025-00022-2",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "link.springer.com/article/10.1007/s44343-025-00022-2"
   ],
   "ror": "050b31k83",
   "stad": "Newcastle",
@@ -19565,8 +19572,8 @@
    "A5083475521"
   ],
   "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "doi.org/10.1016/s2468-1253(20)30290-9",
+   "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "05qec5a53",
   "stad": "Rennes",
@@ -19756,8 +19763,8 @@
    "A5031780293"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "04t908e09",
   "stad": "Heidelberg",
@@ -20003,28 +20010,6 @@
   "stad": "Cairo",
   "type": "government"
  },
- "I4210160856": {
-  "kaarten": [
-   "hcc-tare"
-  ],
-  "land": "US",
-  "leden": [
-   "I4390039352"
-  ],
-  "naam": "UC Davis Health",
-  "onderdelen": [
-   "UC Davis Comprehensive Cancer Center"
-  ],
-  "personen": [
-   "A5036091074"
-  ],
-  "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/29129443"
-  ],
-  "ror": "05q8kyc69",
-  "stad": "Sacramento",
-  "type": "healthcare"
- },
  "I4210161186": {
   "kaarten": [
    "bc-lever"
@@ -20083,8 +20068,8 @@
    "A5038546625"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "059wkzj26",
   "stad": "Maastricht",
@@ -20196,7 +20181,6 @@
  "I4210162197": {
   "kaarten": [
    "crc-tare",
-   "hcc-tare",
    "long-ablatie",
    "net-embolisatie"
   ],
@@ -20214,14 +20198,12 @@
    "A5018663815",
    "A5025973149",
    "A5055804266",
-   "A5062894702",
    "A5072149523",
    "A5100629175"
   ],
   "publicaties": [
    "doi.org/10.1148/radiol.220387",
    "pubmed.ncbi.nlm.nih.gov/26096694",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubmed.ncbi.nlm.nih.gov/35232410"
   ],
   "ror": "05grhsk96",
@@ -20283,8 +20265,8 @@
    "A5080500724"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "04scfb908",
   "stad": "Melbourne",
@@ -20442,10 +20424,10 @@
    "A5080570461"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-009-9711-7",
    "doi.org/10.1016/j.ejso.2021.05.004",
    "doi.org/10.1016/j.jhep.2019.08.006",
-   "link.springer.com/article/10.1007/s10585-025-10350-5",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "link.springer.com/article/10.1007/s10585-025-10350-5"
   ],
   "ror": "05xrcj819",
   "stad": "Pisa",
@@ -20832,9 +20814,9 @@
    "A5042941825"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(26)00091-4",
    "doi.org/10.1016/s1470-2045(26)00170-1",
-   "doi.org/10.1016/s2213-2600(18)30288-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s2213-2600(18)30288-1"
   ],
   "ror": "02r40rn49",
   "stad": "Adelaide",
@@ -21278,8 +21260,8 @@
    "A5042941825"
   ],
   "publicaties": [
-   "doi.org/10.1016/s2213-2600(18)30288-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s2213-2600(18)30288-1"
   ],
   "ror": "028g18b61",
   "stad": "Adelaide",
@@ -21428,6 +21410,26 @@
   "ror": "04gy4yr85",
   "stad": "Tutzing",
   "type": "company"
+ },
+ "I4405268258": {
+  "kaarten": [
+   "crc-tare"
+  ],
+  "land": "US",
+  "leden": [
+   "I4405268258"
+  ],
+  "naam": "Penn State Cancer Institute",
+  "onderdelen": [],
+  "personen": [
+   "A5056264200"
+  ],
+  "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6"
+  ],
+  "ror": "00bzx1854",
+  "stad": "Hershey",
+  "type": "healthcare"
  },
  "I4405268762": {
   "kaarten": [
@@ -21805,6 +21807,7 @@
  "I47508984": {
   "kaarten": [
    "cca-biliair",
+   "crc-tare",
    "net-embolisatie",
    "vcs-stent"
   ],
@@ -21816,11 +21819,13 @@
   "onderdelen": [],
   "personen": [
    "A5037866267",
+   "A5063738443",
    "A5063926894",
    "A5073394891",
    "A5113006072"
   ],
   "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6",
    "link.springer.com/article/10.1007/s00270-022-03178-z",
    "link.springer.com/article/10.1007/s00270-026-04461-z",
    "pubmed.ncbi.nlm.nih.gov/30603975"
@@ -21922,9 +21927,9 @@
    "A5123531916"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "americanjir.com/management-of-hemoptysis-with-bronchial-artery-embolization-benign-versus-malignant-indications",
    "doi.org/10.1016/j.jvir.2017.07.026",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-013-3127-y",
    "doi.org/10.2214/ajr.21.26551",
    "ncbi.nlm.nih.gov/books/nbk66341",
@@ -22047,9 +22052,9 @@
    "A5081302342"
   ],
   "publicaties": [
+   "doi.org/10.1016/j.jhep.2026.06.022",
    "doi.org/10.2214/ajr.24.31392",
-   "link.springer.com/article/10.1245/s10434-025-18991-2",
-   "pubmed.ncbi.nlm.nih.gov/42331230"
+   "link.springer.com/article/10.1245/s10434-025-18991-2"
   ],
   "ror": "022kthw22",
   "stad": "Rochester",
@@ -22170,8 +22175,8 @@
    "A5090426039"
   ],
   "publicaties": [
-   "pubmed.ncbi.nlm.nih.gov/31670746",
-   "pubmed.ncbi.nlm.nih.gov/33166497"
+   "doi.org/10.1016/s2468-1253(20)30290-9",
+   "pubmed.ncbi.nlm.nih.gov/31670746"
   ],
   "ror": "015m7wh34",
   "stad": "Rennes",
@@ -22192,8 +22197,8 @@
    "A5110271370"
   ],
   "publicaties": [
-   "doi.org/10.1016/s1470-2045(26)00170-1",
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4",
+   "doi.org/10.1016/s1470-2045(26)00170-1"
   ],
   "ror": "02bfwt286",
   "stad": "Melbourne",
@@ -22948,8 +22953,8 @@
    "A5108267461"
   ],
   "publicaties": [
-   "jnm.snmjournals.org/content/57/4/517",
-   "pubmed.ncbi.nlm.nih.gov/19908093"
+   "doi.org/10.1007/s00270-009-9711-7",
+   "jnm.snmjournals.org/content/57/4/517"
   ],
   "ror": "05n3x4p02",
   "stad": "Vienna",
@@ -23076,7 +23081,7 @@
    "A5109964749"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-015-5034-x"
   ],
   "ror": "00hj8s172",
@@ -23097,7 +23102,7 @@
    "A5103864810"
   ],
   "publicaties": [
-   "thelancet.com/journals/lanonc/article/piis1470-2045(26)00091-4/abstract"
+   "doi.org/10.1016/s1470-2045(26)00091-4"
   ],
   "ror": "00eae9z71",
   "stad": "Newcastle",
@@ -23142,9 +23147,9 @@
    "A5088840004"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "cvirendovasc.springeropen.com/articles/10.1186/s42155-025-00537-y",
    "doi.org/10.1016/j.ctro.2025.101097",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1245/s10434-020-08258-3",
    "link.springer.com/article/10.1007/s00330-025-11480-w",
    "link.springer.com/article/10.1007/s00432-025-06291-x",
@@ -23196,10 +23201,30 @@
   "stad": "Yangzhou",
   "type": "education"
  },
+ "I79510175": {
+  "kaarten": [
+   "crc-tare"
+  ],
+  "land": "GB",
+  "leden": [
+   "I79510175"
+  ],
+  "naam": "Cardiff University",
+  "onderdelen": [],
+  "personen": [
+   "A5017956085",
+   "A5038552418"
+  ],
+  "publicaties": [
+   "doi.org/10.1016/s1470-2045(17)30457-6"
+  ],
+  "ror": "03kk7td41",
+  "stad": "Cardiff",
+  "type": "education"
+ },
  "I79576946": {
   "kaarten": [
-   "cca-arterieel",
-   "hcc-tare"
+   "cca-arterieel"
   ],
   "land": "US",
   "leden": [
@@ -23208,12 +23233,10 @@
   "naam": "University of Pennsylvania",
   "onderdelen": [],
   "personen": [
-   "A5021772683",
-   "A5076698606"
+   "A5021772683"
   ],
   "publicaties": [
-   "doi.org/10.1001/jamaoncol.2019.3718",
-   "pubmed.ncbi.nlm.nih.gov/29129443"
+   "doi.org/10.1001/jamaoncol.2019.3718"
   ],
   "ror": "00b30xv10",
   "stad": "Philadelphia",
@@ -23347,8 +23370,8 @@
    "A5112280005"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1016/j.ctro.2025.101097",
+   "doi.org/10.1056/nejmoa2103485",
    "pubmed.ncbi.nlm.nih.gov/32750212"
   ],
   "ror": "04t0gwh46",
@@ -23360,6 +23383,7 @@
    "bc-lever",
    "biopsie",
    "crc-ablatie",
+   "crc-tare",
    "ect",
    "hcc-tace",
    "hcc-tare",
@@ -23387,6 +23411,7 @@
    "A5022356274",
    "A5025435200",
    "A5028331235",
+   "A5028938155",
    "A5033334588",
    "A5037412930",
    "A5040933004",
@@ -23420,11 +23445,12 @@
    "A5123531916"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
    "doi.org/10.1002/hep.24451",
    "doi.org/10.1016/j.ejso.2024.108619",
    "doi.org/10.1016/j.esmoop.2025.105508",
    "doi.org/10.1016/j.jhep.2019.08.006",
+   "doi.org/10.1016/s1470-2045(17)30457-6",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1111/bjd.15340",
    "doi.org/10.1111/ddg.14699",
    "doi.org/10.2214/ajr.21.26551",
@@ -23669,7 +23695,6 @@
   "kaarten": [
    "crc-ablatie",
    "hcc-ablatie",
-   "hcc-tare",
    "ire-pancreas"
   ],
   "land": "US",
@@ -23680,15 +23705,13 @@
   "onderdelen": [],
   "personen": [
    "A5011774358",
-   "A5050185260",
    "A5100434352",
    "A5105911688"
   ],
   "publicaties": [
    "doi.org/10.1200/jco-26-01003",
    "doi.org/10.21037/tcr-2025-1726",
-   "doi.org/10.31744/einstein_journal/2026rw1656",
-   "pubmed.ncbi.nlm.nih.gov/29129443"
+   "doi.org/10.31744/einstein_journal/2026rw1656"
   ],
   "ror": "05byvp690",
   "stad": "Dallas",
@@ -24181,7 +24204,7 @@
    "A5080404941"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf",
+   "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1097/sla.0000000000001441",
    "doi.org/10.1148/radiol.220387",
    "link.springer.com/article/10.1007/s00270-016-1400-8",
@@ -24206,7 +24229,7 @@
    "A5028034211"
   ],
   "publicaties": [
-   "accessdata.fda.gov/drugsatfda_docs/nda/2022/761228orig1s000multidiscipliner.pdf"
+   "doi.org/10.1056/nejmoa2103485"
   ],
   "ror": "02495e989",
   "stad": "Louvain-la-Neuve",
@@ -24214,6 +24237,7 @@
  },
  "I95793202": {
   "kaarten": [
+   "crc-tare",
    "hcc-tare"
   ],
   "land": "DE",
@@ -24224,10 +24248,12 @@
   "onderdelen": [],
   "personen": [
    "A5046852939",
-   "A5048446588"
+   "A5048446588",
+   "A5057700552"
   ],
   "publicaties": [
-   "doi.org/10.1016/j.jhep.2019.08.006"
+   "doi.org/10.1016/j.jhep.2019.08.006",
+   "doi.org/10.1016/s1470-2045(17)30457-6"
   ],
   "ror": "00ggpsq73",
   "stad": "Magdeburg",
@@ -24245,12 +24271,10 @@
   "land": "US",
   "leden": [
    "I4210137306",
-   "I4390039303",
    "I97018004"
   ],
   "naam": "Stanford University",
   "onderdelen": [
-   "Stanford Cancer Institute",
    "Stanford Medicine"
   ],
   "personen": [
@@ -24259,7 +24283,6 @@
    "A5025180096",
    "A5026345745",
    "A5026870436",
-   "A5035640724",
    "A5036536034",
    "A5043621616",
    "A5045051542",
@@ -24282,7 +24305,6 @@
    "link.springer.com/article/10.1007/s00432-025-06291-x",
    "link.springer.com/article/10.1245/s10434-024-15293-x",
    "link.springer.com/article/10.1245/s10434-025-17231-x",
-   "pubmed.ncbi.nlm.nih.gov/29129443",
    "pubmed.ncbi.nlm.nih.gov/30603975",
    "pubmed.ncbi.nlm.nih.gov/35232410",
    "pubmed.ncbi.nlm.nih.gov/41580092"
