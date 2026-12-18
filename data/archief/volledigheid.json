@@ -1,0 +1,3105 @@
+{
+ "bijgewerkt": "2026-12-18",
+ "uitleg": "recall = deel van de relevante studies uit de referenties van meta-analyses en uit artikelen die RCT's citeren, dat onze zoekvraag al vond. Onder 0,9: zoekvraag of tijdschriftenlijst verbreden.",
+ "kaarten": {
+  "adrenal-ablatie": {
+   "meta_analyses": 10,
+   "rcts": 1,
+   "relevant_via_sneeuwbal": 28,
+   "al_gevonden": 24,
+   "recall": 0.86,
+   "gemist": [
+    {
+     "doi": "10.1183/13993003.congress-2019.pa376",
+     "titel": "Computed tomography-guided radiofrequency ablation and microwave ablation of non-small cell lung cancer metastases: Safety and efficacy in a real-world cohort",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3760/cma.j.issn.1004-4477.2020.02.009",
+     "titel": "Efficiency and safety of percutaneous ultrasound-guided radiofrequency ablation for right adrenal metastases from hepatocellular carcinoma",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.5812/iranjradiol.113389",
+     "titel": "Computed Tomography-Guided Cryoablation for Adrenal Metastasis Secondary to Non-small-cell Lung Cancer",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/s0140-6736(24)02755-7",
+     "titel": "Endoscopic, ultrasound-guided, radiofrequency ablation of aldosterone-producing adenomas (FABULAS): a UK, multicentre, prospective, proof-of-concept trial",
+     "jaar": 2025,
+     "opzet": "prosp",
+     "niveau": "A"
+    }
+   ]
+  },
+  "bc-cryo": {
+   "meta_analyses": 26,
+   "rcts": 18,
+   "relevant_via_sneeuwbal": 52,
+   "al_gevonden": 50,
+   "recall": 0.96,
+   "gemist": [
+    {
+     "doi": "10.1016/j.jamcollsurg.2017.07.538",
+     "titel": "Radiofrequency Ablation for Early-Stage Breast Cancer: Results from Five Years of Follow-Up in a Prospective Multicenter Study",
+     "jaar": 2017,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1245/s10434-023-14381-8",
+     "titel": "ASO Visual Abstract: Cryoablation Allows the Ultimate De-escalation of Surgical Therapy in Select Breast Cancer Patients",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "bc-lever": {
+   "meta_analyses": 16,
+   "rcts": 1,
+   "relevant_via_sneeuwbal": 29,
+   "al_gevonden": 27,
+   "recall": 0.93,
+   "gemist": [
+    {
+     "doi": "10.5505/tjo.2019.4",
+     "titel": "Interventional Oncology: Should Interventional Radiotherapy (Brachytherapy) be Integrated into Modern Treatment Procedures?",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/mnm.0000000000001345",
+     "titel": "Yttrium-90 dosimetry and implications on tumour response and survival after radioembolisation of chemo-refractory hepatic metastases from breast cancer",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "B"
+    }
+   ]
+  },
+  "biopsie": {
+   "meta_analyses": 31,
+   "rcts": 11,
+   "relevant_via_sneeuwbal": 49,
+   "al_gevonden": 36,
+   "recall": 0.73,
+   "gemist": [
+    {
+     "doi": "10.1002/bjs.10128",
+     "titel": "Meta-analysis of the concordance of histological grade of breast cancer between core needle biopsy and surgical excision specimen",
+     "jaar": 2016,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.lungcan.2016.07.007",
+     "titel": "Re-biopsy status among non-small cell lung cancer patients in Japan: A retrospective study",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1097/md.0000000000011567",
+     "titel": "A meta-analysis supports core needle biopsy by radiologists for better histological diagnosis in soft tissue and bone sarcomas",
+     "jaar": 2018,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2018.36.15_suppl.567",
+     "titel": "Post neoadjuvant chemotherapy vacuum assisted biopsy in breast cancer: Can it determine pathologic complete response before surgery?",
+     "jaar": 2018,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2018.36.15_suppl.566",
+     "titel": "Prediction of pathologic complete response by image-guided biopsy before surgery in breast cancer with complete clinical response to neoadjuvant chemotherapy: A prospective feasibility trial.",
+     "jaar": 2018,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.21037/jtd.2019.02.48",
+     "titel": "CT-guided coaxial biopsy of malignant lung lesions: are cores from 20-gauge needle adequate for histologic diagnosis and molecular analysis?",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.21037/jtd.2019.03.20",
+     "titel": "Percutaneous transthoracic needle biopsy of the lung in the era of precision medicine",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1136/thoraxjnl-2020-216492",
+     "titel": "Pleural recurrence after transthoracic needle lung biopsy in stage I lung cancer: a systematic review and individual patient-level meta-analysis",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.2214/ajr.20.23196",
+     "titel": "Ultrasound-Guided Core Biopsy for Tissue Diagnosis in Pediatric Oncology: 16-Year Experience With 597 Biopsies",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.23750/abm.v91i8-s.9990",
+     "titel": "Imaging guided percutaneous renal biopsy: do it or not?",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1158/1538-7445.sabcs19-gs5-03",
+     "titel": "Abstract GS5-03: Diagnosing residual disease and pathologic complete response after neoadjuvant chemotherapy in breast cancer patients by image-guided vacuum-assisted breast biopsy: Results of a prospective multicenter trial",
+     "jaar": 2020,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1055/a-2511-5757",
+     "titel": "Diagnostic and safety value of ultrasound-guided transthoracic core needle biopsy for mediastinal masses: a single-center experience",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1590/s1808-185120252403298404",
+     "titel": "Epidemiological profile of spinal tumor biopsies at a referral center: results over a decade",
+     "jaar": 2025,
+     "opzet": "prosp",
+     "niveau": "A"
+    }
+   ]
+  },
+  "bot-ablatie": {
+   "meta_analyses": 34,
+   "rcts": 10,
+   "relevant_via_sneeuwbal": 80,
+   "al_gevonden": 76,
+   "recall": 0.95,
+   "gemist": [
+    {
+     "doi": "10.1148/radiol.2018181105",
+     "titel": "Fluoroscopy and Cone-Beam CT–guided Fixation by Internal Cemented Screw for Pathologic Pelvic Fractures",
+     "jaar": 2018,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.36076/ppj/2017.7.e1053",
+     "titel": "The Hopeless Case? Palliative Cryoablation and Cementoplasty Procedures for Palliation of Large Pelvic Bone Metastases",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1148/radiol.2021211100",
+     "titel": "Osteoid Osteoma: Percutaneous CT-guided Cryoablation Is a Safe, Effective, and Durable Treatment Option in Adults",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3389/fsurg.2021.626272",
+     "titel": "Management of the Cavity After Removal of Giant Cell Tumor of the Bone",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "cca-ablatie": {
+   "meta_analyses": 11,
+   "rcts": 10,
+   "relevant_via_sneeuwbal": 25,
+   "al_gevonden": 20,
+   "recall": 0.8,
+   "gemist": [
+    {
+     "doi": "10.1055/s-0036-1584002",
+     "titel": "Therapeutic options in patients with malignant biliary obstruction – a retrospective single center analyze",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.ijso.2016.05.003",
+     "titel": "Surgical treatment of intrahepatic cholangiocarcinoma: A retrospective cohort study",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.gie.2018.04.060",
+     "titel": "RADIOFREQUENCY ABLATION HAS COMPARABLE OVERALL SURVIVAL TO PHOTODYNAMIC THERAPY IN THE TREATMENT OF CHOLANGIOCARCINOMA AND AMPULLARY CARCINOMA",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.14218/jcth.2019.00036",
+     "titel": "Intrahepatic Cholangiocarcinoma and Thermal Ablation: Long-term Results of An Italian Retrospective Multicenter Study",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.31925/farmacia.2024.3.10",
+     "titel": "RFA-INDUCED ALTERATIONS IN THE EXPRESSION OF PD-1 AND CTLA-4 IN THE TUMOUR MICROENVIRONMENT pCCA: RESULTS FROM AN EXPLORATORY STUDY",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "cca-arterieel": {
+   "meta_analyses": 23,
+   "rcts": 9,
+   "relevant_via_sneeuwbal": 59,
+   "al_gevonden": 50,
+   "recall": 0.85,
+   "gemist": [
+    {
+     "doi": "10.1016/j.ejrad.2016.05.020",
+     "titel": "Comparison of Choi criteria and Response Evaluation Criteria in Solid Tumors (RECIST) for intrahepatic cholangiocarcinoma treated with glass-microspheres Yttrium-90 selective internal radiation therapy (SIRT)",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1001/jamaoncol.2019.3702",
+     "titel": "Radioembolization Plus Chemotherapy for First-line Treatment of Locally Advanced Intrahepatic Cholangiocarcinoma: A Phase 2 Clinical Trial",
+     "jaar": 2019,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/mnm.0000000000001123",
+     "titel": "Prognostic value of neutrophil-to-lymphocyte ratio and its correlation with fluorine-18-fluorodeoxyglucose metabolic parameters in intrahepatic cholangiocarcinoma submitted to 90Y-radioembolization",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.2147/ott.s202875",
+     "titel": "A pooled analysis of transarterial radioembolization with yttrium-90 microspheres for the treatment of unresectable intrahepatic cholangiocarcinoma",
+     "jaar": 2019,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/md.0000000000019276",
+     "titel": "Drug-eluting beads transarterial chemoembolization by CalliSpheres is effective and well tolerated in treating intrahepatic cholangiocarcinoma patients: A preliminary result from CTILC study",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2021.39.3_suppl.308",
+     "titel": "Real-world outcomes of patients with intrahepatic cholangiocarcinoma treated with trans-arterial radioembolization: Results from the CIRSE Registry for SIR-Spheres Therapy (CIRT), a large European prospective multi-center observational study.",
+     "jaar": 2021,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1055/a-1589-7854",
+     "titel": "S3-Leitlinie – Diagnostik und Therapie biliärer Karzinome: Langversion 2.0 – Juni 2021 – AWMF-Registernummer: 032-053OL",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3389/fbioe.2022.1112500",
+     "titel": "DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a prospective clinical study",
+     "jaar": 2023,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1093/gastro/goz074",
+     "titel": "Transarterial radioembolization with Yttrium-90: current status and future prospects",
+     "jaar": 2020,
+     "opzet": "prosp",
+     "niveau": "A"
+    }
+   ]
+  },
+  "cca-biliair": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 275,
+   "al_gevonden": 151,
+   "recall": 0.55,
+   "gemist": [
+    {
+     "doi": "10.1055/s-0036-1584002",
+     "titel": "Therapeutic options in patients with malignant biliary obstruction – a retrospective single center analyze",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.ijso.2016.05.003",
+     "titel": "Surgical treatment of intrahepatic cholangiocarcinoma: A retrospective cohort study",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1055/s-0042-116595",
+     "titel": "Safety and effectiveness of a long, partially covered metal stent for endoscopic ultrasound-guided hepaticogastrostomy in patients with malignant biliary obstruction",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/meg.0000000000000762",
+     "titel": "Higher quality of life after metal stent placement compared with plastic stent placement for malignant extrahepatic bile duct obstruction: a randomized controlled trial",
+     "jaar": 2016,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1155/2016/5249152",
+     "titel": "Advances in Therapeutic Cholangioscopy",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.18632/oncotarget.10116",
+     "titel": "Percutaneous intraductal radiofrequency ablation in the management of unresectable Bismuth types III and IV hilar cholangiocarcinoma",
+     "jaar": 2016,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.gie.2016.03.476",
+     "titel": "Endoscopic Radiofrequency Ablation for Intraductal Extension of Ampullary Neoplasms",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1038/ajg.2016.512",
+     "titel": "Plastic vs. Self-Expandable Metal Stents for Palliation in Malignant Biliary Obstruction: A Series of Meta-Analyses",
+     "jaar": 2016,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.21037/atm.2017.02.22",
+     "titel": "Endoscopic treatment for distal malignant biliary obstruction",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/md.0000000000005895",
+     "titel": "Prognostic value of inflammation-based markers in patients with recurrent malignant obstructive jaundice treated by reimplantation of biliary metal stents: A retrospective observational study",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s12029-016-9907-4",
+     "titel": "Cost Effectiveness of Metal Stents in Relieving Obstructive Jaundice in Patients with Pancreatic Cancer",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00464-016-5341-8",
+     "titel": "A prospective randomized study for efficacy of an uncovered double bare metal stent compared to a single bare metal stent in malignant biliary obstruction",
+     "jaar": 2016,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1177/2050640616686857",
+     "titel": "Emerging local ablative therapies for unresectable perihilar cholangiocarinoma: Time for re‐appraisal",
+     "jaar": 2017,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.gie.2017.03.1424",
+     "titel": "Comparison of Endoscopically Applied Radiofrequency Ablation With Stenting Versus Stenting Alone in Patients With Unresectable Malignant Biliary Obstruction: Can We Improve Our Biliary Drainage?",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2017.03.1433",
+     "titel": "Endobiliary Radiofrequency Ablation for Palliation of Malignant Biliary Stricture",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2017.03.139",
+     "titel": "Endoscopic Radiofrequency Ablation for Management of Occluded Metal Stents in Malignant Distal Biliary Obstruction",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2017.03.1471",
+     "titel": "Safety and Efficacy of Endobiliary Radiofrequency Ablation by Using a Novel RF Catheter (ELRA®) in Patients With Distal Malignant Biliary Strictures: A Single-Arm Feasibility Study",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/mcg.0000000000000948",
+     "titel": "EUS-guided Choledochoduodenostomy Versus Hepaticogastrostomy: A Systematic Review and Meta-analysis",
+     "jaar": 2017,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1186/s12876-017-0662-1",
+     "titel": "Partially covered metal stents have longer patency than uncovered and fully covered metal stents in the management of distal malignant biliary obstruction: a retrospective study",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1055/s-0043-121459",
+     "titel": "Intraductal radiofrequency ablation of an intraductal papillary mucinous neoplasia of the main pancreatic duct",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0037-1603374",
+     "titel": "Intrahepatic cholangiocellular carcinoma: stereotactic radiofrequency ablation vs. hepatic resection",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.jhep.2017.12.028",
+     "titel": "Irradiation stents vs. conventional metal stents for unresectable malignant biliary obstruction: A multicenter trial",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1002/jhbp.529",
+     "titel": "Preoperative biliary drainage adversely affects surgical outcomes in periampullary cancer: a retrospective and propensity score‐matched analysis",
+     "jaar": 2018,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.4103/eus.eus_79_17",
+     "titel": "Biliary drainage in pancreatic cancer: The endoscopic retrograde cholangiopancreatography perspective",
+     "jaar": 2017,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.gie.2018.04.060",
+     "titel": "RADIOFREQUENCY ABLATION HAS COMPARABLE OVERALL SURVIVAL TO PHOTODYNAMIC THERAPY IN THE TREATMENT OF CHOLANGIOCARCINOMA AND AMPULLARY CARCINOMA",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2018.04.1488",
+     "titel": "IS RADIOFREQUENCY ABLATION EFFECTIVE FOR NONRESECTABLE MALIGNANT BILIARY OBSTRUCTION? A META ANALYSIS",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2018.04.2287",
+     "titel": "EFFICACY OF ENDOBILIARY RADIOFREQUENCY ABLATION FOR MALIGNANT DISTAL BILIARY OBSTRUCTION: MULTICENTER EXPERIENCE OF TEMPERATURE CONTROLLED RADIOFREQUENCY ABLATION.",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1148/radiol.2018172424",
+     "titel": "Management of Biliary Strictures: State-of-the-Art Review",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1111/den.13366",
+     "titel": "Comparison of 8‐ and 10‐mm diameter fully covered self‐expandable metal stents: A multicenter prospective study in patients with distal malignant biliary obstruction",
+     "jaar": 2019,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.21294/1814-4861-2019-18-1-103-115",
+     "titel": "Therapy for hilar cholangiocarcinoma",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-0639-5285",
+     "titel": "Radiofrequency ablation for cholangiocarcinoma: it works, but how?",
+     "jaar": 2018,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1177/2050640619868367",
+     "titel": "Endoscopic papillectomy for neoplastic ampullary lesions: A systematic review with pooled analysis",
+     "jaar": 2020,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1177/1756284819855342",
+     "titel": "The efficacy of prophylactic pancreatic stents against complications of post-endoscopic papillectomy or endoscopic ampullectomy: a systematic review and meta-analysis",
+     "jaar": 2019,
+     "opzet": "meta",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1159/000500832",
+     "titel": "Local Therapy in Advanced Cholangiocarcinoma: A Review of Current Endoscopic, Medical, and Oncologic Treatment Options",
+     "jaar": 2019,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.11569/wcjd.v27.i16.1027",
+     "titel": "Comparative study of biliary stent placement by percutaneous transhepatic cholangial drainage and endoscopic retrograde cholangiopancreatography in treatment of malignant biliary obstruction",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/s1590-8658(19)30406-2",
+     "titel": "P.05.45 ENDOSCOPIC RADIOFREQUENCY ABLATION FOR EXTRAHEPATIC MALIGNANT BILIARY OBSTRUCTION: SAFETY AND EFFICACY OF A SINGLE CENTER EXPERIENCE",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0039-1681625",
+     "titel": "ENDOSCOPIC RADIOFREQUENCY ABLATION FOR EXTRAHEPATIC MALIGNANT BILIARY OBSTRUCTION: SAFETY AND EFFICACY OF A SINGLE CENTER ESPERIENCE",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.gie.2019.04.184",
+     "titel": "THE EFFICACY AND SAFETY OF ENDOSCOPIC PAPILLECTOMY COMBINED WITH ENDOBILIARY RADIOFREQUENCY ABLATION FOR AMPULLARY NEOPLASMS WITH INTRADUCTAL BILIARY EXTENSION",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2019.03.226",
+     "titel": "EVALUATION OF THE SAFETY OF ENDOSCOPIC RADIOFREQUENCY ABLATION FOR MALIGNANT BILIARY STRICTURE USING A DIGITAL PERORAL CHOLANGIOSCOPE",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2019.12.023",
+     "titel": "Optimal stent placement strategy for malignant hilar biliary obstruction: a large multicenter parallel study",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-0998-8129",
+     "titel": "Endoscopic ultrasound-guided biliary drainage for distal malignant obstruction: a systematic review and meta-analysis of randomized trials",
+     "jaar": 2019,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.14218/jcth.2019.00036",
+     "titel": "Intrahepatic Cholangiocarcinoma and Thermal Ablation: Long-term Results of An Italian Retrospective Multicenter Study",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.14309/01.ajg.0000595068.68853.59",
+     "titel": "Fire in the Hole! Role of Radiofrequency Ablation for Biliary Stent Occlusion: Prolonging the Stent Patency",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.14309/01.ajg.0000598236.50287.8b",
+     "titel": "An Old Friend in a New Neighborhood: The Presentation and Management of Intraductal Hepatocellular Carcinoma",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-1067-4213",
+     "titel": "Success of stent-in-stent deployment after intraductal radiofrequency ablation for hepatic hilar obstruction",
+     "jaar": 2019,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/md.0000000000020237",
+     "titel": "The methods of preoperative biliary drainage for resectable hilar cholangiocarcinoma patients: A protocol for systematic review and meta analysis",
+     "jaar": 2020,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1089/lap.2020.0400",
+     "titel": "Unilateral Versus Side-By-Side Metal Stenting for Malignant Hilar Biliary Obstruction: A Meta-Analysis",
+     "jaar": 2020,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1055/s-0040-1704413",
+     "titel": "CAN WE AMELIORATE THE SAFETY OF INTRADUCTAL RADIOFREQUENCY ABLATION FOR PERSISTENT DYSPLASIA AFTER ENDOSCOPIC AMPULLECTOMY?",
+     "jaar": 2020,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.cgh.2020.12.020",
+     "titel": "Superiority of Self-Expandable Metallic Stents Over Plastic Stents in Treatment of Malignant Distal Biliary Strictures",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.4103/npmj.npmj_242_20",
+     "titel": "Endoscopic management and clinical outcomes of obstructive jaundice",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s00261-020-02851-6",
+     "titel": "Irradiation stent insertion for inoperable malignant biliary obstruction: a meta-analysis of randomized controlled trials",
+     "jaar": 2020,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1186/s12876-020-01594-4",
+     "titel": "Effectiveness, safety, and factors associated with the clinical success of endoscopic biliary drainage for patients with hepatocellular carcinoma: a retrospective multicenter study",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3390/jpm11020078",
+     "titel": "Personalized Endoscopy in Complex Malignant Hilar Biliary Strictures",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.14309/01.ajg.0000705884.81602.ca",
+     "titel": "Safety and Efficacy of Radiofrequency Ablation in the Palliative Management of Malignant Biliary Strictures",
+     "jaar": 2020,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.4240/wjgs.v13.i5.493",
+     "titel": "Biliary drainage in inoperable malignant biliary distal obstruction: A systematic review and meta-analysis",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.4254/wjh.v13.i5.595",
+     "titel": "Endoscopic retrograde cholangiopancreatography drainage for palliation of malignant hilar biliary obstruction — stent-in-stent or side-by-side? A systematic review and meta-analysis",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.5114/wiitm.2021.104196",
+     "titel": "Endoscopic metal stenting for malignant hilar biliary obstruction: an update meta-analysis of unilateral versus bilateral stenting.",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.5114/wiitm.2021.105530",
+     "titel": "Insertion of I-125 seed-loaded stent for inoperable hilar cholangiocarcinoma.",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.2147/cmar.s308833",
+     "titel": "A Retrospective Study of Biliary Drainage Strategies for Patients with Malignant Hilar Biliary Strictures",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.20517/2574-1225.2021.12",
+     "titel": "Diagnosis and treatment of biliary malignancies: biopsy, cytology, cholangioscopy and stenting",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00464-021-08808-0",
+     "titel": "EUS-guided biliary drainage with LAMS for distal malignant biliary obstruction when ERCP fails: single-center retrospective study and maldeployment management",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.tige.2022.03.007",
+     "titel": "The Efficacy and Safety of Endoscopic Papillectomy Combined With Endobiliary Radiofrequency Ablation for Ampullary Neoplasms With Intraductal Biliary Extension",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.5114/wiitm.2021.112477",
+     "titel": "Side-by-side versus stent-in-stent bilateral stenting for malignant hilar biliary obstruction: a meta-analysis.",
+     "jaar": 2022,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/mcg.0000000000001512",
+     "titel": "Comparison of Biliary Drainage Techniques for Malignant Biliary Obstruction: A Systematic Review and Network Meta-analysis",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.26226/morressier.59a6b343d462b80290b540ec",
+     "titel": "A COMPARATIVE STUDY BETWEEN EUS-GUIDED BILIARY DRAINAGE AND PERCUTANEOUS BILIARY DRAINAGE IN PATIENTS WITH MALIGNANT BILIARY OBSTRUCTION AND FAILED ERCP",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0039-1681427",
+     "titel": "ENDOSCOPIC RADIOFREQUENCY ABLATION FOR PALLIATIVE TREATMENT OF HILAR CHOLANGIOCARCINOMA",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3390/diagnostics13020233",
+     "titel": "Diagnosis of Cholangiocarcinoma",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2023.03.007",
+     "titel": "Suprapapillary placement of plastic versus metal stents for malignant biliary hilar obstructions: a multicenter, randomized trial",
+     "jaar": 2023,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.4103/eus-d-21-00108",
+     "titel": "EUS-guided hepaticogastrostomy in patients with obstructive jaundice after failed or impossible endoscopic retrograde drainage: A multicenter, randomized phase II Study",
+     "jaar": 2022,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.3390/jcm12030898",
+     "titel": "Suprapapillary Biliary Stents Have Longer Patency Times than Transpapillary Stents—A Systematic Review and Meta-Analysis",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2023.41.4_suppl.527",
+     "titel": "Primary percutaneous stenting above the ampulla for palliative biliary drainage of malignant hilar biliary obstruction.",
+     "jaar": 2023,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1053/j.gastro.2023.04.016",
+     "titel": "EUS-Guided Choledocho-duodenostomy Using Lumen Apposing Stent Versus ERCP With Covered Metallic Stents in Patients With Unresectable Malignant Distal Biliary Obstruction: A Multicenter Randomized Controlled Trial (DRA-MBO Trial)",
+     "jaar": 2023,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.gie.2023.06.054",
+     "titel": "EUS-guided gallbladder drainage using a lumen-apposing metal stent as rescue treatment for malignant distal biliary obstruction: a large multicenter experience",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3390/medicina60020220",
+     "titel": "Will Endoscopic-Ultrasound-Guided Choledocoduodenostomy with Electrocautery-Enhanced Lumen-Apposing Metal Stent Placement Replace Endoscopic Retrograde Cholangiopancreatography When Treating Distal Malignant Biliary Obstructions?",
+     "jaar": 2024,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1055/s-0043-1765122",
+     "titel": "Efficacy of biliary radiofrequency ablation for the treatment of residual and recurrence neoplasia after endoscopic papillectomy",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-2340-0697",
+     "titel": "Endoscopic ultrasound- versus ERCP-guided primary drainage of inoperable malignant distal biliary obstruction: systematic review and meta-analysis of randomized controlled trials",
+     "jaar": 2024,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.14309/ajg.0000000000002736",
+     "titel": "Endoscopic Ultrasound–Guided vs Endoscopic Retrograde Cholangiopancreatography–Guided Biliary Drainage as Primary Approach to Malignant Distal Biliary Obstruction: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+     "jaar": 2024,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.gie.2024.04.019",
+     "titel": "EUS- versus ERCP-guided biliary drainage for malignant biliary obstruction: a systematic review and meta-analysis of randomized controlled trials",
+     "jaar": 2024,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1111/den.14750",
+     "titel": "Effectiveness of endoscopic ultrasound (EUS)‐guided choledochoduodenostomy vs. EUS‐guided gallbladder drainage for jaundice in patients with malignant distal biliary obstruction after failed endoscopic retrograde cholangiopancreatography: Retrospective, multicenter study (GALLBLADEUS Study)",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s00464-024-11245-4",
+     "titel": "Biliary drainage in patients with malignant distal biliary obstruction: results of an Italian consensus conference",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2024.10.012",
+     "titel": "Optimizing EUS-guided choledochoduodenostomy with lumen-apposing metal stents for primary drainage of malignant distal biliary obstruction (SCORPION-IIp): a prospective pilot study",
+     "jaar": 2024,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.4240/wjgs.v16.i3.907",
+     "titel": "Endoscopic-ultrasound-guided biliary drainage with placement of electrocautery-enhanced lumen-apposing metal stent for palliation of malignant biliary obstruction: Updated meta-analysis",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.36740/wlek202404102",
+     "titel": "Comparison of the clinical effectiveness of hepaticojejunostomy and self-expanding metal stents for bypassing the bile ducts in patients with unresectable pancreatic head cancer complicated by obstructive jaundice",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1177/17562848241271962",
+     "titel": "Safety and efficacy of side-by-side versus stent-in-stent stenting for malignant hilar biliary obstruction: a systematic review and meta-analysis",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1111/den.14760",
+     "titel": "Can endoscopic ultrasound‐guided gallbladder drainage be an alternative biliary drainage in all cases after failed endoscopic retrograde cholangiopancreatography?",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.gie.2024.04.1657",
+     "titel": "ENDOLUMINAL RADIOFREQUENCY ABLATION WITH STENTING VS STENTING ONLY IN PATIENTS WITH MALIGNANT BILIARY OBSTRUCTION: A META-ANALYSIS OF RANDOMISED TRIALS",
+     "jaar": 2024,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/eus.0000000000000108",
+     "titel": "EUS-guided gallbladder drainage as a rescue in distal malignant biliary obstruction: A systematic review with meta-analysis",
+     "jaar": 2025,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.3390/std15010004",
+     "titel": "Radiofrequency Ablation (RFA) with Biliary Stenting in Malignant Biliary Obstruction: Case Series from a Single-Institution",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1186/s12893-024-02721-8",
+     "titel": "Postoperative bile leak after hepato-pancreato-biliary surgery in malignant biliary obstruction: rates, treatments, and outcomes in a high-volume tertiary referral center",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1093/postmj/qgae165",
+     "titel": "Evaluating safety and efficacy of plastic versus metal stenting in malignant hilar biliary obstruction: a systematic review and meta-analysis of randomized controlled trials",
+     "jaar": 2024,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.aohep.2026.102207",
+     "titel": "Nationwide analysis on the impact of the organization of care on the outcomes of perihilar cholangiocarcinoma",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1136/flgastro-2026-103637",
+     "titel": "British Society of Gastroenterology interim technical review and position on the use of lumen apposing metal stents during therapeutic endoscopic ultrasound following the urgent medical device recall of the AXIOS stent and electrocautery enhanced delivery system",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1055/a-2837-1405",
+     "titel": "Endoscopic ultrasound versus endoscopic retrograde cholangiopancreatography for primary palliation of malignant distal biliary obstruction: a cost–effectiveness modeling analysis",
+     "jaar": 2026,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1002/ueg2.70267",
+     "titel": "EUS‐Guided Choledochoduodenostomy With Lumen‐Apposing Metal Stents: A Recommendation From an Expert Delphi Consensus",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.4240/wjgs.v17.i1.97596",
+     "titel": "Clinical evaluation of endoscopic biliary stenting in treatment of malignant obstructive jaundice",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3389/fsurg.2023.1039106",
+     "titel": "Clinical outcomes of percutaneous transhepatic biliary drainage at different Couinaud's hepatic entry segments for treating obstructive jaundice",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1177/0300060519887843",
+     "titel": "Biliary self-expandable metallic stent combined with Iodine-125 seeds strand in the treatment of hilar malignant biliary obstruction",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1093/bjs/znae329",
+     "titel": "Preoperative management and resectability criteria in perihilar cholangiocarcinoma",
+     "jaar": 2025,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1371/journal.pone.0272918",
+     "titel": "Development and validation of a risk score for predicting clinical success after endobiliary stenting for malignant biliary obstruction",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1177/17562848251319809",
+     "titel": "Efficacy and safety of sequential cutting of nasobiliary tubes as an alternative to stent placement after nasobiliary drainage for the treatment of hilar malignant biliary stricture: a retrospective cohort study",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1186/s43066-025-00443-x",
+     "titel": "Outcome of percutaneous transhepatic biliary drainage: a retrospective study at tertiary care referral centre",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s00464-025-12334-8",
+     "titel": "Endoscopic ultrasound-guided biliary drainage is cost-effective for treatment of malignant distal biliary obstruction after failed ERCP",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00464-025-12375-z",
+     "titel": "Endoscopic multi-stent placement for combined malignant gastric outlet and distal biliary obstruction; 12-year experience at a tertiary endoscopic center",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-2251-3551",
+     "titel": "Same-session endoscopic diagnosis and symptom palliation in pancreato-biliary malignancies: Clinical impact of rapid on-site evaluation (ROSE)",
+     "jaar": 2024,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.5114/jcb.2022.123974",
+     "titel": "Factors related to stent patency and early elimination of jaundice using bile duct stent combined with iodine-125 seed implantation in malignant obstructive jaundice",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.31557/apjcp.2023.24.3.791",
+     "titel": "A Bayesian Network Meta-Analysis Comparing Biliary Stent Types’ Outcome and Complications in Unresectable Malignant Biliary Obstructions",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1055/a-2051-7984",
+     "titel": "Laser ablation under intraductal cholangioscopic guidance for cholangiocarcinoma",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1177/17562848211062803",
+     "titel": "Endoscopic bilateral revision after metal stent deployment for hepatic hilar obstruction using molting technique (with videos)",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.16931/1995-5464.2024-1-54-61",
+     "titel": "First experience of endoscopic radiofrequency ablation in tumor-induced stenosis of extrahepatic bile ducts",
+     "jaar": 2024,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.54393/pjhs.v5i09.2130",
+     "titel": "Percutaneous Transhepatic Biliary Drainage as a Viable Alternative to Failed Endoscopic Retrograde Cholangiopancreatography in Hepatobiliary Disorders: A Retrospective Analysis",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.18528/ijgii210033",
+     "titel": "A review of the recent advances in endoscopic retrograde cholangiography-guided intraductal radiofrequency ablation for malignant biliary strictures",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3904/kjm.2022.97.3.164",
+     "titel": "Intraductal Radiofrequency Ablation as a Palliative Treatment for Advanced Malignant Hilar Biliary Obstruction",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-2289-9788",
+     "titel": "Perspectives on biliary radiofrequency ablation: Review of a recent meta-analysis",
+     "jaar": 2024,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.5604/01.3001.0054.5126",
+     "titel": "Safety and effectiveness of consecutive 191 endoscopic ultrasonography-guided biliary drainage procedures: a single-center experience",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.31925/farmacia.2024.3.10",
+     "titel": "RFA-INDUCED ALTERATIONS IN THE EXPRESSION OF PD-1 AND CTLA-4 IN THE TUMOUR MICROENVIRONMENT pCCA: RESULTS FROM AN EXPLORATORY STUDY",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.9790/0853-2406033238",
+     "titel": "EUS-Guided Biliary Drainage Vs. Percutaneous Transhepatic Biliary Drainage Following Failed ERCP In Malignant Biliary Obstruction: A Pilot Comparative Study",
+     "jaar": 2025,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s10620-025-09225-2",
+     "titel": "Irradiation Stents Versus Conventional Stents for Unresectable Malignant Hilar Biliary Obstruction: A Retrospective Study",
+     "jaar": 2025,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1111/den.70002",
+     "titel": "Recanalization Using a Temperature‐Controlled RF Catheter for Ingrowth Stent Occlusion in a Patient With Hilar Malignant Biliary Obstruction",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.53846/goediss-12231",
+     "titel": "Endoscopic Ultrasound‐Guided Bile Duct Drainage Enhances Oncological Systemic Therapy Initiation and Capability in Patients With Non‐Resectable Malignant Distal Bile Duct Obstructions Compared to Percutaneous Transhepatic Biliary Drainage",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.jrras.2026.102185",
+     "titel": "Impact of percutaneous transhepatic biliary drainage via different routes under CT guidance on obstructive jaundice",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.15279/kpba.2026.31.1.30",
+     "titel": "Comparison of Safety and Efficacy of In-Stent Radiofrequency Ablation with Uncovered Metal Stent Placement in Patients with Distal Malignant Biliary Obstruction",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-2840-7847",
+     "titel": "Endoscopic ultrasound-guided hepaticogastrostomy with antegrade and bridging stenting for diffusely extending cholangiocarcinoma",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.4240/wjgs.v18.i7.120929",
+     "titel": "Bleeding and vascular complications after percutaneous transhepatic biliary drainage: Incidence and associated factors in a Vietnamese tertiary center",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1055/s-0046-1821857",
+     "titel": "EUS-guided biliary drainage versus percutaneous transhepatic biliary drainage after failed ERCP in oncological patients: a 10-year retrospective comparison",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "B"
+    }
+   ]
+  },
+  "conduit-enkelj": {
+   "meta_analyses": 1,
+   "rcts": 0,
+   "relevant_via_sneeuwbal": 0,
+   "al_gevonden": 0,
+   "recall": null,
+   "gemist": []
+  },
+  "crc-ablatie": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 188,
+   "al_gevonden": 179,
+   "recall": 0.95,
+   "gemist": [
+    {
+     "doi": "10.7314/apjcp.2015.16.18.8559",
+     "titel": "Radiofrequency Ablation in Treating Colorectal Cancer Patients with Liver Metastases",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1177/000313481808401237",
+     "titel": "Meta-Analysis of Long-Term Outcomes in Patients with Colorectal Liver Metastases Undergoing Hepatectomy with or without Radiofrequency Ablation",
+     "jaar": 2018,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.14701/ahbps.lv-sy-3-1",
+     "titel": "Combined liver resection and radiofrequency ablation for bilobar multiple colorectal liver metastasis",
+     "jaar": 2021,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.hpb.2018.02.069",
+     "titel": "A comparison of microwave thermosphere versus radiofrequency thermal ablation in the treatment of colorectal liver metastases",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2024.42.17_suppl.lba3501",
+     "titel": "Surgery versus thermal ablation for small-size colorectal liver metastases (COLLISION): An international, multicenter, phase III randomized controlled trial.",
+     "jaar": 2024,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.19401/j.cnki.1007-3639.2025.10.009",
+     "titel": "Microwave ablation versus hepatic resection in potentially resectable colorectal liver metastasis: a systematic review and meta-analysis",
+     "jaar": 2025,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.20517/2574-1225.2025.149",
+     "titel": "Combined ablation and resection for multiple colorectal liver metastases: the laparoscopic approach versus the open approach",
+     "jaar": 2026,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco-26-01218",
+     "titel": "Hepatic Arterial Infusion of Oxaliplatin After Liver Metastases Resection: Interpreting Efficacy and Toxicity",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.yacr.2025.05.004",
+     "titel": "Curative Intent Percutaneous Thermal Ablation for Colorectal Liver Metastases",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "crc-ire": {
+   "meta_analyses": 3,
+   "rcts": 1,
+   "relevant_via_sneeuwbal": 1,
+   "al_gevonden": 1,
+   "recall": 1.0,
+   "gemist": []
+  },
+  "crc-tare": {
+   "meta_analyses": 19,
+   "rcts": 18,
+   "relevant_via_sneeuwbal": 76,
+   "al_gevonden": 63,
+   "recall": 0.83,
+   "gemist": [
+    {
+     "doi": "10.1186/s13550-017-0292-1",
+     "titel": "Clinical and imaging-based prognostic factors in radioembolisation of liver metastases from colorectal cancer: a retrospective exploratory analysis",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1093/annonc/mdx440.018",
+     "titel": "FOXFIRE-SIRFLOX-FOXFIRE global prospective randomised studies of first-line selective internal radiotherapy (SIRT) in patients with liver metastases from colorectal cancer: KRAS mutation and tumour site analysis",
+     "jaar": 2017,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.ijrobp.2017.06.960",
+     "titel": "Predictors for Survival After Yttrium-90 Radioembolization for Colorectal Cancer Liver Metastases",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1093/annonc/mdx393.117",
+     "titel": "Quality of life in patients with liver metastases from colorectal cancer treated with first-line selective internal radiotherapy (SIRT): Results from the FOXFIRE prospective randomized studies",
+     "jaar": 2017,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.jval.2017.08.269",
+     "titel": "Selective Internal Radiotherapy (SIRT) in Metastatic Colorectal Cancer Patients with Liver Metastases: Preliminary Primary Care Resource Use and Utility Results from The Foxfire Randomised Controlled Trial",
+     "jaar": 2017,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1093/annonc/mdx262.026",
+     "titel": "Overall survival analysis of the FOXFIRE-SIRFLOX-FOXFIRE global prospective randomized studies of first-line selective internal radiotherapy (SIRT) in patients with liver metastases from colorectal cancer",
+     "jaar": 2017,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1097/mnm.0000000000001014",
+     "titel": "Comparison of PERCIST and RECIST criteria for evaluation of therapy response after yttrium-90 microsphere therapy in patients with hepatocellular carcinoma and those with metastatic colorectal carcinoma",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00432-020-03315-6",
+     "titel": "Systematic review and network meta-analyses of third-line treatments for metastatic colorectal cancer",
+     "jaar": 2020,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1080/13696998.2020.1839273",
+     "titel": "A cost-utility analysis of SIR-Spheres Y-90 resin microspheres versus best supportive care in the treatment of unresectable metastatic colorectal cancer refractory to chemotherapy in the UK",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s11888-021-00472-9",
+     "titel": "The Role of Ablative Radiotherapy to Liver Oligometastases from Colorectal Cancer",
+     "jaar": 2021,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1002/bjs.11283",
+     "titel": "Secondary technical resectability of colorectal cancer liver metastases after chemotherapy with or without selective internal radiotherapy in the randomized SIRFLOX trial",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.20524/aog.2019.0338",
+     "titel": "The role of interventional oncology in the treatment of colorectal cancer liver metastases",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/mnm.0000000000001020",
+     "titel": "Eighty per cent more patients in 10 years of UK molecular radiotherapy: Internal Dosimetry Users Group survey results from 2007 to 2017",
+     "jaar": 2019,
+     "opzet": "prosp",
+     "niveau": "A"
+    }
+   ]
+  },
+  "desmoid-cryo": {
+   "meta_analyses": 3,
+   "rcts": 1,
+   "relevant_via_sneeuwbal": 23,
+   "al_gevonden": 18,
+   "recall": 0.78,
+   "gemist": [
+    {
+     "doi": "10.1200/jco.2018.36.15_suppl.e23549",
+     "titel": "Safety and efficacy of irreversible electroporation for aggressive fibromatosis: Initial experience.",
+     "jaar": 2018,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1001/jamaoncol.2024.1805",
+     "titel": "Current Management of Desmoid Tumors: A Review",
+     "jaar": 2024,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1186/s13244-023-01580-w",
+     "titel": "Economic evaluation of percutaneous cryoablation vs conventional surgery in extra-abdominal desmoid tumours in the Spanish healthcare system",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1186/s13018-025-05563-z",
+     "titel": "Safety and efficacy analysis of ultrasound-guided microwave ablation for pediatric recurrent aggressive fibromatosis",
+     "jaar": 2025,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.21294/1814-4861-2023-22-5-96-104",
+     "titel": "Minimally-invasive and non-invasive methods of thermal destruction in the treatment of patients with aggressive fibromatosis",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "ect": {
+   "meta_analyses": 26,
+   "rcts": 8,
+   "relevant_via_sneeuwbal": 80,
+   "al_gevonden": 77,
+   "recall": 0.96,
+   "gemist": [
+    {
+     "doi": "10.1200/jco.2020.38.15_suppl.10070",
+     "titel": "Checkpoint inhibitor treatment in patients with isolated in-transit melanoma metastases.",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1001/jamaoto.2020.2093",
+     "titel": "Response to Electrochemotherapy in a Patient With Advanced Oropharyngeal Squamous Cell Carcinoma",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1111/ddg.14583",
+     "titel": "Calcium electroporation in primary cutaneous marginal zone lymphoma",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "ect-wervel": {
+   "meta_analyses": 1,
+   "rcts": 0,
+   "relevant_via_sneeuwbal": 6,
+   "al_gevonden": 6,
+   "recall": 1.0,
+   "gemist": []
+  },
+  "effusie-drainage": {
+   "meta_analyses": 3,
+   "rcts": 0,
+   "relevant_via_sneeuwbal": 5,
+   "al_gevonden": 2,
+   "recall": 0.4,
+   "gemist": [
+    {
+     "doi": "10.1001/jama.2017.17426",
+     "titel": "Effect of an Indwelling Pleural Catheter vs Talc Pleurodesis on Hospitalization Days in Patients With Malignant Pleural Effusion: The AMPLE Randomized Clinical Trial",
+     "jaar": 2017,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1164/rccm.201607-1404oc",
+     "titel": "Randomized Trial of Pleural Fluid Drainage Frequency in Patients with Malignant Pleural Effusions. The ASAP Trial",
+     "jaar": 2017,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1513/annalsats.201807-495oc",
+     "titel": "Indwelling Pleural Catheter versus Pleurodesis for Malignant Pleural Effusions. A Systematic Review and Meta-Analysis",
+     "jaar": 2019,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    }
+   ]
+  },
+  "gastrostomie": {
+   "meta_analyses": 9,
+   "rcts": 14,
+   "relevant_via_sneeuwbal": 36,
+   "al_gevonden": 17,
+   "recall": 0.47,
+   "gemist": [
+    {
+     "doi": "10.2147/ott.s101983",
+     "titel": "Comparative effects of different enteral feeding methods in head and neck cancer patients receiving radiotherapy or chemoradiotherapy: a network meta-analysis",
+     "jaar": 2016,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1136/gutjnl-2016-312388.186",
+     "titel": "A Regional Survey and Retrospective Study of The Risks of Tumour Implantation after Standard Pull-Through PEG Insertion for Head & Neck Cancers – A Theoretical Risk?",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.37029/jcas.v2i1.55",
+     "titel": "USE OF PEG SITE FOR SPECIMEN RETRIEVAL AND EXTRACORPOREAL GASTRIC CONDUIT FORMATION, IN MINIMALLY INVASIVE ESOPHAGECTOMY",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1038/bjc.2017.138",
+     "titel": "Randomised controlled trial of early prophylactic feeding vs standard care in patients with head and neck cancer",
+     "jaar": 2017,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.oraloncology.2018.10.028",
+     "titel": "Prophylactic versus reactive gastrostomy tube placement in advanced head and neck cancer treated with definitive chemoradiotherapy: A systematic review",
+     "jaar": 2018,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1002/jpen.2360",
+     "titel": "Tube feeding in patients with head and neck cancer undergoing chemoradiotherapy: A systematic review",
+     "jaar": 2022,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1186/s12885-021-08348-9",
+     "titel": "Prophylactic gastrostomy in locally advanced head and neck cancer: results of a national survey among radiation oncologists",
+     "jaar": 2021,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1080/07315724.2019.1646168",
+     "titel": "Is Preoperative G-Tube Use Safe for Esophageal Cancer Patients?",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.18203/issn.2454-5929.ijohns20221031",
+     "titel": "Reactive versus prophylactic percutaneous gastrostomy: outcomes in a cohort of advanced oropharyngeal carcinoma patients",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1177/0194599819850154",
+     "titel": "Rates of Dysphagia‐Related Diagnoses in Long‐Term Survivors of Head and Neck Cancers",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.clnu.2019.11.033",
+     "titel": "Prediction model for tube feeding dependency during chemoradiotherapy for at least four weeks in head and neck cancer patients: A tool for prophylactic gastrostomy decision making",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1002/hed.26039",
+     "titel": "Individualized prediction of late‐onset dysphagia in head and neck cancer survivors",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1111/1747-0080.12714",
+     "titel": "Evaluation of a novel pre‐treatment model of nutrition care for patients with head and neck cancer receiving chemoradiotherapy",
+     "jaar": 2021,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.clnu.2021.11.019",
+     "titel": "Development and external validation of a prediction model for tube feeding dependency for at least four weeks during chemoradiotherapy for head and neck cancer",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s00066-024-02206-w",
+     "titel": "Multidisciplinary survey on use of feeding tubes in head and neck cancer patients undergoing chemoradiotherapy in Germany—the SUFEETUBE project",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00405-021-06920-4",
+     "titel": "A European survey on the practice of nutritional interventions in head–neck cancer patients undergoing curative treatment with radio(chemo)therapy",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1080/0284186x.2019.1609698",
+     "titel": "Impact of choice of feeding tubes on long-term swallow function following chemoradiotherapy for oropharyngeal carcinoma",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3892/mco.2025.2823",
+     "titel": "Comparison of enteral nutrition methods with weight improvement in patients with T4b esophageal squamous cell carcinoma",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1002/hed.27490",
+     "titel": "Gastrostomy dependence following pharyngolaryngectomy: The effect of preoperative tube insertion",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "C"
+    }
+   ]
+  },
+  "hcc-ablatie": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 423,
+   "al_gevonden": 415,
+   "recall": 0.98,
+   "gemist": [
+    {
+     "doi": "10.3760/cma.j.issn.1673-9752.2018.10.010",
+     "titel": "A propensity score matching analysis of hepatectomy and radiofrequency ablation for patients with solitary hepatocellular carcinoma less than or equal to 5 cm and portal hypertension",
+     "jaar": 2018,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1002/hep.32323",
+     "titel": "Microwave ablation versus laparoscopic resection as first‐line therapy for solitary 3–5‐cm HCC",
+     "jaar": 2022,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/hc9.0000000000000281",
+     "titel": "Understanding survival comparisons in nonrandomized treatment comparisons for patients with early-stage HCC",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1055/a-2577-8517",
+     "titel": "SBRT zeigt im Vergleich zu RFA besseres progressionsfreies Überleben bei HCC",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/a-2713-2367",
+     "titel": "SBRT zeigt im Vergleich zu RFA besseres progressionsfreies Überleben bei HCC",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.2147/dddt.s659605",
+     "titel": "Methodological Considerations in Interpreting the Hemodynamic and Respiratory Advantages of Remimazolam During Percutaneous Radiofrequency Ablation [Letter]",
+     "jaar": 2026,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.3390/livers6060114",
+     "titel": "Individualised Hepatocellular Carcinoma Management: Bridging International Guidelines and the Continuum of Care",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.4251/wjgo.126572",
+     "titel": "Stereotactic body radiotherapy for the treatment of early-stage hepatocellular carcinoma: Evolution from salvage to first-line alternative therapy",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    }
+   ]
+  },
+  "hcc-tace": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 532,
+   "al_gevonden": 503,
+   "recall": 0.95,
+   "gemist": [
+    {
+     "doi": "10.1002/hep.29086",
+     "titel": "AASLD guidelines for the treatment of hepatocellular carcinoma",
+     "jaar": 2017,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.ejrnm.2017.05.004",
+     "titel": "Role of diffusion-weighted magnetic resonance imaging in the evaluation of hepatocellular carcinoma response to transcatheter arterial chemoembolization using drug eluting beads; correlation with dynamic MRI",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.hpb.2017.02.435",
+     "titel": "Yttrium-90 radioembolisation versus transarterial chemoembolisation for unresectable hepatocellular carcinoma: a retrospective comparative analysis according to BCLC classification",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1159/000486487",
+     "titel": "Combination Cancer Immunotherapy in Hepatocellular Carcinoma",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2018.36.4_suppl.206",
+     "titel": "Randomized, open label, multicenter, phase II trial comparing transarterial chemoembolization (TACE) plus sorafenib with TACE alone in patients with hepatocellular carcinoma (HCC): TACTICS trial.",
+     "jaar": 2018,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.ejrnm.2017.06.006",
+     "titel": "Role of dynamic contrast-enhanced and diffusion weighted MRI in evaluation of hepatocellular carcinoma after chemoembolization",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1155/2023/5800168",
+     "titel": "Treatment Patterns and Survival in Patients with Intermediate, Advanced, or Terminal Stage of Hepatocellular Carcinoma in France over the Period 2015-2017: A Real-Life Study",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2023.41.4_suppl.581",
+     "titel": "Efficacy and safety of TACE combined with anlotinib compared with TACE alone among patients with intermediate or advanced hepatocellular carcinoma (HCC): A randomized, controlled, phase II clinical study.",
+     "jaar": 2023,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.2174/1570180820666230601113529",
+     "titel": "Analysis of the Safety and Effectiveness of Lenvatinib + TACE-HAIC + PD-1 Inhibitor for Intermediate and Advanced Hepatocellular Carcinoma",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2023.41.16_suppl.4079",
+     "titel": "Safety and efficacy of transarterial chemoembolization combined with tyrosine kinase inhibitors and camrelizumab in the treatment of patients with advanced unresectable hepatocellular carcinoma.",
+     "jaar": 2023,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/lvt.0000000000000249",
+     "titel": "Cost-effectiveness analysis of interventional liver-directed therapies for downstaging of HCC before liver transplant",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.54724/lc.2023.e13",
+     "titel": "Transarterial chemoembolization versus radioembolization as a treatment option for single large (>5 cm) hepatocellular carcinoma: a retrospective study in South Korea",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1200/jco.2024.42.3_suppl.lba432",
+     "titel": "EMERALD-1: A phase 3, randomized, placebo-controlled study of transarterial chemoembolization combined with durvalumab with or without bevacizumab in participants with unresectable hepatocellular carcinoma eligible for embolization.",
+     "jaar": 2024,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2024.42.16_suppl.4123",
+     "titel": "PD-1 inhibitor (sintilimab) and lenvatinib plus TACE-HAIC as conversion therapy for initially unresectable HCC: A single-arm, phase 2 clinical trial (PLATIC).",
+     "jaar": 2024,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2024.42.16_suppl.4102",
+     "titel": "Stereotactic body radiotherapy (SBRT) combined with transcatheter arterial chemoembolization (TACE) and tyrosine kinase inhibitors (TKIs) versus TACE and TKIs alone for unresectable hepatocellular carcinoma (uHCC) with portal vein tumor thrombus (PVTT): A randomized controlled trial.",
+     "jaar": 2024,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2025.43.4_suppl.lba522",
+     "titel": "Transarterial chemoembolization (TACE) combined with camrelizumab and apatinib versus TACE alone in the treatment of unresectable hepatocellular carcinoma eligible for embolization: A multicenter, open-label, randomized, phase 2 study (CAP-ACE).",
+     "jaar": 2025,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.engmed.2025.100091",
+     "titel": "Transarterial intervention therapy plus systemic therapy for unresectable hepatocellular carcinoma: A systematic review and meta-analysis",
+     "jaar": 2025,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.annonc.2025.05.542",
+     "titel": "LBA2 TALENTACE: A phase III, open-label, randomized study of on-demand transarterial chemoembolization (TACE) combined with atezolizumab + bevacizumab (Atezo+Bev) or on-demand TACE alone in patients with systemically untreated, intermediate-to-high burden unresectable hepatocellular carcinoma (uHCC)",
+     "jaar": 2025,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s11547-025-02069-w",
+     "titel": "Conventional vs. DEB vs. DSM: Which technique for palliative TACE in intermediate-stage HCC? Results on 70 patients in terms of efficacy and tolerance",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.annonc.2026.05.226",
+     "titel": "183O Overall survival (OS) in EMERALD-1: A phase III study of durvalumab (D) ± bevacizumab (B) and transarterial chemoembolisation (TACE) in participants (pts) with unresectable embolisation-eligible hepatocellular carcinoma (eeHCC)",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2026.44.16_suppl.4001",
+     "titel": "Camrelizumab (C) plus rivoceranib (R) with transarterial chemoembolization (TACE) vs TACE alone in unresectable hepatocellular carcinoma (uHCC): A randomized, phase 3 trial.",
+     "jaar": 2026,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.61919/jsfca863",
+     "titel": "Effect of Nigella Sativa Oil on the Treatment of Hypertension",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1159/lic/admag022",
+     "titel": "Transarterial Chemoembolization Combined With Immunotherapy-Based Systemic Therapy for Hepatocellular Carcinoma: An International ISMIO Expert Consensus Framework",
+     "jaar": 2026,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1159/lic/admag018",
+     "titel": "EMERALD-3: Is STRIDE-Based TACE Combination Therapy a Breakthrough for Embolization-Eligible Unresectable HCC?",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3390/livers6060114",
+     "titel": "Individualised Hepatocellular Carcinoma Management: Bridging International Guidelines and the Continuum of Care",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.34133/jbioxresearch.0099",
+     "titel": "Clinical Advances in Combined Locoregional and Systemic Therapy for Hepatocellular Carcinoma at Various Stages",
+     "jaar": 2026,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.35712/aig.129370",
+     "titel": "Artificial intelligence for transarterial chemoembolization in hepatocellular carcinoma: From outcome prediction to clinical decision support",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.21037/jgo-2026-1082",
+     "titel": "Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis",
+     "jaar": 2026,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.3389/fimmu.2026.1922176",
+     "titel": "On-demand transarterial chemoembolization in patients with unresectable hepatocellular carcinoma who initiated atezolizumab plus bevacizumab: a propensity score-matched cohort study",
+     "jaar": 2026,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    }
+   ]
+  },
+  "hcc-tare": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 218,
+   "al_gevonden": 199,
+   "recall": 0.91,
+   "gemist": [
+    {
+     "doi": "10.1002/hep.29086",
+     "titel": "AASLD guidelines for the treatment of hepatocellular carcinoma",
+     "jaar": 2017,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.hpb.2017.02.435",
+     "titel": "Yttrium-90 radioembolisation versus transarterial chemoembolisation for unresectable hepatocellular carcinoma: a retrospective comparative analysis according to BCLC classification",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1200/jco.2018.36.4_suppl.tps542",
+     "titel": "A phase II open-label, single-centre, non-randomized trial of Y90 transarterial radioembolization in combination with nivolumab in Asian patients with intermediate stage hepatocellular carcinoma: An immunological study of radioembolization in combination with anti-PD1 therapy in HCC.",
+     "jaar": 2018,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1200/jco.2020.38.15_suppl.4590",
+     "titel": "A phase II open-label, single-center, nonrandomized trial of Y90-radioembolization in combination with nivolumab in Asian patients with advanced hepatocellular carcinoma: CA 209-678.",
+     "jaar": 2020,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1200/jco.2021.39.15_suppl.e16183",
+     "titel": "A phase I study of nivolumab (NIVO) in combination with TheraSphere (Yttrium-90) in patients with advanced hepatocellular cancer.",
+     "jaar": 2021,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1200/jco.2022.40.4_suppl.422",
+     "titel": "A study of pembrolizumab (pembro) in combination with Y90 radioembolization in patients (pts) with poor prognosis hepatocellular carcinoma (HCC) with preserved liver function.",
+     "jaar": 2022,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.annonc.2021.08.167",
+     "titel": "947P Updated survival and secondary safety and efficacy analyses from CA 209-678: A phase II open-label single-centre study of Y90-radioembolisation (Y90) in combination with nivolumab in Asian patients (pts) with advanced hepatocellular carcinoma (aHCC)",
+     "jaar": 2021,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1155/2023/5800168",
+     "titel": "Treatment Patterns and Survival in Patients with Intermediate, Advanced, or Terminal Stage of Hepatocellular Carcinoma in France over the Period 2015-2017: A Real-Life Study",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0043-1766312",
+     "titel": "Voxel-based dosimetry predicts hepatotoxicity in hepatocellular carcinoma patients undergoing radioembolization with 90Y glass microspheres",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.clinre.2024.102282",
+     "titel": "Enhanced therapeutic outcomes with atezolizumab-bevacizumab and SIRT combination compared to SIRT alone in unresectable HCC: A promising approach for improved survival",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/lvt.0000000000000249",
+     "titel": "Cost-effectiveness analysis of interventional liver-directed therapies for downstaging of HCC before liver transplant",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s00330-023-10045-z",
+     "titel": "Early post-treatment MRI predicts long-term hepatocellular carcinoma response to radiation segmentectomy",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.54724/lc.2023.e13",
+     "titel": "Transarterial chemoembolization versus radioembolization as a treatment option for single large (>5 cm) hepatocellular carcinoma: a retrospective study in South Korea",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1148/radiol.231386",
+     "titel": "Efficacy and Safety of Radiation Segmentectomy with 90 Y Resin Microspheres for Hepatocellular Carcinoma",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1055/s-0044-1779715",
+     "titel": "Yttrium-90 Radioembolization Dosimetry: Dose Considerations, Optimization, and Tips",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/hc9.0000000000000475",
+     "titel": "Selective internal radiation therapy for unresectable HCC: The SIRT downstaging study",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.4081/itjm.2026.2414",
+     "titel": "The evolving role of selective internal radiation therapy in hepatocellular carcinoma",
+     "jaar": 2026,
+     "opzet": "meta_rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1021/acsmaterialslett.5c00701",
+     "titel": "Trackable Radioactive 177 Lu-Microspheres Induce Immunogenic Cell Death by Transarterial Radioembolization Therapy in Hepatocellular Carcinoma",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00261-025-04811-4",
+     "titel": "Association of LR treatment response category with outcome of patients with hepatocellular carcinoma on explant pathology",
+     "jaar": 2025,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "ire-pancreas": {
+   "meta_analyses": 16,
+   "rcts": 16,
+   "relevant_via_sneeuwbal": 66,
+   "al_gevonden": 61,
+   "recall": 0.92,
+   "gemist": [
+    {
+     "doi": "10.1007/s00464-016-5173-6",
+     "titel": "A new technique for minimally invasive irreversible electroporation of tumors in the head and body of the pancreas",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.hpb.2016.02.269",
+     "titel": "Ablation of locally advanced pancreatic carcinoma by percutaneous irreversible electroporation: Results of the phase I/II PANFIRE-study",
+     "jaar": 2016,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.14701/kjhbps.2016.20.3.116",
+     "titel": "Irreversible electroporation for the treatment of pancreatic neuroendocrine tumors",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2021.39.3_suppl.408",
+     "titel": "Irreversible electroporation versus chemotherapy with or without radiation for locally advanced pancreatic adenocarcinoma: A systematic review and meta-analysis.",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.5152/dir.2020.19371",
+     "titel": "CT-guided 125I brachytherapy combined with chemotherapy for the treatment of unresectable or locally advanced pancreatic carcinoma",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    }
+   ]
+  },
+  "leverperfusie": {
+   "meta_analyses": 11,
+   "rcts": 11,
+   "relevant_via_sneeuwbal": 57,
+   "al_gevonden": 45,
+   "recall": 0.79,
+   "gemist": [
+    {
+     "doi": "10.3791/53795-v",
+     "titel": "Percutaneous Hepatic Perfusion (PHP) with Melphalan as a Treatment for Unresectable Metastases Confined to the Liver",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.20517/2394-5079.2016.24",
+     "titel": "Percutaneous hepatic perfusion with melphalan for unresectable liver metastasis",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2021.39.15_suppl.9510",
+     "titel": "Percutaneous hepatic perfusion (PHP) with melphalan for patients with ocular melanoma liver metastases: Preliminary results of FOCUS (PHP-OCM-301/301A) phase III trial.",
+     "jaar": 2021,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.15829/1560-4071-2023-5393",
+     "titel": "Vascular access for isolated hepatic perfusion in liver metastases. Place of artificial circulation. Literature review",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.21518/2079-701x-2021-20-117-123",
+     "titel": "Immediate results of treatment of patients with metastatic uveal melanoma using isolated liver chemoperfusion. The first domestic experience",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.21688/1681-3472-2023-3-74-82",
+     "titel": "Isolated hepatic perfusion for metastases of uveal melanoma: hospital outcomes",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.17116/onkolog20241302174",
+     "titel": "Modern treatment methods for patients with liver metastases from uveal melanoma",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00101-022-01175-y",
+     "titel": "Thrombotischer Verschluss der extrakorporalen Zirkulation während hepatischer Chemosaturation trotz zielgerechter Antikoagulation: Ein Fallbericht",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.54905/disssi.v28i149.e68ms3370",
+     "titel": "Therapeutic strategies in Uveal Melanoma: A comprehensive review of primary and metastatic disease treatment approaches",
+     "jaar": 2024,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.esmogo.2024.100082",
+     "titel": "Hepatic chemosaturation with melphalan in patients with primary or secondary liver tumors with or without extrahepatic tumor manifestation",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1002/ijc.70418",
+     "titel": "Tolerability and efficacy of chemosaturation in combination with systemic therapy for metastatic uveal melanoma",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.esmorc.2026.100548",
+     "titel": "Using liver-directed therapies as backbone for combination-treatments in metastatic uveal melanoma",
+     "jaar": 2026,
+     "opzet": "rct",
+     "niveau": "A"
+    }
+   ]
+  },
+  "long-ablatie": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 195,
+   "al_gevonden": 187,
+   "recall": 0.96,
+   "gemist": [
+    {
+     "doi": "10.1016/j.annonc.2020.04.386",
+     "titel": "Effectiveness and safety of thermal ablation of pulmonary metastases in patients with colorectal cancer",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.chest.2020.08.1684",
+     "titel": "RADIOFREQUENCY AND CRYOABLATION FOR MALIGNANT LUNG NODULES IN A COMMUNITY SETTING",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.36076/ppj/2019.22.e441",
+     "titel": "Spinal Radiofrequency Ablation Combined with Cement Augmentation for Painful Spinal Vertebral Metastasis: A Single-Center Prospective Study",
+     "jaar": 2019,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.58742/bmj.v2i4.147",
+     "titel": "Microwave Ablation with or Without Chemotherapy in Management of Non-Small Cell Lung Cancer: A Systematic Review",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s44258-025-00075-1",
+     "titel": "Tumor size-dependent outcomes of radiofrequency ablation for colorectal cancer pulmonary metastases: a single-center retrospective study",
+     "jaar": 2026,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.56042/ijeb.v61i10.5839",
+     "titel": "Therapeutic effects of computerized tomography (CT)-guided percutaneous microwave ablation on malignant lung tumors",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3390/curroncol33120728",
+     "titel": "Percutaneous Cryoablation for Pulmonary Malignancy: Expanding the Therapeutic Landscape Toward a Long-Term Oncological Strategy in Selected Patients",
+     "jaar": 2026,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3389/fonc.2026.1983028",
+     "titel": "Interventional treatment of lung malignancies: goal-oriented evidence stratification and a conceptual framework for multidisciplinary discussion",
+     "jaar": 2026,
+     "opzet": "rct",
+     "niveau": "A"
+    }
+   ]
+  },
+  "lymfe-interventies": {
+   "meta_analyses": 4,
+   "rcts": 0,
+   "relevant_via_sneeuwbal": 3,
+   "al_gevonden": 2,
+   "recall": 0.67,
+   "gemist": [
+    {
+     "doi": "10.1186/s13019-021-01462-6",
+     "titel": "Treatment of Chylothorax complicating pulmonary resection with hypertonic glucose Pleurodesis",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    }
+   ]
+  },
+  "net-embolisatie": {
+   "meta_analyses": 17,
+   "rcts": 11,
+   "relevant_via_sneeuwbal": 69,
+   "al_gevonden": 65,
+   "recall": 0.94,
+   "gemist": [
+    {
+     "doi": "10.20517/2394-4722.2016.37",
+     "titel": "Management of hepatic metastases of well/moderately differentiated neuroendocrine tumors of the digestive tract",
+     "jaar": 2016,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.hpb.2018.12.014",
+     "titel": "Radioembolisation with 90Y microspheres for neuroendocrine liver metastases: an institutional case series, systematic review and meta-analysis",
+     "jaar": 2019,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1016/j.remnie.2021.01.009",
+     "titel": "Efficacy and safety of Yttrium-90 radioembolization in the treatment of neuroendocrine liver metastases. Long-term monitoring and impact on survival",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1093/gastro/goz074",
+     "titel": "Transarterial radioembolization with Yttrium-90: current status and future prospects",
+     "jaar": 2020,
+     "opzet": "prosp",
+     "niveau": "A"
+    }
+   ]
+  },
+  "neurolyse": {
+   "meta_analyses": 29,
+   "rcts": 23,
+   "relevant_via_sneeuwbal": 89,
+   "al_gevonden": 56,
+   "recall": 0.63,
+   "gemist": [
+    {
+     "doi": "10.36076/ppj/2019.19.281",
+     "titel": "The Effectiveness of Alcohol Versus Phenol Based Splanchnic Nerve Neurolysis for the Treatment of Intra-Abdominal Cancer Pain",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.ejrnm.2017.03.027",
+     "titel": "Computed tomography-guided celiac plexus neurolysis for intractable pain of unresectable pancreatic cancer",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.36076/ppj/2016.19.397",
+     "titel": "Effectiveness of Splanchnic Nerve Neurolysis for Targeting Location of Cancer Pain: Using the Pain Drawing as an Outcome Variable",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00520-018-4043-2",
+     "titel": "Predictors of analgesic efficacy of neurolytic celiac plexus block in patients with unresectable pancreatic cancer: the importance of timing",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1111/ans.14560",
+     "titel": "Laparoscopic versus open approach to neurolytic celiac plexus block in inoperable pancreatic cancer",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.bjane.2019.01.001",
+     "titel": "Single needle versus double needle celiac trunk neurolysis in abdominal malignancy pain management: a randomized controlled trial",
+     "jaar": 2019,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1200/jco.2018.36.15_suppl.10098",
+     "titel": "Celiac plexus radiosurgery: A new palliative modality for upper gastrointestinal malignancies—Final results of a proof-of-concept clinical trial.",
+     "jaar": 2018,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.21873/anticanres.14133",
+     "titel": "Pathogenesis and Treatment of Pancreatic Cancer Related Pain",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.36076/ppj.2018.4.351",
+     "titel": "Thermal Versus Super Voltage Pulsed Radiofrequency of Stellate Ganglion in PostMastectomy Neuropathic Pain Syndrome: A Prospective Randomized Trial",
+     "jaar": 2018,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.36076/ppj.2017.e365",
+     "titel": "Impact of Celiac Plexus Neurolysis on Survival in Patients with Unresectable Pancreatic Cancer: A Retrospective, Propensity Score Matching Analysis",
+     "jaar": 2017,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.36076/ppj.2018.4.e341",
+     "titel": "Fluoroscopically-Guided Superior Hypogastric Plexus Neurolysis Using a Single Needle: A Modified Technique for a Posterolateral Transdiscal Approach",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0040-1712272",
+     "titel": "Radiation-Induced Brachial Plexopathy in Breast Cancer and the Role of Surgical Treatment",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.2174/1573394715666190904091145",
+     "titel": "A Comparison of Ultrasound and Fluoroscopy-guided Celiac Plexus Neurolysis in Patients with Pancreatic Cancer",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.acra.2021.03.005",
+     "titel": "Single-Center Review of Celiac Plexus/Retrocrural Splanchnic Nerve Block for Non-Cancer Related Pain",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.36076/ppj.2021.24.379",
+     "titel": "Celiac Plexus Block – An Old Technique with New Developments",
+     "jaar": 2021,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.36076/ppj.2024.27.1",
+     "titel": "Efficacy and Safety of Celiac Plexus Neurolysis Versus Splanchnic Nerve Neurolysis in the Management of Abdominal Cancer Pain: A Meta-analysis of 359 Patients",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.31557/apjcc.2023.8.2.391-399",
+     "titel": "Role of Interventional Techniques in the Management of Cancer Pain",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.18231/j.ijca.2025.036",
+     "titel": "Comparative analysis of transaortic celiac plexus rhizolysis vs. bilateral splanchnic nerve radiofrequency ablation in managing intractable pain in upper gastrointestinal malignancies: A prospective randomized controlled study",
+     "jaar": 2025,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s40122-022-00432-7",
+     "titel": "Efficacy and Safety of Neurolytic Splanchnic Nerve Block via Transintervertebral Disc Approach to Retrocrural Space: A Multicenter Retrospective Study",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3344/kjp.2021.34.4.479",
+     "titel": "Factors associated with successful response to neurolytic celiac plexus block in patients with upper abdominal cancer-related pain: a retrospective study",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s40122-023-00506-0",
+     "titel": "Long-Term Analgesic Efficacy of Neurolytic Splanchnic Nerve Block via the Transintervertebral Disc Approach to Retrocrural Space: A Multicenter Retrospective Study",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.vgie.2020.04.022",
+     "titel": "EUS-guided celiac plexus radiofrequency ablation using a novel device",
+     "jaar": 2020,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.20471/acc.2023.62.s4.11",
+     "titel": "Minimally-Invasive Pain Management Techniques in Cancer Pain",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0040-1716585",
+     "titel": "EUS-Guided Celiac Plexus Interventions",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00261-023-03905-1",
+     "titel": "Celiac plexus block combined with 125I seeds for refractory epigastric pain from abdominal malignancies: a retrospective case–control study",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.17650/2949-5857-2023-13-3-11-20",
+     "titel": "Endoscopic radiofrequency ablation under the control of ultrasonography as a new method of treatment of neuroendocrine pancreatic tumors and analgesia option for locally advanced forms of pancreatic cancer. First experience in Russia",
+     "jaar": 2023,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.54005/geneltip.1167315",
+     "titel": "Comparison of the Effects of Alcohol and Phenol Used for Celiac Neurolysis with Endoscopic Ultrasound in Patients with Pancreas Cancer: Retrospective Analysis",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.2958/suizo.38.253",
+     "titel": "Techniques associated with endoscopic ultrasound guided celiac plexus and ganglia neurolysis (EUS-CPN) for abdominal pain in pancreatic cancer",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.35975/apic.v28i5.2559",
+     "titel": "An interventional prospective cohort study of efficacy of unilateral vs bilateral percutaneous posterior approach neurolytic celiac plexus blocks",
+     "jaar": 2024,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.5455/medscience.2025.01.028",
+     "titel": "Interventional treatments of splanchnic nerve blockade for various indications and their outcomes: A retrospective study",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.53350/pjmhs02024181562",
+     "titel": "Evaluation of Pain Outcomes in Patients with Intra-Abdominal Malignancies Undergoing CT-Guided Coeliac Plexus Blockade and Coeliac Plexus Neurolysis",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.53350/pjmhs020231711625",
+     "titel": "Comparative Intraoperative and Postoperative Outcomes of Undergoing CT-Guided Coeliac Plexus Blockade and Coeliac Plexus Neurolysis in Patients with Intra-Abdominal Malignancies",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.22575/interventionalradiology.2026-0090",
+     "titel": "Guidelines for Computed Tomography-guided Splanchnic Nerve Block: Japanese Society of Interventional Radiology Clinical Practice Guidelines 2026: English Version",
+     "jaar": 2026,
+     "opzet": "meta",
+     "niveau": "A"
+    }
+   ]
+  },
+  "pve": {
+   "meta_analyses": 38,
+   "rcts": 21,
+   "relevant_via_sneeuwbal": 90,
+   "al_gevonden": 84,
+   "recall": 0.93,
+   "gemist": [
+    {
+     "doi": "10.1259/bjr.20160306",
+     "titel": "Identification of cofactors influencing hypertrophy of the future liver remnant after portal vein embolization—the effect of collaterals on embolized liver volume",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/sla.0000000000002604",
+     "titel": "Pushing the Envelope in Perihiler Cholangiocellularcarcinoma Surgery",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s00268-020-05618-8",
+     "titel": "Personalized Preoperative Nomograms Predicting Postoperative Risks after Resection of Perihilar Cholangiocarcinoma",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1200/jco.2020.38.15_suppl.4578",
+     "titel": "Associating liver partition and portal vein ligation for staged hepatectomy versus portal vein embolization in staged hepatectomy for hepatocellular carcinoma: A randomized comparative study.",
+     "jaar": 2020,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1093/bjs/znaa149",
+     "titel": "Preoperative portal vein or portal and hepatic vein embolization: DRAGON collaborative group analysis",
+     "jaar": 2021,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1186/s12957-024-03329-1",
+     "titel": "Preoperative predictors for non-resectability in perihilar cholangiocarcinoma",
+     "jaar": 2024,
+     "opzet": "retro",
+     "niveau": "B"
+    }
+   ]
+  },
+  "rcc-ablatie": {
+   "meta_analyses": 40,
+   "rcts": 30,
+   "relevant_via_sneeuwbal": 190,
+   "al_gevonden": 176,
+   "recall": 0.93,
+   "gemist": [
+    {
+     "doi": "10.1186/s12894-016-0190-2",
+     "titel": "Bilateral benign renal oncocytomas and the role of renal biopsy: single institution review",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.21037/tau.2017.01.08",
+     "titel": "Expanding thermal ablation to the ‘intermediate-sized’ renal mass: clinical utility in T1b tumors",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.urology.2017.09.008",
+     "titel": "Is Cryotherapy a Genuine Rival to Robotic-assisted Partial Nephrectomy in the Management of Suspected Renal Malignancy? A Systematic Review and Meta-analysis",
+     "jaar": 2017,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1097/01.ju.0000556955.92159.54",
+     "titel": "UTILITY OF SALVAGE PERCUTANEOUS CRYOABLATION FOR LOCALLY RECURRENCE RCC AFTER PRIMARY CRYOABLATION",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.23736/s0393-2249.20.03785-6",
+     "titel": "Active surveillance for small renal masses in elderly patients does not increase overall mortality rates compared to primary intervention: a propensity score weighted analysis",
+     "jaar": 2020,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1111/bju.15496",
+     "titel": "Renal oncocytoma: landscape of diagnosis and management",
+     "jaar": 2021,
+     "opzet": "rct",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.18565/urology.2021.3.92-97",
+     "titel": "Comparative analysis of clinical features of robotic-assisted and laparoscopic partial nephrectomy",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/ju.0000000000003345.06",
+     "titel": "COMPARING ONCOLOGIC OUTCOMES BETWEEN SURGERY AND MICROWAVE ABLATION FOR RENAL MASSES BETWEEN 3 AND 7 CM",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1097/ju.0000000000003279.19",
+     "titel": "BILATERAL MULTIFOCAL RENAL ONCOCYTOMA: CLINICAL CHARACTERISTICS AND OUTCOMES OF MANAGEMENT",
+     "jaar": 2023,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1097/ju.0000000000003263.09",
+     "titel": "ROBOT-ASSISTED PARTIAL NEPHRECTOMY FOR NEW OR RECURRENT TUMOR IN PATIENT WITH PRIOR PARTIAL NEPHRECTOMY OR TUMOR ABLATION",
+     "jaar": 2023,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1093/bjs/znac269.503",
+     "titel": "Ten-Year Outcomes of Image-Guided Ablation and Partial Nephrectomy for T1 Renal Cell Carcinoma",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.36959/896/605",
+     "titel": "Characteristics Associated with Outcomes of Small Renal Mass Thermal Ablation",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/s0140-6736(24)02755-7",
+     "titel": "Endoscopic, ultrasound-guided, radiofrequency ablation of aldosterone-producing adenomas (FABULAS): a UK, multicentre, prospective, proof-of-concept trial",
+     "jaar": 2025,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.14336/ad.2022.1203",
+     "titel": "Clinical Spectrum and Trajectory of Innovative Therapeutic Interventions for Insomnia: A Perspective",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "sarcoom-lokaal": {
+   "meta_analyses": 2,
+   "rcts": 6,
+   "relevant_via_sneeuwbal": 13,
+   "al_gevonden": 13,
+   "recall": 1.0,
+   "gemist": []
+  },
+  "thyroid-ablatie": {
+   "meta_analyses": 40,
+   "rcts": 9,
+   "relevant_via_sneeuwbal": 229,
+   "al_gevonden": 218,
+   "recall": 0.95,
+   "gemist": [
+    {
+     "doi": "10.1007/s00268-018-04879-8",
+     "titel": "Percutaneous Microwave Ablation of Metastatic Lymph Nodes from Papillary Thyroid Carcinoma: Preliminary Results",
+     "jaar": 2018,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3803/enm.2020.35.2.407",
+     "titel": "Effectiveness of Injecting Cold 5% Dextrose into Patients with Nerve Damage Symptoms during Thyroid Radiofrequency Ablation",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.3877/cma.j.issn.1672-6448.2018.04.008",
+     "titel": "Microwave ablation and surgical resection of papillary thyroid microcarcinoma: comparative analysis of clinical efficacy, safety and economy",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1016/j.iotech.2022.100306",
+     "titel": "194P Thermal ablation followed by intratumoral injection of a novel immune stimulant IP-001 in patients with advanced solid tumors: Phase IB part of study SAKK 66/17",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3389/fendo.2024.1352503",
+     "titel": "Comparison of radiofrequency ablation and surgery for thyroid papillary microcarcinoma: efficacy, safety and life quality",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1177/01455613241272476",
+     "titel": "Comparison of Ultrasound-Guided Percutaneous Microwave Ablation and Conventional Thyroidectomy in the Treatment of Papillary Thyroid Microcarcinoma: Meta-Analysis",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1038/s41598-025-88306-8",
+     "titel": "Ultrasound imaging of the perithyroid fascial space: a comparative analysis with anatomical correlations",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.jidi.2026.03.004",
+     "titel": "Indications et contre-indications de la thermoablation des nodules thyroïdiens bénins",
+     "jaar": 2026,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.4236/ijcm.2025.161002",
+     "titel": "Predictors of Successful Radiofrequency Ablation of Benign Thyroid Nodules: A Single Centre Analysis",
+     "jaar": 2025,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.61186/ijrr.21.3.577",
+     "titel": "Efficacy and safety of ultrasound-guided percutaneous laser ablation in the treatment of unifocal papillary thyroid microcarcinoma",
+     "jaar": 2023,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.46310/tjim.1073526",
+     "titel": "A Single Center Retrospective Analysis of Patients with Recurrent Papillary Thyroid Carcinoma Undergoing Radiofrequency Ablation",
+     "jaar": 2022,
+     "opzet": "retro",
+     "niveau": "C"
+    }
+   ]
+  },
+  "tumorbloeding": {
+   "meta_analyses": 40,
+   "rcts": 26,
+   "relevant_via_sneeuwbal": 73,
+   "al_gevonden": 66,
+   "recall": 0.9,
+   "gemist": [
+    {
+     "doi": "10.17925/eoh.2018.14.1.45",
+     "titel": "The Belarus Experience of Pelvic Artery Embolisation in Patients with Advanced and Recurrent Cervical Cancer Presenting with Haemorrhage",
+     "jaar": 2018,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1080/13645706.2019.1655063",
+     "titel": "Selective transarterial embolization of acute renal hemorrhage: a retrospective study",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1186/s43055-019-0045-4",
+     "titel": "Trans-arterial embolization of malignant tumor-related gastrointestinal bleeding: technical and clinical efficacy",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1055/s-0041-1739270",
+     "titel": "Preoperative Endovascular Embolization of Glomus Jugulare Tumors: A Retrospective Case Series of 22 Embolizations in 20 Patients and Literature Review",
+     "jaar": 2021,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.31083/j.ceog4906142",
+     "titel": "Uterine Arteries Embolization—A Rescue Tool for Acute Vaginal Bleeding in Late Stages of Gynecologic Malignancies",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3390/jpm13121649",
+     "titel": "Which Is the Best Way to Treat Massive Hemoptysis? A Systematic Review and Meta-Analysis of Observational Studies",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.64961/kjir.2025.00045",
+     "titel": "Impact of embolic agents on outcomes of renal angiomyolipoma embolization: a dual-center retrospective cohort study",
+     "jaar": 2026,
+     "opzet": "gecorrigeerd",
+     "niveau": "A"
+    }
+   ]
+  },
+  "urineweg-drainage": {
+   "meta_analyses": 5,
+   "rcts": 1,
+   "relevant_via_sneeuwbal": 11,
+   "al_gevonden": 6,
+   "recall": 0.55,
+   "gemist": [
+    {
+     "doi": "10.1002/bco2.340",
+     "titel": "Malignant upper urinary tract obstruction in cancer patients: A systematic review",
+     "jaar": 2024,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s00520-020-05662-z",
+     "titel": "Long-term follow-up results and complications in cancer patients with persistent nephrostomy due to malignant ureteral obstruction",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.3390/gidisord2040041",
+     "titel": "Ureteral Stent and Percutaneous Nephrostomy in Managing Malignant Ureteric Obstruction of Gastrointestinal Origin: A 10 Years’ Experience",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.48083/aykf2124",
+     "titel": "Percutaneous Nephrostomy Versus Retrograde Ureteral Stent for Management of Malignant Ureteral Obstruction in Adults: a Systematic Review of the Literature",
+     "jaar": 2023,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.1007/s40944-020-00470-z",
+     "titel": "Outcomes of Ultrasound-Guided Percutaneous Nephrostomy in Carcinoma Cervix with Upper Tract Obstruction",
+     "jaar": 2020,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "vcs-stent": {
+   "meta_analyses": 1,
+   "rcts": 0,
+   "relevant_via_sneeuwbal": 8,
+   "al_gevonden": 0,
+   "recall": 0.0,
+   "gemist": [
+    {
+     "doi": "10.1055/s-0042-122147",
+     "titel": "Stent Implantation for Superior Vena Cava Syndrome of Malignant Cause",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1007/s11547-017-0767-1",
+     "titel": "Stent insertion for malignant superior vena cava syndrome: effectiveness and long-term outcome",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1111/1759-7714.13461",
+     "titel": "A retrospective stenting study on superior vena cava syndrome caused by lung cancer",
+     "jaar": 2020,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1590/1677-5449.180062",
+     "titel": "Superior vena cava syndrome: endovascular management",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1080/13645706.2019.1653925",
+     "titel": "Covered versus uncovered stent insertion for malignant superior vena cava obstruction",
+     "jaar": 2019,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1080/21548331.2017.1342507",
+     "titel": "Endovascular treatment of malignant superior vena cava syndrome secondary to lung cancer",
+     "jaar": 2017,
+     "opzet": "retro",
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1007/s00520-017-3997-9",
+     "titel": "Endovascular stent-based revascularization of malignant superior vena cava syndrome with concomitant implantation of a port device using a dual venous approach",
+     "jaar": 2017,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1097/md.0000000000015777",
+     "titel": "Double stent insertion for combined malignant airway and superior vena cava obstruction",
+     "jaar": 2019,
+     "opzet": "retro",
+     "niveau": "C"
+    }
+   ]
+  },
+  "vertebroplastiek": {
+   "meta_analyses": 40,
+   "rcts": 17,
+   "relevant_via_sneeuwbal": 110,
+   "al_gevonden": 102,
+   "recall": 0.93,
+   "gemist": [
+    {
+     "doi": "10.1186/s12885-016-2495-7",
+     "titel": "Spinal disease in myeloma: cohort analysis at a specialist spinal surgery centre indicates benefit of early surgical augmentation or bracing",
+     "jaar": 2016,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.1016/j.spinee.2015.12.083",
+     "titel": "Is early vertebroplasty/kyphoplasty justified in multiple myeloma given the rapid vertebral fracture progression?",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1186/s13013-016-0107-6",
+     "titel": "Comparison if the addition of multilevel vertebral augmentation to conventional therapy will improve the outcome of patients with multiple myeloma",
+     "jaar": 2016,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.14531/ss2018.1.79-90",
+     "titel": "RESULTS OF DIFFERENTIATED SURGICAL TREATMENT OF AGGRESSIVE VERTEBRAL HEMANGIOMAS",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.36076/ppj/2019.22.e441",
+     "titel": "Spinal Radiofrequency Ablation Combined with Cement Augmentation for Painful Spinal Vertebral Metastasis: A Single-Center Prospective Study",
+     "jaar": 2019,
+     "opzet": "prosp",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.3171/2021.2.focus201121",
+     "titel": "Safety and efficacy of cement augmentation with fenestrated pedicle screws for tumor-related spinal instability",
+     "jaar": 2021,
+     "opzet": "prosp",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.36076/ppj/2019.19.e625",
+     "titel": "Fluoroscopically Guided C2 Percutaneous Vertebroplasty: A Surgical Technique Note on an Anterior Ascending Approach",
+     "jaar": 2016,
+     "opzet": null,
+     "niveau": "C"
+    },
+    {
+     "doi": "10.1093/neuonc/noac094",
+     "titel": "Spinal brachytherapy",
+     "jaar": 2022,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  },
+  "wervel-ablatie": {
+   "meta_analyses": 40,
+   "rcts": 11,
+   "relevant_via_sneeuwbal": 86,
+   "al_gevonden": 84,
+   "recall": 0.98,
+   "gemist": [
+    {
+     "doi": "10.36076/ppj.2018.5.e467",
+     "titel": "Efficacy Assessment of Radiofrequency Ablation as a Palliative Pain Treatment in Patients with Painful Metastatic Spinal Lesions: A Systematic Review",
+     "jaar": 2018,
+     "opzet": "meta",
+     "niveau": "A"
+    },
+    {
+     "doi": "10.36076/ppj/2019.22.e441",
+     "titel": "Spinal Radiofrequency Ablation Combined with Cement Augmentation for Painful Spinal Vertebral Metastasis: A Single-Center Prospective Study",
+     "jaar": 2019,
+     "opzet": "prosp",
+     "niveau": "A"
+    }
+   ]
+  },
+  "wervel-embolisatie": {
+   "meta_analyses": 31,
+   "rcts": 5,
+   "relevant_via_sneeuwbal": 34,
+   "al_gevonden": 32,
+   "recall": 0.94,
+   "gemist": [
+    {
+     "doi": "10.1097/md.0000000000010912",
+     "titel": "Which is the better timing between embolization and surgery for hypervascular spinal tumors, the same day or the next day? A retrospective comparative study",
+     "jaar": 2018,
+     "opzet": "retro",
+     "niveau": "B"
+    },
+    {
+     "doi": "10.14531/ss2018.1.79-90",
+     "titel": "RESULTS OF DIFFERENTIATED SURGICAL TREATMENT OF AGGRESSIVE VERTEBRAL HEMANGIOMAS",
+     "jaar": 2018,
+     "opzet": null,
+     "niveau": "C"
+    }
+   ]
+  }
+ }
+}
