@@ -8,9 +8,11 @@ Kenneth.
 
 ## 1. Opstarten
 
-1. Koppel het repo met de tool `add_repo` (owner `IntOnc`, repo
-   `interventieoncologie`, access `push`) en kloon het precies zoals die tool
-   aangeeft. Gebruik nooit een persoonlijk token.
+1. Kloon het repo zoals de opdracht van je geplande taak aangeeft: met het
+   publicatietoken in de clone-URL, in een lege map. Geplande taken hebben geen
+   `add_repo`. Zet het token nooit in een bestand, een commit, het overzicht of
+   een melding. Faalt de clone of de push met een authenticatiefout, dan is het
+   token verlopen of ingetrokken: stop en meld dat.
 2. Lees `content.json` uit de kloon met een script (`json.load`), niet via
    WebFetch. Het bestand is ruim 1 MB; WebFetch kapt het af of vat het samen, en
    dan werk je op een onvolledig beeld.

@@ -12,10 +12,12 @@ samenvatting.
 
 ## Wat je nodig hebt
 
-Schrijfrechten lopen via de Claude GitHub-app, die op de organisatie IntOnc is
-geïnstalleerd. Koppel het repo met de tool `add_repo` (owner `IntOnc`, repo
-`interventieoncologie`, access `push`) en kloon het daarna precies zoals die tool
-aangeeft. Gebruik nooit een persoonlijk token in een URL of in een prompt.
+Geplande taken hebben geen `add_repo` en geen GitHub-koppeling. Ze pushen met
+een fine-grained token dat alleen Contents mag schrijven op dit ene repo, geldig
+tot 17 december 2027. Het token staat in de opdracht van de geplande taak. Zet
+het nooit in een bestand dat je commit, en herhaal het niet in je antwoord, het
+overzicht of een melding. In een gewone chat met de GitHub-koppeling gaat het via
+`add_repo`.
 
 ## Belangrijk over de omgeving
 
@@ -46,7 +48,7 @@ elke geplande onderhoudsronde (STAP 2, BRONREGELS).
 
 ## Stappen
 
-1. Koppel en kloon het repo via `add_repo`, zoals hierboven beschreven.
+1. Kloon het repo zoals hierboven beschreven, in een lege map.
 2. Pas `content.json` aan met een script, nooit met de hand. Het bestand is ruim
    1 MB en is opgeslagen zonder witruimte, dus laden met `json.load`, wijzigen,
    en terugschrijven met `ensure_ascii=False` en `separators=(',',':')`.
