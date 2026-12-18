@@ -272,6 +272,14 @@ samenvatting de een of twee die de uitkomst het meest kleuren.
   besluit `uitgesteld` en de reden.
 
 
+## Kosten en opnameduur: relatief uitdrukken
+Kosten en opnameduur verschillen sterk per land en zorgsysteem (een Chinese opname van 15 dagen of een bedrag in
+dollars zegt een Nederlandse lezer weinig). Druk ze in `sterk`, `bl` en `vgl_sam` daarom **relatief** uit, als
+percentage of verhouding ("ongeveer de helft", "ruim een derde lager", "70% korter"), en noem het land of het
+zorgsysteem van de studie. Reken het percentage uit de getallen van de bron en rond af naar beneden ("ruim", "ongeveer").
+De absolute getallen blijven alleen in de samenvatting van de literatuurrij, zodat ze na te lezen zijn. Medische
+uitkomsten (lokale controle, overleving, complicaties) blijven absoluut, met de getallen van beide armen.
+
 ## Kernboodschap en "Kracht van IR": geen overlap
 
 Bovenaan elke behandelpagina staan twee blokken met een eigen taak; wat in het ene staat, staat niet in het andere.

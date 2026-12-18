@@ -34,8 +34,7 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    therapie): in de archiefbestanden (`data/archief/screening/JJJJ.json`, titels en abstracts met cost, economic,
    cost-effectiveness, QALY, charges, reimbursement, length of stay, resource use) en met WebSearch ("<behandeling>
    cost analysis", "cost-effectiveness <behandeling> versus <alternatief>", "hospital costs", "Medicare"). Neem de
-   sterkste studies op en gebruik ze in Kracht van IR, met de bedragen van beide armen, het land en het jaar van de
-   kosten, en de kanttekening als de groepen sterk verschillen in selectie. Ook andere praktische voordelen horen hier
+   sterkste studies op en gebruik ze in Kracht van IR, relatief uitgedrukt (percentage of verhouding, zie redactiegids "Kosten en opnameduur"), met het land, en de kanttekening als de groepen sterk verschillen in selectie. Ook andere praktische voordelen horen hier
    als ze onderbouwd zijn (bijvoorbeeld een biopt in dezelfde sessie, herhaalbaarheid, dagbehandeling).
 3c. **Voordelencheck (elke pagina, verplicht).** Loop voor de behandeling tegenover elk alternatief op de pagina deze
    lijst langs en zoek per punt gericht bewijs (archief en WebSearch, ook in chirurgische, orthopedische,
