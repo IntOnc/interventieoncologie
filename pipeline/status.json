@@ -115,14 +115,14 @@
       "toelichting": "Achtste run, zes parallelle werkers. Opgenomen: hcc-tare 4 (MaVI-meta-analyse Hepatology 2025, UTMD-RCT Radiology 2025, TARE tegen atezolizumab-bevacizumab bij PVTT, SIRT plus ICI meta-analyse; Gogna-meta-analyse van hcc-tace overgenomen), crc-ablatie 6 (o.a. COVER-ALL), rcc-ablatie 6 (o.a. NCDB T1b ongunstig voor ablatie, netwerk-meta-analyse, SABR tegen RFA), pve 6 (o.a. LVD-meta-analyse, DRAGON1, ALPPS/PVE/LVD), cca-biliair 5 (o.a. Ramai-meta-analyse van RCT's; bl gecorrigeerd: overlevingswinst en doorgankelijkheid niet beide significant). Alle besluiten van alle werkers staan op main (nagekeken). gezien.json gaf bij vier werkers CONFLICTEN (lijst niet per item samengevoegd), opgelost door herpubliceren. Crossref, OpenAlex en PubMed geblokkeerd (403): geen auteurs/instituten, sorteermaand 01. Coordinator: en-dash in titel \"Fluoroscopy and Cone-Beam CT-guided Fixation\" (bot-consolidatie) vervangen door koppelteken; dat was de enige harde fout in controle.py. Signaleringen rcc-ablatie (SABR-nierfunctie, lokaal recidief, T1b-overleving) en cca-biliair (cholecystitis na RFA) niet gewijzigd."
     },
     "paginamodel": {
-      "datum": "2026-12-18",
+      "datum": "2026-12-19",
       "geslaagd": true,
-      "venster_van": "2026-12-18",
-      "venster_tot": "2026-12-18",
-      "bekeken": 6,
+      "venster_van": "2026-12-19",
+      "venster_tot": "2026-12-19",
+      "bekeken": 42,
       "opgenomen": 0,
-      "tekstwijzigingen": 1,
-      "toelichting": "Inhaalslag paginamodel: voordelencheck histotripsie (afgeronde pagina zonder voordelencheck). Nieuw blok Kracht van IR: niet-invasief met ontslag binnen 36 uur (Mabud et al.), herhaalbaar (Wehrle et al., JCO OP 2025), kanttekening algehele anesthesie en meer ernstige FDA-meldingen dan thermische ablatie (Chan et al.; Kundu et al.). Geen vergelijkende of kostenstudie gevonden; ACE-horizonscan (kosten ongeveer 2,7 keer RF-ablatie) alleen via WebFetch, niet opgenomen. Bronbestanden van 2026-12-18 gelezen; enkele OpenAlex-auteurspagina's niet opgehaald (verslag.json)."
+      "tekstwijzigingen": 12,
+      "toelichting": "Inhaalslag paginamodel: hcc-tace herzien (pagina af, met voordelencheck). Kernboodschap ingekort; gl_kort voor BCLC, AASLD en de NL-module; Kracht van IR (leverfunctie bij selectieve TACE, minder toxiciteit dan TACE plus systemische therapie, herhaalbaar en kort opgenomen, kanttekening TARE); vgl_sam voor 7 vergelijkingen en vgl_res voor 31 studies; 27 vergelijkingen gecorrigeerd. Resultaten teruggebracht tot niet-vergelijkende uitkomsten. Niet gelukt: BCLC 2026 en EASL 2025 niet te openen (EASL 2018 nog als richtlijn vermeld); kostenstudies alleen modelmatig. Bronbestanden van 2026-12-18 (verslag.json)."
     }
   }
 }
