@@ -238,6 +238,9 @@
   #hoverkaart .hk-c b{display:block;font-size:18px}
   #hoverkaart .hk-s{color:#d3dde6;font-size:12px;margin:4px 0}
   #hoverkaart a{color:#fff;font-weight:600}
+  #inst-inhoud .pubrij .prkop{flex-wrap:wrap}
+  #inst-inhoud .pubrij .ptitel{flex:1 1 60%}
+  #inst-inhoud .pubrij .pmetawrap{flex:1 1 100%;margin-left:0;margin-top:3px;flex-wrap:wrap;white-space:normal;overflow:visible;padding-left:0}
   .inst-stats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
   .inst-stats div{background:var(--brand-soft);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
   .inst-stats b{display:block;font-size:22px;color:var(--ink)}
@@ -2071,10 +2074,10 @@ function showInstituut(id,zonderRoute){
   doelEl.innerHTML=`<div class="doc-head"><h2>${hesc(v.n)}</h2><div class="meta"><span class="pill">${NE('Instituut','Institution')}${plek?' · '+hesc(plek):''}</span></div></div>
     <div class="sec">
       ${v.o.length?`<p style="font-size:13px;color:var(--muted);margin:0">${NE('Inclusief','Including')}: ${v.o.map(hesc).join(', ')}</p>`:''}
-      <div class="inst-stats"><div><b>${pubs.length}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${v.k.length}</b>${NE('kaarten','cards')}</div><div><b>${aut.length}</b>${NE('auteurs','authors')}</div></div>
+      <div class="inst-stats"><div><b>${telUniek(v.p)}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${v.k.length}</b>${NE('kaarten','cards')}</div><div><b>${aut.length}</b>${NE('auteurs','authors')}</div></div>
     </div>
     <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${v.k.map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
-    <div class="sec"><h4>${NE('Publicaties','Publications')}</h4>${pubs.map(x=>`<div class="inst-pub"><a href="${hesc(x.u)}" target="_blank" rel="noopener">${x.t}</a><div class="m">${hesc(x.v)} · ${x.kaarten.map(k=>`<a href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join(', ')}</div></div>`).join('')}</div>
+    <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(v.p)}</div>
     <div class="sec"><h4>${NE('Auteurs van dit instituut','Authors from this institution')}</h4><div class="inst-aut">${aut.map(a=>`<div><span class="ent" tabindex="0" data-p="${hesc(a.p)}">${hesc(a.n)}</span> <span style="color:var(--muted);font-size:12px">${a.hier}</span></div>`).join('')}</div></div>
     <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Telt alleen publicaties die op deze site staan, niet de hele productie van het instituut. Affiliaties volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Counts only publications on this site, not the institution\'s full output. Affiliations from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
   document.title=v.n+' · Interventie Oncologie';
@@ -2112,6 +2115,16 @@ function renderEntHits(tokens){
       return `<a class="entrij" href="${e.href}"><span class="et">${e.soort}</span><b>${hesc(e.naam)}</b><span class="em">${hesc(meta)}</span></a>`; }).join('');
   box.style.display='block';
 }
+function telUniek(keys){ const idx=webPubIdx(), g=new Set(); for(const k of keys){ const x=idx[k]; if(x) g.add((doiVan(x.u)||x.t).toLowerCase()); } return g.size; }
+function profielPubs(keys,positieVan){
+  const set=new Set(keys), gezien=new Set();
+  const rijen=pubIndex(false).filter(x=>set.has(normUrl(x.url))).filter(x=>{
+    const k=(doiVan(x.url)||x.titel).toLowerCase(); if(gezien.has(k)) return false; gezien.add(k); return true; });
+  if(!rijen.length) return '';
+  return rijen.map(x=>{ const y={...x};
+    if(positieVan){ const pos=positieVan(normUrl(x.url)); if(pos) y.aut=pos; }
+    return pubRij(y); }).join('');
+}
 function showAuteur(id,zonderRoute){
   verbergAlles(); hkVerberg(); huidigePagina='auteur';
   document.getElementById('instituut').style.display='block'; window.scrollTo(0,0);
@@ -2125,10 +2138,10 @@ function showAuteur(id,zonderRoute){
     const pos=w.findIndex(a=>a[0]===id); return {...x,pos:pos+1,tot:w.length}; }).filter(Boolean).sort((a,b)=>b.s-a.s);
   const inst=p[2].map(i=>WEB.inst[i]?`<a class="inst-chip" href="#/${lang}/instituut/${i}">${hesc(WEB.inst[i].n)}</a>`:'').join('');
   doelEl.innerHTML=`<div class="doc-head"><h2>${hesc(p[0])}</h2><div class="meta"><span class="pill">${NE('Auteur','Author')}</span>${p[1]?` <a class="pill" href="https://orcid.org/${hesc(p[1])}" target="_blank" rel="noopener">ORCID</a>`:''}</div></div>
-    <div class="sec"><div class="inst-stats"><div><b>${pubs.length}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${p[4].length}</b>${NE('kaarten','cards')}</div></div></div>
+    <div class="sec"><div class="inst-stats"><div><b>${telUniek(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)))}</b>${NE('publicaties op deze site','publications on this site')}</div><div><b>${p[4].length}</b>${NE('kaarten','cards')}</div></div></div>
     ${inst?`<div class="sec"><h4>${NE('Instituten','Institutions')}</h4>${inst}</div>`:''}
     <div class="sec"><h4>${NE('Kaarten','Cards')}</h4>${p[4].map(k=>`<a class="inst-chip" href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join('')}</div>
-    <div class="sec"><h4>${NE('Publicaties','Publications')}</h4>${pubs.map(x=>`<div class="inst-pub"><a href="${hesc(x.u)}" target="_blank" rel="noopener">${x.t}</a><div class="m">${hesc(x.v)} · ${NE('auteur','author')} ${x.pos} ${NE('van','of')} ${x.tot} · ${x.kaarten.map(k=>`<a href="#/${lang}/kaart/${k}">${hesc(kaartNaam(k))}</a>`).join(', ')}</div></div>`).join('')}</div>
+    <div class="sec"><h4>${NE('Publicaties','Publications')}</h4><p class="evhint" style="margin:-4px 0 8px">${NE('Nieuwste eerst. Klik een regel open voor de samenvatting.','Newest first. Click a row for the summary.')}</p>${profielPubs(Object.keys(WEB.pubs).filter(k=>WEB.pubs[k].some(a=>a[0]===id)),k=>{ const w=WEB.pubs[k]; const i=w.findIndex(a=>a[0]===id); return i<0?'':(i===0?NE('eerste auteur','first author'):i===w.length-1?NE('laatste auteur','last author'):NE(`auteur ${i+1} van ${w.length}`,`author ${i+1} of ${w.length}`)); })}</div>
     <div class="sec" style="font-size:12px;color:var(--muted)">${NE('Alleen publicaties die op deze site staan. Gegevens volgens OpenAlex; klopt er iets niet, laat het weten via de feedbackknop.','Only publications on this site. Data from OpenAlex; if something is wrong, let us know via the feedback button.')}</div>`;
   document.title=p[0]+' · Interventie Oncologie';
 }
