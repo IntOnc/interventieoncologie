@@ -4,8 +4,8 @@
  "samenvatting": {
   "bron_onbekend": 105,
   "zonder_getal": 37,
-  "geen_abstract": 91,
-  "geverifieerd": 48,
+  "geen_abstract": 96,
+  "geverifieerd": 47,
   "niet_herleid": 17
  },
  "records": [
@@ -1923,11 +1923,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "91d46a383d",
+   "id": "9e1d3ccd80",
    "kaart": "hcc-tare",
    "regel": 3,
-   "tekst_nl": "Bij BCLC A/B: mediane overleving 30,2 versus 15,6 maanden voor TARE versus DEB-TACE (TRACE; Dhondt et al., Radiology 2022).",
-   "tekst_en": "For BCLC A/B: median survival 30.2 versus 15.6 months for TARE versus DEB-TACE (TRACE; Dhondt et al., Radiology 2022).",
+   "tekst_nl": "Bij BCLC A/B: mediane overleving 30,2 versus 15,6 maanden voor TARE versus DEB-TACE (TRACE; Dhondt et al., Radiology 2022). Een meta-analyse van 25 overwegend observationele studies (8146 patienten) vond geen verschil in totale overleving tussen TARE en TACE (HR 0,99; Gogna et al., Cancers 2026).",
+   "tekst_en": "For BCLC A/B: median survival 30.2 versus 15.6 months for TARE versus DEB-TACE (TRACE; Dhondt et al., Radiology 2022). A meta-analysis of 25 mostly observational studies (8146 patients) found no difference in overall survival between TARE and TACE (HR 0.99; Gogna et al., Cancers 2026).",
    "soort": "overleving",
    "tijdstip": [
     "15,6 maanden"
@@ -1938,23 +1938,142 @@
    ],
    "getallen": [
     "30.2",
-    "15.6"
+    "15.6",
+    "25",
+    "8146"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1148/radiol.211806",
-    "url": "https://doi.org/10.1148/radiol.211806",
-    "titel": "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for Unresectable Hepatocellular Carcinoma: Results from the TRACE Phase II Randomized Controlled Trial",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 72
+    "sleutel": "doi.org/10.3390/cancers18121985",
+    "url": "https://doi.org/10.3390/cancers18121985",
+    "titel": "Transarterial Chemoembolization Versus Transarterial Radioembolization in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis of Real-World and Clinical Trial Evidence",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 8146
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
+  },
+  {
+   "id": "4fda43a611",
+   "kaart": "hcc-tare",
+   "regel": 4,
+   "tekst_nl": "Bij macrovasculaire invasie was TARE-monotherapie in een meta-analyse van 73 studies (10.329 patienten) de enige behandeling met lage heterogeniteit (I²=0%), met een gepoolde 1-jaarsoverleving van 34%; ogenschijnlijke voordelen van sequentiele strategieen passen volgens de auteurs bij selectie en immortal time bias (Fortuny et al., Hepatology 2025).",
+   "tekst_en": "In macrovascular invasion, TARE monotherapy was the only treatment with low heterogeneity (I²=0%) in a meta-analysis of 73 studies (10,329 patients), with a pooled 1-year survival of 34%; according to the authors, apparent benefits of sequential strategies reflect selection and immortal-time bias (Fortuny et al., Hepatology 2025).",
+   "soort": "overleving",
+   "tijdstip": [
+    "1-jaars"
+   ],
+   "kerngetallen": [
+    "34"
+   ],
+   "getallen": [
+    "73",
+    "10329",
+    "0",
+    "1",
+    "34"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/hep.0000000000001630",
+    "url": "https://doi.org/10.1097/hep.0000000000001630",
+    "titel": "Hepatocellular carcinoma with macrovascular invasion: Review and survival meta-analysis of initial local therapy using minimal prognostic criteria",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 10329
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "c27da2c685",
+   "kaart": "hcc-tare",
+   "regel": 5,
+   "tekst_nl": "Bij segmentele of lobaire portaveneuze tumortrombose (Vp1 tot 3) wees een multicentrische retrospectieve studie met weging en matching op langere overleving met TARE dan met atezolizumab plus bevacizumab (HR 0,36), zonder significant verschil bij Vp4 en met vergelijkbare progressievrije overleving (Park et al., Diagn Interv Imaging 2025).",
+   "tekst_en": "In segmental or lobar portal vein tumour thrombosis (Vp1 to 3), a multicentre retrospective study with weighting and matching suggested longer survival with TARE than with atezolizumab plus bevacizumab (HR 0.36), with no significant difference in Vp4 and similar progression-free survival (Park et al., Diagn Interv Imaging 2025).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.36"
+   ],
+   "getallen": [
+    "3",
+    "0.36"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.diii.2025.09.002",
+    "url": "https://doi.org/10.1016/j.diii.2025.09.002",
+    "titel": "Transarterial radioembolization versus atezolizumab-bevacizumab for the treatment of hepatocellular carcinoma with portal vein tumor thrombosis",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 213
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "ce77ffa3eb",
+   "kaart": "hcc-tare",
+   "regel": 6,
+   "tekst_nl": "Combinatie met immuuncheckpointremmers: in een enkelarmige meta-analyse van 7 studies (184 patienten) gepoolde objectieve respons 58,08% en mediane totale overleving 20,43 maanden, met graad 3 tot 4 bijwerkingen bij 16,17%; zonder vergelijkingsarm (Mariussi et al., Dig Dis Sci 2025).",
+   "tekst_en": "Combination with immune checkpoint inhibitors: in a single-arm meta-analysis of 7 studies (184 patients) pooled objective response 58.08% and median overall survival 20.43 months, with grade 3 to 4 adverse events in 16.17%; without a comparison arm (Mariussi et al., Dig Dis Sci 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "20,43 maanden"
+   ],
+   "kerngetallen": [
+    "58.08"
+   ],
+   "getallen": [
+    "7",
+    "184",
+    "58.08",
+    "20.43",
+    "3",
+    "4",
+    "16.17"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s10620-025-09139-z",
+    "url": "https://doi.org/10.1007/s10620-025-09139-z",
+    "titel": "Selective Internal Radiation Therapy Combined with Immune Checkpoint Inhibitors in the Treatment of Hepatocellular Carcinoma: A Systematic Review and Single-Arm Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 184
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "f8be0767a3",
+   "kaart": "hcc-tare",
+   "regel": 7,
+   "tekst_nl": "Toevoeging van microbubbel-radiosensitisatie (UTMD) aan TARE gaf in een gerandomiseerde fase 2-studie (n=98) meer complete of partiele respons (96% versus 66%, p=0,01) en langere overleving (HR 0,51; p=0,03), zonder verschil in veiligheid (Wessner et al., Radiology 2025).",
+   "tekst_en": "Adding microbubble radiosensitisation (UTMD) to TARE gave more complete or partial responses in a randomised phase 2 trial (n=98) (96% versus 66%, p=0.01) and longer survival (HR 0.51; p=0.03), with no difference in safety (Wessner et al., Radiology 2025).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [
+    "96",
+    "66"
+   ],
+   "getallen": [
+    "2",
+    "98",
+    "96",
+    "66",
+    "0.01",
+    "0.51",
+    "0.03"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.250083",
+    "url": "https://doi.org/10.1148/radiol.250083",
+    "titel": "Microbubble-based Radiosensitization of Hepatocellular Carcinoma: Evaluation of Safety and Efficacy in a Phase II Randomized Trial",
+    "lijst": "latest",
+    "opzet": "rct",
+    "n": 98
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "681120b673",
    "kaart": "hcc-tare",
-   "regel": 4,
+   "regel": 8,
    "tekst_nl": "Doorgaans goed verdragen, met minder post-embolisatiesyndroom dan TACE.",
    "tekst_en": "Generally well tolerated, with less post-embolisation syndrome than TACE.",
    "soort": "overig",
