@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1390,
+  "paren": 1386,
   "nl_en_verschil": 16,
   "publicaties": 425,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
   "zonder_abstract": 110,
-  "regels": 226,
-  "regels_geverifieerd": 49,
-  "regels_zonder_getal": 42,
-  "regels_niet_herleid": 15,
+  "regels": 223,
   "regels_bron_onbekend": 91,
-  "regels_geen_abstract": 29
+  "regels_zonder_getal": 41,
+  "regels_geen_abstract": 29,
+  "regels_geverifieerd": 48,
+  "regels_niet_herleid": 14
  },
  "bevindingen": [
   {
@@ -115,23 +115,9 @@
    "van": 11
   },
   {
-   "soort": "regel_getal",
-   "kaart": "crc-ablatie",
-   "veld": "results[2]",
-   "id": "a4d08870e1",
-   "bron": "Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase",
-   "url": "https://doi.org/10.1093/jnci/djx015",
-   "niet_in_abstract": [
-    "16.8",
-    "8",
-    "9.9"
-   ],
-   "tekst": "Bij irresectabele ziekte: 8-jaars overleving 35,9% versus 8,9% en progressievrije overleving 16,8 versus 9,9 maanden met RFA plus chemotherapie versus chemotherapie alleen (CLOCC; Ruers et al., JNCI 2"
-  },
-  {
    "soort": "regel_zonder_bron",
    "kaart": "crc-ablatie",
-   "veld": "results[3]",
+   "veld": "results[0]",
    "id": "7410eff291",
    "tekst": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm)."
   },

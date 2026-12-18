@@ -2,92 +2,17 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 49,
-  "zonder_getal": 42,
-  "niet_herleid": 15,
   "bron_onbekend": 91,
-  "geen_abstract": 29
+  "zonder_getal": 41,
+  "geen_abstract": 29,
+  "geverifieerd": 48,
+  "niet_herleid": 14
  },
  "records": [
   {
-   "id": "abe374217a",
-   "kaart": "crc-ablatie",
-   "regel": 0,
-   "tekst_nl": "Totale overleving non-inferieur aan chirurgische resectie bij ≤3 cm laesies (COLLISION; van der Lei et al., Lancet Oncol 2025).",
-   "tekst_en": "Overall survival non-inferior to surgical resection for ≤3 cm lesions (COLLISION; van der Lei et al., Lancet Oncol 2025).",
-   "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
-    "3"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/s1470-2045(24)00660-0",
-    "url": "https://doi.org/10.1016/S1470-2045(24)00660-0",
-    "titel": "Thermal ablation versus surgical resection of small-size colorectal liver metastases (COLLISION): an international, randomised, controlled, phase 3 non-inferiority trial",
-    "lijst": "core",
-    "opzet": "rct3",
-    "n": 300
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "9cfedadffd",
-   "kaart": "crc-ablatie",
-   "regel": 1,
-   "tekst_nl": "Minder complicaties, lagere mortaliteit en een kortere opnameduur dan resectie (COLLISION; van der Lei et al., Lancet Oncol 2025).",
-   "tekst_en": "Fewer complications, lower mortality and a shorter hospital stay than resection (COLLISION; van der Lei et al., Lancet Oncol 2025).",
-   "soort": "opname",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
-  },
-  {
-   "id": "a4d08870e1",
-   "kaart": "crc-ablatie",
-   "regel": 2,
-   "tekst_nl": "Bij irresectabele ziekte: 8-jaars overleving 35,9% versus 8,9% en progressievrije overleving 16,8 versus 9,9 maanden met RFA plus chemotherapie versus chemotherapie alleen (CLOCC; Ruers et al., JNCI 2017).",
-   "tekst_en": "In unresectable disease: 8-year survival 35.9% versus 8.9% and progression-free survival 16.8 versus 9.9 months with RFA plus chemotherapy versus chemotherapy alone (CLOCC; Ruers et al., JNCI 2017).",
-   "soort": "overleving",
-   "tijdstip": [
-    "8-jaars",
-    "9,9 maanden"
-   ],
-   "kerngetallen": [
-    "8",
-    "35.9",
-    "8.9",
-    "16.8",
-    "9.9"
-   ],
-   "getallen": [
-    "8",
-    "35.9",
-    "8.9",
-    "16.8",
-    "9.9"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1093/jnci/djx015",
-    "url": "https://doi.org/10.1093/jnci/djx015",
-    "titel": "Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase II Trial (EORTC 40004, CLOCC)",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 119
-   },
-   "niet_in_abstract": [
-    "16.8",
-    "8",
-    "9.9"
-   ],
-   "status": "niet_herleid"
-  },
-  {
    "id": "7410eff291",
    "kaart": "crc-ablatie",
-   "regel": 3,
+   "regel": 0,
    "tekst_nl": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm).",
    "tekst_en": "Local control strongly depends on an adequate ablation margin (≥5 to 10 mm).",
    "soort": "lokale_controle",

@@ -2,21 +2,21 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1187,
+  "totaal": 1185,
   "per_prioriteit": {
    "1": 132,
-   "2": 798,
-   "3": 257
+   "2": 797,
+   "3": 256
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
    "trial_resultaat": 38,
-   "getal_herleiden": 89,
+   "getal_herleiden": 88,
    "nl_en_verschil": 16,
    "trial_status": 1,
    "belasting_invullen": 37,
    "bron_koppelen": 91,
-   "getal_toevoegen": 42,
+   "getal_toevoegen": 41,
    "verouderd": 13
   }
  },
@@ -295,8 +295,8 @@
    "wat": "The use of locoregional therapies in cholangiocarcinoma. (J Hepatol): citeert 11 publicaties van de site, gerandomiseerd of meta-analyse.",
    "doi": "10.1016/j.jhep.2026.07.012",
    "raakt": [
-    "Thermal ablation versus surgical resection of small-size colorectal li",
     "Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: ",
+    "Thermal ablation versus surgical resection of small-size colorectal li",
     "Personalised versus standard dosimetry approach of selective internal ",
     "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Color",
     "Radioembolization Plus Chemotherapy for First-line Treatment of Locall"
@@ -402,8 +402,8 @@
    "doi": "10.1007/s00464-026-13140-6",
    "raakt": [
     "Improved Outcomes of Thermal Ablation for Colorectal Liver Metastases:",
-    "Thermal ablation versus surgical resection of small-size colorectal li",
     "The prognosis of radiofrequency ablation versus hepatic resection for ",
+    "Thermal ablation versus surgical resection of small-size colorectal li",
     "Thermal ablation versus hepatectomy for solitary colorectal liver meta",
     "Thermal ablation versus surgical resection for colorectal liver metast"
    ],
@@ -434,8 +434,8 @@
    "doi": "10.14740/wjon2694",
    "raakt": [
     "Improved Outcomes of Thermal Ablation for Colorectal Liver Metastases:",
-    "Thermal ablation versus surgical resection of small-size colorectal li",
     "The prognosis of radiofrequency ablation versus hepatic resection for ",
+    "Thermal ablation versus surgical resection of small-size colorectal li",
     "Trends and overall survival after combined liver resection and thermal"
    ],
    "lijkt_op": null
@@ -1835,16 +1835,6 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
-  },
-  {
-   "id": "6d275be69b",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ablatie",
-   "wat": "Resultaatregel: ['16.8', '8', '9.9'] staat niet in het abstract van 'Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1093/jnci/djx015",
-   "uitkomst": "a4d08870e1"
   },
   {
    "id": "11ad722df3",
@@ -4279,8 +4269,8 @@
    "doi": "10.1200/edbk-26-515562",
    "raakt": [
     "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
-    "Thermal ablation versus surgical resection of small-size colorectal li",
     "Preoperative Portal Vein Embolization for Liver Resection: An updated ",
+    "Thermal ablation versus surgical resection of small-size colorectal li",
     "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
     "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A"
    ],
@@ -11769,7 +11759,7 @@
    "soort": "bron_koppelen",
    "kaart": "crc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm).",
-   "veld": "results[3]"
+   "veld": "results[0]"
   },
   {
    "id": "3a9fff343b",
@@ -13028,14 +13018,6 @@
    "kaart": "cca-biliair",
    "wat": "Resultaatregel zonder getal: Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk.",
    "veld": "results[3]"
-  },
-  {
-   "id": "2f1ab7d54b",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "crc-ablatie",
-   "wat": "Resultaatregel zonder getal: Minder complicaties, lagere mortaliteit en een kortere opnameduur dan resectie (COLLISION; van der Lei et al., Lancet Oncol 2025).",
-   "veld": "results[1]"
   },
   {
    "id": "3834dfecdb",
