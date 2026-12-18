@@ -61,7 +61,7 @@ KAART = {
     'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bN?SCLC\b'], r'bronchoscop|endobronch|vertebr|spin(?:e|al)\b'),
     'adrenal-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'adrenal'], None),
     'ire-pancreas': ({'IRE'}, [r'pancrea'], None),
-    'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|low[- ]iodine'),
+    'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|low[- ]iodine|vertebr|spin(?:e|al)\b'),
     'desmoid-cryo': ({'CRYO', 'ABL'}, [r'desmoid|aggressive fibromatosis'], None),
     'sarcoom-lokaal': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'sarcoma'], r'kaposi|desmoid'),
     'vertebroplastiek': ({'CEMENT'}, [r'vertebr|spin|myeloma|compression fracture'], None),
@@ -117,7 +117,10 @@ def uitgesloten(k, alles):
         return True
     if k in GOEDAARDIG:
         goed, kwaad = GOEDAARDIG[k]
+        kop = alles[:400]
         if goed.search(alles) and not kwaad.search(alles):
+            return True
+        if re.search(r'\bbenign', kop, re.I):
             return True
     if k == 'tumorbloeding' and ANDERE_BLOEDING.search(alles):
         return True
@@ -151,7 +154,9 @@ def kaarten_voor(titel, aandoeningen, iv_tekst, trefwoorden='', geldig=None, sco
     if not tech:
         return []
     alles = ' '.join([titel, ' '.join(aandoeningen), trefwoorden, iv_tekst])
-    ziekte_tekst = alles
+    # de ziekte moet in titel, aandoeningen of trefwoorden staan: een beschrijving van de interventie noemt vaak
+    # andere ziektebeelden (eerdere studies, uitsluitingen) en leidde tot verkeerde koppelingen
+    ziekte_tekst = ' '.join([titel, ' '.join(aandoeningen), trefwoorden])
     uit = []
     for k, (kt, eisen, uitsl) in _KAART.items():
         if geldig is not None and k not in geldig:
