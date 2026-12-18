@@ -21,6 +21,32 @@ het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie
 - `pipeline/gezien.json`: alles wat al beoordeeld is. Sla elk item over dat daar al staat
   (het overzicht wordt niet na elke ronde opnieuw gemaakt).
 
+## Zes werkers per run (parallel)
+
+Deze geplande taak draait één keer per uur; binnen elke run werk je met **zes werkers tegelijk**,
+zodat er per uur zes porties worden beoordeeld. Jij bent de coördinator.
+
+1. Kloon zoals de opdracht zegt en lees de bronnen hieronder. Bepaal de **vijf kaarten** die als
+   eerste aan de beurt zijn volgens stap 1 van de werkwijze (meest recente jaar met open
+   niveau-A-items, daarbinnen de kaarten met de meeste open items; vijf verschillende kaarten).
+   Werker 6 doet alleen grensgevallen (stap 3, tot 60 items, in de volgorde: sterke opzet, dan
+   n rond de grens, dan opzet onbekend met een kaarthint, dan de rest).
+2. Maak per werker een eigen kopie van de kloon: `cp -a <kloon> /tmp/werker1` tot en met
+   `/tmp/werker6` (de push-URL zit in de kopie; zet het token nergens anders neer en geef het
+   nooit door in een opdracht aan een werker).
+3. Start de zes werkers tegelijk met de Agent-tool (subagent_type general-purpose, op de
+   achtergrond). Geef elke werker: zijn map, zijn kaart (of "grensgevallen"), en de opdracht om
+   `pipeline/rondes/gemeenschappelijk.md` en `pipeline/rondes/archief.md` (onderdeel "Werkwijze
+   per run", stap 2 tot en met 5) uit te voeren voor alleen die kaart, te publiceren met
+   `python3 pipeline/veilig_publiceren.py`, `pipeline/status.json` niet aan te raken, en terug te
+   melden: beoordeeld, opgenomen, gezien_archief, afgewezen, tekstwijzigingen en eventuele
+   CONFLICTEN of fouten. Een werker start zelf geen nieuwe werkers.
+4. Wacht tot alle werkers klaar zijn. Haal daarna `main` opnieuw op, tel het aantal open
+   items opnieuw en werk `pipeline/status.json` één keer bij (stap 6), met de totalen en per
+   werker de kaart en aantallen. Publiceer met `veilig_publiceren.py`.
+5. Is de Agent-tool niet beschikbaar, werk dan zoals hieronder in één portie (één kaart) en
+   noem dat in de status.
+
 ## Werkwijze per run
 
 1. **Van nieuw naar oud.** De recentste literatuur moet het eerst op de site staan. Bepaal over

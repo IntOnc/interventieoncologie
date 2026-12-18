@@ -10,6 +10,11 @@ is gewijzigd (git log van `content.json`) voor minstens de helft, de rest uit de
 - **dagelijks (ma-za), 10 items:** 5 getallen uit `results`, `vgl_res`, `vgl_sam`, `sterk` en `bl`, elk met de bron
   waaraan ze zijn toegeschreven; 2 samenvattingen van literatuurrijen (`core`/`latest`); 1 richtlijnregel
   (`gl_kort` of `guides`); 1 groen accent of punt in `sterk`; 1 trialkoppeling (`ongoing` of `data/trials`).
+- **elke dag extra:** 3 artikelen die de archiefronde in de afgelopen 24 uur heeft afgewezen of als
+  `gezien_archief` heeft gemarkeerd (`gezien.json`, `"bron": "archief"`). Was de afwijzing onterecht (de
+  studie had volgens de regels van `archief.md` opgenomen moeten worden), neem hem dan alsnog op en meld het
+  met "Let op:". Bij twee of meer onterechte afwijzingen in een week: zet in `pipeline/rondes/archief.md`
+  het aantal werkers terug van zes naar drie en meld dat.
 - **zondag, 20 items:** 10 getallen, 5 samenvattingen, 3 richtlijnregels en 2 trialkoppelingen, uit de hele week;
   daarnaast een trendanalyse over `pipeline/steekproef.json` van de afgelopen 7 dagen (foutpercentage per ronde
   en per soort fout).
