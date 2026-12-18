@@ -40,6 +40,10 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
 6. **Controle** voor publiceren: content.json is geldige JSON; elk getal in `bl`, `sterk`, `vgl_sam` en `results`
    staat in een bron op de pagina of in de repo; geen em-dashes; `node bouw-offline.js` en `node bouw-stubs.js`
    draaien zonder fout.
+   Elke verwijzing in de tekst (`Auteur et al., Tijdschrift JJJJ`, `(JVIR 2024)` of een studienaam) moet naar een
+   publicatie in `core`, `latest` of `ongoing` van deze pagina wijzen: de site maakt er dan vanzelf een klikbare link
+   van. Staat de geciteerde studie niet in de lijst, voeg haar dan toe (met samenvatting) of haal de verwijzing weg.
+   Noem bij twee publicaties uit hetzelfde tijdschrift en jaar ook de eerste auteur, anders is de link niet eenduidig.
 7. **Vastleggen** in `pipeline/paginamodel.json` (en de datum in `pipeline/nagelopen.json`): `status` "af", `datum`, en in `notities` wat niet lukte
    (richtlijn niet te openen, geen getal voor Kracht van IR gevonden). Publiceer zoals in `gemeenschappelijk.md` §7.
    Status onder de sleutel `paginamodel` in `pipeline/status.json`.

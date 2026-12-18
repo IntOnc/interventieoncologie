@@ -1639,7 +1639,33 @@ function refLinks(html){
   refIndex().forEach(r=>{ if(gehad.has(r.u)&&r.aut) return;
     const rx=new RegExp('(^|[^A-Za-z0-9>\\-])('+r.rx.replace(/[()\[\]+*?]/g,'\\$&').replace('et al\\\\.','et al\\.')+')(?![A-Za-z0-9\\-])(?![^<]*>)');
     if(rx.test(h)){ h=h.replace(rx,(m,v,w)=>`${v}<a class="ref" href="#" title="${r.t.replace(/"/g,'&quot;')}" onclick="event.preventDefault();naarPub('${normUrl(r.u).replace(/'/g,'')}')">${w}</a>`); gehad.add(r.u); } });
-  return h;
+  return tijdschriftLinks(h);
+}
+// Verwijzing op tijdschrift en jaar, zoals '(JVIR 2024)' of '(Kim et al., Eur Radiol 2021)'
+const J_STOP=new Set(['of','and','the','&','for','de','in','on','to','a','und','et']);
+const J_ALIAS={cvir:'cardiovasc intervent radiol',jco:'j clin oncol',ajr:'american journal roentgenology',ajnr:'american journal neuroradiology',nejm:'new england journal medicine',dir:'diagnostic interventional radiology',diii:'diagnostic interventional imaging',jbjsam:'j bone joint surg am',jbjs:'j bone joint surg'};
+function jWoorden(t){ return String(t||'').toLowerCase().replace(/[.:,()\-–\/]/g,' ').split(/\s+/).filter(w=>w&&!J_STOP.has(w)); }
+function jZelfde(kort,vol){
+  const sl=String(kort).toLowerCase().replace(/[\s.]/g,'');
+  const a=jWoorden(J_ALIAS[sl]||kort), b=jWoorden(vol); if(!a.length||!b.length) return false;
+  if(a.length===1&&a[0].length>=3&&b.length>1&&a[0]===b.map(w=>w[0]).join('')) return true;
+  return a.length===b.length&&a.every((w,i)=>b[i].startsWith(w)||w.startsWith(b[i]));
+}
+function pubJaar(p){ const m=String(p[1]||'').match(/\b(19|20)\d\d\b/); return m?+m[0]:(p[4]?Math.floor(p[4]/100):0); }
+function tijdschriftLinks(h){
+  const d=CARDS[current]&&CARDS[current][lang]; if(!d) return h;
+  const pubs=[]; ['core','latest','ongoing'].forEach(k=>(d[k]||[]).forEach(p=>pubs.push(p)));
+  return h.replace(/\(([^()]*)\)/g,(heel,binnen)=>{
+    if(binnen.includes('<a ')) return heel;
+    const aut=(binnen.match(/((?:(?:van|de|der|den|von|le|la) )*[A-Z][\w'’-]+)\s+et al/)||[])[1];
+    const nieuw=binnen.replace(/(^|[,;]\s*)([A-Za-z][A-Za-z.&: -]{1,60}?)\s((?:19|20)\d\d)\b/g,(m,voor,j,jr)=>{
+      if(/^[a-z]/.test(j)&&!J_ALIAS[j.toLowerCase().replace(/[\s.]/g,'')]) return m;
+      let hits=pubs.filter(p=>pubJaar(p)===+jr&&jZelfde(j.trim(),String(p[1]).split('·')[0].trim()));
+      if(aut&&new Set(hits.map(p=>normUrl(p[2]))).size>1) hits=hits.filter(p=>String(p[5]||'').startsWith(aut));
+      const urls=[...new Set(hits.map(p=>normUrl(p[2])))]; if(urls.length!==1) return m;
+      const t=String(hits[0][0]).replace(/<[^>]+>/g,'').replace(/"/g,'&quot;');
+      return `${voor}<a class="ref" href="#" title="${t}" onclick="event.preventDefault();naarPub('${urls[0].replace(/'/g,'')}')">${j} ${jr}</a>`; });
+    return '('+nieuw+')'; });
 }
 function naarPub(u){
   if(litFilter!=='alle'){ litFilter='alle'; renderLit(); }
@@ -1778,13 +1804,13 @@ function renderCard(){
     document.getElementById('c-posl').innerHTML=schoon(pp.l); document.getElementById('c-posl').style.display=pp.l?'':'none';
     const dubbel=d.vgl_sam&&Object.keys(d.vgl_sam).length;   // staat de vergelijking al per paar samengevat, dan niet nog eens
     document.getElementById('c-posv').innerHTML=dubbel?'':schoon(pp.v); document.getElementById('c-posv').style.display=(pp.v&&!dubbel)?'':'none'; }
-  document.getElementById('c-crit').innerHTML=d.crit.map(x=>`<li>${x}</li>`).join('');
-  document.getElementById('c-res').innerHTML=d.results.map(x=>`<li>${x}</li>`).join('');
-  document.getElementById('c-lim').innerHTML=d.lim.map(x=>`<li>${x}</li>`).join('');
+  document.getElementById('c-crit').innerHTML=d.crit.map(x=>`<li>${refLinks(x)}</li>`).join('');
+  document.getElementById('c-res').innerHTML=d.results.map(x=>`<li>${refLinks(x)}</li>`).join('');
+  document.getElementById('c-lim').innerHTML=d.lim.map(x=>`<li>${refLinks(x)}</li>`).join('');
   document.getElementById('c-alts').innerHTML='<ul class="crit">'+d.alts.map(a=>{
     const doel=altKaart(a[0]);
     const naar=lang==='nl'?'naar de stand van zaken':'open the overview';
-    return `<li><b>${a[0]}</b>: ${a[1]}`+(doel?` <a class="altlink" href="${hashVan('kaart',doel)}">${naar} →</a>`:'')+'</li>';
+    return `<li><b>${a[0]}</b>: ${refLinks(a[1])}`+(doel?` <a class="altlink" href="${hashVan('kaart',doel)}">${naar} →</a>`:'')+'</li>';
   }).join('')+'</ul>'+(d.centrum?`<p class="centrum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>${d.centrum}</span></p>`:'');
   document.getElementById('c-deel').innerHTML+=' '+fbBtn('','','','')+` <button class="fbknop" type="button" onclick="mdoBlad()" title="${NE('Eén A4 met de kern, om af te drukken of als pdf te bewaren','One page with the essentials, to print or save as PDF')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg><span>${NE('A4 voor het MDO','One-page summary')}</span></button>`;
   renderSecnav(); renderVerwant(); plaatsSectieKnoppen();
