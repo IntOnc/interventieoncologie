@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 93,
+  "bron_onbekend": 96,
   "zonder_getal": 41,
-  "geen_abstract": 48,
+  "geen_abstract": 52,
   "geverifieerd": 48,
   "niet_herleid": 14
  },
@@ -6603,6 +6603,198 @@
     "lijst": "core",
     "opzet": "retro",
     "n": 506
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "f2609bf64d",
+   "kaart": "haic-hcc",
+   "regel": 0,
+   "tekst_nl": "Tegenover TACE bij HCC van ten minste 7 cm (315 patiënten, fase 3): mediane overleving 23,1 tegen 16,1 maanden (HR 0,58) en respons 46% tegen 18% (Li et al., J Clin Oncol 2022).",
+   "tekst_en": "Versus TACE in HCC of at least 7 cm (315 patients, phase 3): median overall survival 23.1 versus 16.1 months (HR 0.58) and response 46% versus 18% (Li et al., J Clin Oncol 2022).",
+   "soort": "overleving",
+   "tijdstip": [
+    "16,1 maanden"
+   ],
+   "kerngetallen": [
+    "23.1",
+    "16.1"
+   ],
+   "getallen": [
+    "7",
+    "315",
+    "3",
+    "23.1",
+    "16.1",
+    "0.58",
+    "46",
+    "18"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "30d0a3b05d",
+   "kaart": "haic-hcc",
+   "regel": 1,
+   "tekst_nl": "Tegenover sorafenib bij gevorderd HCC (262 patiënten, FOHAIC-1): mediane overleving 13,9 tegen 8,2 maanden (HR 0,408), met minder graad 3-4-bijwerkingen (20,3% tegen 48,1%) (Lyu et al., J Clin Oncol 2022).",
+   "tekst_en": "Versus sorafenib in advanced HCC (262 patients, FOHAIC-1): median overall survival 13.9 versus 8.2 months (HR 0.408), with fewer grade 3-4 adverse events (20.3% versus 48.1%) (Lyu et al., J Clin Oncol 2022).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "8,2 maanden"
+   ],
+   "kerngetallen": [
+    "13.9",
+    "8.2"
+   ],
+   "getallen": [
+    "262",
+    "13.9",
+    "8.2",
+    "0408",
+    "3",
+    "4",
+    "20.3",
+    "48.1"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1200/jco.21.01963",
+    "url": "https://doi.org/10.1200/JCO.21.01963",
+    "titel": "Arterial Chemotherapy of Oxaliplatin Plus Fluorouracil Versus Sorafenib in Advanced Hepatocellular Carcinoma: A Biomolecular Exploratory, Randomized, Phase III Trial (FOHAIC-1)",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 262
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "d3adf14cf6",
+   "kaart": "haic-hcc",
+   "regel": 2,
+   "tekst_nl": "Sorafenib met of zonder HAIC bij vena porta-invasie (247 patiënten): mediane overleving 13,37 tegen 7,13 maanden (He et al., JAMA Oncol 2019).",
+   "tekst_en": "Sorafenib with or without HAIC in portal vein invasion (247 patients): median overall survival 13.37 versus 7.13 months (He et al., JAMA Oncol 2019).",
+   "soort": "overleving",
+   "tijdstip": [
+    "7,13 maanden"
+   ],
+   "kerngetallen": [
+    "13.37",
+    "7.13"
+   ],
+   "getallen": [
+    "247",
+    "13.37",
+    "7.13"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "3c1c757ba7",
+   "kaart": "haic-hcc",
+   "regel": 3,
+   "tekst_nl": "Sorafenib met HAIC of met TACE bij gevorderd HCC (207 patiënten): mediane overleving 15,7 tegen 11,2 maanden (HR 0,58) (Lai et al., J Natl Cancer Cent 2026).",
+   "tekst_en": "Sorafenib with HAIC or with TACE in advanced HCC (207 patients): median overall survival 15.7 versus 11.2 months (HR 0.58) (Lai et al., J Natl Cancer Cent 2026).",
+   "soort": "overleving",
+   "tijdstip": [
+    "11,2 maanden"
+   ],
+   "kerngetallen": [
+    "15.7",
+    "11.2"
+   ],
+   "getallen": [
+    "207",
+    "15.7",
+    "11.2",
+    "0.58"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jncc.2026.04.002",
+    "url": "https://doi.org/10.1016/j.jncc.2026.04.002",
+    "titel": "Sorafenib plus hepatic arterial infusion chemotherapy versus sorafenib plus transarterial chemoembolization in advanced hepatocellular carcinoma: a phase III trial and biomarker analyses",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 207
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "99c017fa89",
+   "kaart": "haic-hcc",
+   "regel": 4,
+   "tekst_nl": "Adjuvant na resectie bij microvasculaire invasie (315 patiënten): ziektevrije overleving 20,3 tegen 10,0 maanden (HR 0,59), maar geen significante overlevingswinst (3 jaar 80,4% tegen 74,9%; p=0,130) (Li et al., J Clin Oncol 2023).",
+   "tekst_en": "Adjuvant after resection with microvascular invasion (315 patients): disease-free survival 20.3 versus 10.0 months (HR 0.59), but no significant survival benefit (3 years 80.4% versus 74.9%; p=0.130) (Li et al., J Clin Oncol 2023).",
+   "soort": "overleving",
+   "tijdstip": [
+    "10,0 maanden",
+    "3 jaar"
+   ],
+   "kerngetallen": [
+    "20.3",
+    "10"
+   ],
+   "getallen": [
+    "315",
+    "20.3",
+    "10",
+    "0.59",
+    "3",
+    "80.4",
+    "74.9",
+    "0130"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "ee8190737e",
+   "kaart": "haic-hcc",
+   "regel": 5,
+   "tekst_nl": "Negatief: continue HAIC met cisplatine en fluorouracil bovenop sorafenib verlengde de overleving niet (11,8 tegen 11,5 maanden; SILIUS, Kudo et al., Lancet Gastroenterol Hepatol 2018); HAIC vóór RFA verminderde het recidief niet significant (Oyama et al., Hepatol Res 2021).",
+   "tekst_en": "Negative: continuous HAIC with cisplatin and fluorouracil on top of sorafenib did not prolong survival (11.8 versus 11.5 months; SILIUS, Kudo et al., Lancet Gastroenterol Hepatol 2018); HAIC before RFA did not significantly reduce recurrence (Oyama et al., Hepatol Res 2021).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "11,5 maanden"
+   ],
+   "kerngetallen": [
+    "11.8",
+    "11.5"
+   ],
+   "getallen": [
+    "11.8",
+    "11.5"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1111/hepr.13633",
+    "url": "https://doi.org/10.1111/hepr.13633",
+    "titel": "Randomized controlled study to examine the efficacy of hepatic arterial infusion chemotherapy with cisplatin before radiofrequency ablation for hepatocellular carcinoma",
+    "lijst": "latest",
+    "opzet": "rct",
+    "n": 70
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "c674cc2e6a",
+   "kaart": "haic-hcc",
+   "regel": 6,
+   "tekst_nl": "Meta-analyse tegenover TACE (8 studies, 1028 patiënten): HR voor overleving 0,84 (Kong et al., Acta Clin Belg 2022); tegenover sorafenib (26 studies, 6456 patiënten) winst in vrijwel alle subgroepen, behalve na falen van TACE (Si et al., Int J Surg 2025).",
+   "tekst_en": "Meta-analysis versus TACE (8 studies, 1028 patients): HR for overall survival 0.84 (Kong et al., Acta Clin Belg 2022); versus sorafenib (26 studies, 6456 patients) benefit in nearly all subgroups, except after TACE failure (Si et al., Int J Surg 2025).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "8",
+    "1028",
+    "0.84",
+    "26",
+    "6456"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1080/17843286.2022.2076791",
+    "url": "https://doi.org/10.1080/17843286.2022.2076791",
+    "titel": "Hepatic arterial infusion chemotherapy versus transarterial chemoembolization for patients with unresectable hepatocellular carcinoma: a systematic review and meta-analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 1028
    },
    "status": "geen_abstract"
   }
