@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1137,
+  "totaal": 1139,
   "per_prioriteit": {
    "1": 72,
    "2": 801,
-   "3": 264
+   "3": 266
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 91,
    "nl_en_verschil": 18,
    "belasting_invullen": 40,
-   "bron_koppelen": 103,
+   "bron_koppelen": 105,
    "getal_toevoegen": 37,
    "verouderd": 10
   }
@@ -10493,12 +10493,12 @@
    "veld": "core[5]"
   },
   {
-   "id": "3592b9c545",
+   "id": "4bbd995b59",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "crc-ablatie",
-   "wat": "latest[12]: getallen verschillen tussen NL ['2'] en EN [].",
-   "veld": "latest[12]"
+   "wat": "latest[18]: getallen verschillen tussen NL ['2'] en EN [].",
+   "veld": "latest[18]"
   },
   {
    "id": "b509b90870",
@@ -11139,6 +11139,22 @@
    "kaart": "crc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm).",
    "veld": "results[0]"
+  },
+  {
+   "id": "60af251de5",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele ",
+   "veld": "results[1]"
+  },
+  {
+   "id": "d2e6b5d37d",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "crc-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefs",
+   "veld": "results[2]"
   },
   {
    "id": "3a9fff343b",
@@ -11928,7 +11944,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van '3D Quantitative Ablation Margins for Prediction of Ablation Site Recurrence After Stereota': ['10', '2.4'] (van 5) niet in het abstract.",
-   "veld": "latest[7]",
+   "veld": "latest[13]",
    "url": "https://doi.org/10.3389/fonc.2021.757167"
   },
   {
@@ -11937,7 +11953,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van 'Local Treatment of Colorectal Liver Metastases in the Presence of Extrahepatic Disease: Su': ['1.03', '1.48', '1.98', '2.12'] (van 11) niet in het abstract.",
-   "veld": "latest[11]",
+   "veld": "latest[17]",
    "url": "https://doi.org/10.3390/cancers16061098"
   },
   {

@@ -2,7 +2,7 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 103,
+  "bron_onbekend": 105,
   "zonder_getal": 37,
   "geen_abstract": 91,
   "geverifieerd": 48,
@@ -21,6 +21,56 @@
    "getallen": [
     "5",
     "10"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "b0a729a287",
+   "kaart": "crc-ablatie",
+   "regel": 1,
+   "tekst_nl": "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele beoordeling (p<0,0001; 24 tegen 26 patiënten, 42% met colorectale levermetastasen); lokale controle is daarin nog niet gerapporteerd.",
+   "tekst_en": "In the randomised phase 2 COVER-ALL trial, software-based margin assessment gave a mean minimal ablative margin of 5.9 mm versus 2.2 mm with visual assessment (p<0.0001; 24 versus 26 patients, 42% with colorectal liver metastases); local control has not yet been reported.",
+   "soort": "lokale_controle",
+   "tijdstip": [],
+   "kerngetallen": [
+    "5.9",
+    "2.2"
+   ],
+   "getallen": [
+    "2",
+    "5.9",
+    "2.2",
+    "0.0001",
+    "24",
+    "26",
+    "42"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "4e74136d03",
+   "kaart": "crc-ablatie",
+   "regel": 2,
+   "tekst_nl": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was 30 maanden met versus 48 maanden zonder restweefsel (p=0,009).",
+   "tekst_en": "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was 30 months with versus 48 months without residual tumour (p=0.009).",
+   "soort": "overleving",
+   "tijdstip": [
+    "30 maanden",
+    "48 maanden"
+   ],
+   "kerngetallen": [
+    "30",
+    "48"
+   ],
+   "getallen": [
+    "200",
+    "410",
+    "6673",
+    "20",
+    "3925",
+    "30",
+    "48",
+    "0009"
    ],
    "status": "bron_onbekend"
   },
