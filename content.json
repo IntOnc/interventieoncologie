@@ -5150,7 +5150,9 @@
      "DEB-TACE: vergelijkbare effectiviteit en betere verdraagbaarheid dan conventionele TACE (PRECISION V; Lammer et al., CVIR 2010).",
      "Objectieve tumorrespons bij een groot deel van de patiënten; herhaalbaar bij respons.",
      "Kan downstaging of bridging naar levertransplantatie mogelijk maken.",
-     "TACE gecombineerd met thermale ablatie gaf een langere mediane totale overleving dan TACE alleen bij niet-resectabel HCC: 88,6 versus 35,1 maanden (HR 0,50; TORCH-trial, gerandomiseerd fase 3; Lyu et al., JAMA Oncol 2026)."
+     "TACE gecombineerd met thermale ablatie gaf een langere mediane totale overleving dan TACE alleen bij niet-resectabel HCC: 88,6 versus 35,1 maanden (HR 0,50; TORCH-trial, gerandomiseerd fase 3; Lyu et al., JAMA Oncol 2026).",
+     "TACE plus systeemtherapie verlengde in fase 3-trials de progressievrije overleving, maar nog niet de totale overleving: EMERALD-3 13,0 versus 9,8 maanden PFS (HR 0,70) met OS HR 0,84 (p=0,18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11,30 versus 7,03 maanden (HR 0,71) met OS HR 0,96 bij de interimanalyse (Kudo et al., Lancet Gastroenterol Hepatol 2026). Over 10 trials samen was de totale overleving wel langer (HR 0,83; Liu et al., Liver Cancer 2026).",
+     "Bland embolisatie (TAE) gaf in een meta-analyse van 6 gerandomiseerde trials (683 patienten) dezelfde totale overleving als TACE (HR 1,10; p=0,36), bij overwegend onduidelijk tot hoog risico op bias (Wang et al., BMC Gastroenterol 2024)."
     ],
     "lim": [
      "Bij macrovasculaire invasie of extrahepatische ziekte is TACE niet geïndiceerd; dan systeemtherapie of TARE.",
@@ -5414,6 +5416,94 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Durvalumab and tremelimumab, with or without lenvatinib, combined with transarterial chemoembolisation in participants with embolisation-eligible hepatocellular carcinoma (EMERALD-3): a global, randomised, open-label, sponsor-blinded, phase 3 study",
+      "The Lancet Oncology · 2026",
+      "https://doi.org/10.1016/S1470-2045(26)00278-0",
+      "<b>Opzet:</b> open-label gerandomiseerde fase 3-studie in 177 centra in 21 landen bij 760 patienten met embolisatie-geschikt HCC en Child-Pugh A: STRIDE (tremelimumab plus durvalumab) plus lenvatinib plus TACE (n=293), STRIDE plus TACE (n=175) of TACE alleen (n=292); gefinancierd door AstraZeneca. <b>Resultaten:</b> mediane progressievrije overleving 13,0 versus 9,8 maanden voor STRIDE plus lenvatinib plus TACE tegenover TACE (HR 0,70; p=0,0007). De totale overleving verschilde niet significant (39,5 versus 34,7 maanden; HR 0,84; p=0,18). Ernstige bijwerkingen bij 64% versus 23%, behandelingsgerelateerde sterfte 2% versus 1%. Progressievrije overleving is een surrogaateindpunt en de overlevingsanalyse is nog niet definitief.",
+      202608,
+      "Kudo et al.",
+      {
+       "d": "rct3",
+       "n": 760,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "On-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab in patients with untreated hepatocellular carcinoma (TALENTACE): a multicentre, randomised, open-label, phase 3 trial",
+      "The Lancet Gastroenterology & Hepatology · 2026",
+      "https://doi.org/10.1016/S2468-1253(26)00212-8",
+      "<b>Opzet:</b> open-label gerandomiseerde fase 3-studie in 40 centra in China en Japan bij 342 patienten met niet-resectabel HCC, Child-Pugh A en een six-and-twelve-score van 6 of meer (gemiddeld grootste laesie 7,7 cm; 20% versus 14% BCLC C): on-demand TACE plus atezolizumab en bevacizumab tegenover on-demand TACE alleen; gefinancierd door Roche. <b>Resultaten:</b> mediane TACE-progressievrije overleving 11,30 versus 7,03 maanden (HR 0,71; p=0,0089). De totale overleving was bij de eerste interimanalyse onrijp en gelijk (34,53 versus 35,38 maanden; HR 0,96). Behandelingsgerelateerde sterfte bij 5 versus 3 patienten. Het primaire eindpunt TACE-PFS hangt af van het oordeel van de onderzoeker over TACE-falen in een open-label opzet.",
+      202608,
+      "Kudo et al.",
+      {
+       "d": "rct3",
+       "n": 342,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolization alone for Unresectable, Nonmetastatic Hepatocellular Carcinoma: Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
+      "Liver Cancer · 2026",
+      "https://doi.org/10.1159/000552229",
+      "<b>Opzet:</b> meta-analyse met trial sequential analysis van 10 gerandomiseerde trials (2.296 patienten) die TACE plus systeemtherapie vergeleken met TACE alleen of TACE plus placebo bij niet-resectabel HCC zonder macrovasculaire invasie of metastasen. <b>Resultaten:</b> de combinatie verlengde de totale overleving (HR 0,83; 95%-BI 0,73 tot 0,95; p=0,008) en de tijd tot progressie volgens mRECIST (HR 0,63), met meer bijwerkingen van alle graden en graad 3 of hoger; geen behandelingsgerelateerde sterfte gemeld. Het voordeel was groter bij HBV-gerelateerd HCC (HR 0,69), een subgroep zonder correctie voor meervoudig testen.",
+      202604,
+      "Liu et al.",
+      {
+       "d": "meta_rct",
+       "n": 2296,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Embolization alone is as effective as TACE for unresectable HCC: systematic review and meta-analysis of randomized controlled trails",
+      "BMC Gastroenterology · 2024",
+      "https://doi.org/10.1186/s12876-024-03282-z",
+      "<b>Opzet:</b> meta-analyse van 6 gerandomiseerde trials (683 patienten) die bland transarteriele embolisatie (TAE) vergeleken met TACE bij niet-resectabel HCC; risico op bias onduidelijk tot hoog. <b>Resultaten:</b> geen verschil in totale overleving (HR 1,10; 95%-BI 0,90 tot 1,35; p=0,36), progressievrije overleving (HR 0,83; p=0,57) of objectieve respons (OR 1,17; p=0,42); TAE gaf vergelijkbare of minder bijwerkingen. Of de chemotherapie in TACE iets toevoegt aan de embolisatie is daarmee niet aangetoond.",
+      202406,
+      "Wang et al.",
+      {
+       "d": "meta_rct",
+       "n": 683,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (ACE 500 study): A multicentre, randomised controlled phase 2/3 trial",
+      "European Journal of Cancer · 2021",
+      "https://doi.org/10.1016/j.ejca.2021.08.027",
+      "<b>Opzet:</b> gerandomiseerde fase 2/3-studie in 21 Japanse ziekenhuizen bij 455 patienten met tot de lever beperkt HCC en Child-Pugh A of B: TACE met cisplatine (n=228) of met epirubicine (n=227). <b>Resultaten:</b> na een mediane follow-up van 32,7 maanden was de mediane totale overleving 2,93 versus 2,74 jaar (HR 0,90; p=0,22), de respons 65,3% versus 60,6% (p=0,31) en het aantal ernstige bijwerkingen 49,8% versus 48,3%; geen behandelingsgerelateerde sterfte. Cisplatine was niet beter dan epirubicine.",
+      202109,
+      "Aramaki et al.",
+      {
+       "d": "rct3",
+       "n": 455,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Orantinib versus placebo combined with transcatheter arterial chemoembolisation in patients with unresectable hepatocellular carcinoma (ORIENTAL): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study",
+      "The Lancet Gastroenterology & Hepatology · 2018",
+      "https://doi.org/10.1016/S2468-1253(17)30290-X",
+      "<b>Opzet:</b> dubbelblinde placebogecontroleerde fase 3-studie in 75 centra in Japan, Zuid-Korea en Taiwan bij 889 patienten met niet-resectabel HCC zonder extrahepatische ziekte: orantinib of placebo na conventionele TACE; gefinancierd door Taiho. <b>Resultaten:</b> de studie werd bij de interimanalyse gestopt wegens futiliteit; mediane totale overleving 31,1 versus 32,3 maanden (HR 1,090; p=0,435). Ernstige bijwerkingen bij 45% versus 30%. Een van de negatieve trials met een tyrosinekinaseremmer naast TACE.",
+      201801,
+      "Kudo et al.",
+      {
+       "d": "rct3",
+       "n": 889,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -5423,13 +5513,6 @@
       "https://clinicaltrials.gov/study/NCT04803994",
       "<b>Opzet:</b> gerandomiseerde multicentrische open fase IIIb-studie bij 434 patienten met intermediair stadium HCC, met loting tussen atezolizumab 1200 mg plus bevacizumab 15 mg/kg elke drie weken en TACE met herhaling op indicatie, primair eindpunt de tijd tot falen van de behandelstrategie. <b>Doel:</b> vaststellen of systemische immuuntherapie met angiogeneseremming de plaats van TACE als eerste keuze bij BCLC B kan overnemen. Dit is de studie die de kaart het sterkst kan veranderen. <b>Status:</b> Recruiting, verwachte primaire einddatum juli 2027, laatste registratie-update 6 januari 2025.",
       202501
-     ],
-     [
-      "EMERALD-3: Durvalumab and Tremelimumab With or Without Lenvatinib in Combination With TACE in Patients With Locoregional HCC",
-      "ClinicalTrials.gov · NCT05301842 · fase 3",
-      "https://clinicaltrials.gov/study/NCT05301842",
-      "<b>Opzet:</b> multicentrische gerandomiseerde fase III-studie bij 760 patienten met locoregionaal HCC in drie armen, tremelimumab plus durvalumab plus lenvatinib met TACE, tremelimumab plus durvalumab met TACE, en TACE alleen, primair eindpunt progressievrije overleving van arm A tegenover arm C. <b>Doel:</b> bepalen of dubbele checkpointremming, met of zonder lenvatinib, de uitkomst van TACE verbetert. <b>Status:</b> Active, not recruiting, opgegeven primaire einddatum februari 2026, laatste registratie-update 13 juli 2026.",
-      202607
      ],
      [
       "Phase II/III Trial Comparing Transarterial Tirapazamine Embolization With Conventional TACE for Intermediate-Stage Liver Cancer",
@@ -5467,7 +5550,9 @@
      "DEB-TACE: comparable efficacy and better tolerability than conventional TACE (PRECISION V; Lammer et al., CVIR 2010).",
      "Objective tumour response in a large proportion of patients; repeatable with response.",
      "Can enable downstaging or bridging to liver transplantation.",
-     "TACE combined with thermal ablation gave longer median overall survival than TACE alone in unresectable HCC: 88.6 versus 35.1 months (HR 0.50; TORCH trial, randomized phase 3; Lyu et al., JAMA Oncol 2026)."
+     "TACE combined with thermal ablation gave longer median overall survival than TACE alone in unresectable HCC: 88.6 versus 35.1 months (HR 0.50; TORCH trial, randomized phase 3; Lyu et al., JAMA Oncol 2026).",
+     "In phase 3 trials TACE plus systemic therapy prolonged progression-free survival but not yet overall survival: EMERALD-3 13.0 versus 9.8 months PFS (HR 0.70) with OS HR 0.84 (p=0.18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11.30 versus 7.03 months (HR 0.71) with OS HR 0.96 at interim analysis (Kudo et al., Lancet Gastroenterol Hepatol 2026). Pooled across 10 trials overall survival was longer (HR 0.83; Liu et al., Liver Cancer 2026).",
+     "In a meta-analysis of 6 randomised trials (683 patients) bland embolisation (TAE) gave the same overall survival as TACE (HR 1.10; p=0.36), with mostly unclear to high risk of bias (Wang et al., BMC Gastroenterol 2024)."
     ],
     "lim": [
      "With macrovascular invasion or extrahepatic disease, TACE is not indicated; use systemic therapy or TARE.",
@@ -5731,6 +5816,94 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Durvalumab and tremelimumab, with or without lenvatinib, combined with transarterial chemoembolisation in participants with embolisation-eligible hepatocellular carcinoma (EMERALD-3): a global, randomised, open-label, sponsor-blinded, phase 3 study",
+      "The Lancet Oncology · 2026",
+      "https://doi.org/10.1016/S1470-2045(26)00278-0",
+      "<b>Design:</b> open-label randomised phase 3 trial at 177 sites in 21 countries in 760 patients with embolisation-eligible HCC and Child-Pugh A: STRIDE (tremelimumab plus durvalumab) plus lenvatinib plus TACE (n=293), STRIDE plus TACE (n=175) or TACE alone (n=292); funded by AstraZeneca. <b>Results:</b> median progression-free survival 13.0 versus 9.8 months for STRIDE plus lenvatinib plus TACE versus TACE (HR 0.70; p=0.0007). Overall survival did not differ significantly (39.5 versus 34.7 months; HR 0.84; p=0.18). Serious adverse events in 64% versus 23%, treatment-related deaths 2% versus 1%. Progression-free survival is a surrogate endpoint and the overall survival analysis is not yet final.",
+      202608,
+      "Kudo et al.",
+      {
+       "d": "rct3",
+       "n": 760,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "On-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab in patients with untreated hepatocellular carcinoma (TALENTACE): a multicentre, randomised, open-label, phase 3 trial",
+      "The Lancet Gastroenterology & Hepatology · 2026",
+      "https://doi.org/10.1016/S2468-1253(26)00212-8",
+      "<b>Design:</b> open-label randomised phase 3 trial at 40 centres in China and Japan in 342 patients with unresectable HCC, Child-Pugh A and a six-and-twelve score of 6 or more (mean largest lesion 7.7 cm; 20% versus 14% BCLC C): on-demand TACE plus atezolizumab and bevacizumab versus on-demand TACE alone; funded by Roche. <b>Results:</b> median TACE progression-free survival 11.30 versus 7.03 months (HR 0.71; p=0.0089). Overall survival was immature and similar at the first interim analysis (34.53 versus 35.38 months; HR 0.96). Treatment-related deaths in 5 versus 3 patients. The primary endpoint TACE-PFS depends on investigator judgement of TACE failure in an open-label design.",
+      202608,
+      "Kudo et al.",
+      {
+       "d": "rct3",
+       "n": 342,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolization alone for Unresectable, Nonmetastatic Hepatocellular Carcinoma: Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
+      "Liver Cancer · 2026",
+      "https://doi.org/10.1159/000552229",
+      "<b>Design:</b> meta-analysis with trial sequential analysis of 10 randomised trials (2,296 patients) comparing TACE plus systemic therapy with TACE alone or TACE plus placebo in unresectable HCC without macrovascular invasion or metastases. <b>Results:</b> the combination prolonged overall survival (HR 0.83; 95% CI 0.73 to 0.95; p=0.008) and time to progression by mRECIST (HR 0.63), with more adverse events of any grade and grade 3 or higher; no treatment-related deaths reported. The benefit was larger in HBV-related HCC (HR 0.69), a subgroup without correction for multiple testing.",
+      202604,
+      "Liu et al.",
+      {
+       "d": "meta_rct",
+       "n": 2296,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Embolization alone is as effective as TACE for unresectable HCC: systematic review and meta-analysis of randomized controlled trails",
+      "BMC Gastroenterology · 2024",
+      "https://doi.org/10.1186/s12876-024-03282-z",
+      "<b>Design:</b> meta-analysis of 6 randomised trials (683 patients) comparing bland transarterial embolisation (TAE) with TACE in unresectable HCC; risk of bias unclear to high. <b>Results:</b> no difference in overall survival (HR 1.10; 95% CI 0.90 to 1.35; p=0.36), progression-free survival (HR 0.83; p=0.57) or objective response (OR 1.17; p=0.42); TAE gave similar or fewer adverse events. Whether the chemotherapy in TACE adds anything to embolisation is therefore not established.",
+      202406,
+      "Wang et al.",
+      {
+       "d": "meta_rct",
+       "n": 683,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (ACE 500 study): A multicentre, randomised controlled phase 2/3 trial",
+      "European Journal of Cancer · 2021",
+      "https://doi.org/10.1016/j.ejca.2021.08.027",
+      "<b>Design:</b> randomised phase 2/3 trial at 21 Japanese hospitals in 455 patients with liver-confined HCC and Child-Pugh A or B: TACE with cisplatin (n=228) or with epirubicin (n=227). <b>Results:</b> after a median follow-up of 32.7 months median overall survival was 2.93 versus 2.74 years (HR 0.90; p=0.22), response 65.3% versus 60.6% (p=0.31) and serious adverse events 49.8% versus 48.3%; no treatment-related deaths. Cisplatin was not superior to epirubicin.",
+      202109,
+      "Aramaki et al.",
+      {
+       "d": "rct3",
+       "n": 455,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Orantinib versus placebo combined with transcatheter arterial chemoembolisation in patients with unresectable hepatocellular carcinoma (ORIENTAL): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study",
+      "The Lancet Gastroenterology & Hepatology · 2018",
+      "https://doi.org/10.1016/S2468-1253(17)30290-X",
+      "<b>Design:</b> double-blind placebo-controlled phase 3 trial at 75 sites in Japan, South Korea and Taiwan in 889 patients with unresectable HCC without extrahepatic disease: orantinib or placebo after conventional TACE; funded by Taiho. <b>Results:</b> the trial was stopped at interim analysis for futility; median overall survival 31.1 versus 32.3 months (HR 1.090; p=0.435). Serious adverse events in 45% versus 30%. One of the negative trials of a tyrosine kinase inhibitor added to TACE.",
+      201801,
+      "Kudo et al.",
+      {
+       "d": "rct3",
+       "n": 889,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -5740,13 +5913,6 @@
       "https://clinicaltrials.gov/study/NCT04803994",
       "<b>Design:</b> randomised multicentre open-label phase IIIb trial in 434 patients with intermediate-stage HCC, allocated to atezolizumab 1200 mg plus bevacizumab 15 mg/kg every three weeks or to TACE with repeat sessions on demand, primary endpoint time to failure of treatment strategy. <b>Aim:</b> to determine whether systemic immunotherapy plus antiangiogenic therapy can replace TACE as first choice in BCLC B disease. This is the trial most likely to change this card. <b>Status:</b> Recruiting, expected primary completion July 2027, last registry update 6 January 2025.",
       202501
-     ],
-     [
-      "EMERALD-3: Durvalumab and Tremelimumab With or Without Lenvatinib in Combination With TACE in Patients With Locoregional HCC",
-      "ClinicalTrials.gov · NCT05301842 · phase 3",
-      "https://clinicaltrials.gov/study/NCT05301842",
-      "<b>Design:</b> multicentre randomised phase III trial in 760 patients with locoregional HCC using three arms, tremelimumab plus durvalumab plus lenvatinib with TACE, tremelimumab plus durvalumab with TACE, and TACE alone, primary endpoint progression-free survival of arm A versus arm C. <b>Aim:</b> to establish whether dual checkpoint blockade, with or without lenvatinib, improves the outcome of TACE. <b>Status:</b> Active, not recruiting, stated primary completion February 2026, last registry update 13 July 2026.",
-      202607
      ],
      [
       "Phase II/III Trial Comparing Transarterial Tirapazamine Embolization With Conventional TACE for Intermediate-Stage Liver Cancer",
@@ -21219,7 +21385,11 @@
   "European Journal of Surgical Oncology": "Eur J Surg Oncol",
   "Clinical and Translational Radiation Oncology": "Clin Transl Radiat Oncol",
   "Cancer Management and Research": "Cancer Manag Res",
-  "Radiotherapy and Oncology": "Radiother Oncol"
+  "Radiotherapy and Oncology": "Radiother Oncol",
+  "The Lancet Oncology": "Lancet Oncol",
+  "The Lancet Gastroenterology & Hepatology": "Lancet Gastroenterol Hepatol",
+  "Liver Cancer": "Liver Cancer",
+  "BMC Gastroenterology": "BMC Gastroenterol"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
