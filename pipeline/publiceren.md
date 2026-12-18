@@ -9,15 +9,14 @@ samenvatting.
 
 ## Wat je nodig hebt
 
-Het publicatietoken staat in de opdracht van de geplande taak. Het geeft alleen
-schrijfrechten op dit ene repo. Zet het nooit in een bestand dat je commit, en
-herhaal het niet in je antwoord of in het overzicht.
+Schrijfrechten lopen via de Claude GitHub-app, die op de organisatie IntOnc is
+geïnstalleerd. Koppel het repo met de tool `add_repo` (owner `IntOnc`, repo
+`interventieoncologie`, access `push`) en kloon het daarna precies zoals die tool
+aangeeft. Gebruik nooit een persoonlijk token in een URL of in een prompt.
 
 ## Belangrijk over de omgeving
 
-`api.github.com` is in deze omgeving afgeschermd en antwoordt met een foutmelding
-over `add_repo`. Git over https werkt wel. Gebruik dus git, nooit de GitHub API.
-Ook `curl` naar willekeurige hosts is meestal geblokkeerd; gebruik WebFetch om te
+Gebruik git voor klonen en pushen, niet de GitHub API. Ook `curl` naar willekeurige hosts is meestal geblokkeerd; gebruik WebFetch om te
 controleren of een wijziging live staat.
 
 ## Abstract verifiëren, met terugval
@@ -44,7 +43,7 @@ elke geplande onderhoudsronde (STAP 2, BRONREGELS).
 
 ## Stappen
 
-1. Kloon het repo met het token in de URL, in een lege map buiten je werkmap.
+1. Koppel en kloon het repo via `add_repo`, zoals hierboven beschreven.
 2. Pas `content.json` aan met een script, nooit met de hand. Het bestand is ruim
    1 MB en is opgeslagen zonder witruimte, dus laden met `json.load`, wijzigen,
    en terugschrijven met `ensure_ascii=False` en `separators=(',',':')`.
