@@ -18,7 +18,11 @@ ze maakt wat er staat beter.
    publicaties aanvullen, maximaal 25 per ronde.
 4. Dode links: controleer de URL's van 50 publicaties per ronde; vervang een
    dode link door de DOI-link.
-5. Werk `pipeline/staleness.json` en `pipeline/watchlist.json` bij uit de
+5. Steekproef op juistheid: kies tien willekeurige getallen uit `bl`, `pos` en
+   `results` van verschillende kaarten en controleer ze opnieuw tegen het abstract
+   van de bron. Wijkt er een af, corrigeer het en meld het; vind je er twee of
+   meer, controleer dan alle getallen op die kaarten.
+6. Werk `pipeline/staleness.json` en `pipeline/watchlist.json` bij uit de
    huidige `content.json`.
 
 Overzicht als `ronde-maand-JJJJ-MM.md`. Status onder de sleutel `maand`.

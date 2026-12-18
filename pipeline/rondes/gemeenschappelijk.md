@@ -66,6 +66,28 @@ Alle externe bronnen haal je op met WebFetch; de shell kan ze niet bereiken.
   parallel, met enkele seconden ertussen. Bij een 429: 60 seconden wachten, maximaal
   twee pogingen, daarna noteren onder BRONCONTROLE en doorgaan.
 
+## 2b. Betrouwbaar lezen via WebFetch
+
+WebFetch geeft een samenvatting van de pagina, geen letterlijke tekst. Daarom:
+
+- Vraag lijsten in kleine pagina's op: Crossref `rows=40` met `offset`, OpenAlex
+  `per_page=40` met `page`. Vraag in de WebFetch-opdracht om elke titel en DOI
+  letterlijk, zonder iets weg te laten, plus het totaal (`total-results` of
+  `meta.count`). Blader door tot je alle resultaten hebt en controleer dat het
+  aantal klopt met het totaal. Klopt het niet, haal die pagina opnieuw op.
+- Houd URL's kort (onder ongeveer 300 tekens); langere worden geweigerd. Een
+  OR-lijst met `|` werkt via WebFetch niet; Crossref accepteert wel meerdere
+  `issn:`-filters na elkaar, gescheiden door komma's. Combineer zo vijf of zes
+  tijdschriften per opvraag:
+  `https://api.crossref.org/works?filter=issn:A,issn:B,issn:C,issn:D,issn:E,from-created-date:JJJJ-MM-DD,type:journal-article&rows=40&select=DOI,title,container-title,created`
+- Vraag voor getallen het Resultaten-deel van het abstract letterlijk op ("geef de
+  zinnen met resultaten woordelijk"). Komt een getal in `bl`, `pos` of `results`,
+  bevestig het dan in een tweede bron (Crossref-abstract, PubTator3 of de
+  uitgeverspagina). Lukt dat niet, dan mag het in de samenvatting van het item,
+  niet in de kaarttekst.
+- Het PMID vind je via OpenAlex: `https://api.openalex.org/works/doi:DOI?select=ids,title`
+  (veld `ids.pmid`). Met dat PMID haal je het abstract op via PubTator3.
+
 ## 3. Tijdschriften
 
 Groep A, interventieradiologie, filter ruim (bijna alles is potentieel relevant):
@@ -184,15 +206,22 @@ Publiceer alleen wat de controles doorstaat en waarvan de cijfers geverifieerd z
 
 Er kunnen rondes tegelijk lopen. Wordt je push naar `main` geweigerd omdat `main`
 intussen veranderd is, merge dan niet en rebase niet: haal de nieuwste `main`
-opnieuw op, draai je wijzigingsscript opnieuw op die verse `content.json`, doe de
-controles opnieuw en push. Maximaal drie pogingen. Schrijf je wijzigingen daarom
-altijd als script dat je opnieuw kunt draaien, nooit als handbewerking.
+opnieuw op en draai je wijzigingsscript opnieuw op die verse bestanden. Dat
+script past `content.json`, `gezien.json`, `verwacht.json` en `status.json` aan,
+en controleert voor elk item opnieuw of het er inmiddels al staat (een andere
+ronde kan hetzelfde artikel net hebben toegevoegd). Doe daarna de controles
+opnieuw en push. Maximaal drie pogingen, met een halve minuut ertussen. Schrijf je
+wijzigingen daarom altijd als script dat je opnieuw kunt draaien, nooit als
+handbewerking.
 
 ## 8. Status en melding
 
 Werk aan het eind van elke ronde, ook als je niets vond, `pipeline/status.json`
-bij: onder de sleutel van jouw ronde de datum, of de ronde geslaagd is, het aantal
-opgenomen publicaties en tekstwijzigingen, en een regel toelichting. Commit en
+bij, onder `rondes` en dan de sleutel van jouw ronde:
+`{"datum": "JJJJ-MM-DD", "geslaagd": true, "venster_van": "JJJJ-MM-DD", "venster_tot": "JJJJ-MM-DD", "bekeken": n, "opgenomen": n, "tekstwijzigingen": n, "toelichting": "..."}`.
+Zet `geslaagd` alleen op true als alle bronnen zijn doorlopen. Kon je een bron
+niet lezen (limiet, fout), zet het dan op false en noem de bron; de volgende
+ronde begint dan bij jouw `venster_van`. Commit en
 push dat bestand samen met `gezien.json`. De bewakingstaak kijkt hiernaar.
 
 Lever het beoordelingsoverzicht als markdown-bestand met SendUserFile, met de

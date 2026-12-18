@@ -1,35 +1,45 @@
 # Dagelijkse scan
 
-Elke dag. Doel: nieuw verschenen literatuur binnen een dag oppikken. Lees eerst
-`gemeenschappelijk.md`; dit bestand zegt alleen wat deze ronde anders doet.
+Elke dag. Doel: alles wat nieuw in de bronnen verschijnt binnen een dag oppikken,
+ook als een eerdere dag mislukte. Lees eerst `gemeenschappelijk.md`; dit bestand
+zegt alleen wat deze ronde anders doet.
 
 ## Venster
 
-Kijk naar publicaties vanaf drie dagen voor vandaag. De overlap vangt wat een
-eerdere dag miste; `gezien.json` voorkomt dubbel werk.
+- Begin bij `venster_tot` van de laatste geslaagde run onder `rondes.dagelijks`
+  in `status.json`, min drie dagen overlap. Is er geen geslaagde run, of ligt die
+  meer dan dertig dagen terug, begin dan dertig dagen voor vandaag.
+- Zoek op de datum waarop een artikel aan de index is toegevoegd, niet op de
+  publicatiedatum. Veel artikelen worden pas dagen of weken na hun
+  publicatiedatum geindexeerd en zouden anders tussen de rondes door vallen.
+  Crossref: `from-created-date`. OpenAlex: probeer `from_created_date`; geeft
+  dat een fout, gebruik dan `from_publication_date` met een venster van dertig
+  dagen en laat `gezien.json` het dubbele wegfilteren.
+- Op zondag is het venster altijd dertig dagen: een wekelijks vangnet.
 
 ## Stappen
 
-1. Per tijdschrift uit groep A en groep B (`gemeenschappelijk.md`, paragraaf 3):
-   haal de nieuw verschenen artikelen op in het venster. Groep A filter je ruim,
-   groep B streng op de interventietermen.
-2. Per kaart: een of twee zoekopdrachten op onderwerp in OpenAlex in hetzelfde
-   venster, met de Engelse zoektermen van de kaart. Dit vangt de grote
-   open-access bladen en alles buiten de lijsten.
-3. Haal alles weg wat al op de site of in `gezien.json` staat.
-4. Alleen voor wat overblijft haal je citatie en abstract op en verifieer je de
-   getallen. Werk volgens `gemeenschappelijk.md`, paragrafen 4 tot en met 7.
-5. Kijk ook in `verwacht.json` of een aangekondigde publicatie inmiddels is
-   verschenen. Zo ja, verwerk hem en haal hem uit `verwacht.json`.
+1. Tijdschriften: alle ISSN's uit groep A en groep B in `gemeenschappelijk.md`,
+   gecombineerd per vijf of zes in een Crossref-opvraag, in pagina's van 40.
+   Groep A filter je ruim, groep B streng op de interventietermen.
+2. Onderwerp: per orgaan (zie `organs` in `content.json`) een of twee
+   OpenAlex-zoekopdrachten die de Engelse zoektermen van de kaarten van dat orgaan
+   bundelen, in hetzelfde venster. Dit vangt de grote open-access bladen en alles
+   buiten de lijsten.
+3. Haal alles weg wat al op de site of in `gezien.json` staat. Pas daarna haal je
+   citatie, PMID en abstract op, alleen voor wat overblijft.
+4. Verwerk volgens `gemeenschappelijk.md`, paragrafen 4 tot en met 7.
+5. Kijk in `verwacht.json` of een aangekondigde publicatie inmiddels verschenen
+   is. Zo ja, verwerk hem en haal hem van de lijst.
+6. Kijk in `gezien.json` naar items met besluit `wacht_op_index` of `uitgesteld`
+   en probeer die opnieuw.
 
 ## Grenzen
 
 Maximaal 8 publicaties en 6 tekstwijzigingen per dag. Vind je meer, neem dan de
-sterkste op en zet de rest in `gezien.json` met besluit `uitgesteld`, zodat de
-volgende dag ze oppakt.
+sterkste op en zet de rest in `gezien.json` met besluit `uitgesteld`.
 
 ## Melden
 
-Overzicht als `scan-JJJJ-MM-DD.md`, alleen als er iets gepubliceerd is of als
-er iets misging. Een dag zonder vondsten meld je niet; die staat alleen in
-`status.json` onder de sleutel `dagelijks`.
+Overzicht als `scan-JJJJ-MM-DD.md`, alleen als er iets gepubliceerd is of als er
+iets misging. Een dag zonder vondsten staat alleen in `status.json`.
