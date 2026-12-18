@@ -40,6 +40,7 @@ from datetime import date, datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sneeuwbal import TERMEN, ONCO, OPZET, lees, norm_doi, kort  # noqa: E402
 import tekst  # noqa: E402
+from trialkoppeling import kaarten_voor  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BRON = os.path.join(ROOT, 'data', 'bronnen')
@@ -734,8 +735,13 @@ def radar(content, site_ncts, slim):
         nl_lead = bool(nl or 'Netherlands' in landen) and bool(NL_INST.search(lead))
         conds = ps.get('conditionsModule', {}).get('conditions', [])
         tekst = titel + ' ' + ' '.join(conds) + ' ' + iv_tekst
-        best = slim['kaarten'].beste(tekst, top=2)
-        kaarten = [k for sc, k in best if sc >= max(0.05, best[0][0] * 0.6)] if best else []
+        # koppeling op regels (techniek EN ziekte), TF-IDF alleen als volgorde bij gelijkspel
+        arm_tekst = ' '.join((a.get('label') or '') + ' ' + (a.get('description') or '') for a in arms.get('armGroups', []))
+        iv_vol = ' '.join((i.get('name') or '') + ' ' + (i.get('description') or '') for i in ivs) + ' ' + arm_tekst
+        tfidf = dict((k, sc) for sc, k in slim['kaarten'].beste(tekst, top=60))
+        kaarten = kaarten_voor(titel + ' ' + (idm.get('briefTitle') or ''), conds, iv_vol,
+                               ' '.join(ps.get('conditionsModule', {}).get('keywords', [])),
+                               geldig=set(c['id'] for c in content.get('index', [])), score=lambda k: tfidf.get(k, 0))
         ontwerp = dm.get('designInfo', {})
         nct = idm.get('nctId')
         laatste = (sm.get('lastUpdatePostDateStruct') or {}).get('date') or ''

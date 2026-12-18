@@ -45,7 +45,7 @@
   .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:13px}
   .lang button{border:0;background:#fff;padding:6px 12px;cursor:pointer;color:var(--muted);font-weight:600}
   .lang button.active{background:var(--brand);color:#fff}
-  main{max-width:820px;margin:0 auto;padding:22px 18px 80px}
+  main{max-width:820px;margin:0 auto;padding:22px 18px 28px}
   .hero{padding:12px 4px 8px}
   .hero h1{font-size:26px;margin:.2em 0;letter-spacing:-.5px}
   .hero p{color:var(--muted);margin:.2em 0 0;max-width:62ch}
@@ -441,6 +441,13 @@
   /* Uitklapbare blokken op de startpagina als één paneel */
   .pubblok{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .pubblok:empty{display:none}
+  .pubblok>.blokkop{margin:0;padding:13px 18px 9px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .pubblok>.blokkop .evhint{font-size:11px;font-weight:700;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:1px 8px;letter-spacing:0}
+  .pubblok>.blokkop+.pubrij,.pubblok>.blokkop+.entrij{border-top:1px solid var(--line)}
+  .pubblok .entrij{border:0;border-radius:0;margin:0;padding:10px 18px;border-top:1px solid #eef2f5;background:#fff}
+  .pubblok .entrij:hover,.pubblok .entrij:focus-visible{background:#f7fafa}
+  .entrij b{font-weight:600;font-size:14px}
+  .entrij .et{font-size:9.5px;padding:2px 7px}
   .pubblok .klapkop{margin:0;border:0;border-radius:0;padding:14px 18px;font-size:15.5px;letter-spacing:-.2px;transition:background .15s}
   .pubblok .klapkop:hover{background:#fafcfc}
   .pubblok .klapkop:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
@@ -457,7 +464,7 @@
   #mustread .mrbadge{display:none}
   /* Publicatierij: titel boven, metaregel eronder; niets meer afgekapt */
   .pubrij .prkop{display:flex;flex-wrap:wrap;align-items:center;column-gap:7px;row-gap:4px}
-  .pubrij .ptitel{order:1;flex:1 1 100%;font-size:13px;line-height:1.38}
+  .pubrij .ptitel{order:1;flex:1 1 100%;font-size:13px;line-height:1.38;font-weight:560}
   .pubrij .pkaart{order:2}
   .pubrij .pmetawrap{order:3;flex:0 1 auto;flex-wrap:wrap;white-space:normal;overflow:visible;row-gap:3px}
   .pubrij .pdat{order:4;margin-left:auto;min-width:0;text-align:right}
@@ -706,7 +713,7 @@
     </div>
   </section>
 </main>
-<div class="foot"><p data-i="foot"></p>
+<div class="foot" style="padding-bottom:22px"><p data-i="foot" style="display:none"></p>
   <p><a href="#/nl/wijzigingen" id="wlink" onclick="event.preventDefault();showWijzig()"></a></p></div>
 
 <div class="fboverlay" id="fboverlay" style="display:none" onclick="if(event.target===this)sluitFeedback()">
@@ -782,7 +789,7 @@ const __INGEBAKKEN__ = {
    "lt_ongoing": "Lopende studies",
    "ld_ongoing": "Lopende studies en protocollen (bron: ClinicalTrials.gov en PubMed-protocollen). Gesorteerd op startdatum.",
    "soon": "Binnenkort",
-   "foot": "<b>InterventieOncologie.nl</b><br>Evidence in de interventieoncologie",
+   "foot": "",
    "lt_all": "Literatuur",
    "ld_all": "Kernevidentie, recente publicaties en lopend werk in een lijst, nieuwste eerst. Klik een regel open voor de samenvatting.",
    "k_head": "Alle kaarten"
@@ -824,7 +831,7 @@ const __INGEBAKKEN__ = {
    "lt_ongoing": "Ongoing work",
    "ld_ongoing": "Ongoing trials and protocols (source: ClinicalTrials.gov and PubMed protocols). Sorted by start date.",
    "soon": "Coming soon",
-   "foot": "<b>InterventieOncologie.nl</b><br>Evidence in interventional oncology",
+   "foot": "",
    "lt_all": "Literature",
    "ld_all": "Core evidence, latest publications and ongoing work in one list, newest first. Click a row to open the summary.",
    "k_head": "All cards"

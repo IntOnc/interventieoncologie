@@ -1,0 +1,128 @@
+"""Koppeling van trials aan kaarten op basis van regels, niet op tekstgelijkenis.
+
+Een trial hoort alleen bij een kaart als hij BEIDE deelt:
+  1. de techniek (uit de interventies, niet uit de titel van een andere arm), en
+  2. de ziekte of het orgaan waar de kaart over gaat.
+Liever geen kaart dan een verkeerde kaart. Gebruikt door ophalen.py (radar) en
+te testen met: python3 pipeline/trialkoppeling.py  (leest data/radar.json).
+"""
+import re
+
+R = lambda p: re.compile(p, re.I)
+
+TECH = {
+    'RFA': R(r'radio[- ]?frequen\w* (?:ablation|therm)|\bRFA\b|\bRF ablation'),
+    'MWA': R(r'micro[- ]?wave|\bMWA\b'),
+    'CRYO': R(r'cryo[- ]?(?:ablation|therapy|surgery|ablat)|\bcryo\b|percutaneous cryo'),
+    'IRE': R(r'irreversible electroporation|\bIRE\b|nanoknife'),
+    'ABL': R(r'(?<!androgen )(?<!hormone )(?<!hormonal )(?<!marrow )(?<!catheter )\b(?:thermal |percutaneous |local |image[- ]guided |tumou?r )?ablation\b|\bthermoablation|histotripsy|laser ablation'),
+    'TACE': R(r'chemo[- ]?embol|\bTACE\b|\bDEB[- ]?TACE|\bcTACE'),
+    'TARE': R(r'radio[- ]?embol|\bSIRT\b|\bTARE\b|selective internal radiation|yttrium|\bY[- ]?90\b|\b90[- ]?Y\b|holmium|theraspher|sir[- ]?spher|\bQuiremSpheres'),
+    'EMBO': R(r'(?<!chemo)(?<!chemo-)(?<!radio)(?<!radio-)(?<!portal vein )(?<!hepatic vein )\bembol(?:i[sz]ation|otherapy)|\bTAE\b|bland embol|transarterial embol'),
+    'PVE': R(r'portal vein embol|\bPVE\b|liver venous deprivation|\bLVD\b|hepatic vein embol|radiation lobectomy'),
+    'CEMENT': R(r'vertebroplast|kyphoplast|cementoplast|osteoplast|\bcement(?:ation)?\b'),
+    'FIX': R(r'screw fixation|percutaneous (?:screw|fixation)|osteosynthes'),
+    'ECT': R(r'electro[- ]?chemotherap|\bECT\b|calcium electroporation'),
+    'PHP': R(r'percutaneous hepatic perfusion|chemosaturation|\bPHP\b|isolated hepatic perfusion|hepatic perfusion'),
+    'NEURO': R(r'neurolys|c(?:o)?eliac plexus|splanchnic|plexus block'),
+    'DRAIN': R(r'drain(?:age)?\b|nephrostom|pleurx|indwelling pleural catheter|tunnel+ed (?:pleural|peritoneal) catheter|paracentes|pleurodes'),
+    'STENT': R(r'\bstent'),
+    'BILIARY': R(r'biliary (?:drain|stent)|\bPTBD\b|\bPTCD\b|endobiliary|percutaneous transhepatic'),
+    'BIOP': R(r'\bbiops'),
+    'GAST': R(r'gastrostom|\bPEG\b|\bRIG\b|\bPRG\b'),
+    'SCLERO': R(r'scleros|sclerotherap'),
+}
+ABLATIE = {'RFA', 'MWA', 'CRYO'}  # 'ABL' (ablatie zonder techniek) telt voor deze
+
+LEVER = r'liver|hepatic|hepato|\bCRLM\b|\blever'
+KAART = {
+    # kaart: (technieken, vereiste ziekte/orgaan, uitsluiten)
+    'crc-ablatie': ({'RFA', 'MWA', 'IRE', 'ABL'}, [r'colorectal|colon|rectal|bowel|\bCRC\b|\bCRLM\b', LEVER], None),
+    'crc-tare': ({'TARE'}, [r'colorectal|colon|rectal|bowel|\bCRC\b|\bCRLM\b'], None),
+    'crc-ire': ({'IRE'}, [r'colorectal|colon|rectal|\bCRC\b|\bCRLM\b', LEVER], None),
+    'hcc-ablatie': ({'RFA', 'MWA', 'IRE', 'ABL'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
+    'hcc-tace': ({'TACE'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
+    'hcc-tare': ({'TARE'}, [r'hepatocellular|\bHCC\b|liver cancer|hepatoma|primary liver'], None),
+    'net-embolisatie': ({'EMBO', 'TACE', 'TARE'}, [r'neuroendocrine|\bNET\b|carcinoid', LEVER], None),
+    'cca-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'cholangiocarc|biliary tract (?:cancer|carcinoma)|bile duct (?:cancer|carcinoma)|\bCCA\b|\biCCA\b'], r'endobiliary|intraductal|biliary (?:drain|stent)'),
+    'cca-arterieel': ({'TARE', 'TACE'}, [r'cholangiocarc|biliary tract (?:cancer|carcinoma)|\bCCA\b|\biCCA\b'], None),
+    'cca-biliair': ({'BILIARY', 'STENT', 'DRAIN', 'RFA', 'ABL'}, [r'biliary obstruction|jaundice|bile duct obstruction|biliary stricture|hilar|perihilar|malignant biliary|cholangio|ampull'], None),
+    'pve': ({'PVE'}, [LEVER + r'|hepatectom|resection'], None),
+    'bc-lever': ({'RFA', 'MWA', 'ABL', 'TACE', 'TARE'}, [r'breast', LEVER], None),
+    'bc-cryo': ({'CRYO', 'ABL'}, [r'breast'], LEVER + r'|metasta'),
+    'rcc-ablatie': ({'CRYO', 'RFA', 'MWA', 'ABL'}, [r'renal|kidney|\bRCC\b|nephr'], r'renal denervation'),
+    'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bNSCLC\b|thoracic'], r'bronchoscop|endobronch'),
+    'adrenal-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'adrenal'], None),
+    'ire-pancreas': ({'IRE'}, [r'pancrea'], None),
+    'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], None),
+    'desmoid-cryo': ({'CRYO', 'ABL'}, [r'desmoid|aggressive fibromatosis'], None),
+    'sarcoom-lokaal': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'sarcoma'], r'kaposi|desmoid'),
+    'vertebroplastiek': ({'CEMENT'}, [r'vertebr|spin|myeloma|compression fracture'], None),
+    'wervel-ablatie': ({'RFA', 'CRYO', 'MWA', 'ABL'}, [r'vertebr|spin'], None),
+    'wervel-embolisatie': ({'EMBO'}, [r'vertebr|spin'], None),
+    'ect-wervel': ({'ECT'}, [r'vertebr|spin|bone'], None),
+    'ect': ({'ECT'}, [r'cutaneous|skin|subcutaneous|melanoma|basal cell|squamous'], r'vertebr|spin'),
+    'bot-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL', 'CEMENT', 'FIX'}, [r'bone|skeletal|osseous|pelvi|acetabul|osteolytic|osteoid'], r'vertebr|spin'),
+    'leverperfusie': ({'PHP'}, [r'melanoma|uveal|ocular|liver|hepatic'], None),
+    'neurolyse': ({'NEURO'}, [r'pain|pancrea|abdominal'], None),
+    'effusie-drainage': ({'DRAIN'}, [r'pleural effusion|ascites|malignant effusion|peritoneal'], None),
+    'urineweg-drainage': ({'DRAIN', 'STENT'}, [r'ureter|hydronephros|urinary obstruction|nephrostom'], r'bricker|ileal conduit'),
+    'conduit-enkelj': ({'DRAIN', 'STENT'}, [r'bricker|ileal conduit|urinary diversion'], None),
+    'vcs-stent': ({'STENT'}, [r'superior vena cava|\bSVC'], None),
+    'tumorbloeding': ({'EMBO'}, [r'bleed|haemorrhag|hemorrhag|hemoptys|haemoptys|hematuria'], None),
+    'biopsie': ({'BIOP'}, [r'percutaneous|image[- ]guided|CT[- ]guided|ultrasound[- ]guided|core needle'], r'liquid biopsy|sentinel|bone marrow|endoscop|bronchoscop|EBUS|transrectal|prostate biopsy'),
+    'gastrostomie': ({'GAST'}, [r'gastrostom|head and neck|dysphag|oesophag|esophag'], None),
+    'lymfe-interventies': ({'EMBO', 'DRAIN'}, [r'chyl|lymph(?:atic)? leak|thoracic duct'], None),
+    'lymfocele': ({'DRAIN', 'SCLERO'}, [r'lymphocel'], None),
+}
+_KAART = {k: (t, [R(p) for p in eis], R(uit) if uit else None) for k, (t, eis, uit) in KAART.items()}
+
+
+def technieken(iv_tekst):
+    t = {code for code, rx in TECH.items() if rx.search(iv_tekst)}
+    if 'PVE' in t:
+        t.discard('EMBO')
+    return t
+
+
+def kaarten_voor(titel, aandoeningen, iv_tekst, trefwoorden='', geldig=None, score=None):
+    """titel: officiële + korte titel; aandoeningen: lijst; iv_tekst: namen en beschrijvingen
+    van de interventies. Geeft maximaal twee kaart-ids, de best passende eerst."""
+    # techniek alleen uit de interventies zelf: een titel als 'na resectie of ablatie'
+    # maakt van een geneesmiddelstudie nog geen ablatiestudie
+    tech = technieken(iv_tekst)
+    if not tech:
+        return []
+    alles = ' '.join([titel, ' '.join(aandoeningen), trefwoorden, iv_tekst])
+    ziekte_tekst = alles
+    uit = []
+    for k, (kt, eisen, uitsl) in _KAART.items():
+        if geldig is not None and k not in geldig:
+            continue
+        eff = set(tech)
+        if 'ABL' in eff:
+            eff |= ABLATIE
+        if not (kt & eff):
+            continue
+        if not all(rx.search(ziekte_tekst) for rx in eisen):
+            continue
+        if uitsl and uitsl.search(alles):
+            continue
+        # specifieke techniek weegt zwaarder dan 'ablatie' in het algemeen
+        spec = len(kt & tech - {'ABL'})
+        uit.append((spec, score(k) if score else 0, k))
+    uit.sort(reverse=True)
+    return [k for _, _, k in uit[:2]]
+
+
+if __name__ == '__main__':
+    import json, os, collections
+    ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    r = json.load(open(os.path.join(ROOT, 'data', 'radar.json')))
+    tel = collections.Counter()
+    for t in r['trials']:
+        k = kaarten_voor(t.get('titel') or '', t.get('aandoeningen', []), ' '.join(t.get('interventies', [])))
+        tel[k[0] if k else '-'] += 1
+        if t.get('nl_leiding') or t.get('nl_centra'):
+            print(t['nct'], k, '|', (t.get('titel') or '')[:70], '|', '; '.join(t.get('interventies', []))[:80])
+    print(tel.most_common())
