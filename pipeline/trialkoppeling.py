@@ -58,7 +58,7 @@ KAART = {
     'bc-lever': ({'RFA', 'MWA', 'ABL', 'TACE', 'TARE'}, [r'breast', LEVER], None),
     'bc-cryo': ({'CRYO', 'ABL'}, [r'breast'], LEVER + r'|metasta'),
     'rcc-ablatie': ({'CRYO', 'RFA', 'MWA', 'ABL'}, [r'renal|kidney|\bRCC\b|nephr'], r'renal denervation|vertebr|spin(?:e|al)\b|bone metasta'),
-    'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bN?SCLC\b'], r'bronchoscop|endobronch|vertebr|spin(?:e|al)\b'),
+    'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bN?SCLC\b'], r'bronchoscop|endobronch|vertebr|spin(?:e|al)\b|pleural embolis|pneumothora|air leak'),
     'adrenal-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'adrenal'], None),
     'ire-pancreas': ({'IRE'}, [r'pancrea'], None),
     'thyroid-ablatie': ({'RFA', 'MWA', 'ABL'}, [r'thyroid'], r'radio[- ]?active iodine|radioiodine|\bRAI\b|I[- ]?131|remnant ablation|low[- ]iodine|vertebr|spin(?:e|al)\b'),
@@ -108,6 +108,8 @@ def uitgesloten(k, alles):
         if NIET_PERCUTAAN.search(alles) and not re.search(r'percutan|radiolog|CT[- ]guided|image[- ]guided|transthoracic', alles, re.I):
             return True
     if k != 'neurolyse' and PIJN.search(alles):
+        return True
+    if re.search(r'health education|self[- ]care|nursing intervention|educational|mobile app|telemonitor', alles[:600], re.I):
         return True
     if k in ABLATIEKAARTEN and re.search(r'hyperthermi', alles, re.I):
         return True
