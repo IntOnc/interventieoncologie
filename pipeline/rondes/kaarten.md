@@ -129,3 +129,10 @@ waar het bewijs dat is") en zwak ze af tot wat het bewijs draagt. Dit telt als t
 Schrijf per ronde voor de behandelde kaart een `gl_kort` volgens de redactiegids (sectie "Plaats in de richtlijnen").
 Lees elke richtlijn na bij de bron; werk daarbij ook het "Standpunt" en de datum in `guides` bij als die verouderd
 of te algemeen zijn.
+
+
+## Voordelen van IR bijhouden
+Komt er bij een pagina een nieuwe vergelijkende studie, kostenstudie of studie over opname, complicaties of herstel
+bij, kijk dan of `sterk` daardoor beter onderbouwd kan worden of een kanttekening nodig heeft. Volg daarbij de
+voordelencheck uit `paginamodel.md` (stap 3c): alleen onderbouwde punten, getallen van beide armen, en een
+kanttekening als het alternatief op een punt beter is.

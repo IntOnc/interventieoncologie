@@ -37,6 +37,18 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    sterkste studies op en gebruik ze in Kracht van IR, met de bedragen van beide armen, het land en het jaar van de
    kosten, en de kanttekening als de groepen sterk verschillen in selectie. Ook andere praktische voordelen horen hier
    als ze onderbouwd zijn (bijvoorbeeld een biopt in dezelfde sessie, herhaalbaarheid, dagbehandeling).
+3c. **Voordelencheck (elke pagina, verplicht).** Loop voor de behandeling tegenover elk alternatief op de pagina deze
+   lijst langs en zoek per punt gericht bewijs (archief en WebSearch, ook in chirurgische, orthopedische,
+   radiotherapie- en gezondheidseconomische tijdschriften): opnameduur en ligdagen; complicaties, infecties en
+   wondproblemen; bloedverlies en transfusies; algehele anesthesie of sedatie; herstel en terugkeer naar dagelijks
+   leven; tijd tot (her)start van systemische therapie of radiotherapie; behoud van orgaanfunctie (nier, long, lever);
+   herhaalbaarheid; behandeling als dagbehandeling of poliklinisch; weefseldiagnose in dezelfde sessie; behandelbaar
+   als chirurgie of radiotherapie niet kan; kosten. Een punt komt alleen in `sterk` als een studie het onderbouwt,
+   met de getallen van beide armen of, zonder vergelijking, het getal van de IR-behandeling met de studie bij naam.
+   Spreekt het bewijs een voordeel tegen, of is het alternatief op een punt beter, zet dat dan als laatste punt
+   "<b>Kanttekening</b>" erbij. Leg in `notities` vast welke punten je zocht en niet kon onderbouwen. Pagina's die
+   al af zijn maar nog geen voordelencheck hebben (`voordelen` false in paginamodel.json), krijgen deze stap
+   alsnog in een eigen run, vóór de volgende open pagina.
 4. **Ontdubbelen.** Loop de pagina van boven naar beneden volgens de tabel in de redactiegids:
    - `bl`: eerste alinea één of twee zinnen (plaats, drempel, sterkste bewijs bij naam); wat dieper gaat mag in
      een tweede alinea, maar geen getal dat elders staat.
