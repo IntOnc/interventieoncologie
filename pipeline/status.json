@@ -8,6 +8,16 @@
    "tekstwijzigingen": 2,
    "venster_van": "2026-12-15",
    "toelichting": "Venster op publicatiedatum vanaf 2026-12-15 (oude instructie; nieuwe regel met from-created-date en 30 dagen kwam tijdens de run binnen, daarom geen venster_tot: volgende run neemt 30 dagen). STEREO (JCO) naar core hcc-ablatie met results- en alts-regel; 6 latest-items. Crossref faalde voor 1068-9265 en 0360-3016, via OpenAlex aangevuld (0 relevant)."
+  },
+  "studies": {
+   "datum": "2026-12-18",
+   "geslaagd": false,
+   "venster_van": "2026-12-18",
+   "venster_tot": "2026-12-18",
+   "bekeken": 54,
+   "opgenomen": 0,
+   "tekstwijzigingen": 6,
+   "toelichting": "54 NCT-records via ichgcp.net. Niet leesbaar (client_error): NCT04242589, NCT05820087, NCT05286814, NCT05806385, NCT07291973, NCT04951804; NCT05618392 leeg; NCT04803994, NCT05063565, NCT06647342 afgekapt (staart niet verbatim). Daarom geslaagd=false. 6 statusregels bijgewerkt (max). Nog niet verwerkt vanwege de limiet: NCT04803994 en NCT05063565 laatste update, NCT07090122, NCT03465774, NCT06184321 updatedatum. 2 items toegevoegd aan verwacht.json."
   }
  }
 }
