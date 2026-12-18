@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-18",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1195,
+  "totaal": 1196,
   "per_prioriteit": {
    "1": 132,
-   "2": 798,
+   "2": 799,
    "3": 265
   },
   "per_soort": {
    "nieuwe_publicatie": 860,
    "trial_resultaat": 38,
-   "getal_herleiden": 88,
+   "getal_herleiden": 89,
    "nl_en_verschil": 18,
    "belasting_invullen": 40,
    "bron_koppelen": 96,
@@ -1864,6 +1864,16 @@
    "veld": "results[1]",
    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
    "uitkomst": "0233278abd"
+  },
+  {
+   "id": "e43250277e",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel: ['0.99'] staat niet in het abstract van 'High-concentration doxorubicin in cTACE: a retrospective cohort study of efficacy and safe'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[9]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00022-2",
+   "uitkomst": "41597bc8b9"
   },
   {
    "id": "d5ea1fb1fd",
