@@ -3,6 +3,100 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "tekst",
+   "wat": "Percutane ablatie bij botmetastasen buiten de wervelkolom",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Percutaneous image-guided thermal ablation of bone metastases: a retrospective propensity study comparing the safety profile of radio-frequency ablation and cryo-ablation",
+     "bron": "https://doi.org/10.1080/02656736.2020.1859628"
+    },
+    {
+     "wat": "Image-guided cryoablation for palliation of painful bone metastases: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1007/s00256-025-04877-7"
+    },
+    {
+     "wat": "Image-Guided Energy Ablation for Palliation of Painful Bony Metastases-A Systematic Review",
+     "bron": "https://doi.org/10.1016/j.jvir.2024.05.011"
+    },
+    {
+     "wat": "Magnetic resonance-guided focused ultrasound versus percutaneous thermal ablation in local control of bone oligometastases: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1007/s11547-024-01780-4"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "MOTION (prospectief, multicentrisch, 65 behandelde patiënten; overwegend rib 16, ilium 13, bekken 8 en thoraxwand 4): ergste pijnscore daalde gemiddeld 2,61 punten (95% BI -3,45 tot -1,78) van baseline naar week 8, en 92% (59 van 64) bereikte palliatie (Jennings et al., Radiol Imaging Cancer 2021). • In diezelfde studie bereikte 33,9% de maximale pijnverlichting al in week 1; bijwerkingen mogelijk gerelateerd aan de procedure bij 22% (14 van 65) en ernstige bijwerkingen bij 4,6% (3 van 65), waaronder één graad 4-vrieswond die tot amputatie leidde. Pijnrecidief tot op of boven baseline bij 56,3%. • Ablatie plus cementoplastie (meta-analyse, 21 studies, 661 casus): pijnscore 7,60 vooraf, 3,30 op dag 1, 2,58 op 1 week, 2,02 op 1 maand en 1,62 op 6 maanden, met majeure complicaties bij 4% (95% BI 2-6%) (Matsumoto et al., Int J Clin Oncol 2024). • Bekken-specifiek (microwave plus osteoplastie, 20 patiënten): VAS 7,20 naar 3,60 op dag 1 en 2,40 op 3 maanden, pijnverlichting bij 90% binnen één dag, MSTS-functiescore van 14,80 naar 19,75 op 3 maanden, cementlekkage 20% en lokaal recidief 20% (Wang et al., Br J Radiol 2024). • Tegenover radiotherapie: bij solitaire pijnlijke botmetastasen was de complete respons op 12 weken 11,2% na radiotherapie alleen, 32% na cryoablatie en 72% na cryoablatie gevolgd door radiotherapie, met narcotica-onafhankelijkheid van 13,6%, 36% en 76% (propensity-matched, 175 patiënten; Di Staso et al., PLOS One 2015). • Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse …",
+      "en": "MOTION (prospective, multicentre, 65 treated patients; mostly rib 16, ilium 13, pelvis 8 and chest wall 4): worst pain score fell by a mean 2.61 points (95% CI -3.45 to -1.78) from baseline to week 8, and 92% (59 of 64) achieved palliation (Jennings et al., Radiol Imaging Cancer 2021). • In the same study 33.9% reached maximal pain relief as early as week 1; adverse events possibly related to the procedure in 22% (14 of 65) and serious adverse events in 4.6% (3 of 65), including one grade 4 frostbite injury leading to amputation. Pain recurrence to or above baseline in 56.3%. • Ablation plus cementoplasty (meta-analysis, 21 studies, 661 cases): pain score 7.60 before, 3.30 at day 1, 2.58 at 1 week, 2.02 at 1 month and 1.62 at 6 months, with major complications in 4% (95% CI 2-6%) (Matsumoto et al., Int J Clin Oncol 2024). • Pelvis-specific (microwave plus osteoplasty, 20 patients): VAS 7.20 to 3.60 at day 1 and 2.40 at 3 months, pain relief in 90% within one day, MSTS function score from 14.80 to 19.75 at 3 months, cement leakage 20% and local recurrence 20% (Wang et al., Br J Radiol 2024). • Against radiotherapy: in solitary painful bone metastases, complete response at 12 weeks was 11.2% after radiotherapy alone, 32% after cryoablation and 72% after cryoablation followed by radiotherapy, with narcotic independence of 13.6%, 36% and 76% (propensity matched, 175 patients; Di Staso et al., PLOS One 2015). • Against open surgery: after surgery for extremity and pelvic bone metastases, 30-day complications were 25.0% and 30-day mortality 9.3% (140 patients, J Bone Oncol 2022).…"
+     },
+     "nieuw": {
+      "nl": "MOTION (prospectief, multicentrisch, 65 behandelde patiënten; overwegend rib 16, ilium 13, bekken 8 en thoraxwand 4): ergste pijnscore daalde gemiddeld 2,61 punten (95% BI -3,45 tot -1,78) van baseline naar week 8, en 92% (59 van 64) bereikte palliatie (Jennings et al., Radiol Imaging Cancer 2021). • In diezelfde studie bereikte 33,9% de maximale pijnverlichting al in week 1; bijwerkingen mogelijk gerelateerd aan de procedure bij 22% (14 van 65) en ernstige bijwerkingen bij 4,6% (3 van 65), waaronder één graad 4-vrieswond die tot amputatie leidde. Pijnrecidief tot op of boven baseline bij 56,3%. • Ablatie plus cementoplastie (meta-analyse, 21 studies, 661 casus): pijnscore 7,60 vooraf, 3,30 op dag 1, 2,58 op 1 week, 2,02 op 1 maand en 1,62 op 6 maanden, met majeure complicaties bij 4% (95% BI 2-6%) (Matsumoto et al., Int J Clin Oncol 2024). • Bekken-specifiek (microwave plus osteoplastie, 20 patiënten): VAS 7,20 naar 3,60 op dag 1 en 2,40 op 3 maanden, pijnverlichting bij 90% binnen één dag, MSTS-functiescore van 14,80 naar 19,75 op 3 maanden, cementlekkage 20% en lokaal recidief 20% (Wang et al., Br J Radiol 2024). • Per modaliteit (systematische review, 54 studies, niet gepoold wegens heterogeniteit): gemiddelde pijnreductie bij de laatste follow-up 49% na RFA, 54% na cryoablatie en 48% na microwave, met bijwerkingen na de procedure bij 4,9%, 9,6% en 48,9% (Yao et al., J Vasc Interv Radiol 2024). • Cryoablatie als enige behandeling (meta-analyse, 12 studies, 309 patiënten): pijnverlichting bij 69% (95% BI 62-75%) op 4 weken, met de grootste daling van de pijnscore op 12 w…",
+      "en": "MOTION (prospective, multicentre, 65 treated patients; mostly rib 16, ilium 13, pelvis 8 and chest wall 4): worst pain score fell by a mean 2.61 points (95% CI -3.45 to -1.78) from baseline to week 8, and 92% (59 of 64) achieved palliation (Jennings et al., Radiol Imaging Cancer 2021). • In the same study 33.9% reached maximal pain relief as early as week 1; adverse events possibly related to the procedure in 22% (14 of 65) and serious adverse events in 4.6% (3 of 65), including one grade 4 frostbite injury leading to amputation. Pain recurrence to or above baseline in 56.3%. • Ablation plus cementoplasty (meta-analysis, 21 studies, 661 cases): pain score 7.60 before, 3.30 at day 1, 2.58 at 1 week, 2.02 at 1 month and 1.62 at 6 months, with major complications in 4% (95% CI 2-6%) (Matsumoto et al., Int J Clin Oncol 2024). • Pelvis-specific (microwave plus osteoplasty, 20 patients): VAS 7.20 to 3.60 at day 1 and 2.40 at 3 months, pain relief in 90% within one day, MSTS function score from 14.80 to 19.75 at 3 months, cement leakage 20% and local recurrence 20% (Wang et al., Br J Radiol 2024). • By modality (systematic review, 54 studies, not pooled because of heterogeneity): mean pain reduction at final follow-up 49% after RFA, 54% after cryoablation and 48% after microwave, with post-procedural adverse events in 4.9%, 9.6% and 48.9% (Yao et al., J Vasc Interv Radiol 2024). • Stand-alone cryoablation (meta-analysis, 12 studies, 309 patients): pain relief in 69% (95% CI 62-75%) at 4 weeks, with the largest fall in pain score at 12 weeks (standardised mean difference -3.71; p33…"
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Er is geen gerandomiseerde trial die percutane ablatie afzet tegen palliatieve radiotherapie of tegen orthopedische chirurgie. De Nederlandse richtlijn geeft daarom geen GRADE-beoordeling. • De grootste prospectieve ablatiestudie (OPuS One, 206 patiënten) is voor ongeveer 90% spinaal en daarmee niet representatief voor deze kaart; de echt extraspinale datasets zijn klein (65 en 20 patiënten). • Ablatie in dragend bot zonder consolidatie verhoogt het fractuurrisico; cement of fixatie is daar geen optie maar onderdeel van de behandeling. • Pijnrecidief komt vaak voor: in MOTION bij 56,3% met een mediane tijd van 36 dagen, in een cohort zonder cementoplastie. • Cryoablatie kent een klein maar reëel risico op ernstige huid- en weke-delenschade; in MOTION leidde één graad 4-vrieswond tot amputatie.",
+      "en": "No randomised trial sets percutaneous ablation against palliative radiotherapy or against orthopaedic surgery. The Dutch guideline therefore assigns no GRADE rating. • The largest prospective ablation study (OPuS One, 206 patients) is roughly 90% spinal and therefore not representative for this card; the genuinely extraspinal datasets are small (65 and 20 patients). • Ablation in weight-bearing bone without consolidation raises the fracture risk; cement or fixation is not an option there but part of the treatment. • Pain recurrence is common: in MOTION 56.3% at a median of 36 days, in a cohort without cementoplasty. • Cryoablation carries a small but real risk of severe skin and soft tissue injury; in MOTION one grade 4 frostbite injury led to amputation."
+     },
+     "nieuw": {
+      "nl": "Er is geen gerandomiseerde trial die percutane ablatie afzet tegen palliatieve radiotherapie of tegen orthopedische chirurgie. De Nederlandse richtlijn geeft daarom geen GRADE-beoordeling. • De grootste prospectieve ablatiestudie (OPuS One, 206 patiënten) is voor ongeveer 90% spinaal en daarmee niet representatief voor deze kaart; de echt extraspinale datasets zijn klein (65 en 20 patiënten). • Bij curatief bedoelde ablatie van botoligometastasen is lokale tumorcontrole minder zeker dan pijnverlichting: gepoold 65% per laesie (95% BI 51-78%; 17 studies, I² 89,3%) in een meta-analyse van eenarmige studies (Leporace et al., Radiol Med 2024). • Ablatie in dragend bot zonder consolidatie verhoogt het fractuurrisico; cement of fixatie is daar geen optie maar onderdeel van de behandeling. • Pijnrecidief komt vaak voor: in MOTION bij 56,3% met een mediane tijd van 36 dagen, in een cohort zonder cementoplastie. • Cryoablatie kent een klein maar reëel risico op ernstige huid- en weke-delenschade; in MOTION leidde één graad 4-vrieswond tot amputatie.",
+      "en": "No randomised trial sets percutaneous ablation against palliative radiotherapy or against orthopaedic surgery. The Dutch guideline therefore assigns no GRADE rating. • The largest prospective ablation study (OPuS One, 206 patients) is roughly 90% spinal and therefore not representative for this card; the genuinely extraspinal datasets are small (65 and 20 patients). • In curative-intent ablation of bone oligometastases, local tumour control is less certain than pain relief: pooled 65% per lesion (95% CI 51-78%; 17 studies, I² 89.3%) in a meta-analysis of single-arm studies (Leporace et al., Radiol Med 2024). • Ablation in weight-bearing bone without consolidation raises the fracture risk; cement or fixation is not an option there but part of the treatment. • Pain recurrence is common: in MOTION 56.3% at a median of 36 days, in a cohort without cementoplasty. • Cryoablation carries a small but real risk of severe skin and soft tissue injury; in MOTION one grade 4 frostbite injury led to amputation."
+     }
+    }
+   ],
+   "reden": "Archiefronde bot-ablatie: 40 niveau-A-items beoordeeld, 4 opgenomen (De Marini 2020, Torabi 2025, Yao 2024, Leporace 2024), results en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Magnetic resonance-guided focused ultrasound versus percutaneous thermal ablation in local control of bone oligometastases: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1007/s11547-024-01780-4",
+   "reden": "Archiefronde bot-ablatie: 40 niveau-A-items beoordeeld, 4 opgenomen (De Marini 2020, Torabi 2025, Yao 2024, Leporace 2024), results en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Image-Guided Energy Ablation for Palliation of Painful Bony Metastases-A Systematic Review",
+   "bron": "https://doi.org/10.1016/j.jvir.2024.05.011",
+   "reden": "Archiefronde bot-ablatie: 40 niveau-A-items beoordeeld, 4 opgenomen (De Marini 2020, Torabi 2025, Yao 2024, Leporace 2024), results en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Image-guided cryoablation for palliation of painful bone metastases: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1007/s00256-025-04877-7",
+   "reden": "Archiefronde bot-ablatie: 40 niveau-A-items beoordeeld, 4 opgenomen (De Marini 2020, Torabi 2025, Yao 2024, Leporace 2024), results en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Percutaneous image-guided thermal ablation of bone metastases: a retrospective propensity study comparing the safety profile of radio-frequency ablation and cryo-ablation",
+   "bron": "https://doi.org/10.1080/02656736.2020.1859628",
+   "reden": "Archiefronde bot-ablatie: 40 niveau-A-items beoordeeld, 4 opgenomen (De Marini 2020, Torabi 2025, Yao 2024, Leporace 2024), results en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "vertebroplastiek",
    "kort": "Vertebroplastiek",
    "type": "tekst",
