@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 107,
   "zonder_getal": 28,
-  "geen_abstract": 122,
+  "geen_abstract": 123,
   "niet_herleid": 18,
   "geverifieerd": 46
  },
@@ -2789,9 +2789,45 @@
    "status": "geverifieerd"
   },
   {
-   "id": "fdf5b58632",
+   "id": "aa9af9bfc9",
    "kaart": "wervel-ablatie",
    "regel": 3,
+   "tekst_nl": "Cryoablatie van wervelmetastasen (systematische review, 8 overwegend retrospectieve studies, 148 patienten): pijnscore 5,03 punten lager na 1 maand (95%-BI 4,24 tot 5,82), complicaties graad III tot V bij 2,0%; lokale controle wisselend, 60% tot 100% (Sagoo et al., J Clin Neurosci 2021).",
+   "tekst_en": "Cryoablation of spinal metastases (systematic review, 8 mostly retrospective studies, 148 patients): pain score 5.03 points lower at 1 month (95% CI 4.24 to 5.82), grade III to V complications in 2.0%; local tumour control variable, 60% to 100% (Sagoo et al., J Clin Neurosci 2021).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "1 maand"
+   ],
+   "kerngetallen": [
+    "5.03",
+    "2"
+   ],
+   "getallen": [
+    "8",
+    "148",
+    "5.03",
+    "1",
+    "95",
+    "4.24",
+    "5.82",
+    "2",
+    "60",
+    "100"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jocn.2021.11.008",
+    "url": "https://doi.org/10.1016/j.jocn.2021.11.008",
+    "titel": "Percutaneous image-guided cryoablation of spinal metastases: A systematic review",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 148
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "fdf5b58632",
+   "kaart": "wervel-ablatie",
+   "regel": 4,
    "tekst_nl": "Snelle pijnrespons, vaak binnen 1 tot 4 weken.",
    "tekst_en": "Rapid pain response, often within 1 to 4 weeks.",
    "soort": "respons",
