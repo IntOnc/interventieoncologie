@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1975,
-  "nl_en_verschil": 19,
+  "paren": 1973,
+  "nl_en_verschil": 20,
   "publicaties": 863,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 255,
-  "regels": 319,
+  "regels": 318,
   "regels_geen_abstract": 52,
-  "regels_bron_onbekend": 89,
+  "regels_bron_onbekend": 88,
   "regels_zonder_getal": 16,
   "regels_geverifieerd": 118,
   "regels_niet_herleid": 44
@@ -2980,6 +2980,15 @@
    "tekst": "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte"
   },
   {
+   "soort": "nl_en_getal",
+   "kaart": "histotripsie",
+   "veld": "bl",
+   "alleen_nl": [
+    "1"
+   ],
+   "alleen_en": []
+  },
+  {
    "soort": "samenvatting_getal",
    "kaart": "histotripsie",
    "veld": "core[4]",
@@ -3006,13 +3015,6 @@
     "11"
    ],
    "van": 2
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "histotripsie",
-   "veld": "results[1]",
-   "id": "2b5c77c2ba",
-   "tekst": "Lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf door het kernlaboratorium (Ann Surg 2025)."
   },
   {
    "soort": "regel_getal",

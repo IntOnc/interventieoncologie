@@ -3,7 +3,7 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 52,
-  "bron_onbekend": 89,
+  "bron_onbekend": 88,
   "zonder_getal": 16,
   "geverifieerd": 118,
   "niet_herleid": 44
@@ -9879,11 +9879,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "2b5c77c2ba",
+   "id": "72f28850c0",
    "kaart": "histotripsie",
    "regel": 1,
-   "tekst_nl": "Lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf door het kernlaboratorium (Ann Surg 2025).",
-   "tekst_en": "1-year local control 63.4% by the primary assessment and 90% by the post hoc core laboratory assessment (Ann Surg 2025).",
+   "tekst_nl": "Lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf door het kernlaboratorium (Ziemlewicz et al., Ann Surg 2025).",
+   "tekst_en": "1-year local control 63.4% by the primary assessment and 90% by the post hoc core laboratory assessment (Ziemlewicz et al., Ann Surg 2025).",
    "soort": "lokale_controle",
    "tijdstip": [
     "1 jaar"
@@ -9897,7 +9897,16 @@
     "63.4",
     "90"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1097/sla.0000000000006720",
+    "url": "https://doi.org/10.1097/sla.0000000000006720",
+    "titel": "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary and Metastatic Liver Tumors: One-year Update of Clinical Outcomes",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 44
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "cb24150bce",
@@ -10025,35 +10034,6 @@
     "30"
    ],
    "status": "niet_herleid"
-  },
-  {
-   "id": "6e1ce3a1c5",
-   "kaart": "histotripsie",
-   "regel": 6,
-   "tekst_nl": "Meldingen bij de FDA in de eerste 24 maanden: ernstig letsel in 86% en overlijden in 14% van de histotripsiemeldingen, tegen 20% en 2% bij microwave- en RF-ablatie; passieve meldingen zonder noemer (Kundu et al., Radiology 2026).",
-   "tekst_en": "FDA reports in the first 24 months: serious injury in 86% and death in 14% of histotripsy reports, versus 20% and 2% for microwave and RF ablation; passive reports without a denominator (Kundu et al., Radiology 2026).",
-   "soort": "overig",
-   "tijdstip": [
-    "24 maanden"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "24",
-    "86",
-    "14",
-    "20",
-    "2"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1148/radiol.261687",
-    "url": "https://doi.org/10.1148/radiol.261687",
-    "titel": "Histotripsy versus Established Thermal Ablation Technologies: A Comparative Analysis of FDA MAUDE Adverse Event Reporting Patterns",
-    "lijst": "core",
-    "opzet": "retro",
-    "n": 506
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
   },
   {
    "id": "d7c2665cd1",

@@ -5,15 +5,15 @@
   "totaal": 743,
   "per_prioriteit": {
    "1": 1,
-   "2": 474,
-   "3": 268
+   "2": 475,
+   "3": 267
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
    "getal_herleiden": 162,
-   "nl_en_verschil": 19,
+   "nl_en_verschil": 20,
    "belasting_invullen": 41,
-   "bron_koppelen": 89,
+   "bron_koppelen": 88,
    "getal_toevoegen": 16,
    "verouderd": 4
   }
@@ -5812,6 +5812,14 @@
    "veld": "latest[20]"
   },
   {
+   "id": "a7680c0c7b",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "histotripsie",
+   "wat": "bl: getallen verschillen tussen NL ['1'] en EN [].",
+   "veld": "bl"
+  },
+  {
    "id": "c4c78cb3e7",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -6457,14 +6465,6 @@
    "kaart": "hcc-tace",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
    "veld": "results[4]"
-  },
-  {
-   "id": "ca1ab45745",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "histotripsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lokale controle na 1 jaar 63,4% volgens de primaire beoordeling en 90% volgens de beoordeling achteraf door het kernlaboratorium (Ann Surg 2025).",
-   "veld": "results[1]"
   },
   {
    "id": "1a529ee390",
