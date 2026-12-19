@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 50,
+  "geen_abstract": 51,
   "bron_onbekend": 71,
   "zonder_getal": 15,
-  "geverifieerd": 99,
+  "geverifieerd": 98,
   "niet_herleid": 48
  },
  "records": [
@@ -1073,33 +1073,40 @@
    "status": "geverifieerd"
   },
   {
-   "id": "6ba6eca800",
+   "id": "8c67bd7198",
    "kaart": "hcc-tace",
    "regel": 1,
-   "tekst_nl": "DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010).",
-   "tekst_en": "DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010).",
+   "tekst_nl": "DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010); bij selectieve TACE gaf conventionele TACE vaker een complete respons na 3 maanden (75,2% versus 27,6%; 200 patiënten), maar ook vaker koorts (45,5% versus 19,4%; Ikeda et al., Liver Cancer 2022).",
+   "tekst_en": "DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010); in selective TACE, conventional TACE gave complete response at 3 months more often (75.2% versus 27.6%; 200 patients), but also more fever (45.5% versus 19.4%; Ikeda et al., Liver Cancer 2022).",
    "soort": "veiligheid",
-   "tijdstip": [],
+   "tijdstip": [
+    "3 maanden"
+   ],
    "kerngetallen": [
     "52",
-    "44"
+    "44",
+    "75.2",
+    "27.6"
    ],
    "getallen": [
     "212",
     "52",
     "44",
-    "0.11"
+    "0.11",
+    "3",
+    "75.2",
+    "27.6",
+    "200"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00270-009-9711-7",
-    "url": "https://doi.org/10.1007/s00270-009-9711-7",
-    "titel": "Prospective randomized study of doxorubicin-eluting-bead embolization in the treatment of hepatocellular carcinoma: results of the PRECISION V study",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1159/000525500",
+    "url": "https://doi.org/10.1159/000525500",
+    "titel": "Conventional or Drug-Eluting Beads? Randomized Controlled Study of Chemoembolization for Hepatocellular Carcinoma: JIVROSG-1302",
+    "lijst": "latest",
     "opzet": "rct",
-    "n": 212
+    "n": 200
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "2361130f90",
