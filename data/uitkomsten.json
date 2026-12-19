@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 51,
+  "geen_abstract": 52,
   "bron_onbekend": 52,
-  "geverifieerd": 82,
+  "geverifieerd": 81,
   "niet_herleid": 56,
   "zonder_getal": 13
  },
@@ -1288,26 +1288,31 @@
    "status": "geen_abstract"
   },
   {
-   "id": "6515a0e827",
+   "id": "c70edd17bc",
    "kaart": "pve",
    "regel": 2,
-   "tekst_nl": "Lage complicatiekans (10,6%), doorgaans mild en conservatief te behandelen, zonder PVE-gerelateerde mortaliteit (Huang et al., J Cancer 2021).",
-   "tekst_en": "Low complication rate (10.6%), usually mild and managed conservatively, with no PVE-related mortality (Huang et al., J Cancer 2021).",
+   "tekst_nl": "Lage complicatiekans (10,6%), doorgaans mild en conservatief te behandelen, zonder PVE-gerelateerde mortaliteit (Huang et al., J Cancer 2021). In een eerdere systematische review (44 studies, 1791 patiënten) was PVE technisch geslaagd bij 99,3%, met ernstige complicaties bij 2,5% en een mortaliteit van 0,1% (van Lienden et al., CVIR 2013).",
+   "tekst_en": "Low complication rate (10.6%), usually mild and managed conservatively, with no PVE-related mortality (Huang et al., J Cancer 2021). In an earlier systematic review (44 studies, 1791 patients), PVE was technically successful in 99.3%, with major complications in 2.5% and mortality of 0.1% (van Lienden et al., CVIR 2013).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
     "10.6"
    ],
    "getallen": [
-    "10.6"
+    "10.6",
+    "44",
+    "1791",
+    "99.3",
+    "2.5",
+    "0.1"
    ],
    "bron": {
-    "sleutel": "jcancer.org/v12p1770.htm",
-    "url": "https://www.jcancer.org/v12p1770.htm",
-    "titel": "Preoperative Portal Vein Embolization for Liver Resection: An updated meta-analysis",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1007/s00270-012-0440-y",
+    "url": "https://doi.org/10.1007/s00270-012-0440-y",
+    "titel": "Portal vein embolization before liver resection: a systematic review",
+    "lijst": "latest",
     "opzet": "meta",
-    "n": 2335
+    "n": 1791
    },
    "status": "geen_abstract"
   },
@@ -1426,11 +1431,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "a43f75208d",
+   "id": "e15efbd401",
    "kaart": "pve",
    "regel": 6,
-   "tekst_nl": "PVE tegen transarteriële embolisatie (onder meer radio-embolisatie) vóór grote hepatectomie (Amerikaans register, 1240 patiënten, niet gerandomiseerd): ernstig leverfalen na hepatectomie 11,2% versus 9,9% (p=0,695) en ernstige morbiditeit 36,6% versus 34,3% (p=0,618), niet significant verschillend (Hughes et al., Surgery 2026).",
-   "tekst_en": "PVE versus transarterial embolization (including radioembolization) before major hepatectomy (US registry, 1240 patients, not randomised): serious post-hepatectomy liver failure 11.2% versus 9.9% (p=0.695) and serious morbidity 36.6% versus 34.3% (p=0.618), not significantly different (Hughes et al., Surgery 2026).",
+   "tekst_nl": "PVE tegen transarteriële embolisatie (onder meer radio-embolisatie) vóór grote hepatectomie (Amerikaans register, 1240 patiënten, niet gerandomiseerd): ernstig leverfalen na hepatectomie 11,2% versus 9,9% (p=0,695) en ernstige morbiditeit 36,6% versus 34,3% (p=0,618), niet significant verschillend (Hughes et al., Surgery 2026). Radio-embolisatie in therapeutische dosis gaf in een gematchte vergelijking (26 paren, twee centra) minder groei van de leverrest dan PVE (29% tegen 61,5%; p<0,001), maar behandelt ook de tumor (Garlipp et al., Hepatology 2014).",
+   "tekst_en": "PVE versus transarterial embolization (including radioembolization) before major hepatectomy (US registry, 1240 patients, not randomised): serious post-hepatectomy liver failure 11.2% versus 9.9% (p=0.695) and serious morbidity 36.6% versus 34.3% (p=0.618), not significantly different (Hughes et al., Surgery 2026). In a matched comparison (26 pairs, two centres), radioembolization at therapeutic dose gave less remnant growth than PVE (29% versus 61.5%; p<0.001), but also treats the tumour (Garlipp et al., Hepatology 2014).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -1444,18 +1449,21 @@
     "0695",
     "36.6",
     "34.3",
-    "0618"
+    "0618",
+    "26",
+    "29",
+    "61.5",
+    "0001"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.surg.2026.110614",
-    "url": "https://doi.org/10.1016/j.surg.2026.110614",
-    "titel": "Transarterial therapies versus portal vein embolization prior to major hepatectomy: A national comparison of perioperative outcomes",
+    "sleutel": "doi.org/10.1002/hep.26947",
+    "url": "https://doi.org/10.1002/hep.26947",
+    "titel": "Left-liver hypertrophy after therapeutic right-liver radioembolization is substantial but less than after portal vein embolization",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 1240
+    "n": 52
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "14e46fa3cb",
