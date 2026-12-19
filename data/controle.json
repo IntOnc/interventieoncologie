@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1955,
+  "paren": 1946,
   "nl_en_verschil": 19,
   "publicaties": 931,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 323,
-  "regels": 278,
-  "regels_geen_abstract": 53,
-  "regels_bron_onbekend": 67,
+  "regels": 273,
+  "regels_geen_abstract": 52,
+  "regels_bron_onbekend": 63,
   "regels_zonder_getal": 15,
-  "regels_geverifieerd": 90,
-  "regels_niet_herleid": 53
+  "regels_geverifieerd": 88,
+  "regels_niet_herleid": 55
  },
  "bevindingen": [
   {
@@ -1343,32 +1343,29 @@
    "van": 15
   },
   {
-   "soort": "regel_zonder_bron",
-   "kaart": "crc-tare",
-   "veld": "results[0]",
-   "id": "2857e15467",
-   "tekst": "EPOCH (fase 3, tweede lijn, 428 patiënten): progressievrije overleving 8,0 tegen 7,2 maanden (HR 0,69; 95% BI 0,54-0,88; p=0,0013) en hepatische progressievrije"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "crc-tare",
-   "veld": "results[1]",
-   "id": "f298098e41",
-   "tekst": "Diezelfde trial: mediane totale overleving 14,0 tegen 14,4 maanden in het nadeel van TARE (HR 1,07; 95% BI 0,86-1,32; p=0,72). Graad 3 of hoger bijwerkingen 68,"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "crc-tare",
-   "veld": "results[2]",
-   "id": "6f8fbb7523",
-   "tekst": "Gecombineerde analyse van FOXFIRE, SIRFLOX en FOXFIRE-Global (1103 patiënten, eerste lijn): totale overleving 22,6 tegen 23,3 maanden (HR 1,04; 95% BI 0,90-1,19"
-  },
-  {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "crc-tare",
    "veld": "results[3]",
-   "id": "4a499cd342",
-   "tekst": "In diezelfde analyse steeg het resectiepercentage niet (17% tegen 16%; p=0,67), en waren ernstige bijwerkingen 54% tegen 43% met 8 tegen 3 behandelingsgerelatee"
+   "id": "47fd602054",
+   "bron": "Post-hoc analysis of adverse events during the EPOCH trial: reconsidering dosimetry",
+   "url": "https://doi.org/10.1007/s00259-026-07948-6",
+   "niet_in_abstract": [
+    "9"
+   ],
+   "tekst": "Veiligheid: in het CIRT-register (1027 patiënten, 237 colorectaal) bijwerkingen graad 3 of hoger bij 9%, leverziekte door radio-embolisatie graad 3 of hoger 0,5% (Maleux et al., Cardiovasc Intervent R"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "crc-tare",
+   "veld": "results[4]",
+   "id": "8769e9aa59",
+   "bron": "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Colorectal Liver Metastas",
+   "url": "https://link.springer.com/article/10.1007/s00270-025-04175-8",
+   "niet_in_abstract": [
+    "40",
+    "60"
+   ],
+   "tekst": "Dosis: responsdrempel voor de gemiddelde tumordosis 40 tot 60 Gy (Roosen et al., Eur J Nucl Med Mol Imaging 2021); een tumordosis van 120 Gy of meer voorspelde een betere overleving (p=0,043; Dimopoul"
   },
   {
    "soort": "samenvatting_getal",

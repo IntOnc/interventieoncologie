@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 53,
-  "bron_onbekend": 67,
+  "geen_abstract": 52,
+  "bron_onbekend": 63,
   "zonder_getal": 15,
-  "geverifieerd": 90,
-  "niet_herleid": 53
+  "geverifieerd": 88,
+  "niet_herleid": 55
  },
  "records": [
   {
@@ -3509,171 +3509,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "2857e15467",
+   "id": "ed890abce6",
    "kaart": "crc-tare",
    "regel": 0,
-   "tekst_nl": "EPOCH (fase 3, tweede lijn, 428 patiënten): progressievrije overleving 8,0 tegen 7,2 maanden (HR 0,69; 95% BI 0,54-0,88; p=0,0013) en hepatische progressievrije overleving 9,1 tegen 7,2 maanden (HR 0,59; 95% BI 0,46-0,77; p&lt;0,0001), met een objectieve respons van 34,0% tegen 21,1% (p=0,0019).",
-   "tekst_en": "EPOCH (phase 3, second line, 428 patients): progression-free survival 8.0 versus 7.2 months (HR 0.69; 95% CI 0.54-0.88; p=0.0013) and hepatic progression-free survival 9.1 versus 7.2 months (HR 0.59; 95% CI 0.46-0.77; p&lt;0.0001), with objective response 34.0% versus 21.1% (p=0.0019).",
-   "soort": "overleving",
-   "tijdstip": [
-    "7,2 maanden",
-    "7,2 maanden"
-   ],
-   "kerngetallen": [
-    "8",
-    "7.2",
-    "9.1",
-    "7.2"
-   ],
-   "getallen": [
-    "3",
-    "428",
-    "8",
-    "7.2",
-    "0.69",
-    "95",
-    "0.54",
-    "0.88",
-    "0.0013",
-    "9.1",
-    "7.2",
-    "0.59",
-    "95",
-    "0.46",
-    "0.77",
-    "0.0001",
-    "34",
-    "21.1",
-    "0.0019"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "f298098e41",
-   "kaart": "crc-tare",
-   "regel": 1,
-   "tekst_nl": "Diezelfde trial: mediane totale overleving 14,0 tegen 14,4 maanden in het nadeel van TARE (HR 1,07; 95% BI 0,86-1,32; p=0,72). Graad 3 of hoger bijwerkingen 68,4% tegen 49,3%.",
-   "tekst_en": "The same trial: median overall survival 14.0 versus 14.4 months, numerically against TARE (HR 1.07; 95% CI 0.86-1.32; p=0.72). Grade 3 or higher adverse events 68.4% versus 49.3%.",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "14,4 maanden"
-   ],
-   "kerngetallen": [
-    "14",
-    "14.4"
-   ],
-   "getallen": [
-    "14",
-    "14.4",
-    "1.07",
-    "95",
-    "0.86",
-    "1.32",
-    "0.72",
-    "3",
-    "68.4",
-    "49.3"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "6f8fbb7523",
-   "kaart": "crc-tare",
-   "regel": 2,
-   "tekst_nl": "Gecombineerde analyse van FOXFIRE, SIRFLOX en FOXFIRE-Global (1103 patiënten, eerste lijn): totale overleving 22,6 tegen 23,3 maanden (HR 1,04; 95% BI 0,90-1,19; p=0,61), ook in de lever-only subgroep geen verschil (HR 1,00; p=0,96). Lever-specifieke progressievrije overleving wel beter (HR 0,51; 95% BI 0,43-0,62; p&lt;0,0001).",
-   "tekst_en": "Combined analysis of FOXFIRE, SIRFLOX and FOXFIRE-Global (1103 patients, first line): overall survival 22.6 versus 23.3 months (HR 1.04; 95% CI 0.90-1.19; p=0.61), with no difference in the liver-only subgroup either (HR 1.00; p=0.96). Liver-specific progression-free survival did improve (HR 0.51; 95% CI 0.43-0.62; p&lt;0.0001).",
-   "soort": "overleving",
-   "tijdstip": [
-    "23,3 maanden"
-   ],
-   "kerngetallen": [
-    "22.6",
-    "23.3"
-   ],
-   "getallen": [
-    "1103",
-    "22.6",
-    "23.3",
-    "1.04",
-    "95",
-    "0.9",
-    "1.19",
-    "0.61",
-    "1",
-    "0.96",
-    "0.51",
-    "95",
-    "0.43",
-    "0.62",
-    "0.0001"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "4a499cd342",
-   "kaart": "crc-tare",
-   "regel": 3,
-   "tekst_nl": "In diezelfde analyse steeg het resectiepercentage niet (17% tegen 16%; p=0,67), en waren ernstige bijwerkingen 54% tegen 43% met 8 tegen 3 behandelingsgerelateerde sterfgevallen.",
-   "tekst_en": "In that analysis the resection rate did not rise (17% versus 16%; p=0.67), and serious adverse events were 54% versus 43% with 8 versus 3 treatment-related deaths.",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
-    "17",
-    "16",
-    "0.67",
-    "54",
-    "43",
-    "8",
-    "3"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "94b832042b",
-   "kaart": "crc-tare",
-   "regel": 4,
-   "tekst_nl": "Rechtszijdige primaire tumor: in een gecombineerde analyse van SIRFLOX en FOXFIRE-Global (739 patiënten) langere totale overleving met SIRT bij de 179 patiënten met een rechtszijdige primaire tumor, 22,0 tegen 17,1 maanden (HR 0,641; p=0,008; interactietest p=0,002), niet bij een linkszijdige tumor (24,6 tegen 26,6 maanden; HR 1,120; p=0,264). Een subgroepbevinding, hypothesevormend en niet prospectief bevestigd (Gibbs et al., Clin Colorectal Cancer 2018).",
-   "tekst_en": "Right-sided primary tumour: in a combined analysis of SIRFLOX and FOXFIRE-Global (739 patients) overall survival was longer with SIRT in the 179 patients with a right-sided primary tumour, 22.0 versus 17.1 months (HR 0.641; p=0.008; interaction test p=0.002), but not with a left-sided tumour (24.6 versus 26.6 months; HR 1.120; p=0.264). A subgroup finding, hypothesis-generating and not prospectively confirmed (Gibbs et al., Clin Colorectal Cancer 2018).",
-   "soort": "overleving",
-   "tijdstip": [
-    "17,1 maanden",
-    "26,6 maanden"
-   ],
-   "kerngetallen": [
-    "22",
-    "17.1"
-   ],
-   "getallen": [
-    "739",
-    "179",
-    "22",
-    "17.1",
-    "0641",
-    "0008",
-    "0002",
-    "24.6",
-    "26.6",
-    "1120",
-    "0264"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.clcc.2018.06.001",
-    "url": "https://doi.org/10.1016/j.clcc.2018.06.001",
-    "titel": "Effect of Primary Tumor Side on Survival Outcomes in Untreated Patients With Metastatic Colorectal Cancer When Selective Internal Radiation Therapy Is Added to Chemotherapy: Combined Analysis of Two Randomized Controlled Studies",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 739
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "1dffe3e747",
-   "kaart": "crc-tare",
-   "regel": 5,
-   "tekst_nl": "Salvage bij chemorefractaire ziekte (systematische review, 20 studies, 979 patiënten): partiële respons 31%, mediane tijd tot intrahepatische progressie 9 maanden en mediane overleving 12 maanden (Saxena et al., J Cancer Res Clin Oncol 2014).",
-   "tekst_en": "Salvage in chemorefractory disease (systematic review, 20 studies, 979 patients): partial response 31%, median time to intrahepatic progression 9 months and median overall survival 12 months (Saxena et al., J Cancer Res Clin Oncol 2014).",
+   "tekst_nl": "Salvage: in een systematische review (20 studies, 979 patiënten, mediaan 3 eerdere lijnen) partiële respons 31%, mediane tijd tot intrahepatische progressie 9 maanden en mediane overleving 12 maanden (Saxena et al., J Cancer Res Clin Oncol 2014).",
+   "tekst_en": "Salvage: in a systematic review (20 studies, 979 patients, median 3 prior lines) partial response 31%, median time to intrahepatic progression 9 months and median survival 12 months (Saxena et al., J Cancer Res Clin Oncol 2014).",
    "soort": "overleving",
    "tijdstip": [
     "9 maanden",
@@ -3686,6 +3526,7 @@
    "getallen": [
     "20",
     "979",
+    "3",
     "31",
     "9",
     "12"
@@ -3702,15 +3543,15 @@
    "status": "geverifieerd"
   },
   {
-   "id": "7aefdc3863",
+   "id": "8664cf22e1",
    "kaart": "crc-tare",
-   "regel": 6,
-   "tekst_nl": "Praktijkcijfers bij chemorefractaire ziekte (prospectief Commissioning through Evaluation-programma van NHS England, 399 patiënten in 10 centra, na oxaliplatine en irinotecan): mediane totale overleving 7,6 maanden (95% BI 6,9 tot 8,3), progressievrije overleving 3,0 en lever-specifieke progressievrije overleving 3,7 maanden; 8% van de gemelde bijwerkingen was graad 3. Eenarmig, zonder controlegroep (White et al., Clin Oncol 2019).",
-   "tekst_en": "Real-world figures in chemorefractory disease (prospective NHS England Commissioning through Evaluation programme, 399 patients in 10 centres, after oxaliplatin and irinotecan): median overall survival 7.6 months (95% CI 6.9 to 8.3), progression-free survival 3.0 and liver-specific progression-free survival 3.7 months; 8% of reported adverse events were grade 3. Single-arm, without a control group (White et al., Clin Oncol 2019).",
+   "regel": 1,
+   "tekst_nl": "Praktijk: in het Engelse Commissioning through Evaluation-programma (399 patiënten, 10 centra, na oxaliplatine en irinotecan) mediane overleving 7,6 maanden, progressievrije overleving 3,0 maanden; 8% van de bijwerkingen graad 3. Eenarmig (White et al., Clin Oncol 2019).",
+   "tekst_en": "Practice: in the English Commissioning through Evaluation programme (399 patients, 10 centres, after oxaliplatin and irinotecan) median survival 7.6 months, progression-free survival 3.0 months; 8% of adverse events grade 3. Single-arm (White et al., Clin Oncol 2019).",
    "soort": "veiligheid",
    "tijdstip": [
     "7,6 maanden",
-    "3,7 maanden"
+    "3,0 maanden"
    ],
    "kerngetallen": [
     "7.6"
@@ -3719,11 +3560,7 @@
     "399",
     "10",
     "7.6",
-    "95",
-    "6.9",
-    "8.3",
     "3",
-    "3.7",
     "8",
     "3"
    ],
@@ -3739,101 +3576,102 @@
    "status": "geverifieerd"
   },
   {
-   "id": "92ac19d213",
+   "id": "c6678d0aac",
    "kaart": "crc-tare",
-   "regel": 7,
-   "tekst_nl": "Tegenover HAI-pompchemotherapie (retrospectief, propensity-gematcht; HAI uit één centrum, TARE uit vijf andere): na één of twee eerdere lijnen chemotherapie hogere sterfte met TARE, HR 1,46 (95% BI 1,02 tot 2,08) en HR 1,96 (95% BI 1,32 tot 2,89); na drie tot vier lijnen geen verschil (HR 0,88; 95% BI 0,57 tot 1,35). Centrumeffect en restconfounding zijn niet uit te sluiten (Saadat et al., Ann Surg 2025).",
-   "tekst_en": "Versus hepatic artery infusion (HAI) pump chemotherapy (retrospective, propensity-matched; HAI from one centre, TARE from five others): after one or two prior lines of chemotherapy mortality was higher with TARE, HR 1.46 (95% CI 1.02 to 2.08) and HR 1.96 (95% CI 1.32 to 2.89); after three to four lines no difference (HR 0.88; 95% CI 0.57 to 1.35). Centre effects and residual confounding cannot be excluded (Saadat et al., Ann Surg 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [],
+   "regel": 2,
+   "tekst_nl": "Per behandellijn: in het prospectieve RESIN-register (498 patiënten, 42 centra) mediane overleving 15,0 maanden, met 13,9 maanden in de eerste, 17,4 in de tweede en 12,5 in de derde lijn of later (Emmons et al., Radiology 2022).",
+   "tekst_en": "By line of therapy: in the prospective RESIN registry (498 patients, 42 centres) median survival 15.0 months, with 13.9 months in first, 17.4 in second and 12.5 in third line or later (Emmons et al., Radiology 2022).",
+   "soort": "overleving",
+   "tijdstip": [
+    "15,0 maanden",
+    "13,9 maanden"
+   ],
    "kerngetallen": [
-    "1.46",
-    "1.96"
+    "15"
    ],
    "getallen": [
-    "1.46",
-    "95",
-    "1.02",
-    "2.08",
-    "1.96",
-    "95",
-    "1.32",
-    "2.89",
-    "0.88",
-    "95",
-    "0.57",
-    "1.35"
+    "498",
+    "42",
+    "15",
+    "13.9",
+    "17.4",
+    "12.5"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1097/sla.0000000000006851",
-    "url": "https://doi.org/10.1097/sla.0000000000006851",
-    "titel": "Hepatic Artery Infusion Chemotherapy Compared to Transarterial Radioembolization For Unresectable Colorectal Liver Metastases",
+    "sleutel": "doi.org/10.1148/radiol.220387",
+    "url": "https://doi.org/10.1148/radiol.220387",
+    "titel": "Survival and Toxicities after 90Y Transarterial Radioembolization of Metastatic Colorectal Cancer in the RESIN Registry",
     "lijst": "latest",
-    "opzet": "retro",
-    "n": 1189
+    "opzet": "prosp",
+    "n": 498
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
   },
   {
-   "id": "edbcf1a6e5",
+   "id": "47fd602054",
    "kaart": "crc-tare",
-   "regel": 8,
-   "tekst_nl": "Toxiciteit in het prospectieve CIRT-register (1027 patiënten, waarvan 237 met colorectale levermetastasen): radio-embolisatie-geïnduceerde leverziekte 1,3% en gastro-intestinale ulceratie graad 3 of hoger 0,4% (Maleux et al., CVIR 2023). Gastroduodenale ulceratie kwam in een gemengd cohort bij 3,2% voor, met stase tijdens injectie als sterkste risicofactor (Lam et al., CVIR 2013).",
-   "tekst_en": "Toxicity in the prospective CIRT registry (1027 patients, of whom 237 with colorectal liver metastases): radioembolisation-induced liver disease 1.3% and grade 3 or higher gastrointestinal ulceration 0.4% (Maleux et al., CVIR 2023). Gastroduodenal ulceration occurred in 3.2% of a mixed cohort, with stasis during injection the strongest risk factor (Lam et al., CVIR 2013).",
+   "regel": 3,
+   "tekst_nl": "Veiligheid: in het CIRT-register (1027 patiënten, 237 colorectaal) bijwerkingen graad 3 of hoger bij 9%, leverziekte door radio-embolisatie graad 3 of hoger 0,5% (Maleux et al., Cardiovasc Intervent Radiol 2023); in de TARE-arm van EPOCH leverbijwerkingen graad 3 of hoger bij 24% (Lam et al., Eur J Nucl Med Mol Imaging 2026).",
+   "tekst_en": "Safety: in the CIRT registry (1027 patients, 237 colorectal) grade 3 or higher adverse events in 9%, grade 3 or higher radioembolisation-induced liver disease 0.5% (Maleux et al., Cardiovasc Intervent Radiol 2023); in the TARE arm of EPOCH grade 3 or higher liver adverse events in 24% (Lam et al., Eur J Nucl Med Mol Imaging 2026).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
-    "1.3",
-    "0.4"
+    "9"
    ],
    "getallen": [
     "1027",
     "237",
-    "1.3",
     "3",
-    "0.4",
-    "3.2"
+    "9",
+    "3",
+    "0.5",
+    "3",
+    "24"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00270-013-0579-1",
-    "url": "https://doi.org/10.1007/s00270-013-0579-1",
-    "titel": "Root cause analysis of gastroduodenal ulceration after yttrium-90 radioembolization",
+    "sleutel": "doi.org/10.1007/s00259-026-07948-6",
+    "url": "https://doi.org/10.1007/s00259-026-07948-6",
+    "titel": "Post-hoc analysis of adverse events during the EPOCH trial: reconsidering dosimetry",
     "lijst": "latest",
-    "opzet": "retro",
-    "n": 247
+    "opzet": "prosp",
+    "n": 186
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "9"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "9cb037718f",
+   "id": "8769e9aa59",
    "kaart": "crc-tare",
-   "regel": 9,
-   "tekst_nl": "Dosis en respons: in een systematische review van 37 studies lag de gerapporteerde responsdrempel voor de gemiddelde tumordosis bij colorectale metastasen op 40 tot 60 Gy (bij HCC 100 tot 250 Gy), met doorgaans lagere drempels bij harsmicrosferen dan bij glasmicrosferen; gestandaardiseerde drempels ontbreken nog (Roosen et al., Eur J Nucl Med Mol Imaging 2021).",
-   "tekst_en": "Dose and response: in a systematic review of 37 studies the reported response threshold for mean tumour dose in colorectal metastases was 40 to 60 Gy (100 to 250 Gy in HCC), with thresholds tending to be lower for resin than for glass microspheres; standardised thresholds are still lacking (Roosen et al., Eur J Nucl Med Mol Imaging 2021).",
-   "soort": "respons",
+   "regel": 4,
+   "tekst_nl": "Dosis: responsdrempel voor de gemiddelde tumordosis 40 tot 60 Gy (Roosen et al., Eur J Nucl Med Mol Imaging 2021); een tumordosis van 120 Gy of meer voorspelde een betere overleving (p=0,043; Dimopoulos et al., Cardiovasc Intervent Radiol 2026).",
+   "tekst_en": "Dose: response threshold for mean tumour dose 40 to 60 Gy (Roosen et al., Eur J Nucl Med Mol Imaging 2021); a tumour dose of 120 Gy or more predicted better survival (p=0.043; Dimopoulos et al., Cardiovasc Intervent Radiol 2026).",
+   "soort": "overleving",
    "tijdstip": [],
    "kerngetallen": [
     "40",
     "60"
    ],
    "getallen": [
-    "37",
     "40",
     "60",
-    "100",
-    "250"
+    "120"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00259-021-05340-0",
-    "url": "https://doi.org/10.1007/s00259-021-05340-0",
-    "titel": "To 1000 Gy and back again: a systematic review on dose-response evaluation in selective internal radiation therapy for primary and secondary liver cancer",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": null
+    "sleutel": "link.springer.com/article/10.1007/s00270-025-04175-8",
+    "url": "https://link.springer.com/article/10.1007/s00270-025-04175-8",
+    "titel": "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Colorectal Liver Metastases Treated with 90Y Radioembolization",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 231
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "40",
+    "60"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "afd336b7b1",

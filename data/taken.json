@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 729,
+  "totaal": 727,
   "per_prioriteit": {
    "1": 1,
-   "2": 483,
-   "3": 245
+   "2": 485,
+   "3": 241
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 171,
+   "getal_herleiden": 173,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 67,
+   "bron_koppelen": 63,
    "getal_toevoegen": 15,
    "verouderd": 4
   }
@@ -274,6 +274,26 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1016/j.urolonc.2016.10.005",
    "uitkomst": "0830e819ae"
+  },
+  {
+   "id": "db12d614b3",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel: ['9'] staat niet in het abstract van 'Post-hoc analysis of adverse events during the EPOCH trial: reconsidering dosimetry'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1007/s00259-026-07948-6",
+   "uitkomst": "47fd602054"
+  },
+  {
+   "id": "92de158e25",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-tare",
+   "wat": "Resultaatregel: ['40', '60'] staat niet in het abstract van 'Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Colorectal Liver Metastas'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://link.springer.com/article/10.1007/s00270-025-04175-8",
+   "uitkomst": "8769e9aa59"
   },
   {
    "id": "f2900c5039",
@@ -1212,8 +1232,8 @@
     "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
     "Impact of combined selective internal radiation therapy and sorafenib ",
     "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
-    "Phase III Trial Comparing Protracted Intravenous Fluorouracil Infusion",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa"
+    "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
+    "Phase III Trial Comparing Protracted Intravenous Fluorouracil Infusion"
    ],
    "lijkt_op": null
   },
@@ -1789,8 +1809,8 @@
    "raakt": [
     "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
     "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
+    "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
     "First-line selective internal radiotherapy plus chemotherapy versus ch"
    ],
    "lijkt_op": null
@@ -1948,10 +1968,10 @@
    "wat": "Tumor absorbed dose and outcomes after Y-90 glass radioembolization for colorectal liver metastases: does dose escalation improve survival in real-world practice? (Eur J Nucl Med Mol Imaging): citeert 5 publicaties van de site.",
    "doi": "10.1007/s00259-026-07933-z",
    "raakt": [
-    "A global evaluation of advanced dosimetry in transarterial radioemboli",
-    "Predictive Factors for Adverse Event Outcomes After Transarterial Radi",
     "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Color",
+    "A global evaluation of advanced dosimetry in transarterial radioemboli",
     "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
+    "Predictive Factors for Adverse Event Outcomes After Transarterial Radi",
     "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A"
    ],
    "lijkt_op": null
@@ -3826,10 +3846,10 @@
    "doi": "10.1016/j.livres.2025.12.002",
    "raakt": [
     "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
+    "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
     "Factors Impacting Survival After Transarterial Radioembolization in Pa",
     "Survival after yttrium-90 resin microsphere radioembolization of hepat",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
+    "Durvalumab with or without bevacizumab with transarterial chemoembolis"
    ],
    "lijkt_op": null
   },
@@ -6298,38 +6318,6 @@
    "soort": "bron_koppelen",
    "kaart": "crc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane fo",
-   "veld": "results[3]"
-  },
-  {
-   "id": "3a9fff343b",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: EPOCH (fase 3, tweede lijn, 428 patiënten): progressievrije overleving 8,0 tegen 7,2 maanden (HR 0,69; 95% BI 0,54-0,88; p=0,0013) en hepatische progressievrije",
-   "veld": "results[0]"
-  },
-  {
-   "id": "2d1c050fa2",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Diezelfde trial: mediane totale overleving 14,0 tegen 14,4 maanden in het nadeel van TARE (HR 1,07; 95% BI 0,86-1,32; p=0,72). Graad 3 of hoger bijwerkingen 68,",
-   "veld": "results[1]"
-  },
-  {
-   "id": "ea04514982",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gecombineerde analyse van FOXFIRE, SIRFLOX en FOXFIRE-Global (1103 patiënten, eerste lijn): totale overleving 22,6 tegen 23,3 maanden (HR 1,04; 95% BI 0,90-1,19",
-   "veld": "results[2]"
-  },
-  {
-   "id": "3980aadfb2",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In diezelfde analyse steeg het resectiepercentage niet (17% tegen 16%; p=0,67), en waren ernstige bijwerkingen 54% tegen 43% met 8 tegen 3 behandelingsgerelatee",
    "veld": "results[3]"
   },
   {
