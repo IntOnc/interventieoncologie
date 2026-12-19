@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 134,
-  "bron_onbekend": 109,
-  "niet_herleid": 47,
-  "zonder_getal": 24,
-  "geen_abstract": 38
+  "geverifieerd": 121,
+  "bron_onbekend": 104,
+  "niet_herleid": 48,
+  "zonder_getal": 23,
+  "geen_abstract": 36
  },
  "records": [
   {
@@ -3048,42 +3048,124 @@
    "status": "zonder_getal"
   },
   {
-   "id": "7240aa3103",
+   "id": "7fa4faae64",
    "kaart": "long-ablatie",
    "regel": 0,
-   "tekst_nl": "1-jaars lokale controle 91% en mediane overleving 5,1 jaar bij longmetastase-ablatie (Nguyenhuy et al., CVIR 2022).",
-   "tekst_en": "1-year local control 91% and median survival 5.1 years for lung metastasis ablation (Nguyenhuy et al., CVIR 2022).",
+   "tekst_nl": "Longmetastasen: lokale controle na 1 jaar 91% en mediane overleving 5,1 jaar (meta-analyse; Nguyenhuy et al., CVIR 2022). Na cryoablatie lokale controle per tumor 87,9% na 3 jaar en 79,2% na 5 jaar (ECLIPSE, prospectief; de Baère et al., J Thorac Oncol 2021).",
+   "tekst_en": "Lung metastases: 1-year local control 91% and median survival 5.1 years (meta-analysis; Nguyenhuy et al., CVIR 2022). After cryoablation, local control per tumour 87.9% at 3 years and 79.2% at 5 years (ECLIPSE, prospective; de Baère et al., J Thorac Oncol 2021).",
    "soort": "lokale_controle",
    "tijdstip": [
-    "1-jaars",
-    "5,1 jaar"
+    "1 jaar",
+    "5,1 jaar",
+    "3 jaar",
+    "5 jaar"
    ],
    "kerngetallen": [
     "91",
-    "5.1"
+    "87.9"
    ],
    "getallen": [
     "1",
     "91",
-    "5.1"
+    "5.1",
+    "87.9",
+    "3",
+    "79.2",
+    "5"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00270-022-03116-z",
-    "url": "https://link.springer.com/article/10.1007/s00270-022-03116-z",
-    "titel": "A Systematic Review and Meta-analysis of Patient Survival and Disease Recurrence Following Percutaneous Ablation of Pulmonary Metastasis",
+    "sleutel": "jto.org/article/s1556-0864(21)02336-4/fulltext",
+    "url": "https://www.jto.org/article/S1556-0864(21)02336-4/fulltext",
+    "titel": "The ECLIPSE Study: Efficacy of Cryoablation on Metastatic Lung Tumors With a 5-Year Follow-Up",
     "lijst": "core",
-    "opzet": "meta",
-    "n": 24
+    "opzet": "prosp",
+    "n": 40
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
-   "id": "4f63370b23",
+   "id": "06bdd08e1c",
    "kaart": "long-ablatie",
    "regel": 1,
-   "tekst_nl": "Majeure complicaties 1% en geen periprocedurele mortaliteit; pneumothorax bij ongeveer 44% van de sessies, waarvan de helft een drain nodig heeft (Nguyenhuy et al., CVIR 2022).",
-   "tekst_en": "Major complications 1% and no periprocedural mortality; pneumothorax in about 44% of sessions, half needing a chest tube (Nguyenhuy et al., CVIR 2022).",
+   "tekst_nl": "Vroeg NSCLC: 5-jaarsoverleving 42%, kankerspecifiek 58%, en lokaal recidief 23% (meta-analyse van 33 studies, 1400 patiënten; He et al., Acad Radiol 2024). Na cryoablatie lokaal recidief 7% en 3-jaarsoverleving 90% (7 enkelarmige studies; Zhang et al., J Thorac Dis 2026).",
+   "tekst_en": "Early NSCLC: 5-year survival 42%, cancer-specific 58%, and local recurrence 23% (meta-analysis of 33 studies, 1,400 patients; He et al., Acad Radiol 2024). After cryoablation, local recurrence 7% and 3-year survival 90% (7 single-arm studies; Zhang et al., J Thorac Dis 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "5-jaars",
+    "3-jaars"
+   ],
+   "kerngetallen": [
+    "42"
+   ],
+   "getallen": [
+    "5",
+    "42",
+    "58",
+    "23",
+    "33",
+    "1400",
+    "7",
+    "3",
+    "90"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.21037/jtd-2026-1-0304",
+    "url": "https://doi.org/10.21037/jtd-2026-1-0304",
+    "titel": "Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 353
+   },
+   "niet_in_abstract": [
+    "42"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "0cb7010902",
+   "kaart": "long-ablatie",
+   "regel": 2,
+   "tekst_nl": "Inoperabele en oudere patiënten: na microwave-ablatie vanaf 70 jaar een 1-jaarsoverleving van 99%, met een biopt in dezelfde sessie (prospectief, 97 patiënten; Peng et al., J Vasc Interv Radiol 2023). Met oudere RFA-techniek over 17 jaar: 3-jaarsoverleving 54% en lokale progressie op beeldvorming bij 40% (Christie et al., J Thorac Cardiovasc Surg 2025).",
+   "tekst_en": "Inoperable and older patients: after microwave ablation from age 70, 1-year survival 99%, with a biopsy in the same session (prospective, 97 patients; Peng et al., J Vasc Interv Radiol 2023). With older RFA technique over 17 years: 3-year survival 54% and local progression on imaging in 40% (Christie et al., J Thorac Cardiovasc Surg 2025).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "70 jaar",
+    "1-jaars",
+    "17 jaar",
+    "3-jaars"
+   ],
+   "kerngetallen": [
+    "99"
+   ],
+   "getallen": [
+    "70",
+    "1",
+    "99",
+    "97",
+    "17",
+    "3",
+    "54",
+    "40"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jtcvs.2025.08.015",
+    "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015",
+    "titel": "Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer in 111 high-risk patients: Analysis of prognostic variables",
+    "lijst": "latest",
+    "opzet": "serie",
+    "n": 111
+   },
+   "niet_in_abstract": [
+    "99"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "97c170ebe9",
+   "kaart": "long-ablatie",
+   "regel": 3,
+   "tekst_nl": "Veiligheid: majeure complicaties 1%, zonder sterfte rond de ingreep; pneumothorax bij ongeveer 44% van de sessies, bij de helft daarvan met drain (Nguyenhuy et al.).",
+   "tekst_en": "Safety: major complications 1%, without periprocedural death; pneumothorax in about 44% of sessions, half of them requiring a drain (Nguyenhuy et al.).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -3105,398 +3187,19 @@
    "status": "geverifieerd"
   },
   {
-   "id": "5301d2028e",
-   "kaart": "long-ablatie",
-   "regel": 2,
-   "tekst_nl": "Cryoablatie bij longmetastasen (prospectief, 4 centra, 40 patiënten met 1 tot 5 metastasen van ten hoogste 3,5 cm): lokale controle per tumor 87,9% na 3 jaar en 79,2% na 5 jaar (19 van 24 tumoren), per patiënt 83,3% en 75,0%; totale overleving 63,2% en 46,7% (ECLIPSE; J Thorac Oncol 2021).",
-   "tekst_en": "Cryoablation for lung metastases (prospective, 4 centres, 40 patients with 1 to 5 metastases of at most 3.5 cm): local control per tumour 87.9% at 3 years and 79.2% at 5 years (19 of 24 tumours), per patient 83.3% and 75.0%; overall survival 63.2% and 46.7% (ECLIPSE; J Thorac Oncol 2021).",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "3 jaar",
-    "5 jaar"
-   ],
-   "kerngetallen": [
-    "87.9",
-    "79.2"
-   ],
-   "getallen": [
-    "4",
-    "40",
-    "1",
-    "5",
-    "3.5",
-    "87.9",
-    "3",
-    "79.2",
-    "5",
-    "19",
-    "24",
-    "83.3",
-    "75",
-    "63.2",
-    "46.7"
-   ],
-   "bron": {
-    "sleutel": "jto.org/article/s1556-0864(21)02336-4/fulltext",
-    "url": "https://www.jto.org/article/S1556-0864(21)02336-4/fulltext",
-    "titel": "The ECLIPSE Study: Efficacy of Cryoablation on Metastatic Lung Tumors With a 5-Year Follow-Up",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 40
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "6aa83be887",
-   "kaart": "long-ablatie",
-   "regel": 3,
-   "tekst_nl": "RFA bevestigd veilig en effectief bij long-maligniteiten (RAPTURE; Lencioni et al., Lancet Oncol 2008).",
-   "tekst_en": "RFA confirmed safe and effective for lung malignancies (RAPTURE; Lencioni et al., Lancet Oncol 2008).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
-  },
-  {
-   "id": "eca1a50f69",
+   "id": "2dd246a0c1",
    "kaart": "long-ablatie",
    "regel": 4,
-   "tekst_nl": "RFA tegen microwave (gerandomiseerd, 6 centra, 138 patiënten): geen verschil in longfunctie na 1 maand (FEV1 2,24 versus 2,20 L; p=0,77), microwave sneller (48,1 versus 61,4 minuten; p=0,004), pneumothorax met drain 20% versus 26% (p=0,38) en volledige ablatie 98% versus 93% (p=0,33) (Wang et al., Radiol Imaging Cancer 2026).",
-   "tekst_en": "RFA versus microwave (randomised, 6 centres, 138 patients): no difference in pulmonary function at 1 month (FEV1 2.24 versus 2.20 L; p=0.77), microwave faster (48.1 versus 61.4 minutes; p=0.004), pneumothorax requiring a chest tube 20% versus 26% (p=0.38) and complete ablation 98% versus 93% (p=0.33) (Wang et al., Radiol Imaging Cancer 2026).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "1 maand"
-   ],
-   "kerngetallen": [
-    "2.24",
-    "2.2",
-    "48.1",
-    "61.4"
-   ],
-   "getallen": [
-    "6",
-    "138",
-    "1",
-    "2.24",
-    "2.2",
-    "0.77",
-    "48.1",
-    "61.4",
-    "0004",
-    "20",
-    "26",
-    "0.38",
-    "98",
-    "93",
-    "0.33"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1148/rycan.260075",
-    "url": "https://doi.org/10.1148/rycan.260075",
-    "titel": "Effects of CT-guided Radiofrequency Versus Microwave Ablation on Pulmonary Function in Individuals with Pulmonary Tumors: A Prospective Multicenter Randomized Trial",
-    "lijst": "latest",
-    "opzet": "rct",
-    "n": 138
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "d8e4d24acd",
-   "kaart": "long-ablatie",
-   "regel": 5,
-   "tekst_nl": "Gevorderd NSCLC (gerandomiseerde fase III, 293 patiënten): microwave-ablatie plus chemotherapie gaf een mediane PFS van 10,3 tegen 4,9 maanden met chemotherapie alleen (HR 0,44; p<0,0001), bij een mediane follow-up van 13,1 en 12,4 maanden en chemotherapie zonder immunotherapie (Wei et al., Eur Radiol 2020).",
-   "tekst_en": "Advanced NSCLC (randomised phase III, 293 patients): microwave ablation plus chemotherapy gave a median PFS of 10.3 versus 4.9 months with chemotherapy alone (HR 0.44; p<0.0001), at a median follow-up of 13.1 and 12.4 months and with chemotherapy without immunotherapy (Wei et al., Eur Radiol 2020).",
-   "soort": "overleving",
-   "tijdstip": [
-    "4,9 maanden",
-    "12,4 maanden"
-   ],
-   "kerngetallen": [
-    "10.3",
-    "4.9"
-   ],
-   "getallen": [
-    "293",
-    "10.3",
-    "4.9",
-    "0.44",
-    "0.0001",
-    "13.1",
-    "12.4"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1007/s00330-019-06613-x",
-    "url": "https://doi.org/10.1007/s00330-019-06613-x",
-    "titel": "Microwave ablation plus chemotherapy versus chemotherapy in advanced non-small cell lung cancer: a multicenter, randomized, controlled, phase III clinical trial",
-    "lijst": "core",
-    "opzet": "rct3",
-    "n": 293
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "4df4e1ae1f",
-   "kaart": "long-ablatie",
-   "regel": 6,
-   "tekst_nl": "Oligo-residuele ziekte na anti-PD-1/L1 (gerandomiseerde fase 2, 65 patiënten): ablatie plus immunotherapie gaf een mediane PFS van 26,7 tegen 11,7 maanden (HR 0,213; p<0,001); voor de overleving alleen een trend (HR 0,242; 95% BI 0,057-1,019) (BOOSTER; Yang et al., Signal Transduct Target Ther 2025).",
-   "tekst_en": "Oligo-residual disease after anti-PD-1/L1 (randomised phase 2, 65 patients): ablation plus immunotherapy gave a median PFS of 26.7 versus 11.7 months (HR 0.213; p<0.001); for overall survival only a trend (HR 0.242; 95% CI 0.057-1.019) (BOOSTER; Yang et al., Signal Transduct Target Ther 2025).",
-   "soort": "overleving",
-   "tijdstip": [
-    "11,7 maanden"
-   ],
-   "kerngetallen": [
-    "26.7",
-    "11.7"
-   ],
-   "getallen": [
-    "2",
-    "65",
-    "26.7",
-    "11.7",
-    "0213",
-    "0001",
-    "0242",
-    "95",
-    "0057",
-    "1019"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1038/s41392-025-02460-z",
-    "url": "https://doi.org/10.1038/s41392-025-02460-z",
-    "titel": "Ablation plus immunotherapy versus immunotherapy alone in patients of advanced NSCLC who develop oligo-residual disease after anti-PD-1/L1 therapy (BOOSTER): a randomized phase 2 trial",
-    "lijst": "latest",
-    "opzet": "rct",
-    "n": 65
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "00a616416b",
-   "kaart": "long-ablatie",
-   "regel": 7,
-   "tekst_nl": "Cryoablatie bij vroeg-stadium longkanker (meta-analyse van 7 enkelarmige studies, 353 patiënten): 3-jaarsoverleving 90%, lokaal recidief 7%, pneumothorax 25% (met drain 11%) en 30-dagenmortaliteit 0% (Zhang et al., J Thorac Dis 2026).",
-   "tekst_en": "Cryoablation for early-stage lung cancer (meta-analysis of 7 single-arm studies, 353 patients): 3-year overall survival 90%, local recurrence 7%, pneumothorax 25% (requiring a chest tube 11%) and 30-day mortality 0% (Zhang et al., J Thorac Dis 2026).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "3-jaars",
-    "30-dagen"
-   ],
-   "kerngetallen": [
-    "90"
-   ],
-   "getallen": [
-    "7",
-    "353",
-    "3",
-    "90",
-    "7",
-    "25",
-    "11",
-    "30",
-    "0"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.21037/jtd-2026-1-0304",
-    "url": "https://doi.org/10.21037/jtd-2026-1-0304",
-    "titel": "Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 353
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "8f1f9b529d",
-   "kaart": "long-ablatie",
-   "regel": 8,
-   "tekst_nl": "Thermale ablatie bij NSCLC stadium I (meta-analyse van 33 studies, 1400 patiënten): 5-jaarsoverleving 42% en kankerspecifieke 5-jaarsoverleving 58%, lokaal recidief 23% (95% BI 17 tot 29%); geen verschil in overleving tussen RFA en microwave (He et al., Acad Radiol 2024).",
-   "tekst_en": "Thermal ablation for stage I NSCLC (meta-analysis of 33 studies, 1400 patients): 5-year survival 42% and 5-year cancer-specific survival 58%, local recurrence 23% (95% CI 17 to 29%); no difference in survival between RFA and microwave (He et al., Acad Radiol 2024).",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "5-jaars",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "42",
-    "58"
-   ],
-   "getallen": [
-    "33",
-    "1400",
-    "5",
-    "42",
-    "5",
-    "58",
-    "23",
-    "95",
-    "17",
-    "29"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "02618f6817",
-   "kaart": "long-ablatie",
-   "regel": 9,
-   "tekst_nl": "RFA bij hoogrisicopatiënten met NSCLC stadium I (111 patiënten, ingrepen door thoraxchirurgen over 17 jaar, mediane follow-up 30 maanden): 3-jaarsoverleving 54%; lokale progressie op beeldvorming bij 40%, histologisch bewezen bij 13%; een tumor kleiner dan 2 cm ging samen met een betere overleving (p=0,043) (Christie et al., J Thorac Cardiovasc Surg 2025).",
-   "tekst_en": "RFA in high-risk patients with stage I NSCLC (111 patients, procedures by thoracic surgeons over 17 years, median follow-up 30 months): 3-year survival 54%; local progression on imaging in 40%, histologically proven in 13%; tumour size below 2 cm was associated with better survival (p=0.043) (Christie et al., J Thorac Cardiovasc Surg 2025).",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "17 jaar",
-    "30 maanden",
-    "3-jaars"
-   ],
-   "kerngetallen": [
-    "54",
-    "40"
-   ],
-   "getallen": [
-    "111",
-    "17",
-    "30",
-    "3",
-    "54",
-    "40",
-    "13",
-    "2",
-    "0043"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.jtcvs.2025.08.015",
-    "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015",
-    "titel": "Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer in 111 high-risk patients: Analysis of prognostic variables",
-    "lijst": "latest",
-    "opzet": "serie",
-    "n": 111
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "c930fa37b7",
-   "kaart": "long-ablatie",
-   "regel": 10,
-   "tekst_nl": "Microwave-ablatie bij inoperabel NSCLC stadium I vanaf 70 jaar (prospectief, één centrum, 97 patiënten, mediane tumordiameter 16 mm, biopsie in dezelfde sessie): 1-jaarsoverleving 99,0% en 1-jaars progressievrije overleving 93,7% bij een mediane follow-up van 16,0 maanden, zonder procedure-gerelateerde sterfte binnen 30 dagen (Peng et al., JVIR 2023).",
-   "tekst_en": "Microwave ablation for inoperable stage I NSCLC from age 70 (prospective, single centre, 97 patients, median tumour diameter 16 mm, biopsy in the same session): 1-year overall survival 99.0% and 1-year progression-free survival 93.7% at a median follow-up of 16.0 months, with no procedure-related deaths within 30 days (Peng et al., JVIR 2023).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "70 jaar",
-    "1-jaars",
-    "1-jaars",
-    "16,0 maanden"
-   ],
-   "kerngetallen": [
-    "99",
-    "93.7"
-   ],
-   "getallen": [
-    "70",
-    "97",
-    "16",
-    "1",
-    "99",
-    "1",
-    "93.7",
-    "16",
-    "30"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2023.06.014",
-    "url": "https://doi.org/10.1016/j.jvir.2023.06.014",
-    "titel": "Microwave Ablation for Inoperable Stage I Non-Small Cell Lung Cancer in Patients Aged ≥70 Years: A Prospective, Single-Center Study",
-    "lijst": "latest",
-    "opzet": "prosp",
-    "n": 97
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "e443d02244",
-   "kaart": "long-ablatie",
-   "regel": 11,
-   "tekst_nl": "Pathologische controle (meta-analyse van 8 ablate-and-resect-studies, 95 laesies): volledige necrose in 71,4% (95% BI 40,1-90,3%), met grote heterogeniteit; de auteurs zien dit niet als maatstaf voor huidige definitieve ablatie (Zhao et al., Lung Cancer 2026).",
-   "tekst_en": "Pathological control (meta-analysis of 8 ablate-and-resect studies, 95 lesions): complete necrosis in 71.4% (95% CI 40.1-90.3%), with large heterogeneity; the authors do not regard this as a benchmark for contemporary definitive ablation (Zhao et al., Lung Cancer 2026).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [
-    "71.4"
-   ],
-   "getallen": [
-    "8",
-    "95",
-    "71.4",
-    "95",
-    "40.1",
-    "90.3"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.lungcan.2026.109631",
-    "url": "https://doi.org/10.1016/j.lungcan.2026.109631",
-    "titel": "Pathological complete necrosis after pulmonary thermal ablation: a systematic review and meta-analysis of ablate-and-resect studies",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 95
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "c1dc4544c3",
-   "kaart": "long-ablatie",
-   "regel": 12,
-   "tekst_nl": "Transbronchiale RFA (prospectief, 16 centra, 126 patiënten, BRONC-RFII): volledige ablatie na 12 maanden 90,48%, bij solide nodules 82,14% tegen 100% bij zuivere grondglasnodules (p=0,007); pneumothorax 3,97% (Zhong et al., Respirology 2024).",
-   "tekst_en": "Transbronchial RFA (prospective, 16 centres, 126 patients, BRONC-RFII): complete ablation at 12 months 90.48%, in solid nodules 82.14% versus 100% in pure ground-glass nodules (p=0.007); pneumothorax 3.97% (Zhong et al., Respirology 2024).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "12 maanden"
-   ],
-   "kerngetallen": [
-    "90.48"
-   ],
-   "getallen": [
-    "16",
-    "126",
-    "12",
-    "90.48",
-    "82.14",
-    "100",
-    "0007",
-    "3.97"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1111/resp.14822",
-    "url": "https://doi.org/10.1111/resp.14822",
-    "titel": "Safety and efficacy of a novel transbronchial radiofrequency ablation system for lung tumours: One year follow-up from the first multi-centre large-scale clinical trial (BRONC-RFII)",
-    "lijst": "latest",
-    "opzet": "prosp",
-    "n": 126
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "2e4db40227",
-   "kaart": "long-ablatie",
-   "regel": 13,
-   "tekst_nl": "Colorectale longmetastasen (387 patiënten, multicentrisch): lokale progressie na 3 jaar 25,0% bij KRAS-mutatie tegen 15,0% bij wildtype; KRAS-mutatie, diameter ≥20 mm en verhoogd CEA waren onafhankelijke risicofactoren (Fan et al., Int J Surg 2025).",
-   "tekst_en": "Colorectal lung metastases (387 patients, multicentre): 3-year local progression 25.0% with KRAS mutation versus 15.0% with wild type; KRAS mutation, diameter ≥20 mm and elevated CEA were independent risk factors (Fan et al., Int J Surg 2025).",
+   "tekst_nl": "Wat de lokale controle bepaalt: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en bij colorectale metastasen een KRAS-mutatie (lokale progressie na 3 jaar 25% tegen 15%; Fan et al., Int J Surg 2025).",
+   "tekst_en": "What determines local control: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and in colorectal metastases a KRAS mutation (3-year local progression 25% versus 15%; Fan et al., Int J Surg 2025).",
    "soort": "lokale_controle",
    "tijdstip": [
     "3 jaar"
    ],
    "kerngetallen": [],
    "getallen": [
-    "387",
-    "3",
-    "25",
-    "15",
-    "20"
+    "2",
+    "2"
    ],
    "bron": {
     "sleutel": "doi.org/10.1097/js9.0000000000004089",
@@ -3508,361 +3211,6 @@
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
-  },
-  {
-   "id": "98c38392f2",
-   "kaart": "long-ablatie",
-   "regel": 14,
-   "tekst_nl": "Ablatiemarge bij colorectale longmetastasen (aanvullende analyse van de prospectieve fase II-studie MLCSG-0802, 70 patiënten, 95 tumoren van gemiddeld 1,0 cm): lokale tumorprogressie bij 6% van de tumoren, significant vaker bij een marge onder 2 mm op de CT direct na RFA (p=0,023; multivariabel p=0,048) (Hasegawa et al., JVIR 2022).",
-   "tekst_en": "Ablative margin in colorectal lung metastases (supplementary analysis of the prospective phase II trial MLCSG-0802, 70 patients, 95 tumours with a mean size of 1.0 cm): local tumour progression in 6% of tumours, significantly more often with a margin below 2 mm on CT immediately after RFA (p=0.023; multivariable p=0.048) (Hasegawa et al., JVIR 2022).",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [
-    "6"
-   ],
-   "getallen": [
-    "70",
-    "95",
-    "1",
-    "6",
-    "2",
-    "0023",
-    "0048"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2022.08.032",
-    "url": "https://doi.org/10.1016/j.jvir.2022.08.032",
-    "titel": "Impact of the Ablative Margin on Local Tumor Progression after Radiofrequency Ablation for Lung Metastases from Colorectal Carcinoma: Supplementary Analysis of a Phase II Trial (MLCSG-0802)",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 70
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "14e313ce01",
-   "kaart": "long-ablatie",
-   "regel": 15,
-   "tekst_nl": "Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PFS (HR 0,62) en overleving (HR 0,60) dan lenvatinib alleen; bij stabiele ziekte in de lever was het verschil niet significant (Li et al., Ther Adv Med Oncol 2026).",
-   "tekst_en": "Pulmonary oligometastases from HCC on lenvatinib (multicentre retrospective, 384 patients, propensity score and IPTW): ablation plus lenvatinib gave longer PFS (HR 0.62) and overall survival (HR 0.60) than lenvatinib alone; with stable disease in the liver the difference was not significant (Li et al., Ther Adv Med Oncol 2026).",
-   "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
-    "384",
-    "0.62",
-    "0.6"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "10ec7be38e",
-   "kaart": "long-ablatie",
-   "regel": 16,
-   "tekst_nl": "Longmetastasen, drie lokale behandelingen naast elkaar (retrospectief, één centrum, 511 patiënten, propensity-gewogen, mediane follow-up 22 maanden): geen verschil in overleving tussen percutane ablatie, sublobaire resectie en SBRT; ablatie gaf geen hoger risico op lokale progressie dan resectie, SBRT wel een lager risico (HR 0,26; p=0,023); ernstige toxiciteit 2,1 tot 2,6% in alle groepen (Chest 2024).",
-   "tekst_en": "Lung metastases, three local treatments side by side (retrospective, single centre, 511 patients, propensity weighted, median follow-up 22 months): no difference in overall survival between percutaneous ablation, sublobar resection and SBRT; ablation carried no higher risk of local progression than resection, whereas SBRT carried a lower risk (HR 0.26; p=0.023); severe toxicity 2.1 to 2.6% in all groups (Chest 2024).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "22 maanden"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "511",
-    "22",
-    "0.26",
-    "0023",
-    "2.1",
-    "2.6"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "e60aca6859",
-   "kaart": "long-ablatie",
-   "regel": 17,
-   "tekst_nl": "Colorectale longmetastasen, ablatie tegen resectie (retrospectief, propensity score matching, 46 patiënten per groep): 5-jaarsoverleving 80% en 5-jaars progressievrije overleving 30% in beide groepen (p=0,657 en p=0,504), met een opname die na ablatie ongeveer half zo lang was (p<0,001); ablatie werd gekozen voor dieper gelegen en resectie voor perifere metastasen (Karam et al., J Surg Oncol 2022).",
-   "tekst_en": "Colorectal lung metastases, ablation versus resection (retrospective, propensity score matching, 46 patients per group): 5-year overall survival 80% and 5-year progression-free survival 30% in both groups (p=0.657 and p=0.504), with a hospital stay about half as long after ablation (p<0.001); ablation was chosen for deeper and resection for peripheral metastases (Karam et al., J Surg Oncol 2022).",
-   "soort": "opname",
-   "tijdstip": [
-    "5-jaars",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "80"
-   ],
-   "getallen": [
-    "46",
-    "5",
-    "80",
-    "5",
-    "30",
-    "0657",
-    "0504",
-    "0001"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1002/jso.27108",
-    "url": "https://doi.org/10.1002/jso.27108",
-    "titel": "Curative-intent treatment of pulmonary metastases from colorectal cancer: A comparison between imaging-guided thermal ablation and surgery",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 146
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "2ae6e41efe",
-   "kaart": "long-ablatie",
-   "regel": 18,
-   "tekst_nl": "Thermale ablatie tegen SBRT bij NSCLC (meta-analyse, indirecte vergelijking van 40 ablatie- en 215 SBRT-studiearmen): gelijke totale overleving, maar lokale tumorprogressie na 1 en 2 jaar 11% en 18% versus 4% en 9% (meta-regressie na 1 jaar OR 0,2; 95% BI 0,07 tot 0,63); na RFA een lagere ziektevrije overleving dan na microwave (Laeseke et al., Lung Cancer 2023).",
-   "tekst_en": "Thermal ablation versus SBRT for NSCLC (meta-analysis, indirect comparison of 40 ablation and 215 SBRT study arms): similar overall survival, but local tumour progression at 1 and 2 years 11% and 18% versus 4% and 9% (meta-regression at 1 year OR 0.2; 95% CI 0.07 to 0.63); lower disease-free survival after RFA than after microwave (Laeseke et al., Lung Cancer 2023).",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "2 jaar",
-    "1 jaar"
-   ],
-   "kerngetallen": [
-    "11",
-    "18",
-    "4",
-    "9"
-   ],
-   "getallen": [
-    "40",
-    "215",
-    "1",
-    "2",
-    "11",
-    "18",
-    "4",
-    "9",
-    "1",
-    "0.2",
-    "95",
-    "0.07",
-    "0.63"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.lungcan.2023.107259",
-    "url": "https://doi.org/10.1016/j.lungcan.2023.107259",
-    "titel": "Stereotactic body radiation therapy and thermal ablation for treatment of NSCLC: A systematic literature review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 57480
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "0fc7ff1e30",
-   "kaart": "long-ablatie",
-   "regel": 19,
-   "tekst_nl": "Thermale ablatie tegen SBRT bij vroeg-stadium NSCLC in de National Cancer Database (twee retrospectieve analyses met propensity score matching, met tegengestelde uitkomst): in de ene (1070 patiënten per groep) een 5-jaarsoverleving van 24,6% versus 26,1% (p=0,81) (Uhlig et al., Radiology 2018), in de andere (ablatie gecodeerd als laser-, cryoablatie of elektrocauterisatie, 27.734 patiënten) een kortere overleving na ablatie, 5-jaarsoverleving 26,4% versus 34,4% (p=0,003) (Baine et al., J Natl Compr Canc Netw 2019); registerdata zonder gegevens over lokale controle of techniek laten geen oorzakelijke conclusie toe.",
-   "tekst_en": "Thermal ablation versus SBRT for early-stage NSCLC in the National Cancer Database (two retrospective propensity-matched analyses with opposite results): in one (1070 patients per group) 5-year survival of 24.6% versus 26.1% (p=0.81) (Uhlig et al., Radiology 2018), in the other (ablation coded as laser/cryoablation or electrocautery, 27,734 patients) shorter survival after ablation, 5-year survival 26.4% versus 34.4% (p=0.003) (Baine et al., J Natl Compr Canc Netw 2019); registry data without information on local control or technique do not allow causal conclusions.",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "5-jaars",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "24.6",
-    "26.1",
-    "26.4",
-    "34.4"
-   ],
-   "getallen": [
-    "1070",
-    "5",
-    "24.6",
-    "26.1",
-    "0.81",
-    "27734",
-    "5",
-    "26.4",
-    "34.4",
-    "0003"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.6004/jnccn.2018.7269",
-    "url": "https://doi.org/10.6004/jnccn.2018.7269",
-    "titel": "Stereotactic Body Radiation Therapy Versus Nonradiotherapeutic Ablative Procedures (Laser/Cryoablation and Electrocautery) for Early-Stage Non-Small Cell Lung Cancer",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 27734
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "a23d869504",
-   "kaart": "long-ablatie",
-   "regel": 20,
-   "tekst_nl": "Thermale ablatie tegen wigresectie bij NSCLC stadium I tot 2 cm (retrospectief, SEER, propensity score matching, 328 patiënten): onder 1 cm geen verschil in totale en kankerspecifieke overleving; over de hele groep een slechtere totale overleving na ablatie (aHR 1,34; p=0,004) zonder significant verschil in kankerspecifieke overleving (aHR 1,28; p=0,094) (Yim et al., Cancer Imaging 2024).",
-   "tekst_en": "Thermal ablation versus wedge resection for stage I NSCLC up to 2 cm (retrospective, SEER, propensity score matching, 328 patients): below 1 cm no difference in overall and cancer-specific survival; across the whole group worse overall survival after ablation (aHR 1.34; p=0.004) without a significant difference in cancer-specific survival (aHR 1.28; p=0.094) (Yim et al., Cancer Imaging 2024).",
-   "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [
-    "1.34"
-   ],
-   "getallen": [
-    "2",
-    "328",
-    "1",
-    "1.34",
-    "0004",
-    "1.28",
-    "0094"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1186/s40644-024-00733-4",
-    "url": "https://doi.org/10.1186/s40644-024-00733-4",
-    "titel": "Survival after thermal ablation versus wedge resection for stage I non-small cell lung cancer < 1 cm and 1 to 2 cm: evidence from the US SEER database",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 328
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "9399d00c61",
-   "kaart": "long-ablatie",
-   "regel": 21,
-   "tekst_nl": "Microwave-ablatie tegen wigresectie bij NSCLC stadium I tegen het pericard aan (retrospectief, propensity score matching, 56 paren, mediane follow-up 47 maanden): 5-jaarsoverleving 55,0% versus 72,0% (p=0,031) en 5-jaars progressievrije overleving 36,0% versus 56,0% (p=0,029), in het voordeel van resectie; tumoren die het pericard raakten deden het slechter dan tumoren dichtbij zonder contact (Hu et al., CVIR 2020).",
-   "tekst_en": "Microwave ablation versus wedge resection for stage I NSCLC adjacent to the pericardium (retrospective, propensity score matching, 56 pairs, median follow-up 47 months): 5-year overall survival 55.0% versus 72.0% (p=0.031) and 5-year progression-free survival 36.0% versus 56.0% (p=0.029), favouring resection; tumours touching the pericardium fared worse than tumours close by without contact (Hu et al., CVIR 2020).",
-   "soort": "overleving",
-   "tijdstip": [
-    "47 maanden",
-    "5-jaars",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "55",
-    "72"
-   ],
-   "getallen": [
-    "56",
-    "47",
-    "5",
-    "55",
-    "72",
-    "0031",
-    "5",
-    "36",
-    "56",
-    "0029"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "a5df43c0d1",
-   "kaart": "long-ablatie",
-   "regel": 22,
-   "tekst_nl": "Ablatie tegen chirurgie bij NSCLC stadium I (twee meta-analyses van elk 8 niet-gerandomiseerde studies): in de ene (792 patiënten) geen verschil in 1- tot 5-jaarsoverleving en kankerspecifieke overleving, wel een betere ziektevrije overleving na 1 en 2 jaar na chirurgie (OR 2,22 en 2,60) en een betere 1- en 2-jaarsoverleving na sublobaire resectie dan na RFA (OR 2,85 en 4,54) (Chan et al., Eur Radiol 2021). De andere vond tegen sublobaire resectie een kortere opnameduur na ablatie (p=0,02), maar meer lokaal recidief (25,4% versus 5,0%; p<0,0001) en een slechtere totale overleving (HR 1,23; 95% BI 1,13 tot 1,33) (Li et al., J Cardiothorac Surg 2022). In beide kan de selectie van oudere en inoperabele patiënten voor ablatie het verschil deels verklaren.",
-   "tekst_en": "Ablation versus surgery for stage I NSCLC (two meta-analyses of 8 non-randomised studies each): in one (792 patients) no difference in 1- to 5-year overall and cancer-specific survival, but better disease-free survival at 1 and 2 years after surgery (OR 2.22 and 2.60) and better 1- and 2-year survival after sublobar resection than after RFA (OR 2.85 and 4.54) (Chan et al., Eur Radiol 2021). The other found, versus sublobar resection, a shorter hospital stay after ablation (p=0.02), but more local recurrence (25.4% versus 5.0%; p<0.0001) and worse overall survival (HR 1.23; 95% CI 1.13 to 1.33) (Li et al., J Cardiothorac Surg 2022). In both, the selection of older and inoperable patients for ablation may partly explain the difference.",
-   "soort": "opname",
-   "tijdstip": [
-    "5-jaars",
-    "2 jaar",
-    "2-jaars"
-   ],
-   "kerngetallen": [
-    "2.22",
-    "2.6",
-    "25.4",
-    "5"
-   ],
-   "getallen": [
-    "8",
-    "792",
-    "1",
-    "5",
-    "1",
-    "2",
-    "2.22",
-    "2.6",
-    "1",
-    "2",
-    "2.85",
-    "4.54",
-    "0.02",
-    "25.4",
-    "5",
-    "0.0001",
-    "1.23",
-    "95",
-    "1.13",
-    "1.33"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1007/s00330-020-07634-7",
-    "url": "https://doi.org/10.1007/s00330-020-07634-7",
-    "titel": "Survival outcomes for surgical resection versus CT-guided percutaneous ablation for stage I non-small cell lung cancer (NSCLC): a systematic review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 792
-   },
-   "niet_in_abstract": [
-    "25.4"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "f9e5096464",
-   "kaart": "long-ablatie",
-   "regel": 23,
-   "tekst_nl": "RFA, SBRT en sublobaire resectie bij klinisch stadium I NSCLC (retrospectief, één centrum, 289 patiënten, IPTW): 5-jaarsoverleving 58,9%, 42,0% en 85,5%; na correctie geen significant verschil, behalve een lager risico op progressie of overlijden na resectie dan na RFA in één model. De opname na RFA was ruim de helft korter dan na resectie (Japan) en complicaties van graad 3 of hoger kwamen alleen na resectie voor (Iguchi et al., JVIR 2020).",
-   "tekst_en": "RFA, SBRT and sublobar resection for clinical stage I NSCLC (retrospective, single centre, 289 patients, IPTW): 5-year overall survival 58.9%, 42.0% and 85.5%; after adjustment no significant difference, except a lower hazard of progression or death after resection than after RFA in one model. Hospital stay after RFA was less than half that after resection (Japan) and grade 3 or higher adverse events occurred only after resection (Iguchi et al., JVIR 2020).",
-   "soort": "opname",
-   "tijdstip": [
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "58.9",
-    "42",
-    "85.5"
-   ],
-   "getallen": [
-    "289",
-    "5",
-    "58.9",
-    "42",
-    "85.5",
-    "3"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2019.11.035",
-    "url": "https://doi.org/10.1016/j.jvir.2019.11.035",
-    "titel": "Survival Outcomes of Treatment with Radiofrequency Ablation, Stereotactic Body Radiotherapy, or Sublobar Resection for Patients with Clinical Stage I Non-Small-Cell Lung Cancer: A Single-Center Evaluation",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 289
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "609f43e23a",
-   "kaart": "long-ablatie",
-   "regel": 24,
-   "tekst_nl": "Microwave-ablatie tegen VATS voor een tweede primaire longkanker stadium IA na eerdere resectie (retrospectief, één centrum, propensity score matching, 202 patiënten per groep, mediane follow-up 24,47 maanden): geen verschil in totale overleving (HR 1,41; p=0,56) en volgens de auteurs minder complicaties van graad II of hoger, maar een kortere progressievrije overleving na ablatie (HR 2,74; p=0,006) (Li et al., Front Surg 2025).",
-   "tekst_en": "Microwave ablation versus VATS for a second primary stage IA lung cancer after prior resection (retrospective, single centre, propensity score matching, 202 patients per group, median follow-up 24.47 months): no difference in overall survival (HR 1.41; p=0.56) and according to the authors fewer grade II or higher complications, but shorter progression-free survival after ablation (HR 2.74; p=0.006) (Li et al., Front Surg 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "24,47 maanden"
-   ],
-   "kerngetallen": [
-    "2.74"
-   ],
-   "getallen": [
-    "202",
-    "24.47",
-    "1.41",
-    "0.56",
-    "2.74",
-    "0006"
-   ],
-   "status": "bron_onbekend"
   },
   {
    "id": "78857cf7e8",

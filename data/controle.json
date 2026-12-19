@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1898,
+  "paren": 1876,
   "nl_en_verschil": 15,
-  "publicaties": 739,
-  "getallen_samenvatting": 6608,
+  "publicaties": 737,
+  "getallen_samenvatting": 6580,
   "niet_herleid_samenvatting": 661,
   "zonder_abstract": 130,
-  "regels": 352,
-  "regels_geverifieerd": 134,
-  "regels_bron_onbekend": 109,
-  "regels_niet_herleid": 47,
-  "regels_zonder_getal": 24,
-  "regels_geen_abstract": 38
+  "regels": 332,
+  "regels_geverifieerd": 121,
+  "regels_bron_onbekend": 104,
+  "regels_niet_herleid": 48,
+  "regels_zonder_getal": 23,
+  "regels_geen_abstract": 36
  },
  "bevindingen": [
   {
@@ -1190,7 +1190,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "long-ablatie",
-   "veld": "core[10]",
+   "veld": "core[9]",
    "titel": "Microwave ablation plus chemotherapy versus chemotherapy in advanced non-small cell lung c",
    "url": "https://doi.org/10.1007/s00330-019-06613-x",
    "niet_in_abstract": [
@@ -1251,7 +1251,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "long-ablatie",
-   "veld": "latest[27]",
+   "veld": "latest[26]",
    "titel": "Impact of the Ablative Margin on Local Tumor Progression after Radiofrequency Ablation for",
    "url": "https://doi.org/10.1016/j.jvir.2022.08.032",
    "niet_in_abstract": [
@@ -1263,51 +1263,28 @@
    "van": 11
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "long-ablatie",
-   "veld": "results[8]",
-   "id": "8f1f9b529d",
-   "tekst": "Thermale ablatie bij NSCLC stadium I (meta-analyse van 33 studies, 1400 patiënten): 5-jaarsoverleving 42% en kankerspecifieke 5-jaarsoverleving 58%, lokaal reci"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "long-ablatie",
-   "veld": "results[15]",
-   "id": "14e313ce01",
-   "tekst": "Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PF"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "long-ablatie",
-   "veld": "results[16]",
-   "id": "10ec7be38e",
-   "tekst": "Longmetastasen, drie lokale behandelingen naast elkaar (retrospectief, één centrum, 511 patiënten, propensity-gewogen, mediane follow-up 22 maanden): geen versc"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "long-ablatie",
-   "veld": "results[21]",
-   "id": "9399d00c61",
-   "tekst": "Microwave-ablatie tegen wigresectie bij NSCLC stadium I tegen het pericard aan (retrospectief, propensity score matching, 56 paren, mediane follow-up 47 maanden"
+   "veld": "results[1]",
+   "id": "06bdd08e1c",
+   "bron": "Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a s",
+   "url": "https://doi.org/10.21037/jtd-2026-1-0304",
+   "niet_in_abstract": [
+    "42"
+   ],
+   "tekst": "Vroeg NSCLC: 5-jaarsoverleving 42%, kankerspecifiek 58%, en lokaal recidief 23% (meta-analyse van 33 studies, 1400 patiënten; He et al., Acad Radiol 2024). Na cryoablatie lokaal recidief 7% en 3-jaars"
   },
   {
    "soort": "regel_getal",
    "kaart": "long-ablatie",
-   "veld": "results[22]",
-   "id": "a5df43c0d1",
-   "bron": "Survival outcomes for surgical resection versus CT-guided percutaneous ablation for stage ",
-   "url": "https://doi.org/10.1007/s00330-020-07634-7",
+   "veld": "results[2]",
+   "id": "0cb7010902",
+   "bron": "Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer i",
+   "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015",
    "niet_in_abstract": [
-    "25.4"
+    "99"
    ],
-   "tekst": "Ablatie tegen chirurgie bij NSCLC stadium I (twee meta-analyses van elk 8 niet-gerandomiseerde studies): in de ene (792 patiënten) geen verschil in 1- tot 5-jaarsoverleving en kankerspecifieke overlev"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "long-ablatie",
-   "veld": "results[24]",
-   "id": "609f43e23a",
-   "tekst": "Microwave-ablatie tegen VATS voor een tweede primaire longkanker stadium IA na eerdere resectie (retrospectief, één centrum, propensity score matching, 202 pati"
+   "tekst": "Inoperabele en oudere patiënten: na microwave-ablatie vanaf 70 jaar een 1-jaarsoverleving van 99%, met een biopt in dezelfde sessie (prospectief, 97 patiënten; Peng et al., J Vasc Interv Radiol 2023)."
   },
   {
    "soort": "samenvatting_getal",

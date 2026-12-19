@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 771,
+  "totaal": 766,
   "per_prioriteit": {
    "1": 1,
-   "2": 473,
-   "3": 297
+   "2": 474,
+   "3": 291
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 166,
+   "getal_herleiden": 167,
    "nl_en_verschil": 15,
    "belasting_invullen": 41,
-   "bron_koppelen": 109,
-   "getal_toevoegen": 24,
+   "bron_koppelen": 104,
+   "getal_toevoegen": 23,
    "verouderd": 4
   }
  },
@@ -346,14 +346,24 @@
    "uitkomst": "c3fe309a3b"
   },
   {
-   "id": "3535c618e3",
+   "id": "94b48caabe",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "long-ablatie",
-   "wat": "Resultaatregel: ['25.4'] staat niet in het abstract van 'Survival outcomes for surgical resection versus CT-guided percutaneous ablation for stage '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[22]",
-   "url": "https://doi.org/10.1007/s00330-020-07634-7",
-   "uitkomst": "a5df43c0d1"
+   "wat": "Resultaatregel: ['42'] staat niet in het abstract van 'Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a s'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://doi.org/10.21037/jtd-2026-1-0304",
+   "uitkomst": "06bdd08e1c"
+  },
+  {
+   "id": "eaf53e5603",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "long-ablatie",
+   "wat": "Resultaatregel: ['99'] staat niet in het abstract van 'Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer i'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015",
+   "uitkomst": "0cb7010902"
   },
   {
    "id": "9e8409c426",
@@ -6633,46 +6643,6 @@
    "veld": "results[11]"
   },
   {
-   "id": "33cee6c613",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Thermale ablatie bij NSCLC stadium I (meta-analyse van 33 studies, 1400 patiënten): 5-jaarsoverleving 42% en kankerspecifieke 5-jaarsoverleving 58%, lokaal reci",
-   "veld": "results[8]"
-  },
-  {
-   "id": "a44ef46fa7",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PF",
-   "veld": "results[15]"
-  },
-  {
-   "id": "9eafca1f03",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longmetastasen, drie lokale behandelingen naast elkaar (retrospectief, één centrum, 511 patiënten, propensity-gewogen, mediane follow-up 22 maanden): geen versc",
-   "veld": "results[16]"
-  },
-  {
-   "id": "3e8a3e79df",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave-ablatie tegen wigresectie bij NSCLC stadium I tegen het pericard aan (retrospectief, propensity score matching, 56 paren, mediane follow-up 47 maanden",
-   "veld": "results[21]"
-  },
-  {
-   "id": "37a3f0bdaa",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave-ablatie tegen VATS voor een tweede primaire longkanker stadium IA na eerdere resectie (retrospectief, één centrum, propensity score matching, 202 pati",
-   "veld": "results[24]"
-  },
-  {
    "id": "be84cb8e65",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -7732,7 +7702,7 @@
    "soort": "getal_herleiden",
    "kaart": "long-ablatie",
    "wat": "Samenvatting van 'Microwave ablation plus chemotherapy versus chemotherapy in advanced non-small cell lung c': ['145', '148'] (van 13) niet in het abstract.",
-   "veld": "core[10]",
+   "veld": "core[9]",
    "url": "https://doi.org/10.1007/s00330-019-06613-x"
   },
   {
@@ -7777,7 +7747,7 @@
    "soort": "getal_herleiden",
    "kaart": "long-ablatie",
    "wat": "Samenvatting van 'Impact of the Ablative Margin on Local Tumor Progression after Radiofrequency Ablation for': ['0023', '0025', '0048', '70'] (van 11) niet in het abstract.",
-   "veld": "latest[27]",
+   "veld": "latest[26]",
    "url": "https://doi.org/10.1016/j.jvir.2022.08.032"
   },
   {
@@ -8206,14 +8176,6 @@
    "kaart": "ire-pancreas",
    "wat": "Resultaatregel zonder getal: Cohortstudies suggereren een overlevingswinst van IRE bovenop chemotherapie ten opzichte van chemotherapie alleen (Martin et al., Ann Surg).",
    "veld": "results[4]"
-  },
-  {
-   "id": "0a537e0705",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel zonder getal: RFA bevestigd veilig en effectief bij long-maligniteiten (RAPTURE; Lencioni et al., Lancet Oncol 2008).",
-   "veld": "results[3]"
   },
   {
    "id": "92cbd5bcc1",
