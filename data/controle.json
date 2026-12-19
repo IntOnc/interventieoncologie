@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1674,
+  "paren": 1679,
   "nl_en_verschil": 15,
-  "publicaties": 589,
+  "publicaties": 592,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 274,
-  "regels": 296,
+  "zonder_abstract": 277,
+  "regels": 298,
   "regels_bron_onbekend": 105,
-  "regels_zonder_getal": 32,
-  "regels_geen_abstract": 95,
+  "regels_zonder_getal": 31,
+  "regels_geen_abstract": 97,
   "regels_geverifieerd": 47,
-  "regels_niet_herleid": 17
+  "regels_niet_herleid": 18
  },
  "bevindingen": [
   {
@@ -711,6 +711,19 @@
     "1.5"
    ],
    "tekst": "Hoge complete-ablatiepercentages bij tumoren , lager bij grotere tumoren (ACOSOG Z1072; Simmons et al., Ann Surg Oncol 2016)."
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bc-cryo",
+   "veld": "results[5]",
+   "id": "f3e6950def",
+   "bron": "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 5-Year Ipsilateral B",
+   "url": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+   "niet_in_abstract": [
+    "0.01",
+    "0.09"
+   ],
+   "tekst": "In een Amerikaans kosteneffectiviteitsmodel (5 jaar, payerperspectief, uitkomsten uit ICE3) gaf cryoablatie tegen borstsparende chirurgie 0,01 tot 0,09 QALY meer bij lagere kosten; chirurgie werd guns"
   },
   {
    "soort": "nl_en_getal",

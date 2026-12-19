@@ -5,16 +5,16 @@
   "totaal": 1127,
   "per_prioriteit": {
    "1": 72,
-   "2": 797,
-   "3": 258
+   "2": 798,
+   "3": 257
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
-   "getal_herleiden": 91,
+   "getal_herleiden": 92,
    "nl_en_verschil": 14,
    "belasting_invullen": 40,
    "bron_koppelen": 105,
-   "getal_toevoegen": 32,
+   "getal_toevoegen": 31,
    "verouderd": 7
   }
  },
@@ -1119,6 +1119,16 @@
    "uitkomst": "588a7b7a55"
   },
   {
+   "id": "3a50580649",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bc-cryo",
+   "wat": "Resultaatregel: ['0.01', '0.09'] staat niet in het abstract van 'Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 5-Year Ipsilateral B'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+   "uitkomst": "f3e6950def"
+  },
+  {
    "id": "1dff8366d9",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -1332,8 +1342,8 @@
    "wat": "Interventional Radiology in the Management of Breast Cancer: Current Role and Future Directions (CardioVascular and Interventional Radiology): citeert 10 publicaties van de site.",
    "doi": "10.1007/s00270-026-04565-6",
    "raakt": [
-    "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabin",
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
+    "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabin",
     "Ultrasound-Guided Breast Cancer Cryoablation",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
     "Safety, Efficacy, and Prognostic Factors After Radioembolization of He"
@@ -12404,14 +12414,6 @@
    "soort": "getal_toevoegen",
    "kaart": "bc-cryo",
    "wat": "Resultaatregel zonder getal: Gunstige langetermijnuitkomsten in de FROST-trial (6-jaars; Ann Surg Oncol 2025).",
-   "veld": "results[2]"
-  },
-  {
-   "id": "759a189a82",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "bc-cryo",
-   "wat": "Resultaatregel zonder getal: Goed verdragen en borstsparend, met hoge patiënttevredenheid en een goed cosmetisch resultaat.",
    "veld": "results[3]"
   },
   {

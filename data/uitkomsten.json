@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "bron_onbekend": 105,
-  "zonder_getal": 32,
-  "geen_abstract": 95,
+  "zonder_getal": 31,
+  "geen_abstract": 97,
   "geverifieerd": 47,
-  "niet_herleid": 17
+  "niet_herleid": 18
  },
  "records": [
   {
@@ -2294,9 +2294,41 @@
    "status": "niet_herleid"
   },
   {
-   "id": "4420d35903",
+   "id": "128c8fef77",
    "kaart": "bc-cryo",
    "regel": 2,
+   "tekst_nl": "In een prospectieve treat-and-resect-studie (59 patiënten, ER-positief/HER2-negatief tot 2 cm) bleef invasief carcinoom achter bij 1 van 38 zuiver invasief ductale tumoren tegen 4 van 22 met een DCIS-component (Roca Navarro et al., Breast Cancer Res Treat 2024).",
+   "tekst_en": "In a prospective treat-and-resect study (59 patients, ER-positive/HER2-negative up to 2 cm) residual invasive carcinoma remained in 1 of 38 pure invasive ductal tumours versus 4 of 22 with a DCIS component (Roca Navarro et al., Breast Cancer Res Treat 2024).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "1",
+    "38",
+    "4",
+    "22"
+   ],
+   "getallen": [
+    "59",
+    "2",
+    "1",
+    "38",
+    "4",
+    "22"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s10549-024-07325-7",
+    "url": "https://doi.org/10.1007/s10549-024-07325-7",
+    "titel": "Pre-surgical cryoablation in ≤ 2 cm ER + /HER2-tumors. Prognostic factors for the presence of residual invasive carcinoma",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 59
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "4420d35903",
+   "kaart": "bc-cryo",
+   "regel": 3,
    "tekst_nl": "Gunstige langetermijnuitkomsten in de FROST-trial (6-jaars; Ann Surg Oncol 2025).",
    "tekst_en": "Favourable long-term outcomes in the FROST trial (6-year; Ann Surg Oncol 2025).",
    "soort": "overig",
@@ -2308,16 +2340,68 @@
    "status": "zonder_getal"
   },
   {
-   "id": "aa298e849b",
+   "id": "09c785fb54",
    "kaart": "bc-cryo",
-   "regel": 3,
-   "tekst_nl": "Goed verdragen en borstsparend, met hoge patiënttevredenheid en een goed cosmetisch resultaat.",
-   "tekst_en": "Well tolerated and breast-conserving, with high patient satisfaction and good cosmetic outcome.",
+   "regel": 4,
+   "tekst_nl": "Goed verdragen en borstsparend, met een goed cosmetisch resultaat. Cryoablatie tegen borstsparende therapie in een retrospectieve Japanse vergelijking met propensity score matching (76 patiënten, BREAST-Q): tevredenheid 71,0 versus 56,3, al kreeg 26,8% na borstsparende therapie chemotherapie en niemand na cryoablatie (Matsumoto et al., Gland Surg 2025).",
+   "tekst_en": "Well tolerated and breast-conserving, with good cosmetic outcome. Cryoablation versus breast conservation therapy in a retrospective Japanese propensity score matched comparison (76 patients, BREAST-Q): satisfaction 71.0 versus 56.3, although 26.8% received chemotherapy after breast conservation therapy and none after cryoablation (Matsumoto et al., Gland Surg 2025).",
    "soort": "overig",
    "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "kerngetallen": [
+    "71",
+    "56.3"
+   ],
+   "getallen": [
+    "76",
+    "71",
+    "56.3",
+    "26.8"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.21037/gs-24-394",
+    "url": "https://doi.org/10.21037/gs-24-394",
+    "titel": "Post-treatment patient satisfaction in early-stage breast cancer: comparison of cryoablation versus breast conservation therapy using BREAST-Q",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 76
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "f3e6950def",
+   "kaart": "bc-cryo",
+   "regel": 5,
+   "tekst_nl": "In een Amerikaans kosteneffectiviteitsmodel (5 jaar, payerperspectief, uitkomsten uit ICE3) gaf cryoablatie tegen borstsparende chirurgie 0,01 tot 0,09 QALY meer bij lagere kosten; chirurgie werd gunstiger als de 5-jaars kankeroverleving na cryoablatie onder 90,0% zou liggen (modelstudie; Wu et al., Cardiovasc Intervent Radiol 2025).",
+   "tekst_en": "In a US cost-effectiveness model (5 years, payer perspective, outcomes from ICE3) cryoablation versus breast-conserving surgery gave 0.01 to 0.09 QALY more at lower cost; surgery became favourable if 5-year cancer survival after cryoablation fell below 90.0% (modelling study; Wu et al., Cardiovasc Intervent Radiol 2025).",
+   "soort": "overleving",
+   "tijdstip": [
+    "5 jaar",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "0.01",
+    "0.09"
+   ],
+   "getallen": [
+    "5",
+    "0.01",
+    "0.09",
+    "5",
+    "90"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1245/s10434-024-16181-0",
+    "url": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+    "titel": "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 5-Year Ipsilateral Breast Tumor Recurrence in the ICE3 Trial",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 194
+   },
+   "niet_in_abstract": [
+    "0.01",
+    "0.09"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "a91e843962",
