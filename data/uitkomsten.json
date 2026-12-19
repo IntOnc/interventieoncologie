@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 50,
+  "geen_abstract": 51,
   "bron_onbekend": 89,
   "zonder_getal": 16,
-  "geverifieerd": 117,
+  "geverifieerd": 116,
   "niet_herleid": 47
  },
  "records": [
@@ -2496,35 +2496,52 @@
    "status": "geen_abstract"
   },
   {
-   "id": "bf68c979bb",
+   "id": "d2d8a39366",
    "kaart": "cca-biliair",
    "regel": 1,
-   "tekst_nl": "Afzonderlijke RCT's wisselen: endoscopische RFA verlengde de gemiddelde overleving bij niet-resectabel extrahepatisch CCA (13,2 versus 8,3 maanden; Yang et al., Endoscopy 2018), maar in een multicentrische RCT met ongecoverde metalen stents (86 patiënten) gaf RFA geen langere doorgankelijkheid (na 6 maanden 33,3% versus 52,4%; p=0,6) of overleving (HR 0,72; p=0,389) (Albers et al., Gastrointest Endosc 2022).",
-   "tekst_en": "Individual RCTs differ: endoscopic RFA prolonged mean survival in unresectable extrahepatic CCA (13.2 versus 8.3 months; Yang et al., Endoscopy 2018), but in a multicentre RCT with uncovered metal stents (86 patients) RFA gave no longer patency (at 6 months 33.3% versus 52.4%; p=0.6) or survival (HR 0.72; p=0.389) (Albers et al., Gastrointest Endosc 2022).",
+   "tekst_nl": "Afzonderlijke RCT's wisselen: endoscopische RFA verlengde de gemiddelde overleving bij niet-resectabel extrahepatisch CCA (13,2 versus 8,3 maanden; Yang et al., Endoscopy 2018) en in de grootste positieve RCT (174 patiënten, plastic stents, zonder systemische therapie) de mediane overleving (14,3 versus 9,2 maanden; HR 0,488; p<0,001) zonder langere doorgankelijkheid (Gao et al., Gastrointest Endosc 2021), maar in een multicentrische RCT met ongecoverde metalen stents (86 patiënten) gaf RFA geen langere doorgankelijkheid (na 6 maanden 33,3% versus 52,4%; p=0,6) of overleving (HR 0,72; p=0,389) (Albers et al., Gastrointest Endosc 2022). Ook een RCT met 76 patiënten vond geen overlevingswinst (mediaan 5,2 versus 6,8 maanden met stent alleen; p=0,495), met alleen in de subgroep cholangiocarcinoom een langere doorgankelijkheid (9,6 versus 4,5 maanden; p=0,029) (Andrasina et al., Eur J Radiol 2021).",
+   "tekst_en": "Individual RCTs differ: endoscopic RFA prolonged mean survival in unresectable extrahepatic CCA (13.2 versus 8.3 months; Yang et al., Endoscopy 2018) and in the largest positive RCT (174 patients, plastic stents, without systemic therapy) median survival (14.3 versus 9.2 months; HR 0.488; p<0.001) without longer patency (Gao et al., Gastrointest Endosc 2021), but in a multicentre RCT with uncovered metal stents (86 patients) RFA gave no longer patency (at 6 months 33.3% versus 52.4%; p=0.6) or survival (HR 0.72; p=0.389) (Albers et al., Gastrointest Endosc 2022). An RCT of 76 patients also found no survival benefit (median 5.2 versus 6.8 months with stent alone; p=0.495), with longer patency only in the cholangiocarcinoma subgroup (9.6 versus 4.5 months; p=0.029) (Andrasina et al., Eur J Radiol 2021).",
    "soort": "overleving",
    "tijdstip": [
     "8,3 maanden",
-    "6 maanden"
+    "9,2 maanden",
+    "6 maanden",
+    "6,8 maanden"
    ],
-   "kerngetallen": [],
+   "kerngetallen": [
+    "14.3",
+    "9.2"
+   ],
    "getallen": [
     "13.2",
     "8.3",
+    "174",
+    "14.3",
+    "9.2",
+    "0488",
+    "0001",
     "86",
     "6",
     "33.3",
     "52.4",
     "0.6",
     "0.72",
-    "0389"
+    "0389",
+    "76",
+    "5.2",
+    "6.8",
+    "0495",
+    "9.6",
+    "4.5",
+    "0029"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.gie.2022.05.022",
-    "url": "https://doi.org/10.1016/j.gie.2022.05.022",
-    "titel": "Impact of endobiliary radiofrequency ablation on biliary drainage in patients with malignant biliary strictures treated with uncovered self-expandable metal stents: a randomized controlled multicenter trial",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1016/j.ejrad.2021.109830",
+    "url": "https://doi.org/10.1016/j.ejrad.2021.109830",
+    "titel": "The combination of endoluminal radiofrequency ablation and metal stent implantation for the treatment of malignant biliary stenosis - Randomized study",
+    "lijst": "latest",
     "opzet": "rct",
-    "n": 86
+    "n": 76
    },
    "status": "geen_abstract"
   },
@@ -2627,18 +2644,19 @@
    "status": "geverifieerd"
   },
   {
-   "id": "3a689ee968",
+   "id": "517e2a0fec",
    "kaart": "cca-biliair",
    "regel": 5,
-   "tekst_nl": "PTBD tegen EUS-geleide drainage bij distale obstructie na mislukte of niet haalbare ERCP (prospectief, niet gerandomiseerd, propensity-gematcht, 209 patiënten in 14 centra): technisch succes 91,2% versus 97,1% (non-inferioriteit van PTBD niet aangetoond, p=0,17), klinisch succes 55,9% versus 73,5% (p=0,05) en meer reïnterventies binnen 30 dagen na PTBD; complicaties en overleving verschilden niet (Schmitz et al., Endoscopy 2026).",
-   "tekst_en": "PTBD versus EUS-guided drainage in distal obstruction after failed or unfeasible ERCP (prospective, non-randomised, propensity-matched, 209 patients in 14 centres): technical success 91.2% versus 97.1% (non-inferiority of PTBD not demonstrated, p=0.17), clinical success 55.9% versus 73.5% (p=0.05) and more reinterventions within 30 days after PTBD; adverse events and survival did not differ (Schmitz et al., Endoscopy 2026).",
+   "tekst_nl": "PTBD tegen EUS-geleide drainage bij distale obstructie na mislukte of niet haalbare ERCP (prospectief, niet gerandomiseerd, propensity-gematcht, 209 patiënten in 14 centra): technisch succes 91,2% versus 97,1% (non-inferioriteit van PTBD niet aangetoond, p=0,17), klinisch succes 55,9% versus 73,5% (p=0,05) en meer reïnterventies binnen 30 dagen na PTBD; complicaties en overleving verschilden niet (Schmitz et al., Endoscopy 2026). Een meta-analyse van 9 studies (469 patiënten) na mislukte ERCP wijst dezelfde kant op: met EUS-geleide drainage minder complicaties (OR 0,33; p<0,00001) en vaker klinisch succes (OR 2,11; p=0,02), bij gelijk technisch succes (Wang et al., J Laparoendosc Adv Surg Tech A 2022).",
+   "tekst_en": "PTBD versus EUS-guided drainage in distal obstruction after failed or unfeasible ERCP (prospective, non-randomised, propensity-matched, 209 patients in 14 centres): technical success 91.2% versus 97.1% (non-inferiority of PTBD not demonstrated, p=0.17), clinical success 55.9% versus 73.5% (p=0.05) and more reinterventions within 30 days after PTBD; adverse events and survival did not differ (Schmitz et al., Endoscopy 2026). A meta-analysis of 9 studies (469 patients) after failed ERCP points the same way: fewer adverse events (OR 0.33; p<0.00001) and more clinical success (OR 2.11; p=0.02) with EUS-guided drainage, at similar technical success (Wang et al., J Laparoendosc Adv Surg Tech A 2022).",
    "soort": "veiligheid",
    "tijdstip": [
     "30 dagen"
    ],
    "kerngetallen": [
     "91.2",
-    "97.1"
+    "97.1",
+    "0.33"
    ],
    "getallen": [
     "209",
@@ -2649,18 +2667,23 @@
     "55.9",
     "73.5",
     "0.05",
-    "30"
+    "30",
+    "9",
+    "469",
+    "0.33",
+    "0.00001",
+    "2.11",
+    "0.02"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1055/a-2876-1567",
-    "url": "https://doi.org/10.1055/a-2876-1567",
-    "titel": "Percutaneous transhepatic biliary drainage versus endoscopic ultrasound-guided biliary drainage with primary metal stenting for unresectable malignant distal biliary obstruction",
+    "sleutel": "doi.org/10.1089/lap.2021.0587",
+    "url": "https://doi.org/10.1089/lap.2021.0587",
+    "titel": "Comparing Outcomes Following Endoscopic Ultrasound-Guided Biliary Drainage Versus Percutaneous Transhepatic Biliary Drainage for Malignant Biliary Obstruction: A Systematic Review and Meta-Analysis",
     "lijst": "latest",
-    "opzet": "prosp",
-    "n": 209
+    "opzet": "meta",
+    "n": 469
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "825aa35bc0",
