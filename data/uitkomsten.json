@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 43,
-  "bron_onbekend": 28,
+  "geen_abstract": 45,
+  "bron_onbekend": 22,
   "geverifieerd": 75,
-  "niet_herleid": 71,
+  "niet_herleid": 73,
   "zonder_getal": 9
  },
  "records": [
@@ -3834,255 +3834,166 @@
    "status": "geverifieerd"
   },
   {
-   "id": "2d5e31c80a",
+   "id": "3964dba21f",
    "kaart": "effusie-drainage",
    "regel": 0,
-   "tekst_nl": "TIME2 (RCT, 106 patiënten): kortademigheid op 42 dagen 24,7 tegen 24,4 mm (verschil 0,16 mm; 95% BI -6,82 tot 7,15; p=0,96), dus gelijkwaardig; op 6 maanden juist beter met katheter (verschil -14,0 mm; p=0,01). Initiële opnameduur 0 tegen 4 dagen (p&lt;0,001) en totale opnameduur over 12 maanden 1 tegen 4,5 dagen (p&lt;0,001).",
-   "tekst_en": "TIME2 (RCT, 106 patients): breathlessness at 42 days 24.7 versus 24.4 mm (difference 0.16 mm; 95% CI -6.82 to 7.15; p=0.96), so equivalent; at 6 months better with the catheter (difference -14.0 mm; p=0.01). Initial hospital stay 0 versus 4 days (p&lt;0.001) and total stay over 12 months 1 versus 4.5 days (p&lt;0.001).",
-   "soort": "opname",
-   "tijdstip": [
-    "42 dagen",
-    "6 maanden",
-    "4 dagen",
-    "12 maanden"
-   ],
-   "kerngetallen": [
-    "24.7",
-    "24.4",
-    "0",
-    "4"
-   ],
-   "getallen": [
-    "106",
-    "42",
-    "24.7",
-    "24.4",
-    "0.16",
-    "95",
-    "6.82",
-    "7.15",
-    "0.96",
-    "6",
-    "14",
-    "0.01",
-    "0",
-    "4",
-    "0001",
-    "12",
-    "1",
-    "4.5",
-    "0001"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "e05743737d",
-   "kaart": "effusie-drainage",
-   "regel": 1,
-   "tekst_nl": "AMPLE (RCT, 144 patiënten): totale opnameduur mediaan 10 tegen 12 dagen (p=0,03) en effusie-gerelateerde opnameduur 1 tegen 4 dagen (p&lt;0,001); nieuwe pleurale ingreep aan dezelfde zijde bij 4,1% tegen 22,5%. Geen verschil in kortademigheid of kwaliteit van leven.",
-   "tekst_en": "AMPLE (RCT, 144 patients): total hospital stay median 10 versus 12 days (p=0.03) and effusion-related stay 1 versus 4 days (p&lt;0.001); further invasive ipsilateral pleural drainage in 4.1% versus 22.5%. No difference in breathlessness or quality of life.",
-   "soort": "opname",
-   "tijdstip": [
-    "12 dagen",
-    "4 dagen"
-   ],
-   "kerngetallen": [
-    "10",
-    "12",
-    "1",
-    "4",
-    "4.1",
-    "22.5"
-   ],
-   "getallen": [
-    "144",
-    "10",
-    "12",
-    "0.03",
-    "1",
-    "4",
-    "0001",
-    "4.1",
-    "22.5"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "8aecdb9415",
-   "kaart": "effusie-drainage",
-   "regel": 2,
-   "tekst_nl": "De keerzijde: in TIME2 had 40% van de katheterpatiënten een bijwerking tegen 13% na talk (OR 4,70; 95% BI 1,75-12,60; p=0,002). In een meta-analyse van 4 RCT's (403 patiënten) was het pleurodesepercentage 56,4% tegen 88,0% (RR 1,56 in het voordeel van talk), met cellulitis (RR 0,14) en verstopping (RR 0,11) vaker bij de katheter, terwijl herhaalde ingrepen juist vaker nodig waren na talk (RR 3,24). Geen verschil in mortaliteit op 3 of 12 maanden. In de meta-analyse voor de ATS-richtlijn (5 RCT's, 545 patiënten) waren herhaalde pleurale ingrepen minder vaak nodig met de katheter (RR 0,32; 95% BI 0,18 tot 0,55) en was cellulitis vaker (RR 5,83; 95% BI 1,56 tot 21,8), zonder verschil in overleving of kortademigheid (Ann Am Thorac Soc 2019).",
-   "tekst_en": "The trade-off: in TIME2, 40% of catheter patients had an adverse event versus 13% after talc (OR 4.70; 95% CI 1.75-12.60; p=0.002). In a meta-analysis of 4 RCTs (403 patients) the pleurodesis rate was 56.4% versus 88.0% (RR 1.56 favouring talc), with cellulitis (RR 0.14) and blockage (RR 0.11) more frequent with the catheter, while repeat procedures were more often needed after talc (RR 3.24). No difference in mortality at 3 or 12 months. In the meta-analysis for the ATS guideline (5 RCTs, 545 patients) repeat pleural interventions were less often needed with the catheter (RR 0.32; 95% CI 0.18 to 0.55) and cellulitis was more frequent (RR 5.83; 95% CI 1.56 to 21.8), with no difference in survival or breathlessness (Ann Am Thorac Soc 2019).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "12 maanden"
-   ],
-   "kerngetallen": [
-    "56.4",
-    "88",
-    "0.32"
-   ],
-   "getallen": [
-    "40",
-    "13",
-    "4.7",
-    "95",
-    "1.75",
-    "12.6",
-    "0002",
-    "4",
-    "403",
-    "56.4",
-    "88",
-    "1.56",
-    "0.14",
-    "0.11",
-    "3.24",
-    "3",
-    "12",
-    "5",
-    "545",
-    "0.32",
-    "95",
-    "0.18",
-    "0.55",
-    "5.83",
-    "95",
-    "1.56",
-    "21.8"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "b344ba9497",
-   "kaart": "effusie-drainage",
-   "regel": 3,
-   "tekst_nl": "Talk via de katheter maakt verwijdering vaker mogelijk: pleurodese op dag 35 bij 43% tegen 23% met placebo (HR 2,20; 95% BI 1,23-3,92; p=0,008) (IPC-PLUS, NEJM 2018). Dagelijks draineren doet dat ook: autopleurodese bij 47% tegen 24% met drainage om de dag (p=0,003; ASAP, RCT, 149 patiënten, Am J Respir Crit Care Med 2017).",
-   "tekst_en": "Talc through the catheter makes removal more often possible: pleurodesis at day 35 in 43% versus 23% with placebo (HR 2.20; 95% CI 1.23-3.92; p=0.008) (IPC-PLUS, NEJM 2018). Daily drainage does so too: autopleurodesis in 47% versus 24% with every other day drainage (p=0.003; ASAP, RCT, 149 patients, Am J Respir Crit Care Med 2017).",
+   "tekst_nl": "Pleurodese via de katheter: met dagelijks draineren bij 47% tegen 24% bij om de dag (ASAP; Wahidi et al., Am J Respir Crit Care Med 2017) en 37,2% tegen 11,4% bij symptoomgestuurd draineren (AMPLE-2; Muruganandan et al., Lancet Respir Med 2018); met talk via de katheter 43% tegen 23% op dag 35 (IPC-PLUS; Bhatnagar et al., N Engl J Med 2018).",
+   "tekst_en": "Pleurodesis through the catheter: with daily drainage in 47% versus 24% with every other day (ASAP; Wahidi et al., Am J Respir Crit Care Med 2017) and 37.2% versus 11.4% with symptom-guided drainage (AMPLE-2; Muruganandan et al., Lancet Respir Med 2018); with talc through the catheter 43% versus 23% at day 35 (IPC-PLUS; Bhatnagar et al., N Engl J Med 2018).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [
-    "43",
-    "23",
-    "47",
-    "24"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "35",
+    "47",
+    "24",
+    "37.2",
+    "11.4",
     "43",
     "23",
-    "2.2",
-    "95",
-    "1.23",
-    "3.92",
-    "0008",
-    "47",
-    "24"
+    "35"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1164/rccm.201607-1404oc",
-    "url": "https://doi.org/10.1164/rccm.201607-1404OC",
-    "titel": "Randomized Trial of Pleural Fluid Drainage Frequency in Patients with Malignant Pleural Effusions. The ASAP Trial",
+    "sleutel": "doi.org/10.1056/nejmoa1716883",
+    "url": "https://doi.org/10.1056/NEJMoa1716883",
+    "titel": "Outpatient Talc Administration by Indwelling Pleural Catheter for Malignant Effusion",
     "lijst": "core",
     "opzet": "rct",
-    "n": 149
+    "n": 154
+   },
+   "niet_in_abstract": [
+    "11.4",
+    "24",
+    "37.2",
+    "47"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "f523347a10",
+   "kaart": "effusie-drainage",
+   "regel": 1,
+   "tekst_nl": "Poliklinische combinatie: thoracoscopische talkpoudrage met een katheter in dezelfde sessie gaf pleurodese bij 84% na 6 maanden, en 88% ging dezelfde dag naar huis (retrospectief, 100 patiënten; Khamooshi et al., J Bronchology Interv Pulmonol 2026).",
+   "tekst_en": "Outpatient combination: thoracoscopic talc poudrage with a catheter in the same session gave pleurodesis in 84% at 6 months, and 88% went home the same day (retrospective, 100 patients; Khamooshi et al., J Bronchology Interv Pulmonol 2026).",
+   "soort": "overig",
+   "tijdstip": [
+    "6 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "84",
+    "6",
+    "88"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/lbr.0000000000001108",
+    "url": "https://doi.org/10.1097/LBR.0000000000001108",
+    "titel": "Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Catheter Placement for Malignant Pleural Effusions",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 100
+   },
+   "niet_in_abstract": [
+    "88"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "bf32c2a861",
+   "kaart": "effusie-drainage",
+   "regel": 2,
+   "tekst_nl": "Ascites, technisch succes: 100% bij 137, 51 en 49 patiënten (Knight et al., Cardiovasc Intervent Radiol 2018; Petzold et al., Cancers 2021; Machnik et al., Ther Adv Gastroenterol 2025) en 98% met een Tenckhoff-katheter (Robson et al., Palliat Support Care 2019).",
+   "tekst_en": "Ascites, technical success: 100% in 137, 51 and 49 patients (Knight et al., Cardiovasc Intervent Radiol 2018; Petzold et al., Cancers 2021; Machnik et al., Ther Adv Gastroenterol 2025) and 98% with a Tenckhoff catheter (Robson et al., Palliat Support Care 2019).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "100",
+    "137",
+    "51",
+    "49",
+    "98"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1017/s1478951519000051",
+    "url": "https://doi.org/10.1017/S1478951519000051",
+    "titel": "Quality of life improves after palliative placement of percutaneous tunneled drainage catheter for refractory ascites in prospective study of patients with end-stage cancer",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 50
    },
    "status": "geen_abstract"
   },
   {
-   "id": "9be0e837d0",
+   "id": "d2bcdf78c1",
    "kaart": "effusie-drainage",
-   "regel": 4,
-   "tekst_nl": "Maligne ascites, technisch succes: 100% in vier onafhankelijke cohorten (137, 57, 51 en 56 patiënten). In een prospectief cohort met Tenckhoff-katheter (50 patiënten) was dat 98% (Palliat Support Care 2019).",
-   "tekst_en": "Malignant ascites, technical success: 100% in four independent cohorts (137, 57, 51 and 56 patients). In a prospective cohort with a Tenckhoff catheter (50 patients) it was 98% (Palliat Support Care 2019).",
-   "soort": "technisch",
-   "tijdstip": [],
-   "kerngetallen": [
-    "100"
-   ],
-   "getallen": [
-    "100",
-    "137",
-    "57",
-    "51",
-    "56",
-    "50",
-    "98"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "b4ef3b2c88",
-   "kaart": "effusie-drainage",
-   "regel": 5,
-   "tekst_nl": "Maligne ascites, ziekenhuisgebruik: opnames daalden met 1,4 per maand (p&lt;0,001), ziekenhuisdagen met 4,2 per maand (p=0,003) en spoedbezoeken met 0,9 per maand (p=0,002) na plaatsing (84 patiënten, CVIR 2016). In een prospectief cohort daalde het opnamepercentage van 27,1% naar 11,3% (p&lt;0,001).",
-   "tekst_en": "Malignant ascites, hospital use: admissions fell by 1.4 per month (p&lt;0.001), hospital days by 4.2 per month (p=0.003) and emergency visits by 0.9 per month (p=0.002) after placement (84 patients, CVIR 2016). In a prospective cohort the admission rate fell from 27.1% to 11.3% (p&lt;0.001).",
+   "regel": 3,
+   "tekst_nl": "Ascites, ziekenhuisgebruik: na plaatsing 4,2 ziekenhuisdagen en 1,4 opnames per maand minder dan ervoor (84 patiënten; Qu et al., Cardiovasc Intervent Radiol 2016); het aandeel dagen in het ziekenhuis daalde van 27,1% naar 11,3% (Petzold et al., Cancers 2021).",
+   "tekst_en": "Ascites, hospital use: after placement 4.2 fewer hospital days and 1.4 fewer admissions per month than before (84 patients; Qu et al., Cardiovasc Intervent Radiol 2016); the share of days in hospital fell from 27.1% to 11.3% (Petzold et al., Cancers 2021).",
    "soort": "opname",
-   "tijdstip": [],
-   "kerngetallen": [
-    "1.4",
-    "4.2"
-   ],
-   "getallen": [
-    "1.4",
-    "0001",
-    "4.2",
-    "0003",
-    "0.9",
-    "0002",
-    "84",
-    "27.1",
-    "11.3",
-    "0001"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "9744e4af27",
-   "kaart": "effusie-drainage",
-   "regel": 6,
-   "tekst_nl": "Maligne ascites, symptomen: significante vermindering van buikklachten (p&lt;0,001), verminderde mobiliteit (p&lt;0,001), kortademigheid (p=0,02), misselijkheid (p=0,021) en vermoeidheid (p=0,031), met 85,7% die zich in het geheel verbeterd voelde (51 patiënten, Cancers 2021).",
-   "tekst_en": "Malignant ascites, symptoms: significant reductions in abdominal discomfort (p&lt;0.001), impaired mobility (p&lt;0.001), breathlessness (p=0.02), nausea (p=0.021) and fatigue (p=0.031), with 85.7% feeling improved overall (51 patients, Cancers 2021).",
-   "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "0001",
-    "0001",
-    "0.02",
-    "0021",
-    "0031",
-    "85.7"
+    "4.2",
+    "1.4",
+    "84",
+    "27.1",
+    "11.3"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "mdpi.com/2072-6694/13/12/2926",
+    "url": "https://www.mdpi.com/2072-6694/13/12/2926",
+    "titel": "Tunnelled Peritoneal Catheter for Malignant Ascites: An Open-Label, Prospective, Observational Trial",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 51
+   },
+   "status": "geen_abstract"
   },
   {
-   "id": "af6260096a",
+   "id": "3936cd1fda",
    "kaart": "effusie-drainage",
-   "regel": 7,
-   "tekst_nl": "Maligne ascites, complicaties: katheter-geassocieerde infectie bij 6,6% (9 van 137) met één katheter-gerelateerd overlijden (0,8%); graad 3-peritonitis bij 7% en lokale infectie bij 4% in een ander cohort. 90,4% behield de katheter tot overlijden. In dat prospectieve cohort traden 38 kathetergerelateerde complicaties op bij 24 van 45 patiënten (53%); de ernst staat niet in het abstract (Robson et al., Palliat Support Care 2019).",
-   "tekst_en": "Malignant ascites, complications: catheter-associated infection in 6.6% (9 of 137) with one catheter-related death (0.8%); grade 3 peritonitis in 7% and local infection in 4% in another cohort. 90.4% kept the catheter until death. In that prospective cohort 38 catheter-related complications occurred in 24 of 45 patients (53%); their severity is not given in the abstract (Robson et al., Palliat Support Care 2019).",
+   "regel": 4,
+   "tekst_nl": "Ascites, klachten: na 30 dagen minder buikklachten, kortademigheid en vermoeidheid, en 85,7% voelde zich beter (51 patiënten; Petzold et al., Cancers 2021); globale kwaliteit van leven beter na 1 week (p=0,03) bij een mediane overleving van 38 dagen (Robson et al., Palliat Support Care 2019).",
+   "tekst_en": "Ascites, symptoms: at 30 days less abdominal discomfort, breathlessness and fatigue, and 85.7% felt better (51 patients; Petzold et al., Cancers 2021); global quality of life better at 1 week (p=0.03) with a median survival of 38 days (Robson et al., Palliat Support Care 2019).",
+   "soort": "overleving",
+   "tijdstip": [
+    "30 dagen",
+    "38 dagen"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "30",
+    "85.7",
+    "51",
+    "1",
+    "0.03",
+    "38"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1017/s1478951519000051",
+    "url": "https://doi.org/10.1017/S1478951519000051",
+    "titel": "Quality of life improves after palliative placement of percutaneous tunneled drainage catheter for refractory ascites in prospective study of patients with end-stage cancer",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 50
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "257858742f",
+   "kaart": "effusie-drainage",
+   "regel": 5,
+   "tekst_nl": "Veiligheid bij ascites: katheterinfectie bij 6,6% en één kathetergerelateerd overlijden (0,8%) (Knight et al., Cardiovasc Intervent Radiol 2018); infectie bij 36,4% na een tweede of derde katheter tegen 2,2% na de eerste (Machnik et al., Ther Adv Gastroenterol 2025); kathetercomplicaties bij 24 van 45 patiënten (Robson et al., Palliat Support Care 2019).",
+   "tekst_en": "Safety in ascites: catheter infection in 6.6% and one catheter-related death (0.8%) (Knight et al., Cardiovasc Intervent Radiol 2018); infection in 36.4% after a second or third catheter versus 2.2% after the first (Machnik et al., Ther Adv Gastroenterol 2025); catheter complications in 24 of 45 patients (Robson et al., Palliat Support Care 2019).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [
-    "6.6",
-    "90.4",
-    "24",
-    "45"
-   ],
+   "kerngetallen": [],
    "getallen": [
     "6.6",
-    "9",
-    "137",
     "0.8",
-    "3",
-    "7",
-    "4",
-    "90.4",
-    "38",
+    "36.4",
+    "2.2",
     "24",
-    "45",
-    "53"
+    "45"
    ],
    "bron": {
     "sleutel": "doi.org/10.1017/s1478951519000051",

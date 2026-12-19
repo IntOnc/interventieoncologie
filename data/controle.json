@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1903,
+  "paren": 1898,
   "nl_en_verschil": 19,
-  "publicaties": 994,
+  "publicaties": 996,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
-  "zonder_abstract": 386,
-  "regels": 226,
-  "regels_geen_abstract": 43,
-  "regels_bron_onbekend": 28,
+  "zonder_abstract": 388,
+  "regels": 224,
+  "regels_geen_abstract": 45,
+  "regels_bron_onbekend": 22,
   "regels_geverifieerd": 75,
-  "regels_niet_herleid": 71,
+  "regels_niet_herleid": 73,
   "regels_zonder_getal": 9
  },
  "bevindingen": [
@@ -1737,46 +1737,31 @@
    "van": 13
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "effusie-drainage",
    "veld": "results[0]",
-   "id": "2d5e31c80a",
-   "tekst": "TIME2 (RCT, 106 patiënten): kortademigheid op 42 dagen 24,7 tegen 24,4 mm (verschil 0,16 mm; 95% BI -6,82 tot 7,15; p=0,96), dus gelijkwaardig; op 6 maanden jui"
+   "id": "3964dba21f",
+   "bron": "Outpatient Talc Administration by Indwelling Pleural Catheter for Malignant Effusion",
+   "url": "https://doi.org/10.1056/NEJMoa1716883",
+   "niet_in_abstract": [
+    "11.4",
+    "24",
+    "37.2",
+    "47"
+   ],
+   "tekst": "Pleurodese via de katheter: met dagelijks draineren bij 47% tegen 24% bij om de dag (ASAP; Wahidi et al., Am J Respir Crit Care Med 2017) en 37,2% tegen 11,4% bij symptoomgestuurd draineren (AMPLE-2; "
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "effusie-drainage",
    "veld": "results[1]",
-   "id": "e05743737d",
-   "tekst": "AMPLE (RCT, 144 patiënten): totale opnameduur mediaan 10 tegen 12 dagen (p=0,03) en effusie-gerelateerde opnameduur 1 tegen 4 dagen (p&lt;0,001); nieuwe pleural"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "effusie-drainage",
-   "veld": "results[2]",
-   "id": "8aecdb9415",
-   "tekst": "De keerzijde: in TIME2 had 40% van de katheterpatiënten een bijwerking tegen 13% na talk (OR 4,70; 95% BI 1,75-12,60; p=0,002). In een meta-analyse van 4 RCT's "
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "effusie-drainage",
-   "veld": "results[4]",
-   "id": "9be0e837d0",
-   "tekst": "Maligne ascites, technisch succes: 100% in vier onafhankelijke cohorten (137, 57, 51 en 56 patiënten). In een prospectief cohort met Tenckhoff-katheter (50 pati"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "effusie-drainage",
-   "veld": "results[5]",
-   "id": "b4ef3b2c88",
-   "tekst": "Maligne ascites, ziekenhuisgebruik: opnames daalden met 1,4 per maand (p&lt;0,001), ziekenhuisdagen met 4,2 per maand (p=0,003) en spoedbezoeken met 0,9 per maa"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "effusie-drainage",
-   "veld": "results[6]",
-   "id": "9744e4af27",
-   "tekst": "Maligne ascites, symptomen: significante vermindering van buikklachten (p&lt;0,001), verminderde mobiliteit (p&lt;0,001), kortademigheid (p=0,02), misselijkheid"
+   "id": "f523347a10",
+   "bron": "Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Cathete",
+   "url": "https://doi.org/10.1097/LBR.0000000000001108",
+   "niet_in_abstract": [
+    "88"
+   ],
+   "tekst": "Poliklinische combinatie: thoracoscopische talkpoudrage met een katheter in dezelfde sessie gaf pleurodese bij 84% na 6 maanden, en 88% ging dezelfde dag naar huis (retrospectief, 100 patiënten; Khamo"
   },
   {
    "soort": "samenvatting_getal",

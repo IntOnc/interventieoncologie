@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 681,
+  "totaal": 677,
   "per_prioriteit": {
    "1": 1,
-   "2": 482,
-   "3": 198
+   "2": 484,
+   "3": 192
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 187,
+   "getal_herleiden": 189,
    "nieuwe_publicatie": 411,
    "belasting_invullen": 41,
-   "bron_koppelen": 28,
+   "bron_koppelen": 22,
    "getal_toevoegen": 9,
    "verouderd": 4
   }
@@ -417,6 +417,26 @@
    "veld": "results[1]",
    "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
    "uitkomst": "727a97b4ed"
+  },
+  {
+   "id": "a572fd6d03",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel: ['11.4', '24', '37.2', '47'] staat niet in het abstract van 'Outpatient Talc Administration by Indwelling Pleural Catheter for Malignant Effusion'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://doi.org/10.1056/NEJMoa1716883",
+   "uitkomst": "3964dba21f"
+  },
+  {
+   "id": "3370ae3cb3",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "effusie-drainage",
+   "wat": "Resultaatregel: ['88'] staat niet in het abstract van 'Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Cathete'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://doi.org/10.1097/LBR.0000000000001108",
+   "uitkomst": "f523347a10"
   },
   {
    "id": "644b114eef",
@@ -6288,54 +6308,6 @@
    "kaart": "crc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane fo",
    "veld": "results[3]"
-  },
-  {
-   "id": "cd89292e63",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: TIME2 (RCT, 106 patiënten): kortademigheid op 42 dagen 24,7 tegen 24,4 mm (verschil 0,16 mm; 95% BI -6,82 tot 7,15; p=0,96), dus gelijkwaardig; op 6 maanden jui",
-   "veld": "results[0]"
-  },
-  {
-   "id": "4276b414de",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: AMPLE (RCT, 144 patiënten): totale opnameduur mediaan 10 tegen 12 dagen (p=0,03) en effusie-gerelateerde opnameduur 1 tegen 4 dagen (p&lt;0,001); nieuwe pleural",
-   "veld": "results[1]"
-  },
-  {
-   "id": "1ec38e53d5",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De keerzijde: in TIME2 had 40% van de katheterpatiënten een bijwerking tegen 13% na talk (OR 4,70; 95% BI 1,75-12,60; p=0,002). In een meta-analyse van 4 RCT's ",
-   "veld": "results[2]"
-  },
-  {
-   "id": "e55973d82d",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, technisch succes: 100% in vier onafhankelijke cohorten (137, 57, 51 en 56 patiënten). In een prospectief cohort met Tenckhoff-katheter (50 pati",
-   "veld": "results[4]"
-  },
-  {
-   "id": "e6d9cc4e80",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, ziekenhuisgebruik: opnames daalden met 1,4 per maand (p&lt;0,001), ziekenhuisdagen met 4,2 per maand (p=0,003) en spoedbezoeken met 0,9 per maa",
-   "veld": "results[5]"
-  },
-  {
-   "id": "3510d94480",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Maligne ascites, symptomen: significante vermindering van buikklachten (p&lt;0,001), verminderde mobiliteit (p&lt;0,001), kortademigheid (p=0,02), misselijkheid",
-   "veld": "results[6]"
   },
   {
    "id": "7c904b25bd",
