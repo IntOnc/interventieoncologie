@@ -3,6 +3,100 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "tekst",
+   "wat": "Percutane ablatie bij botmetastasen buiten de wervelkolom",
+   "velden": [
+    "bl",
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Cryoablation combined with zoledronic acid in comparison with cryoablation and zoledronic acid alone in the treatment of painful bone metastases",
+     "bron": "https://doi.org/10.3892/etm.2014.1784"
+    },
+    {
+     "wat": "Treatment of osteolytic solitary painful osseous metastases with radiofrequency ablation or cryoablation: A retrospective study by propensity analysis",
+     "bron": "https://doi.org/10.3892/ol.2016.4108"
+    },
+    {
+     "wat": "A feasibility study of percutaneous Radiofrequency Ablation followed by Radiotherapy in the management of painful osteolytic bone metastases",
+     "bron": "https://doi.org/10.1007/s00330-011-2133-3"
+    },
+    {
+     "wat": "Management of painful pelvic bone metastasis of renal cell carcinoma using embolization, radio-frequency ablation, and cementoplasty: a prospective evaluation of efficacy and safety",
+     "bron": "https://doi.org/10.1007/s00270-013-0740-x"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "bl",
+     "oud": {
+      "nl": "Percutane ablatie van een pijnlijke botmetastase buiten de wervelkolom geeft binnen enkele dagen pijnvermindering, als medicatie of radiotherapie onvoldoende helpt of niet kan. In de prospectieve multicentrische MOTION-studie bereikte 92% palliatie na cryoablatie (Jennings et al., Radiol Imaging Cancer 2021). In een meta-analyse van ablatie met cement was de pijnscore op dag 1 meer dan gehalveerd (Matsumoto et al., Int J Clin Oncol 2024). Eén propensity-gematchte studie vond vaker een complete pijnrespons dan na radiotherapie alleen (Di Staso et al., PLOS One 2015). Gerandomiseerde vergelijkingen ontbreken en pijn keert vaak terug; de Nederlandse richtlijn plaatst ablatie als tweede stap.",
+      "en": "Percutaneous ablation of a painful bone metastasis outside the spine reduces pain within a few days, when medication or radiotherapy is insufficient or not possible. In the prospective multicentre MOTION study 92% achieved palliation after cryoablation (Jennings et al., Radiol Imaging Cancer 2021). In a meta-analysis of ablation with cement the pain score was more than halved by day 1 (Matsumoto et al., Int J Clin Oncol 2024). One propensity-matched study found complete pain response more often than after radiotherapy alone (Di Staso et al., PLOS One 2015). Randomised comparisons are lacking and pain often recurs; the Dutch guideline places ablation as a second step."
+     },
+     "nieuw": {
+      "nl": "Percutane ablatie van een pijnlijke botmetastase buiten de wervelkolom geeft binnen enkele dagen pijnvermindering, als medicatie of radiotherapie onvoldoende helpt of niet kan. In de prospectieve multicentrische MOTION-studie bereikte 92% palliatie na cryoablatie (Jennings et al., Radiol Imaging Cancer 2021). In een meta-analyse van ablatie met cement was de pijnscore op dag 1 meer dan gehalveerd (Matsumoto et al., Int J Clin Oncol 2024). Eén propensity-gematchte studie vond vaker een complete pijnrespons dan na radiotherapie alleen (Di Staso et al., PLOS One 2015). Gerandomiseerde vergelijkingen met radiotherapie ontbreken en pijn keert vaak terug; de Nederlandse richtlijn plaatst ablatie als tweede stap.",
+      "en": "Percutaneous ablation of a painful bone metastasis outside the spine reduces pain within a few days, when medication or radiotherapy is insufficient or not possible. In the prospective multicentre MOTION study 92% achieved palliation after cryoablation (Jennings et al., Radiol Imaging Cancer 2021). In a meta-analysis of ablation with cement the pain score was more than halved by day 1 (Matsumoto et al., Int J Clin Oncol 2024). One propensity-matched study found complete pain response more often than after radiotherapy alone (Di Staso et al., PLOS One 2015). Randomised comparisons with radiotherapy are lacking and pain often recurs; the Dutch guideline places ablation as a second step."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Pijn na cryoablatie: in MOTION (prospectief, multicentrisch, 65 behandelde patiënten, overwegend rib en bekken) daalde de ergste pijnscore 2,61 punten op 8 weken en bereikte 92% (59 van 64) palliatie; pijn keerde bij 56,3% terug (Jennings et al., Radiol Imaging Cancer 2021). • Ablatie met cement: pijnscore 7,60 vooraf, 3,30 op dag 1 en 1,62 na 6 maanden, majeure complicaties 4% (meta-analyse, 21 studies, 661 casus; Matsumoto et al., Int J Clin Oncol 2024). • Bekken: na microwave met osteoplastiek VAS 7,20 naar 3,60 op dag 1 en 2,40 na 3 maanden, met cementlekkage en lokaal recidief elk bij 20% (20 patiënten, retrospectief; Wang et al., Br J Radiol 2024). • Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablatie alleen gaf pijnverlichting bij 69% na 4 weken (Torabi et al., Skeletal Radiol 2025). • Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024). • Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; Stokes et al., CVIR Oncology 2025).",
+      "en": "Pain after cryoablation: in MOTION (prospective, multicentre, 65 treated patients, mostly rib and pelvis) the worst pain score fell by 2.61 points at 8 weeks and 92% (59 of 64) achieved palliation; pain recurred in 56.3% (Jennings et al., Radiol Imaging Cancer 2021). • Ablation with cement: pain score 7.60 before, 3.30 at day 1 and 1.62 at 6 months, major complications 4% (meta-analysis, 21 studies, 661 cases; Matsumoto et al., Int J Clin Oncol 2024). • Pelvis: after microwave with osteoplasty VAS 7.20 to 3.60 at day 1 and 2.40 at 3 months, with cement leakage and local recurrence each in 20% (20 patients, retrospective; Wang et al., Br J Radiol 2024). • By technique: mean pain reduction 49% after RFA, 54% after cryoablation and 48% after microwave, adverse events 4.9%, 9.6% and 48.9% (54 studies, not pooled; Yao et al., J Vasc Interv Radiol 2024); stand-alone cryoablation gave pain relief in 69% at 4 weeks (Torabi et al., Skeletal Radiol 2025). • Local control in oligometastases: pooled 65% per lesion (95% CI 51 to 78%; 17 single-arm studies, I² 89.3%) after curative-intent ablation (Leporace et al., Radiol Med 2024). • Safety: serious adverse events in 4.6% (3 of 65) in MOTION, including one frostbite injury that led to amputation; with thermoprotection complications in 4% after cryoablation and 3.4% after RFA (364 ablations; Stokes et al., CVIR Oncology 2025)."
+     },
+     "nieuw": {
+      "nl": "Pijn na cryoablatie: in MOTION (prospectief, multicentrisch, 65 behandelde patiënten, overwegend rib en bekken) daalde de ergste pijnscore 2,61 punten op 8 weken en bereikte 92% (59 van 64) palliatie; pijn keerde bij 56,3% terug (Jennings et al., Radiol Imaging Cancer 2021). • Ablatie met cement: pijnscore 7,60 vooraf, 3,30 op dag 1 en 1,62 na 6 maanden, majeure complicaties 4% (meta-analyse, 21 studies, 661 casus; Matsumoto et al., Int J Clin Oncol 2024). • Bekken: na embolisatie, RFA en cementoplastiek bij niercelcarcinoom daalde de mediane VAS van 7 naar 3 bij ontslag en 2 na 6 maanden, met gehalveerd narcoticagebruik bij 77% (52 patiënten, prospectief register; Pellerin et al., Cardiovasc Intervent Radiol 2014); na microwave met osteoplastiek VAS 7,20 naar 3,60 op dag 1, met cementlekkage en lokaal recidief elk bij 20% (20 patiënten, retrospectief; Wang et al., Br J Radiol 2024). • Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablatie alleen gaf pijnverlichting bij 69% na 4 weken (Torabi et al., Skeletal Radiol 2025). • Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024). • Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; Stokes et al., CVIR Oncology 2025…",
+      "en": "Pain after cryoablation: in MOTION (prospective, multicentre, 65 treated patients, mostly rib and pelvis) the worst pain score fell by 2.61 points at 8 weeks and 92% (59 of 64) achieved palliation; pain recurred in 56.3% (Jennings et al., Radiol Imaging Cancer 2021). • Ablation with cement: pain score 7.60 before, 3.30 at day 1 and 1.62 at 6 months, major complications 4% (meta-analysis, 21 studies, 661 cases; Matsumoto et al., Int J Clin Oncol 2024). • Pelvis: after embolisation, RFA and cementoplasty for renal cell carcinoma the median VAS fell from 7 to 3 at discharge and 2 at 6 months, with narcotic use halved in 77% (52 patients, prospective registry; Pellerin et al., Cardiovasc Intervent Radiol 2014); after microwave with osteoplasty VAS 7.20 to 3.60 at day 1, with cement leakage and local recurrence each in 20% (20 patients, retrospective; Wang et al., Br J Radiol 2024). • By technique: mean pain reduction 49% after RFA, 54% after cryoablation and 48% after microwave, adverse events 4.9%, 9.6% and 48.9% (54 studies, not pooled; Yao et al., J Vasc Interv Radiol 2024); stand-alone cryoablation gave pain relief in 69% at 4 weeks (Torabi et al., Skeletal Radiol 2025). • Local control in oligometastases: pooled 65% per lesion (95% CI 51 to 78%; 17 single-arm studies, I² 89.3%) after curative-intent ablation (Leporace et al., Radiol Med 2024). • Safety: serious adverse events in 4.6% (3 of 65) in MOTION, including one frostbite injury that led to amputation; with thermoprotection complications in 4% after cryoablation and 3.4% after RFA (364 ablations; Stokes et al., CVIR …"
+     }
+    }
+   ],
+   "reden": "Archiefronde werker 4 (bot-ablatie): 41 items beoordeeld, 4 opgenomen (RCT cryoablatie/zoledroninezuur, RFA tegen cryo, RFA plus RT tegen RT, bekkenregister RCC), vergelijkingen en bl genuanceerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Management of painful pelvic bone metastasis of renal cell carcinoma using embolization, radio-frequency ablation, and cementoplasty: a prospective evaluation of efficacy and safety",
+   "bron": "https://doi.org/10.1007/s00270-013-0740-x",
+   "reden": "Archiefronde werker 4 (bot-ablatie): 41 items beoordeeld, 4 opgenomen (RCT cryoablatie/zoledroninezuur, RFA tegen cryo, RFA plus RT tegen RT, bekkenregister RCC), vergelijkingen en bl genuanceerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "A feasibility study of percutaneous Radiofrequency Ablation followed by Radiotherapy in the management of painful osteolytic bone metastases",
+   "bron": "https://doi.org/10.1007/s00330-011-2133-3",
+   "reden": "Archiefronde werker 4 (bot-ablatie): 41 items beoordeeld, 4 opgenomen (RCT cryoablatie/zoledroninezuur, RFA tegen cryo, RFA plus RT tegen RT, bekkenregister RCC), vergelijkingen en bl genuanceerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Treatment of osteolytic solitary painful osseous metastases with radiofrequency ablation or cryoablation: A retrospective study by propensity analysis",
+   "bron": "https://doi.org/10.3892/ol.2016.4108",
+   "reden": "Archiefronde werker 4 (bot-ablatie): 41 items beoordeeld, 4 opgenomen (RCT cryoablatie/zoledroninezuur, RFA tegen cryo, RFA plus RT tegen RT, bekkenregister RCC), vergelijkingen en bl genuanceerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Cryoablation combined with zoledronic acid in comparison with cryoablation and zoledronic acid alone in the treatment of painful bone metastases",
+   "bron": "https://doi.org/10.3892/etm.2014.1784",
+   "reden": "Archiefronde werker 4 (bot-ablatie): 41 items beoordeeld, 4 opgenomen (RCT cryoablatie/zoledroninezuur, RFA tegen cryo, RFA plus RT tegen RT, bekkenregister RCC), vergelijkingen en bl genuanceerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-ablatie",
    "kort": "Ablatie HCC",
    "type": "tekst",
