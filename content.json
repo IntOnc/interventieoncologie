@@ -9853,6 +9853,49 @@
        "cmp": 0,
        "t": "C"
       }
+     ],
+     [
+      "Stereotactic body radiation therapy vs. radiofrequency ablation in Asian patients with hepatocellular carcinoma",
+      "Journal of Hepatology · 2020",
+      "https://doi.org/10.1016/j.jhep.2020.03.005",
+      "<b>Opzet:</b> retrospectieve multinationale cohortstudie in 7 ziekenhuizen bij 2064 patiënten met niet-resectabel HCC: 1568 na RFA en 496 na SBRT; 56,5% had een recidief, meestal na TACE (44,8%). Propensity score matching (313 per groep). <b>Resultaten:</b> de SBRT-groep was bij aanvang ongunstiger (BCLC B of C 65% tegen 16%, mediane tumorgrootte 3,0 tegen 1,9 cm, eerdere leverbehandeling 81% tegen 49%). Na een mediane follow-up van 27,7 maanden cumulatief lokaal recidief na 3 jaar 21,2% na SBRT tegen 27,9% na RFA (p<0,001); gecorrigeerd minder lokaal recidief na SBRT (HR 0,45; in het gematchte cohort HR 0,36). Acute toxiciteit graad 3 of hoger 1,6% tegen 2,6% (p=0,268). <b>Betekenis:</b> de grootste niet-gerandomiseerde vergelijking, ongunstig voor RFA wat lokale controle betreft, in subgroepen bij tumoren tot 3 cm, bij grotere tumoren onder het diafragma en na TACE. Een heterogene populatie met veel recidieven, en het abstract rapporteert geen overleving; de gerandomiseerde STEREO-trial (Jung et al., J Clin Oncol 2026) is de sterkere bron.",
+      202003,
+      "Kim et al.",
+      {
+       "d": "retro",
+       "n": 2064,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Differences in Survival Between First-Line Radiofrequency Ablation versus Surgery for Early-Stage Hepatocellular Carcinoma: A Population Study Using the Surveillance, Epidemiology, and End Results Database",
+      "Medical Science Monitor · 2020",
+      "https://doi.org/10.12659/msm.921782",
+      "<b>Opzet:</b> retrospectieve populatiestudie in de Amerikaanse SEER-database (2004 tot 2015) bij 839 patiënten met één HCC van 31 tot 50 mm: 339 na RFA en 500 na resectie; propensity score matching, meervoudige imputatie en competing-riskanalyse. <b>Resultaten:</b> na matching 5-jaarsoverleving 37,13% na RFA tegen 63,95% na resectie (p<0,01) en kankerspecifieke overleving 38,29% tegen 64,01% (p<0,01); gecorrigeerde subdistributie-HR voor resectie 0,642 (95% BI 0,514 tot 0,801). <b>Betekenis:</b> een ongunstige uitkomst voor RFA bij een tumor van 3 tot 5 cm in een Westers register. Het abstract noemt niet op welke kenmerken is gematcht; selectie van patiënten met een slechtere leverfunctie voor RFA kan een groot deel van het verschil verklaren.",
+      202005,
+      "Lin et al.",
+      {
+       "d": "retro",
+       "n": 839,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Microwave ablation shows similar survival outcomes compared with surgical resection for hepatocellular carcinoma between 3 and 5 cm",
+      "International Journal of Hyperthermia · 2020",
+      "https://doi.org/10.1080/02656736.2020.1849825",
+      "<b>Opzet:</b> retrospectieve vergelijking met propensity score matching bij 197 patiënten met een HCC van 3 tot 5 cm (2010 tot 2017): microwave-ablatie tegen resectie (ChiCTR2000033983). <b>Resultaten:</b> 1-, 3- en 5-jaarsoverleving 90,3%, 79,7% en 65,5% na microwave tegen 96,7%, 88,6% en 71% na resectie (p=0,457); progressievrije overleving 63,6%, 36,8% en 32,7% tegen 74,2%, 41,9% en 35,5% (p=0,397). Minder complicaties (55% tegen 78,8%; p=0,041) en een kortere opname (8 tegen 15 dagen; p<0,001) na microwave. <b>Betekenis:</b> geen significant verschil in overleving bij 3 tot 5 cm, met minder belasting na microwave. Klein en niet gerandomiseerd; het ontbreken van een significant verschil is geen bewijs van gelijkwaardigheid, en de getallen liggen alle in het voordeel van resectie.",
+      202012,
+      "Zheng et al.",
+      {
+       "d": "retro",
+       "n": 197,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -9990,7 +10033,7 @@
        },
        "ablatie|radiotherapie": {
         "k": "SBRT was gerandomiseerd non-inferieur aan RFA; niet-gerandomiseerde studies wijzen op minder lokaal recidief na radiotherapie, bij gelijke of betere overleving na ablatie.",
-        "l": "Lokale progressievrije overleving na 2 jaar 89,7% na RFA tegen 92,0% na SBRT (STEREO; Jung et al., J Clin Oncol 2026). Meta-analyse van 12 niet-gerandomiseerde studies: minder lokaal recidief na radiotherapie (OR 0,36; Bae et al., Clin Mol Hepatol 2026); gewogen cohort aHR 0,30 (Hepatol Commun 2023). IRE tegen SBRT: lokaal recidief na 3 jaar 14,2% tegen 30,5% (Xu et al., JHEP Rep 2026).",
+        "l": "Lokale progressievrije overleving na 2 jaar 89,7% na RFA tegen 92,0% na SBRT (STEREO; Jung et al., J Clin Oncol 2026). Meta-analyse van 12 niet-gerandomiseerde studies: minder lokaal recidief na radiotherapie (OR 0,36; Bae et al., Clin Mol Hepatol 2026); gewogen cohort aHR 0,30 (Hepatol Commun 2023). In een multinationaal Aziatisch cohort lokaal recidief na 3 jaar 21,2% na SBRT tegen 27,9% na RFA (gematcht HR 0,36), met grotere en vaker voorbehandelde tumoren in de SBRT-groep (Kim et al., J Hepatol 2020). IRE tegen SBRT: lokaal recidief na 3 jaar 14,2% tegen 30,5% (Xu et al., JHEP Rep 2026).",
         "o": "Na 2 jaar in beide armen boven 94% (Jung et al., J Clin Oncol 2026); geen verschil in de meta-analyse (HR 1,24; p=0,291; Bae et al., Clin Mol Hepatol 2026); in het gewogen cohort hogere sterfte na SBRT (aHR 2,04), mogelijk door restconfounding (Hepatol Commun 2023).",
         "b": "<span class=\"irplus\">Minder leverfunctieverlies na 3 maanden na ablatie</span> (aOR 2,31 voor SBRT; Hepatol Commun 2023); ernstige toxiciteit niet verschillend (Bae et al., Clin Mol Hepatol 2026). RFA was in STEREO bij 20,2% technisch niet uitvoerbaar, SBRT bij 2,2%.",
         "n": "Eén fase 3-RCT bij niet-resectabele tumoren van 1 tot 3 cm; de overige vergelijkingen zijn niet gerandomiseerd."
@@ -10028,6 +10071,11 @@
         "m": "Recidiefvrije overleving bij 3 tot 5 cm",
         "g": "2,0 jaar",
         "b": "Tegen 3,6 jaar na resectie, totale overleving niet verschillend; gematcht (Kariyama et al., J Liver Cancer 2023)"
+       },
+       {
+        "m": "5-jaarsoverleving na RFA bij 3,1 tot 5 cm",
+        "g": "37,13%",
+        "b": "Tegen 63,95% na resectie in een Amerikaans register (839 patiënten, gematcht; selectie kan meespelen; Lin et al., Med Sci Monit 2020). Met microwave 65,5% tegen 71% (p=0,457; Zheng et al., Int J Hyperthermia 2020)"
        }
       ],
       "vgl_sam": {
@@ -10186,7 +10234,10 @@
      "doi.org/10.3748/wjg.v27.i18.2205": "klein",
      "doi.org/10.1007/s00330-020-07571-5": "alg",
      "doi.org/10.1001/jamaoncol.2019.4477": "recidief",
-     "doi.org/10.1097/md.0000000000020321": "klein"
+     "doi.org/10.1097/md.0000000000020321": "klein",
+     "doi.org/10.1016/j.jhep.2020.03.005": "klein",
+     "doi.org/10.12659/msm.921782": "groot",
+     "doi.org/10.1080/02656736.2020.1849825": "groot"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Recidiefvrije overleving mediaan 3,0 jaar na RFA tegen 3,5 jaar na resectie (HR 0,92; p=0,58); <span class=\"irplus\">opname mediaan 10 tegen 17 dagen</span>.",
@@ -10247,7 +10298,10 @@
      "doi.org/10.3748/wjg.v27.i18.2205": "Ouder dan 70 jaar, tien Europese centra: 5-jaarsoverleving 41% tegen 76% na resectie (p=0,001); <span class=\"irplus\">ernstige complicaties 1% tegen 11%</span>, opname 2 tegen 7 dagen.",
      "doi.org/10.1007/s00330-020-07571-5": "Perivasculair tot 3 cm: <span class=\"irplus\">lokale tumorprogressie na 5 jaar 8,4% na microwave tegen 24,3% na RFA</span> (p=0,030), alleen bij periportale ligging; overleving niet verschillend (p=0,600).",
      "doi.org/10.1001/jamaoncol.2019.4477": "Vroeg recidief na resectie: 5-jaarsoverleving 38,5% na RFA tegen 43,6% na herhaalde resectie (p=0,17); meer lokaal recidief (37,8% tegen 21,7%), <span class=\"irplus\">complicaties 7,3% tegen 22,4%</span>.",
-     "doi.org/10.1097/md.0000000000020321": "32 studies bij een solitair HCC tot 2 cm: hogere sterfte (HR 1,61) en meer recidief (HR 1,75) na RFA; deels ongecorrigeerde hazard ratio's gepoold."
+     "doi.org/10.1097/md.0000000000020321": "32 studies bij een solitair HCC tot 2 cm: hogere sterfte (HR 1,61) en meer recidief (HR 1,75) na RFA; deels ongecorrigeerde hazard ratio's gepoold.",
+     "doi.org/10.1016/j.jhep.2020.03.005": "Lokaal recidief na 3 jaar 21,2% na SBRT tegen 27,9% na RFA; gematcht HR 0,36 in het voordeel van SBRT, bij een ongunstiger SBRT-groep. Toxiciteit graad 3 of hoger 1,6% tegen 2,6%.",
+     "doi.org/10.12659/msm.921782": "Bij één HCC van 31 tot 50 mm 5-jaarsoverleving 37,13% na RFA tegen 63,95% na resectie (gematcht; subdistributie-HR 0,642 voor resectie).",
+     "doi.org/10.1080/02656736.2020.1849825": "5-jaarsoverleving 65,5% na microwave tegen 71% na resectie (p=0,457); <span class=\"irplus\">opname 8 tegen 15 dagen</span>, complicaties 55% tegen 78,8%."
     }
    },
    "en": {
@@ -11392,6 +11446,49 @@
        "cmp": 0,
        "t": "C"
       }
+     ],
+     [
+      "Stereotactic body radiation therapy vs. radiofrequency ablation in Asian patients with hepatocellular carcinoma",
+      "Journal of Hepatology · 2020",
+      "https://doi.org/10.1016/j.jhep.2020.03.005",
+      "<b>Design:</b> retrospective multinational cohort study in 7 hospitals of 2064 patients with unresectable HCC: 1568 after RFA and 496 after SBRT; 56.5% had recurrent tumours, mainly after TACE (44.8%). Propensity score matching (313 per group). <b>Results:</b> the SBRT group had less favourable baseline features (BCLC B or C 65% versus 16%, median tumour size 3.0 versus 1.9 cm, prior liver-directed treatment 81% versus 49%). After a median follow-up of 27.7 months the 3-year cumulative local recurrence was 21.2% after SBRT versus 27.9% after RFA (p<0.001); after adjustment less local recurrence after SBRT (HR 0.45; in the matched cohort HR 0.36). Acute grade 3 or higher toxicity 1.6% versus 2.6% (p=0.268). <b>Meaning:</b> the largest non-randomised comparison, unfavourable for RFA in terms of local control, in subgroups for tumours up to 3 cm, for larger subphrenic tumours and after TACE. A heterogeneous population with many recurrences, and the abstract reports no survival; the randomised STEREO trial (Jung et al., J Clin Oncol 2026) is the stronger source.",
+      202003,
+      "Kim et al.",
+      {
+       "d": "retro",
+       "n": 2064,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Differences in Survival Between First-Line Radiofrequency Ablation versus Surgery for Early-Stage Hepatocellular Carcinoma: A Population Study Using the Surveillance, Epidemiology, and End Results Database",
+      "Medical Science Monitor · 2020",
+      "https://doi.org/10.12659/msm.921782",
+      "<b>Design:</b> retrospective population study in the US SEER database (2004 to 2015) of 839 patients with a single HCC of 31 to 50 mm: 339 after RFA and 500 after resection; propensity score matching, multiple imputation and competing risk analysis. <b>Results:</b> after matching 5-year overall survival 37.13% after RFA versus 63.95% after resection (p<0.01) and cancer-specific survival 38.29% versus 64.01% (p<0.01); adjusted subdistribution HR for resection 0.642 (95% CI 0.514 to 0.801). <b>Meaning:</b> an unfavourable outcome for RFA for a tumour of 3 to 5 cm in a Western registry. The abstract does not state the matching variables; selection of patients with poorer liver function for RFA may explain much of the difference.",
+      202005,
+      "Lin et al.",
+      {
+       "d": "retro",
+       "n": 839,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Microwave ablation shows similar survival outcomes compared with surgical resection for hepatocellular carcinoma between 3 and 5 cm",
+      "International Journal of Hyperthermia · 2020",
+      "https://doi.org/10.1080/02656736.2020.1849825",
+      "<b>Design:</b> retrospective comparison with propensity score matching in 197 patients with HCC of 3 to 5 cm (2010 to 2017): microwave ablation versus resection (ChiCTR2000033983). <b>Results:</b> 1-, 3- and 5-year overall survival 90.3%, 79.7% and 65.5% after microwave versus 96.7%, 88.6% and 71% after resection (p=0.457); progression-free survival 63.6%, 36.8% and 32.7% versus 74.2%, 41.9% and 35.5% (p=0.397). Fewer complications (55% versus 78.8%; p=0.041) and a shorter hospital stay (8 versus 15 days; p<0.001) after microwave. <b>Meaning:</b> no significant difference in survival at 3 to 5 cm, with less burden after microwave. Small and non-randomised; the absence of a significant difference is no proof of equivalence, and all point estimates favour resection.",
+      202012,
+      "Zheng et al.",
+      {
+       "d": "retro",
+       "n": 197,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -11529,7 +11626,7 @@
        },
        "ablatie|radiotherapie": {
         "k": "SBRT was non-inferior to RFA in a randomised trial; non-randomised studies point to less local recurrence after radiotherapy, with equal or better survival after ablation.",
-        "l": "Local progression-free survival at 2 years 89.7% after RFA versus 92.0% after SBRT (STEREO; Jung et al., J Clin Oncol 2026). Meta-analysis of 12 non-randomised studies: less local recurrence after radiotherapy (OR 0.36; Bae et al., Clin Mol Hepatol 2026); weighted cohort aHR 0.30 (Hepatol Commun 2023). IRE versus SBRT: local recurrence at 3 years 14.2% versus 30.5% (Xu et al., JHEP Rep 2026).",
+        "l": "Local progression-free survival at 2 years 89.7% after RFA versus 92.0% after SBRT (STEREO; Jung et al., J Clin Oncol 2026). Meta-analysis of 12 non-randomised studies: less local recurrence after radiotherapy (OR 0.36; Bae et al., Clin Mol Hepatol 2026); weighted cohort aHR 0.30 (Hepatol Commun 2023). In a multinational Asian cohort local recurrence at 3 years was 21.2% after SBRT versus 27.9% after RFA (matched HR 0.36), with larger and more often pretreated tumours in the SBRT group (Kim et al., J Hepatol 2020). IRE versus SBRT: local recurrence at 3 years 14.2% versus 30.5% (Xu et al., JHEP Rep 2026).",
         "o": "At 2 years above 94% in both arms (Jung et al., J Clin Oncol 2026); no difference in the meta-analysis (HR 1.24; p=0.291; Bae et al., Clin Mol Hepatol 2026); in the weighted cohort higher mortality after SBRT (aHR 2.04), possibly due to residual confounding (Hepatol Commun 2023).",
         "b": "<span class=\"irplus\">Less loss of liver function at 3 months after ablation</span> (aOR 2.31 for SBRT; Hepatol Commun 2023); severe toxicity not different (Bae et al., Clin Mol Hepatol 2026). In STEREO RFA was technically not feasible in 20.2%, SBRT in 2.2%.",
         "n": "One phase 3 RCT in unresectable tumours of 1 to 3 cm; the other comparisons are not randomised."
@@ -11567,6 +11664,11 @@
         "m": "Recurrence-free survival at 3 to 5 cm",
         "g": "2.0 years",
         "b": "Versus 3.6 years after resection, overall survival not different; matched (Kariyama et al., J Liver Cancer 2023)"
+       },
+       {
+        "m": "5-year survival after RFA at 3.1 to 5 cm",
+        "g": "37.13%",
+        "b": "Versus 63.95% after resection in a US registry (839 patients, matched; selection may contribute; Lin et al., Med Sci Monit 2020). With microwave 65.5% versus 71% (p=0.457; Zheng et al., Int J Hyperthermia 2020)"
        }
       ],
       "vgl_sam": {
@@ -11725,7 +11827,10 @@
      "doi.org/10.3748/wjg.v27.i18.2205": "klein",
      "doi.org/10.1007/s00330-020-07571-5": "alg",
      "doi.org/10.1001/jamaoncol.2019.4477": "recidief",
-     "doi.org/10.1097/md.0000000000020321": "klein"
+     "doi.org/10.1097/md.0000000000020321": "klein",
+     "doi.org/10.1016/j.jhep.2020.03.005": "klein",
+     "doi.org/10.12659/msm.921782": "groot",
+     "doi.org/10.1080/02656736.2020.1849825": "groot"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Median recurrence-free survival 3.0 years after RFA versus 3.5 years after resection (HR 0.92; p=0.58); <span class=\"irplus\">median stay 10 versus 17 days</span>.",
@@ -11786,7 +11891,10 @@
      "doi.org/10.3748/wjg.v27.i18.2205": "Older than 70, ten European centres: 5-year survival 41% versus 76% after resection (p=0.001); <span class=\"irplus\">severe complications 1% versus 11%</span>, stay 2 versus 7 days.",
      "doi.org/10.1007/s00330-020-07571-5": "Perivascular up to 3 cm: <span class=\"irplus\">local tumour progression at 5 years 8.4% after microwave versus 24.3% after RFA</span> (p=0.030), only for a periportal location; survival not different (p=0.600).",
      "doi.org/10.1001/jamaoncol.2019.4477": "Early recurrence after resection: 5-year survival 38.5% after RFA versus 43.6% after repeat resection (p=0.17); more local recurrence (37.8% versus 21.7%), <span class=\"irplus\">complications 7.3% versus 22.4%</span>.",
-     "doi.org/10.1097/md.0000000000020321": "32 studies in solitary HCC up to 2 cm: higher mortality (HR 1.61) and more recurrence (HR 1.75) after RFA; partly unadjusted hazard ratios pooled."
+     "doi.org/10.1097/md.0000000000020321": "32 studies in solitary HCC up to 2 cm: higher mortality (HR 1.61) and more recurrence (HR 1.75) after RFA; partly unadjusted hazard ratios pooled.",
+     "doi.org/10.1016/j.jhep.2020.03.005": "Local recurrence at 3 years 21.2% after SBRT versus 27.9% after RFA; matched HR 0.36 in favour of SBRT, with a less favourable SBRT group. Grade 3 or higher toxicity 1.6% versus 2.6%.",
+     "doi.org/10.12659/msm.921782": "For a single HCC of 31 to 50 mm 5-year survival 37.13% after RFA versus 63.95% after resection (matched; subdistribution HR 0.642 for resection).",
+     "doi.org/10.1080/02656736.2020.1849825": "5-year survival 65.5% after microwave versus 71% after resection (p=0.457); <span class=\"irplus\">hospital stay 8 versus 15 days</span>, complications 55% versus 78.8%."
     }
    }
   },

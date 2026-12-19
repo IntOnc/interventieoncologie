@@ -3,6 +3,120 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "tekst",
+   "wat": "Vena porta-embolisatie (PVE)",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Portal Vein Embolization Followed by Right-Side Hemihepatectomy for Hepatocellular Carcinoma Patients: A Japanese Multi-Institutional Study",
+     "bron": "https://doi.org/10.1016/j.jamcollsurg.2016.03.023"
+    },
+    {
+     "wat": "Left-liver hypertrophy after therapeutic right-liver radioembolization is substantial but less than after portal vein embolization",
+     "bron": "https://doi.org/10.1002/hep.26947"
+    },
+    {
+     "wat": "Analysis of the efficacy of portal vein embolization for patients with extensive liver malignancy and very low future liver remnant volume, including a comparison with the associating liver partition with portal vein ligation for staged hepatectomy approach",
+     "bron": "https://doi.org/10.1016/j.jamcollsurg.2013.03.004"
+    },
+    {
+     "wat": "Chemotherapy after portal vein embolization to protect against tumor growth during liver hypertrophy before hepatectomy",
+     "bron": "https://doi.org/10.1001/jamasurg.2013.2126"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Resectie bij 76% van de patiënten na PVE (2335 patiënten), tegen historische resectiepercentages van 20 tot 30% zonder PVE (Huang et al., J Cancer 2021). • FLR-toename van gemiddeld ongeveer 10% (absoluut levervolume) na PVE (Huang et al., J Cancer 2021). Het embolisatiemateriaal telt: in de gerandomiseerde BestFLR-trial (60 patiënten, één centrum) gaf NBCA met lipiodol na 28 dagen meer hypertrofie dan PVA-partikels met coils (57% tegen 37%) en na 14 dagen vaker voldoende groei voor de resectie (87% tegen 53%) (Luz et al., Radiology 2021); in een meta-analyse van PVE met NBCA (607 patiënten) waren er ernstige complicaties bij 3,13% (Wajswol et al., CVIR 2018). • Lage complicatiekans (10,6%), doorgaans mild en conservatief te behandelen, zonder PVE-gerelateerde mortaliteit (Huang et al., J Cancer 2021). • Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025). Tegenover ALPPS (8 Franse centra, 209 patiënten, retrospectief) volgde na LVD minder vaak een geslaagde resectie (72,6% tegen 90,6%; p90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% (7 van 86) en leverfalen graad B/C 22% (Korenblik et al., Lancet Reg Health Eur 2025). • PVE tegen ALPPS (meta-analyse van 24 retrospectieve studies, 1263 patiënten, overwegend ernstig risico op bias): ALPPS gaf een snellere groei en vaker voltooiing van…",
+      "en": "Resection in 76% of patients after PVE (2335 patients), versus historical resection rates of 20 to 30% without PVE (Huang et al., J Cancer 2021). • FLR increase of on average about 10% (absolute liver volume) after PVE (Huang et al., J Cancer 2021). The embolic material matters: in the randomised BestFLR trial (60 patients, single centre) NBCA with iodized oil gave more hypertrophy at 28 days than PVA particles with coils (57% versus 37%) and more often sufficient growth for resection at 14 days (87% versus 53%) (Luz et al., Radiology 2021); in a meta-analysis of PVE with NBCA (607 patients) major complications occurred in 3.13% (Wajswol et al., CVIR 2018). • Low complication rate (10.6%), usually mild and managed conservatively, with no PVE-related mortality (Huang et al., J Cancer 2021). • Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025). Against ALPPS (8 French centres, 209 patients, retrospective) successful resection was less frequent after LVD (72.6% versus 90.6%; p90% (86 of 96), but 90-day mortality after resection 8% (7 of 86) and grade B/C liver failure 22% (Korenblik et al., Lancet Reg Health Eur 2025). • PVE versus ALPPS (meta-analysis of 24 retrospective studies, 1263 patients, mostly at serious risk of bias): ALPPS gave faster growth and more hepatectomy completion (OR 13.75)…"
+     },
+     "nieuw": {
+      "nl": "Resectie bij 76% van de patiënten na PVE (2335 patiënten), tegen historische resectiepercentages van 20 tot 30% zonder PVE (Huang et al., J Cancer 2021). • FLR-toename van gemiddeld ongeveer 10% (absoluut levervolume) na PVE (Huang et al., J Cancer 2021). Het embolisatiemateriaal telt: in de gerandomiseerde BestFLR-trial (60 patiënten, één centrum) gaf NBCA met lipiodol na 28 dagen meer hypertrofie dan PVA-partikels met coils (57% tegen 37%) en na 14 dagen vaker voldoende groei voor de resectie (87% tegen 53%) (Luz et al., Radiology 2021); in een meta-analyse van PVE met NBCA (607 patiënten) waren er ernstige complicaties bij 3,13% (Wajswol et al., CVIR 2018). • Lage complicatiekans (10,6%), doorgaans mild en conservatief te behandelen, zonder PVE-gerelateerde mortaliteit (Huang et al., J Cancer 2021). In een eerdere systematische review (44 studies, 1791 patiënten) was PVE technisch geslaagd bij 99,3%, met ernstige complicaties bij 2,5% en een mortaliteit van 0,1% (van Lienden et al., CVIR 2013). • Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025). Tegenover ALPPS (8 Franse centra, 209 patiënten, retrospectief) volgde na LVD minder vaak een geslaagde resectie (72,6% tegen 90,6%; p90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% (7 van 86) en leverfalen graad B/C 22% (Korenblik et al…",
+      "en": "Resection in 76% of patients after PVE (2335 patients), versus historical resection rates of 20 to 30% without PVE (Huang et al., J Cancer 2021). • FLR increase of on average about 10% (absolute liver volume) after PVE (Huang et al., J Cancer 2021). The embolic material matters: in the randomised BestFLR trial (60 patients, single centre) NBCA with iodized oil gave more hypertrophy at 28 days than PVA particles with coils (57% versus 37%) and more often sufficient growth for resection at 14 days (87% versus 53%) (Luz et al., Radiology 2021); in a meta-analysis of PVE with NBCA (607 patients) major complications occurred in 3.13% (Wajswol et al., CVIR 2018). • Low complication rate (10.6%), usually mild and managed conservatively, with no PVE-related mortality (Huang et al., J Cancer 2021). In an earlier systematic review (44 studies, 1791 patients), PVE was technically successful in 99.3%, with major complications in 2.5% and mortality of 0.1% (van Lienden et al., CVIR 2013). • Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025). Against ALPPS (8 French centres, 209 patients, retrospective) successful resection was less frequent after LVD (72.6% versus 90.6%; p90% (86 of 96), but 90-day mortality after resection 8% (7 of 86) and grade B/C liver failure 22% (Korenblik et al., Lancet Reg Health…"
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Bij ongeveer 24% volgt geen resectie, door onvoldoende hypertrofie, tumorprogressie of extrahepatische spreiding (Huang et al., J Cancer 2021). • De wachttijd tot hypertrofie (meestal 3 tot 6 weken) kan tumorprogressie toelaten; soms is chemo-embolisatie of systeemtherapie in het interval nodig. • PVE behandelt de tumor niet; het is uitsluitend voorbereiding op resectie. Dat de hypertrofie recidief bevordert, werd in een meta-analyse van zes niet-gerandomiseerde studies bij colorectale levermetastasen (668 patiënten) niet bevestigd: intrahepatisch recidief OR 0,78 (95%-BI 0,42 tot 1,44) (Giglio et al., Ann Surg Oncol 2016). • Onvoldoende hypertrofie komt vaker voor bij cirrose, diabetes of na uitgebreide chemotherapie. • De evidence berust op cohorten en meta-analyses, niet op grote gerandomiseerde trials (DRAGON 1 was eenarmig; de gerandomiseerde DRAGON 2-trial loopt).",
+      "en": "About 24% do not proceed to resection, due to insufficient hypertrophy, tumour progression or extrahepatic spread (Huang et al., J Cancer 2021). • The waiting time for hypertrophy (usually 3 to 6 weeks) can allow tumour progression; chemoembolization or systemic therapy in the interval is sometimes needed. • PVE does not treat the tumour; it is solely preparation for resection. That hypertrophy promotes recurrence was not confirmed in a meta-analysis of six non-randomised studies in colorectal liver metastases (668 patients): hepatic recurrence OR 0.78 (95% CI 0.42 to 1.44) (Giglio et al., Ann Surg Oncol 2016). • Insufficient hypertrophy is more common with cirrhosis, diabetes or after extensive chemotherapy. • The evidence rests on cohorts and meta-analyses, not large randomised trials (DRAGON 1 was single-arm; the randomised DRAGON 2 trial is ongoing)."
+     },
+     "nieuw": {
+      "nl": "Bij ongeveer 24% volgt geen resectie, door onvoldoende hypertrofie, tumorprogressie of extrahepatische spreiding (Huang et al., J Cancer 2021). • De wachttijd tot hypertrofie (meestal 3 tot 6 weken) kan tumorprogressie toelaten; soms is chemo-embolisatie of systeemtherapie in het interval nodig. Bij colorectale levermetastasen (64 patiënten, 208 laesies, één centrum) progredieerde zonder chemotherapie na PVE ongeveer een derde van de laesies, met chemotherapie 18,9% (p=0,03; per laesie, niet gerandomiseerd) (Fischer et al., JAMA Surg 2013). • PVE behandelt de tumor niet; het is uitsluitend voorbereiding op resectie. Dat de hypertrofie recidief bevordert, werd in een meta-analyse van zes niet-gerandomiseerde studies bij colorectale levermetastasen (668 patiënten) niet bevestigd: intrahepatisch recidief OR 0,78 (95%-BI 0,42 tot 1,44) (Giglio et al., Ann Surg Oncol 2016). Bij HCC waren na PVE en rechter hemihepatectomie de 5-jaars recidiefvrije overleving (36,4% tegen 35,3%) en totale overleving (58,6% tegen 52,8%) vergelijkbaar met directe resectie (148 gematchte paren, alleen geresecteerde patiënten) (Beppu et al., J Am Coll Surg 2016). • Onvoldoende hypertrofie komt vaker voor bij cirrose, diabetes of na uitgebreide chemotherapie. • De evidence berust op cohorten en meta-analyses, niet op grote gerandomiseerde trials (DRAGON 1 was eenarmig; de gerandomiseerde DRAGON 2-trial loopt).",
+      "en": "About 24% do not proceed to resection, due to insufficient hypertrophy, tumour progression or extrahepatic spread (Huang et al., J Cancer 2021). • The waiting time for hypertrophy (usually 3 to 6 weeks) can allow tumour progression; chemoembolization or systemic therapy in the interval is sometimes needed. In colorectal liver metastases (64 patients, 208 lesions, single centre), about one third of lesions progressed without chemotherapy after PVE, versus 18.9% with chemotherapy (p=0.03; per lesion, not randomised) (Fischer et al., JAMA Surg 2013). • PVE does not treat the tumour; it is solely preparation for resection. That hypertrophy promotes recurrence was not confirmed in a meta-analysis of six non-randomised studies in colorectal liver metastases (668 patients): hepatic recurrence OR 0.78 (95% CI 0.42 to 1.44) (Giglio et al., Ann Surg Oncol 2016). In HCC, 5-year recurrence-free survival (36.4% versus 35.3%) and overall survival (58.6% versus 52.8%) after PVE and right hemihepatectomy were comparable to upfront resection (148 matched pairs, resected patients only) (Beppu et al., J Am Coll Surg 2016). • Insufficient hypertrophy is more common with cirrhosis, diabetes or after extensive chemotherapy. • The evidence rests on cohorts and meta-analyses, not large randomised trials (DRAGON 1 was single-arm; the randomised DRAGON 2 trial is ongoing)."
+     }
+    }
+   ],
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Indications for portal vein embolization in perihilar cholangiocarcinoma",
+   "bron": "https://doi.org/10.1002/jhbp.77",
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Portal vein embolization before liver resection: a systematic review",
+   "bron": "https://doi.org/10.1007/s00270-012-0440-y",
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Chemotherapy after portal vein embolization to protect against tumor growth during liver hypertrophy before hepatectomy",
+   "bron": "https://doi.org/10.1001/jamasurg.2013.2126",
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Analysis of the efficacy of portal vein embolization for patients with extensive liver malignancy and very low future liver remnant volume, including a comparison with the associating liver partition with portal vein ligation for staged hepatectomy approach",
+   "bron": "https://doi.org/10.1016/j.jamcollsurg.2013.03.004",
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Left-liver hypertrophy after therapeutic right-liver radioembolization is substantial but less than after portal vein embolization",
+   "bron": "https://doi.org/10.1002/hep.26947",
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Portal Vein Embolization Followed by Right-Side Hemihepatectomy for Hepatocellular Carcinoma Patients: A Japanese Multi-Institutional Study",
+   "bron": "https://doi.org/10.1016/j.jamcollsurg.2016.03.023",
+   "reden": "Archiefronde pve: 40 niveau-A-items 2016 tot 2007 beoordeeld, 6 opgenomen (Beppu, Garlipp, Shindoh, Fischer, van Lienden, Higuchi), 4 tekstwijzigingen in results en lim (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "bot-ablatie",
    "kort": "Ablatie bot",
    "type": "toegevoegd",
@@ -7645,120 +7759,6 @@
    "wat": "Transarterial Chemoembolization Versus Transarterial Radioembolization in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis of Real-World and Clinical Trial Evidence",
    "bron": "https://doi.org/10.3390/cancers18121985",
    "reden": "Archiefronde hcc-tare: 41 beoordeeld, 5 opgenomen (MaVI-meta-analyse, UTMD-RCT, TARE tegen atezolizumab-bevacizumab bij PVTT, SIRT plus ICI meta-analyse, TARE tegen TACE meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "tekst",
-   "wat": "Thermale ablatie bij colorectale levermetastasen",
-   "velden": [
-    "results",
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Long-Term Oncological Outcomes After Laparoscopic Resection and Thermal Ablation of Colorectal Liver Metastases Within a Parenchyma-Sparing Strategy",
-     "bron": "https://doi.org/10.1245/s10434-026-19621-1"
-    },
-    {
-     "wat": "Radiofrequency ablation combined with systemic therapy versus systemic therapy alone for unresectable colorectal liver metastases: a systematic review and meta-analysis",
-     "bron": "https://doi.org/10.1097/MS9.0000000000005518"
-    },
-    {
-     "wat": "Repeat Hepatectomy Versus Thermal Ablation for Intrahepatic Recurrence After Resection of Colorectal Liver Metastases: A Propensity-adjusted Analysis With Multiple Imputation",
-     "bron": "https://doi.org/10.21873/anticanres.18372"
-    },
-    {
-     "wat": "The local efficacy of microwave ablation versus surgical resection for subcapsular colorectal liver metastases",
-     "bron": "https://doi.org/10.1016/j.ejso.2026.111814"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm).",
-      "en": "Local control strongly depends on an adequate ablation margin (≥5 to 10 mm)."
-     },
-     "nieuw": {
-      "nl": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm). • In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele beoordeling (p30 maanden met versus 48 maanden zonder restweefsel (p=0,009).",
-      "en": "Local control strongly depends on an adequate ablation margin (≥5 to 10 mm). • In the randomised phase 2 COVER-ALL trial, software-based margin assessment gave a mean minimal ablative margin of 5.9 mm versus 2.2 mm with visual assessment (p30 months with versus 48 months without residual tumour (p=0.009)."
-     }
-    },
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Boven ongeveer 3 cm neemt het lokale recidief toe; voor grotere laesies heeft resectie meestal de voorkeur. • Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden. • Langetermijndata specifiek voor microwave is nog in opbouw. • COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt.",
-      "en": "Above about 3 cm local recurrence rises; for larger lesions resection is generally preferred. • Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here. • Long-term data specific to microwave is still building. • COLLISION stopped early at interim analysis; longer follow-up is ongoing."
-     },
-     "nieuw": {
-      "nl": "Boven ongeveer 3 cm neemt het lokale recidief toe; voor grotere laesies heeft resectie meestal de voorkeur. • Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden. • Bij uitpuilende (protruding) subcapsulaire metastasen gaf resectie in een retrospectieve gematchte studie een betere lokale-progressievrije overleving dan microwave-ablatie (p=0,037); over alle subcapsulaire metastasen samen was er geen verschil (p=0,374). • Langetermijndata specifiek voor microwave is nog in opbouw. • COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt.",
-      "en": "Above about 3 cm local recurrence rises; for larger lesions resection is generally preferred. • Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here. • For protruding subcapsular metastases, resection gave better local tumour progression-free survival than microwave ablation in a retrospective matched study (p=0.037); across all subcapsular metastases there was no difference (p=0.374). • Long-term data specific to microwave is still building. • COLLISION stopped early at interim analysis; longer follow-up is ongoing."
-     }
-    }
-   ],
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Prognostic Comparison of Complete vs. Incomplete Radiofrequency Ablation for Colorectal Liver Metastases: A Multicenter Prospective Study",
-   "bron": "https://doi.org/10.1002/cam4.70735",
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Software-based versus visual assessment of the minimal ablative margin in patients with liver tumours undergoing percutaneous thermal ablation (COVER-ALL): a randomised phase 2 trial",
-   "bron": "https://doi.org/10.1016/S2468-1253(25)00024-X",
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "The local efficacy of microwave ablation versus surgical resection for subcapsular colorectal liver metastases",
-   "bron": "https://doi.org/10.1016/j.ejso.2026.111814",
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Repeat Hepatectomy Versus Thermal Ablation for Intrahepatic Recurrence After Resection of Colorectal Liver Metastases: A Propensity-adjusted Analysis With Multiple Imputation",
-   "bron": "https://doi.org/10.21873/anticanres.18372",
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Radiofrequency ablation combined with systemic therapy versus systemic therapy alone for unresectable colorectal liver metastases: a systematic review and meta-analysis",
-   "bron": "https://doi.org/10.1097/MS9.0000000000005518",
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Long-Term Oncological Outcomes After Laparoscopic Resection and Thermal Ablation of Colorectal Liver Metastases Within a Parenchyma-Sparing Strategy",
-   "bron": "https://doi.org/10.1245/s10434-026-19621-1",
-   "reden": "Archiefronde crc-ablatie: 40 niveau-A-items beoordeeld, 6 opgenomen, 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
