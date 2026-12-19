@@ -3,6 +3,120 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "tekst",
+   "wat": "Vena porta-embolisatie (PVE)",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "BestFLR Trial: Liver Regeneration at CT before Major Hepatectomies for Liver Cancer-A Randomized Controlled Trial Comparing Portal Vein Embolization with N-Butyl-Cyanoacrylate Plus Iodized Oil versus Polyvinyl Alcohol Particles Plus Coils",
+     "bron": "https://doi.org/10.1148/radiol.2021204055"
+    },
+    {
+     "wat": "Associating liver partition and portal vein ligation for staged hepatectomy versus sequential transarterial chemoembolization and portal vein embolization in staged hepatectomy for HBV-related hepatocellular carcinoma: a randomized comparative study",
+     "bron": "https://doi.org/10.21037/hbsn-20-264"
+    },
+    {
+     "wat": "Liver Venous Deprivation or Associating Liver Partition and Portal Vein Ligation for Staged Hepatectomy?: A Retrospective Multicentric Study",
+     "bron": "https://doi.org/10.1097/sla.0000000000005121"
+    },
+    {
+     "wat": "Oncological Outcomes of Major Liver Resection Following Portal Vein Embolization: A Systematic Review and Meta-analysis",
+     "bron": "https://doi.org/10.1245/s10434-016-5264-6"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Resectie bij 76% van de patiënten na PVE (2335 patiënten), tegen historische resectiepercentages van 20 tot 30% zonder PVE (Huang et al., J Cancer 2021). • FLR-toename van gemiddeld ongeveer 10% (absoluut levervolume) na PVE (Huang et al., J Cancer 2021). • Lage complicatiekans (10,6%), doorgaans mild en conservatief te behandelen, zonder PVE-gerelateerde mortaliteit (Huang et al., J Cancer 2021). • Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025). • PVE/HVE (DRAGON 1, prospectieve eenarmige trial in 43 centra, colorectale levermetastasen): geen mortaliteit door de embolisatie, resectie bij 90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% (7 van 86) en leverfalen graad B/C 22% (Korenblik et al., Lancet Reg Health Eur 2025). • PVE tegen ALPPS (meta-analyse van 24 retrospectieve studies, 1263 patiënten, overwegend ernstig risico op bias): ALPPS gaf een snellere groei en vaker voltooiing van de hepatectomie (OR 13,75), maar een slechtere ziektevrije overleving na 1 jaar (OR 0,45; p=0,03); LVD groeide sneller dan PVE (Fotiadou et al., HPB 2026). • PVE tegen transarteriële embolisatie (onder meer radio-embolisatie) vóór grote hepatectomie (Amerikaans register, 1240 patiënten, niet gerandomiseerd): ernstig leverfalen na hepatectomie 11,2% versus 9,9% (p=0,695) en ernstige morbiditeit 36,6…",
+      "en": "Resection in 76% of patients after PVE (2335 patients), versus historical resection rates of 20 to 30% without PVE (Huang et al., J Cancer 2021). • FLR increase of on average about 10% (absolute liver volume) after PVE (Huang et al., J Cancer 2021). • Low complication rate (10.6%), usually mild and managed conservatively, with no PVE-related mortality (Huang et al., J Cancer 2021). • Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025). • PVE/HVE (DRAGON 1, prospective single-arm trial in 43 centres, colorectal liver metastases): no embolization-related mortality, resection in 90% (86 of 96), but 90-day mortality after resection 8% (7 of 86) and grade B/C liver failure 22% (Korenblik et al., Lancet Reg Health Eur 2025). • PVE versus ALPPS (meta-analysis of 24 retrospective studies, 1263 patients, mostly at serious risk of bias): ALPPS gave faster growth and more hepatectomy completion (OR 13.75), but worse 1-year disease-free survival (OR 0.45; p=0.03); LVD grew faster than PVE (Fotiadou et al., HPB 2026). • PVE versus transarterial embolization (including radioembolization) before major hepatectomy (US registry, 1240 patients, not randomised): serious post-hepatectomy liver failure 11.2% versus 9.9% (p=0.695) and serious morbidity 36.6% versus 34.3% (p=0.618), not significantly different (Hug…"
+     },
+     "nieuw": {
+      "nl": "Resectie bij 76% van de patiënten na PVE (2335 patiënten), tegen historische resectiepercentages van 20 tot 30% zonder PVE (Huang et al., J Cancer 2021). • FLR-toename van gemiddeld ongeveer 10% (absoluut levervolume) na PVE (Huang et al., J Cancer 2021). Het embolisatiemateriaal telt: in de gerandomiseerde BestFLR-trial (60 patiënten, één centrum) gaf NBCA met lipiodol na 28 dagen meer hypertrofie dan PVA-partikels met coils (57% tegen 37%) en na 14 dagen vaker voldoende groei voor de resectie (87% tegen 53%) (Luz et al., Radiology 2021); in een meta-analyse van PVE met NBCA (607 patiënten) waren er ernstige complicaties bij 3,13% (Wajswol et al., CVIR 2018). • Lage complicatiekans (10,6%), doorgaans mild en conservatief te behandelen, zonder PVE-gerelateerde mortaliteit (Huang et al., J Cancer 2021). • Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025). Tegenover ALPPS (8 Franse centra, 209 patiënten, retrospectief) volgde na LVD minder vaak een geslaagde resectie (72,6% tegen 90,6%; p90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% (7 van 86) en leverfalen graad B/C 22% (Korenblik et al., Lancet Reg Health Eur 2025). • PVE tegen ALPPS (meta-analyse van 24 retrospectieve studies, 1263 patiënten, overwegend ernstig risico op bias): ALPPS gaf een snellere groei en vaker voltooiing van…",
+      "en": "Resection in 76% of patients after PVE (2335 patients), versus historical resection rates of 20 to 30% without PVE (Huang et al., J Cancer 2021). • FLR increase of on average about 10% (absolute liver volume) after PVE (Huang et al., J Cancer 2021). The embolic material matters: in the randomised BestFLR trial (60 patients, single centre) NBCA with iodized oil gave more hypertrophy at 28 days than PVA particles with coils (57% versus 37%) and more often sufficient growth for resection at 14 days (87% versus 53%) (Luz et al., Radiology 2021); in a meta-analysis of PVE with NBCA (607 patients) major complications occurred in 3.13% (Wajswol et al., CVIR 2018). • Low complication rate (10.6%), usually mild and managed conservatively, with no PVE-related mortality (Huang et al., J Cancer 2021). • Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025). Against ALPPS (8 French centres, 209 patients, retrospective) successful resection was less frequent after LVD (72.6% versus 90.6%; p90% (86 of 96), but 90-day mortality after resection 8% (7 of 86) and grade B/C liver failure 22% (Korenblik et al., Lancet Reg Health Eur 2025). • PVE versus ALPPS (meta-analysis of 24 retrospective studies, 1263 patients, mostly at serious risk of bias): ALPPS gave faster growth and more hepatectomy completion (OR 13.75)…"
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Bij ongeveer 24% volgt geen resectie, door onvoldoende hypertrofie, tumorprogressie of extrahepatische spreiding (Huang et al., J Cancer 2021). • De wachttijd tot hypertrofie (meestal 3 tot 6 weken) kan tumorprogressie toelaten; soms is chemo-embolisatie of systeemtherapie in het interval nodig. • PVE behandelt de tumor niet; het is uitsluitend voorbereiding op resectie. • Onvoldoende hypertrofie komt vaker voor bij cirrose, diabetes of na uitgebreide chemotherapie. • De evidence berust op cohorten en meta-analyses, niet op grote gerandomiseerde trials (DRAGON 1 was eenarmig; de gerandomiseerde DRAGON 2-trial loopt).",
+      "en": "About 24% do not proceed to resection, due to insufficient hypertrophy, tumour progression or extrahepatic spread (Huang et al., J Cancer 2021). • The waiting time for hypertrophy (usually 3 to 6 weeks) can allow tumour progression; chemoembolization or systemic therapy in the interval is sometimes needed. • PVE does not treat the tumour; it is solely preparation for resection. • Insufficient hypertrophy is more common with cirrhosis, diabetes or after extensive chemotherapy. • The evidence rests on cohorts and meta-analyses, not large randomised trials (DRAGON 1 was single-arm; the randomised DRAGON 2 trial is ongoing)."
+     },
+     "nieuw": {
+      "nl": "Bij ongeveer 24% volgt geen resectie, door onvoldoende hypertrofie, tumorprogressie of extrahepatische spreiding (Huang et al., J Cancer 2021). • De wachttijd tot hypertrofie (meestal 3 tot 6 weken) kan tumorprogressie toelaten; soms is chemo-embolisatie of systeemtherapie in het interval nodig. • PVE behandelt de tumor niet; het is uitsluitend voorbereiding op resectie. Dat de hypertrofie recidief bevordert, werd in een meta-analyse van zes niet-gerandomiseerde studies bij colorectale levermetastasen (668 patiënten) niet bevestigd: intrahepatisch recidief OR 0,78 (95%-BI 0,42 tot 1,44) (Giglio et al., Ann Surg Oncol 2016). • Onvoldoende hypertrofie komt vaker voor bij cirrose, diabetes of na uitgebreide chemotherapie. • De evidence berust op cohorten en meta-analyses, niet op grote gerandomiseerde trials (DRAGON 1 was eenarmig; de gerandomiseerde DRAGON 2-trial loopt).",
+      "en": "About 24% do not proceed to resection, due to insufficient hypertrophy, tumour progression or extrahepatic spread (Huang et al., J Cancer 2021). • The waiting time for hypertrophy (usually 3 to 6 weeks) can allow tumour progression; chemoembolization or systemic therapy in the interval is sometimes needed. • PVE does not treat the tumour; it is solely preparation for resection. That hypertrophy promotes recurrence was not confirmed in a meta-analysis of six non-randomised studies in colorectal liver metastases (668 patients): hepatic recurrence OR 0.78 (95% CI 0.42 to 1.44) (Giglio et al., Ann Surg Oncol 2016). • Insufficient hypertrophy is more common with cirrhosis, diabetes or after extensive chemotherapy. • The evidence rests on cohorts and meta-analyses, not large randomised trials (DRAGON 1 was single-arm; the randomised DRAGON 2 trial is ongoing)."
+     }
+    }
+   ],
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Portal Vein Embolization Utilizing N-Butyl Cyanoacrylate for Contralateral Lobe Hypertrophy Prior to Liver Resection: A Systematic Review and Meta-Analysis",
+   "bron": "https://doi.org/10.1007/s00270-018-1964-6",
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Systematic Reviews and Meta-Analyses of Portal Vein Embolization, Associated Liver Partition and Portal Vein Ligation, and Radiation Lobectomy Outcomes in Hepatocellular Carcinoma Patients",
+   "bron": "https://doi.org/10.1007/s11912-021-01075-1",
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Oncological Outcomes of Major Liver Resection Following Portal Vein Embolization: A Systematic Review and Meta-analysis",
+   "bron": "https://doi.org/10.1245/s10434-016-5264-6",
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Liver Venous Deprivation or Associating Liver Partition and Portal Vein Ligation for Staged Hepatectomy?: A Retrospective Multicentric Study",
+   "bron": "https://doi.org/10.1097/sla.0000000000005121",
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Associating liver partition and portal vein ligation for staged hepatectomy versus sequential transarterial chemoembolization and portal vein embolization in staged hepatectomy for HBV-related hepatocellular carcinoma: a randomized comparative study",
+   "bron": "https://doi.org/10.21037/hbsn-20-264",
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "BestFLR Trial: Liver Regeneration at CT before Major Hepatectomies for Liver Cancer-A Randomized Controlled Trial Comparing Portal Vein Embolization with N-Butyl-Cyanoacrylate Plus Iodized Oil versus Polyvinyl Alcohol Particles Plus Coils",
+   "bron": "https://doi.org/10.1148/radiol.2021204055",
+   "reden": "Archief: pve, 40 niveau-A-items beoordeeld (2022 tot 2016), 6 opgenomen (BestFLR-RCT, RCT ALPPS tegen TACE plus PVE, LVD tegen ALPPS, oncologische meta-analyse, PVE bij HCC, NBCA-meta-analyse), 5 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-tare",
    "kort": "TARE HCC",
    "type": "tekst",
@@ -7574,149 +7688,6 @@
    "wat": "Survival differences between radiofrequency ablation and surgical resection for early hepatocellular carcinoma: a population-based comparative effectiveness study",
    "bron": "https://doi.org/10.1016/j.ejso.2026.112361",
    "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
-   "bron": "https://doi.org/10.1200/JCO-26-01003",
-   "reden": "Dagelijkse scan 2026-12-18: STEREO-trial (SBRT tegen RFA, JCO) naar core hcc-ablatie met results- en alts-regel; nieuwe items long-ablatie, bc-cryo, biopsie, hcc-tare, effusie-drainage en SEER-studie hcc-ablatie"
-  },
-  {
-   "datum": "2026-08-07",
-   "kaart": "lymfocele",
-   "kort": "Lymfocele",
-   "type": "tekst",
-   "wat": "Percutane behandeling van postoperatieve lymfocele",
-   "velden": [
-    "results",
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Percutaneous Sclerotherapy of Postoperative Lymphoceles: A Systematic Review and Meta-analysis of Different Sclerosant Agents",
-     "bron": "https://link.springer.com/article/10.1007/s00270-026-04371-0"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Klinisch succes 97% met percutane drainage alleen en 100% met aanvullende povidonjood-sclerotherapie bij 64 patiënten/70 lymfoceles (CVIR 2013). • OK-432-sclerotherapie: technisch succes 100%, klinisch succes 93% (15/16), geen recidief bij gemiddeld 17 maanden follow-up; één ernstige complicatie (dunnedarmfistel, 7%) (CVIR Endovascular 2022). • Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
-      "en": "Clinical success 97% with percutaneous drainage alone and 100% with added povidone-iodine sclerotherapy in 64 patients/70 lymphoceles (CVIR 2013). • OK-432 sclerotherapy: technical success 100%, clinical success 93% (15/16), no recurrence at a mean 17-month follow-up; one major complication (small-bowel fistula, 7%) (CVIR Endovascular 2022). • Sclerotherapy generally shortens drainage duration and lowers the recurrence risk at high output."
-     },
-     "nieuw": {
-      "nl": "Klinisch succes 97% met percutane drainage alleen en 100% met aanvullende povidonjood-sclerotherapie bij 64 patiënten/70 lymfoceles (CVIR 2013). • OK-432-sclerotherapie: technisch succes 100%, klinisch succes 93% (15/16), geen recidief bij gemiddeld 17 maanden follow-up; één ernstige complicatie (dunnedarmfistel, 7%) (CVIR Endovascular 2022). • Meta-analyse van 16 studies (335 lymfoceles): ethanol toonde als scleroticum de meest consistente resultaten, met klinisch succes 97,4% en recidief 6,7%; milde complicaties bij 12,2% (CVIR 2026). • Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
-      "en": "Clinical success 97% with percutaneous drainage alone and 100% with added povidone-iodine sclerotherapy in 64 patients/70 lymphoceles (CVIR 2013). • OK-432 sclerotherapy: technical success 100%, clinical success 93% (15/16), no recurrence at a mean 17-month follow-up; one major complication (small-bowel fistula, 7%) (CVIR Endovascular 2022). • Meta-analysis of 16 studies (335 lymphoceles): ethanol showed the most consistent results as a sclerosant, with clinical success of 97.4% and recurrence of 6.7%; minor complications in 12.2% (CVIR 2026). • Sclerotherapy generally shortens drainage duration and lowers the recurrence risk at high output."
-     }
-    },
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Het bewijs is retrospectief en uit kleine, single-center series; er zijn geen gerandomiseerde vergelijkingen tussen scleroticumsoorten. • Er kunnen meerdere sclerotherapie-sessies nodig zijn, en de drainageduur kan enkele weken bedragen. • Zeldzame maar ernstige complicaties zijn mogelijk (bijvoorbeeld fistelvorming).",
-      "en": "The evidence is retrospective and from small, single-center series; there are no randomized comparisons between sclerosants. • Multiple sclerotherapy sessions may be needed, and drainage can last several weeks. • Rare but serious complications are possible (e.g. fistula formation)."
-     },
-     "nieuw": {
-      "nl": "Het bewijs is retrospectief en uit kleine, single-center series; een meta-analyse van 16 studies poolt deze, maar gerandomiseerde vergelijkingen tussen scleroticumsoorten ontbreken nog steeds. • Er kunnen meerdere sclerotherapie-sessies nodig zijn, en de drainageduur kan enkele weken bedragen. • Zeldzame maar ernstige complicaties zijn mogelijk (bijvoorbeeld fistelvorming).",
-      "en": "The evidence is retrospective and from small, single-center series; a meta-analysis of 16 studies pools these, but randomized comparisons between sclerosants are still lacking. • Multiple sclerotherapy sessions may be needed, and drainage can last several weeks. • Rare but serious complications are possible (e.g. fistula formation)."
-     }
-    }
-   ],
-   "reden": "Ronde 3: meta-analyses lymfocele en maligne ureterobstructie, chyleuze ascites JVIR 2024, locoregionaal naast systeemtherapie bij HCC (ASO 2026); results- en lim-regels bijgewerkt; TSTENT fase 3; dubbel Cancers-item en em-dashes opgeruimd"
-  },
-  {
-   "datum": "2026-08-07",
-   "kaart": "lymfocele",
-   "kort": "Lymfocele",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Percutaneous Sclerotherapy of Postoperative Lymphoceles: A Systematic Review and Meta-analysis of Different Sclerosant Agents",
-   "bron": "https://link.springer.com/article/10.1007/s00270-026-04371-0",
-   "reden": "Ronde 3: meta-analyses lymfocele en maligne ureterobstructie, chyleuze ascites JVIR 2024, locoregionaal naast systeemtherapie bij HCC (ASO 2026); results- en lim-regels bijgewerkt; TSTENT fase 3; dubbel Cancers-item en em-dashes opgeruimd"
-  },
-  {
-   "datum": "2026-08-07",
-   "kaart": "lymfe-interventies",
-   "kort": "Chyluslekkage",
-   "type": "tekst",
-   "wat": "Lymfatische interventies bij chyluslekkage",
-   "velden": [
-    "results",
-    "alts"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Intranodal Lymphangiography and Embolization for Management of Iatrogenic Chylous Ascites after Oncological Surgery",
-     "bron": "https://doi.org/10.1016/j.jvir.2024.02.015"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen 50% zonder embolisatie (European Radiology 2022, n=45). • Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd lek (CVIR 2018, n=31). • Ernstige complicaties zijn zeldzaam (in beide series één geval).",
-      "en": "Postoperative chylothorax: thoracic duct cannulation 78% antegrade, rising to 93% with retrograde bail-out; clinical success after embolization 89% versus 50% without (European Radiology 2022, n=45). • Refractory chylous ascites: ascites resolved after embolization in 9 of 11 patients with a visible leak (82%); success 76% with versus 21% without a localized leak (CVIR 2018, n=31). • Major complications are rare (one case in each series)."
-     },
-     "nieuw": {
-      "nl": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen 50% zonder embolisatie (European Radiology 2022, n=45). • Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd lek (CVIR 2018, n=31). • Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met een kleinere kans op succes wanneer herhaalprocedures nodig waren (OR 0,16; p=0,012) (JVIR 2024). • Ernstige complicaties zijn zeldzaam (in beide series één geval).",
-      "en": "Postoperative chylothorax: thoracic duct cannulation 78% antegrade, rising to 93% with retrograde bail-out; clinical success after embolization 89% versus 50% without (European Radiology 2022, n=45). • Refractory chylous ascites: ascites resolved after embolization in 9 of 11 patients with a visible leak (82%); success 76% with versus 21% without a localized leak (CVIR 2018, n=31). • Chylous ascites after oncological surgery (n=39): intranodal lymphangiography technically successful in 98% and embolization in 92%; clinical success in 56%, with lower odds of success when repeat procedures were needed (OR 0.16; p=0.012) (JVIR 2024). • Major complications are rare (one case in each series)."
-     }
-    }
-   ],
-   "reden": "Ronde 3: meta-analyses lymfocele en maligne ureterobstructie, chyleuze ascites JVIR 2024, locoregionaal naast systeemtherapie bij HCC (ASO 2026); results- en lim-regels bijgewerkt; TSTENT fase 3; dubbel Cancers-item en em-dashes opgeruimd"
-  },
-  {
-   "datum": "2026-08-07",
-   "kaart": "lymfe-interventies",
-   "kort": "Chyluslekkage",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Intranodal Lymphangiography and Embolization for Management of Iatrogenic Chylous Ascites after Oncological Surgery",
-   "bron": "https://doi.org/10.1016/j.jvir.2024.02.015",
-   "reden": "Ronde 3: meta-analyses lymfocele en maligne ureterobstructie, chyleuze ascites JVIR 2024, locoregionaal naast systeemtherapie bij HCC (ASO 2026); results- en lim-regels bijgewerkt; TSTENT fase 3; dubbel Cancers-item en em-dashes opgeruimd"
-  },
-  {
-   "datum": "2026-08-07",
-   "kaart": "urineweg-drainage",
-   "kort": "Urinewegdrainage",
-   "type": "tekst",
-   "wat": "Percutane urinewegdrainage bij maligne ureterobstructie",
-   "velden": [
-    "results"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant Ureteral Obstruction: A Systematic Review and Meta-Analysis",
-     "bron": "https://doi.org/10.1016/j.urology.2024.05.042"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (CIRSE 2026, SIR-kwaliteitsnormen). • Double J-stent tegenover nefrostomie (meta-analyse, 10 vergelijkende studies): ingreepduur 10,3 minuten korter (95% BI -12,40 tot -8,02; p&lt;0,00001), opnameduur 1,3 dag korter (95% BI -1,69 tot -0,92; p&lt;0,0001) en minder accidentele dislocaties (OR 0,25; 95% BI 0,13-0,48; p&lt;0,0001), zonder verschil in complicaties, creatininedaling, koortsepisodes, ongeplande vervanging of overleving (Gauhar et al., Int Braz J Urol 2022). • Retrograde stentplaatsing mislukt vaak: bij 34,7% van 202 ureters in 164 patiënten met maligne obstructie, met ECOG 2 of hoger (66,7% falen), hydronefrose boven 30 mm (87,5% falen) en blaaswandinvasie als onafhankelijke voorspellers (Wang et al., Oncol Lett 2016). In een groter cohort van 284 patiënten was het faalpercentage per patiënt 14,1%, met graad 4-hydronefrose (HR 4,10) en blaasinvasie (HR 4,78) als voorspellers. • Systematische review van nefrostomie bij maligne obstructie (21 artikelen, 1674 patiënten): gemiddelde overleving na plaatsing 5,6 maanden (spreiding 2 tot 8,5), overlijden tijdens dezelfde opname bij gemiddeld 30,8% (spreiding 12,5 tot 70%), complicatiepercentage 7 tot 87%, en slechts ongeveer de helft van de patiënten bereikte een adequate kwaliteit van leven (New et al., J Clin Med 2021). • Bij pyonefrose treedt septische shock op bij 7 tot 9% op het moment van de nefrostomie; onbehandelde geïnfecteerde obstructie kent een mortalite…",
-      "en": "Technical success of percutaneous nephrostomy in a dilated system approaches 100%; the SIR threshold is 96%, and 80% in a non-dilated system (CIRSE 2026, SIR quality standards). • Double J stent versus nephrostomy (meta-analysis, 10 comparative studies): procedure time 10.3 minutes shorter (95% CI -12.40 to -8.02; p&lt;0.00001), hospital stay 1.3 days shorter (95% CI -1.69 to -0.92; p&lt;0.0001) and fewer accidental dislodgements (OR 0.25; 95% CI 0.13-0.48; p&lt;0.0001), with no difference in complications, creatinine reduction, febrile episodes, unplanned replacement or survival (Gauhar et al., Int Braz J Urol 2022). • Retrograde stenting often fails: in 34.7% of 202 ureters in 164 patients with malignant obstruction, with ECOG 2 or higher (66.7% failure), hydronephrosis above 30 mm (87.5% failure) and bladder wall invasion as independent predictors (Wang et al., Oncol Lett 2016). In a larger cohort of 284 patients the per-patient failure rate was 14.1%, with grade 4 hydronephrosis (HR 4.10) and bladder invasion (HR 4.78) as predictors. • Systematic review of nephrostomy in malignant obstruction (21 articles, 1674 patients): mean survival after placement 5.6 months (range 2 to 8.5), death during the same admission in a mean of 30.8% (range 12.5 to 70%), complication rate 7 to 87%, and only about half of patients achieved an adequate quality of life (New et al., J Clin Med 2021). • In pyonephrosis, septic shock occurs in 7 to 9% at the time of nephrostomy; untreated infected obstruction carries a mortality of up to 19% (CIRSE 2026). • Other major complications of nephrostom…"
-     },
-     "nieuw": {
-      "nl": "Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (CIRSE 2026, SIR-kwaliteitsnormen). • Double J-stent tegenover nefrostomie (meta-analyse, 10 vergelijkende studies): ingreepduur 10,3 minuten korter (95% BI -12,40 tot -8,02; p&lt;0,00001), opnameduur 1,3 dag korter (95% BI -1,69 tot -0,92; p&lt;0,0001) en minder accidentele dislocaties (OR 0,25; 95% BI 0,13-0,48; p&lt;0,0001), zonder verschil in complicaties, creatininedaling, koortsepisodes, ongeplande vervanging of overleving (Gauhar et al., Int Braz J Urol 2022). • De grootste meta-analyse (18 vergelijkende studies, 1228 patienten) bevestigt dit beeld en vult het aan: nefrostomie faalde minder vaak als procedure (p&lt;0,00001) en als definitieve interventie (p=0,0004), de stent bleef superieur voor dislocaties (p=0,003), ingreepduur en opnameduur (beide p&lt;0,00001), zonder verschil in infecties of verstoppingen (Ahmad et al., Urology 2024). • Retrograde stentplaatsing mislukt vaak: bij 34,7% van 202 ureters in 164 patiënten met maligne obstructie, met ECOG 2 of hoger (66,7% falen), hydronefrose boven 30 mm (87,5% falen) en blaaswandinvasie als onafhankelijke voorspellers (Wang et al., Oncol Lett 2016). In een groter cohort van 284 patiënten was het faalpercentage per patiënt 14,1%, met graad 4-hydronefrose (HR 4,10) en blaasinvasie (HR 4,78) als voorspellers. • Systematische review van nefrostomie bij maligne obstructie (21 artikelen, 1674 patiënten): gemiddelde overleving na plaatsing 5,6 maanden (spreiding 2 to…",
-      "en": "Technical success of percutaneous nephrostomy in a dilated system approaches 100%; the SIR threshold is 96%, and 80% in a non-dilated system (CIRSE 2026, SIR quality standards). • Double J stent versus nephrostomy (meta-analysis, 10 comparative studies): procedure time 10.3 minutes shorter (95% CI -12.40 to -8.02; p&lt;0.00001), hospital stay 1.3 days shorter (95% CI -1.69 to -0.92; p&lt;0.0001) and fewer accidental dislodgements (OR 0.25; 95% CI 0.13-0.48; p&lt;0.0001), with no difference in complications, creatinine reduction, febrile episodes, unplanned replacement or survival (Gauhar et al., Int Braz J Urol 2022). • The largest meta-analysis (18 comparative studies, 1228 patients) confirms and extends this picture: nephrostomy failed less often as a procedure (p&lt;0.00001) and as definitive intervention (p=0.0004), while the stent remained superior for displacement (p=0.003), procedure time and length of stay (both p&lt;0.00001), with no difference in infection or blockage rates (Ahmad et al., Urology 2024). • Retrograde stenting often fails: in 34.7% of 202 ureters in 164 patients with malignant obstruction, with ECOG 2 or higher (66.7% failure), hydronephrosis above 30 mm (87.5% failure) and bladder wall invasion as independent predictors (Wang et al., Oncol Lett 2016). In a larger cohort of 284 patients the per-patient failure rate was 14.1%, with grade 4 hydronephrosis (HR 4.10) and bladder invasion (HR 4.78) as predictors. • Systematic review of nephrostomy in malignant obstruction (21 articles, 1674 patients): mean survival after placement 5.6 months (range 2 to …"
-     }
-    }
-   ],
-   "reden": "Ronde 3: meta-analyses lymfocele en maligne ureterobstructie, chyleuze ascites JVIR 2024, locoregionaal naast systeemtherapie bij HCC (ASO 2026); results- en lim-regels bijgewerkt; TSTENT fase 3; dubbel Cancers-item en em-dashes opgeruimd"
-  },
-  {
-   "datum": "2026-08-07",
-   "kaart": "urineweg-drainage",
-   "kort": "Urinewegdrainage",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant Ureteral Obstruction: A Systematic Review and Meta-Analysis",
-   "bron": "https://doi.org/10.1016/j.urology.2024.05.042",
-   "reden": "Ronde 3: meta-analyses lymfocele en maligne ureterobstructie, chyleuze ascites JVIR 2024, locoregionaal naast systeemtherapie bij HCC (ASO 2026); results- en lim-regels bijgewerkt; TSTENT fase 3; dubbel Cancers-item en em-dashes opgeruimd"
   }
  ]
 }
