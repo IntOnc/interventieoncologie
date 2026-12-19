@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 106,
   "zonder_getal": 28,
-  "geen_abstract": 113,
+  "geen_abstract": 116,
   "niet_herleid": 19,
   "geverifieerd": 46
  },
@@ -8063,11 +8063,11 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "377d706870",
+   "id": "69287415a0",
    "kaart": "gastrostomie",
    "regel": 3,
-   "tekst_nl": "De enige gerandomiseerde vergelijking bij volwassenen (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minuten), minder bijwerkingen (22% tegen 51%) en een lagere 30-daagse mortaliteit (2% tegen 14,5%). Belangrijke beperking: slechts 12 van de 106 patiënten hadden kanker, dus deze trial beantwoordt de oncologische vraag niet.",
-   "tekst_en": "The only randomised comparison in adults (106 patients) gave a shorter procedure endoscopically (median 10 versus 20 minutes), fewer adverse events (22% versus 51%) and lower 30-day mortality (2% versus 14.5%). Important limitation: only 12 of 106 patients had cancer, so this trial does not answer the oncological question.",
+   "tekst_nl": "Een gerandomiseerde vergelijking bij volwassenen in een gemengde populatie (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minuten), minder bijwerkingen (22% tegen 51%) en een lagere 30-daagse mortaliteit (2% tegen 14,5%). Belangrijke beperking: slechts 12 van de 106 patiënten hadden kanker, dus deze trial beantwoordt de oncologische vraag niet.",
+   "tekst_en": "A randomised comparison in adults in a mixed population (106 patients) gave a shorter procedure endoscopically (median 10 versus 20 minutes), fewer adverse events (22% versus 51%) and lower 30-day mortality (2% versus 14.5%). Important limitation: only 12 of 106 patients had cancer, so this trial does not answer the oncological question.",
    "soort": "veiligheid",
    "tijdstip": [
     "30-daagse"
@@ -8091,9 +8091,82 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "a9d073ee09",
+   "id": "b24095e0d1",
    "kaart": "gastrostomie",
    "regel": 4,
+   "tekst_nl": "In een kleine gerandomiseerde vergelijking in een overwegend oncologische populatie (42 patiënten, 95% en 90,9% hoofd-halskanker) waren er 4,18 tegen 2,80 complicaties per 1000 dagen thuisvoeding na radiologische tegen endoscopische plaatsing (p=0,357), zonder majeure complicaties en zonder verschil in pijn of kwaliteit van leven. De auteurs concluderen tot non-inferioriteit, maar met 42 patiënten is een klinisch relevant verschil niet uit te sluiten (Mohamed Elfadil et al., JPEN 2022).",
+   "tekst_en": "In a small randomised comparison in a predominantly oncological population (42 patients, 95% and 90.9% head and neck cancer) there were 4.18 versus 2.80 complications per 1000 days of home enteral nutrition after radiological versus endoscopic placement (p=0.357), with no major complications and no difference in pain or quality of life. The authors conclude non-inferiority, but with 42 patients a clinically relevant difference cannot be excluded (Mohamed Elfadil et al., JPEN 2022).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "1000 dagen"
+   ],
+   "kerngetallen": [
+    "4.18",
+    "2.8"
+   ],
+   "getallen": [
+    "42",
+    "95",
+    "90.9",
+    "4.18",
+    "2.8",
+    "1000",
+    "0357",
+    "42"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1002/jpen.2365",
+    "url": "https://doi.org/10.1002/jpen.2365",
+    "titel": "Safety and effectiveness of radiologic and endoscopic percutaneous gastrostomy placement: A randomized study",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 42
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "6e062737d6",
+   "kaart": "gastrostomie",
+   "regel": 5,
+   "tekst_nl": "Ongunstig voor de radiologische route is een prospectieve, niet-gerandomiseerde vergelijking bij patiënten bij wie een pull-PEG niet mogelijk was, meestal door een tumor van de bovenste lucht- en voedselweg: endoscopische directe punctie (47) tegen radiologische plaatsing (45) gaf een vergelijkbaar technisch succes (96% versus 98%), maar een 30-daagse mortaliteit van 0% versus 15% (p&lt;0,01) en een 90-daagse van 0% versus 31% (p&lt;0,001), met één colonperforatie bij radiologische plaatsing. De comorbiditeit was gelijk, maar de doodsoorzaken staan niet in het abstract en selectie is niet uitgesloten (Kohli et al., Dig Dis Sci 2022).",
+   "tekst_en": "Unfavourable for the radiological route is a prospective, non-randomised comparison in patients unable to undergo a pull PEG, mostly because of an upper aerodigestive tract tumour: direct endoscopic puncture (47) versus radiological placement (45) gave similar technical success (96% versus 98%), but 30-day mortality of 0% versus 15% (p&lt;0.01) and 90-day mortality of 0% versus 31% (p&lt;0.001), with one colonic perforation during radiological placement. Comorbidity was similar, but causes of death are not given in the abstract and selection cannot be excluded (Kohli et al., Dig Dis Sci 2022).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "30-daagse",
+    "90-daagse"
+   ],
+   "kerngetallen": [
+    "0",
+    "15"
+   ],
+   "getallen": [
+    "47",
+    "45",
+    "96",
+    "98",
+    "30",
+    "0",
+    "15",
+    "0.01",
+    "90",
+    "0",
+    "31",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s10620-022-07569-7",
+    "url": "https://doi.org/10.1007/s10620-022-07569-7",
+    "titel": "Direct Percutaneous Endoscopic Gastrostomy Versus Radiological Gastrostomy in Patients Unable to Undergo Transoral Endoscopic Pull Gastrostomy",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 92
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "a9d073ee09",
+   "kaart": "gastrostomie",
+   "regel": 6,
    "tekst_nl": "Stomametastasen, de zorg die specifiek bij hoofd-halskanker speelt: gepoolde incidentie 0,5% (95% BI 0,4-0,7) over 121 studies, met 0,56% na de pull-techniek tegen 0,29% na de push-techniek. Bij presentatie was 57,8% T3 of T4 en 51,2% klierpositief.",
    "tekst_en": "Stomal metastasis, the concern specific to head and neck cancer: pooled incidence 0.5% (95% CI 0.4-0.7) across 121 studies, with 0.56% after the pull technique against 0.29% after the push technique. At presentation 57.8% were T3 or T4 and 51.2% node-positive.",
    "soort": "overig",
@@ -8117,9 +8190,43 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "1be13718f5",
+   "kaart": "gastrostomie",
+   "regel": 7,
+   "tekst_nl": "Techniek: in een gerandomiseerde trial van radiologische plaatsing met tegen zonder gastropexie (60 patiënten) duurde de ingreep langer met gastropexie (11,4 tegen 6,79 minuten; p&lt;0,05), zonder verschil in pijn of kwaliteit van leven; minor complicaties 20% versus 31% (p=0,330) en twee majeure complicaties (6,9%) in de groep zonder gastropexie (p=0,458) (Patel et al., CVIR 2021). Bij endoscopische plaatsing bij tumoren van de bovenste lucht- en voedselweg gaf de directe punctie in een gerandomiseerde studie (120 patiënten) meer bijwerkingen in de eerste maanden dan de pull-techniek (33 tegen 14 patiënten, vooral ontsteking en dislocatie; p=0,001 voor de eerste maand), zonder significante verschillen na vijf jaar (Teich et al., Endosc Int Open 2018).",
+   "tekst_en": "Technique: in a randomised trial of radiological placement with versus without gastropexy (60 patients) the procedure took longer with gastropexy (11.4 versus 6.79 minutes; p&lt;0.05), with no difference in pain or quality of life; minor complications 20% versus 31% (p=0.330) and two major complications (6.9%) in the non-gastropexy group (p=0.458) (Patel et al., CVIR 2021). In endoscopic placement for upper aerodigestive tract tumours, direct puncture gave more adverse events in the first months than the pull technique in a randomised study (120 patients; 33 versus 14 patients, mainly inflammation and dislocation; p=0.001 for the first month), with no significant differences at five years (Teich et al., Endosc Int Open 2018).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "60",
+    "11.4",
+    "6.79",
+    "0.05",
+    "20",
+    "31",
+    "0330",
+    "6.9",
+    "0458",
+    "120",
+    "33",
+    "14",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1055/s-0043-121879",
+    "url": "https://doi.org/10.1055/s-0043-121879",
+    "titel": "Usage characteristics and adverse event rates of the direct puncture and pull techniques for percutaneous endoscopic gastrostomy in patients with malignant tumors of the upper aerodigestive tract",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 120
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "8a11143e56",
    "kaart": "gastrostomie",
-   "regel": 5,
+   "regel": 8,
    "tekst_nl": "Ontlastende gastrostomie bij maligne darmobstructie: technisch succes bij eerste poging 91% over 25 studies en 1194 patiënten, dalend naar 72 tot 81% in cohorten waarin vrijwel iedereen ascites had. De belangrijkste faaloorzaak was onvoldoende maagdistensie (84,6% van de mislukkingen).",
    "tekst_en": "Venting gastrostomy in malignant bowel obstruction: first-attempt technical success 91% across 25 studies and 1194 patients, falling to 72 to 81% in cohorts where nearly everyone had ascites. The main cause of failure was inadequate gastric distension (84.6% of failures).",
    "soort": "technisch",
@@ -8142,7 +8249,7 @@
   {
    "id": "af28f38cc6",
    "kaart": "gastrostomie",
-   "regel": 6,
+   "regel": 9,
    "tekst_nl": "Symptoomverlichting is de sterkste uitkomst: verlichting van misselijkheid en braken bij 77 tot 92%, consistent over de radiologische, endoscopische en transoesofageale route. In een transoesofageale serie daalde de prevalentie van misselijkheid van 87,2% naar 8,5% en van braken naar 4,3%.",
    "tekst_en": "Symptom relief is the strongest outcome: relief of nausea and vomiting in 77 to 92%, consistent across the radiological, endoscopic and transoesophageal routes. In one transoesophageal series the prevalence of nausea fell from 87.2% to 8.5% and of vomiting to 4.3%.",
    "soort": "overig",
@@ -8163,7 +8270,7 @@
   {
    "id": "f7357571b2",
    "kaart": "gastrostomie",
-   "regel": 7,
+   "regel": 10,
    "tekst_nl": "Hervatten van orale intake: in dezelfde serie kon 91,1% weer iets per os, maar de gradiënt is belangrijk voor de voorlichting: vrijwel iedereen komt terug op heldere of volledige vloeistoffen, en ongeveer de helft op een dieet met enige vaste bestanddelen.",
    "tekst_en": "Resumption of oral intake: in the same series 91.1% could take something orally again, but the gradient matters for counselling: almost everyone returns to clear or full fluids, and about half to a diet with any solid content.",
    "soort": "overleving",
@@ -8179,7 +8286,7 @@
   {
    "id": "b09ca8aff3",
    "kaart": "gastrostomie",
-   "regel": 8,
+   "regel": 11,
    "tekst_nl": "Complicaties van ontlastende gastrostomie lopen uiteen van 13,7% tot 44,3%, met peristomale infectie 3,2 tot 14,1%, lekkage 1,4 tot 8,5%, dislocatie 2,7 tot 13,9% en verstopping 3,2 tot 17,0%; heropname 17,3 tot 47,2%.",
    "tekst_en": "Complications of venting gastrostomy range from 13.7% to 44.3%, with peristomal infection 3.2 to 14.1%, leakage 1.4 to 8.5%, dislodgement 2.7 to 13.9% and blockage 3.2 to 17.0%; readmission 17.3 to 47.2%.",
    "soort": "opname",
