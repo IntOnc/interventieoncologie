@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 48,
+  "geen_abstract": 50,
   "bron_onbekend": 89,
   "zonder_getal": 16,
-  "geverifieerd": 119,
+  "geverifieerd": 117,
   "niet_herleid": 47
  },
  "records": [
@@ -1930,26 +1930,38 @@
    "status": "geen_abstract"
   },
   {
-   "id": "e7e717b6a4",
+   "id": "b5c3293291",
    "kaart": "pve",
    "regel": 1,
-   "tekst_nl": "FLR-toename van gemiddeld ongeveer 10% (absoluut levervolume) na PVE (Huang et al., J Cancer 2021).",
-   "tekst_en": "FLR increase of on average about 10% (absolute liver volume) after PVE (Huang et al., J Cancer 2021).",
-   "soort": "overig",
-   "tijdstip": [],
+   "tekst_nl": "FLR-toename van gemiddeld ongeveer 10% (absoluut levervolume) na PVE (Huang et al., J Cancer 2021). Het embolisatiemateriaal telt: in de gerandomiseerde BestFLR-trial (60 patiënten, één centrum) gaf NBCA met lipiodol na 28 dagen meer hypertrofie dan PVA-partikels met coils (57% tegen 37%) en na 14 dagen vaker voldoende groei voor de resectie (87% tegen 53%) (Luz et al., Radiology 2021); in een meta-analyse van PVE met NBCA (607 patiënten) waren er ernstige complicaties bij 3,13% (Wajswol et al., CVIR 2018).",
+   "tekst_en": "FLR increase of on average about 10% (absolute liver volume) after PVE (Huang et al., J Cancer 2021). The embolic material matters: in the randomised BestFLR trial (60 patients, single centre) NBCA with iodized oil gave more hypertrophy at 28 days than PVA particles with coils (57% versus 37%) and more often sufficient growth for resection at 14 days (87% versus 53%) (Luz et al., Radiology 2021); in a meta-analysis of PVE with NBCA (607 patients) major complications occurred in 3.13% (Wajswol et al., CVIR 2018).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "28 dagen",
+    "14 dagen"
+   ],
    "kerngetallen": [
     "10"
    ],
    "getallen": [
-    "10"
+    "10",
+    "60",
+    "28",
+    "57",
+    "37",
+    "14",
+    "87",
+    "53",
+    "607",
+    "3.13"
    ],
    "bron": {
-    "sleutel": "jcancer.org/v12p1770.htm",
-    "url": "https://www.jcancer.org/v12p1770.htm",
-    "titel": "Preoperative Portal Vein Embolization for Liver Resection: An updated meta-analysis",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1007/s00270-018-1964-6",
+    "url": "https://doi.org/10.1007/s00270-018-1964-6",
+    "titel": "Portal Vein Embolization Utilizing N-Butyl Cyanoacrylate for Contralateral Lobe Hypertrophy Prior to Liver Resection: A Systematic Review and Meta-Analysis",
+    "lijst": "latest",
     "opzet": "meta",
-    "n": 2335
+    "n": 607
    },
    "status": "geen_abstract"
   },
@@ -1978,12 +1990,12 @@
    "status": "geen_abstract"
   },
   {
-   "id": "6d24c83dea",
+   "id": "9f579bd8c0",
    "kaart": "pve",
    "regel": 3,
-   "tekst_nl": "Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025).",
-   "tekst_en": "Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025).",
-   "soort": "overig",
+   "tekst_nl": "Dubbele-vene-embolisatie / liver venous deprivation geeft een grotere FLR-hypertrofie dan PVE alleen (meta-analyse, BJS Open 2022); in een meta-analyse van 13 vergelijkende studies (761 patiënten) volgde na LVD vaker een resectie (OR 1,73; p=0,01) en minder leverfalen na de operatie (OR 0,45; p=0,01) (Che et al., J Chin Med Assoc 2025). Tegenover ALPPS (8 Franse centra, 209 patiënten, retrospectief) volgde na LVD minder vaak een geslaagde resectie (72,6% tegen 90,6%; p<0,001), bij kortere operatieduur en opname en vergelijkbare ernstige complicaties en mortaliteit (Chebaro et al., Ann Surg 2021).",
+   "tekst_en": "Double vein embolization / liver venous deprivation gives greater FLR hypertrophy than PVE alone (meta-analysis, BJS Open 2022); in a meta-analysis of 13 comparative studies (761 patients) resection followed more often after LVD (OR 1.73; p=0.01) with less postoperative liver failure (OR 0.45; p=0.01) (Che et al., J Chin Med Assoc 2025). Against ALPPS (8 French centres, 209 patients, retrospective) successful resection was less frequent after LVD (72.6% versus 90.6%; p<0.001), with shorter operative time and hospital stay and comparable major complications and mortality (Chebaro et al., Ann Surg 2021).",
+   "soort": "opname",
    "tijdstip": [],
    "kerngetallen": [
     "1.73"
@@ -1994,18 +2006,22 @@
     "1.73",
     "0.01",
     "0.45",
-    "0.01"
+    "0.01",
+    "8",
+    "209",
+    "72.6",
+    "90.6",
+    "0001"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1097/jcma.0000000000001313",
-    "url": "https://doi.org/10.1097/jcma.0000000000001313",
-    "titel": "Meta-analysis of liver venous deprivation vs portal vein embolization in treating liver cancer with an insufficient liver remnant",
+    "sleutel": "doi.org/10.1097/sla.0000000000005121",
+    "url": "https://doi.org/10.1097/sla.0000000000005121",
+    "titel": "Liver Venous Deprivation or Associating Liver Partition and Portal Vein Ligation for Staged Hepatectomy?: A Retrospective Multicentric Study",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 761
+    "opzet": "retro",
+    "n": 209
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "471642b6a8",
@@ -2046,14 +2062,15 @@
    "status": "niet_herleid"
   },
   {
-   "id": "f3c6de13b2",
+   "id": "dc5dff2bc0",
    "kaart": "pve",
    "regel": 5,
-   "tekst_nl": "PVE tegen ALPPS (meta-analyse van 24 retrospectieve studies, 1263 patiënten, overwegend ernstig risico op bias): ALPPS gaf een snellere groei en vaker voltooiing van de hepatectomie (OR 13,75), maar een slechtere ziektevrije overleving na 1 jaar (OR 0,45; p=0,03); LVD groeide sneller dan PVE (Fotiadou et al., HPB 2026).",
-   "tekst_en": "PVE versus ALPPS (meta-analysis of 24 retrospective studies, 1263 patients, mostly at serious risk of bias): ALPPS gave faster growth and more hepatectomy completion (OR 13.75), but worse 1-year disease-free survival (OR 0.45; p=0.03); LVD grew faster than PVE (Fotiadou et al., HPB 2026).",
-   "soort": "overleving",
+   "tekst_nl": "PVE tegen ALPPS (meta-analyse van 24 retrospectieve studies, 1263 patiënten, overwegend ernstig risico op bias): ALPPS gaf een snellere groei en vaker voltooiing van de hepatectomie (OR 13,75), maar een slechtere ziektevrije overleving na 1 jaar (OR 0,45; p=0,03); LVD groeide sneller dan PVE (Fotiadou et al., HPB 2026). In een gerandomiseerde studie bij HBV-gerelateerd HCC (76 patiënten, één centrum) gaf ALPPS vaker een resectie (97,4% tegen 65,8%) en een betere 3-jaarsoverleving (65,8% tegen 42,1%; HR 0,50) dan TACE plus PVE, maar meer ernstige complicaties (54,1% tegen 20,0%); onder de geresecteerde patiënten verschilde de overleving niet (Li et al., Hepatobiliary Surg Nutr 2022).",
+   "tekst_en": "PVE versus ALPPS (meta-analysis of 24 retrospective studies, 1263 patients, mostly at serious risk of bias): ALPPS gave faster growth and more hepatectomy completion (OR 13.75), but worse 1-year disease-free survival (OR 0.45; p=0.03); LVD grew faster than PVE (Fotiadou et al., HPB 2026). In a randomised study in HBV-related HCC (76 patients, single centre) ALPPS gave more resections (97.4% versus 65.8%) and better 3-year overall survival (65.8% versus 42.1%; HR 0.50) than TACE plus PVE, but more major complications (54.1% versus 20.0%); among resected patients survival did not differ (Li et al., Hepatobiliary Surg Nutr 2022).",
+   "soort": "veiligheid",
    "tijdstip": [
-    "1 jaar"
+    "1 jaar",
+    "3-jaars"
    ],
    "kerngetallen": [
     "13.75"
@@ -2064,7 +2081,16 @@
     "13.75",
     "1",
     "0.45",
-    "0.03"
+    "0.03",
+    "76",
+    "97.4",
+    "65.8",
+    "3",
+    "65.8",
+    "42.1",
+    "0.5",
+    "54.1",
+    "20"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.hpb.2026.04.464",
@@ -2110,11 +2136,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "62c41d3569",
+   "id": "14e46fa3cb",
    "kaart": "pve",
    "regel": 7,
-   "tekst_nl": "HCC: sequentiële TACE plus PVE tegen PVE alleen (meta-analyse van vijf studies): vaker een hepatectomie (OR 2,37; p=0,03) en een betere totale overleving (HR 0,55; p=0,001), zonder verschil in morbiditeit of leverfalen; zonder randomisatie kan selectie meespelen (Liao et al., Updates Surg 2023).",
-   "tekst_en": "HCC: sequential TACE plus PVE versus PVE alone (meta-analysis of five studies): more hepatectomies (OR 2.37; p=0.03) and better overall survival (HR 0.55; p=0.001), without differences in morbidity or liver failure; without randomisation, selection may play a role (Liao et al., Updates Surg 2023).",
+   "tekst_nl": "HCC: sequentiële TACE plus PVE tegen PVE alleen (meta-analyse van vijf studies): vaker een hepatectomie (OR 2,37; p=0,03) en een betere totale overleving (HR 0,55; p=0,001), zonder verschil in morbiditeit of leverfalen; zonder randomisatie kan selectie meespelen (Liao et al., Updates Surg 2023). PVE alleen bij HCC (meta-analyse, 21 studies, 636 patiënten): FLR-hypertrofie 30,9%, hepatectomie bij 91% en ernstige complicaties bij 5% (Charalel et al., Curr Oncol Rep 2021).",
+   "tekst_en": "HCC: sequential TACE plus PVE versus PVE alone (meta-analysis of five studies): more hepatectomies (OR 2.37; p=0.03) and better overall survival (HR 0.55; p=0.001), without differences in morbidity or liver failure; without randomisation, selection may play a role (Liao et al., Updates Surg 2023). PVE alone in HCC (meta-analysis, 21 studies, 636 patients): FLR hypertrophy 30.9%, hepatectomy in 91% and major complications in 5% (Charalel et al., Curr Oncol Rep 2021).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -2124,18 +2150,22 @@
     "2.37",
     "0.03",
     "0.55",
-    "0001"
+    "0001",
+    "21",
+    "636",
+    "30.9",
+    "91",
+    "5"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s13304-023-01571-y",
-    "url": "https://doi.org/10.1007/s13304-023-01571-y",
-    "titel": "Sequential transcatheter arterial chemoembolization and portal vein embolization before hepatectomy for the management of patients with hepatocellular carcinoma: a systematic review and meta-analysis",
+    "sleutel": "doi.org/10.1007/s11912-021-01075-1",
+    "url": "https://doi.org/10.1007/s11912-021-01075-1",
+    "titel": "Systematic Reviews and Meta-Analyses of Portal Vein Embolization, Associated Liver Partition and Portal Vein Ligation, and Radiation Lobectomy Outcomes in Hepatocellular Carcinoma Patients",
     "lijst": "latest",
     "opzet": "meta",
-    "n": 411
+    "n": 636
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "3387a19dc3",
