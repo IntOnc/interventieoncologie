@@ -3,6 +3,88 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "tekst",
+   "wat": "Trans-arteriële chemo-embolisatie (TACE) bij HCC",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Conventional or Drug-Eluting Beads? Randomized Controlled Study of Chemoembolization for Hepatocellular Carcinoma: JIVROSG-1302",
+     "bron": "https://doi.org/10.1159/000525500"
+    },
+    {
+     "wat": "Stereotactic Radiotherapy after Incomplete Transarterial (Chemo-) Embolization (TAE\\TACE) versus Exclusive TAE or TACE for Treatment of Inoperable HCC: A Phase III Trial (NCT02323360)",
+     "bron": "https://doi.org/10.3390/curroncol29110692"
+    },
+    {
+     "wat": "Transradial versus transfemoral access without closure device for transarterial chemoembolization in patients with hepatocellular carcinoma: a randomized trial",
+     "bron": "https://doi.org/10.1007/s00330-022-09038-1"
+    },
+    {
+     "wat": "Comparison of surgical resection and transcatheter arterial chemoembolization for large hepatocellular carcinoma: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1016/j.aohep.2022.100890"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Overleving: na superselectieve conventionele TACE was de 5-jaarsoverleving 55,6% (95%-BI 41,6 tot 68,8%) in een meta-analyse van zes geselecteerde observationele cohorten (790 patiënten) zonder vergelijkingsarm (Okumura et al., CVIR 2026). • DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010). • Cytostaticum en bereiding: cisplatine of epirubicine maakte geen verschil in totale overleving (ACE 500, 455 patiënten; HR 0,90; p=0,22; Aramaki et al., Eur J Cancer 2021); kleinere trials wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). • Selectiviteit: alleen retrospectief onderzocht; bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026). • Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
+      "en": "Survival: after superselective conventional TACE, 5-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of six selected observational cohorts (790 patients) without a comparison arm (Okumura et al., CVIR 2026). • DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010). • Cytotoxic agent and preparation: cisplatin or epirubicin made no difference in overall survival (ACE 500, 455 patients; HR 0.90; p=0.22; Aramaki et al., Eur J Cancer 2021); smaller trials point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). • Selectivity: studied only retrospectively; for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026). • Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025)."
+     },
+     "nieuw": {
+      "nl": "Overleving: na superselectieve conventionele TACE was de 5-jaarsoverleving 55,6% (95%-BI 41,6 tot 68,8%) in een meta-analyse van zes geselecteerde observationele cohorten (790 patiënten) zonder vergelijkingsarm (Okumura et al., CVIR 2026). • DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010); bij selectieve TACE gaf conventionele TACE vaker een complete respons na 3 maanden (75,2% versus 27,6%; 200 patiënten), maar ook vaker koorts (45,5% versus 19,4%; Ikeda et al., Liver Cancer 2022). • Cytostaticum en bereiding: cisplatine of epirubicine maakte geen verschil in totale overleving (ACE 500, 455 patiënten; HR 0,90; p=0,22; Aramaki et al., Eur J Cancer 2021); kleinere trials wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). • Selectiviteit: alleen retrospectief onderzocht; bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026). • Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
+      "en": "Survival: after superselective conventional TACE, 5-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of six selected observational cohorts (790 patients) without a comparison arm (Okumura et al., CVIR 2026). • DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010); in selective TACE, conventional TACE gave complete response at 3 months more often (75.2% versus 27.6%; 200 patients), but also more fever (45.5% versus 19.4%; Ikeda et al., Liver Cancer 2022). • Cytotoxic agent and preparation: cisplatin or epirubicin made no difference in overall survival (ACE 500, 455 patients; HR 0.90; p=0.22; Aramaki et al., Eur J Cancer 2021); smaller trials point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). • Selectivity: studied only retrospectively; for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026). • Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025)."
+     }
+    }
+   ],
+   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of surgical resection and transcatheter arterial chemoembolization for large hepatocellular carcinoma: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1016/j.aohep.2022.100890",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transradial versus transfemoral access without closure device for transarterial chemoembolization in patients with hepatocellular carcinoma: a randomized trial",
+   "bron": "https://doi.org/10.1007/s00330-022-09038-1",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Stereotactic Radiotherapy after Incomplete Transarterial (Chemo-) Embolization (TAE\\TACE) versus Exclusive TAE or TACE for Treatment of Inoperable HCC: A Phase III Trial (NCT02323360)",
+   "bron": "https://doi.org/10.3390/curroncol29110692",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Conventional or Drug-Eluting Beads? Randomized Controlled Study of Chemoembolization for Hepatocellular Carcinoma: JIVROSG-1302",
+   "bron": "https://doi.org/10.1159/000525500",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "crc-ablatie",
    "kort": "Ablatie CRLM",
    "type": "toegevoegd",
@@ -7756,72 +7838,6 @@
    "wat": "Microwave Ablation Versus Thyroid Lobectomy for Solitary cT1aN0M0 Papillary Thyroid Carcinoma: A Prospective Multicenter Cohort Study",
    "bron": "https://doi.org/10.1016/j.mayocpiqo.2026.100696",
    "reden": "Archiefronde thyroid-ablatie: 40 archiefitems beoordeeld, 6 publicaties opgenomen (Korean J Radiol 2026, JAMA Otolaryngol 2026, Mayo Clin Proc IQO 2026, Endocr Pract 2026, Int J Hyperthermia 2026, Int J Surg 2025), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "thyroid-ablatie",
-   "kort": "Ablatie schildklier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Patient-Reported Outcomes Across Treatment Strategies in Papillary Thyroid Microcarcinoma: A Meta-Analysis",
-   "bron": "https://doi.org/10.1001/jamaoto.2025.4670",
-   "reden": "Archiefronde thyroid-ablatie: 40 archiefitems beoordeeld, 6 publicaties opgenomen (Korean J Radiol 2026, JAMA Otolaryngol 2026, Mayo Clin Proc IQO 2026, Endocr Pract 2026, Int J Hyperthermia 2026, Int J Surg 2025), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "thyroid-ablatie",
-   "kort": "Ablatie schildklier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Radiofrequency Ablation for Low-Risk T1N0M0 Papillary Thyroid Carcinoma: A Systematic Review and Meta-Analysis",
-   "bron": "https://doi.org/10.3348/kjr.2026.0042",
-   "reden": "Archiefronde thyroid-ablatie: 40 archiefitems beoordeeld, 6 publicaties opgenomen (Korean J Radiol 2026, JAMA Otolaryngol 2026, Mayo Clin Proc IQO 2026, Endocr Pract 2026, Int J Hyperthermia 2026, Int J Surg 2025), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "tekst",
-   "wat": "Trans-arteriële chemo-embolisatie (TACE) bij HCC",
-   "velden": [
-    "results"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) hepatocellular carcinoma (HCC): Less selective, more effective? A propensity score-matched analysis",
-     "bron": "https://doi.org/10.1007/s11547-025-02167-9"
-    },
-    {
-     "wat": "Extent of Embolization as an Independent Prognostic Factor in Superselective Conventional Transarterial Chemoembolization for Hepatocellular Carcinoma",
-     "bron": "https://doi.org/10.2147/jhc.s573705"
-    },
-    {
-     "wat": "Camrelizumab and Apatinib With or Without Transarterial Chemoembolisation as First-Line Treatment for Advanced Hepatocellular Carcinoma",
-     "bron": "https://doi.org/10.1111/apt.70612"
-    }
-   ],
-   "diff": [],
-   "reden": "Archiefronde hcc-tace: 40 beoordeeld, 3 opgenomen (selectiviteit TACE, omvang embolisatie, CHANCE2311), 2 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Camrelizumab and Apatinib With or Without Transarterial Chemoembolisation as First-Line Treatment for Advanced Hepatocellular Carcinoma",
-   "bron": "https://doi.org/10.1111/apt.70612",
-   "reden": "Archiefronde hcc-tace: 40 beoordeeld, 3 opgenomen (selectiviteit TACE, omvang embolisatie, CHANCE2311), 2 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Extent of Embolization as an Independent Prognostic Factor in Superselective Conventional Transarterial Chemoembolization for Hepatocellular Carcinoma",
-   "bron": "https://doi.org/10.2147/jhc.s573705",
-   "reden": "Archiefronde hcc-tace: 40 beoordeeld, 3 opgenomen (selectiviteit TACE, omvang embolisatie, CHANCE2311), 2 resultaatregels (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
