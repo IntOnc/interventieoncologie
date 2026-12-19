@@ -8,7 +8,11 @@ Lees eerst `gemeenschappelijk.md` en in `pipeline/redactiegids.md` de secties "O
 
 ## Welke pagina
 
-Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Werk alleen aan die pagina.
+Neem in `pipeline/paginamodel.json`, in deze volgorde:
+1. de eerste pagina met `"status": "af"` zonder `"opzet2": true`: die krijgt alleen stap 5 (omzetten naar de nieuwe
+   opzet), plus wat daarvoor nodig is;
+2. anders de eerste pagina met `"status": "open"`: alle stappen, met stap 5 als afsluiting.
+Werk alleen aan die pagina. De inhaalslag is pas klaar (`klaar: true`) als elke pagina `af` is én `opzet2: true` heeft.
 
 ## Stappen
 
@@ -86,3 +90,28 @@ Staat geen enkele pagina meer op `open`: zet `"klaar": true`, stuur een PushNoti
 paginamodel klaar" met het aantal pagina's en de open notities, en zet het schema van de geplande taak
 "interventieoncologie.nl - per kaart (wo)" terug naar één keer per dag met update_trigger:
 `cron_expression: "CRON_TZ=Europe/Amsterdam 47 5 * * *"`.
+
+## Stap 5: omzetten naar de nieuwe paginaopzet (`lay: 2`)
+
+Kenneth heeft de opzet van `long-ablatie` en `crc-ablatie` goedgekeurd voor alle pagina's. Bekijk die twee in
+`content.json` (nl en en) als voorbeeld en lees in de redactiegids "Nieuwe paginaopzet (`lay: 2`)", "Welke studies
+dragen de pagina", "Cureren" en "Kosten en opnameduur". Zet daarna op de pagina, in beide talen:
+- `lay: 2`, `naam_kort` en een concrete `grade` ("Bewijs: ...", in woorden wat er is en wat ontbreekt);
+- `bl`: eerste alinea één korte zin met de boodschap; tweede alinea twee tot vier zinnen die het dragende bewijs
+  bij naam noemen (trial of meta-analyse, eerste auteur, tijdschrift, jaar) en de grens van de indicatie;
+- `sterk.kort`: hooguit drie `[trefwoord, halve zin met een getal van beide kanten of een verhouding]`; alleen wat
+  in `sterk.punten` onderbouwd is;
+- `nl_regel`: alleen als er een Nederlandse richtlijn of een vergoedingsstandpunt op de pagina staat: één of twee
+  zinnen, beginnend met `<b>In Nederland</b>`, met een link naar de richtlijn;
+- `crit` en `lim`: elk hooguit drie korte regels, klinische criteria en grenzen, elk met bron;
+- `res_groepen` per indicatie (bij één indicatie: indelen naar wat klinisch onderscheidt, bijvoorbeeld grootte of
+  resectabel tegen irresectabel), met als laatste "Veiligheid en techniek"; per groep hooguit vier `regels`
+  (`m`, `g`, `b` met eerste auteur, tijdschrift en jaar) uit de sterkste studies met de huidige techniek, en
+  `vgl_sam` per vergelijking als object (`k`, `o`, `p`, `l`, `b`, `n`); `vgl_pop` koppelt elke vergelijkende
+  studie aan een groep. Een vergelijking zonder `vgl_sam` wordt niet getoond: geef elke vergelijking met een RCT,
+  meta-analyse of gecorrigeerd cohort een `vgl_sam`, ook als de uitkomst ongunstig is;
+- `res_noot`: de kanttekening bij het bewijs in één of twee zinnen.
+Elke uitspraak met een getal heeft eerste auteur, tijdschrift en jaar tussen haakjes, in een vorm die de site
+herkent (zoals op de voorbeeldpagina's). Gebruik alleen getallen die al op de pagina staan of die je bij de bron
+naleest. Controleer na afloop met `python3 pipeline/omvang.py` en zet in `paginamodel.json` `"opzet2": true`.
+Laat `results`, `vgl_res` en de literatuur intact.

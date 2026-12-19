@@ -288,18 +288,25 @@ Cureren is kiezen, niet inkorten tot het onleesbaar is:
   ongunstig is; als ze tot de sterkste bronnen hoort, blijft ze staan.
 - Verwijder nooit een publicatie uit de literatuur om de pagina korter te maken; cureren gaat over de zichtbare tekst.
 
-## Nieuwe paginaopzet (`lay: 2`, proef op long-ablatie)
-Een pagina met `"lay": 2` toont: een heldere kernboodschap (`bl`, twee korte alinea's, met één zin richtlijnpositie; geen tegels); Geschikt (`crit`) en Minder geschikt (`lim`, alleen klinische grenzen); Resultaten in tabs per
-indicatie (`res_groepen`, met `kort` als tabnaam en `regels`: lijst van `{"m": maat, "g": getal, "b": context en bron tussen haakjes}`, hooguit vier per indicatie; per vergelijking alleen de samenvatting, de studies zitten achter een knop) en `res_noot` voor de kanttekening bij het bewijs; Bijkomende
-voordelen (`sterk`); Richtlijnen; Literatuur ingeklapt. Alternatieven en de richtlijnen bovenaan worden niet getoond.
-Per vergelijking is `vgl_sam` in een groep een object met vaste regels: `o` overleving, `p` progressievrije overleving
-(alleen als dat het eindpunt is), `l` lokale controle, `b` belasting en kosten (opname, complicaties, kosten; hier hoort
-de winst voor patiënt en zorg, en ook een nadeel zoals heropnames), `n` korte noot over de bewijskracht, en `k`: de conclusie in één zin, die altijd zichtbaar is (de rest klapt uit). Alle indicaties staan onder elkaar, zonder tabs. `sterk.kort`
-is een lijst van hooguit drie `[trefwoord, halve zin]` die direct onder de kernboodschap staat; de volledige punten
-staan achter "onderbouwing van de voordelen". De eerste alinea van `bl` is één korte zin.
-`naam_kort` (bijvoorbeeld "Longablatie") is de naam in de titels van de vergelijkingen ("Longablatie vs. chirurgie").
-Zet `lay: 2` niet zelf op andere pagina's; dat gebeurt pas na akkoord van Kenneth. Laat deze velden op long-ablatie
-intact en werk `regels` bij als het onderliggende getal verandert.
+## Nieuwe paginaopzet (`lay: 2`)
+De opzet van `long-ablatie` en `crc-ablatie` geldt voor alle pagina's; de inhaalslag zet ze één voor één om
+(`rondes/paginamodel.md`, stap 5). Een pagina met `"lay": 2` toont van boven naar beneden:
+1. **Kernboodschap** (`bl`): eerste alinea één korte zin, tweede alinea het dragende bewijs bij naam en de grens van
+   de indicatie.
+2. **Voordelen van IR** (`sterk.kort`): hooguit drie regels `[trefwoord, halve zin]`, elk met een getal van beide
+   kanten of een verhouding; de volledige `sterk.punten` staan achter "onderbouwing van de voordelen".
+3. **In Nederland** (`nl_regel`): één zichtbare regel met de Nederlandse richtlijn en de vergoeding, als die er zijn.
+4. **Geschikt** (`crit`) en **Minder geschikt** (`lim`): elk hooguit drie klinische regels met bron.
+5. **Resultaten** per indicatie onder elkaar (`res_groepen`): per groep hooguit vier `regels`
+   (`{"m": maat, "g": getal, "b": context en bron tussen haakjes}`), daarna per vergelijking een uitklapbare regel.
+   `vgl_sam` in een groep is een object: `k` de conclusie in één zin (altijd zichtbaar), `o` overleving, `p`
+   progressievrije overleving (alleen als dat het eindpunt is), `l` lokale controle, `b` belasting en kosten (opname,
+   complicaties, kosten; hier hoort de winst voor patiënt en zorg, en ook een nadeel), `n` korte noot over de
+   bewijskracht. Vergelijkingen zonder `vgl_sam` worden niet getoond. `res_noot` is de kanttekening bij het bewijs.
+6. **Lopende studies**, **Richtlijnen** en **Literatuur**: ingeklapt, met een teller.
+`naam_kort` (bijvoorbeeld "Longablatie") staat in de titels van de vergelijkingen ("Longablatie vs. chirurgie").
+Elke uitspraak met een getal heeft eerste auteur, tijdschrift en jaar. Rondes die een studie toevoegen werken de
+bestaande `regels` of `vgl_sam` bij in plaats van regels toe te voegen, en laten deze velden verder intact.
 
 ## Resultaten per indicatie (`res_groepen`)
 Behandelt een pagina duidelijk verschillende indicaties (bijvoorbeeld primair NSCLC en longmetastasen, of HCC en

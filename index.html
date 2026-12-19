@@ -725,6 +725,7 @@
   .vglklap summary::after{content:'';position:absolute;right:6px;top:16px;width:7px;height:7px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(45deg)} .vglklap[open] summary::after{transform:rotate(225deg);top:19px}
   .vk-t{display:block;font-size:14px;font-weight:700;color:var(--ink)} .vk-k{display:block;font-size:13.5px;line-height:1.5;color:#38495a;margin-top:1px}
   .vk-in{padding:0 0 10px} .vk-in .vgldl dd:last-of-type{border-bottom:0}
+  .nlregel{margin:12px 0 0;padding:9px 12px;background:#f4f6f8;border-radius:10px;font-size:13.5px;line-height:1.5;color:#22323f} .nlregel b{color:var(--ink);margin-right:4px} .nlregel a{color:var(--brand);font-weight:600;text-decoration:none}
   .regels{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--line)}
   .regels li{padding:8px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline}
   .regels .rg-m{font-size:14px;color:#22323f} .regels .rg-g{font-size:15px;font-weight:700;color:var(--ink);text-align:right}
@@ -2773,7 +2774,7 @@ function pasOpzetToe(){
   kaart.classList.toggle('lay2',l2); document.getElementById('c-bl').dataset.kop=NE('Kernboodschap','Key message');
   const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
   { const sk=l2&&d.sterk&&d.sterk.kort;
-    document.getElementById('c-kern').innerHTML=sk?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing van de voordelen','evidence for the advantages')}'">${NE('onderbouwing van de voordelen','evidence for the advantages')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:''; }
+    document.getElementById('c-kern').innerHTML=(sk&&sk.length?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${refLinks(x[1])}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing van de voordelen','evidence for the advantages')}'">${NE('onderbouwing van de voordelen','evidence for the advantages')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:'')+((l2&&d.nl_regel)?`<p class="nlregel">${d.nl_regel}</p>`:''); }
   document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
   const plus=document.getElementById('sec-plus'), st=d.sterk&&d.sterk.punten&&d.sterk.punten.length;
   plus.style.display=(l2&&st&&!d.sterk.kort)?'':'none';
@@ -2808,7 +2809,7 @@ function renderResGroepen(){
     const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
     const res=(lay2&&r.regels)?'':(r.results||[]).map(themaHTML).join('');
     const regels=(lay2&&r.regels)?`<ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
-    const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
+    const vgl=namen.filter(n=>!lay2||(r.vgl_sam||{})[groepSleutel(g[n].v)]).map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
     return `<div class="resgroep"><h5 class="rg-kop">${r.titel}</h5>${regels}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${lay2?`<div class="minikop rg-vglkop">${NE('Vergeleken met andere behandelingen','Compared with other treatments')}</div>`:''}${vgl}</div>`:''}</div>`; }).join('')
     + (d.res_noot?`<p class="resnoot">${refLinks(d.res_noot)}</p>`:'') + (VGL&&!lay2?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
   document.getElementById('sec-vgl').style.display='none';

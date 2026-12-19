@@ -725,6 +725,7 @@
   .vglklap summary::after{content:'';position:absolute;right:6px;top:16px;width:7px;height:7px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(45deg)} .vglklap[open] summary::after{transform:rotate(225deg);top:19px}
   .vk-t{display:block;font-size:14px;font-weight:700;color:var(--ink)} .vk-k{display:block;font-size:13.5px;line-height:1.5;color:#38495a;margin-top:1px}
   .vk-in{padding:0 0 10px} .vk-in .vgldl dd:last-of-type{border-bottom:0}
+  .nlregel{margin:12px 0 0;padding:9px 12px;background:#f4f6f8;border-radius:10px;font-size:13.5px;line-height:1.5;color:#22323f} .nlregel b{color:var(--ink);margin-right:4px} .nlregel a{color:var(--brand);font-weight:600;text-decoration:none}
   .regels{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--line)}
   .regels li{padding:8px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline}
   .regels .rg-m{font-size:14px;color:#22323f} .regels .rg-g{font-size:15px;font-weight:700;color:var(--ink);text-align:right}
@@ -2323,15 +2324,13 @@ const __INGEBAKKEN__ = {
     "crumb": "Interventieoncologie · Lever",
     "title": "Thermale ablatie bij colorectale levermetastasen",
     "proc": "Behandeling: RFA / microwave",
-    "grade": "Bewijs: Hoog (niveau 1)",
-    "date": "Herzien: 25 jul 2026 · v1.4",
-    "bl": "Bij kleine (≤3 cm) colorectale levermetastasen is de totale overleving na thermale ablatie non-inferieur aan die na chirurgische resectie (COLLISION, fase 3 RCT, 2025; ondersteund door MAVERRIC, 2023).\n\nBij irresectabele, lever-beperkte ziekte verbetert ablatie bovenop chemotherapie de langetermijnoverleving ten opzichte van chemotherapie alleen (CLOCC, RCT).",
+    "grade": "Bewijs: fase 3-RCT tegenover resectie (COLLISION) en een RCT bij irresectabele ziekte (CLOCC)",
+    "date": "Herzien: 19 dec 2026 · v2.0",
+    "bl": "Bij colorectale levermetastasen tot 3 cm is de overleving na ablatie niet slechter dan na resectie, met minder dan half zoveel bijwerkingen.\n\nDat is aangetoond in een gerandomiseerde fase 3-trial (COLLISION; van der Lei et al., Lancet Oncol 2025). Bij irresectabele ziekte verlengt ablatie bovenop chemotherapie de overleving (CLOCC; Ruers et al., J Natl Cancer Inst 2017). Boven 3 cm neemt het lokaal recidief toe en heeft resectie meestal de voorkeur.",
     "crit": [
-     "Metastasegrootte <b>≤3 cm</b>: hier is het bewijs het sterkst.",
-     "<b>Tot ongeveer 10</b> laesies, lever-beperkte ziekte, beoordeeld in een multidisciplinair team. Stadiëring met lever-MRI naast CT: in CAMINO veranderde dat het lokale behandelplan bij 31% van de patiënten.",
-     "Lokalisatie die een veilige marge (≥5 tot 10 mm) toelaat, weg van grote vaten (heat-sink) en centrale galwegen.",
-     "Zowel <b>resectabele als irresectabele</b> patiënten komen in aanmerking; de indicatie is niet beperkt tot irresectabele ziekte.",
-     "Intermediaire grootte (3 tot 5 cm): de plaats van ablatie is nog niet vastgesteld. Het bewijs steunt op registerdata (AmCORE) en vergelijkend onderzoek loopt (COLLISION-XL); buiten studieverband selectief in te zetten."
+     "Metastasen <b>≤3 cm</b>, resectabel of irresectabel (COLLISION; van der Lei et al., Lancet Oncol 2025).",
+     "Tot ongeveer 10 metastasen bij lever-beperkte ziekte, besproken in een MDO (COLLISION; van der Lei et al., Lancet Oncol 2025).",
+     "Ligging die een marge van minstens 5 mm toelaat (Chlorogiannis et al., Cancers 2023)."
     ],
     "results": [
      "Lokale controle hangt sterk af van de ablatiemarge: in een meta-analyse van 21 studies (2005 patiënten) gaf een marge kleiner dan 5 mm een hoger risico op lokale tumorprogressie (<b>RR 3,60</b>; 95% BI 2,58 tot 5,03), en ook een marge van 5 tot 10 mm tegen meer dan 10 mm (<b>RR 3,64</b>; 95% BI 1,31 tot 10,10; Chlorogiannis et al., Cancers 2023). Een biopsie van de ablatiezone voegt daar iets aan toe: in een prospectieve fase 2-studie (107 patiënten) was de lokale tumorprogressie na 12 maanden <b>7% versus 63%</b> bij een tumornegatieve biopsie met een marge van ten minste 5 mm tegenover een positieve biopsie met een marge kleiner dan 5 mm (p<0,001; Vasiniotis Kamarinos et al., Cancers 2022).",
@@ -2340,12 +2339,9 @@ const __INGEBAKKEN__ = {
      "Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane follow-up 8,8 jaar) na propensity score matching geen verschil in ziektevrije en totale overleving (p=0,52 en p=0,08), wel meer bijwerkingen (<b>24,1% versus 0,0%</b>; Li et al., Int J Surg 2024)."
     ],
     "lim": [
-     "Boven ongeveer 3 cm neemt het lokale recidief toe (lokale controle HR 3,744 bij 3 tot 5 cm tegen 0 tot 3 cm; AmCORE, Cancers 2023); voor grotere laesies heeft resectie meestal de voorkeur.",
-     "Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden.",
-     "Bij uitpuilende (protruding) subcapsulaire metastasen gaf resectie in een retrospectieve gematchte studie een betere lokale-progressievrije overleving dan microwave-ablatie (p=0,037); over alle subcapsulaire metastasen samen was er geen verschil (p=0,374).",
-     "Langetermijndata specifiek voor microwave is nog in opbouw.",
-     "COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt.",
-     "Bij multiorgaan gemetastaseerd colorectaal carcinoom gaf tumordebulking (resectie, radiotherapie en/of thermale ablatie) naast palliatieve chemotherapie in de gerandomiseerde ORCHESTRA-trial (382 patienten) geen langere totale overleving: mediaan 30,0 versus 27,5 maanden (HR 0,88; p=0,26), met meer ernstige bijwerkingen (53% versus 39%; p=0,006)."
+     "Groter dan 3 cm: slechtere lokale controle (HR 3,74 bij 3 tot 5 cm; Dijkstra et al., Cancers 2023); resectie heeft dan meestal de voorkeur.",
+     "Marge van 5 mm niet haalbaar, of ligging bij centrale galwegen, een hol orgaan of het hart (NL-richtlijn 2025).",
+     "Multiorgaan gemetastaseerde ziekte: debulking gaf geen langere overleving (ORCHESTRA; Gootjes et al., JAMA 2026)."
     ],
     "alts": [
      [
@@ -3045,6 +3041,20 @@ const __INGEBAKKEN__ = {
        "t": "Nieuwenhuizen et al., Cancers 2021 (ablatie tegen SBRT)",
        "u": "https://doi.org/10.3390/cancers13174303"
       }
+     ],
+     "kort": [
+      [
+       "Minder bijwerkingen",
+       "19% tegen 46% na resectie (COLLISION)"
+      ],
+      [
+       "Lagere kosten",
+       "zorgkosten over twee jaar ruim een kwart lager (MAVERRIC)"
+      ],
+      [
+       "Leversparend en herhaalbaar",
+       "leverfalen 0,6% tegen 1,9% bij resectie met ablatie"
+      ]
      ]
     },
     "vgl_sam": {
@@ -3075,21 +3085,155 @@ const __INGEBAKKEN__ = {
      "doi.org/10.12182/20220560107": "Metachrone metastasen, gematcht (92 tegen 92): kortere totale overleving na ablatie (mediaan 49 maanden; p<0,01), meer intrahepatisch recidief (59,8% tegen 23,9%) en kortere ziektevrije overleving (10 tegen 33 maanden); opname 7 tegen 14 dagen.",
      "doi.org/10.1038/s41598-021-03802-x": "Gerandomiseerd (82 patiënten, HCC of levermetastasen van 1,5 tot 4 cm): lokale tumorprogressie 21% na microwave tegen 12% na RFA (p=0,238) en technisch succes 98% tegen 90% (p=0,108), geen significant verschil.",
      "doi.org/10.1016/j.jhepr.2022.100594": "Meta-analyse van 21 studies (overwegend HCC): bij colorectale metastasen <span class=\"irplus\">geen verschil in overleving (OR 1,002; p=0,996) of lokale controle (OR 0,649; p=0,484)</span>; over alle studies betere lokale controle na radiotherapie (OR 0,458; p<0,001)."
+    },
+    "lay": 2,
+    "naam_kort": "Ablatie",
+    "res_noot": "COLLISION stopte vroegtijdig wegens aangetoonde non-inferioriteit, bij een mediane follow-up van 28,9 maanden; langere follow-up loopt. Voor metastasen van 3 tot 5 cm loopt de gerandomiseerde COLLISION-XL.",
+    "nl_regel": "<b>In Nederland</b> De <a href=\"https://richtlijnendatabase.nl/richtlijn/colorectaal_carcinoom_crc/gemetastaseerd_colorectaalcarcinoom_crc/locoregionale_behandeling_levermetastasen.html\" target=\"_blank\" rel=\"noopener\">richtlijn (2025)</a> noemt thermale ablatie als alternatief voor resectie. Vergoeding volgens het Zorginstituut (15 januari 2026) alleen bij niet-resectabele metastasen.",
+    "res_groepen": [
+     {
+      "id": "klein",
+      "titel": "Metastasen tot 3 cm",
+      "regels": [
+       {
+        "m": "Lokale controle na 1 jaar, per metastase",
+        "g": "89%",
+        "b": "Prospectief register, 30 centra, 491 patiënten (CIEMAR; Meijerink et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Percutane ablatie: lokale progressievrije overleving na 2 jaar",
+        "g": "86%",
+        "b": "Periode 2018 tot 2021, tegen 38% in de eerste periode; AmCORE (Puijk et al., Cardiovasc Intervent Radiol 2022)"
+       },
+       {
+        "m": "5-jaarsoverleving",
+        "g": "50–55%",
+        "b": "Na resectie 54 tot 55% (Tinguely et al., Eur J Surg Oncol 2022; Hansen et al., Ann Surg Oncol 2026)"
+       },
+       {
+        "m": "Bijwerkingen",
+        "g": "19%",
+        "b": "Ernstig 7%; geen sterfte door de behandeling (COLLISION; van der Lei et al., Lancet Oncol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Overleving niet slechter dan na resectie in een fase 3-RCT, met <span class=\"irplus\">minder dan half zoveel bijwerkingen</span>.",
+        "o": "Non-inferieur: HR 1,05 (COLLISION; van der Lei et al., Lancet Oncol 2025). 5-jaarsoverleving 50% tegen 54% (MAVERRIC; Tinguely et al., Eur J Surg Oncol 2022) en 55,2% tegen 55,1% (Hansen et al., Ann Surg Oncol 2026).",
+        "l": "Meer lokale progressie na ablatie in een gematcht cohort (Xu et al., Eur Radiol 2022). Over alle groottes samen een slechtere overleving na ablatie (HR 1,56; Ansab et al., Transl Cancer Res 2025); onder 3 cm verdwijnt dat verschil.",
+        "b": "<span class=\"irplus\">Bijwerkingen 19% tegen 46%, ernstige 7% tegen 20%</span> (COLLISION; van der Lei et al., Lancet Oncol 2025); <span class=\"irplus\">zorgkosten over twee jaar ruim een kwart lager</span> (Tinguely et al., Eur J Surg Oncol 2022).",
+        "n": "Eén fase 3-RCT, gesteund door een prospectieve gematchte studie en cohorten."
+       },
+       "ablatie|radiotherapie": {
+        "k": "Geen verschil in lokale controle met SBRT in een gerandomiseerde fase 2-trial; wel meer bijwerkingen na ablatie.",
+        "l": "Vrij van lokale progressie na 1 jaar: 77,7% na microwave tegen 83,0% na SBRT (HR 0,87; p=0,70) (LAVA-CRLM; Risumlund et al., Lancet Reg Health Eur 2026).",
+        "o": "Bij irresectabele metastasen een langere overleving na ablatie: mediaan 53,0 tegen 27,4 maanden, niet gerandomiseerd (Nieuwenhuizen et al., Cancers 2021).",
+        "b": "Meer toxiciteit na ablatie: graad 2 of hoger bij 25% tegen 3% (Risumlund et al., Lancet Reg Health Eur 2026).",
+        "n": "Fase 2, niet opgezet voor non-inferioriteit."
+       }
+      }
+     },
+     {
+      "id": "irres",
+      "titel": "Irresectabele ziekte",
+      "regels": [
+       {
+        "m": "8-jaarsoverleving met ablatie en chemotherapie",
+        "g": "36%",
+        "b": "Tegen 9% met chemotherapie alleen (CLOCC; Ruers et al., J Natl Cancer Inst 2017)"
+       },
+       {
+        "m": "Ablatie direct in plaats van uitgesteld: mediane overleving",
+        "g": "6,9 jaar",
+        "b": "Tegen 4,7 jaar; 1047 patiënten, niet gerandomiseerd (Radiology 2026)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie+systemisch|systemisch": {
+        "k": "<span class=\"irplus\">8-jaarsoverleving 36% tegen 9%</span> wanneer ablatie aan chemotherapie wordt toegevoegd.",
+        "o": "Na 3, 5 en 8 jaar 56,9%, 43,1% en 35,9% tegen 55,2%, 30,3% en 8,9% (CLOCC; Ruers et al., J Natl Cancer Inst 2017).",
+        "p": "16,8 tegen 9,9 maanden (Ruers et al., J Natl Cancer Inst 2017).",
+        "n": "Eén gerandomiseerde fase 2-trial (119 patiënten); een meta-analyse van drie studies wijst dezelfde kant op (HR 0,46; Bakht et al., Ann Med Surg 2026)."
+       }
+      }
+     },
+     {
+      "id": "groot",
+      "titel": "Metastasen van 3 tot 5 cm",
+      "regels": [
+       {
+        "m": "Lokale controle na 5 jaar",
+        "g": "82%",
+        "b": "Na 1 jaar 94% en na 3 jaar 85%; AmCORE (Dijkstra et al., Cancers 2023)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Betere lokale-progressievrije overleving na resectie, gelijke totale overleving; <span class=\"irplus\">opname 3 tegen 5 dagen</span>.",
+        "o": "Geen verschil in totale overleving (AmCORE; Cancers 2026).",
+        "l": "Lokale-progressievrije overleving beter na resectie (HR 1,86; p=0,0025); lokale controle niet significant verschillend (HR 1,48; p=0,31) (AmCORE; Cancers 2026).",
+        "b": "<span class=\"irplus\">Minder complicaties en een opname van 3 tegen 5 dagen</span> (AmCORE; Cancers 2026).",
+        "n": "Registerdata, niet gerandomiseerd."
+       }
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Techniek en veiligheid",
+      "regels": [
+       {
+        "m": "Lokale progressie bij een marge onder 5 mm",
+        "g": "RR 3,6",
+        "b": "Meta-analyse van 21 studies, 2005 patiënten (Chlorogiannis et al., Cancers 2023)"
+       },
+       {
+        "m": "Marge met bevestigingssoftware",
+        "g": "5,9 vs 2,2 mm",
+        "b": "Gerandomiseerd, tegen visuele beoordeling (COVER-ALL; Odisio et al., Lancet Gastroenterol Hepatol 2025)"
+       },
+       {
+        "m": "Sterfte door de behandeling",
+        "g": "0%",
+        "b": "Tegen 2% na resectie (COLLISION; van der Lei et al., Lancet Oncol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "mwa|rfa": "Geen significant verschil in lokale tumorprogressie in een gerandomiseerde fase 2-trial: 21% tegen 12% (p=0,238) (Radosevic et al., Sci Rep 2022)."
+      }
+     }
+    ],
+    "vgl_pop": {
+     "doi.org/10.1016/s1470-2045(24)00660-0": "klein",
+     "ejcancer.com/article/s0959-8049(23)00175-2/fulltext": "klein",
+     "doi.org/10.1016/j.ejso.2022.09.006": "klein",
+     "doi.org/10.1016/j.ijsu.2021.105896": "klein",
+     "doi.org/10.21037/tcr-2025-1726": "klein",
+     "doi.org/10.1245/s10434-026-19621-1": "klein",
+     "doi.org/10.1007/s00330-022-09080-z": "klein",
+     "doi.org/10.12182/20220560107": "klein",
+     "doi.org/10.1016/j.ejso.2026.111814": "klein",
+     "doi.org/10.1186/s12916-026-04767-2": "klein",
+     "doi.org/10.1016/j.lanepe.2026.101879": "klein",
+     "doi.org/10.1016/j.jhepr.2022.100594": "klein",
+     "doi.org/10.3390/cancers13174303": "klein",
+     "doi.org/10.1093/jnci/djx015": "irres",
+     "doi.org/10.1097/ms9.0000000000005518": "irres",
+     "link.springer.com/article/10.1007/s00270-018-1959-3": "irres",
+     "pubs.rsna.org/doi/10.1148/radiol.251003": "irres",
+     "doi.org/10.3390/cancers18061017": "groot"
     }
    },
    "en": {
     "crumb": "Interventional oncology · Liver",
     "title": "Thermal ablation for colorectal liver metastases",
     "proc": "Treatment: RFA / microwave",
-    "grade": "Evidence: High (level 1)",
-    "date": "Reviewed: 25 Jul 2026 · v1.4",
-    "bl": "For small (≤3 cm) colorectal liver metastases, overall survival after thermal ablation is non-inferior to that after surgical resection (COLLISION, phase 3 RCT, 2025; supported by MAVERRIC, 2023).\n\nFor unresectable, liver-limited disease, ablation added to chemotherapy improves long-term survival versus chemotherapy alone (CLOCC, RCT).",
+    "grade": "Evidence: phase 3 RCT versus resection (COLLISION) and an RCT in unresectable disease (CLOCC)",
+    "date": "Reviewed: 19 Dec 2026 · v2.0",
+    "bl": "In colorectal liver metastases up to 3 cm, survival after ablation is not worse than after resection, with fewer than half as many adverse events.\n\nThis was shown in a randomised phase 3 trial (COLLISION; van der Lei et al., Lancet Oncol 2025). In unresectable disease, ablation added to chemotherapy prolongs survival (CLOCC; Ruers et al., J Natl Cancer Inst 2017). Above 3 cm local recurrence increases and resection is usually preferred.",
     "crit": [
-     "Metastasis size <b>≤3 cm</b>: this is where the evidence is strongest.",
-     "<b>Up to about 10</b> lesions, liver-limited disease, assessed by a multidisciplinary team. Staging with liver MRI in addition to CT: in CAMINO this changed the local treatment plan in 31% of patients.",
-     "Location allowing a safe margin (≥5 to 10 mm), away from large vessels (heat-sink) and central bile ducts.",
-     "Both <b>resectable and unresectable</b> patients are eligible; the indication is not limited to unresectable disease.",
-     "Intermediate size (3 to 5 cm): the role of ablation is not yet established. Evidence rests on registry data (AmCORE) and comparative research is under way (COLLISION-XL); use selectively outside trials."
+     "Metastases <b>≤3 cm</b>, resectable or unresectable (COLLISION; van der Lei et al., Lancet Oncol 2025).",
+     "Up to about 10 metastases in liver-limited disease, discussed in an MDT (COLLISION; van der Lei et al., Lancet Oncol 2025).",
+     "Location allowing a margin of at least 5 mm (Chlorogiannis et al., Cancers 2023)."
     ],
     "results": [
      "Local control depends strongly on the ablation margin: in a meta-analysis of 21 studies (2005 patients) a margin below 5 mm carried a higher risk of local tumour progression (<b>RR 3.60</b>; 95% CI 2.58 to 5.03), as did a margin of 5 to 10 mm versus more than 10 mm (<b>RR 3.64</b>; 95% CI 1.31 to 10.10; Chlorogiannis et al., Cancers 2023). Biopsy of the ablation zone adds to this: in a prospective phase 2 study (107 patients), local tumour progression at 12 months was <b>7% versus 63%</b> with a tumour-negative biopsy and a margin of at least 5 mm versus a positive biopsy and a margin below 5 mm (p<0.001; Vasiniotis Kamarinos et al., Cancers 2022).",
@@ -3098,12 +3242,9 @@ const __INGEBAKKEN__ = {
      "Adjuvant systemic therapy after ablation: in a nationwide Chinese retrospective cohort (369 patients with a solitary metastasis smaller than 5 cm, median follow-up 8.8 years) no difference in disease-free and overall survival after propensity score matching (p=0.52 and p=0.08), but more adverse events (<b>24.1% versus 0.0%</b>; Li et al., Int J Surg 2024)."
     ],
     "lim": [
-     "Above about 3 cm local recurrence rises (local control HR 3.744 at 3 to 5 cm versus 0 to 3 cm; AmCORE, Cancers 2023); for larger lesions resection is generally preferred.",
-     "Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here.",
-     "For protruding subcapsular metastases, resection gave better local tumour progression-free survival than microwave ablation in a retrospective matched study (p=0.037); across all subcapsular metastases there was no difference (p=0.374).",
-     "Long-term data specific to microwave is still building.",
-     "COLLISION stopped early at interim analysis; longer follow-up is ongoing.",
-     "In multiorgan metastatic colorectal cancer, tumour debulking (resection, radiotherapy and/or thermal ablation) added to palliative chemotherapy did not prolong overall survival in the randomised ORCHESTRA trial (382 patients): median 30.0 versus 27.5 months (HR 0.88; p=0.26), with more serious adverse events (53% versus 39%; p=0.006)."
+     "Larger than 3 cm: poorer local control (HR 3.74 at 3 to 5 cm; Dijkstra et al., Cancers 2023); resection is then usually preferred.",
+     "A 5 mm margin not achievable, or location near central bile ducts, a hollow organ or the heart (Dutch guideline 2025).",
+     "Multi-organ metastatic disease: debulking did not prolong survival (ORCHESTRA; Gootjes et al., JAMA 2026)."
     ],
     "alts": [
      [
@@ -3803,6 +3944,20 @@ const __INGEBAKKEN__ = {
        "t": "Nieuwenhuizen et al., Cancers 2021 (ablation versus SBRT)",
        "u": "https://doi.org/10.3390/cancers13174303"
       }
+     ],
+     "kort": [
+      [
+       "Fewer adverse events",
+       "19% versus 46% after resection (COLLISION)"
+      ],
+      [
+       "Lower cost",
+       "two-year healthcare costs over a quarter lower (MAVERRIC)"
+      ],
+      [
+       "Liver-sparing and repeatable",
+       "liver failure 0.6% versus 1.9% for resection with ablation"
+      ]
      ]
     },
     "vgl_sam": {
@@ -3833,6 +3988,142 @@ const __INGEBAKKEN__ = {
      "doi.org/10.12182/20220560107": "Metachronous metastases, matched (92 versus 92): shorter overall survival after ablation (median 49 months; p<0.01), more intrahepatic recurrence (59.8% versus 23.9%) and shorter disease-free survival (10 versus 33 months); hospital stay 7 versus 14 days.",
      "doi.org/10.1038/s41598-021-03802-x": "Randomised (82 patients, HCC or liver metastases of 1.5 to 4 cm): local tumour progression 21% after microwave versus 12% after RFA (p=0.238) and technical success 98% versus 90% (p=0.108), no significant difference.",
      "doi.org/10.1016/j.jhepr.2022.100594": "Meta-analysis of 21 studies (mostly HCC): for colorectal metastases <span class=\"irplus\">no difference in survival (OR 1.002; p=0.996) or local control (OR 0.649; p=0.484)</span>; across all studies better local control after radiotherapy (OR 0.458; p<0.001)."
+    },
+    "lay": 2,
+    "naam_kort": "Ablation",
+    "res_noot": "COLLISION stopped early for proven non-inferiority at a median follow-up of 28.9 months; longer follow-up is ongoing. For metastases of 3 to 5 cm the randomised COLLISION-XL trial is running.",
+    "nl_regel": "<b>In the Netherlands</b> The <a href=\"https://richtlijnendatabase.nl/richtlijn/colorectaal_carcinoom_crc/gemetastaseerd_colorectaalcarcinoom_crc/locoregionale_behandeling_levermetastasen.html\" target=\"_blank\" rel=\"noopener\">national guideline (2025)</a> lists thermal ablation as an alternative to resection. Reimbursement per the National Health Care Institute (15 January 2026) only for unresectable metastases.",
+    "res_groepen": [
+     {
+      "id": "klein",
+      "titel": "Metastases up to 3 cm",
+      "regels": [
+       {
+        "m": "Local control at 1 year, per metastasis",
+        "g": "89%",
+        "b": "Prospective registry, 30 centres, 491 patients (CIEMAR; Meijerink et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Percutaneous ablation: 2-year local progression-free survival",
+        "g": "86%",
+        "b": "Period 2018 to 2021, versus 38% in the first period; AmCORE (Puijk et al., Cardiovasc Intervent Radiol 2022)"
+       },
+       {
+        "m": "5-year survival",
+        "g": "50–55%",
+        "b": "After resection 54 to 55% (Tinguely et al., Eur J Surg Oncol 2022; Hansen et al., Ann Surg Oncol 2026)"
+       },
+       {
+        "m": "Adverse events",
+        "g": "19%",
+        "b": "Serious 7%; no treatment-related death (COLLISION; van der Lei et al., Lancet Oncol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Survival not worse than after resection in a phase 3 RCT, with <span class=\"irplus\">fewer than half as many adverse events</span>.",
+        "o": "Non-inferior: HR 1.05 (COLLISION; van der Lei et al., Lancet Oncol 2025). 5-year survival 50% versus 54% (MAVERRIC; Tinguely et al., Eur J Surg Oncol 2022) and 55.2% versus 55.1% (Hansen et al., Ann Surg Oncol 2026).",
+        "l": "More local progression after ablation in a matched cohort (Xu et al., Eur Radiol 2022). Across all sizes worse survival after ablation (HR 1.56; Ansab et al., Transl Cancer Res 2025); below 3 cm that difference disappears.",
+        "b": "<span class=\"irplus\">Adverse events 19% versus 46%, serious 7% versus 20%</span> (COLLISION; van der Lei et al., Lancet Oncol 2025); <span class=\"irplus\">two-year healthcare costs over a quarter lower</span> (Tinguely et al., Eur J Surg Oncol 2022).",
+        "n": "One phase 3 RCT, supported by a prospective matched study and cohorts."
+       },
+       "ablatie|radiotherapie": {
+        "k": "No difference in local control versus SBRT in a randomised phase 2 trial; more adverse events after ablation.",
+        "l": "Freedom from local progression at 1 year: 77.7% after microwave versus 83.0% after SBRT (HR 0.87; p=0.70) (LAVA-CRLM; Risumlund et al., Lancet Reg Health Eur 2026).",
+        "o": "In unresectable metastases longer survival after ablation: median 53.0 versus 27.4 months, non-randomised (Nieuwenhuizen et al., Cancers 2021).",
+        "b": "More toxicity after ablation: grade 2 or higher in 25% versus 3% (Risumlund et al., Lancet Reg Health Eur 2026).",
+        "n": "Phase 2, not designed for non-inferiority."
+       }
+      }
+     },
+     {
+      "id": "irres",
+      "titel": "Unresectable disease",
+      "regels": [
+       {
+        "m": "8-year survival with ablation and chemotherapy",
+        "g": "36%",
+        "b": "Versus 9% with chemotherapy alone (CLOCC; Ruers et al., J Natl Cancer Inst 2017)"
+       },
+       {
+        "m": "Upfront rather than delayed ablation: median survival",
+        "g": "6.9 years",
+        "b": "Versus 4.7 years; 1,047 patients, non-randomised (Radiology 2026)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie+systemisch|systemisch": {
+        "k": "<span class=\"irplus\">8-year survival 36% versus 9%</span> when ablation is added to chemotherapy.",
+        "o": "At 3, 5 and 8 years 56.9%, 43.1% and 35.9% versus 55.2%, 30.3% and 8.9% (CLOCC; Ruers et al., J Natl Cancer Inst 2017).",
+        "p": "16.8 versus 9.9 months (Ruers et al., J Natl Cancer Inst 2017).",
+        "n": "One randomised phase 2 trial (119 patients); a meta-analysis of three studies points the same way (HR 0.46; Bakht et al., Ann Med Surg 2026)."
+       }
+      }
+     },
+     {
+      "id": "groot",
+      "titel": "Metastases of 3 to 5 cm",
+      "regels": [
+       {
+        "m": "Local control at 5 years",
+        "g": "82%",
+        "b": "At 1 year 94% and at 3 years 85%; AmCORE (Dijkstra et al., Cancers 2023)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Better local progression-free survival after resection, equal overall survival; <span class=\"irplus\">stay 3 versus 5 days</span>.",
+        "o": "No difference in overall survival (AmCORE; Cancers 2026).",
+        "l": "Local progression-free survival better after resection (HR 1.86; p=0.0025); local control not significantly different (HR 1.48; p=0.31) (AmCORE; Cancers 2026).",
+        "b": "<span class=\"irplus\">Fewer complications and a stay of 3 versus 5 days</span> (AmCORE; Cancers 2026).",
+        "n": "Registry data, non-randomised."
+       }
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Technique and safety",
+      "regels": [
+       {
+        "m": "Local progression with a margin below 5 mm",
+        "g": "RR 3.6",
+        "b": "Meta-analysis of 21 studies, 2,005 patients (Chlorogiannis et al., Cancers 2023)"
+       },
+       {
+        "m": "Margin with confirmation software",
+        "g": "5.9 vs 2.2 mm",
+        "b": "Randomised, versus visual assessment (COVER-ALL; Odisio et al., Lancet Gastroenterol Hepatol 2025)"
+       },
+       {
+        "m": "Treatment-related death",
+        "g": "0%",
+        "b": "Versus 2% after resection (COLLISION; van der Lei et al., Lancet Oncol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "mwa|rfa": "No significant difference in local tumour progression in a randomised phase 2 trial: 21% versus 12% (p=0.238) (Radosevic et al., Sci Rep 2022)."
+      }
+     }
+    ],
+    "vgl_pop": {
+     "doi.org/10.1016/s1470-2045(24)00660-0": "klein",
+     "ejcancer.com/article/s0959-8049(23)00175-2/fulltext": "klein",
+     "doi.org/10.1016/j.ejso.2022.09.006": "klein",
+     "doi.org/10.1016/j.ijsu.2021.105896": "klein",
+     "doi.org/10.21037/tcr-2025-1726": "klein",
+     "doi.org/10.1245/s10434-026-19621-1": "klein",
+     "doi.org/10.1007/s00330-022-09080-z": "klein",
+     "doi.org/10.12182/20220560107": "klein",
+     "doi.org/10.1016/j.ejso.2026.111814": "klein",
+     "doi.org/10.1186/s12916-026-04767-2": "klein",
+     "doi.org/10.1016/j.lanepe.2026.101879": "klein",
+     "doi.org/10.1016/j.jhepr.2022.100594": "klein",
+     "doi.org/10.3390/cancers13174303": "klein",
+     "doi.org/10.1093/jnci/djx015": "irres",
+     "doi.org/10.1097/ms9.0000000000005518": "irres",
+     "link.springer.com/article/10.1007/s00270-018-1959-3": "irres",
+     "pubs.rsna.org/doi/10.1148/radiol.251003": "irres",
+     "doi.org/10.3390/cancers18061017": "groot"
     }
    }
   },
@@ -18881,7 +19172,7 @@ const __INGEBAKKEN__ = {
     "proc": "Behandeling: RFA / microwave / cryoablatie",
     "grade": "Bewijs: meta-analyses en prospectieve studies; geen RCT tegenover chirurgie of SBRT",
     "date": "Herzien: 19 dec 2026 · v2.0",
-    "bl": "Longablatie is een longsparende, herhaalbare behandeling voor kleine longtumoren tot ongeveer 3 cm.\n\nVoor inoperabel vroeg NSCLC en longmetastasen, met RFA, microwave of cryoablatie. Bij longmetastasen is de lokale controle na 1 jaar 91%, met majeure complicaties bij 1%. Bij NSCLC tot 2 cm is de overleving gelijk aan die na SBRT. NCCN en SIR noemen ablatie een optie bij inoperabele patiënten.",
+    "bl": "Longablatie is een longsparende, herhaalbare behandeling voor kleine longtumoren tot ongeveer 3 cm.\n\nVoor inoperabel vroeg NSCLC en longmetastasen, met RFA, microwave of cryoablatie. Bij longmetastasen is de lokale controle na 1 jaar 91%, met majeure complicaties bij 1% (meta-analyse van 24 studies; Nguyenhuy et al., CVIR 2022). Bij NSCLC tot 2 cm is de overleving gelijk aan die na SBRT. NCCN en SIR noemen ablatie een optie bij inoperabele patiënten.",
     "crit": [
      "Tumor bij voorkeur <b>≤2 cm</b>, tot ongeveer 3 cm (de Baère et al., Ann Oncol 2015).",
      "Inoperabel vroeg NSCLC, of een beperkt aantal longmetastasen bij een gecontroleerde primaire tumor.",
@@ -19612,11 +19903,11 @@ const __INGEBAKKEN__ = {
       ],
       [
        "Weefseldiagnose",
-       "biopt in dezelfde sessie"
+       "biopt in dezelfde sessie, diagnose bij 80%"
       ],
       [
        "Herhaalbaar",
-       "een recidief is opnieuw te behandelen"
+       "lokale controle van 93% naar 98% na herhaalde ablatie"
       ]
      ]
     },
@@ -19812,7 +20103,7 @@ const __INGEBAKKEN__ = {
     "proc": "Treatment: RFA / microwave / cryoablation",
     "grade": "Evidence: meta-analyses and prospective studies; no RCT versus surgery or SBRT",
     "date": "Reviewed: 19 Dec 2026 · v2.0",
-    "bl": "Lung ablation is a lung-sparing, repeatable treatment for small lung tumours up to about 3 cm.\n\nFor inoperable early NSCLC and lung metastases, using RFA, microwave or cryoablation. In lung metastases, local control at 1 year is 91%, with major complications in 1%. In NSCLC up to 2 cm, survival equals that after SBRT. NCCN and SIR list ablation as an option for inoperable patients.",
+    "bl": "Lung ablation is a lung-sparing, repeatable treatment for small lung tumours up to about 3 cm.\n\nFor inoperable early NSCLC and lung metastases, using RFA, microwave or cryoablation. In lung metastases, local control at 1 year is 91%, with major complications in 1% (meta-analysis of 24 studies; Nguyenhuy et al., CVIR 2022). In NSCLC up to 2 cm, survival equals that after SBRT. NCCN and SIR list ablation as an option for inoperable patients.",
     "crit": [
      "Tumour preferably <b>≤2 cm</b>, up to about 3 cm (de Baère et al., Ann Oncol 2015).",
      "Inoperable early NSCLC, or a limited number of lung metastases with a controlled primary tumour.",
@@ -20543,11 +20834,11 @@ const __INGEBAKKEN__ = {
       ],
       [
        "Tissue diagnosis",
-       "biopsy in the same session"
+       "biopsy in the same session, diagnosis in 80%"
       ],
       [
        "Repeatable",
-       "a recurrence can be treated again"
+       "local control from 93% to 98% after repeat ablation"
       ]
      ]
     },
@@ -42277,7 +42568,7 @@ function pasOpzetToe(){
   kaart.classList.toggle('lay2',l2); document.getElementById('c-bl').dataset.kop=NE('Kernboodschap','Key message');
   const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
   { const sk=l2&&d.sterk&&d.sterk.kort;
-    document.getElementById('c-kern').innerHTML=sk?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing van de voordelen','evidence for the advantages')}'">${NE('onderbouwing van de voordelen','evidence for the advantages')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:''; }
+    document.getElementById('c-kern').innerHTML=(sk&&sk.length?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${refLinks(x[1])}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing van de voordelen','evidence for the advantages')}'">${NE('onderbouwing van de voordelen','evidence for the advantages')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:'')+((l2&&d.nl_regel)?`<p class="nlregel">${d.nl_regel}</p>`:''); }
   document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
   const plus=document.getElementById('sec-plus'), st=d.sterk&&d.sterk.punten&&d.sterk.punten.length;
   plus.style.display=(l2&&st&&!d.sterk.kort)?'':'none';
@@ -42312,7 +42603,7 @@ function renderResGroepen(){
     const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
     const res=(lay2&&r.regels)?'':(r.results||[]).map(themaHTML).join('');
     const regels=(lay2&&r.regels)?`<ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
-    const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
+    const vgl=namen.filter(n=>!lay2||(r.vgl_sam||{})[groepSleutel(g[n].v)]).map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
     return `<div class="resgroep"><h5 class="rg-kop">${r.titel}</h5>${regels}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${lay2?`<div class="minikop rg-vglkop">${NE('Vergeleken met andere behandelingen','Compared with other treatments')}</div>`:''}${vgl}</div>`:''}</div>`; }).join('')
     + (d.res_noot?`<p class="resnoot">${refLinks(d.res_noot)}</p>`:'') + (VGL&&!lay2?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
   document.getElementById('sec-vgl').style.display='none';

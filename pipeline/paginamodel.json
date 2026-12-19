@@ -1,5 +1,5 @@
 {
- "uitleg": "Tijdelijke inhaalslag: elke behandelpagina naar het paginamodel (zie pipeline/rondes/paginamodel.md). Volgorde = de meeste literatuur eerst. Per run één pagina; status open -> af. Zijn alle pagina's af, dan is de inhaalslag klaar.",
+ "uitleg": "Tijdelijke inhaalslag: elke behandelpagina naar het paginamodel (zie pipeline/rondes/paginamodel.md). Volgorde = de meeste literatuur eerst. Per run één pagina; status open -> af. Zijn alle pagina's af, dan is de inhaalslag klaar. Daarna (of voor pagina's die al af zijn: eerst) omzetten naar de nieuwe opzet (opzet2), zie stap 5.",
  "klaar": false,
  "paginas": [
   {
@@ -7,286 +7,327 @@
    "status": "af",
    "datum": "2026-12-19",
    "notities": "Richtlijnen: AASLD 2023 (PMC) en NL-module TACE plus ablatie (2024) nagelezen. BCLC 2026 (J Hepatol 2026;84:631-54) niet te openen; gl_kort volgt het bestaande standpunt. EASL: de site citeert de richtlijn van 2018, maar EASL publiceerde eind 2024 een nieuwe HCC-richtlijn (J Hepatol 2025;82:315-74); niet te openen (PubMed gaf een captcha), dus geen gl_kort en standpunt niet bijgewerkt: vervang de vermelding zodra de tekst leesbaar is. Voordelencheck: onderbouwd zijn leverfunctiebehoud bij selectieve TACE (PRESIDENT-ALBI), minder toxiciteit dan TACE plus systemische therapie (LEAP-012, Trovato), herhaalbaarheid en korte opname (Lee, CVIR Oncology 2025, geen vergelijkingsarm); kanttekening TARE minder bijwerkingen en minder sessies. Niet te onderbouwen met vergelijkende getallen op de pagina: kosten (alleen modelstudies TARE tegen DEB-TACE gevonden, Rognoni et al. CVIR 2025: TARE duurder maar kosteneffectiever; niet opgenomen), verdoving, herstel, tijd tot systemische therapie. Mogelijk ontbrekende sleutelstudie: TRACE (TARE tegen DEB-TACE, Dhondt et al., Radiology 2022), door AASLD aangehaald; staat niet op deze pagina, daarom uit alts gehaald. Cureren (run 19 december, na de nieuwe omvanggrenzen): vgl_sam per vergelijking teruggebracht tot hooguit 60 woorden (sterkste bewijs eerst, ongunstige uitkomsten behouden; details staan in vgl_res), 16 vgl_res-regels tot hooguit 30 woorden, Kracht van IR van 4 naar 3 punten (punt over opnameduur uit Lee et al. vervallen: retrospectief zonder vergelijkingsarm; herhaalbaarheid opgenomen in het punt over leverfunctie), results ingekort tot themaregels (Zhou et al. en Okumura et al., J Hepatocell Carcinoma 2026 alleen nog in de literatuur), alts en lim[0] korter. Geen nieuwe getallen. Resterend: zichtbaar 1143 woorden tegen ongeveer 900, door tien vergelijkingen; verder inkorten zou ongunstige vergelijkingen uit beeld halen.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "rcc-ablatie",
    "status": "af",
    "datum": "2026-12-19",
    "notities": "Richtlijnen: geen enkele richtlijnpagina was in deze run te openen (EAU, AUA, NCCN, IRSA en Richtlijnendatabase gaven een toestemmingsfout bij ophalen). gl_kort voor EAU, AUA, NCCN en IRSA steunt op de bestaande, concrete standpunten in guides; de Nederlandse module (behandeling niertumoren ≤4 cm) heeft een te algemeen standpunt en kreeg geen gl_kort: aanbevelingen nalezen en datum bijwerken. EAU-datum in guides (202501) staat bij de titel 2026 Update: controleren. Huang et al., Lancet Oncol 2025: abstract niet in de repo en de Lancet-pagina niet te openen; de getallen in de samenvatting (lokale controle per techniek) zijn niet geverifieerd en niet in nieuwe tekst gebruikt. Kernboodschap: de zin over cryoablatie beter dan RFA (meta-analyse Cancer 2008) is weggehaald: oud bewijs, abstract niet in de repo, en niet in lijn met recentere vergelijkingen; neutrale formulering. Auteursvelden gecorrigeerd: Eur Urol 2019 is Andrews et al. (stond Cadeddu); tekstverwijzingen 'Uhlig et al., Ann Intern Med 2018' vervangen door Talenfeld et al. Voordelencheck: onderbouwd zijn complicaties (Talenfeld; Li 17 studies), opname (Junker et al., CVIR 2025, Denemarken; Yang et al.), lokale verdoving (Yang) en sedatie met ontslag dezelfde dag (Fisher et al., JVIR 2025, geen vergelijkingsarm), nierfunctie (Chan; Wen), kosten (Junker; Yang). Kanttekening: meer herbehandeling (7% binnen een jaar, Talenfeld), hogere gecorrigeerde kosten in Japan (Uka et al.) en SABR goedkoper en effectiever in de Australische FASTRACK II-evaluatie (Vargas et al.). Niet te onderbouwen met vergelijkende getallen: herstel en terugkeer naar dagelijks leven, tijd tot systemische therapie, weefseldiagnose in dezelfde sessie (EAU raadt biopsie vooraf aan). Mogelijk ontbrekende sleutelstudies: RADSTER (gerandomiseerde haalbaarheidsstudie SBRT tegen RFA, Urology 2025, doi 10.1016/j.urology.2025.02.053, abstract ontbreekt in de repo); kostenstudies Garcia et al. CVIR 2021 en Iossa et al. Int Urol Nephrol 2024 (uitgesteld). WebSearch niet gebruikt; kostenonderzoek via de archiefscreening.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "crc-ablatie",
    "status": "af",
    "datum": "2026-12-18",
    "notities": "voorbeeldpagina. Voordelencheck 2026-12-18: onderbouwd zijn complicaties (COLLISION), opname en kosten (Li et al.; Tinguely et al. EJSO 2022, toegevoegd), herhaalbaarheid (AmCORE 3 tot 5 cm) en leversparend naast resectie (HPB 2024); kanttekening SBRT minder ernstige bijwerkingen (AmCORE). Niet te onderbouwen met vergelijkende getallen in de repo: verdoving (sedatie tegen algehele anesthesie), herstel en kwaliteit van leven (COLLISION-QoL nog niet gepubliceerd), tijd tot herstart systemische therapie tegen resectie, dagbehandeling, transfusies. Modelstudies (Froelich et al. Cancers 2021, HTA 2014, Gazelle et al. Radiology 2004 met kanttekening dat resectie meer QALY's gaf) niet opgenomen.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": true
   },
   {
    "id": "hcc-tare",
    "status": "af",
    "datum": "2026-12-19",
    "notities": "Richtlijnen: AASLD 2023 nagelezen (PMC10663390): gl_kort met statements 40 tot 44 en tabel 5 (ongeschiktheid voor Y90). BCLC 2026 (journal-of-hepatology.eu) en de Nederlandse module radioembolisatie (Richtlijnendatabase) gaven een toestemmingsfout bij ophalen: BCLC-gl_kort volgt het bestaande, concrete standpunt; de NL-module heeft een te algemeen standpunt en kreeg geen gl_kort (aanbevelingen nalezen). EASL: de site citeert de richtlijn van 2018; EASL publiceerde de nieuwe HCC-richtlijn in J Hepatol 2025;82:315-74 (doi 10.1016/j.jhep.2024.08.028, bevestigd via Guideline Central), maar de tekst was niet te openen (PubMed captcha): geen gl_kort, vermelding vervangen zodra leesbaar. Voordelencheck: onderbouwd zijn minder ernstige bijwerkingen dan sorafenib (SIRveNIB), minder behandelsessies dan TACE (Kim et al., J Hepatol 2026, register) en minder toxiciteit dan cTACE (PREMIERE), leversparend bij verhoogd bilirubine (Serhal et al., JVIR 2026, zonder vergelijkingsarm); kanttekening geen significant verschil in ernstige bijwerkingen tegen DEB-TACE (TRACE, Gogna) en meer toxiciteit bovenop sorafenib (SORAMIC). Niet te onderbouwen met vergelijkende getallen: opnameduur, verdoving, herstel, tijd tot systemische therapie. Kosten: alleen modelstudies gevonden (Rognoni et al., CVIR 2025, Italie: TARE over 2 jaar duurder dan DEB-TACE maar kosteneffectief, 1,52 tegen 2,94 sessies uit TRACE; systematische review Alonso et al., BMC Gastroenterol 2022; kostenanalyse percutane segmentectomie met historische vergelijkers, CVIR 2026, doi 10.1007/s00270-026-04647-5); niet opgenomen, conform hcc-tace en crc-ablatie. Ontdubbeld: TRACE en Park uit resultaten naar vgl_sam/vgl_res, SARAH uit lim, regel 'goed verdragen' zonder getal geschrapt, voorbereiding niet meer dubbel in crit en lim, uitkomst uit alts gehaald; pos.l leeg. PROACTIF-dosisregel toegevoegd aan resultaten. Mogelijk ontbrekende sleutelstudies: propensity-gematchte studie TARE met gepersonaliseerde dosimetrie tegen DEB-TACE (Hepatol Commun 2026, doi 10.1097/hc9.0000000000000935; in nieuw.json, aan de dagelijkse scan); EASL 2025 als richtlijn.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "biopsie",
    "status": "af",
    "datum": "2026-12-19",
    "notities": "Richtlijnen: geen enkele richtlijn was in deze run te openen (CIRSE-pdf, Richtlijnendatabase HCC en wekedelen, ACR via doi gaven een toestemmingsfout bij ophalen). gl_kort voor CIRSE, HCC en wekedelentumoren steunt op de bestaande, concrete standpunten in guides; ACR Appropriateness Criteria 2025 kreeg geen gl_kort (standpunt te algemeen, beoordeling per scenario staat alleen in de volledige tekst): nalezen. Nagaan of de HCC-link naar de diagnostiekmodule moet wijzen in plaats van de startpagina. Vergelijkingen: modaliteit 'biopsie' toegevoegd aan pipeline/vergelijkingen.py (alleen label, geen automatische herkenning) en vijf studies handmatig vastgelegd (biopsie tegen chirurgie: Teke, Pediatr Radiol 2016, Golub, J Korean Med Sci 2020; biopsie tegen endoscopisch: J Clin Med 2024); studies naar recidief na biopsie tegen geen biopsie expliciet als geen behandelvergelijking vastgelegd. Kracht van IR: onderbouwd zijn complicaties (Teke), kosten (Pediatr Radiol 2016, nieuw; Golub), poliklinisch en korte observatie (Weigl; Weilert, zonder vergelijkingsarm); kanttekening diagnostische opbrengst chirurgische biopsie hoger (Teke) en hogere kosten bij een aparte opname voor de naaldbiopsie (J Korean Med Sci 2020, nieuw). Niet te onderbouwen met vergelijkende getallen: verdoving (lokaal tegen algeheel), herstel, tijd tot start behandeling (de oude regel 8,4 tegen 15,6 dagen tot het MDO bij weke delen had geen bron op de pagina). Kostenstudies afgewezen: Radiology 1998 (hypothetische chirurgische arm), Am J Surg 2006 (n=62), Diagn Cytopathol 2015 (ongunstig, geen getallen in abstract). WebSearch niet gebruikt. Uit results, lim en alts weggehaald omdat de bron niet op de pagina of in de repo staat (opnieuw opnemen met bron is mogelijk): lever 84% in 339 laesies en 4,6% in 938 biopten; lymfeklier sensitiviteit 94%; weke delen core tegen incisiebiopsie (96 tegen 100%, subtype 87 tegen 89%, gradering, 8,4 tegen 15,6 dagen); bot naalddiameter p=0,57 en de oude 57% (2008) en 74 tot 78%; long pneumothorax 25,9% over 23.104 procedures en ernstige pneumothorax 2,4% bij 66.754 patiënten, bulla OR 6,13, emfyseem OR 3,33, meer dan één pleurapunctie OR 2,43; nierregistry 5235 biopsieën (5,04% en 0,74%); pancreas zaaiing 0,3%; mesothelioom 4 tegen 22%; EBUS-TBNA tegen CT-geleide biopsie (NGS 58,1 tegen 53,2%); coaxiaal en pneumothorax 23,2 tegen 27% (p=0,14); papillair niercelcarcinoom 6 van 98; rangorde moleculaire adequaatheid per monstertype; SHIVA02 tumorfractie p=0,003 en DNA p=0,01 (niet in abstract). pos.v bevat nog 8,4 tegen 15,6 dagen; de site verbergt pos.v nu er vgl_sam is. Mogelijk ontbrekende sleutelstudies: een bron voor core- tegen incisiebiopsie bij wekedelentumoren en de EBUS-TBNA-vergelijking bij NSCLC.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "vertebroplastiek",
    "status": "af",
    "datum": "2026-12-19",
    "notities": "Richtlijnen: Nederlandse richtlijn Wervelmetastasen (2026) nagelezen via de modules Chirurgie en Pijnbestrijding: beide adviseren vertebroplastiek of kyfoplastiek te overwegen; standpunt in guides bijgewerkt (stond 'komt beperkt aan bod') en gl_kort geschreven. Het indicatieprotocol (pdf-bijlage) en het Zorginstituut-standpunt 2025 niet geopend. CIRSE 2017 (Springer): alleen abstract en referenties leesbaar, geen aanbevelingen; standpunt te algemeen, geen gl_kort. IMWG 2019 (nature.com) en Annals of Oncology 2019 gaven een fout bij ophalen; IMWG-gl_kort volgt het bestaande, concrete standpunt; de Annals-publicatie lijkt een overzichtsartikel en geen richtlijn: geen gl_kort, nagaan of hij bij guides hoort. NASS AUC (2025) gl_kort bestond al. ESMO-richtlijn botgezondheid (2020) staat niet in guides: nagaan. Getallen gecorrigeerd naar het abstract: CAFE gaf een behandeleffect van 8,4 punten op de RDQ (stond 8,5 en p=0,0001); de pijnscore 3,8 tegen 0,3 op dag 7 staat niet in het abstract en is uit results, pos.v en de samenvatting gehaald (volledige tekst nalezen). Becker et al. (Eur Spine J 2011) betreft osteoporotische fracturen: samenvatting verduidelijkt en niet als vergelijking getoond. Myeloomserie AJNR 2008: abstract niet in de repo, getallen niet geverifieerd en niet in results. Kernboodschap: 'snelle en duurzame' en 'combinatie met RFA voegt lokale controle toe' weggehaald (te stellig; vergelijkende studies Hu, Orgera, Shaik laten weinig meerwaarde van ablatie zien). Namen INVEST, VERTOS IV en VAPOUR uit lim gehaald (niet op de pagina). Voordelencheck: onderbouwd zijn opname, kosten en sterfte tegenover open chirurgie (Itagaki, Medicare, groepen verschillend, kosten alleen als absoluut verschil zonder basis, dus niet relatief uit te drukken) en weinig symptomatische complicaties (Correia; CAFE bijwerkingen gelijk aan controle). Niet te onderbouwen met vergelijkende getallen: verdoving (sedatie tegen algehele anesthesie), herstel en terugkeer naar dagelijks leven, dagbehandeling (alleen Chew et al., Clin Radiol 2013: 8 van 11 poliklinisch onder sedatie, n=11, niet opgenomen), tijd tot radiotherapie of systemische therapie, weefseldiagnose in dezelfde sessie. Tegenover radiotherapie geen vergelijkende studie op de pagina; geen kanttekening waarin het alternatief beter scoorde op belasting. Kosten: kosteneffectiviteitsmodel Health Quality Ontario 2016 (ICER kyfoplastiek 33.471 en vertebroplastiek 17.870 CAD per QALY tegen niet-chirurgisch, PMID 27293494) gevonden in het archief; modelstudie, conform eerdere pagina's niet opgenomen. Mogelijk ontbrekende sleutelstudie: gerandomiseerde fase 2-trial radiotherapie tegen radiotherapie plus RFA en cement (Neuro Oncol 2025, doi 10.1093/neuonc/noaf231: geen verschil in pijnrespons na 3 maanden, 50 versus 48%), staat op wervel-ablatie maar niet op deze pagina; hoort bij de vergelijking cement+ablatie.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "hcc-ablatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "bc-lever",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "long-ablatie",
-   "status": "open",
+   "status": "af",
    "datum": null,
-   "notities": "",
-   "voordelen": true
+   "notities": "Handmatig met Kenneth uitgewerkt als voorbeeld van de nieuwe opzet (19-12-2026).",
+   "voordelen": true,
+   "opzet2": true
   },
   {
    "id": "thyroid-ablatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "sarcoom-lokaal",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "leverperfusie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "crc-tare",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "conduit-enkelj",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "vcs-stent",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "net-embolisatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "bot-ablatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "bot-consolidatie",
    "status": "open",
    "datum": null,
    "notities": "nieuwe pagina, afgesplitst van bot-ablatie",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "wervel-ablatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "tumorbloeding",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "gastrostomie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "cca-biliair",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "cca-arterieel",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "urineweg-drainage",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "pve",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "ire-pancreas",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "effusie-drainage",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "ect-wervel",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "bc-cryo",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "adrenal-ablatie",
    "status": "open",
    "datum": null,
    "notities": "sterk handmatig met cijfers (Liu 2020, Xie 2021); voordelencheck nog volledig doen, ook getallen Xie 2026 (Eur Radiol) nalezen.",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "wervel-embolisatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "desmoid-cryo",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "cca-ablatie",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "neurolyse",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "ect",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "crc-ire",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "lymfocele",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "lymfe-interventies",
    "status": "open",
    "datum": null,
    "notities": "",
-   "voordelen": false
+   "voordelen": false,
+   "opzet2": false
   },
   {
    "id": "histotripsie",
    "status": "af",
    "datum": "2026-12-18",
    "notities": "nieuw opgezet volgens het paginamodel; richtlijnen bestaan nog niet Voordelencheck 2026-12-18: onderbouwd zijn niet-invasief met ontslag binnen 36 uur (Mabud et al., zonder vergelijking) en herhaalbaar (Wehrle et al., JCO OP 2025); kanttekening algehele anesthesie (Chan et al.) en meer ernstige meldingen dan thermische ablatie (Kundu et al., MAUDE). Niet te onderbouwen: geen enkele vergelijkende studie tegenover thermische ablatie, resectie of SBRT voor opnameduur, complicaties, herstel, tijd tot systemische therapie of orgaanfunctie; geen kostenstudie of economische analyse. Singaporese ACE-horizonscan (HSB-M 03/2025, mei 2025) meldt kosten per behandeling van ongeveer 2,7 keer die van RF-ablatie (Medicare) en geen economische analyse; alleen via WebFetch gelezen en geen publicatie op de pagina, daarom niet opgenomen. Narratieve review Mundhava et al. (Cureus 2025) met vergelijkingstabel uit secundaire bronnen niet gebruikt.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "haic-hcc",
    "status": "af",
    "datum": "2026-12-18",
    "notities": "nieuw opgezet; westerse richtlijnen nog na te lezen Voordelencheck 2026-12-19: onderbouwd zijn minder ernstige bijwerkingen dan TACE (Li et al. 2022; Lai et al. 2026) en dan sorafenib (FOHAIC-1, 20,3% tegen 48,1%, bevestigd via ASCO Post en MDedge; niet in het abstract); kanttekening belasting per kuur en meer bloedbeeldtoxiciteit bovenop sorafenib (SILIUS). Ook vgl_sam voor 5 vergelijkingen en vgl_res voor 9 studies geschreven (ontbraken), vergelijkingen handmatig vastgelegd, resultaten teruggebracht tot niet-vergelijkende uitkomsten. Niet te onderbouwen: opnameduur, verdoving, herstel, tijd tot systemische therapie, leverfunctie; kosten alleen een Chinese Markov-modelstudie (Front Pharmacol 2022, doi 10.3389/fphar.2022.849189: FOLFOX-HAIC duurder maar kosteneffectief tegen TACE), als modelstudie niet opgenomen. Westerse richtlijnen (EASL 2025, AASLD 2023, ESMO) nog na te lezen voor gl_kort.",
-   "voordelen": true
+   "voordelen": true,
+   "opzet2": false
   },
   {
    "id": "prostaat-ablatie",
    "status": "af",
    "voordelen": true,
-   "notities": "nieuw opgezet volgens paginamodel; vgl_res nog per studie uitschrijven bij volgende ronde"
+   "notities": "nieuw opgezet volgens paginamodel; vgl_res nog per studie uitschrijven bij volgende ronde",
+   "opzet2": false
   }
  ]
 }
