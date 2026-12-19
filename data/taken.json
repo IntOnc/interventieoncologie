@@ -5,15 +5,15 @@
   "totaal": 715,
   "per_prioriteit": {
    "1": 1,
-   "2": 486,
-   "3": 228
+   "2": 490,
+   "3": 224
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 174,
+   "getal_herleiden": 176,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 52,
+   "bron_koppelen": 50,
    "getal_toevoegen": 13,
    "verouderd": 4
   }
@@ -224,6 +224,46 @@
    "veld": "results[5]",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
    "uitkomst": "cc6a60317e"
+  },
+  {
+   "id": "9bf1f602d1",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bot-consolidatie",
+   "wat": "Resultaatregel: ['143', '24', '82', '96.5', '99'] staat niet in het abstract van 'A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvi'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39977531/",
+   "uitkomst": "ef7688f027"
+  },
+  {
+   "id": "f87c1b01d8",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bot-consolidatie",
+   "wat": "Resultaatregel: ['107', '178', '6.1', '97.2'] staat niet in het abstract van 'Percutaneous Ablation, Osteoplasty, Reinforcement, and Internal Fixation for Pain and Ambu'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://doi.org/10.1148/radiol.221401",
+   "uitkomst": "ea6f2bec40"
+  },
+  {
+   "id": "e2dad1b99d",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bot-consolidatie",
+   "wat": "Resultaatregel: ['0.41', '343', '40', '57', '89'] staat niet in het abstract van 'Sacroplasty with or without screw fixation for sacral metastatic tumors'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.3389/fonc.2025.1494377",
+   "uitkomst": "98a4f98d14"
+  },
+  {
+   "id": "4b2db4a96f",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bot-consolidatie",
+   "wat": "Resultaatregel: ['10', '2.8'] staat niet in het abstract van 'Application of Percutaneous Osteoplasty in Treating Pelvic Bone Metastases: Efficacy and S'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://doi.org/10.1007/s00270-019-02320-8",
+   "uitkomst": "d4d94fb195"
   },
   {
    "id": "c53189887f",
@@ -1183,10 +1223,10 @@
    "doi": "10.1016/j.neuchi.2026.101884",
    "raakt": [
     "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
+    "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic",
     "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
     "Percutaneous CT-Guided Microwave Ablation Combined with Vertebral Augm",
-    "Radiofrequency Ablation Provides Rapid and Durable Pain Relief for the",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Narrative R"
+    "Radiofrequency Ablation Provides Rapid and Durable Pain Relief for the"
    ],
    "lijkt_op": null
   },
@@ -6283,22 +6323,6 @@
    "veld": "results[0]"
   },
   {
-   "id": "a77b460f9e",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bot-consolidatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gecementeerde schroeven bij pathologische bekkenfracturen (107 procedures): technisch succes 97,2%, pijnscore van 6,1 naar 2,1 op 6 weken en minder opiaatgebrui",
-   "veld": "results[1]"
-  },
-  {
-   "id": "e753ad24b9",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bot-consolidatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte",
-   "veld": "results[2]"
-  },
-  {
    "id": "60af251de5",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -6808,29 +6832,11 @@
    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2"
   },
   {
-   "id": "1cedcdaf7a",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-consolidatie",
-   "wat": "Samenvatting van 'Image-guided Percutaneous Fixation with Internal Cemented Screws of Impending Femoral Neck': ['61'] (van 2) niet in het abstract.",
-   "veld": "core[3]",
-   "url": "https://doi.org/10.1148/radiol.2020201341"
-  },
-  {
-   "id": "feda4713f4",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-consolidatie",
-   "wat": "Samenvatting van 'Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses': ['0.01', '111.1', '19', '24', '4.1', '42', '57.3', '57.8'] (van 13) niet in het abstract.",
-   "veld": "latest[0]",
-   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5"
-  },
-  {
    "id": "b321cf71d2",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "bot-consolidatie",
-   "wat": "Samenvatting van 'Short-Term Comparison of Open Surgical Approaches to Minimally Invasive Techniques for the': ['14', '17'] (van 5) niet in het abstract.",
+   "wat": "Samenvatting van 'Short-Term Comparison of Open Surgical Approaches to Minimally Invasive Techniques for the': ['14', '17'] (van 8) niet in het abstract.",
    "veld": "latest[5]",
    "url": "https://doi.org/10.5435/JAAOS-D-25-00569"
   },

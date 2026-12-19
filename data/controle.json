@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1929,
+  "paren": 1926,
   "nl_en_verschil": 19,
   "publicaties": 956,
-  "getallen_samenvatting": 6606,
-  "niet_herleid_samenvatting": 660,
+  "getallen_samenvatting": 6607,
+  "niet_herleid_samenvatting": 653,
   "zonder_abstract": 348,
-  "regels": 254,
+  "regels": 251,
   "regels_geen_abstract": 52,
-  "regels_bron_onbekend": 52,
-  "regels_geverifieerd": 81,
-  "regels_niet_herleid": 56,
+  "regels_bron_onbekend": 50,
+  "regels_geverifieerd": 76,
+  "regels_niet_herleid": 60,
   "regels_zonder_getal": 13
  },
  "bevindingen": [
@@ -2825,35 +2825,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "bot-consolidatie",
-   "veld": "core[3]",
-   "titel": "Image-guided Percutaneous Fixation with Internal Cemented Screws of Impending Femoral Neck",
-   "url": "https://doi.org/10.1148/radiol.2020201341",
-   "niet_in_abstract": [
-    "61"
-   ],
-   "van": 2
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "bot-consolidatie",
-   "veld": "latest[0]",
-   "titel": "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bone Metastases: Asses",
-   "url": "https://link.springer.com/article/10.1007/s00270-024-03746-5",
-   "niet_in_abstract": [
-    "0.01",
-    "111.1",
-    "19",
-    "24",
-    "4.1",
-    "42",
-    "57.3",
-    "57.8"
-   ],
-   "van": 13
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "bot-consolidatie",
    "veld": "latest[5]",
    "titel": "Short-Term Comparison of Open Surgical Approaches to Minimally Invasive Techniques for the",
    "url": "https://doi.org/10.5435/JAAOS-D-25-00569",
@@ -2861,21 +2832,67 @@
     "14",
     "17"
    ],
-   "van": 5
+   "van": 8
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
+   "kaart": "bot-consolidatie",
+   "veld": "results[0]",
+   "id": "ef7688f027",
+   "bron": "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvi",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39977531/",
+   "niet_in_abstract": [
+    "143",
+    "24",
+    "82",
+    "96.5",
+    "99"
+   ],
+   "tekst": "Bekken: belastbaarheid en consolidatie: belast lopen na de ingreep bij 99% (82% binnen 24 uur) en consolidatie op lange termijn bij 96,5% (143 procedures, multicentrisch; Dien et al., Eur Radiol 2024)"
+  },
+  {
+   "soort": "regel_getal",
    "kaart": "bot-consolidatie",
    "veld": "results[1]",
-   "id": "b9dddb5045",
-   "tekst": "Gecementeerde schroeven bij pathologische bekkenfracturen (107 procedures): technisch succes 97,2%, pijnscore van 6,1 naar 2,1 op 6 weken en minder opiaatgebrui"
+   "id": "ea6f2bec40",
+   "bron": "Percutaneous Ablation, Osteoplasty, Reinforcement, and Internal Fixation for Pain and Ambu",
+   "url": "https://doi.org/10.1148/radiol.221401",
+   "niet_in_abstract": [
+    "107",
+    "178",
+    "6.1",
+    "97.2"
+   ],
+   "tekst": "Bekken: pijn en mobiliteit: na gecementeerde schroeven pijnscore van 6,1 naar 2,1 op 6 weken, technisch succes 97,2% (107 procedures; Roux et al., Radiology 2018); na cement alleen van 6,1 naar 2,4 op"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "bot-consolidatie",
-   "veld": "results[2]",
-   "id": "9e5083f40a",
-   "tekst": "Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte"
+   "veld": "results[3]",
+   "id": "98a4f98d14",
+   "bron": "Sacroplasty with or without screw fixation for sacral metastatic tumors",
+   "url": "https://doi.org/10.3389/fonc.2025.1494377",
+   "niet_in_abstract": [
+    "0.41",
+    "343",
+    "40",
+    "57",
+    "89"
+   ],
+   "tekst": "Cement alleen of met fixatie: in het proximale femur goede tot uitstekende pijnverlichting bij 89% met fixatie tegen 57% zonder (40 patiënten, niet gerandomiseerd; Tian et al., Cardiovasc Intervent Ra"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bot-consolidatie",
+   "veld": "results[5]",
+   "id": "d4d94fb195",
+   "bron": "Application of Percutaneous Osteoplasty in Treating Pelvic Bone Metastases: Efficacy and S",
+   "url": "https://doi.org/10.1007/s00270-019-02320-8",
+   "niet_in_abstract": [
+    "10",
+    "2.8"
+   ],
+   "tekst": "Veiligheid: complicaties bij 2,8% na schroeffixatie van het bekken (Goker et al., J Bone Joint Surg Am 2025); na cement in het bekken longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%,"
   },
   {
    "soort": "nl_en_getal",
