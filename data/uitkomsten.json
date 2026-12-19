@@ -2,24 +2,28 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 122,
+  "geen_abstract": 45,
   "bron_onbekend": 91,
-  "niet_herleid": 48,
   "zonder_getal": 17,
-  "geen_abstract": 44
+  "geverifieerd": 121,
+  "niet_herleid": 47
  },
  "records": [
   {
-   "id": "c948850d34",
+   "id": "f46f9de17e",
    "kaart": "crc-ablatie",
    "regel": 0,
-   "tekst_nl": "Lokale controle hangt sterk af van de ablatiemarge: in een meta-analyse van 21 studies (2005 patiënten) gaf een marge kleiner dan 5 mm een hoger risico op lokale tumorprogressie (RR 3,60; 95% BI 2,58 tot 5,03), en ook een marge van 5 tot 10 mm tegen meer dan 10 mm (RR 3,64; 95% BI 1,31 tot 10,10; Chlorogiannis et al., Cancers 2023).",
-   "tekst_en": "Local control depends strongly on the ablation margin: in a meta-analysis of 21 studies (2005 patients) a margin below 5 mm carried a higher risk of local tumour progression (RR 3.60; 95% CI 2.58 to 5.03), as did a margin of 5 to 10 mm versus more than 10 mm (RR 3.64; 95% CI 1.31 to 10.10; Chlorogiannis et al., Cancers 2023).",
+   "tekst_nl": "Lokale controle hangt sterk af van de ablatiemarge: in een meta-analyse van 21 studies (2005 patiënten) gaf een marge kleiner dan 5 mm een hoger risico op lokale tumorprogressie (RR 3,60; 95% BI 2,58 tot 5,03), en ook een marge van 5 tot 10 mm tegen meer dan 10 mm (RR 3,64; 95% BI 1,31 tot 10,10; Chlorogiannis et al., Cancers 2023). Een biopsie van de ablatiezone voegt daar iets aan toe: in een prospectieve fase 2-studie (107 patiënten) was de lokale tumorprogressie na 12 maanden 7% versus 63% bij een tumornegatieve biopsie met een marge van ten minste 5 mm tegenover een positieve biopsie met een marge kleiner dan 5 mm (p<0,001; Vasiniotis Kamarinos et al., Cancers 2022).",
+   "tekst_en": "Local control depends strongly on the ablation margin: in a meta-analysis of 21 studies (2005 patients) a margin below 5 mm carried a higher risk of local tumour progression (RR 3.60; 95% CI 2.58 to 5.03), as did a margin of 5 to 10 mm versus more than 10 mm (RR 3.64; 95% CI 1.31 to 10.10; Chlorogiannis et al., Cancers 2023). Biopsy of the ablation zone adds to this: in a prospective phase 2 study (107 patients), local tumour progression at 12 months was 7% versus 63% with a tumour-negative biopsy and a margin of at least 5 mm versus a positive biopsy and a margin below 5 mm (p<0.001; Vasiniotis Kamarinos et al., Cancers 2022).",
    "soort": "lokale_controle",
-   "tijdstip": [],
+   "tijdstip": [
+    "12 maanden"
+   ],
    "kerngetallen": [
     "3.6",
-    "3.64"
+    "3.64",
+    "7",
+    "63"
    ],
    "getallen": [
     "21",
@@ -30,18 +34,28 @@
     "5.03",
     "5",
     "10",
-    "10"
+    "10",
+    "3.64",
+    "95",
+    "1.31",
+    "10.1",
+    "2",
+    "107",
+    "12",
+    "7",
+    "63",
+    "5",
+    "5"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3390/cancers15245806",
-    "url": "https://doi.org/10.3390/cancers15245806",
-    "titel": "The Importance of Optimal Thermal Ablation Margins in Colorectal Liver Metastases: A Systematic Review and Meta-Analysis of 21 Studies",
+    "sleutel": "doi.org/10.3390/cancers14030693",
+    "url": "https://doi.org/10.3390/cancers14030693",
+    "titel": "Biopsy and Margins Optimize Outcomes after Thermal Ablation of Colorectal Liver Metastases",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 2005
+    "opzet": "prosp",
+    "n": 107
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "b0a729a287",
@@ -94,39 +108,9 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "56f1ed54d6",
-   "kaart": "crc-ablatie",
-   "regel": 3,
-   "tekst_nl": "Microwave tegen RFA: in een meta-analyse van vijf retrospectieve studies (316 tegen 332 patiënten) minder lokale tumorprogressie na microwave-ablatie (pHR 1,60; p=0,02); de auteurs noemen het bewijs van lage kwaliteit (Tang et al., Clin Res Hepatol Gastroenterol 2023).",
-   "tekst_en": "Microwave versus RFA: in a meta-analysis of five retrospective studies (316 versus 332 patients) less local tumour progression after microwave ablation (pHR 1.60; p=0.02); the authors rate the evidence as low quality (Tang et al., Clin Res Hepatol Gastroenterol 2023).",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [
-    "1.6"
-   ],
-   "getallen": [
-    "316",
-    "332",
-    "1.6",
-    "0.02"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.clinre.2023.102182",
-    "url": "https://doi.org/10.1016/j.clinre.2023.102182",
-    "titel": "Efficacy of microwave ablation versus radiofrequency ablation in the treatment of colorectal liver metastases: A systematic review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": null
-   },
-   "niet_in_abstract": [
-    "1.6"
-   ],
-   "status": "niet_herleid"
-  },
-  {
    "id": "21d767f4db",
    "kaart": "crc-ablatie",
-   "regel": 4,
+   "regel": 3,
    "tekst_nl": "Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane follow-up 8,8 jaar) na propensity score matching geen verschil in ziektevrije en totale overleving (p=0,52 en p=0,08), wel meer bijwerkingen (24,1% versus 0,0%; Li et al., Int J Surg 2024).",
    "tekst_en": "Adjuvant systemic therapy after ablation: in a nationwide Chinese retrospective cohort (369 patients with a solitary metastasis smaller than 5 cm, median follow-up 8.8 years) no difference in disease-free and overall survival after propensity score matching (p=0.52 and p=0.08), but more adverse events (24.1% versus 0.0%; Li et al., Int J Surg 2024).",
    "soort": "veiligheid",

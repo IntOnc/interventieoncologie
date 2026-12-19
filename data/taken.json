@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 751,
+  "totaal": 750,
   "per_prioriteit": {
    "1": 1,
-   "2": 479,
+   "2": 478,
    "3": 271
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 166,
+   "getal_herleiden": 165,
    "nl_en_verschil": 20,
    "belasting_invullen": 41,
    "bron_koppelen": 91,
@@ -184,16 +184,6 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
-  },
-  {
-   "id": "bb9a428ff7",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ablatie",
-   "wat": "Resultaatregel: ['1.6'] staat niet in het abstract van 'Efficacy of microwave ablation versus radiofrequency ablation in the treatment of colorect'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1016/j.clinre.2023.102182",
-   "uitkomst": "56f1ed54d6"
   },
   {
    "id": "11ad722df3",
@@ -6320,7 +6310,7 @@
    "soort": "bron_koppelen",
    "kaart": "crc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane fo",
-   "veld": "results[4]"
+   "veld": "results[3]"
   },
   {
    "id": "3a9fff343b",

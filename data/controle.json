@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1913,
+  "paren": 1917,
   "nl_en_verschil": 20,
-  "publicaties": 786,
+  "publicaties": 791,
   "getallen_samenvatting": 6603,
   "niet_herleid_samenvatting": 660,
-  "zonder_abstract": 178,
-  "regels": 322,
-  "regels_geverifieerd": 122,
+  "zonder_abstract": 183,
+  "regels": 321,
+  "regels_geen_abstract": 45,
   "regels_bron_onbekend": 91,
-  "regels_niet_herleid": 48,
   "regels_zonder_getal": 17,
-  "regels_geen_abstract": 44
+  "regels_geverifieerd": 121,
+  "regels_niet_herleid": 47
  },
  "bevindingen": [
   {
@@ -165,21 +165,9 @@
    "tekst": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefs"
   },
   {
-   "soort": "regel_getal",
-   "kaart": "crc-ablatie",
-   "veld": "results[3]",
-   "id": "56f1ed54d6",
-   "bron": "Efficacy of microwave ablation versus radiofrequency ablation in the treatment of colorect",
-   "url": "https://doi.org/10.1016/j.clinre.2023.102182",
-   "niet_in_abstract": [
-    "1.6"
-   ],
-   "tekst": "Microwave tegen RFA: in een meta-analyse van vijf retrospectieve studies (316 tegen 332 patiënten) minder lokale tumorprogressie na microwave-ablatie (pHR 1,60; p=0,02); de auteurs noemen het bewijs v"
-  },
-  {
    "soort": "regel_zonder_bron",
    "kaart": "crc-ablatie",
-   "veld": "results[4]",
+   "veld": "results[3]",
    "id": "21d767f4db",
    "tekst": "Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane fo"
   },
