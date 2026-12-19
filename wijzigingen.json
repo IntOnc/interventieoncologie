@@ -3,6 +3,134 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "tekst",
+   "wat": "Irreversibele elektroporatie (IRE) bij lokaal gevorderd pancreascarcinoom",
+   "velden": [
+    "bl",
+    "results",
+    "lim",
+    "pos"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "MRI-guided stereotactic ablative body radiotherapy versus CT-guided percutaneous irreversible electroporation for locally advanced pancreatic cancer (CROSSFIRE): a single-centre, open-label, randomised phase 2 trial",
+     "bron": "https://doi.org/10.1016/s2468-1253(24)00017-7"
+    },
+    {
+     "wat": "Multimodal therapy with or without irreversible electroporation for unresectable locally advanced pancreatic adenocarcinoma: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1016/j.hpb.2021.12.014"
+    },
+    {
+     "wat": "Complications of Percutaneous Irreversible Electroporation for Pancreatic Cancer: A Systematic Review",
+     "bron": "https://doi.org/10.1055/s-0045-1801889"
+    },
+    {
+     "wat": "Multi-institutional review of adverse events associated with irreversible electroporation in the treatment of locally advanced pancreatic cancer",
+     "bron": "https://doi.org/10.1016/j.surg.2023.08.042"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "bl",
+     "oud": {
+      "nl": "Irreversibele elektroporatie (IRE, NanoKnife) is een niet-thermale ablatietechniek die met elektrische pulsen tumorcellen doodt terwijl vaten, galwegen en darm relatief gespaard blijven, wat haar geschikt maakt voor het niet-resectabele, lokaal gevorderde pancreascarcinoom (LAPC) rond de mesenteriale vaten. In de prospectieve PANFIRE-2-studie (50 patiënten) was de mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE, met lokale tumorprogressie bij 46%; de morbiditeit was echter aanzienlijk, met majeure complicaties bij 58% en 2 behandelgerelateerde sterfgevallen (Ruarus et al., Radiology 2019). IRE wordt na inductiechemotherapie ingezet en is nog een opkomende, bij voorkeur in studieverband uit te voeren behandeling.",
+      "en": "Irreversible electroporation (IRE, NanoKnife) is a non-thermal ablation technique that kills tumour cells with electrical pulses while relatively sparing vessels, bile ducts and bowel, making it suitable for unresectable, locally advanced pancreatic cancer (LAPC) around the mesenteric vessels. In the prospective PANFIRE-2 study (50 patients), median survival was 17 months from diagnosis and 10 months from IRE, with local tumour progression in 46%; morbidity was substantial, however, with major complications in 58% and 2 treatment-related deaths (Ruarus et al., Radiology 2019). IRE is used after induction chemotherapy and remains an emerging treatment, preferably performed within trials."
+     },
+     "nieuw": {
+      "nl": "Irreversibele elektroporatie (IRE, NanoKnife) is een niet-thermale ablatietechniek die met elektrische pulsen tumorcellen doodt terwijl vaten, galwegen en darm relatief gespaard blijven, wat haar geschikt maakt voor het niet-resectabele, lokaal gevorderde pancreascarcinoom (LAPC) rond de mesenteriale vaten. In de prospectieve PANFIRE-2-studie (50 patiënten) was de mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE, met lokale tumorprogressie bij 46%. De morbiditeit was echter aanzienlijk, met complicaties bij 58% van de patiënten (21 majeure complicaties) en 1 waarschijnlijk behandelgerelateerd sterfgeval (Ruarus et al., Radiology 2019). In de gerandomiseerde fase II-studie CROSSFIRE gaf IRE na FOLFIRINOX geen betere overleving dan SBRT (Timmer et al., Lancet Gastroenterol Hepatol 2024). IRE wordt na inductiechemotherapie ingezet en is nog een opkomende, bij voorkeur in studieverband uit te voeren behandeling.",
+      "en": "Irreversible electroporation (IRE, NanoKnife) is a non-thermal ablation technique that kills tumour cells with electrical pulses while relatively sparing vessels, bile ducts and bowel, making it suitable for unresectable, locally advanced pancreatic cancer (LAPC) around the mesenteric vessels. In the prospective PANFIRE-2 study (50 patients), median survival was 17 months from diagnosis and 10 months from IRE, with local tumour progression in 46%. Morbidity was substantial, however, with complications in 58% of patients (21 major complications) and 1 probably treatment-related death (Ruarus et al., Radiology 2019). In the randomised phase II CROSSFIRE trial, IRE after FOLFIRINOX did not give better survival than SBRT (Timmer et al., Lancet Gastroenterol Hepatol 2024). IRE is used after induction chemotherapy and remains an emerging treatment, preferably performed within trials."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE bij LAPC (PANFIRE-2; Ruarus et al., Radiology 2019). • Lokale tumorprogressie bij 46% (PANFIRE-2; Ruarus et al., Radiology 2019). • Aanzienlijke morbiditeit: majeure complicaties bij 58%, met 2 behandelgerelateerde sterfgevallen (PANFIRE-2; Ruarus et al., Radiology 2019). • Cohortstudies suggereren een overlevingswinst van IRE bovenop chemotherapie ten opzichte van chemotherapie alleen (Martin et al., Ann Surg).",
+      "en": "Median survival 17 months from diagnosis and 10 months from IRE in LAPC (PANFIRE-2; Ruarus et al., Radiology 2019). • Local tumour progression in 46% (PANFIRE-2; Ruarus et al., Radiology 2019). • Substantial morbidity: major complications in 58%, with 2 treatment-related deaths (PANFIRE-2; Ruarus et al., Radiology 2019). • Cohort studies suggest a survival benefit of IRE added to chemotherapy versus chemotherapy alone (Martin et al., Ann Surg)."
+     },
+     "nieuw": {
+      "nl": "Mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE bij LAPC (PANFIRE-2; Ruarus et al., Radiology 2019). • Lokale tumorprogressie bij 46% (PANFIRE-2; Ruarus et al., Radiology 2019). • Aanzienlijke morbiditeit: 35 complicaties, waarvan 21 majeur, bij 29 van de 50 patiënten (58%); 2 patiënten overleden binnen 90 dagen, van wie 1 waarschijnlijk door IRE (PANFIRE-2; Ruarus et al., Radiology 2019). • In een prospectief multi-institutioneel register (201 patiënten) bijwerkingen bij 25% en 90-dagenmortaliteit 2,4%; meer ernstige bijwerkingen na hooggedoseerde neoadjuvante radiotherapie (HR 2,4), bij elektroden rond AMS, VMS en v. portae (HR 1,9) en bij een galwegstent langer dan 6 maanden (HR 1,7) (Stephens et al., Surgery 2023). Een systematische review van percutane IRE telde 4 IRE-gerelateerde sterfgevallen op 584 (0,68%) (J Clin Interv Radiol ISVIR 2025). • Cohortstudies suggereren een overlevingswinst van IRE bovenop chemotherapie ten opzichte van chemotherapie alleen (Martin et al., Ann Surg). • Daartegenover vond een meta-analyse van niet-vergelijkende series (1420 patiënten met en 1348 zonder IRE) een 12-maandsoverleving van 84% tegen 80% en een 24-maandsoverleving van 28% tegen 12%; de auteurs concluderen tot een vergelijkbare overleving (Sugumar et al., HPB 2021). • Kwaliteit van leven: in een prospectief cohort (41 patiënten) verslechterden algemene gezondheid, fysiek functioneren en pijninterferentie op korte en middellange termijn (p<0,05), zonder positief langetermijneffect (Flak et al., Pancreatology 2021).",
+      "en": "Median survival 17 months from diagnosis and 10 months from IRE in LAPC (PANFIRE-2; Ruarus et al., Radiology 2019). • Local tumour progression in 46% (PANFIRE-2; Ruarus et al., Radiology 2019). • Substantial morbidity: 35 complications, 21 of them major, in 29 of 50 patients (58%); 2 patients died within 90 days, 1 of them probably due to IRE (PANFIRE-2; Ruarus et al., Radiology 2019). • In a prospective multi-institutional registry (201 patients) adverse events in 25% and 90-day mortality 2.4%; severe adverse events were more frequent after high-dose neoadjuvant radiotherapy (HR 2.4), with electrodes bracketing the SMA, SMV and portal vein (HR 1.9) and with a biliary stent for more than 6 months (HR 1.7) (Stephens et al., Surgery 2023). A systematic review of percutaneous IRE counted 4 IRE-related deaths in 584 (0.68%) (J Clin Interv Radiol ISVIR 2025). • Cohort studies suggest a survival benefit of IRE added to chemotherapy versus chemotherapy alone (Martin et al., Ann Surg). • By contrast, a meta-analysis of non-comparative series (1420 patients with and 1348 without IRE) found 12-month survival of 84% versus 80% and 24-month survival of 28% versus 12%; the authors conclude that survival is similar (Sugumar et al., HPB 2021). • Quality of life: in a prospective cohort (41 patients) global health status, physical functioning and pain interference worsened in the short and medium term (p<0.05), without a positive long-term effect (Flak et al., Pancreatology 2021)."
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Nog geen gerandomiseerde bevestiging; overwegend fase II en cohorten. • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
+      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation yet; mostly phase II and cohorts. • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
+     },
+     "nieuw": {
+      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
+      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
+     }
+    },
+    {
+     "veld": "pos",
+     "oud": {
+      "nl": "Opkomend, bij voorkeur in studieverband. Richtlijnen beschouwen IRE bij lokaal gevorderd pancreascarcinoom niet als standaardbehandeling; toepassing na inductiechemotherapie en in ervaren centra. • Niet-resectabel, lokaal gevorderd pancreascarcinoom zonder metastasen, doorgaans na 3 tot 6 maanden inductiechemotherapie, met een tumor tot ongeveer 5 cm. • PANFIRE-2 (50 patiënten, prospectief): mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE, lokale progressie bij 46%, majeure complicaties bij 58% en 2 behandelgerelateerde sterfgevallen (Ruarus et al., Radiology 2019). De morbiditeit is dus hoog. Cohortdata suggereren winst bovenop chemotherapie alleen, maar die vergelijkende cijfers zijn nog te verifiëren. [[verify]]",
+      "en": "Emerging, preferably within trials. Guidelines do not regard IRE for locally advanced pancreatic cancer as standard of care; use after induction chemotherapy and in experienced centres. • Unresectable, locally advanced pancreatic cancer without metastases, usually after 3 to 6 months of induction chemotherapy, with a tumour up to about 5 cm. • PANFIRE-2 (50 patients, prospective): median survival 17 months from diagnosis and 10 months from IRE, local progression in 46%, major complications in 58% and 2 treatment-related deaths (Ruarus et al., Radiology 2019). Morbidity is therefore high. Cohort data suggest benefit on top of chemotherapy alone, but those comparative figures still need verification. [[verify]]"
+     },
+     "nieuw": {
+      "nl": "Opkomend, bij voorkeur in studieverband. Richtlijnen beschouwen IRE bij lokaal gevorderd pancreascarcinoom niet als standaardbehandeling; toepassing na inductiechemotherapie en in ervaren centra. • Niet-resectabel, lokaal gevorderd pancreascarcinoom zonder metastasen, doorgaans na 3 tot 6 maanden inductiechemotherapie, met een tumor tot ongeveer 5 cm. • PANFIRE-2 (50 patiënten, prospectief): mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE, lokale progressie bij 46%, complicaties bij 58% en 1 waarschijnlijk behandelgerelateerd sterfgeval (Ruarus et al., Radiology 2019). De morbiditeit is dus hoog. Tegenover SBRT na FOLFIRINOX was de mediane overleving in de gerandomiseerde fase II-studie CROSSFIRE (68 patiënten) 12,5 maanden na IRE en 16,1 maanden na SBRT (HR 1,39; p=0,21), met graad 3 tot 5 bijwerkingen bij 25% en 16%; de studie stopte vroegtijdig wegens futiliteit (Timmer et al., Lancet Gastroenterol Hepatol 2024). Winst bovenop chemotherapie alleen is niet gerandomiseerd onderzocht; cohortstudies wijzen wisselend uit (Sugumar et al., HPB 2021).",
+      "en": "Emerging, preferably within trials. Guidelines do not regard IRE for locally advanced pancreatic cancer as standard of care; use after induction chemotherapy and in experienced centres. • Unresectable, locally advanced pancreatic cancer without metastases, usually after 3 to 6 months of induction chemotherapy, with a tumour up to about 5 cm. • PANFIRE-2 (50 patients, prospective): median survival 17 months from diagnosis and 10 months from IRE, local progression in 46%, complications in 58% and 1 probably treatment-related death (Ruarus et al., Radiology 2019). Morbidity is therefore high. Against SBRT after FOLFIRINOX, median survival in the randomised phase II CROSSFIRE trial (68 patients) was 12.5 months after IRE and 16.1 months after SBRT (HR 1.39; p=0.21), with grade 3 to 5 adverse events in 25% and 16%; the trial stopped early for futility (Timmer et al., Lancet Gastroenterol Hepatol 2024). Benefit on top of chemotherapy alone has not been tested in a randomised trial; cohort studies point in different directions (Sugumar et al., HPB 2021)."
+     }
+    }
+   ],
+   "reden": "Archiefronde ire-pancreas: CROSSFIRE en vier publicaties opgenomen, PANFIRE-2-complicatiecijfers gecorrigeerd, 40 items beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Irreversible electroporation of pancreatic cancer - Effect on quality of life and pain perception",
+   "bron": "https://doi.org/10.1016/j.pan.2021.04.011",
+   "reden": "Archiefronde ire-pancreas: CROSSFIRE en vier publicaties opgenomen, PANFIRE-2-complicatiecijfers gecorrigeerd, 40 items beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Multi-institutional review of adverse events associated with irreversible electroporation in the treatment of locally advanced pancreatic cancer",
+   "bron": "https://doi.org/10.1016/j.surg.2023.08.042",
+   "reden": "Archiefronde ire-pancreas: CROSSFIRE en vier publicaties opgenomen, PANFIRE-2-complicatiecijfers gecorrigeerd, 40 items beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Complications of Percutaneous Irreversible Electroporation for Pancreatic Cancer: A Systematic Review",
+   "bron": "https://doi.org/10.1055/s-0045-1801889",
+   "reden": "Archiefronde ire-pancreas: CROSSFIRE en vier publicaties opgenomen, PANFIRE-2-complicatiecijfers gecorrigeerd, 40 items beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Multimodal therapy with or without irreversible electroporation for unresectable locally advanced pancreatic adenocarcinoma: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1016/j.hpb.2021.12.014",
+   "reden": "Archiefronde ire-pancreas: CROSSFIRE en vier publicaties opgenomen, PANFIRE-2-complicatiecijfers gecorrigeerd, 40 items beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "MRI-guided stereotactic ablative body radiotherapy versus CT-guided percutaneous irreversible electroporation for locally advanced pancreatic cancer (CROSSFIRE): a single-centre, open-label, randomised phase 2 trial",
+   "bron": "https://doi.org/10.1016/s2468-1253(24)00017-7",
+   "reden": "Archiefronde ire-pancreas: CROSSFIRE en vier publicaties opgenomen, PANFIRE-2-complicatiecijfers gecorrigeerd, 40 items beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "gastrostomie",
    "kort": "Gastrostomie",
    "type": "tekst",
@@ -6453,66 +6581,6 @@
    "lijst": "ongoing",
    "wat": "PDS01ADC in Combination With Hepatic Artery Infusion Pump and Systemic Therapy for Metastatic Colorectal Cancer, Intrahepatic Cholangiocarcinoma or Metastatic Adrenocortical Carcinoma",
    "bron": "https://clinicaltrials.gov/study/NCT05286814",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "cca-arterieel",
-   "kort": "TARE/TACE CCA",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "Induction Gemcitabine, Cisplatin and Durvalumab Followed by Gemcitabine, Cisplatin and Y-90 Radioembolization for Locally Advanced Unresectable Intrahepatic Cholangiocarcinoma",
-   "bron": "https://clinicaltrials.gov/study/NCT05422690",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "cca-arterieel",
-   "kort": "TARE/TACE CCA",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "Y-90 SIRT in Combination With Durvalumab and Gemcitabine/Cisplatin in Locally Advanced, Unresectable or Metastatic Intrahepatic Cholangiocarcinoma",
-   "bron": "https://clinicaltrials.gov/study/NCT05655949",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "cca-ablatie",
-   "kort": "Ablatie CCA",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "OPTIMAL: Open Versus Laparoscopic Ablation of Liver Malignancies",
-   "bron": "https://clinicaltrials.gov/study/NCT06304766",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "pve",
-   "kort": "PVE",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "LEATUM: Liver Embolization Approaches for Tumor Management, Retrospective and Prospective Analysis",
-   "bron": "https://clinicaltrials.gov/study/NCT05714124",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "pve",
-   "kort": "PVE",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "DRAGON-PLC: Combined Portal and Hepatic Vein Embolization Versus Portal Vein Embolization Alone in Primary Liver Cancers",
-   "bron": "https://clinicaltrials.gov/study/NCT06914648",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "pve",
-   "kort": "PVE",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "DRAGON 2: Combined Portal and Hepatic Vein Embolization Versus Portal Vein Embolization Alone in Patients With Colorectal Liver Metastases and a Small Future Liver Remnant",
-   "bron": "https://clinicaltrials.gov/study/NCT05428735",
    "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
   }
  ]
