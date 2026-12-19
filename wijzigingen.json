@@ -3,6 +3,74 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "crit"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Long-term Effects of Repeat Hepatectomy vs Percutaneous Radiofrequency Ablation Among Patients With Recurrent Hepatocellular Carcinoma: A Randomized Clinical Trial",
+     "bron": "https://doi.org/10.1001/jamaoncol.2019.4477"
+    },
+    {
+     "wat": "Treatment of solitary hepatocellular carcinoma up to 2 cm: A PRISMA-compliant systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1097/md.0000000000020321"
+    },
+    {
+     "wat": "Development and validation of a clinicopathological-based nomogram to predict seeding risk after percutaneous thermal ablation of primary liver carcinoma",
+     "bron": "https://doi.org/10.1002/cam4.3250"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van ≤3 cm en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022). • Het verschil met resectie is het kleinst bij tumoren ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026). • Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij 70-plussers wezen Europese gematchte cohorten wel op langere overleving na resectie (Conticchio et al., World J Gastroenterol 2021), een Koreaans cohort niet (Kim et al., Dig Dis Sci 2024).",
+      "en": "Early HCC (BCLC 0/A): up to three tumours of ≤3 cm and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022). • The difference with resection is smallest for tumours ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026). • Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In patients over 70, matched European cohorts did point to longer survival after resection (Conticchio et al., World J Gastroenterol 2021), a Korean cohort did not (Kim et al., Dig Dis Sci 2024)."
+     },
+     "nieuw": {
+      "nl": "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van ≤3 cm en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022). • Het verschil met resectie is het kleinst bij tumoren ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); een oudere meta-analyse van 32 studies vond ook daar een hogere sterfte na RFA (HR 1,61; Fan et al., Medicine 2020). • Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij 70-plussers wezen Europese gematchte cohorten wel op langere overleving na resectie (Conticchio et al., World J Gastroenterol 2021), een Koreaans cohort niet (Kim et al., Dig Dis Sci 2024).",
+      "en": "Early HCC (BCLC 0/A): up to three tumours of ≤3 cm and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022). • The difference with resection is smallest for tumours ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); an earlier meta-analysis of 32 studies still found higher mortality after RFA in that group (HR 1.61; Fan et al., Medicine 2020). • Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In patients over 70, matched European cohorts did point to longer survival after resection (Conticchio et al., World J Gastroenterol 2021), a Korean cohort did not (Kim et al., Dig Dis Sci 2024)."
+     }
+    }
+   ],
+   "reden": "Archiefronde werker 2 (hcc-ablatie): 40 niveau-A-items 2021-2020 beoordeeld; opgenomen Xia (JAMA Oncol 2020, RCT recidief), Fan (Medicine 2020, meta HCC tot 2 cm), An (Cancer Med 2020, naaldkanaalmetastasen); recidiefgroep en crit bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Development and validation of a clinicopathological-based nomogram to predict seeding risk after percutaneous thermal ablation of primary liver carcinoma",
+   "bron": "https://doi.org/10.1002/cam4.3250",
+   "reden": "Archiefronde werker 2 (hcc-ablatie): 40 niveau-A-items 2021-2020 beoordeeld; opgenomen Xia (JAMA Oncol 2020, RCT recidief), Fan (Medicine 2020, meta HCC tot 2 cm), An (Cancer Med 2020, naaldkanaalmetastasen); recidiefgroep en crit bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Treatment of solitary hepatocellular carcinoma up to 2 cm: A PRISMA-compliant systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1097/md.0000000000020321",
+   "reden": "Archiefronde werker 2 (hcc-ablatie): 40 niveau-A-items 2021-2020 beoordeeld; opgenomen Xia (JAMA Oncol 2020, RCT recidief), Fan (Medicine 2020, meta HCC tot 2 cm), An (Cancer Med 2020, naaldkanaalmetastasen); recidiefgroep en crit bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Long-term Effects of Repeat Hepatectomy vs Percutaneous Radiofrequency Ablation Among Patients With Recurrent Hepatocellular Carcinoma: A Randomized Clinical Trial",
+   "bron": "https://doi.org/10.1001/jamaoncol.2019.4477",
+   "reden": "Archiefronde werker 2 (hcc-ablatie): 40 niveau-A-items 2021-2020 beoordeeld; opgenomen Xia (JAMA Oncol 2020, RCT recidief), Fan (Medicine 2020, meta HCC tot 2 cm), An (Cancer Med 2020, naaldkanaalmetastasen); recidiefgroep en crit bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "toegevoegd",
