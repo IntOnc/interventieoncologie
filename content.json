@@ -155,6 +155,10 @@
   "LYMPH": {
    "nl": "Lymfestelsel",
    "en": "Lymphatic system"
+  },
+  "PROST": {
+   "nl": "Prostaat",
+   "en": "Prostate"
   }
  },
  "diseases": {
@@ -269,6 +273,10 @@
   "SARC": {
    "nl": "Sarcoom",
    "en": "Sarcoma"
+  },
+  "PCA": {
+   "nl": "Prostaatcarcinoom",
+   "en": "Prostate cancer"
   }
  },
  "techs": {
@@ -355,6 +363,10 @@
   "HAI": {
    "nl": "HAIC",
    "en": "HAIC"
+  },
+  "LASER": {
+   "nl": "Laserablatie",
+   "en": "Laser ablation"
   }
  },
  "index": [
@@ -1313,6 +1325,31 @@
    "kort": {
     "nl": "Sarcoom lokaal",
     "en": "Sarcoma local"
+   }
+  },
+  {
+   "id": "prostaat-ablatie",
+   "organ": "PROST",
+   "dis": [
+    "PCA"
+   ],
+   "tech": [
+    "CRYO",
+    "IRE",
+    "LASER"
+   ],
+   "dot": "var(--grade-low)",
+   "sub": {
+    "nl": "cryoablatie, IRE, laser · intermediair risico en recidief na radiotherapie",
+    "en": "cryoablation, IRE, laser · intermediate risk and recurrence after radiotherapy"
+   },
+   "kw": {
+    "nl": "prostaat prostaatcarcinoom focale therapie focale ablatie partiele ablatie IRE elektroporatie cryoablatie laserablatie TPLA transperineaal salvage recidief radiotherapie",
+    "en": "prostate cancer focal therapy focal ablation partial gland IRE electroporation cryoablation laser ablation TPLA transperineal salvage radiorecurrent"
+   },
+   "kort": {
+    "nl": "Ablatie prostaat",
+    "en": "Prostate ablation"
    }
   }
  ],
@@ -30756,6 +30793,356 @@
      "doi.org/10.1111/hepr.13633": "3-year recurrence-free survival 54.3% versus 34.3% (HR 0.597; p=0.094, not significant); fewer distant intrahepatic recurrences (HR 0.468; p=0.022)."
     }
    }
+  },
+  "prostaat-ablatie": {
+   "nl": {
+    "crumb": "Interventieoncologie · Prostaat",
+    "title": "Percutane focale ablatie van prostaatcarcinoom",
+    "proc": "Behandeling: transperineale focale ablatie met naalden (cryoablatie, irreversibele elektroporatie, laserablatie)",
+    "grade": "Bewijs: Beperkt (observationele studies en registers; RCT's lopen)",
+    "date": "Herzien: 19 dec 2026 · v1.0",
+    "bl": "Bij focale ablatie wordt alleen de tumor in de prostaat behandeld, met behoud van de rest van de klier. Percutaan gebeurt dat met naalden via het perineum: cryoablatie (bevriezen), irreversibele elektroporatie (IRE, elektrische pulsen zonder warmte) of laserablatie. De doelgroep is geselecteerd, op MRI zichtbaar intermediair-risico prostaatcarcinoom en een lokaal recidief na radiotherapie.\n\nIn een meta-analyse van 8399 patiënten (focale therapie met verschillende technieken) was na 12 maanden de continentie en erectiele functie beter dan na prostatectomie, maar was vaker een salvagebehandeling nodig. Gerandomiseerd bewijs ontbreekt nog; de EAU-richtlijn beperkt focale ablatie bij intermediair risico tot klinische studies en registers. In Nederland loopt de RCT ENFORCE focal.",
+    "crit": [
+     "<b>Intermediair risico</b> met een op MRI zichtbare, met biopsie bevestigde index-laesie; volgens de EAU alleen binnen klinische studies of registers.",
+     "Geen focale therapie bij <b>hoog risico</b> (EAU, sterke aanbeveling); bij laag risico is active surveillance de standaard.",
+     "<b>Lokaal recidief na radiotherapie</b>, biopsiebewezen en zonder metastasen.",
+     "Bereid tot intensieve follow-up met PSA, MRI en controlebiopten, en tot een eventuele tweede sessie.",
+     "Bespreking in een uro-oncologisch MDO; de techniek hangt af van ligging en grootte van de laesie."
+    ],
+    "results": [
+     "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (<b>OR 3,45</b>) en erectiele functie (<b>OR 6,43</b>), maar vaker salvagebehandeling (HR 2,05; p=0,002), zonder verschil in totale overleving (Int Urol Nephrol 2026).",
+     "Lange termijn (HEAT- en ICE-registers, 3477 patiënten, waarvan 580 cryotherapie): 10-jaars kankerspecifieke mortaliteit <b>0,13%</b> en metastasen <b>3,3%</b>, maar lokale herbehandeling bij <b>33%</b> en radicale behandeling bij <b>30%</b> (Light et al., Eur Urol 2026).",
+     "Salvage na radiotherapie (HIFU of cryotherapie tegen salvage prostatectomie, gematcht, 923 patiënten): 10-jaars kankerspecifieke overleving 92% tegen 99% (p=0,15), met veel minder complicaties na focale therapie (JAMA Oncol 2026).",
+     "Focale IRE (systematische review, 29 studies): in-field recidief <b>0 tot 33%</b> primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol 2025).",
+     "Transperineale laserablatie (195 mannen): klinisch significant in-field recidief na 12 maanden <b>17%</b> (de Bie et al., Radiology 2026).",
+     "Cryoablatie tegen laserablatie (SEER, 712 per groep): geen verschil in kankerspecifieke of totale overleving (Clin Genitourin Cancer 2025)."
+    ],
+    "lim": [
+     "Geen gepubliceerde RCT tegen radicale behandeling; alle vergelijkingen zijn observationeel en gevoelig voor selectie.",
+     "Een deel van het bewijs (meta-analyse, HEAT- en ICE-registers, salvagecohort) gaat over focale therapie in het algemeen, waaronder HIFU; studies naar alleen percutane technieken zijn kleiner en korter.",
+     "Een op de drie patiënten krijgt binnen 10 jaar een lokale herbehandeling (HEAT en ICE).",
+     "Multifocale ziekte kan buiten het behandelde gebied terugkomen; follow-up met MRI en biopsie is nodig."
+    ],
+    "alts": [
+     [
+      "Active surveillance",
+      "Standaard bij laag risico en een optie bij gunstig intermediair risico."
+     ],
+     [
+      "Radicale prostatectomie",
+      "Standaard curatieve behandeling; minder vaak salvage, meer incontinentie en erectiestoornissen."
+     ],
+     [
+      "Radiotherapie of brachytherapie",
+      "Curatief alternatief voor de hele klier."
+     ],
+     [
+      "Niet-percutane focale technieken (HIFU, TULSA)",
+      "Transrectale of transurethrale ablatie, meestal door de uroloog; de RCT's ENFORCE focal en PART vergelijken ook deze technieken met radicale behandeling."
+     ]
+    ],
+    "guides": [
+     [
+      "EAU Guidelines on Prostate Cancer: Treatment",
+      "EAU · 2025",
+      "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "<b>Bron:</b> EAU-richtlijn prostaatcarcinoom, hoofdstuk behandeling (6.3.2.f, 6.3.3.c). <b>Standpunt:</b> bij intermediair risico ablatieve therapie van de hele klier of focale ablatie alleen binnen klinische studies of registers (sterk); bij hoog risico geen focale of hele-klierbehandeling (sterk); bij laag risico niet buiten studieverband. <b>Betekenis:</b> focale ablatie is in Europa nog geen standaardbehandeling.",
+      202503
+     ]
+    ],
+    "core": [
+     [
+      "Focal therapy vs radical prostatectomy for localized prostate cancer: a systematic review, meta-analysis, bayesian network, and trial sequential analysis",
+      "International Urology and Nephrology · 2026",
+      "https://doi.org/10.1007/s11255-026-05466-w",
+      "<b>Opzet:</b> systematische review en meta-analyse van 11 observationele studies die focale therapie vergelijken met radicale prostatectomie (8399 patienten: 3901 focaal, 4498 prostatectomie), met Bayesiaans netwerk en trial sequential analysis. <b>Resultaten:</b> salvagebehandelingsvrije overleving HR 2,05 (95% BI 1,29 tot 3,26; p=0,002) en falingsvrije overleving HR 2,68 (95% BI 1,04 tot 6,93; p=0,04) in het voordeel van prostatectomie; totale overleving niet verschillend (HR 1,71; p=0,20). Na 12 maanden betere continentie (OR 3,45; p<0,00001) en erectiele functie (OR 6,43; p<0,00001) na focale therapie. <b>Conclusie:</b> functioneel duidelijk gunstiger, oncologisch minder effectief; het verschil verkleint in propensity-gematchte studies en de trial sequential analysis was niet sluitend. Alleen observationele studies, dus confounding by indication blijft mogelijk.",
+      202610,
+      "Hinojosa-Gonzalez et al.",
+      {
+       "d": "meta",
+       "t": "B",
+       "n": 8399
+      }
+     ],
+     [
+      "Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cancer",
+      "JAMA Oncology · 2026",
+      "https://doi.org/10.1001/jamaoncol.2025.6448",
+      "<b>Opzet:</b> internationaal gematcht cohort (1:1 cardinality matching) van salvage focale therapie (HIFU of cryotherapie, prospectieve registers) tegen salvage prostatectomie (retrospectief register) bij een biopsiebewezen lokaal recidief na radiotherapie; 923 patienten beschikbaar voor matching (419 focaal, 504 prostatectomie). <b>Resultaten:</b> 10-jaars kankerspecifieke overleving 92% (95% BI 86 tot 98) versus 99% (95% BI 97 tot 100), niet significant (p=0,15); totale overleving niet verschillend (p=0,72). Prostatectomie gaf meer complicaties (aangepaste OR 24,20) en meer majeure complicaties (aangepaste OR 9,31; beide p<0,001). <b>Conclusie:</b> vergelijkbare kankercontrole met veel minder complicaties; de chirurgische arm kwam uit een ander, retrospectief register en grotendeels open chirurgie.",
+      202602,
+      "Light et al.",
+      {
+       "d": "prosp",
+       "t": "B",
+       "n": 923
+      }
+     ],
+     [
+      "Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries",
+      "European Urology · 2026",
+      "https://doi.org/10.1016/j.eururo.2026.05.007",
+      "<b>Opzet:</b> analyse van de prospectieve Britse HEAT- en ICE-registers (14 centra, 2004 tot 2024) van focale HIFU (2897) of cryotherapie (580), met maximaal twee focale sessies; 48% gunstig-intermediair, 23% ongunstig-intermediair en 25% hoog risico. <b>Resultaten:</b> 10-jaars kankerspecifieke mortaliteit 0,13% (95% BI 0,027 tot 0,45), metastasen 3,3% en hormonale therapie 14%; lokale herbehandeling 33% en radicale behandeling 30% (intention-to-treat). <b>Conclusie:</b> de grootste langetermijnreeks; observationeel, zonder vergelijkingsarm, en een op de drie patienten had een tweede focale sessie nodig.",
+      202607,
+      "Light et al.",
+      {
+       "d": "prosp",
+       "t": "B",
+       "n": 3477
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "One-year Follow-up after US-guided Transperineal Focal Laser Ablation of Localized Prostate Cancer: Worldwide Registry Study",
+      "Radiology · 2026",
+      "https://doi.org/10.1148/radiol.251658",
+      "<b>Opzet:</b> retrospectief multicenterregister (vier centra in Europa en de VS, 2018 tot 2023) van MRI-gerichte, echogeleide transperineale laserablatie bij 195 mannen (206 laesies). <b>Resultaten:</b> klinisch significant in-field recidief na 12 maanden bij 17% van de laesies, elk in-field recidief 24%; een positieve MRI na behandeling voorspelde recidief (sensitiviteit 83%, specificiteit 89%). <b>Conclusie:</b> korte follow-up en retrospectief, maar een praktische, percutane techniek onder echogeleiding.",
+      202606,
+      "de Bie et al.",
+      {
+       "d": "retro",
+       "t": "C",
+       "n": 195
+      }
+     ],
+     [
+      "Focal irreversible electroporation for the treatment of localised prostate cancer: a systematic review.",
+      "Translational Andrology and Urology · 2025",
+      "https://doi.org/10.21037/tau-2025-678",
+      "<b>Opzet:</b> systematische review van 29 studies (10 tot 411 patienten per studie, mediane follow-up 6 tot 60 maanden) naar focale IRE, primair en als salvage. <b>Resultaten:</b> in-field recidief 0 tot 33% primair en 0 tot 10% salvage; herbehandeling 0 tot 37% primair; Clavien-Dindo III bij 1 tot 19%, twee rectourethrale fistels. <b>Conclusie:</b> oncologische uitkomsten nog niet uitgekristalliseerd; functioneel gunstig tegenover behandeling van de hele klier; zonder pooling, dus alleen bereiken.",
+      202512,
+      "Cheng et al.",
+      {
+       "d": "meta",
+       "t": "C",
+       "n": 0
+      }
+     ],
+     [
+      "Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for Localized Prostate Cancer: A Population-Based Cohort Study Using the SEER Database.",
+      "Clinical Genitourinary Cancer · 2025",
+      "https://doi.org/10.1016/j.clgc.2025.102490",
+      "<b>Opzet:</b> SEER-populatiecohort (2010 tot 2019) met 1:1 propensity score matching van cryoablatie tegen laserablatie (712 per groep), mediane follow-up 64 maanden. <b>Resultaten:</b> geen verschil in kankerspecifieke overleving (HR 1,58; 95% BI 0,94 tot 2,66; p=0,083) of totale overleving (HR 1,09; p=0,481). <b>Conclusie:</b> geen duidelijk verschil tussen de twee percutane modaliteiten; registergegevens zonder biopsie- of functie-uitkomsten.",
+      202512,
+      "Guo et al.",
+      {
+       "d": "retro",
+       "t": "C",
+       "n": 1424
+      }
+     ]
+    ],
+    "ongoing": [
+     [
+      "ENFORCE focal: focale therapie tegen radicale behandeling bij intermediair-risico prostaatcarcinoom",
+      "ClinicalTrials.gov · NCT06223295 · RCT",
+      "https://clinicaltrials.gov/study/NCT06223295",
+      "<b>Opzet:</b> Nederlandse multicenter RCT in zes centra, 1:1 tussen focale therapie (HIFU, IRE of TULSA) en radicale behandeling (prostatectomie of radiotherapie), 356 patienten. <b>Doel:</b> co-primaire eindpunten oncologische effectiviteit na 36 maanden (non-inferioriteit) en kwaliteit van leven na 12 maanden (superioriteit). <b>Status:</b> protocol gepubliceerd in BMJ Open 2026.",
+      202607
+     ],
+     [
+      "PART: Partial Ablation versus Radical Treatment for prostate cancer",
+      "ISRCTN17249875 · RCT",
+      "https://doi.org/10.1111/bju.70448",
+      "<b>Opzet:</b> Britse pragmatische non-inferioriteits-RCT van partiele ablatie (HIFU of IRE) tegen radicale behandeling bij intermediair risico, 306 deelnemers, marge 20%. <b>Doel:</b> oncologisch behandelsucces na mediaan 3 jaar, met functie, kwaliteit van leven en kosten. <b>Status:</b> protocol gepubliceerd in BJU International 2026.",
+      202609
+     ]
+    ],
+    "gl_kort": {
+     "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment": "Bij intermediair risico alleen binnen klinische studies of registers; bij hoog risico niet (beide sterke aanbevelingen)."
+    },
+    "sterk": {
+     "punten": [
+      "<b>Behoud van continentie en erectiele functie</b>: na 12 maanden betere continentie (OR 3,45) en erectiele functie (OR 6,43) dan na prostatectomie, in een meta-analyse van 8399 patiënten (Int Urol Nephrol 2026).",
+      "<b>Minder complicaties bij een recidief na radiotherapie</b>: salvage focale therapie gaf veel minder complicaties dan salvage prostatectomie (aangepaste OR 24,2 voor complicaties na prostatectomie), bij een niet significant verschillende kankerspecifieke overleving (JAMA Oncol 2026).",
+      "<b class=\"kant\">Kanttekening</b>: na focale therapie is vaker een salvagebehandeling nodig (HR 2,05) en een op de drie patiënten krijgt binnen 10 jaar een lokale herbehandeling."
+     ],
+     "bronnen": [
+      {
+       "t": "Int Urol Nephrol 2026 (meta-analyse)",
+       "u": "https://doi.org/10.1007/s11255-026-05466-w"
+      },
+      {
+       "t": "JAMA Oncol 2026 (salvage)",
+       "u": "https://doi.org/10.1001/jamaoncol.2025.6448"
+      }
+     ]
+    }
+   },
+   "en": {
+    "crumb": "Interventional oncology · Prostate",
+    "title": "Percutaneous focal ablation of prostate cancer",
+    "proc": "Treatment: transperineal needle-based focal ablation (cryoablation, irreversible electroporation, laser ablation)",
+    "grade": "Evidence: Limited (observational studies and registries; RCTs ongoing)",
+    "date": "Reviewed: 19 Dec 2026 · v1.0",
+    "bl": "Focal ablation treats only the tumour within the prostate, preserving the rest of the gland. Percutaneously this is done with needles through the perineum: cryoablation (freezing), irreversible electroporation (IRE, electrical pulses without heat) or laser ablation. The target group is selected, MRI-visible intermediate-risk prostate cancer and local recurrence after radiotherapy.\n\nIn a meta-analysis of 8,399 patients (focal therapy with various techniques), continence and erectile function at 12 months were better than after prostatectomy, but salvage treatment was needed more often. Randomised evidence is still lacking; the EAU guideline restricts focal ablation in intermediate risk to clinical trials and registries. The ENFORCE focal RCT is running in the Netherlands.",
+    "crit": [
+     "<b>Intermediate risk</b> with an MRI-visible, biopsy-confirmed index lesion; per the EAU only within clinical trials or registries.",
+     "No focal therapy in <b>high risk</b> (EAU, strong recommendation); in low risk active surveillance is standard.",
+     "<b>Local recurrence after radiotherapy</b>, biopsy-proven and without metastases.",
+     "Willing to undergo intensive follow-up with PSA, MRI and control biopsies, and a possible second session.",
+     "Discussion in a uro-oncology MDT; the technique depends on lesion location and size."
+    ],
+    "results": [
+     "Versus prostatectomy (meta-analysis, 11 observational studies, 8,399 patients, various focal techniques): better continence (<b>OR 3.45</b>) and erectile function (<b>OR 6.43</b>) at 12 months, but more salvage treatment (HR 2.05; p=0.002), with no difference in overall survival (Int Urol Nephrol 2026).",
+     "Long term (HEAT and ICE registries, 3,477 patients, 580 cryotherapy): 10-year cancer-specific mortality <b>0.13%</b> and metastases <b>3.3%</b>, but local retreatment in <b>33%</b> and radical treatment in <b>30%</b> (Light et al., Eur Urol 2026).",
+     "Salvage after radiotherapy (HIFU or cryotherapy versus salvage prostatectomy, matched, 923 patients): 10-year cancer-specific survival 92% versus 99% (p=0.15), with far fewer complications after focal therapy (JAMA Oncol 2026).",
+     "Focal IRE (systematic review, 29 studies): in-field recurrence <b>0 to 33%</b> primary and 0 to 10% salvage; Clavien-Dindo III in 1 to 19% (Transl Androl Urol 2025).",
+     "Transperineal laser ablation (195 men): clinically significant in-field recurrence at 12 months <b>17%</b> (de Bie et al., Radiology 2026).",
+     "Cryoablation versus laser ablation (SEER, 712 per group): no difference in cancer-specific or overall survival (Clin Genitourin Cancer 2025)."
+    ],
+    "lim": [
+     "No published RCT against radical treatment; all comparisons are observational and prone to selection.",
+     "Part of the evidence (meta-analysis, HEAT and ICE registries, salvage cohort) concerns focal therapy in general, including HIFU; studies of percutaneous techniques alone are smaller and shorter.",
+     "One in three patients receives local retreatment within 10 years (HEAT and ICE).",
+     "Multifocal disease can recur outside the treated area; follow-up with MRI and biopsy is needed."
+    ],
+    "alts": [
+     [
+      "Active surveillance",
+      "Standard in low risk and an option in favourable intermediate risk."
+     ],
+     [
+      "Radical prostatectomy",
+      "Standard curative treatment; less salvage, more incontinence and erectile dysfunction."
+     ],
+     [
+      "Radiotherapy or brachytherapy",
+      "Curative whole-gland alternative."
+     ],
+     [
+      "Non-percutaneous focal techniques (HIFU, TULSA)",
+      "Transrectal or transurethral ablation, usually by the urologist; the ENFORCE focal and PART RCTs also compare these with radical treatment."
+     ]
+    ],
+    "guides": [
+     [
+      "EAU Guidelines on Prostate Cancer: Treatment",
+      "EAU · 2025",
+      "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "<b>Source:</b> EAU prostate cancer guideline, treatment chapter (6.3.2.f, 6.3.3.c). <b>Position:</b> in intermediate risk, whole-gland ablative therapy or focal ablation only within clinical trials or registries (strong); in high risk no focal or whole-gland treatment (strong); in low risk not outside a trial setting. <b>Meaning:</b> focal ablation is not yet standard care in Europe.",
+      202503
+     ]
+    ],
+    "core": [
+     [
+      "Focal therapy vs radical prostatectomy for localized prostate cancer: a systematic review, meta-analysis, bayesian network, and trial sequential analysis",
+      "International Urology and Nephrology · 2026",
+      "https://doi.org/10.1007/s11255-026-05466-w",
+      "<b>Design:</b> systematic review and meta-analysis of 11 observational studies comparing focal therapy with radical prostatectomy (8399 patients: 3901 focal, 4498 prostatectomy), with Bayesian network and trial sequential analysis. <b>Results:</b> salvage treatment-free survival HR 2.05 (95% CI 1.29 to 3.26; p=0.002) and failure-free survival HR 2.68 (95% CI 1.04 to 6.93; p=0.04) favouring prostatectomy; overall survival not different (HR 1.71; p=0.20). At 12 months better continence (OR 3.45; p<0.00001) and erectile function (OR 6.43; p<0.00001) after focal therapy. <b>Conclusion:</b> clearly better function, lower oncological effectiveness; the difference narrows in propensity-matched studies and the trial sequential analysis was inconclusive. Observational studies only, so confounding by indication remains possible.",
+      202610,
+      "Hinojosa-Gonzalez et al.",
+      {
+       "d": "meta",
+       "t": "B",
+       "n": 8399
+      }
+     ],
+     [
+      "Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cancer",
+      "JAMA Oncology · 2026",
+      "https://doi.org/10.1001/jamaoncol.2025.6448",
+      "<b>Design:</b> international matched cohort (1:1 cardinality matching) of salvage focal therapy (HIFU or cryotherapy, prospective registries) versus salvage prostatectomy (retrospective registry) for biopsy-proven local recurrence after radiotherapy; 923 patients eligible for matching (419 focal, 504 prostatectomy). <b>Results:</b> 10-year cancer-specific survival 92% (95% CI 86 to 98) versus 99% (95% CI 97 to 100), not significant (p=0.15); overall survival not different (p=0.72). Prostatectomy had more complications (adjusted OR 24.20) and more major complications (adjusted OR 9.31; both p<0.001). <b>Conclusion:</b> comparable cancer control with far fewer complications; the surgical arm came from a different, retrospective registry and was mostly open surgery.",
+      202602,
+      "Light et al.",
+      {
+       "d": "prosp",
+       "t": "B",
+       "n": 923
+      }
+     ],
+     [
+      "Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries",
+      "European Urology · 2026",
+      "https://doi.org/10.1016/j.eururo.2026.05.007",
+      "<b>Design:</b> analysis of the prospective UK HEAT and ICE registries (14 centres, 2004 to 2024) of focal HIFU (2897) or cryotherapy (580), with up to two focal sessions; 48% favourable-intermediate, 23% unfavourable-intermediate and 25% high risk. <b>Results:</b> 10-year cancer-specific mortality 0.13% (95% CI 0.027 to 0.45), metastases 3.3% and androgen deprivation 14%; local retreatment 33% and radical treatment 30% (intention-to-treat). <b>Conclusion:</b> the largest long-term series; observational, without a comparator arm, and one in three patients needed a second focal session.",
+      202607,
+      "Light et al.",
+      {
+       "d": "prosp",
+       "t": "B",
+       "n": 3477
+      }
+     ]
+    ],
+    "latest": [
+     [
+      "One-year Follow-up after US-guided Transperineal Focal Laser Ablation of Localized Prostate Cancer: Worldwide Registry Study",
+      "Radiology · 2026",
+      "https://doi.org/10.1148/radiol.251658",
+      "<b>Design:</b> retrospective multicentre registry (four centres in Europe and the US, 2018 to 2023) of MRI-directed, ultrasound-guided transperineal laser ablation in 195 men (206 lesions). <b>Results:</b> clinically significant in-field recurrence at 12 months in 17% of lesions, any in-field recurrence 24%; a positive MRI after treatment predicted recurrence (sensitivity 83%, specificity 89%). <b>Conclusion:</b> short follow-up and retrospective, but a practical percutaneous technique under ultrasound guidance.",
+      202606,
+      "de Bie et al.",
+      {
+       "d": "retro",
+       "t": "C",
+       "n": 195
+      }
+     ],
+     [
+      "Focal irreversible electroporation for the treatment of localised prostate cancer: a systematic review.",
+      "Translational Andrology and Urology · 2025",
+      "https://doi.org/10.21037/tau-2025-678",
+      "<b>Design:</b> systematic review of 29 studies (10 to 411 patients per study, median follow-up 6 to 60 months) on focal IRE, primary and salvage. <b>Results:</b> in-field recurrence 0 to 33% primary and 0 to 10% salvage; retreatment 0 to 37% primary; Clavien-Dindo III in 1 to 19%, two rectourethral fistulas. <b>Conclusion:</b> oncological outcomes still maturing; functionally favourable compared with whole-gland treatment; no pooling, so ranges only.",
+      202512,
+      "Cheng et al.",
+      {
+       "d": "meta",
+       "t": "C",
+       "n": 0
+      }
+     ],
+     [
+      "Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for Localized Prostate Cancer: A Population-Based Cohort Study Using the SEER Database.",
+      "Clinical Genitourinary Cancer · 2025",
+      "https://doi.org/10.1016/j.clgc.2025.102490",
+      "<b>Design:</b> SEER population cohort (2010 to 2019) with 1:1 propensity score matching of cryoablation versus laser ablation (712 per group), median follow-up 64 months. <b>Results:</b> no difference in cancer-specific survival (HR 1.58; 95% CI 0.94 to 2.66; p=0.083) or overall survival (HR 1.09; p=0.481). <b>Conclusion:</b> no clear difference between the two percutaneous modalities; registry data without biopsy or functional outcomes.",
+      202512,
+      "Guo et al.",
+      {
+       "d": "retro",
+       "t": "C",
+       "n": 1424
+      }
+     ]
+    ],
+    "ongoing": [
+     [
+      "ENFORCE focal: focal therapy versus radical treatment in intermediate-risk prostate cancer",
+      "ClinicalTrials.gov · NCT06223295 · RCT",
+      "https://clinicaltrials.gov/study/NCT06223295",
+      "<b>Design:</b> Dutch multicentre RCT in six centres, 1:1 between focal therapy (HIFU, IRE or TULSA) and radical treatment (prostatectomy or radiotherapy), 356 patients. <b>Aim:</b> co-primary endpoints oncological effectiveness at 36 months (non-inferiority) and quality of life at 12 months (superiority). <b>Status:</b> protocol published in BMJ Open 2026.",
+      202607
+     ],
+     [
+      "PART: Partial Ablation versus Radical Treatment for prostate cancer",
+      "ISRCTN17249875 · RCT",
+      "https://doi.org/10.1111/bju.70448",
+      "<b>Design:</b> UK pragmatic non-inferiority RCT of partial ablation (HIFU or IRE) versus radical treatment in intermediate risk, 306 participants, margin 20%. <b>Aim:</b> oncological treatment success at median 3 years, with function, quality of life and costs. <b>Status:</b> protocol published in BJU International 2026.",
+      202609
+     ]
+    ],
+    "gl_kort": {
+     "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment": "In intermediate risk only within clinical trials or registries; not in high risk (both strong recommendations)."
+    },
+    "sterk": {
+     "punten": [
+      "<b>Preserved continence and erectile function</b>: better continence (OR 3.45) and erectile function (OR 6.43) at 12 months than after prostatectomy, in a meta-analysis of 8,399 patients (Int Urol Nephrol 2026).",
+      "<b>Fewer complications for recurrence after radiotherapy</b>: salvage focal therapy caused far fewer complications than salvage prostatectomy (adjusted OR 24.2 for complications after prostatectomy), with no significant difference in cancer-specific survival (JAMA Oncol 2026).",
+      "<b class=\"kant\">Caveat</b>: salvage treatment is needed more often after focal therapy (HR 2.05) and one in three patients receives local retreatment within 10 years."
+     ],
+     "bronnen": [
+      {
+       "t": "Int Urol Nephrol 2026 (meta-analysis)",
+       "u": "https://doi.org/10.1007/s11255-026-05466-w"
+      },
+      {
+       "t": "JAMA Oncol 2026 (salvage)",
+       "u": "https://doi.org/10.1001/jamaoncol.2025.6448"
+      }
+     ]
+    }
+   }
   }
  },
  "pos": {
@@ -31213,6 +31600,18 @@
     "g": "Recognised in the Chinese guideline (CNLC 2024, partly evidence level 1); not a standard treatment in Europe and North America and rarely used.",
     "l": "",
     "v": ""
+   }
+  },
+  "prostaat-ablatie": {
+   "nl": {
+    "g": "De EAU-richtlijn beperkt focale ablatie bij intermediair risico tot klinische studies of registers en raadt focale therapie bij hoog risico af (beide sterk).",
+    "l": "MRI-zichtbare, biopsiebewezen index-laesie bij intermediair risico, of een biopsiebewezen lokaal recidief na radiotherapie zonder metastasen.",
+    "v": "Tegen prostatectomie: betere continentie (OR 3,45) en erectiele functie (OR 6,43) na 12 maanden, maar vaker salvage (HR 2,05; p=0,002) in een meta-analyse van observationele studies. Als salvage: 10-jaars kankerspecifieke overleving 92% versus 99% (p=0,15) met veel minder complicaties."
+   },
+   "en": {
+    "g": "The EAU guideline restricts focal ablation in intermediate risk to clinical trials or registries and advises against focal therapy in high risk (both strong).",
+    "l": "MRI-visible, biopsy-proven index lesion in intermediate risk, or biopsy-proven local recurrence after radiotherapy without metastases.",
+    "v": "Versus prostatectomy: better continence (OR 3.45) and erectile function (OR 6.43) at 12 months, but more salvage (HR 2.05; p=0.002) in a meta-analysis of observational studies. As salvage: 10-year cancer-specific survival 92% versus 99% (p=0.15) with far fewer complications."
    }
   }
  },

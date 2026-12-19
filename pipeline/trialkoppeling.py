@@ -15,6 +15,7 @@ TECH = {
     'MWA': R(r'micro[- ]?wave|\bMWA\b'),
     'CRYO': R(r'cryo[- ]?(?:ablation|therapy|surgery|ablat|probe)|\bcryo\b|percutaneous cryo'),
     'IRE': R(r'irreversible electroporation|\bIRE\b|nanoknife'),
+    'LASER': R(r'laser ablation|focal laser|\bTPLA\b|laser[- ]induced thermotherapy|\bLITT\b'),
     'ABL': R(r'(?<!androgen )(?<!hormone )(?<!hormonal )(?<!marrow )(?<!catheter )\b(?:thermal |percutaneous |local |image[- ]guided |tumou?r )?ablation\b|\bthermoablation|laser ablation'),
     'TACE': R(r'chemo[- ]?embol|\bTACE\b|\bDEB[- ]?TACE|\bcTACE'),
     'TARE': R(r'radio[- ]?embol|\bSIRT\b|\bTARE\b|selective internal radiation|yttrium|\bY[- ]?90\b|\b90[- ]?Y\b|holmium|theraspher|sir[- ]?spher|\bQuiremSpheres'),
@@ -59,6 +60,7 @@ KAART = {
     'pve': ({'PVE'}, [LEVER + r'|hepatectom|resection'], None),
     'bc-lever': ({'RFA', 'MWA', 'ABL', 'TACE', 'TARE'}, [r'breast', LEVER], None),
     'bc-cryo': ({'CRYO', 'ABL'}, [r'breast'], LEVER + r'|metasta'),
+    'prostaat-ablatie': ({'CRYO', 'IRE', 'LASER', 'ABL'}, [r'prostat'], r'metasta|transurethral|transrectal|\bHIFU\b|high[- ]intensity focused|TULSA|benign prostatic|hyperplasia|\bBPH\b|embolizat'),
     'histotripsie': ({'HISTO'}, [LEVER + r'|hepatocellular|\bHCC\b'], None),
     'rcc-ablatie': ({'CRYO', 'RFA', 'MWA', 'ABL', 'HISTO'}, [r'renal|kidney|\bRCC\b|nephr'], r'renal denervation|vertebr|spin(?:e|al)\b|bone metasta'),
     'long-ablatie': ({'RFA', 'MWA', 'CRYO', 'ABL'}, [r'lung|pulmonary|\bN?SCLC\b'], r'bronchoscop|endobronch|vertebr|spin(?:e|al)\b|pleural embolis|pneumothora|air leak'),
@@ -109,7 +111,9 @@ ANDERE_BLOEDING = R(r'varic|\bTIPS\b|portal hypertension')
 def uitgesloten(k, alles):
     if k in ABLATIEKAARTEN or k in ('hcc-tace', 'hcc-tare', 'crc-tare', 'cca-arterieel', 'net-embolisatie', 'pve', 'leverperfusie',
                                     'effusie-drainage', 'lymfocele', 'lymfe-interventies', 'tumorbloeding', 'vcs-stent'):
-        if NIET_PERCUTAAN.search(alles) and not re.search(r'percutan|radiolog|CT[- ]guided|image[- ]guided|transthoracic', alles, re.I):
+        if k == 'prostaat-ablatie':
+            pass
+        elif NIET_PERCUTAAN.search(alles) and not re.search(r'percutan|radiolog|CT[- ]guided|image[- ]guided|transthoracic', alles, re.I):
             return True
     if k != 'neurolyse' and PIJN.search(alles):
         return True
@@ -117,7 +121,7 @@ def uitgesloten(k, alles):
         return True
     if k in ABLATIEKAARTEN and re.search(r'hyperthermi', alles, re.I):
         return True
-    if k not in ('biopsie', 'bot-ablatie', 'wervel-ablatie', 'wervel-embolisatie', 'vertebroplastiek', 'ect-wervel',
+    if k not in ('prostaat-ablatie', 'biopsie', 'bot-ablatie', 'wervel-ablatie', 'wervel-embolisatie', 'vertebroplastiek', 'ect-wervel',
                  'urineweg-drainage', 'conduit-enkelj', 'lymfocele', 'lymfe-interventies') \
             and PROSTAAT_LOKAAL.search(alles) and not METASTASE.search(alles):
         return True
