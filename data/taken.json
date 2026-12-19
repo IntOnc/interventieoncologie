@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1119,
+  "totaal": 1120,
   "per_prioriteit": {
    "1": 72,
-   "2": 800,
+   "2": 801,
    "3": 247
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 91,
-   "nl_en_verschil": 16,
+   "nl_en_verschil": 17,
    "belasting_invullen": 40,
    "bron_koppelen": 102,
    "getal_toevoegen": 28,
@@ -1174,7 +1174,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-tare",
    "wat": "Resultaatregel: ['1.3'] staat niet in het abstract van 'Predictive Factors for Adverse Event Outcomes After Transarterial Radioembolization with Y'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
+   "veld": "results[8]",
    "url": "https://link.springer.com/article/10.1007/s00270-023-03391-4",
    "uitkomst": "edbcf1a6e5"
   },
@@ -10509,6 +10509,14 @@
    "kaart": "crc-ablatie",
    "wat": "latest[19]: getallen verschillen tussen NL ['2'] en EN [].",
    "veld": "latest[19]"
+  },
+  {
+   "id": "cbe192e08a",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "crc-tare",
+   "wat": "latest[9]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[9]"
   },
   {
    "id": "b509b90870",

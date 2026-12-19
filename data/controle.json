@@ -2,14 +2,14 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1779,
-  "nl_en_verschil": 16,
-  "publicaties": 674,
+  "paren": 1789,
+  "nl_en_verschil": 17,
+  "publicaties": 680,
   "getallen_samenvatting": 3041,
   "niet_herleid_samenvatting": 444,
-  "zonder_abstract": 359,
-  "regels": 317,
-  "regels_geen_abstract": 123,
+  "zonder_abstract": 365,
+  "regels": 321,
+  "regels_geen_abstract": 127,
   "regels_bron_onbekend": 102,
   "regels_zonder_getal": 28,
   "regels_niet_herleid": 18,
@@ -812,6 +812,15 @@
    "alleen_en": []
   },
   {
+   "soort": "nl_en_getal",
+   "kaart": "crc-tare",
+   "veld": "latest[9]",
+   "alleen_nl": [
+    "5"
+   ],
+   "alleen_en": []
+  },
+  {
    "soort": "samenvatting_getal",
    "kaart": "crc-tare",
    "veld": "core[1]",
@@ -871,7 +880,7 @@
   {
    "soort": "regel_getal",
    "kaart": "crc-tare",
-   "veld": "results[5]",
+   "veld": "results[8]",
    "id": "edbcf1a6e5",
    "bron": "Predictive Factors for Adverse Event Outcomes After Transarterial Radioembolization with Y",
    "url": "https://link.springer.com/article/10.1007/s00270-023-03391-4",
