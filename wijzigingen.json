@@ -3,6 +3,120 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "tekst",
+   "wat": "Beeldgeleide biopsie voor diagnose en moleculaire diagnostiek",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "A Multicenter Randomized Controlled Study of Contrast-enhanced US versus US-guided Biopsy of Focal Liver Lesions",
+     "bron": "https://doi.org/10.1148/radiol.212317"
+    },
+    {
+     "wat": "Pleural recurrence after transthoracic needle lung biopsy in stage I lung cancer: a systematic review and individual patient-level meta-analysis",
+     "bron": "https://doi.org/10.1136/thoraxjnl-2020-216492"
+    },
+    {
+     "wat": "Non-diagnostic Results of Percutaneous Transthoracic Needle Biopsy: A Meta-analysis",
+     "bron": "https://doi.org/10.1038/s41598-019-48805-x"
+    },
+    {
+     "wat": "A meta-analysis supports core needle biopsy by radiologists for better histological diagnosis in soft tissue and bone sarcomas",
+     "bron": "https://doi.org/10.1097/md.0000000000011567"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Diagnostische opbrengst: bot 98,2% in 2321 core-biopsieën, beter met drie cores (OR 2,78) en 20 mm totale corelengte (OR 4,16) (Winkler et al., Eur Radiol 2024); long 94,1% in 827 coaxiale biopsieën (Kim et al., Radiology 2024); niertumoren 90% in een meta-analyse van 103 studies (Mjaess et al., Eur Urol 2026); wekedelentumoren 88,5% conclusief bij 392 patiënten (Weigl et al., Cancers 2021). Bij scleroserend bot was 74% tumorpositief: 87% bij milde tegen 56% bij dichte sclerose (p=0,005; Donners et al., Eur Radiol 2022). • Moleculaire geschiktheid: een meta-analyse bij niet-kleincellig longcarcinoom geeft gepoold 89,5% (95% BI 84,3 tot 93,2), met een predictie-interval van 48,4 tot 98,7% (Eur J Radiol 2026). In de Nederlandse whole genome sequencing-praktijk slaagde 89% van 888 monsters, met cytologie 57% tegen 91% voor biopten en resectiepreparaten; 40% van de mislukkingen had minder dan 20% tumorcellen (Nature Medicine 2026). In MOSCATO-01 slaagde de moleculaire analyse bij 87% van 334 patiënten (Tacher et al., Eur J Cancer 2016). • Meer monsters, meer tumor: in MOSCATO-01 nam de tumorcellulariteit toe met het aantal monsters (p&lt;0,0001) en hing ze niet samen met de naalddikte. Een protocol van tien passages met een 20 gauge-naald bracht de moleculaire geschiktheid van 69% naar 92% (p&lt;0,001; Hoang et al., CVIR 2018), en een gestandaardiseerde werkwijze bij longbiopsie gaf 91,2% tegen 82,6% zonder meer majeure complicaties (Marinelli et al., CVIR 2026). Bij 153 core-biopsieën voor sequencing kwam tweederde van de mislukkingen door te weinig DNA en niet door te weinig …",
+      "en": "Diagnostic yield: bone 98.2% in 2321 core biopsies, better with three cores (OR 2.78) and 20 mm total core length (OR 4.16) (Winkler et al., Eur Radiol 2024); lung 94.1% in 827 coaxial biopsies (Kim et al., Radiology 2024); renal tumours 90% in a meta-analysis of 103 studies (Mjaess et al., Eur Urol 2026); soft tissue tumours 88.5% conclusive in 392 patients (Weigl et al., Cancers 2021). In sclerotic bone 74% were tumour-positive: 87% with mild versus 56% with dense sclerosis (p=0.005; Donners et al., Eur Radiol 2022). • Molecular adequacy: a meta-analysis in non-small cell lung cancer gives a pooled 89.5% (95% CI 84.3 to 93.2), with a prediction interval of 48.4 to 98.7% (Eur J Radiol 2026). In Dutch whole genome sequencing practice 89% of 888 samples succeeded, with cytology at 57% versus 91% for biopsies and resection specimens; 40% of failures had fewer than 20% tumour cells (Nature Medicine 2026). In MOSCATO-01 molecular analysis succeeded in 87% of 334 patients (Tacher et al., Eur J Cancer 2016). • More samples, more tumour: in MOSCATO-01 tumour cellularity increased with the number of samples (p&lt;0.0001) and was not associated with needle size. A protocol of ten passes with a 20 gauge needle raised molecular adequacy from 69% to 92% (p&lt;0.001; Hoang et al., CVIR 2018), and a standardised lung biopsy workflow gave 91.2% versus 82.6% without more major complications (Marinelli et al., CVIR 2026). In 153 core biopsies for sequencing, two thirds of failures were due to insufficient DNA rather than insufficient tissue (PLOS ONE 2017), and across 5090 cores 55.8% of bi…"
+     },
+     "nieuw": {
+      "nl": "Diagnostische opbrengst: bot 98,2% in 2321 core-biopsieën (Winkler et al., Eur Radiol 2024); long 94,1% in 827 coaxiale biopsieën (Kim et al., Radiology 2024); niertumoren 90% in een meta-analyse van 103 studies (Mjaess et al., Eur Urol 2026); wekedelentumoren 88,5% conclusief bij 392 patiënten (Weigl et al., Cancers 2021). Bij scleroserend bot gepoold 74% in een meta-analyse van 15 studies (969 laesies; Suh et al., AJR 2018), en 87% bij milde tegen 56% bij dichte sclerose (p=0,005; Donners et al., Eur Radiol 2022). Lever: CEUS-geleide biopsie 96% accuraat tegen 93% met echogeleiding in een multicentrische RCT (2056 patiënten; p=0,002; Radiology 2022). • Moleculaire geschiktheid: een meta-analyse bij niet-kleincellig longcarcinoom geeft gepoold 89,5% (95% BI 84,3 tot 93,2), met een predictie-interval van 48,4 tot 98,7% (Eur J Radiol 2026). In de Nederlandse whole genome sequencing-praktijk slaagde 89% van 888 monsters, met cytologie 57% tegen 91% voor biopten en resectiepreparaten; 40% van de mislukkingen had minder dan 20% tumorcellen (Nature Medicine 2026). In MOSCATO-01 slaagde de moleculaire analyse bij 87% van 334 patiënten (Tacher et al., Eur J Cancer 2016). • Meer monsters, meer tumor: in MOSCATO-01 nam de tumorcellulariteit toe met het aantal monsters (p&lt;0,0001) en hing ze niet samen met de naalddikte. Een protocol van tien passages met een 20 gauge-naald bracht de moleculaire geschiktheid van 69% naar 92% (p&lt;0,001; Hoang et al., CVIR 2018), en een gestandaardiseerde werkwijze bij longbiopsie gaf 91,2% tegen 82,6% zonder meer majeure complicaties (Marinelli et…",
+      "en": "Diagnostic yield: bone 98.2% in 2321 core biopsies (Winkler et al., Eur Radiol 2024); lung 94.1% in 827 coaxial biopsies (Kim et al., Radiology 2024); renal tumours 90% in a meta-analysis of 103 studies (Mjaess et al., Eur Urol 2026); soft tissue tumours 88.5% conclusive in 392 patients (Weigl et al., Cancers 2021). In sclerotic bone pooled 74% in a meta-analysis of 15 studies (969 lesions; Suh et al., AJR 2018), and 87% with mild versus 56% with dense sclerosis (p=0.005; Donners et al., Eur Radiol 2022). Liver: CEUS-guided biopsy 96% accurate versus 93% with ultrasound guidance in a multicentre RCT (2056 patients; p=0.002; Radiology 2022). • Molecular adequacy: a meta-analysis in non-small cell lung cancer gives a pooled 89.5% (95% CI 84.3 to 93.2), with a prediction interval of 48.4 to 98.7% (Eur J Radiol 2026). In Dutch whole genome sequencing practice 89% of 888 samples succeeded, with cytology at 57% versus 91% for biopsies and resection specimens; 40% of failures had fewer than 20% tumour cells (Nature Medicine 2026). In MOSCATO-01 molecular analysis succeeded in 87% of 334 patients (Tacher et al., Eur J Cancer 2016). • More samples, more tumour: in MOSCATO-01 tumour cellularity increased with the number of samples (p&lt;0.0001) and was not associated with needle size. A protocol of ten passes with a 20 gauge needle raised molecular adequacy from 69% to 92% (p&lt;0.001; Hoang et al., CVIR 2018), and a standardised lung biopsy workflow gave 91.2% versus 82.6% without more major complications (Marinelli et al., CVIR 2026). In 153 core biopsies for sequencing, two thirds…"
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Een diagnostisch adequaat biopt is niet hetzelfde als een moleculair adequaat biopt. Die twee percentages worden in de literatuur en in kwaliteitsregistraties vaak door elkaar gehaald. • Cytologie is geen simpele tweede keus: in gepaarde bemonstering binnen SHIVA02 kwam 80% van de moleculaire afwijkingen overeen tussen punctie en core (Dupain et al., Mol Oncol 2021), maar waar veel DNA nodig is blijven cores de basis. • Voor het zaaiingsrisico bestaat geen richtlijnzin die zegt dat men een biopsie er niet om moet nalaten. CIRSE vraagt om een individuele afweging bij potentieel resectabele patiënten; de duidelijkste uitspraak staat in de Nederlandse HCC-richtlijn. • Vergelijkingen tussen echografische en CT-geleide biopsie zijn vertekend doordat de moeilijkere laesies onder CT worden gedaan.",
+      "en": "A diagnostically adequate biopsy is not the same as a molecularly adequate one. Those two percentages are frequently conflated in the literature and in quality registries. • Cytology is not simply second best: in paired sampling within SHIVA02, 80% of molecular alterations were concordant between aspirate and core (Dupain et al., Mol Oncol 2021), but where substantial DNA is needed cores remain the basis. • For seeding risk there is no guideline sentence saying biopsy should not be withheld because of it. CIRSE asks for an individual assessment in potentially resectable patients; the clearest statement sits in the Dutch HCC guideline. • Comparisons between ultrasound and CT guidance are confounded because the more difficult lesions are done under CT."
+     },
+     "nieuw": {
+      "nl": "Een diagnostisch adequaat biopt is niet hetzelfde als een moleculair adequaat biopt. Die twee percentages worden in de literatuur en in kwaliteitsregistraties vaak door elkaar gehaald. • Cytologie is geen simpele tweede keus: in gepaarde bemonstering binnen SHIVA02 kwam 80% van de moleculaire afwijkingen overeen tussen punctie en core (Dupain et al., Mol Oncol 2021), maar waar veel DNA nodig is blijven cores de basis. • Voor het zaaiingsrisico bestaat geen richtlijnzin die zegt dat men een biopsie er niet om moet nalaten. CIRSE vraagt om een individuele afweging bij potentieel resectabele patiënten; de duidelijkste uitspraak staat in de Nederlandse HCC-richtlijn. • Vergelijkingen tussen echografische en CT-geleide biopsie zijn vertekend doordat de moeilijkere laesies onder CT worden gedaan. • Een niet-diagnostische of discordante uitslag sluit maligniteit niet uit: van de niet-diagnostische longbiopsieën (6,8% van 35.059) bleek 59,3% maligne (Chae et al., Sci Rep 2019), en van de met de beeldvorming discordante uitslagen (11% van 926 CT-geleide biopsieën) 57% (Camacho et al., JVIR 2021).",
+      "en": "A diagnostically adequate biopsy is not the same as a molecularly adequate one. Those two percentages are frequently conflated in the literature and in quality registries. • Cytology is not simply second best: in paired sampling within SHIVA02, 80% of molecular alterations were concordant between aspirate and core (Dupain et al., Mol Oncol 2021), but where substantial DNA is needed cores remain the basis. • For seeding risk there is no guideline sentence saying biopsy should not be withheld because of it. CIRSE asks for an individual assessment in potentially resectable patients; the clearest statement sits in the Dutch HCC guideline. • Comparisons between ultrasound and CT guidance are confounded because the more difficult lesions are done under CT. • A non-diagnostic or discordant result does not exclude malignancy: of non-diagnostic lung biopsies (6.8% of 35,059) 59.3% proved malignant (Chae et al., Sci Rep 2019), and of results discordant with imaging (11% of 926 CT-guided biopsies) 57% (Camacho et al., JVIR 2021)."
+     }
+    }
+   ],
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Concordance Assessment of Pathology Results with Imaging Findings after Image-Guided Biopsy",
+   "bron": "https://doi.org/10.1016/j.jvir.2021.11.001",
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Diagnostic Outcome of Image-Guided Percutaneous Core Needle Biopsy of Sclerotic Bone Lesions: A Meta-Analysis",
+   "bron": "https://doi.org/10.2214/ajr.18.20243",
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "A meta-analysis supports core needle biopsy by radiologists for better histological diagnosis in soft tissue and bone sarcomas",
+   "bron": "https://doi.org/10.1097/md.0000000000011567",
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Non-diagnostic Results of Percutaneous Transthoracic Needle Biopsy: A Meta-analysis",
+   "bron": "https://doi.org/10.1038/s41598-019-48805-x",
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Pleural recurrence after transthoracic needle lung biopsy in stage I lung cancer: a systematic review and individual patient-level meta-analysis",
+   "bron": "https://doi.org/10.1136/thoraxjnl-2020-216492",
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "A Multicenter Randomized Controlled Study of Contrast-enhanced US versus US-guided Biopsy of Focal Liver Lesions",
+   "bron": "https://doi.org/10.1148/radiol.212317",
+   "reden": "Archief: biopsie, 40 niveau-A-items (2018 tot 2022) beoordeeld; 6 opgenomen (RCT CEUS-leverbiopsie, IPD-meta-analyse pleuraal recidief, meta-analyses niet-diagnostische longbiopsie, sarcoom core tegen chirurgisch, scleroserend bot; rad-path-discordantie), results, lim en vergelijking met chirurgie bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "prostaat-ablatie",
    "kort": "Ablatie prostaat",
    "type": "tekst",
@@ -7704,76 +7818,6 @@
     }
    ],
    "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Orantinib versus placebo combined with transcatheter arterial chemoembolisation in patients with unresectable hepatocellular carcinoma (ORIENTAL): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study",
-   "bron": "https://doi.org/10.1016/S2468-1253(17)30290-X",
-   "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (ACE 500 study): A multicentre, randomised controlled phase 2/3 trial",
-   "bron": "https://doi.org/10.1016/j.ejca.2021.08.027",
-   "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Embolization alone is as effective as TACE for unresectable HCC: systematic review and meta-analysis of randomized controlled trails",
-   "bron": "https://doi.org/10.1186/s12876-024-03282-z",
-   "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolization alone for Unresectable, Nonmetastatic Hepatocellular Carcinoma: Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
-   "bron": "https://doi.org/10.1159/000552229",
-   "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "On-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab in patients with untreated hepatocellular carcinoma (TALENTACE): a multicentre, randomised, open-label, phase 3 trial",
-   "bron": "https://doi.org/10.1016/S2468-1253(26)00212-8",
-   "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Durvalumab and tremelimumab, with or without lenvatinib, combined with transarterial chemoembolisation in participants with embolisation-eligible hepatocellular carcinoma (EMERALD-3): a global, randomised, open-label, sponsor-blinded, phase 3 study",
-   "bron": "https://doi.org/10.1016/S1470-2045(26)00278-0",
-   "reden": "Archiefronde hcc-tace: EMERALD-3, TALENTACE, ORIENTAL, ACE 500 en twee meta-analyses"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Association of Circulating Tumor DNA Testing Before Tissue Diagnosis With Time to Treatment Among Patients With Suspected Advanced Lung Cancer (ACCELERATE)",
-   "bron": "https://doi.org/10.1001/jamanetworkopen.2023.25332",
-   "reden": "Verwijzingen nagelopen: SARAH en TRACE wezen naar verkeerde PubMed-artikelen (nu juiste DOI en auteur); officiële titels, DOI-links en eerste auteurs voor PRECISION V, DOSISPHERE-01, ACCELERATE, FASTRACK II, ESOPE, FOXFIRE, Yan, Gauhar, Chow, tebentafusp, Soykan, Rousian"
   }
  ]
 }
