@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 48,
-  "bron_onbekend": 21,
-  "geverifieerd": 72,
-  "niet_herleid": 76,
-  "zonder_getal": 6
+  "geen_abstract": 46,
+  "bron_onbekend": 17,
+  "geverifieerd": 69,
+  "niet_herleid": 80,
+  "zonder_getal": 7
  },
  "records": [
   {
@@ -4307,164 +4307,69 @@
    "status": "geen_abstract"
   },
   {
-   "id": "945a4db2b8",
+   "id": "c5f7853618",
    "kaart": "neurolyse",
    "regel": 0,
-   "tekst_nl": "Wong (dubbelblinde RCT, 100 patiënten met niet-resectabel pancreascarcinoom): matige tot ernstige pijn (score 5 of hoger) in de eerste 6 weken bij 14% tegen 40% (p=0,005), en pijn significant lager over de tijd bij herhaalde metingen (p=0,01).",
-   "tekst_en": "Wong (double-blind RCT, 100 patients with unresectable pancreatic cancer): moderate or severe pain (score 5 or higher) in the first 6 weeks in 14% versus 40% (p=0.005), and pain significantly lower over time on repeated measures (p=0.01).",
+   "tekst_nl": "Pijn tegenover analgesie alleen: matige tot ernstige pijn in de eerste 6 weken bij 14% tegen 40% (p=0,005; Wong et al., JAMA 2004); gepoold over 10 RCT's -0,58 punten op 4 weken (p=0,034), niet significant op 8 en 12 weken (Okita et al., Pain Practice 2022); in de Cochrane-review -0,42 op 4 weken (p=0,004; Arcidiacono et al., Cochrane Database Syst Rev 2011).",
+   "tekst_en": "Pain against analgesia alone: moderate or severe pain in the first 6 weeks in 14% versus 40% (p=0.005; Wong et al., JAMA 2004); pooled across 10 RCTs -0.58 points at 4 weeks (p=0.034), not significant at 8 and 12 weeks (Okita et al., Pain Practice 2022); in the Cochrane review -0.42 at 4 weeks (p=0.004; Arcidiacono et al., Cochrane Database Syst Rev 2011).",
    "soort": "pijn",
    "tijdstip": [
-    "6 weken"
+    "6 weken",
+    "4 weken",
+    "12 weken",
+    "4 weken"
    ],
-   "kerngetallen": [
-    "14",
-    "40"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "100",
-    "5",
     "6",
     "14",
     "40",
     "0005",
-    "0.01"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "111a3435d7",
-   "kaart": "neurolyse",
-   "regel": 1,
-   "tekst_nl": "In diezelfde trial geen verschil in opiaatgebruik (p=0,93), geen verschil in de frequentie van opiaatbijwerkingen (alle p&gt;0,10), geen verschil in kwaliteit van leven (p=0,46) en geen verschil in overleving (p=0,26; 16% tegen 6% in leven na 1 jaar).",
-   "tekst_en": "In that same trial no difference in opioid consumption (p=0.93), no difference in the frequency of opioid adverse effects (all p&gt;0.10), no difference in quality of life (p=0.46) and no difference in survival (p=0.26; 16% versus 6% alive at 1 year).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "1 jaar"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "0.93",
-    "0.1",
-    "0.46",
-    "0.26",
-    "16",
-    "6",
-    "1"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "3f34e5c80f",
-   "kaart": "neurolyse",
-   "regel": 2,
-   "tekst_nl": "Meta-analyse van 10 RCT's met 646 patiënten: pijnvermindering op 4 weken -0,58 punten (95% BI -1,09 tot -0,07; p=0,034); op 8 weken -0,46 (niet significant, p=0,081) en op 12 weken -1,35 (niet significant, p=0,17). De auteurs concluderen dat neurolyse een optie moet zijn wanneer de pijn met medicatie alleen slecht onder controle is, ook al is het effect van korte duur, mede omdat ernstige bijwerkingen ontbreken (Okita et al., Pain Practice 2022).",
-   "tekst_en": "Meta-analysis of 10 RCTs with 646 patients: pain reduction at 4 weeks -0.58 points (95% CI -1.09 to -0.07; p=0.034); at 8 weeks -0.46 (not significant, p=0.081) and at 12 weeks -1.35 (not significant, p=0.17). The authors conclude that neurolysis should be an option when pain is poorly controlled with medication alone, even if the duration of effect is short-lived, partly because serious adverse events are absent (Okita et al., Pain Practice 2022).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "4 weken",
-    "8 weken",
-    "12 weken"
-   ],
-   "kerngetallen": [
-    "0.58"
-   ],
-   "getallen": [
     "10",
-    "646",
-    "4",
     "0.58",
-    "95",
-    "1.09",
-    "0.07",
+    "4",
     "0034",
     "8",
-    "0.46",
-    "0081",
     "12",
-    "1.35",
-    "0.17"
+    "0.42",
+    "4"
    ],
    "bron": {
-    "sleutel": "onlinelibrary.wiley.com/doi/10.1111/papr.13143",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1111/papr.13143",
-    "titel": "Systematic review and meta-analysis of celiac plexus neurolysis for abdominal pain associated with unresectable pancreatic cancer",
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/21412903",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21412903/",
+    "titel": "Celiac plexus block for pancreatic cancer pain in adults",
     "lijst": "core",
     "opzet": "meta",
-    "n": 646
+    "n": 358
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "0.58",
+    "0034",
+    "10",
+    "12",
+    "14",
+    "40"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "3da155c00b",
+   "id": "cb21e68a81",
    "kaart": "neurolyse",
-   "regel": 3,
-   "tekst_nl": "Cochrane-review van 6 RCT's met 358 patiënten: VAS-pijn op 4 weken -0,42 (95% BI -0,70 tot -0,13; p=0,004) en op 8 weken -0,44; opiaatgebruik hier wél significant lager (p&lt;0,00001) en minder bijwerkingen dan bij opioïdtherapie. De auteurs benoemen dat het statistische bewijs voor pijnsuperioriteit minimaal is, maar dat de lagere bijwerkingenlast belangrijk is voor patiënten.",
-   "tekst_en": "Cochrane review of 6 RCTs with 358 patients: VAS pain at 4 weeks -0.42 (95% CI -0.70 to -0.13; p=0.004) and at 8 weeks -0.44; opioid consumption here was significantly lower (p&lt;0.00001) with fewer adverse effects than opioid therapy. The authors note that the statistical evidence for superior pain relief is minimal, but that the lower adverse effect burden matters to patients.",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "4 weken",
-    "8 weken"
-   ],
-   "kerngetallen": [
-    "0.42"
-   ],
-   "getallen": [
-    "6",
-    "358",
-    "4",
-    "0.42",
-    "95",
-    "0.7",
-    "0.13",
-    "0004",
-    "8",
-    "0.44",
-    "0.00001"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "4f73c1222a",
-   "kaart": "neurolyse",
-   "regel": 4,
-   "tekst_nl": "CT-geleide neurolyse, gepoolde pijnscores (0 tot 10): 6,72 vooraf, 2,31 op dag 1 tot 2, 2,84 op dag 7, 3,36 op dag 30, 3,19 op dag 60, 3,87 op dag 90 en 3,40 op dag 180 (Matsumoto et al., Abdom Radiol 2022).",
-   "tekst_en": "CT-guided neurolysis, pooled pain scores (0 to 10): 6.72 before, 2.31 at day 1 to 2, 2.84 at day 7, 3.36 at day 30, 3.19 at day 60, 3.87 at day 90 and 3.40 at day 180 (Matsumoto et al., Abdom Radiol 2022).",
+   "regel": 1,
+   "tekst_nl": "Beloop na CT-geleide neurolyse: gepoolde pijnscore 6,72 vooraf, 2,31 op dag 1 tot 2, 3,36 op dag 30 en 3,87 op dag 90 (Matsumoto et al., Abdom Radiol 2022).",
+   "tekst_en": "Course after CT-guided neurolysis: pooled pain score 6.72 before, 2.31 at day 1 to 2, 3.36 at day 30 and 3.87 at day 90 (Matsumoto et al., Abdom Radiol 2022).",
    "soort": "pijn",
    "tijdstip": [],
-   "kerngetallen": [
-    "6.72",
-    "2.31",
-    "1",
-    "2",
-    "2.84",
-    "7",
-    "3.36",
-    "30",
-    "3.19",
-    "60",
-    "3.87",
-    "90",
-    "3.4",
-    "180"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "0",
-    "10",
     "6.72",
     "2.31",
     "1",
     "2",
-    "2.84",
-    "7",
     "3.36",
     "30",
-    "3.19",
-    "60",
     "3.87",
-    "90",
-    "3.4",
-    "180"
+    "90"
    ],
    "bron": {
     "sleutel": "link.springer.com/article/10.1007/s00261-022-03670-7",
@@ -4478,89 +4383,97 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b3a52ba892",
+   "id": "5349f198ac",
    "kaart": "neurolyse",
-   "regel": 5,
-   "tekst_nl": "Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeure complicaties in de geïncludeerde studies.",
-   "tekst_en": "Complications in that meta-analysis: diarrhoea 18% (95% CI 8-37), hypotension 16% (95% CI 2-58), nausea or vomiting 6%, procedural pain 7%, and no major complications in the included studies.",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "18",
-    "16"
-   ],
-   "getallen": [
-    "18",
-    "95",
-    "8",
-    "37",
-    "16",
-    "95",
-    "2",
-    "58",
-    "6",
-    "7"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "ac0ef41057",
-   "kaart": "neurolyse",
-   "regel": 6,
-   "tekst_nl": "Klassieke meta-analyse (24 studies, 1145 patiënten): 89% van de patiënten meldde partiële of complete pijnverlichting in de eerste 2 weken, met verlichting bij ongeveer 90% van de patiënten die na 3 maanden nog leefden en bij 70 tot 90% tot aan het overlijden (Eisenberg et al., Anesth Analg 1995).",
-   "tekst_en": "Classic meta-analysis (24 studies, 1145 patients): 89% of patients reported partial or complete pain relief in the first 2 weeks, with relief in about 90% of patients alive at 3 months and in 70 to 90% until death (Eisenberg et al., Anesth Analg 1995).",
+   "regel": 2,
+   "tekst_nl": "Opiaatgebruik en kwaliteit van leven: opiaatgebruik lager in de Cochrane-review (p&lt;0,00001) en 5 maanden lager na splanchnicusneurolyse (Dong et al., Anesthesiology 2021), niet lager naast oxycodon of fentanyl (Kanno et al., Gastrointest Endosc 2020); kwaliteit van leven niet beter (p=0,46; Wong et al., JAMA 2004).",
+   "tekst_en": "Opioid use and quality of life: opioid use lower in the Cochrane review (p&lt;0.00001) and lower for 5 months after splanchnic neurolysis (Dong et al., Anesthesiology 2021), not lower alongside oxycodone or fentanyl (Kanno et al., Gastrointest Endosc 2020); quality of life not better (p=0.46; Wong et al., JAMA 2004).",
    "soort": "pijn",
    "tijdstip": [
-    "2 weken",
-    "3 maanden"
+    "5 maanden"
    ],
-   "kerngetallen": [
-    "89"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "24",
-    "1145",
-    "89",
-    "2",
-    "90",
-    "3",
-    "70",
-    "90"
+    "0.00001",
+    "5"
    ],
    "bron": {
-    "sleutel": "ncbi.nlm.nih.gov/books/nbk66341",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK66341/",
-    "titel": "Neurolytic celiac plexus block for treatment of cancer pain: a meta-analysis",
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/14996778",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/",
+    "titel": "Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in patients with unresectable pancreatic cancer: a randomized controlled trial",
     "lijst": "core",
-    "opzet": "meta",
-    "n": 1145
+    "opzet": "rct",
+    "n": 100
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0.00001"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "7a6370c370",
+   "id": "afd81f93ef",
    "kaart": "neurolyse",
-   "regel": 7,
-   "tekst_nl": "Splanchnicusdenervatie, meta-analyse van 6 RCT's (337 patiënten): pijn op 12 weken niet verschillend van de controlegroepen (SMD -0,36; p=0,323); tegenover coeliacusneurolyse minder hypotensie (RR 0,45; p=0,007) en minder diarree (RR 0,24; p<0,001) (Lee et al., Korean J Pain 2026).",
-   "tekst_en": "Splanchnic denervation, meta-analysis of 6 RCTs (337 patients): pain at 12 weeks not different from controls (SMD -0.36; p=0.323); versus coeliac plexus neurolysis less hypotension (RR 0.45; p=0.007) and less diarrhoea (RR 0.24; p<0.001) (Lee et al., Korean J Pain 2026).",
-   "soort": "pijn",
+   "regel": 3,
+   "tekst_nl": "Overleving: geen verschil in de RCT van Wong (p=0,26); korter na splanchnicusneurolyse (HR 1,56; p=0,036; Dong et al., Anesthesiology 2021); gepoold geen effect (HR 1,03; Ye et al., Dig Surg 2021); in Medicare-claimsdata mediaan 4,0 tegen 7,0 maanden (HR 1,69; Zylberberg et al., Pancreas 2022).",
+   "tekst_en": "Survival: no difference in Wong's RCT (p=0.26); shorter after splanchnic neurolysis (HR 1.56; p=0.036; Dong et al., Anesthesiology 2021); no pooled effect (HR 1.03; Ye et al., Dig Surg 2021); in Medicare claims data median 4.0 versus 7.0 months (HR 1.69; Zylberberg et al., Pancreas 2022).",
+   "soort": "overleving",
    "tijdstip": [
-    "12 weken"
+    "7,0 maanden"
    ],
-   "kerngetallen": [
+   "kerngetallen": [],
+   "getallen": [
+    "0.26",
+    "1.56",
+    "0036",
+    "1.03",
+    "4",
+    "7"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/mpa.0000000000001992",
+    "url": "https://doi.org/10.1097/MPA.0000000000001992",
+    "titel": "Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic Cancer: A Propensity Score Analysis",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 3417
+   },
+   "niet_in_abstract": [
+    "0.26",
+    "0036",
+    "1.03",
+    "1.56"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "b4bd76ecee",
+   "kaart": "neurolyse",
+   "regel": 4,
+   "tekst_nl": "Route en techniek: percutaan en EUS-geleid in een RCT vergelijkbaar (Yoon et al., J Clin Med 2020); splanchnicus- en coeliacusneurolyse niet verschillend in pijn (Lu et al., Pain Physician 2024); EUS-ganglionneurolyse gaf een kortere overleving dan plexusneurolyse (5,59 tegen 10,46 maanden; Levy et al., Clin Gastroenterol Hepatol 2019).",
+   "tekst_en": "Route and technique: percutaneous and EUS-guided comparable in an RCT (Yoon et al., J Clin Med 2020); splanchnic and coeliac neurolysis not different in pain (Lu et al., Pain Physician 2024); EUS ganglion neurolysis gave shorter survival than plexus neurolysis (5.59 versus 10.46 months; Levy et al., Clin Gastroenterol Hepatol 2019).",
+   "soort": "overleving",
+   "tijdstip": [
+    "10,46 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [],
+   "status": "zonder_getal"
+  },
+  {
+   "id": "f62193f75a",
+   "kaart": "neurolyse",
+   "regel": 5,
+   "tekst_nl": "Veiligheid: diarree 18%, hypotensie 16%, misselijkheid of braken 6% en geen majeure complicaties in de gepoolde studies (Matsumoto et al., Abdom Radiol 2022); na splanchnicusdenervatie minder hypotensie (RR 0,45) en diarree (RR 0,24) dan na coeliacusneurolyse (Lee et al., Korean J Pain 2026).",
+   "tekst_en": "Safety: diarrhoea 18%, hypotension 16%, nausea or vomiting 6% and no major complications in the pooled studies (Matsumoto et al., Abdom Radiol 2022); after splanchnic denervation less hypotension (RR 0.45) and diarrhoea (RR 0.24) than after coeliac neurolysis (Lee et al., Korean J Pain 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "18",
+    "16",
+    "6",
     "0.45",
     "0.24"
-   ],
-   "getallen": [
-    "6",
-    "337",
-    "12",
-    "0.36",
-    "0323",
-    "0.45",
-    "0007",
-    "0.24",
-    "0001"
    ],
    "bron": {
     "sleutel": "doi.org/10.3344/kjp.26106",
@@ -4570,99 +4483,11 @@
     "opzet": "meta_rct",
     "n": 337
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "466730f220",
-   "kaart": "neurolyse",
-   "regel": 8,
-   "tekst_nl": "Splanchnicusneurolyse, multicentrische dubbelblinde RCT (96 patiënten, alcohol tegenover fysiologisch zout): meer pijnverlichting gedurende de eerste 3 maanden (grootste verschil in maand 1: 0,7 punten; 95% BI 0,3 tot 1,0) en minder opiaatgebruik gedurende 5 maanden, geen verschil in kwaliteit van leven, maar een kortere overleving (HR 1,56; 95% BI 1,03 tot 2,35; p=0,036), vooral in stadium IV (HR 1,94) (Dong et al., Anesthesiology 2021).",
-   "tekst_en": "Splanchnic nerve neurolysis, multicentre double-blind RCT (96 patients, alcohol versus normal saline): greater pain relief during the first 3 months (largest difference at month 1: 0.7 points; 95% CI 0.3 to 1.0) and lower opioid use for 5 months, no difference in quality of life, but shorter survival (HR 1.56; 95% CI 1.03 to 2.35; p=0.036), mainly in stage IV (HR 1.94) (Dong et al., Anesthesiology 2021).",
-   "soort": "overleving",
-   "tijdstip": [
-    "3 maanden",
-    "5 maanden"
+   "niet_in_abstract": [
+    "16",
+    "18"
    ],
-   "kerngetallen": [
-    "0.7"
-   ],
-   "getallen": [
-    "96",
-    "3",
-    "1",
-    "0.7",
-    "95",
-    "0.3",
-    "1",
-    "5",
-    "1.56",
-    "95",
-    "1.03",
-    "2.35",
-    "0036",
-    "1.94"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1097/aln.0000000000003936",
-    "url": "https://doi.org/10.1097/ALN.0000000000003936",
-    "titel": "Neurolytic Splanchnic Nerve Block and Pain Relief, Survival, and Quality of Life in Unresectable Pancreatic Cancer: A Randomized Controlled Trial",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 96
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "206ee3107e",
-   "kaart": "neurolyse",
-   "regel": 9,
-   "tekst_nl": "Overleving, meta-analyse van 4 RCT's en 2 niet-gerandomiseerde studies (2507 patiënten): gepoold geen effect van coeliacusneurolyse of splanchnicectomie (HR 1,03; 95% BI 0,81 tot 1,32), in de subgroep stadium III wel slechter (HR 1,22; 95% BI 1,03 tot 1,45) (Ye et al., Dig Surg 2021). In SEER-Medicare-claimsdata was de mediane overleving na neurolyse 4,0 tegen 7,0 maanden bij alleen opioïden (gewogen HR 1,69; 95% BI 1,59 tot 1,79); claimsdata kennen geen pijnernst, dus selectie van ziekere patiënten kan dit verschil verklaren (Zylberberg et al., Pancreas 2022). In een dubbelblinde RCT (110 patiënten) gaf EUS-geleide neurolyse van de ganglia coeliaca een kortere mediane overleving dan plexusneurolyse (5,59 tegen 10,46 maanden; HR 1,49; 95% BI 1,02 tot 2,19), zonder betere pijnrespons (46,2% tegen 40,4%) (Levy et al., Clin Gastroenterol Hepatol 2019).",
-   "tekst_en": "Survival, meta-analysis of 4 RCTs and 2 non-randomised studies (2507 patients): pooled no effect of coeliac neurolysis or splanchnicectomy (HR 1.03; 95% CI 0.81 to 1.32), worse in the stage III subgroup (HR 1.22; 95% CI 1.03 to 1.45) (Ye et al., Dig Surg 2021). In SEER-Medicare claims data median survival after neurolysis was 4.0 versus 7.0 months with opioids only (weighted HR 1.69; 95% CI 1.59 to 1.79); claims data hold no pain severity, so selection of sicker patients may explain this difference (Zylberberg et al., Pancreas 2022). In a double-blind RCT (110 patients) EUS-guided coeliac ganglia neurolysis gave shorter median survival than plexus neurolysis (5.59 versus 10.46 months; HR 1.49; 95% CI 1.02 to 2.19), without a better pain response (46.2% versus 40.4%) (Levy et al., Clin Gastroenterol Hepatol 2019).",
-   "soort": "overleving",
-   "tijdstip": [
-    "7,0 maanden",
-    "10,46 maanden"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "4",
-    "2",
-    "2507",
-    "1.03",
-    "95",
-    "0.81",
-    "1.32",
-    "1.22",
-    "95",
-    "1.03",
-    "1.45",
-    "4",
-    "7",
-    "1.69",
-    "95",
-    "1.59",
-    "1.79",
-    "110",
-    "5.59",
-    "10.46",
-    "1.49",
-    "95",
-    "1.02",
-    "2.19",
-    "46.2",
-    "40.4"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.cgh.2018.08.040",
-    "url": "https://doi.org/10.1016/j.cgh.2018.08.040",
-    "titel": "Combined Celiac Ganglia and Plexus Neurolysis Shortens Survival, Without Benefit, vs Plexus Neurolysis Alone",
-    "lijst": "latest",
-    "opzet": "rct",
-    "n": 110
-   },
-   "status": "geen_abstract"
+   "status": "niet_herleid"
   },
   {
    "id": "f4581604bd",

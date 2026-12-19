@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 677,
+  "totaal": 678,
   "per_prioriteit": {
    "1": 1,
-   "2": 489,
-   "3": 187
+   "2": 493,
+   "3": 184
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 191,
+   "getal_herleiden": 195,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
-   "bron_koppelen": 21,
-   "getal_toevoegen": 6,
+   "bron_koppelen": 17,
+   "getal_toevoegen": 7,
    "verouderd": 4
   }
  },
@@ -598,6 +598,46 @@
    "veld": "results[1]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
    "uitkomst": "e3e54ed742"
+  },
+  {
+   "id": "2530a5bf45",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel: ['0.58', '0034', '10', '12', '14', '40'] staat niet in het abstract van 'Celiac plexus block for pancreatic cancer pain in adults'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21412903/",
+   "uitkomst": "c5f7853618"
+  },
+  {
+   "id": "69e83795a6",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel: ['0.00001'] staat niet in het abstract van 'Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/",
+   "uitkomst": "5349f198ac"
+  },
+  {
+   "id": "196a214af1",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel: ['0.26', '0036', '1.03', '1.56'] staat niet in het abstract van 'Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1097/MPA.0000000000001992",
+   "uitkomst": "afd81f93ef"
+  },
+  {
+   "id": "19e3c73536",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel: ['16', '18'] staat niet in het abstract van 'Splanchnic denervation for refractory upper abdominal cancer pain: a systematic review and'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://doi.org/10.3344/kjp.26106",
+   "uitkomst": "f62193f75a"
   },
   {
    "id": "1397548536",
@@ -5141,9 +5181,9 @@
    "raakt": [
     "Randomized, double-blind, controlled trial of early endoscopic ultraso",
     "Computed tomography-guided single celiac plexus neurolysis analgesic e",
-    "Systematic review and meta-analysis of celiac plexus neurolysis for ab",
     "Effect of neurolytic celiac plexus block on pain relief, quality of li",
-    "Celiac plexus block for pancreatic cancer pain in adults"
+    "Celiac plexus block for pancreatic cancer pain in adults",
+    "Systematic review and meta-analysis of celiac plexus neurolysis for ab"
    ],
    "lijkt_op": null
   },
@@ -5166,9 +5206,9 @@
    "doi": "10.1007/s11916-026-01495-3",
    "raakt": [
     "Randomized, double-blind, controlled trial of early endoscopic ultraso",
-    "Systematic review and meta-analysis of celiac plexus neurolysis for ab",
+    "Effect of neurolytic celiac plexus block on pain relief, quality of li",
     "Efficacy of EUS-guided celiac plexus neurolysis compared with medicati",
-    "Effect of neurolytic celiac plexus block on pain relief, quality of li"
+    "Systematic review and meta-analysis of celiac plexus neurolysis for ab"
    ],
    "lijkt_op": null
   },
@@ -5181,8 +5221,8 @@
    "doi": "10.1007/s00535-026-02423-3",
    "raakt": [
     "Randomized, double-blind, controlled trial of early endoscopic ultraso",
-    "Efficacy of EUS-guided celiac plexus neurolysis compared with medicati",
-    "Effect of neurolytic celiac plexus block on pain relief, quality of li"
+    "Effect of neurolytic celiac plexus block on pain relief, quality of li",
+    "Efficacy of EUS-guided celiac plexus neurolysis compared with medicati"
    ],
    "lijkt_op": null
   },
@@ -5224,10 +5264,10 @@
    "wat": "Interventional Pain Procedures: A Narrative Review Focusing on Safety and Complications. Part 3 - Sympathetic and Ganglion-Targeted Techniques. (J Pain Res): citeert 4 publicaties van de site.",
    "doi": "10.2147/jpr.s632320",
    "raakt": [
-    "Neurolytic celiac plexus block for treatment of cancer pain: a meta-an",
-    "CT-guided Celiac Plexus Neurolysis: A Review of Anatomy, Indications, ",
     "Effect of neurolytic celiac plexus block on pain relief, quality of li",
-    "Celiac plexus block for pancreatic cancer pain in adults"
+    "Celiac plexus block for pancreatic cancer pain in adults",
+    "CT-guided Celiac Plexus Neurolysis: A Review of Anatomy, Indications, ",
+    "Neurolytic celiac plexus block for treatment of cancer pain: a meta-an"
    ],
    "lijkt_op": null
   },
@@ -6413,38 +6453,6 @@
    "veld": "results[3]"
   },
   {
-   "id": "8dfd5fad4a",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Wong (dubbelblinde RCT, 100 patiënten met niet-resectabel pancreascarcinoom): matige tot ernstige pijn (score 5 of hoger) in de eerste 6 weken bij 14% tegen 40%",
-   "veld": "results[0]"
-  },
-  {
-   "id": "af01a8e91b",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In diezelfde trial geen verschil in opiaatgebruik (p=0,93), geen verschil in de frequentie van opiaatbijwerkingen (alle p&gt;0,10), geen verschil in kwaliteit v",
-   "veld": "results[1]"
-  },
-  {
-   "id": "2fe2872d0d",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Cochrane-review van 6 RCT's met 358 patiënten: VAS-pijn op 4 weken -0,42 (95% BI -0,70 tot -0,13; p=0,004) en op 8 weken -0,44; opiaatgebruik hier wél significa",
-   "veld": "results[3]"
-  },
-  {
-   "id": "0ae41f8431",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeur",
-   "veld": "results[5]"
-  },
-  {
    "id": "849d2d6d59",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -7557,6 +7565,14 @@
    "soort": "getal_toevoegen",
    "kaart": "lymfocele",
    "wat": "Resultaatregel zonder getal: Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
+   "veld": "results[4]"
+  },
+  {
+   "id": "15f644411e",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "neurolyse",
+   "wat": "Resultaatregel zonder getal: Route en techniek: percutaan en EUS-geleid in een RCT vergelijkbaar (Yoon et al., J Clin Med 2020); splanchnicus- en coeliacusneurolyse niet",
    "veld": "results[4]"
   },
   {

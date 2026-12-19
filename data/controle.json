@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1902,
+  "paren": 1892,
   "nl_en_verschil": 19,
   "publicaties": 1019,
   "getallen_samenvatting": 6643,
   "niet_herleid_samenvatting": 649,
   "zonder_abstract": 411,
-  "regels": 223,
-  "regels_geen_abstract": 48,
-  "regels_bron_onbekend": 21,
-  "regels_geverifieerd": 72,
-  "regels_niet_herleid": 76,
-  "regels_zonder_getal": 6
+  "regels": 219,
+  "regels_geen_abstract": 46,
+  "regels_bron_onbekend": 17,
+  "regels_geverifieerd": 69,
+  "regels_niet_herleid": 80,
+  "regels_zonder_getal": 7
  },
  "bevindingen": [
   {
@@ -1942,32 +1942,61 @@
    "van": 3
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "neurolyse",
    "veld": "results[0]",
-   "id": "945a4db2b8",
-   "tekst": "Wong (dubbelblinde RCT, 100 patiënten met niet-resectabel pancreascarcinoom): matige tot ernstige pijn (score 5 of hoger) in de eerste 6 weken bij 14% tegen 40%"
+   "id": "c5f7853618",
+   "bron": "Celiac plexus block for pancreatic cancer pain in adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21412903/",
+   "niet_in_abstract": [
+    "0.58",
+    "0034",
+    "10",
+    "12",
+    "14",
+    "40"
+   ],
+   "tekst": "Pijn tegenover analgesie alleen: matige tot ernstige pijn in de eerste 6 weken bij 14% tegen 40% (p=0,005; Wong et al., JAMA 2004); gepoold over 10 RCT's -0,58 punten op 4 weken (p=0,034), niet signif"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "neurolyse",
-   "veld": "results[1]",
-   "id": "111a3435d7",
-   "tekst": "In diezelfde trial geen verschil in opiaatgebruik (p=0,93), geen verschil in de frequentie van opiaatbijwerkingen (alle p&gt;0,10), geen verschil in kwaliteit v"
+   "veld": "results[2]",
+   "id": "5349f198ac",
+   "bron": "Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/",
+   "niet_in_abstract": [
+    "0.00001"
+   ],
+   "tekst": "Opiaatgebruik en kwaliteit van leven: opiaatgebruik lager in de Cochrane-review (p&lt;0,00001) en 5 maanden lager na splanchnicusneurolyse (Dong et al., Anesthesiology 2021), niet lager naast oxycodon"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "neurolyse",
    "veld": "results[3]",
-   "id": "3da155c00b",
-   "tekst": "Cochrane-review van 6 RCT's met 358 patiënten: VAS-pijn op 4 weken -0,42 (95% BI -0,70 tot -0,13; p=0,004) en op 8 weken -0,44; opiaatgebruik hier wél significa"
+   "id": "afd81f93ef",
+   "bron": "Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic",
+   "url": "https://doi.org/10.1097/MPA.0000000000001992",
+   "niet_in_abstract": [
+    "0.26",
+    "0036",
+    "1.03",
+    "1.56"
+   ],
+   "tekst": "Overleving: geen verschil in de RCT van Wong (p=0,26); korter na splanchnicusneurolyse (HR 1,56; p=0,036; Dong et al., Anesthesiology 2021); gepoold geen effect (HR 1,03; Ye et al., Dig Surg 2021); in"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "neurolyse",
    "veld": "results[5]",
-   "id": "b3a52ba892",
-   "tekst": "Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeur"
+   "id": "f62193f75a",
+   "bron": "Splanchnic denervation for refractory upper abdominal cancer pain: a systematic review and",
+   "url": "https://doi.org/10.3344/kjp.26106",
+   "niet_in_abstract": [
+    "16",
+    "18"
+   ],
+   "tekst": "Veiligheid: diarree 18%, hypotensie 16%, misselijkheid of braken 6% en geen majeure complicaties in de gepoolde studies (Matsumoto et al., Abdom Radiol 2022); na splanchnicusdenervatie minder hypotens"
   },
   {
    "soort": "nl_en_getal",
