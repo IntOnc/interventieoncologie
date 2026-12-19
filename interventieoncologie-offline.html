@@ -681,6 +681,17 @@
   .vglres li{padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5}
   .vglres li:first-child{border-top:0;padding-top:2px}
   .vglres li.vr-meer{border-top:0;padding:2px 0 0}
+  .vglgroep{margin:0 0 12px;background:#f7f9fb;border:1px solid var(--line);border-radius:12px;padding:12px 14px 6px}
+  .vglpaar{font-size:15px;font-weight:700;color:var(--ink);margin:0;display:block}
+  .vglsub{font-size:11.5px;color:var(--muted);margin:1px 0 8px}
+  .vglsam{margin:0 0 6px;font-size:14px;line-height:1.6;color:#22323f}
+  .vglres{margin:6px 0 4px;border-top:1px solid var(--line)}
+  .vglres li{font-size:13px;color:#38495a}
+  #c-res{list-style:none;padding:0;margin:6px 0 0}
+  #c-res li.thema{margin:0 0 10px;padding:10px 12px;border-left:3px solid var(--brand);background:#f7f9fb;border-radius:0 10px 10px 0}
+  #c-res .th-k{display:block;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--brand);text-transform:uppercase;margin-bottom:2px}
+  #c-res .th-t{display:block;font-size:14px;line-height:1.55;color:#22323f}
+
   .vgsregel{margin:10px 0 0;font-size:14px;line-height:1.7}
   .vgsregel .minikop{display:inline;margin-right:6px}
   .vgsregel a{color:var(--brand);text-decoration:none;font-weight:600}
@@ -40163,7 +40174,7 @@ function naarPub(u){
 }
 // Beknopt overzicht bovenaan: met welke alternatieven is deze behandeling rechtstreeks vergeleken, en hoe sterk is dat bewijs?
 function renderVglSamenvatting(){
-  const box=document.getElementById('c-vgs'); if(!box) return;
+  const box=document.getElementById('c-vgs'); if(!box) return; box.innerHTML=''; return;
   const d=CARDS[current]&&CARDS[current][lang]; if(!VGL||!d){ box.innerHTML=''; return; }
   const g={}; ['core','latest'].forEach(k=>(d[k]||[]).forEach(p=>{ const v=vglVan(p[2]); if(!v) return; const n=groepNaam(v); (g[n]=g[n]||[]).push({p,v}); }));
   const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
@@ -40316,7 +40327,8 @@ function renderCard(){
     const dubbel=d.vgl_sam&&Object.keys(d.vgl_sam).length;   // staat de vergelijking al per paar samengevat, dan niet nog eens
     document.getElementById('c-posv').innerHTML=dubbel?'':schoon(pp.v); document.getElementById('c-posv').style.display=(pp.v&&!dubbel)?'':'none'; }
   document.getElementById('c-crit').innerHTML=d.crit.map(x=>`<li>${refLinks(x)}</li>`).join('');
-  document.getElementById('c-res').innerHTML=d.results.map(x=>`<li>${refLinks(x)}</li>`).join('');
+  document.getElementById('c-res').innerHTML=d.results.map(x=>{ const m=String(x).match(/^\s*<b>([^<]{2,60})<\/b>\s*:?\s*([\s\S]*)$/);
+    return m?`<li class="thema"><span class="th-k">${m[1]}</span><span class="th-t">${refLinks(m[2].charAt(0).toUpperCase()+m[2].slice(1))}</span></li>`:`<li>${refLinks(x)}</li>`; }).join('');
   document.getElementById('c-lim').innerHTML=d.lim.map(x=>`<li>${refLinks(x)}</li>`).join('');
   document.getElementById('c-alts').innerHTML='<ul class="crit">'+d.alts.map(a=>{
     const doel=altKaart(a[0]);
@@ -41009,6 +41021,13 @@ function vglVolg(v){ // chirurgie, dan radiotherapie, dan systemische therapie, 
   for(let i=0;i<VGL_VOLG.length;i++){ if(b===VGL_VOLG[i]||a===VGL_VOLG[i]) return i; }
   for(let i=0;i<VGL_VOLG.length;i++){ if(b.includes(VGL_VOLG[i])||a.includes(VGL_VOLG[i])) return i+0.5; }
   return 9; }
+function vglTitel(v){ // "Tegenover chirurgie" als de IR-behandeling tegenover één standaardbehandeling staat
+  const a=familie(v.vs[0]), b=familie(v.vs[1]);
+  const t=VGL_VOLG.find(x=>x===a||x===b);
+  if(t && !(a.includes('+')||b.includes('+'))) return NE('Tegenover ','Versus ')+modNaam(t).toLowerCase().replace('sbrt','SBRT');
+  if(a.includes('+')&&a.split('+').includes(b)) return NE('Toegevoegd aan ','Added to ')+modNaam(b).toLowerCase();
+  if(b.includes('+')&&b.split('+').includes(a)) return NE('Toegevoegd aan ','Added to ')+modNaam(a).toLowerCase();
+  return groepNaam(v); }
 function paarIR(v){ // ligt de IR-behandeling tegenover een niet-IR-behandeling?
   const ir=m=>m.split('+').some(x=>(VGL.modaliteiten[x]||{}).ir);
   return ir(v.vs[0])!==ir(v.vs[1]) || (v.vs[0].includes('+')!==v.vs[1].includes('+'));
@@ -41072,7 +41091,7 @@ function renderVglKaart(){
   document.getElementById('c-vgl').innerHTML=namen.map(n=>{
     const its=groepen[n].items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
     const sam=((d.vgl_sam||{})[groepSleutel(groepen[n].v)])||'';
-    return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${n}<span class="rl-m">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</span></div>
+    return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${hesc(vglTitel(groepen[n].v))}</div><div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
       ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
       <ul class="vglres">${(vglOpen[n]?its:its.slice(0,VGL_MAX)).map(x=>vglResRegel(x.p,x.v,d,sam&&its.length===1)).join('')}${its.length>VGL_MAX?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderVglKaart()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`nog ${its.length-VGL_MAX} ${its.length-VGL_MAX===1?'studie':'studies'}`,`${its.length-VGL_MAX} more ${its.length-VGL_MAX===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`;
   }).join('');
