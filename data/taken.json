@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 709,
+  "totaal": 690,
   "per_prioriteit": {
    "1": 1,
-   "2": 500,
+   "2": 481,
    "3": 208
   },
   "per_soort": {
-   "nieuwe_publicatie": 412,
+   "trial_resultaat": 1,
    "getal_herleiden": 186,
-   "nl_en_verschil": 19,
+   "nieuwe_publicatie": 411,
    "belasting_invullen": 41,
    "bron_koppelen": 37,
    "getal_toevoegen": 10,
@@ -20,20 +20,13 @@
  },
  "taken": [
   {
-   "id": "27d4f69709",
+   "id": "24f346ac55",
    "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Combining locoregional treatments and immunotherapies in patients with unresectable hepatocellular carcinoma. (Nat Rev Clin Oncol): citeert 10 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.1038/s41571-026-01210-6",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Sorafenib in combination with transarterial chemoembolisation in patie",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "Transarterial Chemoembolization Plus Thermal Ablation in Unresectable "
-   ],
-   "lijkt_op": null
+   "soort": "trial_resultaat",
+   "kaart": "prostaat-ablatie",
+   "wat": "NCT06223295 (ENFORCE): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Therapeutic ultrasound transducer technology and monitoring techniques: a review with clinical examples",
+   "nct": "NCT06223295",
+   "doi": "10.1080/02656736.2024.2389288"
   },
   {
    "id": "ad52c53364",
@@ -5974,158 +5967,6 @@
    "doi": "10.1016/j.jpra.2026.08.006",
    "raakt": [],
    "lijkt_op": null
-  },
-  {
-   "id": "13dc2ed2ed",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "cca-ablatie",
-   "wat": "core[5]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "core[5]"
-  },
-  {
-   "id": "f3f83f3596",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "cca-ablatie",
-   "wat": "core[6]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "core[6]"
-  },
-  {
-   "id": "b09f009d46",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "crc-ablatie",
-   "wat": "core[5]: getallen verschillen tussen NL [] en EN ['10'].",
-   "veld": "core[5]"
-  },
-  {
-   "id": "e968e67407",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "crc-ablatie",
-   "wat": "latest[19]: getallen verschillen tussen NL ['2'] en EN [].",
-   "veld": "latest[19]"
-  },
-  {
-   "id": "cbe192e08a",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "crc-tare",
-   "wat": "latest[9]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[9]"
-  },
-  {
-   "id": "b509b90870",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "desmoid-cryo",
-   "wat": "latest[0]: getallen verschillen tussen NL [] en EN ['10'].",
-   "veld": "latest[0]"
-  },
-  {
-   "id": "d96054e179",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "ect",
-   "wat": "core[3]: getallen verschillen tussen NL ['1'] en EN [].",
-   "veld": "core[3]"
-  },
-  {
-   "id": "508ad19b56",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-ablatie",
-   "wat": "core[7]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "core[7]"
-  },
-  {
-   "id": "f73aa4312e",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-ablatie",
-   "wat": "latest[23]: getallen verschillen tussen NL [] en EN ['5'].",
-   "veld": "latest[23]"
-  },
-  {
-   "id": "7f0ec098d7",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-ablatie",
-   "wat": "latest[24]: getallen verschillen tussen NL [] en EN ['2'].",
-   "veld": "latest[24]"
-  },
-  {
-   "id": "0c483a7ce0",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "latest[20]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[20]"
-  },
-  {
-   "id": "a7680c0c7b",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "histotripsie",
-   "wat": "bl: getallen verschillen tussen NL ['1'] en EN [].",
-   "veld": "bl"
-  },
-  {
-   "id": "c4c78cb3e7",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "net-embolisatie",
-   "wat": "core[3]: getallen verschillen tussen NL ['2', '2'] en EN [].",
-   "veld": "core[3]"
-  },
-  {
-   "id": "ed912033cc",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "neurolyse",
-   "wat": "guides[0]: getallen verschillen tussen NL [] en EN ['6'].",
-   "veld": "guides[0]"
-  },
-  {
-   "id": "1f118653c1",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "rcc-ablatie",
-   "wat": "core[5]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "core[5]"
-  },
-  {
-   "id": "cc177924ee",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "rcc-ablatie",
-   "wat": "latest[37]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[37]"
-  },
-  {
-   "id": "596b619243",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "rcc-ablatie",
-   "wat": "latest[38]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[38]"
-  },
-  {
-   "id": "84465d1fb9",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "tumorbloeding",
-   "wat": "latest[14]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[14]"
-  },
-  {
-   "id": "7b89c87b4a",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "wervel-embolisatie",
-   "wat": "latest[8]: getallen verschillen tussen NL ['1'] en EN [].",
-   "veld": "latest[8]"
   },
   {
    "id": "8ddada13eb",
