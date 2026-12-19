@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 137,
-  "bron_onbekend": 105,
-  "zonder_getal": 26,
+  "geen_abstract": 138,
+  "bron_onbekend": 106,
+  "zonder_getal": 25,
   "niet_herleid": 19,
   "geverifieerd": 47
  },
@@ -2815,16 +2815,51 @@
    "status": "geen_abstract"
   },
   {
-   "id": "61c905c4d1",
+   "id": "6b9541683a",
    "kaart": "adrenal-ablatie",
    "regel": 2,
-   "tekst_nl": "Meta-analyses ondersteunen een hoge lokale controle en een gunstige overleving bij geselecteerde patiënten (JVIR 2020; systematische review 2023).",
-   "tekst_en": "Meta-analyses support high local control and favourable survival in selected patients (JVIR 2020; systematic review 2023).",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tekst_nl": "Meta-analyse van 37 studies (959 patiënten): lokale controle na 1 jaar 80% (95% BI 76 tot 83%) en 1-jaarsoverleving 77%, met ernstige complicaties (CTCAE graad 3 of hoger) bij 16,1% (JVIR 2020). Bij RFA (11 studies, 351 patiënten) was het primaire technische succes 84% en het lokaal recidief 7%; bij een gemiddelde diameter van 4 cm of meer lag het primaire technische succes onder 80% (Liu et al., Int J Hyperthermia 2023).",
+   "tekst_en": "Meta-analysis of 37 studies (959 patients): 1-year local control 80% (95% CI 76 to 83%) and 1-year overall survival 77%, with severe adverse events (CTCAE grade 3 or higher) in 16.1% (JVIR 2020). For RFA (11 studies, 351 patients) primary technical success was 84% and local recurrence 7%; with a mean diameter of 4 cm or more, primary technical success was below 80% (Liu et al., Int J Hyperthermia 2023).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "1 jaar",
+    "1-jaars"
+   ],
+   "kerngetallen": [
+    "80",
+    "77",
+    "16.1",
+    "84",
+    "7"
+   ],
+   "getallen": [
+    "37",
+    "959",
+    "1",
+    "80",
+    "95",
+    "76",
+    "83",
+    "1",
+    "77",
+    "3",
+    "16.1",
+    "11",
+    "351",
+    "84",
+    "7",
+    "4",
+    "80"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1080/02656736.2023.2185575",
+    "url": "https://doi.org/10.1080/02656736.2023.2185575",
+    "titel": "Image-guided radiofrequency ablation for adrenal metastatic tumors: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 351
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "6ff1614735",
@@ -9222,9 +9257,32 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "2ad3b4133f",
+   "id": "ef0e7856ee",
    "kaart": "lymfocele",
    "regel": 3,
+   "tekst_nl": "Lymfangiografie bij 40 patiënten met 45 symptomatische lymfoceles na lymfeklierdissectie voor prostaatkanker: actief lek zichtbaar bij 96% (43/45), vrijwel altijd in de regio van de klier van Cloquet (98%); klinisch succes van embolisatie van het lek 84% (prospectieve studie in één centrum, zonder vergelijkingsarm; J Urol 2026).",
+   "tekst_en": "Lymphangiography in 40 patients with 45 symptomatic lymphoceles after lymph node dissection for prostate cancer: active leak visible in 96% (43/45), almost always in the region of Cloquet's node (98%); clinical success of leak embolization 84% (prospective single-centre study, without a comparator arm; J Urol 2026).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "96",
+    "84"
+   ],
+   "getallen": [
+    "40",
+    "45",
+    "96",
+    "43",
+    "45",
+    "98",
+    "84"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "2ad3b4133f",
+   "kaart": "lymfocele",
+   "regel": 4,
    "tekst_nl": "Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
    "tekst_en": "Sclerotherapy generally shortens drainage duration and lowers the recurrence risk at high output.",
    "soort": "veiligheid",
