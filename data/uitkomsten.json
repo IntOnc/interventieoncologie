@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geverifieerd": 134,
-  "bron_onbekend": 107,
+  "bron_onbekend": 109,
   "niet_herleid": 47,
   "zonder_getal": 24,
-  "geen_abstract": 34
+  "geen_abstract": 38
  },
  "records": [
   {
@@ -10750,6 +10750,167 @@
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
+  },
+  {
+   "id": "c34cd3afaa",
+   "kaart": "prostaat-ablatie",
+   "regel": 0,
+   "tekst_nl": "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (OR 3,45) en erectiele functie (OR 6,43), maar vaker salvagebehandeling (HR 2,05; p=0,002), zonder verschil in totale overleving (Int Urol Nephrol 2026).",
+   "tekst_en": "Versus prostatectomy (meta-analysis, 11 observational studies, 8,399 patients, various focal techniques): better continence (OR 3.45) and erectile function (OR 6.43) at 12 months, but more salvage treatment (HR 2.05; p=0.002), with no difference in overall survival (Int Urol Nephrol 2026).",
+   "soort": "overleving",
+   "tijdstip": [
+    "12 maanden"
+   ],
+   "kerngetallen": [
+    "3.45",
+    "6.43"
+   ],
+   "getallen": [
+    "11",
+    "8399",
+    "12",
+    "3.45",
+    "6.43",
+    "2.05",
+    "0002"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "24ddeaefd0",
+   "kaart": "prostaat-ablatie",
+   "regel": 1,
+   "tekst_nl": "Lange termijn (HEAT- en ICE-registers, 3477 patiënten, waarvan 580 cryotherapie): 10-jaars kankerspecifieke mortaliteit 0,13% en metastasen 3,3%, maar lokale herbehandeling bij 33% en radicale behandeling bij 30% (Light et al., Eur Urol 2026).",
+   "tekst_en": "Long term (HEAT and ICE registries, 3,477 patients, 580 cryotherapy): 10-year cancer-specific mortality 0.13% and metastases 3.3%, but local retreatment in 33% and radical treatment in 30% (Light et al., Eur Urol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "10-jaars"
+   ],
+   "kerngetallen": [
+    "0.13",
+    "3.3",
+    "33",
+    "30"
+   ],
+   "getallen": [
+    "3477",
+    "580",
+    "10",
+    "0.13",
+    "3.3",
+    "33",
+    "30"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1001/jamaoncol.2025.6448",
+    "url": "https://doi.org/10.1001/jamaoncol.2025.6448",
+    "titel": "Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cancer",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 923
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "9e7ec8bddb",
+   "kaart": "prostaat-ablatie",
+   "regel": 2,
+   "tekst_nl": "Salvage na radiotherapie (HIFU of cryotherapie tegen salvage prostatectomie, gematcht, 923 patiënten): 10-jaars kankerspecifieke overleving 92% tegen 99% (p=0,15), met veel minder complicaties na focale therapie (JAMA Oncol 2026).",
+   "tekst_en": "Salvage after radiotherapy (HIFU or cryotherapy versus salvage prostatectomy, matched, 923 patients): 10-year cancer-specific survival 92% versus 99% (p=0.15), with far fewer complications after focal therapy (JAMA Oncol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "10-jaars"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "923",
+    "10",
+    "92",
+    "99",
+    "0.15"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.eururo.2026.05.007",
+    "url": "https://doi.org/10.1016/j.eururo.2026.05.007",
+    "titel": "Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 3477
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "817d331e01",
+   "kaart": "prostaat-ablatie",
+   "regel": 3,
+   "tekst_nl": "Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol 2025).",
+   "tekst_en": "Focal IRE (systematic review, 29 studies): in-field recurrence 0 to 33% primary and 0 to 10% salvage; Clavien-Dindo III in 1 to 19% (Transl Androl Urol 2025).",
+   "soort": "lokale_controle",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0",
+    "33"
+   ],
+   "getallen": [
+    "29",
+    "0",
+    "33",
+    "0",
+    "10",
+    "1",
+    "19"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "255c937799",
+   "kaart": "prostaat-ablatie",
+   "regel": 4,
+   "tekst_nl": "Transperineale laserablatie (195 mannen): klinisch significant in-field recidief na 12 maanden 17% (de Bie et al., Radiology 2026).",
+   "tekst_en": "Transperineal laser ablation (195 men): clinically significant in-field recurrence at 12 months 17% (de Bie et al., Radiology 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "12 maanden"
+   ],
+   "kerngetallen": [
+    "17"
+   ],
+   "getallen": [
+    "195",
+    "12",
+    "17"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.251658",
+    "url": "https://doi.org/10.1148/radiol.251658",
+    "titel": "One-year Follow-up after US-guided Transperineal Focal Laser Ablation of Localized Prostate Cancer: Worldwide Registry Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 195
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "dcefe8629e",
+   "kaart": "prostaat-ablatie",
+   "regel": 5,
+   "tekst_nl": "Cryoablatie tegen laserablatie (SEER, 712 per groep): geen verschil in kankerspecifieke of totale overleving (Clin Genitourin Cancer 2025).",
+   "tekst_en": "Cryoablation versus laser ablation (SEER, 712 per group): no difference in cancer-specific or overall survival (Clin Genitourin Cancer 2025).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "712"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.clgc.2025.102490",
+    "url": "https://doi.org/10.1016/j.clgc.2025.102490",
+    "titel": "Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for Localized Prostate Cancer: A Population-Based Cohort Study Using the SEER Database.",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 1424
+   },
+   "status": "geen_abstract"
   }
  ]
 }

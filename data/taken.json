@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 768,
+  "totaal": 771,
   "per_prioriteit": {
    "1": 1,
    "2": 473,
-   "3": 294
+   "3": 297
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
    "getal_herleiden": 166,
    "nl_en_verschil": 15,
-   "belasting_invullen": 40,
-   "bron_koppelen": 107,
+   "belasting_invullen": 41,
+   "bron_koppelen": 109,
    "getal_toevoegen": 24,
    "verouderd": 4
   }
@@ -6076,6 +6076,13 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
+   "id": "2172361cd8",
+   "prioriteit": 3,
+   "soort": "belasting_invullen",
+   "kaart": "prostaat-ablatie",
+   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
+  },
+  {
    "id": "31d7fdbddd",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -6768,6 +6775,22 @@
    "kaart": "neurolyse",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeur",
    "veld": "results[5]"
+  },
+  {
+   "id": "c67927a2e8",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "prostaat-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (OR 3,45) en e",
+   "veld": "results[0]"
+  },
+  {
+   "id": "65d4fa865d",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "prostaat-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol",
+   "veld": "results[3]"
   },
   {
    "id": "62fabc103d",

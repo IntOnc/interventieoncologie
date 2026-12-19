@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1870,
+  "paren": 1898,
   "nl_en_verschil": 15,
-  "publicaties": 733,
+  "publicaties": 739,
   "getallen_samenvatting": 6608,
   "niet_herleid_samenvatting": 661,
-  "zonder_abstract": 124,
-  "regels": 346,
+  "zonder_abstract": 130,
+  "regels": 352,
   "regels_geverifieerd": 134,
-  "regels_bron_onbekend": 107,
+  "regels_bron_onbekend": 109,
   "regels_niet_herleid": 47,
   "regels_zonder_getal": 24,
-  "regels_geen_abstract": 34
+  "regels_geen_abstract": 38
  },
  "bevindingen": [
   {
@@ -3239,6 +3239,20 @@
     "41.1"
    ],
    "van": 12
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "prostaat-ablatie",
+   "veld": "results[0]",
+   "id": "c34cd3afaa",
+   "tekst": "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (OR 3,45) en e"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "prostaat-ablatie",
+   "veld": "results[3]",
+   "id": "817d331e01",
+   "tekst": "Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol"
   },
   {
    "soort": "verouderd",
