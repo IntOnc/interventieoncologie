@@ -737,10 +737,11 @@
   .lay2 .rg-res .th-k{color:var(--muted)}
   .resnoot{font-size:12.5px;line-height:1.5;color:var(--muted);margin:4px 0 0}
   ul.plus{list-style:none;margin:0;padding:0 0 0 12px;border-left:3px solid #1d8a66} ul.plus li{font-size:14px;line-height:1.55;color:#22323f;margin:0 0 8px} ul.plus li>b:first-child{color:#147a5a}
-  .lay2 #sec-litall h4,.lay2 #sec-gl h4{cursor:pointer;display:flex;align-items:center;gap:8px}
+  .lay2 #sec-litall h4,.lay2 #sec-gl h4,.lay2 #sec-lop h4{cursor:pointer;display:flex;align-items:center;gap:8px}
   .kl-tel{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted);font-size:12.5px}
-  .lay2 #sec-litall h4::after,.lay2 #sec-gl h4::after{margin-left:auto;content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
-  .lay2 #sec-litall.dicht h4::after,.lay2 #sec-gl.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4),.lay2 #sec-gl.dicht>:not(h4){display:none}
+  .loplijst{list-style:none;margin:8px 0 0;padding:0} .loplijst li{padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45} .loplijst a{color:var(--ink);text-decoration:none} .loplijst a:hover{color:var(--brand)} .lop-m{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .lay2 #sec-litall h4::after,.lay2 #sec-gl h4::after,.lay2 #sec-lop h4::after{margin-left:auto;content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
+  .lay2 #sec-litall.dicht h4::after,.lay2 #sec-gl.dicht h4::after,.lay2 #sec-lop.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4),.lay2 #sec-gl.dicht>:not(h4),.lay2 #sec-lop.dicht>:not(h4){display:none}
   .lay2 #sec-gl>.lead{display:none}
   .resgroep{margin:4px 0 22px}
   .rg-kop{font-size:17px;font-weight:700;color:var(--ink);margin:6px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--brand)}
@@ -904,6 +905,7 @@
         <div id="sec-vgl" style="display:none"><div class="minikop" id="c-vglkop"></div><div id="c-vgl"></div><div class="lead" id="c-vgllead" style="margin:0 0 6px"></div></div>
         <div class="minikop" id="c-reskop"></div><ul class="crit" id="c-res"></ul><div id="c-resg"></div></div>
       <div class="sec" id="sec-plus" style="display:none"><h4 id="c-pluskop"></h4><div id="c-plus"></div></div>
+      <div class="sec" id="sec-lop" style="display:none"><h4 id="c-lopkop"></h4><div id="c-lop"></div></div>
       <div class="sec" id="sec-alt"><h4 data-i="s_alt"></h4><div id="c-alts"></div></div>
 
       <div class="evgroup" id="sec-lit">
@@ -2751,6 +2753,19 @@ function vglBlokHTML(n,groep,sam,d){
       ${sam?(typeof sam==='string'?`<p class="vglsam">${refLinks(sam)}</p>`:`<dl class="vgldl">${[['o',NE('Overleving','Survival')],['p',NE('Progressievrije overleving','Progression-free survival')],['l',NE('Lokale controle','Local control')],['b',NE('Belasting en kosten','Burden and cost')]].filter(([k])=>sam[k]).map(([k,lab])=>`<dt>${lab}</dt><dd>${refLinks(sam[k])}</dd>`).join('')}</dl>${sam.n?`<p class="vglnoot">${refLinks(sam.n)}</p>`:''}`):''}
       <ul class="vglres">${(vglOpen[n]?its:its.slice(0,MAXV)).map(x=>vglResRegel(x.p,x.v,d,MAXV&&sam&&its.length===1)).join('')}${its.length>MAXV?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`${MAXV?'nog':'toon'} ${its.length-MAXV} ${its.length-MAXV===1?'studie':'studies'}`,`${MAXV?'':'show '}${its.length-MAXV} ${MAXV?'more ':''}${its.length-MAXV===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
 const resTab={};
+function klapSec(sec){ if(sec.dataset.klap) return; sec.dataset.klap='1'; sec.classList.add('dicht'); const h=sec.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>sec.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); sec.classList.toggle('dicht'); } }; }
+function klapTel(sec,tekst){ let tel=sec.querySelector('h4 .kl-tel'); if(!tel){ tel=document.createElement('span'); tel.className='kl-tel'; sec.querySelector('h4').appendChild(tel); } tel.textContent=tekst; }
+async function renderLopend(){
+  const sec=document.getElementById('sec-lop'), id=current, d=CARDS[id][lang];
+  if(d.lay!==2){ sec.style.display='none'; return; }
+  await laadRadar(); if(current!==id) return;
+  const ts=(RADAR&&RADAR.trials||[]).filter(t=>t.kaarten.includes(id)&&t.baan==='open').sort((a,b)=>((b.nl_centra.length||b.nl_leiding?1:0)-(a.nl_centra.length||a.nl_leiding?1:0))||(b.gerandomiseerd?1:0)-(a.gerandomiseerd?1:0)||(b.inclusie||0)-(a.inclusie||0));
+  if(!ts.length){ sec.style.display='none'; return; }
+  sec.style.display=''; document.getElementById('c-lopkop').textContent=NE('Lopende studies','Ongoing trials'); klapSec(sec);
+  const nl=ts.filter(t=>t.nl_centra.length||t.nl_leiding).length, rct=ts.filter(t=>t.gerandomiseerd).length;
+  klapTel(sec,[ts.length+NE(' open',' recruiting'), rct?rct+NE(' gerandomiseerd',' randomised'):'', nl?nl+NE(' met een Nederlands centrum',' with a Dutch site'):''].filter(Boolean).join(' · '));
+  document.getElementById('c-lop').innerHTML=`<ul class="loplijst">${ts.slice(0,8).map(t=>`<li><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</a><span class="lop-m">${[t.nl_centra.length||t.nl_leiding?'NL':'',t.gerandomiseerd?NE('gerandomiseerd','randomised'):'',t.fase&&t.fase!=='n.v.t.'?t.fase:'',t.inclusie?'n='+t.inclusie:'',t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'',t.landen&&t.landen.length?t.landen.slice(0,3).join(', '):''].filter(Boolean).join(' · ')}</span></li>`).join('')}</ul>${ts.length>8?`<a class="meerlink" href="${hashVan('trials','')}">${NE(`alle ${ts.length} studies op de pagina Trials →`,`all ${ts.length} trials on the Trials page →`)}</a>`:''}`;
+}
 function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#detail h4[data-i]').forEach(el=>{ const k=el.getAttribute('data-i'); if(typeof s[k]==='string') el.innerHTML=s[k]; }); plaatsSectieKnoppen(); }
 // Opzet 2 (lay: 2): kern met tegels, geschikt/minder geschikt, resultaten in tabs, bijkomende voordelen, richtlijnen, literatuur ingeklapt
 function pasOpzetToe(){
@@ -2767,11 +2782,11 @@ function pasOpzetToe(){
   document.getElementById('sec-alt').style.display=(l2&&!d.centrum)?'none':'';
   const lit=document.getElementById('sec-litall');
   const gl=document.getElementById('sec-gl');
-  if(l2){ if(!gl.dataset.klap){ gl.dataset.klap='1'; gl.classList.add('dicht'); const h=gl.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>gl.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); gl.classList.toggle('dicht'); } }; }
-    const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; let tel=gl.querySelector('.kl-tel'); if(!tel){ tel=document.createElement('span'); tel.className='kl-tel'; gl.querySelector('h4').appendChild(tel); } tel.textContent=n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):''); }
-  else { gl.classList.remove('dicht'); const tel=gl.querySelector('.kl-tel'); if(tel) tel.remove(); }
-  if(l2){ if(!lit.dataset.klap){ lit.dataset.klap='1'; lit.classList.add('dicht'); const h=lit.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>lit.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); lit.classList.toggle('dicht'); } }; } }
-  else lit.classList.remove('dicht');
+  if(l2){ klapSec(gl); const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; klapTel(gl,n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):''));
+    klapSec(lit); const pubs=[...(d.core||[]),...(d.latest||[])], nv=VGL?pubs.filter(p=>{ const v=vglVan(p[2]); return v&&v.vs&&v.vs.length; }).length:0;
+    klapTel(lit,pubs.length+NE(' publicaties',' publications')+(nv?' · '+nv+NE(' vergelijkend',' comparative'):'')); }
+  else { [gl,lit].forEach(s=>{ s.classList.remove('dicht'); const tel=s.querySelector('.kl-tel'); if(tel) tel.remove(); }); }
+  renderLopend();
   if(l2){ zet('#sec-pos h4',NE('Kern','Essentials')); zet('#sec-crit .tweekol>div:first-child h4',NE('Geschikt','Suitable')); zet('#sec-lim h4',NE('Minder geschikt','Less suitable'));
     document.getElementById('secnav').innerHTML=[['sec-pos',NE('Kern','Essentials')],['sec-crit',NE('Geschikt','Suitable')],['sec-res',NE('Resultaten','Results')],...(st?[['sec-plus',NE('Voordelen','Advantages')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],['sec-litall',NE('Literatuur','Literature')]]
       .map(([id,t])=>`<a href="#" onclick="event.preventDefault();document.getElementById('${id}').classList.remove('dicht');naarSectie('${id}')">${t}</a>`).join(''); }

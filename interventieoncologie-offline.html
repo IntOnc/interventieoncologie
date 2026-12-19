@@ -737,10 +737,11 @@
   .lay2 .rg-res .th-k{color:var(--muted)}
   .resnoot{font-size:12.5px;line-height:1.5;color:var(--muted);margin:4px 0 0}
   ul.plus{list-style:none;margin:0;padding:0 0 0 12px;border-left:3px solid #1d8a66} ul.plus li{font-size:14px;line-height:1.55;color:#22323f;margin:0 0 8px} ul.plus li>b:first-child{color:#147a5a}
-  .lay2 #sec-litall h4,.lay2 #sec-gl h4{cursor:pointer;display:flex;align-items:center;gap:8px}
+  .lay2 #sec-litall h4,.lay2 #sec-gl h4,.lay2 #sec-lop h4{cursor:pointer;display:flex;align-items:center;gap:8px}
   .kl-tel{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted);font-size:12.5px}
-  .lay2 #sec-litall h4::after,.lay2 #sec-gl h4::after{margin-left:auto;content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
-  .lay2 #sec-litall.dicht h4::after,.lay2 #sec-gl.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4),.lay2 #sec-gl.dicht>:not(h4){display:none}
+  .loplijst{list-style:none;margin:8px 0 0;padding:0} .loplijst li{padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45} .loplijst a{color:var(--ink);text-decoration:none} .loplijst a:hover{color:var(--brand)} .lop-m{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .lay2 #sec-litall h4::after,.lay2 #sec-gl h4::after,.lay2 #sec-lop h4::after{margin-left:auto;content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
+  .lay2 #sec-litall.dicht h4::after,.lay2 #sec-gl.dicht h4::after,.lay2 #sec-lop.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4),.lay2 #sec-gl.dicht>:not(h4),.lay2 #sec-lop.dicht>:not(h4){display:none}
   .lay2 #sec-gl>.lead{display:none}
   .resgroep{margin:4px 0 22px}
   .rg-kop{font-size:17px;font-weight:700;color:var(--ink);margin:6px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--brand)}
@@ -904,6 +905,7 @@
         <div id="sec-vgl" style="display:none"><div class="minikop" id="c-vglkop"></div><div id="c-vgl"></div><div class="lead" id="c-vgllead" style="margin:0 0 6px"></div></div>
         <div class="minikop" id="c-reskop"></div><ul class="crit" id="c-res"></ul><div id="c-resg"></div></div>
       <div class="sec" id="sec-plus" style="display:none"><h4 id="c-pluskop"></h4><div id="c-plus"></div></div>
+      <div class="sec" id="sec-lop" style="display:none"><h4 id="c-lopkop"></h4><div id="c-lop"></div></div>
       <div class="sec" id="sec-alt"><h4 data-i="s_alt"></h4><div id="c-alts"></div></div>
 
       <div class="evgroup" id="sec-lit">
@@ -18881,7 +18883,7 @@ const __INGEBAKKEN__ = {
     "date": "Herzien: 19 dec 2026 · v2.0",
     "bl": "Longablatie is een longsparende, herhaalbare behandeling voor kleine longtumoren tot ongeveer 3 cm.\n\nVoor inoperabel vroeg NSCLC en longmetastasen, met RFA, microwave of cryoablatie. Bij longmetastasen is de lokale controle na 1 jaar 91%, met majeure complicaties bij 1%. Bij NSCLC tot 2 cm is de overleving gelijk aan die na SBRT. NCCN en SIR noemen ablatie een optie bij inoperabele patiënten.",
     "crit": [
-     "Tumor bij voorkeur <b>≤2 cm</b>, tot ongeveer 3 cm.",
+     "Tumor bij voorkeur <b>≤2 cm</b>, tot ongeveer 3 cm (de Baère et al., Ann Oncol 2015).",
      "Inoperabel vroeg NSCLC, of een beperkt aantal longmetastasen bij een gecontroleerde primaire tumor.",
      "Perifere ligging, op afstand van grote vaten en hoofdbronchus."
     ],
@@ -18893,9 +18895,9 @@ const __INGEBAKKEN__ = {
      "<b>Wat de lokale controle bepaalt</b>: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en bij colorectale metastasen een KRAS-mutatie (lokale progressie na 3 jaar 25% tegen 15%; Fan et al., Int J Surg 2025)."
     ],
     "lim": [
-     "Tumor groter dan ongeveer 3 cm: het lokaal recidief neemt toe.",
-     "Centrale ligging of contact met grote vaten (heat sink) of pericard.",
-     "Operabel vroeg NSCLC: chirurgie blijft de standaard."
+     "Tumor groter dan ongeveer 3 cm: de kans op lokale progressie stijgt met 50% per centimeter (Gits et al., Chest 2024).",
+     "Tumor tegen het pericard: meer lokaal recidief en een slechtere overleving dan na wigresectie (Hu et al., Cardiovasc Intervent Radiol 2020).",
+     "Operabel vroeg NSCLC: chirurgie heeft de voorkeur als die veilig kan (AATS-consensus, Semin Thorac Cardiovasc Surg 2025)."
     ],
     "alts": [
      [
@@ -19577,9 +19579,9 @@ const __INGEBAKKEN__ = {
     "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. De auteurs verklaren geen belangenconflicten. Volgende herziening jan 2027.",
     "sterk": {
      "punten": [
-      "<b>Lagere kosten</b>: in het eerste jaar ongeveer de helft van chirurgie en ruim een vijfde minder dan radiotherapie (stadium I NSCLC, VS; Mukherjee et al.); bij grondglasnodules ruim 60% goedkoper dan VATS, met een 40% kortere opname (Han et al.).",
-      "<b>Weefseldiagnose in dezelfde sessie</b>: biopt en ablatie in één ingreep gaven bij 80,3% een definitieve diagnose, terwijl bij SBRT 15% tot 65% van de patiënten zonder histologie wordt bestraald (Wilkie et al.).",
-      "<b>Herhaalbaar</b>: van 8 patiënten met een lokaal recidief werden er 6 opnieuw geableerd zonder later recidief; duurzame lokale controle 97,6% (Peasley et al.)."
+      "<b>Lagere kosten</b>: in het eerste jaar ongeveer de helft van chirurgie en ruim een vijfde minder dan radiotherapie (stadium I NSCLC, VS; Mukherjee et al., Acad Radiol 2022); bij grondglasnodules ruim 60% goedkoper dan VATS, met een 40% kortere opname (Han et al., Front Oncol 2022).",
+      "<b>Weefseldiagnose in dezelfde sessie</b>: biopt en ablatie in één ingreep gaven bij 80,3% een definitieve diagnose (Peng et al., Acad Radiol 2026), terwijl bij SBRT 15% tot 65% van de patiënten zonder histologie wordt bestraald (Wilkie et al., Adv Radiat Oncol 2021).",
+      "<b>Herhaalbaar</b>: van 8 patiënten met een lokaal recidief werden er 6 opnieuw geableerd zonder later recidief; duurzame lokale controle 97,6% (Peasley et al., J Vasc Interv Radiol 2026)."
      ],
      "bronnen": [
       {
@@ -19660,14 +19662,14 @@ const __INGEBAKKEN__ = {
       ],
       "vgl_sam": {
        "ablatie|chirurgie": {
-        "o": "Colorectale longmetastasen: 5-jaarsoverleving 80% in beide groepen (Karam et al.). Geen verschil tussen ablatie, sublobaire resectie en SBRT bij 511 patiënten (Chest 2024).",
-        "l": "Geen verschil met sublobaire resectie; minder lokale progressie na SBRT (HR 0,26; Chest 2024).",
-        "b": "<span class=\"irplus\">Opname 2,6 tegen 5,1 dagen</span> (Karam et al.).",
+        "o": "Colorectale longmetastasen: 5-jaarsoverleving 80% in beide groepen (Karam et al., J Surg Oncol 2022). Geen verschil tussen ablatie, sublobaire resectie en SBRT bij 511 patiënten (Gits et al., Chest 2024).",
+        "l": "Geen verschil met sublobaire resectie; minder lokale progressie na SBRT (HR 0,26; Gits et al., Chest 2024).",
+        "b": "<span class=\"irplus\">Opname 2,6 tegen 5,1 dagen</span> (Karam et al., J Surg Oncol 2022).",
         "n": "Observationele studies met correctie voor verschillen tussen de groepen.",
         "k": "Gelijke 5-jaarsoverleving bij colorectale metastasen (80%), met <span class=\"irplus\">een half zo lange opname</span>."
        },
        "ablatie+systemisch|systemisch": {
-        "o": "Langere overleving na toevoeging van ablatie bij longmetastasen van HCC onder lenvatinib (HR 0,60; Li et al. 2026).",
+        "o": "Langere overleving na toevoeging van ablatie bij longmetastasen van HCC onder lenvatinib (HR 0,60; Li et al., Ther Adv Med Oncol 2026).",
         "n": "Niet gerandomiseerd.",
         "k": "Langere overleving bij longmetastasen van HCC onder lenvatinib (HR 0,60); niet gerandomiseerd."
        }
@@ -19705,23 +19707,23 @@ const __INGEBAKKEN__ = {
       ],
       "vgl_sam": {
        "ablatie|chirurgie": {
-        "o": "Geen verschil over 1 tot 5 jaar in de ene meta-analyse (Chan et al.); slechter dan sublobaire resectie in de andere (HR 1,23; Li et al. 2022). Onder 1 cm geen verschil met wigresectie (Yim et al.).",
-        "l": "Meer lokaal recidief na ablatie: 25,4% tegen 5,0% (Li et al. 2022).",
-        "b": "<span class=\"irplus\">Opname bijna 6 dagen korter</span> bij vergelijkbare complicaties (Li et al. 2022); <span class=\"irplus\">eerstejaarskosten ongeveer de helft</span> (Mukherjee et al.).",
+        "o": "Geen verschil over 1 tot 5 jaar in de ene meta-analyse (Chan et al., Eur Radiol 2021); slechter dan sublobaire resectie in de andere (HR 1,23; Li et al., J Cardiothorac Surg 2022). Onder 1 cm geen verschil met wigresectie (Yim et al., Cancer Imaging 2024).",
+        "l": "Meer lokaal recidief na ablatie: 25,4% tegen 5,0% (Li et al., J Cardiothorac Surg 2022).",
+        "b": "<span class=\"irplus\">Opname bijna 6 dagen korter</span> bij vergelijkbare complicaties (Li et al., J Cardiothorac Surg 2022); <span class=\"irplus\">eerstejaarskosten ongeveer de helft</span> (Mukherjee et al., Acad Radiol 2022).",
         "n": "Alleen observationele studies; ablatie gaat vaker naar oudere en kwetsbaardere patiënten.",
         "k": "Overleving wisselend en meer lokaal recidief (25,4% tegen 5,0%); <span class=\"irplus\">kortere opname en ongeveer de helft van de kosten</span>."
        },
        "ablatie|radiotherapie": {
-        "o": "Gelijk in een meta-analyse (HR 1,03; Chen et al.) en in één analyse van de National Cancer Database (Uhlig et al.); slechter in een andere (Baine et al.).",
-        "l": "Minder lokale progressie na SBRT: na 1 jaar 4% tegen 11% (indirecte vergelijking; Laeseke et al.). SBRT is beter boven 2 cm (Chen et al.).",
-        "b": "<span class=\"irplus\">Eerstejaarskosten ruim een vijfde lager</span> (Mukherjee et al.) en <span class=\"irplus\">een biopt in dezelfde sessie</span>. Wel meer heropnames na ablatie: 3,7% tegen 0,2% (Uhlig et al.).",
+        "o": "Gelijk in een meta-analyse (HR 1,03; Chen et al., Chin Med J 2022) en in één analyse van de National Cancer Database (Uhlig et al., Radiology 2018); slechter in een andere (Baine et al., J Natl Compr Canc Netw 2019).",
+        "l": "Minder lokale progressie na SBRT: na 1 jaar 4% tegen 11% (indirecte vergelijking; Laeseke et al., Lung Cancer 2023). SBRT is beter boven 2 cm (Chen et al., Chin Med J 2022).",
+        "b": "<span class=\"irplus\">Eerstejaarskosten ruim een vijfde lager</span> (Mukherjee et al., Acad Radiol 2022) en <span class=\"irplus\">een biopt in dezelfde sessie</span>. Wel meer heropnames na ablatie: 3,7% tegen 0,2% (Uhlig et al., Radiology 2018).",
         "n": "Geen gerandomiseerde vergelijking.",
         "k": "Gelijke overleving (HR 1,03); SBRT geeft minder lokale progressie en is beter boven 2 cm."
        },
        "ablatie+systemisch|systemisch": {
-        "p": "<span class=\"irplus\">10,3 tegen 4,9 maanden</span> met chemotherapie (Wei et al.) en <span class=\"irplus\">26,7 tegen 11,7 maanden</span> met immunotherapie bij oligo-residuele ziekte (BOOSTER).",
+        "p": "<span class=\"irplus\">10,3 tegen 4,9 maanden</span> met chemotherapie (Wei et al., Eur Radiol 2020) en <span class=\"irplus\">26,7 tegen 11,7 maanden</span> met immunotherapie bij oligo-residuele ziekte (BOOSTER; Yang et al., Signal Transduct Target Ther 2025).",
         "o": "Nog onrijp; in BOOSTER alleen een trend.",
-        "b": "Geen verschil in bijwerkingen (Wei et al.).",
+        "b": "Geen verschil in bijwerkingen (Wei et al., Eur Radiol 2020).",
         "n": "Twee gerandomiseerde studies bij gevorderd NSCLC.",
         "k": "<span class=\"irplus\">Progressievrije overleving ruim verdubbeld</span> in twee RCT's bij gevorderd NSCLC; winst in overleving nog onrijp."
        }
@@ -19758,7 +19760,7 @@ const __INGEBAKKEN__ = {
        "<b>Wat de lokale controle bepaalt</b>: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en bij colorectale metastasen een KRAS-mutatie (lokale progressie na 3 jaar 25% tegen 15%; Fan et al., Int J Surg 2025)."
       ],
       "vgl_sam": {
-       "mwa|rfa": "In de enige RCT geen verschil in longfunctie of volledige ablatie; microwave-ablatie was sneller."
+       "mwa|rfa": "In de enige RCT geen verschil in longfunctie of volledige ablatie; microwave-ablatie was sneller (Wang et al., Radiol Imaging Cancer 2026)."
       },
       "kort": "Veiligheid",
       "regels": [
@@ -19801,7 +19803,7 @@ const __INGEBAKKEN__ = {
      "doi.org/10.1177/17588359261432042": "meta"
     },
     "lay": 2,
-    "res_noot": "Kanttekening bij het bewijs: er is geen gerandomiseerde vergelijking met chirurgie of SBRT; alle vergelijkingen zijn observationeel en gevoelig voor selectie. In de enige RCT naar metastasectomie (PulMiCC) gaf resectie geen langere overleving dan geen resectie (HR 0,93).",
+    "res_noot": "Kanttekening bij het bewijs: er is geen gerandomiseerde vergelijking met chirurgie of SBRT; alle vergelijkingen zijn observationeel en gevoelig voor selectie. In de enige RCT naar metastasectomie (PulMiCC; Milosevic et al., Colorectal Dis 2020) gaf resectie geen langere overleving dan geen resectie (HR 0,93).",
     "naam_kort": "Longablatie"
    },
    "en": {
@@ -19812,7 +19814,7 @@ const __INGEBAKKEN__ = {
     "date": "Reviewed: 19 Dec 2026 · v2.0",
     "bl": "Lung ablation is a lung-sparing, repeatable treatment for small lung tumours up to about 3 cm.\n\nFor inoperable early NSCLC and lung metastases, using RFA, microwave or cryoablation. In lung metastases, local control at 1 year is 91%, with major complications in 1%. In NSCLC up to 2 cm, survival equals that after SBRT. NCCN and SIR list ablation as an option for inoperable patients.",
     "crit": [
-     "Tumour preferably <b>≤2 cm</b>, up to about 3 cm.",
+     "Tumour preferably <b>≤2 cm</b>, up to about 3 cm (de Baère et al., Ann Oncol 2015).",
      "Inoperable early NSCLC, or a limited number of lung metastases with a controlled primary tumour.",
      "Peripheral location, away from large vessels and main bronchus."
     ],
@@ -19824,9 +19826,9 @@ const __INGEBAKKEN__ = {
      "<b>What determines local control</b>: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and in colorectal metastases a KRAS mutation (3-year local progression 25% versus 15%; Fan et al., Int J Surg 2025)."
     ],
     "lim": [
-     "Tumour larger than about 3 cm: local recurrence increases.",
-     "Central location or contact with large vessels (heat sink) or pericardium.",
-     "Operable early NSCLC: surgery remains the standard."
+     "Tumour larger than about 3 cm: the risk of local progression rises by 50% per centimetre (Gits et al., Chest 2024).",
+     "Tumour against the pericardium: more local recurrence and worse survival than after wedge resection (Hu et al., Cardiovasc Intervent Radiol 2020).",
+     "Operable early NSCLC: surgery is preferred when it is safe (AATS consensus, Semin Thorac Cardiovasc Surg 2025)."
     ],
     "alts": [
      [
@@ -20508,9 +20510,9 @@ const __INGEBAKKEN__ = {
     "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027.",
     "sterk": {
      "punten": [
-      "<b>Lower cost</b>: in the first year about half that of surgery and over a fifth less than radiotherapy (stage I NSCLC, US; Mukherjee et al.); in ground-glass nodules over 60% cheaper than VATS, with a 40% shorter stay (Han et al.).",
-      "<b>Tissue diagnosis in the same session</b>: biopsy and ablation in one procedure gave a definitive diagnosis in 80.3%, whereas with SBRT 15% to 65% of patients are irradiated without histology (Wilkie et al.).",
-      "<b>Repeatable</b>: of 8 patients with local recurrence, 6 were re-ablated without later recurrence; durable local control 97.6% (Peasley et al.)."
+      "<b>Lower cost</b>: in the first year about half that of surgery and over a fifth less than radiotherapy (stage I NSCLC, US; Mukherjee et al., Acad Radiol 2022); in ground-glass nodules over 60% cheaper than VATS, with a 40% shorter stay (Han et al., Front Oncol 2022).",
+      "<b>Tissue diagnosis in the same session</b>: biopsy and ablation in one procedure gave a definitive diagnosis in 80.3% (Peng et al., Acad Radiol 2026), whereas with SBRT 15% to 65% of patients are irradiated without histology (Wilkie et al., Adv Radiat Oncol 2021).",
+      "<b>Repeatable</b>: of 8 patients with local recurrence, 6 were re-ablated without later recurrence; durable local control 97.6% (Peasley et al., J Vasc Interv Radiol 2026)."
      ],
      "bronnen": [
       {
@@ -20591,14 +20593,14 @@ const __INGEBAKKEN__ = {
       ],
       "vgl_sam": {
        "ablatie|chirurgie": {
-        "o": "Colorectal lung metastases: 5-year survival 80% in both groups (Karam et al.). No difference between ablation, sublobar resection and SBRT in 511 patients (Chest 2024).",
-        "l": "No difference from sublobar resection; less local progression after SBRT (HR 0.26; Chest 2024).",
-        "b": "<span class=\"irplus\">Stay 2.6 versus 5.1 days</span> (Karam et al.).",
+        "o": "Colorectal lung metastases: 5-year survival 80% in both groups (Karam et al., J Surg Oncol 2022). No difference between ablation, sublobar resection and SBRT in 511 patients (Gits et al., Chest 2024).",
+        "l": "No difference from sublobar resection; less local progression after SBRT (HR 0.26; Gits et al., Chest 2024).",
+        "b": "<span class=\"irplus\">Stay 2.6 versus 5.1 days</span> (Karam et al., J Surg Oncol 2022).",
         "n": "Observational studies adjusted for differences between groups.",
         "k": "Equal 5-year survival in colorectal metastases (80%), with <span class=\"irplus\">a hospital stay half as long</span>."
        },
        "ablatie+systemisch|systemisch": {
-        "o": "Longer survival with added ablation in lung metastases from HCC on lenvatinib (HR 0.60; Li et al. 2026).",
+        "o": "Longer survival with added ablation in lung metastases from HCC on lenvatinib (HR 0.60; Li et al., Ther Adv Med Oncol 2026).",
         "n": "Non-randomised.",
         "k": "Longer survival in lung metastases from HCC on lenvatinib (HR 0.60); non-randomised."
        }
@@ -20636,23 +20638,23 @@ const __INGEBAKKEN__ = {
       ],
       "vgl_sam": {
        "ablatie|chirurgie": {
-        "o": "No difference over 1 to 5 years in one meta-analysis (Chan et al.); worse than sublobar resection in the other (HR 1.23; Li et al. 2022). Below 1 cm no difference from wedge resection (Yim et al.).",
-        "l": "More local recurrence after ablation: 25.4% versus 5.0% (Li et al. 2022).",
-        "b": "<span class=\"irplus\">Stay almost 6 days shorter</span> with similar complications (Li et al. 2022); <span class=\"irplus\">first-year costs about half</span> (Mukherjee et al.).",
+        "o": "No difference over 1 to 5 years in one meta-analysis (Chan et al., Eur Radiol 2021); worse than sublobar resection in the other (HR 1.23; Li et al., J Cardiothorac Surg 2022). Below 1 cm no difference from wedge resection (Yim et al., Cancer Imaging 2024).",
+        "l": "More local recurrence after ablation: 25.4% versus 5.0% (Li et al., J Cardiothorac Surg 2022).",
+        "b": "<span class=\"irplus\">Stay almost 6 days shorter</span> with similar complications (Li et al., J Cardiothorac Surg 2022); <span class=\"irplus\">first-year costs about half</span> (Mukherjee et al., Acad Radiol 2022).",
         "n": "Observational studies only; older and frailer patients are more often ablated.",
         "k": "Mixed survival results and more local recurrence (25.4% versus 5.0%); <span class=\"irplus\">shorter stay and about half the cost</span>."
        },
        "ablatie|radiotherapie": {
-        "o": "Equal in a meta-analysis (HR 1.03; Chen et al.) and in one National Cancer Database analysis (Uhlig et al.); worse in another (Baine et al.).",
-        "l": "Less local progression after SBRT: at 1 year 4% versus 11% (indirect comparison; Laeseke et al.). SBRT is better above 2 cm (Chen et al.).",
-        "b": "<span class=\"irplus\">First-year costs over a fifth lower</span> (Mukherjee et al.) and <span class=\"irplus\">a biopsy in the same session</span>. More readmissions after ablation, however: 3.7% versus 0.2% (Uhlig et al.).",
+        "o": "Equal in a meta-analysis (HR 1.03; Chen et al., Chin Med J 2022) and in one National Cancer Database analysis (Uhlig et al., Radiology 2018); worse in another (Baine et al., J Natl Compr Canc Netw 2019).",
+        "l": "Less local progression after SBRT: at 1 year 4% versus 11% (indirect comparison; Laeseke et al., Lung Cancer 2023). SBRT is better above 2 cm (Chen et al., Chin Med J 2022).",
+        "b": "<span class=\"irplus\">First-year costs over a fifth lower</span> (Mukherjee et al., Acad Radiol 2022) and <span class=\"irplus\">a biopsy in the same session</span>. More readmissions after ablation, however: 3.7% versus 0.2% (Uhlig et al., Radiology 2018).",
         "n": "No randomised comparison.",
         "k": "Equal survival (HR 1.03); SBRT gives less local progression and is better above 2 cm."
        },
        "ablatie+systemisch|systemisch": {
-        "p": "<span class=\"irplus\">10.3 versus 4.9 months</span> with chemotherapy (Wei et al.) and <span class=\"irplus\">26.7 versus 11.7 months</span> with immunotherapy in oligo-residual disease (BOOSTER).",
+        "p": "<span class=\"irplus\">10.3 versus 4.9 months</span> with chemotherapy (Wei et al., Eur Radiol 2020) and <span class=\"irplus\">26.7 versus 11.7 months</span> with immunotherapy in oligo-residual disease (BOOSTER; Yang et al., Signal Transduct Target Ther 2025).",
         "o": "Still immature; only a trend in BOOSTER.",
-        "b": "No difference in adverse events (Wei et al.).",
+        "b": "No difference in adverse events (Wei et al., Eur Radiol 2020).",
         "n": "Two randomised trials in advanced NSCLC.",
         "k": "<span class=\"irplus\">Progression-free survival more than doubled</span> in two RCTs in advanced NSCLC; survival gain still immature."
        }
@@ -20689,7 +20691,7 @@ const __INGEBAKKEN__ = {
        "<b>What determines local control</b>: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and in colorectal metastases a KRAS mutation (3-year local progression 25% versus 15%; Fan et al., Int J Surg 2025)."
       ],
       "vgl_sam": {
-       "mwa|rfa": "In the only RCT no difference in lung function or complete ablation; microwave ablation was faster."
+       "mwa|rfa": "In the only RCT no difference in lung function or complete ablation; microwave ablation was faster (Wang et al., Radiol Imaging Cancer 2026)."
       },
       "kort": "Safety",
       "regels": [
@@ -20732,7 +20734,7 @@ const __INGEBAKKEN__ = {
      "doi.org/10.1177/17588359261432042": "meta"
     },
     "lay": 2,
-    "res_noot": "Caveat on the evidence: there is no randomised comparison with surgery or SBRT; all comparisons are observational and prone to selection. In the only RCT of metastasectomy (PulMiCC), resection gave no longer survival than no resection (HR 0.93).",
+    "res_noot": "Caveat on the evidence: there is no randomised comparison with surgery or SBRT; all comparisons are observational and prone to selection. In the only RCT of metastasectomy (PulMiCC; Milosevic et al., Colorectal Dis 2020), resection gave no longer survival than no resection (HR 0.93).",
     "naam_kort": "Lung ablation"
    }
   },
@@ -42255,6 +42257,19 @@ function vglBlokHTML(n,groep,sam,d){
       ${sam?(typeof sam==='string'?`<p class="vglsam">${refLinks(sam)}</p>`:`<dl class="vgldl">${[['o',NE('Overleving','Survival')],['p',NE('Progressievrije overleving','Progression-free survival')],['l',NE('Lokale controle','Local control')],['b',NE('Belasting en kosten','Burden and cost')]].filter(([k])=>sam[k]).map(([k,lab])=>`<dt>${lab}</dt><dd>${refLinks(sam[k])}</dd>`).join('')}</dl>${sam.n?`<p class="vglnoot">${refLinks(sam.n)}</p>`:''}`):''}
       <ul class="vglres">${(vglOpen[n]?its:its.slice(0,MAXV)).map(x=>vglResRegel(x.p,x.v,d,MAXV&&sam&&its.length===1)).join('')}${its.length>MAXV?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`${MAXV?'nog':'toon'} ${its.length-MAXV} ${its.length-MAXV===1?'studie':'studies'}`,`${MAXV?'':'show '}${its.length-MAXV} ${MAXV?'more ':''}${its.length-MAXV===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
 const resTab={};
+function klapSec(sec){ if(sec.dataset.klap) return; sec.dataset.klap='1'; sec.classList.add('dicht'); const h=sec.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>sec.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); sec.classList.toggle('dicht'); } }; }
+function klapTel(sec,tekst){ let tel=sec.querySelector('h4 .kl-tel'); if(!tel){ tel=document.createElement('span'); tel.className='kl-tel'; sec.querySelector('h4').appendChild(tel); } tel.textContent=tekst; }
+async function renderLopend(){
+  const sec=document.getElementById('sec-lop'), id=current, d=CARDS[id][lang];
+  if(d.lay!==2){ sec.style.display='none'; return; }
+  await laadRadar(); if(current!==id) return;
+  const ts=(RADAR&&RADAR.trials||[]).filter(t=>t.kaarten.includes(id)&&t.baan==='open').sort((a,b)=>((b.nl_centra.length||b.nl_leiding?1:0)-(a.nl_centra.length||a.nl_leiding?1:0))||(b.gerandomiseerd?1:0)-(a.gerandomiseerd?1:0)||(b.inclusie||0)-(a.inclusie||0));
+  if(!ts.length){ sec.style.display='none'; return; }
+  sec.style.display=''; document.getElementById('c-lopkop').textContent=NE('Lopende studies','Ongoing trials'); klapSec(sec);
+  const nl=ts.filter(t=>t.nl_centra.length||t.nl_leiding).length, rct=ts.filter(t=>t.gerandomiseerd).length;
+  klapTel(sec,[ts.length+NE(' open',' recruiting'), rct?rct+NE(' gerandomiseerd',' randomised'):'', nl?nl+NE(' met een Nederlands centrum',' with a Dutch site'):''].filter(Boolean).join(' · '));
+  document.getElementById('c-lop').innerHTML=`<ul class="loplijst">${ts.slice(0,8).map(t=>`<li><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</a><span class="lop-m">${[t.nl_centra.length||t.nl_leiding?'NL':'',t.gerandomiseerd?NE('gerandomiseerd','randomised'):'',t.fase&&t.fase!=='n.v.t.'?t.fase:'',t.inclusie?'n='+t.inclusie:'',t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'',t.landen&&t.landen.length?t.landen.slice(0,3).join(', '):''].filter(Boolean).join(' · ')}</span></li>`).join('')}</ul>${ts.length>8?`<a class="meerlink" href="${hashVan('trials','')}">${NE(`alle ${ts.length} studies op de pagina Trials →`,`all ${ts.length} trials on the Trials page →`)}</a>`:''}`;
+}
 function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#detail h4[data-i]').forEach(el=>{ const k=el.getAttribute('data-i'); if(typeof s[k]==='string') el.innerHTML=s[k]; }); plaatsSectieKnoppen(); }
 // Opzet 2 (lay: 2): kern met tegels, geschikt/minder geschikt, resultaten in tabs, bijkomende voordelen, richtlijnen, literatuur ingeklapt
 function pasOpzetToe(){
@@ -42271,11 +42286,11 @@ function pasOpzetToe(){
   document.getElementById('sec-alt').style.display=(l2&&!d.centrum)?'none':'';
   const lit=document.getElementById('sec-litall');
   const gl=document.getElementById('sec-gl');
-  if(l2){ if(!gl.dataset.klap){ gl.dataset.klap='1'; gl.classList.add('dicht'); const h=gl.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>gl.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); gl.classList.toggle('dicht'); } }; }
-    const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; let tel=gl.querySelector('.kl-tel'); if(!tel){ tel=document.createElement('span'); tel.className='kl-tel'; gl.querySelector('h4').appendChild(tel); } tel.textContent=n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):''); }
-  else { gl.classList.remove('dicht'); const tel=gl.querySelector('.kl-tel'); if(tel) tel.remove(); }
-  if(l2){ if(!lit.dataset.klap){ lit.dataset.klap='1'; lit.classList.add('dicht'); const h=lit.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>lit.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); lit.classList.toggle('dicht'); } }; } }
-  else lit.classList.remove('dicht');
+  if(l2){ klapSec(gl); const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; klapTel(gl,n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):''));
+    klapSec(lit); const pubs=[...(d.core||[]),...(d.latest||[])], nv=VGL?pubs.filter(p=>{ const v=vglVan(p[2]); return v&&v.vs&&v.vs.length; }).length:0;
+    klapTel(lit,pubs.length+NE(' publicaties',' publications')+(nv?' · '+nv+NE(' vergelijkend',' comparative'):'')); }
+  else { [gl,lit].forEach(s=>{ s.classList.remove('dicht'); const tel=s.querySelector('.kl-tel'); if(tel) tel.remove(); }); }
+  renderLopend();
   if(l2){ zet('#sec-pos h4',NE('Kern','Essentials')); zet('#sec-crit .tweekol>div:first-child h4',NE('Geschikt','Suitable')); zet('#sec-lim h4',NE('Minder geschikt','Less suitable'));
     document.getElementById('secnav').innerHTML=[['sec-pos',NE('Kern','Essentials')],['sec-crit',NE('Geschikt','Suitable')],['sec-res',NE('Resultaten','Results')],...(st?[['sec-plus',NE('Voordelen','Advantages')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],['sec-litall',NE('Literatuur','Literature')]]
       .map(([id,t])=>`<a href="#" onclick="event.preventDefault();document.getElementById('${id}').classList.remove('dicht');naarSectie('${id}')">${t}</a>`).join(''); }
