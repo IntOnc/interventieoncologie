@@ -2,8 +2,8 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 51,
-  "bron_onbekend": 61,
+  "geen_abstract": 53,
+  "bron_onbekend": 57,
   "zonder_getal": 15,
   "geverifieerd": 87,
   "niet_herleid": 56
@@ -4756,66 +4756,66 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "7374d23868",
+   "id": "2b27a705ae",
    "kaart": "vcs-stent",
    "regel": 0,
-   "tekst_nl": "Meta-analyse van 54 studies over 27 jaar met 2249 patiënten (2015 maligne): technisch succes 96,8% (95% BI 96,0-97,5%), klinisch succes 92,8% (95% BI 91,7-93,8%), complicaties 5,78%, herinterventie 9,11% en 24-uursmortaliteit 0,006%; de eerstejaarsdoorgankelijkheid bleef boven 90% (Aung et al., CVIR 2022).",
-   "tekst_en": "Meta-analysis of 54 studies over 27 years with 2249 patients (2015 malignant): technical success 96.8% (95% CI 96.0-97.5%), clinical success 92.8% (95% CI 91.7-93.8%), complications 5.78%, reintervention 9.11% and 24-hour mortality 0.006%; first-year patency remained above 90% (Aung et al., CVIR 2022).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "27 jaar"
-   ],
-   "kerngetallen": [
-    "96.8",
-    "92.8",
-    "5.78",
-    "9.11"
-   ],
+   "tekst_nl": "Klinisch effect: klinisch succes 92,8% in een meta-analyse van 54 studies (2249 patiënten; Aung et al., Cardiovasc Intervent Radiol 2022); technisch succes 98,8% en recidief 10,8% in een tweede meta-analyse van 39 studies (Azizi et al., EClinicalMedicine 2021).",
+   "tekst_en": "Clinical effect: clinical success 92.8% in a meta-analysis of 54 studies (2249 patients; Aung et al., Cardiovasc Intervent Radiol 2022); technical success 98.8% and recurrence 10.8% in a second meta-analysis of 39 studies (Azizi et al., EClinicalMedicine 2021).",
+   "soort": "lokale_controle",
+   "tijdstip": [],
+   "kerngetallen": [],
    "getallen": [
-    "54",
-    "27",
-    "2249",
-    "96.8",
-    "95",
-    "96",
-    "97.5",
     "92.8",
-    "95",
-    "91.7",
-    "93.8",
-    "5.78",
-    "9.11",
-    "24",
-    "0006",
-    "90"
+    "54",
+    "2249",
+    "98.8",
+    "10.8",
+    "39"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00270-022-03178-z",
-    "url": "https://link.springer.com/article/10.1007/s00270-022-03178-z",
-    "titel": "Endovascular Stenting in Superior Vena Cava Syndrome: A Systematic Review and Meta-analysis",
+    "sleutel": "thelancet.com/journals/eclinm/article/piis2589-5370(21)00250-9/fulltext",
+    "url": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(21)00250-9/fulltext",
+    "titel": "Endovascular therapy for superior vena cava syndrome: A systematic review and meta-analysis",
     "lijst": "core",
     "opzet": "meta",
-    "n": 2249
+    "n": 2200
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "f9ed3619b0",
+   "kaart": "vcs-stent",
+   "regel": 1,
+   "tekst_nl": "Gerandomiseerd bewijs: in een fase 3-trial met 32 patiënten namen de klachten met een stent significant meer af dan zonder; de trial omvatte vena cava superior en inferior (Takeuchi et al., Support Care Cancer 2019).",
+   "tekst_en": "Randomised evidence: in a phase 3 trial of 32 patients, symptoms improved significantly more with a stent than without; the trial included both superior and inferior vena cava (Takeuchi et al., Support Care Cancer 2019).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "3",
+    "32"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/30112721",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30112721/",
+    "titel": "Evaluation of stent placement for vena cava syndrome: phase II trial and phase III randomized controlled trial",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 60
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
   },
   {
-   "id": "22af8d0013",
+   "id": "40136489fd",
    "kaart": "vcs-stent",
-   "regel": 1,
-   "tekst_nl": "Grote single-center serie van 164 patiënten: klinisch succes 95%, vroege mortaliteit 2,4%, complicaties tijdens follow-up 12,8% en recidief bij 21,9%, waarvan 75% succesvol opnieuw gestent; trombose was de enige onafhankelijke voorspeller van falen (Fagedet et al., CVIR 2013).",
-   "tekst_en": "Large single-centre series of 164 patients: clinical success 95%, early mortality 2.4%, complications during follow-up 12.8% and recurrence in 21.9%, of whom 75% were successfully restented; thrombosis was the only independent predictor of failure (Fagedet et al., CVIR 2013).",
-   "soort": "veiligheid",
+   "regel": 2,
+   "tekst_nl": "Recidief en herbehandeling: recidief bij 21,9%, waarvan 75% met succes opnieuw gestent; trombose was de enige onafhankelijke voorspeller van falen (164 patiënten; Fagedet et al., Cardiovasc Intervent Radiol 2013).",
+   "tekst_en": "Recurrence and retreatment: recurrence in 21.9%, of whom 75% were successfully restented; thrombosis was the only independent predictor of failure (164 patients; Fagedet et al., Cardiovasc Intervent Radiol 2013).",
+   "soort": "lokale_controle",
    "tijdstip": [],
-   "kerngetallen": [
-    "95"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "164",
-    "95",
-    "2.4",
-    "12.8",
     "21.9",
     "75"
    ],
@@ -4831,169 +4831,96 @@
    "status": "geverifieerd"
   },
   {
-   "id": "6aa447894b",
+   "id": "6ec6c343b5",
    "kaart": "vcs-stent",
-   "regel": 2,
-   "tekst_nl": "Tegenover chemotherapie of radiotherapie: verlichting binnen 24 tot 72 uur na stenting tegen 7 dagen tot 3 weken, met symptoomverlichting bij ongeveer 95% tegen 59 tot 83% en recidiverende obstructie bij ongeveer 10% tegen tot 18,5% (review, Wong et al., Ann Palliat Med 2023). Dit is een narratieve review die verwijst naar oudere systematische data en dus tweedehands.",
-   "tekst_en": "Against chemotherapy or radiotherapy: relief within 24 to 72 hours after stenting versus 7 days to 3 weeks, with symptom relief in about 95% versus 59 to 83% and recurrent obstruction in about 10% versus up to 18.5% (review, Wong et al., Ann Palliat Med 2023). This is a narrative review citing older systematic data and therefore second-hand.",
+   "regel": 3,
+   "tekst_nl": "Stentkeuze: gecoverde stents hadden na 12 maanden een primaire doorgankelijkheid van 90,9% tegen 77,1% en minder herinterventies (1,7% tegen 9,0%), niet gerandomiseerd (Basilio et al., Angiol Cir Vasc 2025); veneuze en conventionele nitinolstents verschilden niet (Matthaiou et al., J Vasc Interv Radiol 2020).",
+   "tekst_en": "Stent choice: covered stents had 12-month primary patency of 90.9% versus 77.1% and fewer reinterventions (1.7% versus 9.0%), not randomised (Basilio et al., Angiol Cir Vasc 2025); venous-dedicated and conventional nitinol stents did not differ (Matthaiou et al., J Vasc Interv Radiol 2020).",
+   "soort": "pijn",
+   "tijdstip": [
+    "12 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "12",
+    "90.9",
+    "77.1",
+    "1.7",
+    "9"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/33127247",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33127247/",
+    "titel": "Endovascular Treatment of Malignant Superior Vena Cava Syndrome through Upper-Limb Access: A Comparison between Venous-Dedicated and Conventional Stents",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 156
+   },
+   "niet_in_abstract": [
+    "1.7",
+    "77.1",
+    "90.9"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "35e7f7c8f1",
+   "kaart": "vcs-stent",
+   "regel": 4,
+   "tekst_nl": "Vergelijkingsarm: na spoedradiotherapie zonder stent had 68,4% verlichting (79 patiënten; Guhlich et al., Strahlenther Onkol 2022). Een narratieve review noemt verlichting binnen 24 tot 72 uur na stenting tegen 7 dagen tot 3 weken na chemo- of radiotherapie, op basis van oudere data (Wong et al., Ann Palliat Med 2023).",
+   "tekst_en": "Comparator arm: after urgent radiotherapy without a stent, 68.4% had relief (79 patients; Guhlich et al., Strahlenther Onkol 2022). A narrative review cites relief within 24 to 72 hours after stenting versus 7 days to 3 weeks after chemotherapy or radiotherapy, based on older data (Wong et al., Ann Palliat Med 2023).",
    "soort": "overig",
    "tijdstip": [
     "7 dagen",
     "3 weken"
    ],
-   "kerngetallen": [
-    "24",
-    "72",
-    "7",
-    "3",
-    "95",
-    "59",
-    "83"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "24",
-    "72",
-    "7",
-    "3",
-    "95",
-    "59",
-    "83",
-    "10",
-    "18.5"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "070ed9f19b",
-   "kaart": "vcs-stent",
-   "regel": 3,
-   "tekst_nl": "Onafhankelijke onderbouwing van de vergelijkingsarm: in een 21-jarig cohort van spoedradiotherapie waarin geen enkele patiënt een stent had gekregen, was de symptoomverlichting 68,4% van alle patiënten en 89,1% van degenen die de voorgeschreven kuur afmaakten, met een mediane overleving van 59 dagen (Guhlich et al., Strahlenther Onkol 2022).",
-   "tekst_en": "Independent support for the comparator arm: in a 21-year cohort of urgent radiotherapy in which no patient had received a stent, symptom relief was 68.4% of all patients and 89.1% of those completing the prescribed course, with median overall survival 59 days (Guhlich et al., Strahlenther Onkol 2022).",
-   "soort": "overleving",
-   "tijdstip": [
-    "59 dagen"
-   ],
-   "kerngetallen": [
-    "68.4"
-   ],
-   "getallen": [
-    "21",
     "68.4",
-    "89.1",
-    "59"
+    "79",
+    "24",
+    "72",
+    "7",
+    "3"
    ],
    "bron": {
-    "sleutel": "pmc.ncbi.nlm.nih.gov/articles/pmc9700593",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9700593",
-    "titel": "Symptom relief, prognostic factors, and outcome in patients receiving urgent radiation therapy for superior vena cava syndrome: A single-center retrospective analysis of 21 years' practice",
+    "sleutel": "apm.amegroups.org/article/view/112590/html",
+    "url": "https://apm.amegroups.org/article/view/112590/html",
+    "titel": "Should endovascular stenting be used routinely as first-line treatment for malignant superior vena cava syndrome? A critical review in the context of recent advances in oncological treatments",
     "lijst": "core",
-    "opzet": "retro",
-    "n": 79
+    "opzet": "review",
+    "n": null
    },
    "status": "geen_abstract"
   },
   {
-   "id": "aebe07a645",
-   "kaart": "vcs-stent",
-   "regel": 4,
-   "tekst_nl": "Chemotherapie verlichtte het syndroom bij 59% van de patiënten met niet-kleincellig longcarcinoom en radiotherapie bij 63%, met verlichting doorgaans binnen 2 weken (Chow et al., Ann Palliat Med 2024).",
-   "tekst_en": "Chemotherapy relieved the syndrome in 59% of patients with non-small cell lung cancer and radiotherapy in 63%, with relief typically within 2 weeks (Chow et al., Ann Palliat Med 2024).",
-   "soort": "overig",
-   "tijdstip": [
-    "2 weken"
-   ],
-   "kerngetallen": [
-    "59",
-    "63"
-   ],
-   "getallen": [
-    "59",
-    "63",
-    "2"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.21037/apm-23-573",
-    "url": "https://doi.org/10.21037/apm-23-573",
-    "titel": "Management of malignant superior vena cava syndrome",
-    "lijst": "latest",
-    "opzet": "review",
-    "n": null
-   },
-   "niet_in_abstract": [
-    "59",
-    "63"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "2398f99952",
+   "id": "3eddc70f0e",
    "kaart": "vcs-stent",
    "regel": 5,
-   "tekst_nl": "Recente praktijkdata (49 patiënten, 2016-2022): technisch succes 98%, 92% werd uit het ziekenhuis ontslagen, mediane overleving 2,4 maanden vanaf plaatsing; systemische veneuze trombo-embolie bij 21%, stenttrombose bij 7 van 49 en majeure bloeding bij 1 van 49; 91% kreeg antistolling (Curr Oncol 2025).",
-   "tekst_en": "Recent practice data (49 patients, 2016-2022): technical success 98%, 92% were discharged from hospital, median survival 2.4 months from placement; systemic venous thromboembolism in 21%, stent thrombosis in 7 of 49 and major bleeding in 1 of 49; 91% received anticoagulation (Curr Oncol 2025).",
-   "soort": "opname",
+   "tekst_nl": "Veiligheid en trombose: complicaties 5,78% en herinterventie 9,11% (Aung et al., Cardiovasc Intervent Radiol 2022); in een recent Brits cohort stenttrombose bij 7 van 49 en veneuze trombo-embolie bij 21%, mediane overleving 2,4 maanden na plaatsing (Walker et al., Curr Oncol 2025).",
+   "tekst_en": "Safety and thrombosis: complications 5.78% and reintervention 9.11% (Aung et al., Cardiovasc Intervent Radiol 2022); in a recent UK cohort stent thrombosis in 7 of 49 and venous thromboembolism in 21%, median survival 2.4 months after placement (Walker et al., Curr Oncol 2025).",
+   "soort": "veiligheid",
    "tijdstip": [
     "2,4 maanden"
    ],
-   "kerngetallen": [
-    "98"
-   ],
-   "getallen": [
-    "49",
-    "98",
-    "92",
-    "2.4",
-    "21",
-    "7",
-    "49",
-    "1",
-    "49",
-    "91"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "ac13dc568c",
-   "kaart": "vcs-stent",
-   "regel": 6,
-   "tekst_nl": "CIRSE noemt in de kwaliteitsnormen een technisch succes van 95 tot 100%, effectiviteit van 87 tot 100% bij eerste presentatie, majeure complicaties rond 4%, minor complicaties 3,2% en een procedurele mortaliteit van 2%, met ernstige bloeding als belangrijkste doodsoorzaak.",
-   "tekst_en": "CIRSE quality standards cite technical success of 95 to 100%, effectiveness of 87 to 100% at first presentation, major complications around 4%, minor complications 3.2% and a procedural mortality of 2%, with severe haemorrhage the leading cause of death.",
-   "soort": "veiligheid",
-   "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "95",
-    "100",
-    "87",
-    "100",
-    "4",
-    "3.2",
-    "2"
+    "5.78",
+    "9.11",
+    "7",
+    "49",
+    "21",
+    "2.4"
    ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "5dc71234ed",
-   "kaart": "vcs-stent",
-   "regel": 7,
-   "tekst_nl": "Mediane overleving bij maligne VCS-obstructie blijft kort: ongeveer 8 tot 20 weken volgens CIRSE en 67 tot 180 dagen in een recente systematische review.",
-   "tekst_en": "Median survival in malignant SVC obstruction remains short: about 8 to 20 weeks according to CIRSE and 67 to 180 days in a recent systematic review.",
-   "soort": "overleving",
-   "tijdstip": [
-    "20 weken",
-    "180 dagen"
-   ],
-   "kerngetallen": [
-    "8",
-    "20"
-   ],
-   "getallen": [
-    "8",
-    "20",
-    "67",
-    "180"
-   ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "mdpi.com/1718-7729/32/11/601",
+    "url": "https://www.mdpi.com/1718-7729/32/11/601",
+    "titel": "A Retrospective Analysis of Endovascular Stent Insertion for Malignant Superior Vena Cava Obstruction, Focusing on Anticoagulation Practices",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 49
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "945a4db2b8",

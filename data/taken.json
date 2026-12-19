@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 726,
+  "totaal": 722,
   "per_prioriteit": {
    "1": 1,
    "2": 486,
-   "3": 239
+   "3": 235
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
    "getal_herleiden": 174,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 61,
+   "bron_koppelen": 57,
    "getal_toevoegen": 15,
    "verouderd": 4
   }
@@ -566,14 +566,14 @@
    "uitkomst": "2fa74592c0"
   },
   {
-   "id": "f6afab8531",
+   "id": "76b1fbbb13",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "vcs-stent",
-   "wat": "Resultaatregel: ['59', '63'] staat niet in het abstract van 'Management of malignant superior vena cava syndrome'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.21037/apm-23-573",
-   "uitkomst": "aebe07a645"
+   "wat": "Resultaatregel: ['1.7', '77.1', '90.9'] staat niet in het abstract van 'Endovascular Treatment of Malignant Superior Vena Cava Syndrome through Upper-Limb Access:'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33127247/",
+   "uitkomst": "6ec6c343b5"
   },
   {
    "id": "5a6bad5b28",
@@ -5720,8 +5720,8 @@
    "doi": "10.1186/s42155-026-00765-w",
    "raakt": [
     "Endovascular Treatment of Malignant Superior Vena Cava Syndrome: Resul",
-    "Endovascular Stenting in Superior Vena Cava Syndrome: A Systematic Rev",
-    "Endovascular therapy for superior vena cava syndrome: A systematic rev"
+    "Endovascular therapy for superior vena cava syndrome: A systematic rev",
+    "Endovascular Stenting in Superior Vena Cava Syndrome: A Systematic Rev"
    ],
    "lijkt_op": null
   },
@@ -6721,38 +6721,6 @@
    "kaart": "urineweg-drainage",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nierfunctie herstelt vaak maar niet volledig: in een cohort van 62 patiënten verbeterde het creatinine bij 45,2% en het ureum bij 50,0%, maar bleef de waarde va",
    "veld": "results[11]"
-  },
-  {
-   "id": "29b9a8b488",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "vcs-stent",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover chemotherapie of radiotherapie: verlichting binnen 24 tot 72 uur na stenting tegen 7 dagen tot 3 weken, met symptoomverlichting bij ongeveer 95% tegen",
-   "veld": "results[2]"
-  },
-  {
-   "id": "8c45968ba0",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "vcs-stent",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Recente praktijkdata (49 patiënten, 2016-2022): technisch succes 98%, 92% werd uit het ziekenhuis ontslagen, mediane overleving 2,4 maanden vanaf plaatsing; sys",
-   "veld": "results[5]"
-  },
-  {
-   "id": "997bdf3045",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "vcs-stent",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: CIRSE noemt in de kwaliteitsnormen een technisch succes van 95 tot 100%, effectiviteit van 87 tot 100% bij eerste presentatie, majeure complicaties rond 4%, min",
-   "veld": "results[6]"
-  },
-  {
-   "id": "dc49838ddb",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "vcs-stent",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Mediane overleving bij maligne VCS-obstructie blijft kort: ongeveer 8 tot 20 weken volgens CIRSE en 67 tot 180 dagen in een recente systematische review.",
-   "veld": "results[7]"
   },
   {
    "id": "327133eef9",

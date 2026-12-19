@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1938,
+  "paren": 1931,
   "nl_en_verschil": 19,
   "publicaties": 931,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 323,
-  "regels": 270,
-  "regels_geen_abstract": 51,
-  "regels_bron_onbekend": 61,
+  "regels": 268,
+  "regels_geen_abstract": 53,
+  "regels_bron_onbekend": 57,
   "regels_zonder_getal": 15,
   "regels_geverifieerd": 87,
   "regels_niet_herleid": 56
@@ -1828,45 +1828,18 @@
    "van": 17
   },
   {
-   "soort": "regel_zonder_bron",
-   "kaart": "vcs-stent",
-   "veld": "results[2]",
-   "id": "6aa447894b",
-   "tekst": "Tegenover chemotherapie of radiotherapie: verlichting binnen 24 tot 72 uur na stenting tegen 7 dagen tot 3 weken, met symptoomverlichting bij ongeveer 95% tegen"
-  },
-  {
    "soort": "regel_getal",
    "kaart": "vcs-stent",
-   "veld": "results[4]",
-   "id": "aebe07a645",
-   "bron": "Management of malignant superior vena cava syndrome",
-   "url": "https://doi.org/10.21037/apm-23-573",
+   "veld": "results[3]",
+   "id": "6ec6c343b5",
+   "bron": "Endovascular Treatment of Malignant Superior Vena Cava Syndrome through Upper-Limb Access:",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33127247/",
    "niet_in_abstract": [
-    "59",
-    "63"
+    "1.7",
+    "77.1",
+    "90.9"
    ],
-   "tekst": "Chemotherapie verlichtte het syndroom bij 59% van de patiënten met niet-kleincellig longcarcinoom en radiotherapie bij 63%, met verlichting doorgaans binnen 2 weken (Chow et al., Ann Palliat Med 2024)"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "vcs-stent",
-   "veld": "results[5]",
-   "id": "2398f99952",
-   "tekst": "Recente praktijkdata (49 patiënten, 2016-2022): technisch succes 98%, 92% werd uit het ziekenhuis ontslagen, mediane overleving 2,4 maanden vanaf plaatsing; sys"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "vcs-stent",
-   "veld": "results[6]",
-   "id": "ac13dc568c",
-   "tekst": "CIRSE noemt in de kwaliteitsnormen een technisch succes van 95 tot 100%, effectiviteit van 87 tot 100% bij eerste presentatie, majeure complicaties rond 4%, min"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "vcs-stent",
-   "veld": "results[7]",
-   "id": "5dc71234ed",
-   "tekst": "Mediane overleving bij maligne VCS-obstructie blijft kort: ongeveer 8 tot 20 weken volgens CIRSE en 67 tot 180 dagen in een recente systematische review."
+   "tekst": "Stentkeuze: gecoverde stents hadden na 12 maanden een primaire doorgankelijkheid van 90,9% tegen 77,1% en minder herinterventies (1,7% tegen 9,0%), niet gerandomiseerd (Basilio et al., Angiol Cir Vasc"
   },
   {
    "soort": "nl_en_getal",
