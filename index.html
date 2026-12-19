@@ -522,6 +522,10 @@
   .rlblok summary::-webkit-details-marker{display:none} .rlblok[open] summary{border-radius:10px 10px 0 0;border-bottom:0}
   .rlblok .rl-t{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.35} .rlblok .rl-m{font-size:11.5px;color:var(--muted)} .rlblok .rl-m b{color:var(--brand)}
   .rlblok .lijstblok{border-radius:0 0 14px 14px;box-shadow:none}
+  .gl-titel{font-weight:400;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden} .gl-org{color:var(--brand)}
+  .gl-oud{display:inline-block;margin-left:6px;padding:0 6px;border-radius:6px;background:#eef0f2;color:#6b7782;font-size:11px;font-weight:600;vertical-align:1px}
+  .rl-m .gl-oud{margin-left:0} .gl-body a{color:var(--brand);font-weight:600;text-decoration:none}
+  .gl-body{padding:10px 12px;font-size:13.5px;line-height:1.55} .gl-body p{margin:0 0 8px} .gl-oudtekst{color:#6b7782;font-style:italic}
   @media (max-width:640px){ .popbalk input[type=range]{width:150px} .poprij{padding:9px 13px 11px} .pop-schaal{margin:8px 13px 0} }
   .lijstblok{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
   .lijstblok .pubrij{border:0;border-radius:0;margin:0;padding:11px 18px;border-top:1px solid #eef2f5;background:#fff}
@@ -1774,6 +1778,32 @@ function glMeta(g){
   const naam=m?m[1]:String(g[1]||'').split('·')[0].trim();
   return {naam:(lang==='en'&&naam==='NL-richtlijn'?'Dutch guideline':naam),jr,rang:m?m[2]:4};
 }
+// Is een richtlijn verouderd? Nieuwere versie van dezelfde organisatie op de pagina, of ouder dan 5 jaar.
+function glStatus(g,alle){
+  const m=glMeta(g), nu=new Date().getFullYear();
+  const nieuwer=(alle||[]).map(x=>glMeta(x)).filter(x=>x.naam===m.naam&&x.jr>m.jr).sort((a,b)=>b.jr-a.jr)[0];
+  if(nieuwer) return {kort:NE('vervangen','superseded'),lang:NE(`Er is een nieuwere versie (${nieuwer.jr}).`,`A newer version exists (${nieuwer.jr}).`)};
+  if(m.jr&&nu-m.jr>5) return {kort:NE('ouder dan 5 jaar','over 5 years old'),lang:NE('Ouder dan 5 jaar; mogelijk niet meer actueel.','Over 5 years old; may be out of date.')};
+  return null;
+}
+function glStudiesNa(g){
+  const STERK={rct3:1,rct:1,meta_rct:1,meta:1};
+  if(!(Number(g[4])>0)) return [];
+  return litAlles().filter(x=>x.k!=='ongoing'&&((x.p[6]&&STERK[x.p[6].d])||(VGL&&vglVan(x.p[2])))&&Number(x.p[4])>Number(g[4])).sort((a,b)=>b.p[4]-a.p[4]);
+}
+// Richtlijnen onderaan: per richtlijn uitklapbaar, met het standpunt en de sterke studies die sindsdien verschenen
+function renderRichtlijnen(){
+  const box=document.getElementById('ov-guide'); const d=CARDS[current][lang]; if(!box) return;
+  const gs=(d.guides||[]).map(g=>({g,m:glMeta(g)})).sort((a,b)=>a.m.rang-b.m.rang||b.m.jr-a.m.jr);
+  if(!gs.length){ box.innerHTML=''; return; }
+  box.innerHTML=gs.map(({g,m})=>{
+    const st=glStatus(g,d.guides), na=glStudiesNa(g);
+    const meta=[st?`<span class="gl-oud">${st.kort}</span>`:'', na.length?`<b>${na.length}</b> ${NE(na.length===1?'sterke studie sindsdien':'sterke studies sindsdien',na.length===1?'strong study since':'strong studies since')}`:''].filter(Boolean).join(' · ');
+    return `<details class="rlblok"><summary><span class="rl-t"><b class="gl-org">${m.naam}${m.jr?' '+m.jr:''}</b> <span class="gl-titel">${hesc(String(g[0]))}</span></span><span class="rl-m">${meta}</span></summary>
+      <div class="lijstblok gl-body"><p>${refLinks(String(g[3]||''))}</p>${st?`<p class="gl-oudtekst">${st.lang}</p>`:''}
+      <p><a href="${g[2]}" target="_blank" rel="noopener">${NE('Naar de richtlijn','Go to the guideline')} →</a></p>
+      ${na.length?`<div class="minikop" style="margin-top:10px">${NE('Sindsdien verschenen (RCT, meta-analyse of vergelijkend)','Published since (RCT, meta-analysis or comparative)')}</div>${na.map(x=>litRegel(x.p,x.k)).join('')}`:''}</div></details>`; }).join('');
+}
 function glKortHTML(d){
   const gs=(d.guides||[]).map(g=>({g,m:glMeta(g)})).sort((a,b)=>a.m.rang-b.m.rang||b.m.jr-a.m.jr);
   const kort=d.gl_kort||{};
@@ -1781,7 +1811,8 @@ function glKortHTML(d){
     let t=kort[g[2]]; if(!t){ const delen=String(g[3]||'').split(/<b>[^<]+:<\/b>/); t=(delen[2]||'').trim(); }
     if(!t) return '';
     t=t.charAt(0).toUpperCase()+t.slice(1);
-    return `<div class="glkrij"><a class="glk-n" href="${g[2]}" target="_blank" rel="noopener" title="${String(g[0]).replace(/"/g,'&quot;')}">${m.naam}${m.jr?' '+m.jr:''}</a><span class="glk-t">${t}</span></div>`; }).filter(Boolean);
+    const st=glStatus(g,d.guides);
+    return `<div class="glkrij"><a class="glk-n" href="${g[2]}" target="_blank" rel="noopener" title="${String(g[0]).replace(/"/g,'&quot;')}">${m.naam}${m.jr?' '+m.jr:''}</a>${st?`<span class="gl-oud">${st.kort}</span>`:''}<span class="glk-t">${t}</span></div>`; }).filter(Boolean);
   if(!rijen.length) return '';
   return `<div class="glk"><div class="minikop">${NE('Plaats in de richtlijnen','Place in the guidelines')}</div>${rijen.join('')}</div>`;
 }
@@ -1888,7 +1919,7 @@ function renderCard(){
   if(pv){ const u='https://www.interventieoncologie.nl/kaart/'+current+'/';
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
-  document.getElementById('ov-guide').innerHTML=litHTML(d.guides,'guide');
+  renderRichtlijnen();
   renderLit(); renderVglKaart(); { const rk=document.getElementById('c-reskop'), heeftV=document.getElementById('sec-vgl').style.display!=='none', heeftR=(CARDS[current][lang].results||[]).length; rk.textContent=(heeftV&&heeftR)?NE('Overige uitkomsten','Other outcomes'):''; rk.style.display=(heeftV&&heeftR)?'':'none'; } renderVglSamenvatting(); renderPop(); renderSindsRichtlijn(); renderSecnav();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
@@ -1931,7 +1962,7 @@ function renderVerwant(){
 function renderSecnav(){
   const zicht=id=>{ const e=document.getElementById(id); return e&&e.style.display!=='none'; };
   const items=[['sec-pos',NE('Positie en kracht','Position and strength')],['sec-crit',NE('Wanneer geschikt','When suitable')],['sec-res',NE('Resultaten','Results')],
-    ['sec-alt',NE('Alternatieven','Alternatives')],['sec-gl',NE('Richtlijnen','Guidelines')],...(zicht('sec-rl')?[['sec-rl',NE('Sinds de richtlijn','Since the guideline')]]:[]),['sec-litall',NE('Literatuur','Literature')]];
+    ['sec-alt',NE('Alternatieven','Alternatives')],['sec-gl',NE('Richtlijnen','Guidelines')],['sec-litall',NE('Literatuur','Literature')]];
   document.getElementById('secnav').innerHTML=items.map(([id,t])=>
     `<a href="#" onclick="event.preventDefault();naarSectie('${id}')">${t}</a>`).join('');
 }
@@ -2529,7 +2560,7 @@ function renderPop(){
 }
 // Sinds de richtlijn: sterke studies op deze pagina die na het verschijnen van een richtlijn zijn gepubliceerd
 function renderSindsRichtlijn(){
-  const sec=document.getElementById('sec-rl'); if(!sec) return;
+  const sec=document.getElementById('sec-rl'); if(!sec) return; sec.style.display='none'; return;
   const d=CARDS[current]&&CARDS[current][lang]; if(!d){ sec.style.display='none'; return; }
   const STERK={rct3:1,rct:1,meta_rct:1,meta:1};
   const studies=litAlles().filter(x=>x.k!=='ongoing' && ((x.p[6]&&STERK[x.p[6].d])||(VGL&&vglVan(x.p[2]))));
