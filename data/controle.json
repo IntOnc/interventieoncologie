@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1910,
+  "paren": 1903,
   "nl_en_verschil": 19,
   "publicaties": 994,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
   "zonder_abstract": 386,
-  "regels": 229,
-  "regels_geen_abstract": 45,
+  "regels": 226,
+  "regels_geen_abstract": 43,
   "regels_bron_onbekend": 28,
-  "regels_geverifieerd": 76,
+  "regels_geverifieerd": 75,
   "regels_niet_herleid": 71,
   "regels_zonder_getal": 9
  },
@@ -883,13 +883,17 @@
    "soort": "regel_getal",
    "kaart": "pve",
    "veld": "results[4]",
-   "id": "471642b6a8",
+   "id": "169d0b3676",
    "bron": "Liver regeneration after portal and hepatic vein embolization improves overall survival co",
    "url": "https://doi.org/10.1093/bjs/znae087",
    "niet_in_abstract": [
-    "90"
+    "22",
+    "43",
+    "86",
+    "90",
+    "96"
    ],
-   "tekst": "PVE/HVE (DRAGON 1, prospectieve eenarmige trial in 43 centra, colorectale levermetastasen): geen mortaliteit door de embolisatie, resectie bij 90% (86 van 96), maar 90-dagenmortaliteit na resectie 8% "
+   "tekst": "Dubbele-vene-embolisatie: in DRAGON 1 (43 centra) resectie bij 86 van 96, maar 90-dagensterfte na de resectie 8% en leverfalen graad B/C 22% (DRAGON 1, Lancet Reg Health Eur 2025)."
   },
   {
    "soort": "nl_en_getal",
