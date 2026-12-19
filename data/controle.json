@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1921,
+  "paren": 1904,
   "nl_en_verschil": 19,
   "publicaties": 931,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 323,
-  "regels": 263,
-  "regels_geen_abstract": 51,
-  "regels_bron_onbekend": 56,
-  "regels_geverifieerd": 86,
+  "regels": 254,
+  "regels_geen_abstract": 50,
+  "regels_bron_onbekend": 52,
+  "regels_geverifieerd": 82,
   "regels_niet_herleid": 56,
   "regels_zonder_getal": 14
  },
@@ -2264,87 +2264,52 @@
   {
    "soort": "regel_getal",
    "kaart": "leverperfusie",
-   "veld": "results[1]",
-   "id": "1d4c2cbeeb",
-   "bron": "Efficacy and Safety of the Melphalan/Hepatic Delivery System in Patients with Unresectable",
-   "url": "https://link.springer.com/article/10.1245/s10434-024-15293-x",
-   "niet_in_abstract": [
-    "14.5",
-    "18.5",
-    "27.5",
-    "3.3",
-    "9.1",
-    "9.4"
-   ],
-   "tekst": "FOCUS, gerandomiseerde arm (40 tegen 32 behandelde patiënten): objectieve respons 27,5% tegen 9,4%, ziektecontrole 80,0% tegen 46,9%, progressievrije overleving 9,1 tegen 3,3 maanden en totale overlev"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "leverperfusie",
-   "veld": "results[4]",
-   "id": "c2c2d8dc02",
+   "veld": "results[0]",
+   "id": "d56b93588c",
    "bron": "Percutaneous Hepatic Perfusion with Melphalan in Patients with Unresectable Ocular Melanom",
    "url": "https://doi.org/10.1245/s10434-020-08741-x",
    "niet_in_abstract": [
-    "20",
-    "47"
+    "36.3"
    ],
-   "tekst": "Europese praktijkseries laten hogere responspercentages zien dan de trial: 47% tot 72% met een mediane overleving van 14,9 tot 29,1 maanden. In de gepoolde Nederlands-Duitse analyse (101 patiënten, LU"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "leverperfusie",
-   "veld": "results[5]",
-   "id": "efd7f5a507",
-   "tekst": "Tegenover de chirurgische variant (meta-analyse, 8 studies, 292 patiënten): geen verschil in overleving (17,3 tegen 17,1 maanden; p=0,366) of progressievrije ov"
+   "tekst": "Respons: 36,3% in de eenarmige FOCUS-populatie (91 behandelde patiënten), met een mediane responsduur van 14 maanden (Zager et al., Ann Surg Oncol 2024); 72% in de prospectieve LUMC-studie met twee pe"
   },
   {
    "soort": "regel_getal",
    "kaart": "leverperfusie",
-   "veld": "results[6]",
-   "id": "c3fe309a3b",
-   "bron": "Selective Internal Radiotherapy (SIRT) and Chemosaturation Percutaneous Hepatic Perfusion ",
-   "url": "https://doi.org/10.3390/cancers15204942",
+   "veld": "results[1]",
+   "id": "6878b3986d",
+   "bron": "Overall survival after treatment for metastatic uveal melanoma: a systematic review and me",
+   "url": "https://doi.org/10.1097/CMR.0000000000000575",
    "niet_in_abstract": [
-    "24.9",
-    "25.1"
+    "20.5"
    ],
-   "tekst": "Tegenover radio-embolisatie (SIRT) geven twee retrospectieve vergelijkingen een wisselend beeld: in een multicentrische studie (55 tegen 51 patiënten) een mediane totale overleving van 24,9 tegen 25,1"
+   "tekst": "Overleving: mediaan 20,5 maanden in FOCUS (Zager et al., Ann Surg Oncol 2024), 20,0 maanden in vier Europese centra (101 patiënten; Tong et al., CVIR 2022) en 19,1 maanden in de LUMC-studie (Meijer et"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[7]",
-   "id": "714c386f1d",
-   "tekst": "Toxiciteit is aanzienlijk: graad 3 of 4 bijwerkingen bij 81,1% in FOCUS, met trombopenie graad 3-4 bij 54,7%, leukopenie bij 33,7%, anemie bij 32,6% en neutrope"
+   "veld": "results[2]",
+   "id": "dc96f85370",
+   "tekst": "Tumorlast: respons 51,1% tegen 22,2% en mediane overleving 26,7 tegen 15,4 maanden bij lage tegen hoge tumorlast (beide p=0,008); bij normaal tegen verhoogd LDH"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "leverperfusie",
+   "veld": "results[3]",
+   "id": "2ca246a911",
+   "bron": "Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan",
+   "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
+   "niet_in_abstract": [
+    "51.2"
+   ],
+   "tekst": "Veiligheid: ernstige bijwerkingen bij 51,2%, vooral beenmergsuppressie (gerandomiseerde FOCUS-arm, Ann Surg Oncol 2025); geen behandelingsgerelateerde sterfte in FOCUS en 30-daagse mortaliteit 1,1% in"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[8]",
-   "id": "7c953a4c90",
-   "tekst": "Peroperatief is het een hemodynamisch ingrijpende procedure: na ballonocclusie trad hypotensie op bij 85% van de procedures en kreeg 100% noradrenaline, met een"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "leverperfusie",
-   "veld": "results[9]",
-   "id": "baafe14d92",
-   "tekst": "Behandelingsgerelateerde sterfte is met de tweedegeneratiefilter laag: nul in FOCUS (95 patiënten) en in meerdere series, met 1,1% tot 2,1% periprocedurele mort"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "leverperfusie",
-   "veld": "results[10]",
-   "id": "64bc047c43",
-   "tekst": "Het toevoegen van immuuntherapie werkt wel: in de Nederlandse CHOPIN-trial (76 patiënten, LUMC) gaf percutane leverperfusie met ipilimumab en nivolumab een 1-ja"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "leverperfusie",
-   "veld": "results[11]",
-   "id": "9320d48e56",
-   "tekst": "De systemische maatstaf werkt precies andersom: tebentafusp gaf een objectieve respons van slechts 9,1% tegen 4,8% en een progressievrije overleving van 3,3 teg"
+   "veld": "results[4]",
+   "id": "7b9c6178ea",
+   "tekst": "Herstel: na 21 dagen waren 12 van 15 scores voor kwaliteit van leven terug op het uitgangsniveau; vermoeidheid, fysiek en rolfunctioneren nog niet (24 patiënten"
   },
   {
    "soort": "samenvatting_getal",
