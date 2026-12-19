@@ -2,14 +2,14 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1714,
+  "paren": 1717,
   "nl_en_verschil": 17,
-  "publicaties": 618,
+  "publicaties": 620,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 303,
-  "regels": 307,
-  "regels_bron_onbekend": 103,
+  "zonder_abstract": 305,
+  "regels": 308,
+  "regels_bron_onbekend": 104,
   "regels_zonder_getal": 28,
   "regels_geen_abstract": 110,
   "regels_niet_herleid": 19,
@@ -2142,13 +2142,20 @@
    "soort": "regel_zonder_bron",
    "kaart": "lymfe-interventies",
    "veld": "results[1]",
+   "id": "dabf0a95c5",
+   "tekst": "Embolisatie tegen thoracoscopische ligatie bij chylothorax na oesofagectomie (Japans landelijk cohort, propensity score matching, 312 tegen 167): eerste ingreep"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "lymfe-interventies",
+   "veld": "results[2]",
    "id": "be5ec9d067",
    "tekst": "Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd "
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "lymfe-interventies",
-   "veld": "results[2]",
+   "veld": "results[3]",
    "id": "99b7946451",
    "tekst": "Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met "
   },
@@ -2277,12 +2284,6 @@
    "kaart": "conduit-enkelj",
    "nieuwste": 202501,
    "maanden": 23
-  },
-  {
-   "soort": "verouderd",
-   "kaart": "lymfe-interventies",
-   "nieuwste": 202406,
-   "maanden": 30
   }
  ]
 }

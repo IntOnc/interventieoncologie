@@ -2,7 +2,7 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 103,
+  "bron_onbekend": 104,
   "zonder_getal": 28,
   "geen_abstract": 110,
   "niet_herleid": 19,
@@ -8113,9 +8113,34 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "be5ec9d067",
+   "id": "dabf0a95c5",
    "kaart": "lymfe-interventies",
    "regel": 1,
+   "tekst_nl": "Embolisatie tegen thoracoscopische ligatie bij chylothorax na oesofagectomie (Japans landelijk cohort, propensity score matching, 312 tegen 167): eerste ingreep vaker geslaagd na ligatie (OR 6,13; 95%-BI 3,25 tot 11,55), opname na de ingreep 14,8 dagen korter en lagere opnamekosten; administratieve gegevens zonder lekproductie of technisch succes (Surg Oncol 2025).",
+   "tekst_en": "Embolization versus thoracoscopic ligation for chylothorax after oesophagectomy (Japanese nationwide cohort, propensity score matching, 312 versus 167): first intervention more often successful after ligation (OR 6.13; 95% CI 3.25 to 11.55), post-interventional stay 14.8 days shorter and lower hospitalization cost; administrative data without leak output or technical success (Surg Oncol 2025).",
+   "soort": "opname",
+   "tijdstip": [
+    "14,8 dagen"
+   ],
+   "kerngetallen": [
+    "6.13",
+    "14.8"
+   ],
+   "getallen": [
+    "312",
+    "167",
+    "6.13",
+    "95",
+    "3.25",
+    "11.55",
+    "14.8"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "be5ec9d067",
+   "kaart": "lymfe-interventies",
+   "regel": 2,
    "tekst_nl": "Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd lek (CVIR 2018, n=31).",
    "tekst_en": "Refractory chylous ascites: ascites resolved after embolization in 9 of 11 patients with a visible leak (82%); success 76% with versus 21% without a localized leak (CVIR 2018, n=31).",
    "soort": "overig",
@@ -8139,7 +8164,7 @@
   {
    "id": "99b7946451",
    "kaart": "lymfe-interventies",
-   "regel": 2,
+   "regel": 3,
    "tekst_nl": "Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met een kleinere kans op succes wanneer herhaalprocedures nodig waren (OR 0,16; p=0,012) (JVIR 2024).",
    "tekst_en": "Chylous ascites after oncological surgery (n=39): intranodal lymphangiography technically successful in 98% and embolization in 92%; clinical success in 56%, with lower odds of success when repeat procedures were needed (OR 0.16; p=0.012) (JVIR 2024).",
    "soort": "technisch",
@@ -8162,7 +8187,7 @@
   {
    "id": "a880403ec2",
    "kaart": "lymfe-interventies",
-   "regel": 3,
+   "regel": 4,
    "tekst_nl": "Ernstige complicaties zijn zeldzaam (in beide series één geval).",
    "tekst_en": "Major complications are rare (one case in each series).",
    "soort": "veiligheid",
