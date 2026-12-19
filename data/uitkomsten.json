@@ -2,7 +2,7 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 106,
+  "bron_onbekend": 107,
   "zonder_getal": 28,
   "geen_abstract": 119,
   "niet_herleid": 19,
@@ -1231,9 +1231,38 @@
    "status": "geen_abstract"
   },
   {
-   "id": "79e5196a23",
+   "id": "ed92276be3",
    "kaart": "hcc-ablatie",
    "regel": 6,
+   "tekst_nl": "Thermale ablatie tegen SBRT bij onbehandeld HCC zonder vaatinvasie (retrospectief, multicentrisch in de Verenigde Staten, 642 patienten met 786 laesies, mediane grootte 2,1 cm, inverse probability-weging): na SBRT minder lokale progressie (aHR 0,30; 95% BI 0,15 tot 0,60), maar vaker leverfunctieverlies na 3 maanden (aOR 2,31) en een hogere sterfte (aHR 2,04; p<0,0001); de auteurs noemen restconfounding en selectie als mogelijke verklaring (Hepatol Commun 2023).",
+   "tekst_en": "Thermal ablation versus SBRT for treatment-naive HCC without vascular invasion (retrospective, multicentre in the United States, 642 patients with 786 lesions, median size 2.1 cm, inverse probability weighting): less local progression after SBRT (aHR 0.30; 95% CI 0.15 to 0.60), but more liver dysfunction at 3 months (aOR 2.31) and higher mortality (aHR 2.04; p<0.0001); the authors cite residual confounding and selection as possible explanations (Hepatol Commun 2023).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "3 maanden"
+   ],
+   "kerngetallen": [
+    "0.3",
+    "2.04"
+   ],
+   "getallen": [
+    "642",
+    "786",
+    "2.1",
+    "0.3",
+    "95",
+    "0.15",
+    "0.6",
+    "3",
+    "2.31",
+    "2.04",
+    "0.0001"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "79e5196a23",
+   "kaart": "hcc-ablatie",
+   "regel": 7,
    "tekst_nl": "IRE tegen SBRT bij een solitair HCC tot 5 cm (retrospectieve studie in vijf centra, 315 patienten, propensity-matching): minder lokaal recidief na 3 jaar na IRE (14,2% tegen 30,5%; HR 0,31; p=0,001), ook bij perivasculaire tumoren, zonder verschil in totale overleving (HR 0,76; p=0,529); de lokale controle na SBRT was lager dan in eerdere studies (Xu et al., JHEP Rep 2026).",
    "tekst_en": "IRE versus SBRT for a solitary HCC up to 5 cm (retrospective study in five centres, 315 patients, propensity matching): less local recurrence at 3 years after IRE (14.2% versus 30.5%; HR 0.31; p=0.001), also in perivascular tumours, with no difference in overall survival (HR 0.76; p=0.529); local control after SBRT was lower than in earlier studies (Xu et al., JHEP Rep 2026).",
    "soort": "lokale_controle",
@@ -1260,7 +1289,7 @@
   {
    "id": "9754a5aff1",
    "kaart": "hcc-ablatie",
-   "regel": 7,
+   "regel": 8,
    "tekst_nl": "Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
    "tekst_en": "Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006).",
    "soort": "overig",
@@ -1272,7 +1301,7 @@
   {
    "id": "d20abdd234",
    "kaart": "hcc-ablatie",
-   "regel": 8,
+   "regel": 9,
    "tekst_nl": "Resectie tegen RFA bij HCC van 3 cm of kleiner (meta-analyse, 25 studies, 10.322 patienten): minder complicaties en kortere opname na RFA, en bij tumoren van 2 cm of kleiner vergelijkbare 3-jaarsoverleving en recidiefvrije overleving; over de hele groep betere 5-jaarsoverleving na resectie (HR 0,70; 95% BI 0,62 tot 0,79), waarbij selectie in niet-gerandomiseerde vergelijkingen een deel van het verschil kan verklaren (Dai et al., Syst Rev 2026).",
    "tekst_en": "Resection versus RFA for HCC of 3 cm or smaller (meta-analysis, 25 studies, 10,322 patients): fewer complications and shorter stay after RFA, and for tumours of 2 cm or smaller comparable 3-year overall and recurrence-free survival; across the whole group better 5-year survival after resection (HR 0.70; 95% CI 0.62 to 0.79), where selection in non-randomised comparisons may explain part of the difference (Dai et al., Syst Rev 2026).",
    "soort": "opname",
@@ -1308,7 +1337,7 @@
   {
    "id": "cd522dae6c",
    "kaart": "hcc-ablatie",
-   "regel": 9,
+   "regel": 10,
    "tekst_nl": "Resectie tegen RFA bij een solitair HCC van 3 cm of kleiner (meta-analyse, 39 studies, 6356 patienten): in de twee gerandomiseerde trials geen verschil in totale overleving, in de cohortstudies betere totale overleving na resectie (HR 0,80; 95% BI 0,68 tot 0,93), ook bij tumoren van 2 cm of kleiner (HR 0,73; 95% BI 0,54 tot 0,97); dat voordeel steunt alleen op niet-gerandomiseerde vergelijkingen (Yang et al., Int J Surg 2025).",
    "tekst_en": "Resection versus RFA for a solitary HCC of 3 cm or less (meta-analysis, 39 studies, 6356 patients): no difference in overall survival in the two randomised trials, better overall survival after resection in the cohort studies (HR 0.80; 95% CI 0.68 to 0.93), also for tumours of 2 cm or less (HR 0.73; 95% CI 0.54 to 0.97); this advantage rests only on non-randomised comparisons (Yang et al., Int J Surg 2025).",
    "soort": "overleving",
@@ -1343,7 +1372,7 @@
   {
    "id": "aaa9d97c9d",
    "kaart": "hcc-ablatie",
-   "regel": 10,
+   "regel": 11,
    "tekst_nl": "Multibipolaire RFA tegen resectie binnen Milaan (Franse multicentrische cohortstudie, 1040 patienten, propensity-matching): tegen open resectie gelijke totale overleving (HR 1,05; p=0,853) met minder ernstige complicaties en lagere mortaliteit na RFA (RR 2,58 en 4,51 voor open resectie); laparoscopische resectie gaf betere totale overleving dan RFA (HR 0,57; p=0,01), met meer ernstige complicaties (RR 2,61) (Hobeika et al., Liver Int 2026).",
    "tekst_en": "Multibipolar RFA versus resection within Milan (French multicentre cohort study, 1040 patients, propensity matching): against open resection similar overall survival (HR 1.05; p=0.853) with fewer severe adverse events and lower mortality after RFA (RR 2.58 and 4.51 for open resection); laparoscopic resection gave better overall survival than RFA (HR 0.57; p=0.01), with more severe adverse events (RR 2.61) (Hobeika et al., Liver Int 2026).",
    "soort": "veiligheid",
@@ -1375,7 +1404,7 @@
   {
    "id": "da2429a754",
    "kaart": "hcc-ablatie",
-   "regel": 11,
+   "regel": 12,
    "tekst_nl": "Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%; HR 1,08; p=0,727) en recidiefvrije overleving (HR 1,08; p=0,579), met minder complicaties na microwave (24,6% tegen 35,3%; p=0,032) (Qi et al., Eur J Surg Oncol 2026).",
    "tekst_en": "Microwave versus resection within Milan (retrospective multicentre study, 668 patients, propensity matching): similar 5-year overall survival (66.9% versus 70.1%; HR 1.08; p=0.727) and recurrence-free survival (HR 1.08; p=0.579), with fewer complications after microwave (24.6% versus 35.3%; p=0.032) (Qi et al., Eur J Surg Oncol 2026).",
    "soort": "veiligheid",
@@ -1404,7 +1433,7 @@
   {
    "id": "fc21e20c2c",
    "kaart": "hcc-ablatie",
-   "regel": 12,
+   "regel": 13,
    "tekst_nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patienten, RFA of microwave, tot drie tumoren van 5 cm of kleiner) majeure complicaties (SIR-graad C tot E) bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde 90-dagenmortaliteit bij 1 van de 4149 patienten, zonder verschil tussen RFA en microwave (3,21% tegen 2,65%; p=0,41) (Doppelt et al., Radiology 2026).",
    "tekst_en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave, up to three tumours of 5 cm or smaller) major adverse events (SIR grade C to E) in 3.0% (95% CI 2.50 to 3.67) and 90-day procedure-related mortality in 1 of 4149 patients, with no difference between RFA and microwave (3.21% versus 2.65%; p=0.41) (Doppelt et al., Radiology 2026).",
    "soort": "veiligheid",
@@ -1442,7 +1471,7 @@
   {
    "id": "b2c04bd6c7",
    "kaart": "hcc-ablatie",
-   "regel": 13,
+   "regel": 14,
    "tekst_nl": "Bij een klein laat recidief van HCC (gerandomiseerde trial, 210 patienten): TACE plus RFA tegen resectie 5-jaarsoverleving 69% tegen 76% (HR 1,34; 95% BI 0,81 tot 2,23; p=0,26), met minder complicaties na TACE-RFA (24% tegen 41%; p=0,01) (Zhang et al., Radiology 2025).",
    "tekst_en": "For a small late recurrence of HCC (randomised trial, 210 patients): TACE plus RFA versus resection 5-year overall survival 69% versus 76% (HR 1.34; 95% CI 0.81 to 2.23; p=0.26), with fewer complications after TACE-RFA (24% versus 41%; p=0.01) (Zhang et al., Radiology 2025).",
    "soort": "veiligheid",
