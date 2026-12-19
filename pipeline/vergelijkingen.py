@@ -67,8 +67,9 @@ LABEL = {
     'gastrostomie': ('Radiologische gastrostomie', 'Radiological gastrostomy'), 'pleura': ('Pleurakatheter of pleurodese', 'Pleural catheter or pleurodesis'),
     'neurolyse': ('Neurolyse', 'Neurolysis'), 'chirurgie': ('Chirurgie', 'Surgery'), 'radiotherapie': ('Radiotherapie / SBRT', 'Radiotherapy / SBRT'),
     'systemisch': ('Systemische therapie', 'Systemic therapy'), 'conservatief': ('Conservatief of sham', 'Conservative or sham'),
+    'biopsie': ('Beeldgeleide naaldbiopsie', 'Image-guided needle biopsy'),  # alleen via vergelijkingen-correcties, niet automatisch
 }
-IR = ABL | {'tare', 'tace', 'tae', 'hai', 'php', 'pve', 'lvd', 'cement', 'ect', 'drainage', 'gastrostomie', 'pleura', 'neurolyse'}
+IR = ABL | {'tare', 'tace', 'tae', 'hai', 'php', 'pve', 'lvd', 'cement', 'ect', 'drainage', 'gastrostomie', 'pleura', 'neurolyse', 'biopsie'}
 VERSUS = re.compile(r'\b(versus|vs\.?|compared (with|to)|comparison|comparing|or)\b|\btegen(over)?\b|\bvergele', re.I)
 EXPLICIET = re.compile(r'\b(versus|vs\.?|compared (with|to)|comparison of|comparing)\b', re.I)
 COMBI = re.compile(r'with or without|alone or with|or with|plus|combined with|combined liver||in combination|combination (therapy|with)|adjuvant|add-on|'
