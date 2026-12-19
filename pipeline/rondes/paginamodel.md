@@ -1,6 +1,6 @@
 # Inhaalslag paginamodel (tijdelijk)
 
-Doel: elke behandelpagina op het niveau van de voorbeeldpagina `crc-ablatie`. Eén pagina per run, grondig.
+Doel: elke behandelpagina op het niveau van de voorbeeldpagina `crc-ablatie`. Zes pagina's per run, elk door een eigen werker, grondig.
 Lees eerst `gemeenschappelijk.md` en in `pipeline/redactiegids.md` de secties "Opbouw van een behandelpagina:
 één feit, één plek", "Kernboodschap en 'Kracht van IR': geen overlap", "Toon: voorzichtig waar het bewijs dat is",
 "Plaats in de richtlijnen" en "Kritische beoordeling". Lees in `kaarten.md` de sectie `vgl_sam`. Bekijk daarna
@@ -12,7 +12,25 @@ Neem in `pipeline/paginamodel.json`, in deze volgorde:
 1. de eerste pagina met `"status": "af"` zonder `"opzet2": true`: die krijgt alleen stap 5 (omzetten naar de nieuwe
    opzet), plus wat daarvoor nodig is;
 2. anders de eerste pagina met `"status": "open"`: alle stappen, met stap 5 als afsluiting.
-Werk alleen aan die pagina. De inhaalslag is pas klaar (`klaar: true`) als elke pagina `af` is én `opzet2: true` heeft.
+Neem zo de eerste **zes** pagina's (minder als er minder over zijn). De inhaalslag is pas klaar (`klaar: true`) als elke pagina `af` is én `opzet2: true` heeft.
+
+## Zes werkers per run (parallel)
+
+Kenneth wil alle pagina's snel in de nieuwe opzet (19-12-2026). Jij bent de coördinator.
+1. Kloon zoals de opdracht zegt. Kies de zes pagina's (zie hierboven).
+2. Maak per werker een eigen kopie van de kloon: `cp -a <kloon> /tmp/werker1` tot en met `/tmp/werker6` (de push-URL
+   zit in de kopie; zet het token nergens anders neer en geef het nooit door in een opdracht aan een werker).
+3. Start de werkers tegelijk met de Agent-tool (subagent_type general-purpose, op de achtergrond). Geef elke werker:
+   zijn map, zijn ene pagina, en de opdracht om `pipeline/rondes/gemeenschappelijk.md` en dit bestand uit te voeren
+   voor alleen die pagina (een pagina `af`: alleen stap 5; een pagina `open`: alle stappen en dan stap 5), te
+   publiceren met `python3 pipeline/veilig_publiceren.py`, en terug te melden: wat er gewijzigd is, welke ongunstige
+   studie zichtbaar staat, wat niet te onderbouwen was, en eventuele CONFLICTEN of fouten. Een werker raakt alleen
+   zijn eigen pagina aan, in `paginamodel.json` alleen zijn eigen regel, en start zelf geen werkers.
+4. Wacht tot alle werkers klaar zijn. Haal `main` opnieuw op en controleer per pagina: `lay: 2` in beide talen,
+   `python3 pipeline/omvang.py` zonder overschrijding, en dat elke vergelijking met een RCT, meta-analyse of
+   gecorrigeerd cohort een `vgl_sam` heeft. Herstel wat ontbreekt en publiceer.
+5. Is de Agent-tool niet beschikbaar, doe dan één pagina zelf en noem dat in de melding.
+Kwaliteit gaat voor snelheid: een werker die een getal niet bij de bron of op de pagina kan terugvinden, laat het weg.
 
 ## Stappen
 
@@ -115,3 +133,14 @@ Elke uitspraak met een getal heeft eerste auteur, tijdschrift en jaar tussen haa
 herkent (zoals op de voorbeeldpagina's). Gebruik alleen getallen die al op de pagina staan of die je bij de bron
 naleest. Controleer na afloop met `python3 pipeline/omvang.py` en zet in `paginamodel.json` `"opzet2": true`.
 Laat `results`, `vgl_res` en de literatuur intact.
+
+Extra bij stap 5 (geleerd op `lymfocele` en `bot-consolidatie`, bekijk die als voorbeeld bij dun bewijs of een
+palliatieve behandeling; zie ook de redactiegids "Nieuwe opzet bij dun bewijs"):
+- Een vergelijking als object kent naast `o`, `p`, `l`, `b` ook `f` (pijn en functie) en `h` (heringrepen). Gebruik
+  wat bij de behandeling past; bij palliatieve behandelingen meestal `f`, `h` en `b`.
+- Verschijnt een vergelijkingsblok niet, dan herkent `data/vergelijkingen.json` de studie niet als vergelijking: leg
+  haar vast in `pipeline/vergelijkingen-correcties.json` (`vs`, `reden`, `door`) en draai `python3 pipeline/vergelijkingen.py`.
+  De sleutel van `vgl_sam` is familie(a)|familie(b), bijvoorbeeld `cement|chirurgie`.
+- Vul bij literatuurrijen zonder eerste auteur de auteur aan (veld 6) na controle bij de bron, zodat de verwijzing klikbaar is.
+- `centrum` blijft onaangeroerd; de site toont het zelf onder de voordelen.
+- Geen richtlijn op de pagina: dat onderdeel verdwijnt vanzelf; maak geen `nl_regel`.

@@ -33,7 +33,7 @@ Controleer geen item dat in de afgelopen 30 dagen al in `pipeline/steekproef.jso
   `results`) en op tekst die door twee rondes over elkaar heen is geschreven.
 
 ## 2b. Eerlijke selectie (pagina's in de nieuwe opzet, `lay: 2`)
-Kies elke dag één pagina met `lay: 2` (de langst niet gecontroleerde; houd dat bij in `pipeline/steekproef.json`) en
+Kies elke dag drie pagina's met `lay: 2` (eerst de nog nooit gecontroleerde, dan de langst niet gecontroleerde; houd dat bij in `pipeline/steekproef.json`) en
 toets of de zichtbare selectie eerlijk is. Leg de zichtbare tekst (`bl`, `sterk.kort`, `regels`, en `k` per
 vergelijking) naast de volledige literatuur en `vgl_res` van de pagina:
 - Staat de sterkste ongunstige studie (RCT, meta-analyse of groot gecorrigeerd cohort) zichtbaar, in de conclusie
