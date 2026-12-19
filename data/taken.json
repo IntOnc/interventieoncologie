@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1132,
+  "totaal": 1127,
   "per_prioriteit": {
    "1": 72,
-   "2": 800,
-   "3": 260
+   "2": 797,
+   "3": 258
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 91,
-   "nl_en_verschil": 17,
+   "nl_en_verschil": 14,
    "belasting_invullen": 40,
    "bron_koppelen": 105,
    "getal_toevoegen": 32,
-   "verouderd": 9
+   "verouderd": 7
   }
  },
  "taken": [
@@ -10517,22 +10517,6 @@
    "veld": "core[3]"
   },
   {
-   "id": "3f2031f498",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "gastrostomie",
-   "wat": "results[4]: getallen verschillen tussen NL ['51.2'] en EN [].",
-   "veld": "results[4]"
-  },
-  {
-   "id": "ba1a57388f",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "gastrostomie",
-   "wat": "core[3]: getallen verschillen tussen NL ['51.2'] en EN [].",
-   "veld": "core[3]"
-  },
-  {
    "id": "508ad19b56",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -10555,14 +10539,6 @@
    "kaart": "hcc-tare",
    "wat": "core[8]: getallen verschillen tussen NL [] en EN ['3'].",
    "veld": "core[8]"
-  },
-  {
-   "id": "7f3b620613",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tare",
-   "wat": "latest[13]: getallen verschillen tussen NL ['1', '2'] en EN [].",
-   "veld": "latest[13]"
   },
   {
    "id": "c4c78cb3e7",
@@ -11269,7 +11245,7 @@
    "veld": "results[3]"
   },
   {
-   "id": "388f39503e",
+   "id": "66d50774fc",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "gastrostomie",
@@ -12659,20 +12635,6 @@
    "prioriteit": 3,
    "soort": "verouderd",
    "kaart": "conduit-enkelj",
-   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
-  },
-  {
-   "id": "e2c6fc6de1",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "crc-ire",
-   "wat": "Nieuwste publicatie is 24 maanden oud (202412)."
-  },
-  {
-   "id": "8ad94c8284",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "desmoid-cryo",
    "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
   },
   {
