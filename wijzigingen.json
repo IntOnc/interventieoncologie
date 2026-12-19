@@ -3,6 +3,132 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "tekst",
+   "wat": "Radio-embolisatie (TARE / Y-90) bij colorectale levermetastasen",
+   "velden": [
+    "crit",
+    "results",
+    "pos"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Effect of Primary Tumor Side on Survival Outcomes in Untreated Patients With Metastatic Colorectal Cancer When Selective Internal Radiation Therapy Is Added to Chemotherapy: Combined Analysis of Two Randomized Controlled Studies",
+     "bron": "https://doi.org/10.1016/j.clcc.2018.06.001"
+    },
+    {
+     "wat": "Analysis of a National Programme for Selective Internal Radiation Therapy for Colorectal Cancer Liver Metastases",
+     "bron": "https://doi.org/10.1016/j.clon.2018.09.002"
+    },
+    {
+     "wat": "To 1000 Gy and back again: a systematic review on dose-response evaluation in selective internal radiation therapy for primary and secondary liver cancer",
+     "bron": "https://doi.org/10.1007/s00259-021-05340-0"
+    },
+    {
+     "wat": "Hepatic Artery Infusion Chemotherapy Compared to Transarterial Radioembolization For Unresectable Colorectal Liver Metastases",
+     "bron": "https://doi.org/10.1097/sla.0000000000006851"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Niet-resectabele, leverdominante of lever-only colorectale levermetastasen die niet in aanmerking komen voor resectie of thermale ablatie. • Meestal tweede lijn of later, of als salvage bij chemorefractaire ziekte; de Nederlandse richtlijn noemt radio-embolisatie expliciet als salvage-optie. • Voldoende leverfunctie en beperkte extrahepatische ziekte; de EANM-richtlijn tolereert tot 5 pulmonale noduli of één extra metastaselokalisatie. • Verplichte voorbereiding met MAA-mapping, dosimetrie en beoordeling van de lung shunt; streefdosis voor de tumor 150 tot 200 Gy en maximaal 75 Gy naar gezond parenchym. • Beoordeling in een hepatobiliair MDO; NICE beperkt gebruik bij chemotherapie-geschikte patiënten tot studieverband.",
+      "en": "Unresectable, liver-dominant or liver-only colorectal liver metastases not amenable to resection or thermal ablation. • Usually second line or later, or as salvage in chemorefractory disease; the Dutch guideline explicitly names radioembolisation as a salvage option. • Preserved liver function and limited extrahepatic disease; the EANM guideline tolerates up to 5 pulmonary nodules or one additional metastatic site. • Mandatory work-up with MAA mapping, dosimetry and lung shunt assessment; target tumour dose 150 to 200 Gy and a maximum of 75 Gy to normal parenchyma. • Hepatobiliary tumour board assessment; NICE restricts use in chemotherapy-eligible patients to research."
+     },
+     "nieuw": {
+      "nl": "Niet-resectabele, leverdominante of lever-only colorectale levermetastasen die niet in aanmerking komen voor resectie of thermale ablatie. • Meestal tweede lijn of later, of als salvage bij chemorefractaire ziekte; de Nederlandse richtlijn noemt radio-embolisatie expliciet als salvage-optie. • Voldoende leverfunctie en beperkte extrahepatische ziekte; de EANM-richtlijn tolereert tot 5 pulmonale noduli of één extra metastaselokalisatie. • Verplichte voorbereiding met MAA-mapping, dosimetrie en beoordeling van de lung shunt; bij glasmicrosferen streefdosis voor de tumor 150 tot 200 Gy en maximaal 75 Gy naar gezond parenchym. • Beoordeling in een hepatobiliair MDO; NICE beperkt gebruik bij chemotherapie-geschikte patiënten tot studieverband.",
+      "en": "Unresectable, liver-dominant or liver-only colorectal liver metastases not amenable to resection or thermal ablation. • Usually second line or later, or as salvage in chemorefractory disease; the Dutch guideline explicitly names radioembolisation as a salvage option. • Preserved liver function and limited extrahepatic disease; the EANM guideline tolerates up to 5 pulmonary nodules or one additional metastatic site. • Mandatory work-up with MAA mapping, dosimetry and lung shunt assessment; with glass microspheres a target tumour dose of 150 to 200 Gy and a maximum of 75 Gy to normal parenchyma. • Hepatobiliary tumour board assessment; NICE restricts use in chemotherapy-eligible patients to research."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "EPOCH (fase 3, tweede lijn, 428 patiënten): progressievrije overleving 8,0 tegen 7,2 maanden (HR 0,69; 95% BI 0,54-0,88; p=0,0013) en hepatische progressievrije overleving 9,1 tegen 7,2 maanden (HR 0,59; 95% BI 0,46-0,77; p&lt;0,0001), met een objectieve respons van 34,0% tegen 21,1% (p=0,0019). • Diezelfde trial: mediane totale overleving 14,0 tegen 14,4 maanden in het nadeel van TARE (HR 1,07; 95% BI 0,86-1,32; p=0,72). Graad 3 of hoger bijwerkingen 68,4% tegen 49,3%. • Gecombineerde analyse van FOXFIRE, SIRFLOX en FOXFIRE-Global (1103 patiënten, eerste lijn): totale overleving 22,6 tegen 23,3 maanden (HR 1,04; 95% BI 0,90-1,19; p=0,61), ook in de lever-only subgroep geen verschil (HR 1,00; p=0,96). Lever-specifieke progressievrije overleving wel beter (HR 0,51; 95% BI 0,43-0,62; p&lt;0,0001). • In diezelfde analyse steeg het resectiepercentage niet (17% tegen 16%; p=0,67), en waren ernstige bijwerkingen 54% tegen 43% met 8 tegen 3 behandelingsgerelateerde sterfgevallen. • Salvage bij chemorefractaire ziekte (systematische review, 20 studies, 979 patiënten): partiële respons 31%, mediane tijd tot intrahepatische progressie 9 maanden en mediane overleving 12 maanden (Saxena et al., J Cancer Res Clin Oncol 2014). • Toxiciteit in het prospectieve CIRT-register (1027 patiënten, waarvan 237 met colorectale levermetastasen): radio-embolisatie-geïnduceerde leverziekte 1,3% en gastro-intestinale ulceratie graad 3 of hoger 0,4% (Maleux et al., CVIR 2023). Gastroduodenale ulceratie kwam in een gemengd cohort bij 3,2% voor, met stase tijdens injectie als sterkste risicofactor (Lam e…",
+      "en": "EPOCH (phase 3, second line, 428 patients): progression-free survival 8.0 versus 7.2 months (HR 0.69; 95% CI 0.54-0.88; p=0.0013) and hepatic progression-free survival 9.1 versus 7.2 months (HR 0.59; 95% CI 0.46-0.77; p&lt;0.0001), with objective response 34.0% versus 21.1% (p=0.0019). • The same trial: median overall survival 14.0 versus 14.4 months, numerically against TARE (HR 1.07; 95% CI 0.86-1.32; p=0.72). Grade 3 or higher adverse events 68.4% versus 49.3%. • Combined analysis of FOXFIRE, SIRFLOX and FOXFIRE-Global (1103 patients, first line): overall survival 22.6 versus 23.3 months (HR 1.04; 95% CI 0.90-1.19; p=0.61), with no difference in the liver-only subgroup either (HR 1.00; p=0.96). Liver-specific progression-free survival did improve (HR 0.51; 95% CI 0.43-0.62; p&lt;0.0001). • In that analysis the resection rate did not rise (17% versus 16%; p=0.67), and serious adverse events were 54% versus 43% with 8 versus 3 treatment-related deaths. • Salvage in chemorefractory disease (systematic review, 20 studies, 979 patients): partial response 31%, median time to intrahepatic progression 9 months and median overall survival 12 months (Saxena et al., J Cancer Res Clin Oncol 2014). • Toxicity in the prospective CIRT registry (1027 patients, of whom 237 with colorectal liver metastases): radioembolisation-induced liver disease 1.3% and grade 3 or higher gastrointestinal ulceration 0.4% (Maleux et al., CVIR 2023). Gastroduodenal ulceration occurred in 3.2% of a mixed cohort, with stasis during injection the strongest risk factor (Lam et al., CVIR 2013)."
+     },
+     "nieuw": {
+      "nl": "EPOCH (fase 3, tweede lijn, 428 patiënten): progressievrije overleving 8,0 tegen 7,2 maanden (HR 0,69; 95% BI 0,54-0,88; p=0,0013) en hepatische progressievrije overleving 9,1 tegen 7,2 maanden (HR 0,59; 95% BI 0,46-0,77; p&lt;0,0001), met een objectieve respons van 34,0% tegen 21,1% (p=0,0019). • Diezelfde trial: mediane totale overleving 14,0 tegen 14,4 maanden in het nadeel van TARE (HR 1,07; 95% BI 0,86-1,32; p=0,72). Graad 3 of hoger bijwerkingen 68,4% tegen 49,3%. • Gecombineerde analyse van FOXFIRE, SIRFLOX en FOXFIRE-Global (1103 patiënten, eerste lijn): totale overleving 22,6 tegen 23,3 maanden (HR 1,04; 95% BI 0,90-1,19; p=0,61), ook in de lever-only subgroep geen verschil (HR 1,00; p=0,96). Lever-specifieke progressievrije overleving wel beter (HR 0,51; 95% BI 0,43-0,62; p&lt;0,0001). • In diezelfde analyse steeg het resectiepercentage niet (17% tegen 16%; p=0,67), en waren ernstige bijwerkingen 54% tegen 43% met 8 tegen 3 behandelingsgerelateerde sterfgevallen. • Rechtszijdige primaire tumor: in een gecombineerde analyse van SIRFLOX en FOXFIRE-Global (739 patiënten) langere totale overleving met SIRT bij de 179 patiënten met een rechtszijdige primaire tumor, 22,0 tegen 17,1 maanden (HR 0,641; p=0,008; interactietest p=0,002), niet bij een linkszijdige tumor (24,6 tegen 26,6 maanden; HR 1,120; p=0,264). Een subgroepbevinding, hypothesevormend en niet prospectief bevestigd (Gibbs et al., Clin Colorectal Cancer 2018). • Salvage bij chemorefractaire ziekte (systematische review, 20 studies, 979 patiënten): partiële respons 31%, mediane tijd tot intrahepatische progr…",
+      "en": "EPOCH (phase 3, second line, 428 patients): progression-free survival 8.0 versus 7.2 months (HR 0.69; 95% CI 0.54-0.88; p=0.0013) and hepatic progression-free survival 9.1 versus 7.2 months (HR 0.59; 95% CI 0.46-0.77; p&lt;0.0001), with objective response 34.0% versus 21.1% (p=0.0019). • The same trial: median overall survival 14.0 versus 14.4 months, numerically against TARE (HR 1.07; 95% CI 0.86-1.32; p=0.72). Grade 3 or higher adverse events 68.4% versus 49.3%. • Combined analysis of FOXFIRE, SIRFLOX and FOXFIRE-Global (1103 patients, first line): overall survival 22.6 versus 23.3 months (HR 1.04; 95% CI 0.90-1.19; p=0.61), with no difference in the liver-only subgroup either (HR 1.00; p=0.96). Liver-specific progression-free survival did improve (HR 0.51; 95% CI 0.43-0.62; p&lt;0.0001). • In that analysis the resection rate did not rise (17% versus 16%; p=0.67), and serious adverse events were 54% versus 43% with 8 versus 3 treatment-related deaths. • Right-sided primary tumour: in a combined analysis of SIRFLOX and FOXFIRE-Global (739 patients) overall survival was longer with SIRT in the 179 patients with a right-sided primary tumour, 22.0 versus 17.1 months (HR 0.641; p=0.008; interaction test p=0.002), but not with a left-sided tumour (24.6 versus 26.6 months; HR 1.120; p=0.264). A subgroup finding, hypothesis-generating and not prospectively confirmed (Gibbs et al., Clin Colorectal Cancer 2018). • Salvage in chemorefractory disease (systematic review, 20 studies, 979 patients): partial response 31%, median time to intrahepatic progression 9 months and median overal…"
+     }
+    },
+    {
+     "veld": "pos",
+     "oud": {
+      "nl": "Tweede- of latere lijn bij leverdominante ziekte. De Nederlandse richtlijn noemt radio-embolisatie als optie voor levermetastasen die niet in aanmerking komen voor resectie of thermale ablatie, en expliciet als salvage therapie. NICE beperkt gebruik bij chemotherapie-geschikte patiënten tot onderzoeksverband. • Niet-resectabele, leverdominante ziekte met behouden leverfunctie. Geen tumorgrootte-grens, maar wel een dosisgrens: streef 150 tot 200 Gy naar de tumor en maximaal 75 Gy naar gezond parenchym; boven een tumordosis van 400 Gy was de 1-jaars lokale progressievrije overleving 68,6% tegen 14,3% daaronder. • Tegenover chemotherapie alleen: geen overlevingswinst in drie fase 3-trials. Tweede lijn 14,0 tegen 14,4 maanden (HR 1,07; p=0,72) en eerste lijn 22,6 tegen 23,3 maanden (HR 1,04; p=0,61), ook niet in de lever-only subgroep (HR 1,00). Wat wel verbetert is lever-specifieke controle (HR 0,51 tot 0,59) en respons (34,0% tegen 21,1%), tegen meer toxiciteit (graad 3 of hoger 68,4% tegen 49,3%).",
+      "en": "Second line or later in liver-dominant disease. The Dutch guideline lists radioembolisation as an option for liver metastases not amenable to resection or thermal ablation, and explicitly as salvage therapy. NICE restricts use in chemotherapy-eligible patients to research. • Unresectable, liver-dominant disease with preserved liver function. No tumour size threshold, but a dose threshold: target 150 to 200 Gy to the tumour and a maximum of 75 Gy to normal parenchyma; above a tumour dose of 400 Gy, 1-year local progression-free survival was 68.6% versus 14.3% below it. • Against chemotherapy alone: no survival benefit in three phase 3 trials. Second line 14.0 versus 14.4 months (HR 1.07; p=0.72) and first line 22.6 versus 23.3 months (HR 1.04; p=0.61), not even in the liver-only subgroup (HR 1.00). What does improve is liver-specific control (HR 0.51 to 0.59) and response (34.0% versus 21.1%), at the cost of more toxicity (grade 3 or higher 68.4% versus 49.3%)."
+     },
+     "nieuw": {
+      "nl": "Tweede- of latere lijn bij leverdominante ziekte. De Nederlandse richtlijn noemt radio-embolisatie als optie voor levermetastasen die niet in aanmerking komen voor resectie of thermale ablatie, en expliciet als salvage therapie. NICE beperkt gebruik bij chemotherapie-geschikte patiënten tot onderzoeksverband. • Niet-resectabele, leverdominante ziekte met behouden leverfunctie. Geen tumorgrootte-grens, maar wel een dosisgrens: streef bij glasmicrosferen 150 tot 200 Gy naar de tumor en maximaal 75 Gy naar gezond parenchym; boven een tumordosis van 400 Gy was de 1-jaars lokale progressievrije overleving 68,6% tegen 14,3% daaronder. • Tegenover chemotherapie alleen: geen overlevingswinst in drie fase 3-trials. Tweede lijn 14,0 tegen 14,4 maanden (HR 1,07; p=0,72) en eerste lijn 22,6 tegen 23,3 maanden (HR 1,04; p=0,61), ook niet in de lever-only subgroep (HR 1,00). Wat wel verbetert is lever-specifieke controle (HR 0,51 tot 0,59) en respons (34,0% tegen 21,1%), tegen meer toxiciteit (graad 3 of hoger 68,4% tegen 49,3%).",
+      "en": "Second line or later in liver-dominant disease. The Dutch guideline lists radioembolisation as an option for liver metastases not amenable to resection or thermal ablation, and explicitly as salvage therapy. NICE restricts use in chemotherapy-eligible patients to research. • Unresectable, liver-dominant disease with preserved liver function. No tumour size threshold, but a dose threshold: with glass microspheres, target 150 to 200 Gy to the tumour and a maximum of 75 Gy to normal parenchyma; above a tumour dose of 400 Gy, 1-year local progression-free survival was 68.6% versus 14.3% below it. • Against chemotherapy alone: no survival benefit in three phase 3 trials. Second line 14.0 versus 14.4 months (HR 1.07; p=0.72) and first line 22.6 versus 23.3 months (HR 1.04; p=0.61), not even in the liver-only subgroup (HR 1.00). What does improve is liver-specific control (HR 0.51 to 0.59) and response (34.0% versus 21.1%), at the cost of more toxicity (grade 3 or higher 68.4% versus 49.3%)."
+     }
+    }
+   ],
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Post-hoc analysis of adverse events during the EPOCH trial: reconsidering dosimetry",
+   "bron": "https://doi.org/10.1007/s00259-026-07948-6",
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Economic evaluations of radioembolization with yttrium-90 microspheres in liver metastases of colorectal cancer: a systematic review",
+   "bron": "https://doi.org/10.1186/s12876-023-02793-5",
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Hepatic Artery Infusion Chemotherapy Compared to Transarterial Radioembolization For Unresectable Colorectal Liver Metastases",
+   "bron": "https://doi.org/10.1097/sla.0000000000006851",
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "To 1000 Gy and back again: a systematic review on dose-response evaluation in selective internal radiation therapy for primary and secondary liver cancer",
+   "bron": "https://doi.org/10.1007/s00259-021-05340-0",
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Analysis of a National Programme for Selective Internal Radiation Therapy for Colorectal Cancer Liver Metastases",
+   "bron": "https://doi.org/10.1016/j.clon.2018.09.002",
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-tare",
+   "kort": "TARE CRLM",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Effect of Primary Tumor Side on Survival Outcomes in Untreated Patients With Metastatic Colorectal Cancer When Selective Internal Radiation Therapy Is Added to Chemotherapy: Combined Analysis of Two Randomized Controlled Studies",
+   "bron": "https://doi.org/10.1016/j.clcc.2018.06.001",
+   "reden": "Archiefronde: crc-tare 40 beoordeeld, 6 opgenomen (HAI tegen TARE, zijde primaire tumor, NHS CtE, dosis-respons, kosten, EPOCH-veiligheid), 6 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "rcc-ablatie",
    "kort": "Ablatie nier",
    "type": "tekst",
@@ -6787,76 +6913,6 @@
    "wat": "BCLC strategy for prognosis prediction and treatment recommendations: The 2026 update",
    "bron": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)02571-1/fulltext",
    "reden": "Nieuwe startpagina: zoeken voorop, nieuwste publicaties over alle kaarten"
-  },
-  {
-   "datum": "2026-07-27",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "richtlijn",
-   "lijst": "guides",
-   "wat": "BCLC strategy for prognosis prediction and treatment recommendations: The 2026 update",
-   "bron": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)02571-1/fulltext",
-   "reden": "Nieuwe startpagina: zoeken voorop, nieuwste publicaties over alle kaarten"
-  },
-  {
-   "datum": "2026-07-27",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Ultra-hypofractionated stereotactic ablative body radiotherapy for primary renal cell carcinoma: 5-year outcomes from a pooled analysis of the FASTRACK trials",
-   "bron": "https://doi.org/10.1016/S1470-2045(26)00170-1",
-   "reden": "Nieuwe startpagina: zoeken voorop, nieuwste publicaties over alle kaarten"
-  },
-  {
-   "datum": "2026-07-27",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Sequencing Ablation and Systemic Therapy in Colorectal Liver Oligometastases: An Upfront versus Delayed Approach Nationwide Analysis",
-   "bron": "https://pubs.rsna.org/doi/10.1148/radiol.251003",
-   "reden": "Nieuwe startpagina: zoeken voorop, nieuwste publicaties over alle kaarten"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Tract cauterisation by microwave ablation following percutaneous biopsy of intraabdominal tumour in children",
-   "bron": "https://link.springer.com/article/10.1007/s44343-025-00015-1",
-   "reden": "CVIR Oncology volledig doorgelicht, 11 artikelen toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "bc-lever",
-   "kort": "Mamma levermeta",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Nab-paclitaxel in conventional trans arterial chemoembolization for breast cancer liver metastasis: it is time to add new drugs to TACE",
-   "bron": "https://link.springer.com/article/10.1007/s44343-025-00006-2",
-   "reden": "CVIR Oncology volledig doorgelicht, 11 artikelen toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "bc-lever",
-   "kort": "Mamma levermeta",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Transarterial radioembolization for liver metastases of non-colorectal origin: safety and effectiveness results from the prospective multicenter CIRSE registry for SIR-spheres therapy (CIRT)",
-   "bron": "https://link.springer.com/article/10.1007/s44343-026-00039-1",
-   "reden": "CVIR Oncology volledig doorgelicht, 11 artikelen toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "bot-ablatie",
-   "kort": "Ablatie bot",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided ablation of musculoskeletal tumors",
-   "bron": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
-   "reden": "CVIR Oncology volledig doorgelicht, 11 artikelen toegevoegd"
   }
  ]
 }
