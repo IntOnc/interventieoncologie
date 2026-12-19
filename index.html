@@ -1823,7 +1823,7 @@ function glKortHTML(d){
     if(!t) return '';
     t=t.charAt(0).toUpperCase()+t.slice(1);
     const st=glStatus(g,d.guides);
-    return `<div class="glkrij"><a class="glk-n" href="${g[2]}" target="_blank" rel="noopener" title="${String(g[0]).replace(/"/g,'&quot;')}">${m.naam}${m.jr?' '+m.jr:''}</a>${st?`<span class="gl-oud">${st.kort}</span>`:''}<span class="glk-t">${t}</span></div>`; }).filter(Boolean);
+    return `<div class="glkrij"><a class="glk-n" href="${g[2]}" target="_blank" rel="noopener" title="${String(g[0]).replace(/"/g,'&quot;')}">${m.naam}${m.jr?' '+m.jr:''}${st?`<span class="gl-oud">${st.kort}</span>`:''}</a><span class="glk-t">${t}</span></div>`; }).filter(Boolean);
   if(!rijen.length) return '';
   return `<div class="glk"><div class="minikop">${NE('Plaats in de richtlijnen','Place in the guidelines')}</div>${rijen.join('')}</div>`;
 }
