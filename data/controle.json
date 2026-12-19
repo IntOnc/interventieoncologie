@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1964,
+  "paren": 1967,
   "nl_en_verschil": 19,
-  "publicaties": 851,
+  "publicaties": 854,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
-  "zonder_abstract": 243,
+  "zonder_abstract": 246,
   "regels": 319,
-  "regels_geen_abstract": 51,
+  "regels_geen_abstract": 52,
   "regels_bron_onbekend": 89,
   "regels_zonder_getal": 16,
   "regels_geverifieerd": 118,
-  "regels_niet_herleid": 45
+  "regels_niet_herleid": 44
  },
  "bevindingen": [
   {
@@ -603,19 +603,6 @@
    "veld": "results[13]",
    "id": "da2429a754",
    "tekst": "Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "hcc-ablatie",
-   "veld": "results[16]",
-   "id": "b2c04bd6c7",
-   "bron": "Stereotactic Microwave Ablation of Early-Stage Hepatocellular Carcinoma in Patients with T",
-   "url": "https://link.springer.com/article/10.1007/s00270-026-04522-3",
-   "niet_in_abstract": [
-    "69",
-    "76"
-   ],
-   "tekst": "Bij een klein laat recidief van HCC (gerandomiseerde trial, 210 patienten): TACE plus RFA tegen resectie 5-jaarsoverleving 69% tegen 76% (HR 1,34; 95% BI 0,81 tot 2,23; p=0,26), met minder complicatie"
   },
   {
    "soort": "nl_en_getal",
