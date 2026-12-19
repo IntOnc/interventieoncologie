@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1967,
+  "paren": 1955,
   "nl_en_verschil": 19,
   "publicaties": 931,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 323,
-  "regels": 283,
+  "regels": 278,
   "regels_geen_abstract": 53,
-  "regels_bron_onbekend": 71,
+  "regels_bron_onbekend": 67,
   "regels_zonder_getal": 15,
-  "regels_geverifieerd": 96,
-  "regels_niet_herleid": 48
+  "regels_geverifieerd": 90,
+  "regels_niet_herleid": 53
  },
  "bevindingen": [
   {
@@ -2114,32 +2114,79 @@
    "van": 4
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "conduit-enkelj",
    "veld": "results[0]",
-   "id": "666f7fc8ab",
-   "tekst": "Incidentie bij ileumconduit specifiek (systematische review, 3 studies): 9,6% na open cystectomie (78 van 809), 12,4% na robotgeassisteerd met extracorporele di"
+   "id": "9dfc768736",
+   "bron": "External-internal nephro-uretero-ileal stents in patients with an ileal conduit: long-term",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15028433/",
+   "niet_in_abstract": [
+    "22",
+    "44",
+    "49",
+    "56",
+    "61",
+    "89.8",
+    "91.8"
+   ],
+   "tekst": "Plaatsing en klinisch succes: technisch 91,8% (56 van 61 nieren) en klinisch 89,8% (44 van 49 patiënten) over gemiddeld 22 maanden (Alago et al., AJR 2008); succes 94,7% over mediaan 26,6 maanden, met"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "conduit-enkelj",
    "veld": "results[1]",
-   "id": "623ba9fb21",
-   "tekst": "Populatiegegevens (5816 patiënten, BladderBaSe): cumulatieve incidentie van een strictuur waarvoor interventie nodig was 5,6% na 1 jaar, 8,4% na 2 jaar en 19,7%"
+   "id": "0a0a929cd0",
+   "bron": "Retrograde transileal conduit stent placement for obstructed uropathy: success of primary ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/",
+   "niet_in_abstract": [
+    "13",
+    "15"
+   ],
+   "tekst": "Zonder nefrostomie en bij wissel: primaire retrograde drainage via het urostoma lukte bij 13 van 15 pogingen (Soliman et al., Clin Radiol 2022); technisch succes 90% (18 van 20) bij primaire plaatsing"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "conduit-enkelj",
    "veld": "results[2]",
-   "id": "3c0e982279",
-   "tekst": "Presentatie is vroeg en links: mediane tijd tot diagnose 3 tot 9 maanden in de conduitseries, met 75% binnen 2 jaar; links 53 tot 63%, rechts 20 tot 29% en bila"
+   "id": "25642760ba",
+   "bron": "Retrograde transileal conduit stent placement for obstructed uropathy: success of primary ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/",
+   "niet_in_abstract": [
+    "0012",
+    "0023",
+    "0032",
+    "8.2"
+   ],
+   "tekst": "Veiligheid en wat het moeilijk maakt: geen majeure complicaties, uitgestelde complicaties bij 8,2%, vooral door encrustatie (Alago et al., AJR 2008). Encrustatie op eerdere CT (p=0,012), een conduit l"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "conduit-enkelj",
-   "veld": "results[9]",
-   "id": "314468cb1f",
-   "tekst": "Chirurgische reïmplantatie is de duurzame oplossing: robotgeassisteerd gepoold succes 91,7% met recidief 7,1% en Clavien 3 of hoger bij 9,5% (9 studies, 277 pat"
+   "veld": "results[3]",
+   "id": "de9a6ff7fa",
+   "bron": "Treating benign ureteroenteric strictures: 27-year experience comparing endourological tec",
+   "url": "https://link.springer.com/article/10.1007/s00345-018-2475-4",
+   "niet_in_abstract": [
+    "18",
+    "46",
+    "86",
+    "91"
+   ],
+   "tekst": "Genezen met endo-urologische behandeling: 26% tegen 91% na open revisie, bij stricturen langer dan 1 cm 6% tegen 86% (Schondorf et al., J Urol 2013); doorgankelijkheid op 60 maanden 27% tegen 69% (van"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "conduit-enkelj",
+   "veld": "results[5]",
+   "id": "0830e819ae",
+   "bron": "Lessons from 151 ureteral reimplantations for postcystectomy ureteroenteric strictures: A ",
+   "url": "https://doi.org/10.1016/j.urolonc.2016.10.005",
+   "niet_in_abstract": [
+    "7.1",
+    "9.5",
+    "91.7"
+   ],
+   "tekst": "Reïmplantatie: robotgeassisteerd 91,7% succes, recidief 7,1% en Clavien 3 of hoger 9,5% (Ramadan et al., J Robot Surg 2025); open 93,4% succes per ureter, met complicaties binnen 90 dagen bij 48% en m"
   },
   {
    "soort": "samenvatting_getal",

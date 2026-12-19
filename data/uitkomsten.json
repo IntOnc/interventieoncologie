@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 53,
-  "bron_onbekend": 71,
+  "bron_onbekend": 67,
   "zonder_getal": 15,
-  "geverifieerd": 96,
-  "niet_herleid": 48
+  "geverifieerd": 90,
+  "niet_herleid": 53
  },
  "records": [
   {
@@ -6122,114 +6122,25 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "666f7fc8ab",
+   "id": "9dfc768736",
    "kaart": "conduit-enkelj",
    "regel": 0,
-   "tekst_nl": "Incidentie bij ileumconduit specifiek (systematische review, 3 studies): 9,6% na open cystectomie (78 van 809), 12,4% na robotgeassisteerd met extracorporele diversie (104 van 839) en 15% met intracorporele diversie (77 van 507); totaal 11,85% (McNicholas et al., J Robot Surg 2024).",
-   "tekst_en": "Incidence in ileal conduit specifically (systematic review, 3 studies): 9.6% after open cystectomy (78 of 809), 12.4% after robot-assisted with extracorporeal diversion (104 of 839) and 15% with intracorporeal diversion (77 of 507); total 11.85% (McNicholas et al., J Robot Surg 2024).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [
-    "9.6",
-    "12.4",
-    "15"
-   ],
-   "getallen": [
-    "3",
-    "9.6",
-    "78",
-    "809",
-    "12.4",
-    "104",
-    "839",
-    "15",
-    "77",
-    "507",
-    "11.85"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "623ba9fb21",
-   "kaart": "conduit-enkelj",
-   "regel": 1,
-   "tekst_nl": "Populatiegegevens (5816 patiënten, BladderBaSe): cumulatieve incidentie van een strictuur waarvoor interventie nodig was 5,6% na 1 jaar, 8,4% na 2 jaar en 19,7% over 17 jaar; hydronefrose met of zonder interventie 30,4% na 17 jaar (Magnusson et al., Scand J Urol 2021).",
-   "tekst_en": "Population data (5816 patients, BladderBaSe): cumulative incidence of a stricture requiring intervention 5.6% at 1 year, 8.4% at 2 years and 19.7% over 17 years; hydronephrosis with or without intervention 30.4% at 17 years (Magnusson et al., Scand J Urol 2021).",
+   "tekst_nl": "Plaatsing en klinisch succes: technisch 91,8% (56 van 61 nieren) en klinisch 89,8% (44 van 49 patiënten) over gemiddeld 22 maanden (Alago et al., AJR 2008); succes 94,7% over mediaan 26,6 maanden, met de stent als definitieve behandeling bij 75% (Tal et al., Urology 2004).",
+   "tekst_en": "Placement and clinical success: technical 91.8% (56 of 61 kidneys) and clinical 89.8% (44 of 49 patients) over a mean 22 months (Alago et al., AJR 2008); success 94.7% over a median 26.6 months, with the stent as definitive treatment in 75% (Tal et al., Urology 2004).",
    "soort": "overig",
    "tijdstip": [
-    "1 jaar",
-    "2 jaar",
-    "17 jaar",
-    "17 jaar"
-   ],
-   "kerngetallen": [
-    "5.6",
-    "1",
-    "8.4",
-    "2",
-    "19.7",
-    "17"
-   ],
-   "getallen": [
-    "5816",
-    "5.6",
-    "1",
-    "8.4",
-    "2",
-    "19.7",
-    "17",
-    "30.4",
-    "17"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "3c0e982279",
-   "kaart": "conduit-enkelj",
-   "regel": 2,
-   "tekst_nl": "Presentatie is vroeg en links: mediane tijd tot diagnose 3 tot 9 maanden in de conduitseries, met 75% binnen 2 jaar; links 53 tot 63%, rechts 20 tot 29% en bilateraal 8 tot 23%, verklaard door de langere mobilisatie van de linker ureter onder het sigmoïdmesenterium en het daarbij horende risico op distale ischemie.",
-   "tekst_en": "Presentation is early and left-sided: median time to diagnosis 3 to 9 months across the conduit series, with 75% within 2 years; left 53 to 63%, right 20 to 29% and bilateral 8 to 23%, explained by the longer mobilisation of the left ureter under the sigmoid mesentery and the resulting risk of distal ischaemia.",
-   "soort": "overig",
-   "tijdstip": [
-    "9 maanden",
-    "2 jaar"
-   ],
-   "kerngetallen": [
-    "3",
-    "9",
-    "53",
-    "63"
-   ],
-   "getallen": [
-    "3",
-    "9",
-    "75",
-    "2",
-    "53",
-    "63",
-    "20",
-    "29",
-    "8",
-    "23"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "0c3c51f4c5",
-   "kaart": "conduit-enkelj",
-   "regel": 3,
-   "tekst_nl": "De enkel-J als externe-interne nefro-uretero-ileale stent (16 patiënten, 18 nieren): succes 94,7% over een mediane follow-up van 26,6 maanden, zonder ernstige complicaties tijdens de procedure of de follow-up (Tal et al., Urology 2004). De auteurs melden dat de stent bij ongeveer 75% als definitieve behandeling diende en chirurgische revisie voorkwam; dat percentage kon ik niet in een tweede bron nagaan.",
-   "tekst_en": "The single-J as an external-internal nephro-uretero-ileal stent (16 patients, 18 renal units): success 94.7% over a median follow-up of 26.6 months, with no serious complications during the procedure or follow-up (Tal et al., Urology 2004). The authors report that the stent served as definitive treatment in about 75%, avoiding surgical revision; that percentage could not be confirmed in a second source.",
-   "soort": "veiligheid",
-   "tijdstip": [
+    "22 maanden",
     "26,6 maanden"
    ],
-   "kerngetallen": [
-    "94.7"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "16",
-    "18",
+    "91.8",
+    "56",
+    "61",
+    "89.8",
+    "44",
+    "49",
+    "22",
     "94.7",
     "26.6",
     "75"
@@ -6242,65 +6153,61 @@
     "opzet": "retro",
     "n": 16
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "4906dfba30",
-   "kaart": "conduit-enkelj",
-   "regel": 4,
-   "tekst_nl": "Grootste serie (49 patiënten, 61 nieren): technisch succes 91,8% (56 van 61) en klinisch succes 89,8% (44 van 49), gedefinieerd als verdwijnen van creatininestijging, urosepsis en pijn, over een gemiddelde follow-up van 22 maanden; geen majeure complicaties, uitgestelde complicaties bij 8,2% en dan meestal door encrustatie (Alago et al., AJR 2008).",
-   "tekst_en": "Largest series (49 patients, 61 renal units): technical success 91.8% (56 of 61) and clinical success 89.8% (44 of 49), defined as resolution of creatinine elevation, urosepsis and pain, over a mean follow-up of 22 months; no major complications, delayed complications in 8.2% and then mostly from encrustation (Alago et al., AJR 2008).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "22 maanden"
-   ],
-   "kerngetallen": [
-    "91.8",
-    "89.8",
-    "8.2"
-   ],
-   "getallen": [
+   "niet_in_abstract": [
+    "22",
+    "44",
     "49",
-    "61",
-    "91.8",
     "56",
     "61",
     "89.8",
-    "44",
-    "49",
-    "22",
-    "8.2"
+    "91.8"
    ],
-   "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/18941097",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/18941097/",
-    "titel": "Placement of transileal conduit retrograde nephroureteral stents in patients with ureteral obstruction after cystectomy: technique and outcome",
-    "lijst": "core",
-    "opzet": "retro",
-    "n": 49
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "niet_herleid"
   },
   {
-   "id": "16bcfc2042",
+   "id": "0a0a929cd0",
    "kaart": "conduit-enkelj",
-   "regel": 5,
-   "tekst_nl": "Primaire plaatsing tegenover wissel (35 patiënten, 20 primaire en 70 wisselstents): technisch succes 90% bij primaire plaatsing en 100% bij wisselen. Voorspellers van een moeizame of falende procedure: geëncrusteerde stent op eerdere CT (p=0,012), conduitlengte boven 20 cm (p=0,023) en een conduitknik onder 90 graden (p=0,032) (Tapping et al., JVIR 2014).",
-   "tekst_en": "Primary placement versus exchange (35 patients, 20 primary and 70 exchange stents): technical success 90% at primary placement and 100% at exchange. Predictors of a difficult or failed procedure: encrusted stents on prior CT (p=0.012), conduit length above 20 cm (p=0.023) and a conduit kink under 90 degrees (p=0.032) (Tapping et al., JVIR 2014).",
-   "soort": "technisch",
+   "regel": 1,
+   "tekst_nl": "Zonder nefrostomie en bij wissel: primaire retrograde drainage via het urostoma lukte bij 13 van 15 pogingen (Soliman et al., Clin Radiol 2022); technisch succes 90% (18 van 20) bij primaire plaatsing en 100% (70 van 70) bij wissel (Tapping et al., JVIR 2014).",
+   "tekst_en": "Without nephrostomy and at exchange: primary retrograde drainage through the urostomy succeeded in 13 of 15 attempts (Soliman et al., Clin Radiol 2022); technical success 90% (18 of 20) for primary placement and 100% (70 of 70) for exchange (Tapping et al., JVIR 2014).",
+   "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [
-    "90",
-    "100"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "35",
-    "20",
-    "70",
+    "13",
+    "15",
     "90",
+    "18",
+    "20",
     "100",
+    "70",
+    "70"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/24698196",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/",
+    "titel": "Retrograde transileal conduit stent placement for obstructed uropathy: success of primary and exchange stent placement",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 35
+   },
+   "niet_in_abstract": [
+    "13",
+    "15"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "25642760ba",
+   "kaart": "conduit-enkelj",
+   "regel": 2,
+   "tekst_nl": "Veiligheid en wat het moeilijk maakt: geen majeure complicaties, uitgestelde complicaties bij 8,2%, vooral door encrustatie (Alago et al., AJR 2008). Encrustatie op eerdere CT (p=0,012), een conduit langer dan 20 cm (p=0,023) en een knik onder 90 graden (p=0,032) voorspelden falen (Tapping et al., JVIR 2014).",
+   "tekst_en": "Safety and what makes it difficult: no major complications, delayed complications in 8.2%, mostly from encrustation (Alago et al., AJR 2008). Encrustation on prior CT (p=0.012), a conduit longer than 20 cm (p=0.023) and a kink under 90 degrees (p=0.032) predicted failure (Tapping et al., JVIR 2014).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "8.2",
     "0012",
     "20",
     "0023",
@@ -6315,111 +6222,66 @@
     "opzet": "retro",
     "n": 35
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "0012",
+    "0023",
+    "0032",
+    "8.2"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "6c8bb8153a",
+   "id": "de9a6ff7fa",
    "kaart": "conduit-enkelj",
-   "regel": 6,
-   "tekst_nl": "Zonder nefrostomie: primaire retrograde drainage via de urostoma onder beeld- en endoscopiegeleiding lukte bij 13 van 15 pogingen (86,6%) bij 9 patiënten, waarna de auteurs stellen dat deze route bij iedere patiënt met een urostoma vóór een nefrostomie overwogen hoort te worden (Soliman et al., Clin Radiol 2022).",
-   "tekst_en": "Without a nephrostomy: primary retrograde drainage via the urostomy under image and endoscopy guidance succeeded in 13 of 15 attempts (86.6%) in 9 patients, after which the authors state that this route should be considered before percutaneous nephrostomy in every patient with a urostomy (Soliman et al., Clin Radiol 2022).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "13",
-    "15",
-    "86.6"
+   "regel": 3,
+   "tekst_nl": "Genezen met endo-urologische behandeling: 26% tegen 91% na open revisie, bij stricturen langer dan 1 cm 6% tegen 86% (Schondorf et al., J Urol 2013); doorgankelijkheid op 60 maanden 27% tegen 69% (van Son et al., World J Urol 2019); gepoold 46% over 18 retrospectieve studies (Lu et al., Front Surg 2021).",
+   "tekst_en": "Cure with endourological treatment: 26% versus 91% after open revision, for strictures longer than 1 cm 6% versus 86% (Schondorf et al., J Urol 2013); patency at 60 months 27% versus 69% (van Son et al., World J Urol 2019); pooled 46% across 18 retrospective studies (Lu et al., Front Surg 2021).",
+   "soort": "technisch",
+   "tijdstip": [
+    "60 maanden"
    ],
-   "getallen": [
-    "13",
-    "15",
-    "86.6",
-    "9"
-   ],
-   "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/35550302",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/35550302/",
-    "titel": "Primary retrograde urinary drainage using image and endoscopy guidance via urostomies",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 9
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "8a2d8a1ae1",
-   "kaart": "conduit-enkelj",
-   "regel": 7,
-   "tekst_nl": "Endo-urologische pogingen tot genezing van de strictuur lukken slecht: overall succes 26% (25 van 96) tegen 91% (32 van 35) na open revisie (p&lt;0,001), en bij stricturen langer dan 1 cm 6% (3 van 52) tegen 86% (19 van 22) (Schöndorf et al., J Urol 2013). Gepoold over 18 studies en 697 patiënten was het endoscopische succes 46%, bij stricturen tot 1 cm 43,5% en daarboven 19,8% (OR 8,65; 95% BI 3,53-21,21) (Lu et al., Front Surg 2021).",
-   "tekst_en": "Endourological attempts at cure of the stricture do poorly: overall success 26% (25 of 96) against 91% (32 of 35) after open revision (p&lt;0.001), and in strictures longer than 1 cm 6% (3 of 52) against 86% (19 of 22) (Schöndorf et al., J Urol 2013). Pooled across 18 studies and 697 patients, endoscopic success was 46%, in strictures up to 1 cm 43.5% and above that 19.8% (OR 8.65; 95% CI 3.53-21.21) (Lu et al., Front Surg 2021).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [
-    "26",
-    "91",
-    "6"
-   ],
+   "kerngetallen": [],
    "getallen": [
     "26",
-    "25",
-    "96",
     "91",
-    "32",
-    "35",
-    "0001",
     "1",
     "6",
-    "3",
-    "52",
     "86",
-    "19",
-    "22",
-    "18",
-    "697",
+    "60",
+    "27",
+    "69",
     "46",
-    "1",
-    "43.5",
-    "19.8",
-    "8.65",
-    "95",
-    "3.53",
-    "21.21"
+    "18"
    ],
    "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/23454401",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23454401/",
-    "titel": "Ureteroileal strictures after urinary diversion with an ileal segment: is there a place for endourological treatment at all?",
+    "sleutel": "link.springer.com/article/10.1007/s00345-018-2475-4",
+    "url": "https://link.springer.com/article/10.1007/s00345-018-2475-4",
+    "titel": "Treating benign ureteroenteric strictures: 27-year experience comparing endourological techniques with open surgical approach",
     "lijst": "core",
     "opzet": "retro",
-    "n": 74
+    "n": 161
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "18",
+    "46",
+    "86",
+    "91"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "0e9c4e2105",
+   "id": "1b03f57933",
    "kaart": "conduit-enkelj",
-   "regel": 8,
-   "tekst_nl": "Elke voltooide endo-urologische behandeling kost nierfunctie: 12,3 ml/min/1,73 m2 aan eGFR per behandeling (p=0,008), met een gemiddelde eGFR-daling van 28,1 ml/min/1,73 m2 over het beloop (Fransen van de Putte et al., Urol Int 2018). Chronische nierschade stadium 3 of hoger kwam voor bij 77,2% van de patiënten met een strictuur tegen 57,9% zonder (Yang et al., Transl Androl Urol 2020).",
-   "tekst_en": "Every completed endourological treatment costs kidney function: 12.3 mL/min/1.73 m2 of eGFR per treatment (p=0.008), with a mean eGFR decline of 28.1 mL/min/1.73 m2 over the course (Fransen van de Putte et al., Urol Int 2018). Chronic kidney disease stage 3 or worse occurred in 77.2% of patients with a stricture against 57.9% without (Yang et al., Transl Androl Urol 2020).",
+   "regel": 4,
+   "tekst_nl": "Nierfunctie: elke voltooide endo-urologische behandeling ging gepaard met 12,3 ml/min/1,73 m2 eGFR-verlies (p=0,008) (Fransen van de Putte et al., Urol Int 2018).",
+   "tekst_en": "Renal function: each completed endourological treatment was associated with 12.3 mL/min/1.73 m2 eGFR loss (p=0.008) (Fransen van de Putte et al., Urol Int 2018).",
    "soort": "overig",
    "tijdstip": [],
-   "kerngetallen": [
-    "12.3",
-    "1.73",
-    "77.2"
-   ],
+   "kerngetallen": [],
    "getallen": [
     "12.3",
     "1.73",
-    "0008",
-    "28.1",
-    "1.73",
-    "3",
-    "77.2",
-    "57.9"
+    "0008"
    ],
    "bron": {
     "sleutel": "karger.com/uin/article/100/1/18/305467/endo-urological-techniques-for-benign-uretero",
@@ -6432,92 +6294,41 @@
    "status": "geen_abstract"
   },
   {
-   "id": "314468cb1f",
+   "id": "0830e819ae",
    "kaart": "conduit-enkelj",
-   "regel": 9,
-   "tekst_nl": "Chirurgische reïmplantatie is de duurzame oplossing: robotgeassisteerd gepoold succes 91,7% met recidief 7,1% en Clavien 3 of hoger bij 9,5% (9 studies, 277 patiënten), en 84% strictuurvrij op 19 maanden in een multicentrische serie. Open revisie gaf 90% tegen 80% strictuurvrij maar met 30-daagse complicaties bij 70,6% tegen 37%, urineweginfectie 53% tegen 12% en Clavien 3 tot 4 bij 23,5% tegen 4,6%.",
-   "tekst_en": "Surgical reimplantation is the durable solution: robot-assisted pooled success 91.7% with recurrence 7.1% and Clavien 3 or higher in 9.5% (9 studies, 277 patients), and 84% stricture-free at 19 months in a multicentre series. Open revision gave 90% versus 80% stricture-free but with 30-day complications in 70.6% versus 37%, urinary tract infection 53% versus 12% and Clavien 3 to 4 in 23.5% versus 4.6%.",
-   "soort": "veiligheid",
+   "regel": 5,
+   "tekst_nl": "Reïmplantatie: robotgeassisteerd 91,7% succes, recidief 7,1% en Clavien 3 of hoger 9,5% (Ramadan et al., J Robot Surg 2025); open 93,4% succes per ureter, met complicaties binnen 90 dagen bij 48% en mediaan 6 dagen opname (Packiam et al., Urol Oncol 2017).",
+   "tekst_en": "Reimplantation: robot-assisted 91.7% success, recurrence 7.1% and Clavien 3 or higher 9.5% (Ramadan et al., J Robot Surg 2025); open 93.4% success per ureter, with 90-day complications in 48% and a median 6-day stay (Packiam et al., Urol Oncol 2017).",
+   "soort": "opname",
    "tijdstip": [
-    "19 maanden",
-    "30-daagse"
+    "90 dagen",
+    "6 dagen"
    ],
-   "kerngetallen": [
-    "91.7",
-    "70.6",
-    "37"
-   ],
+   "kerngetallen": [],
    "getallen": [
     "91.7",
     "7.1",
     "3",
     "9.5",
-    "9",
-    "277",
-    "84",
-    "19",
+    "93.4",
     "90",
-    "80",
-    "30",
-    "70.6",
-    "37",
-    "53",
-    "12",
-    "3",
-    "4",
-    "23.5",
-    "4.6"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "d913fbfeb3",
-   "kaart": "conduit-enkelj",
-   "regel": 10,
-   "tekst_nl": "Vergelijking endo-urologisch tegenover open revisie met complicaties erbij (76 patiënten, 161 procedures): 60-maands doorgankelijkheid 27% tegen 69% (p=0,003) en mediane doorgankelijkheid 5 tegen 15,5 maanden (p=0,014), maar opnameduur 2 tegen 14 dagen (p&lt;0,001) en complicaties 8% tegen 39% (p=0,528, niet significant). De eGFR verbeterde meer na open revisie (+17,0 tegen +8,1; p=0,024) (van Son et al., World J Urol 2019).",
-   "tekst_en": "Endourological versus open revision with complications included (76 patients, 161 procedures): 60-month patency 27% versus 69% (p=0.003) and median patency 5 versus 15.5 months (p=0.014), but hospital stay 2 versus 14 days (p&lt;0.001) and complications 8% versus 39% (p=0.528, not significant). eGFR improved more after open revision (+17.0 versus +8.1; p=0.024) (van Son et al., World J Urol 2019).",
-   "soort": "opname",
-   "tijdstip": [
-    "60-maands",
-    "15,5 maanden",
-    "14 dagen"
-   ],
-   "kerngetallen": [
-    "27",
-    "69",
-    "2",
-    "14"
-   ],
-   "getallen": [
-    "76",
-    "161",
-    "60",
-    "27",
-    "69",
-    "0003",
-    "5",
-    "15.5",
-    "0014",
-    "2",
-    "14",
-    "0001",
-    "8",
-    "39",
-    "0528",
-    "17",
-    "8.1",
-    "0024"
+    "48",
+    "6"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00345-018-2475-4",
-    "url": "https://link.springer.com/article/10.1007/s00345-018-2475-4",
-    "titel": "Treating benign ureteroenteric strictures: 27-year experience comparing endourological techniques with open surgical approach",
+    "sleutel": "doi.org/10.1016/j.urolonc.2016.10.005",
+    "url": "https://doi.org/10.1016/j.urolonc.2016.10.005",
+    "titel": "Lessons from 151 ureteral reimplantations for postcystectomy ureteroenteric strictures: A single-center experience over a decade",
     "lijst": "core",
     "opzet": "retro",
-    "n": 161
+    "n": 151
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "7.1",
+    "9.5",
+    "91.7"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "f5f96a03fd",

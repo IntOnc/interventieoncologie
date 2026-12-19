@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 728,
+  "totaal": 729,
   "per_prioriteit": {
    "1": 1,
-   "2": 478,
-   "3": 249
+   "2": 483,
+   "3": 245
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 166,
+   "getal_herleiden": 171,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 71,
+   "bron_koppelen": 67,
    "getal_toevoegen": 15,
    "verouderd": 4
   }
@@ -224,6 +224,56 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
+  },
+  {
+   "id": "49185aa1ce",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel: ['22', '44', '49', '56', '61', '89.8', '91.8'] staat niet in het abstract van 'External-internal nephro-uretero-ileal stents in patients with an ileal conduit: long-term'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15028433/",
+   "uitkomst": "9dfc768736"
+  },
+  {
+   "id": "d26082b9fa",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel: ['13', '15'] staat niet in het abstract van 'Retrograde transileal conduit stent placement for obstructed uropathy: success of primary '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/",
+   "uitkomst": "0a0a929cd0"
+  },
+  {
+   "id": "6be30c4aec",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel: ['0012', '0023', '0032', '8.2'] staat niet in het abstract van 'Retrograde transileal conduit stent placement for obstructed uropathy: success of primary '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/",
+   "uitkomst": "25642760ba"
+  },
+  {
+   "id": "ac5dff2e1c",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel: ['18', '46', '86', '91'] staat niet in het abstract van 'Treating benign ureteroenteric strictures: 27-year experience comparing endourological tec'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://link.springer.com/article/10.1007/s00345-018-2475-4",
+   "uitkomst": "de9a6ff7fa"
+  },
+  {
+   "id": "e71b9fec06",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "conduit-enkelj",
+   "wat": "Resultaatregel: ['7.1', '9.5', '91.7'] staat niet in het abstract van 'Lessons from 151 ureteral reimplantations for postcystectomy ureteroenteric strictures: A '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://doi.org/10.1016/j.urolonc.2016.10.005",
+   "uitkomst": "0830e819ae"
   },
   {
    "id": "f2900c5039",
@@ -6233,38 +6283,6 @@
    "kaart": "bot-consolidatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Percutane schroeffixatie van bekkenmetastasen (107 procedures bij 103 patiënten): complicaties bij 2,8% en radiografische consolidatie bij 85,1% van de patiënte",
    "veld": "results[2]"
-  },
-  {
-   "id": "5978ba16fa",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "conduit-enkelj",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Incidentie bij ileumconduit specifiek (systematische review, 3 studies): 9,6% na open cystectomie (78 van 809), 12,4% na robotgeassisteerd met extracorporele di",
-   "veld": "results[0]"
-  },
-  {
-   "id": "3ed0882a1f",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "conduit-enkelj",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Populatiegegevens (5816 patiënten, BladderBaSe): cumulatieve incidentie van een strictuur waarvoor interventie nodig was 5,6% na 1 jaar, 8,4% na 2 jaar en 19,7%",
-   "veld": "results[1]"
-  },
-  {
-   "id": "0299db1661",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "conduit-enkelj",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Presentatie is vroeg en links: mediane tijd tot diagnose 3 tot 9 maanden in de conduitseries, met 75% binnen 2 jaar; links 53 tot 63%, rechts 20 tot 29% en bila",
-   "veld": "results[2]"
-  },
-  {
-   "id": "827a40d5a8",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "conduit-enkelj",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Chirurgische reïmplantatie is de duurzame oplossing: robotgeassisteerd gepoold succes 91,7% met recidief 7,1% en Clavien 3 of hoger bij 9,5% (9 studies, 277 pat",
-   "veld": "results[9]"
   },
   {
    "id": "60af251de5",
