@@ -113,6 +113,23 @@ def samenvoegen(basis, wij, zij, pad, conflicten):
             if v is not WEG:
                 uit.append(v)
         return uit
+    if isinstance(wij, list) and isinstance(zij, list):
+        # Lijsten zonder unieke sleutel (bijv. gezien.json, waar één doi bij meerdere kaarten kan
+        # horen): samenvoegen als verzameling. Wat wij toevoegden komt erbij, wat wij weghaalden
+        # gaat eruit, de rest volgt main.
+        try:
+            d = lambda x: json.dumps(x, sort_keys=True, ensure_ascii=False)
+            B = set(map(d, b_lijst)); W = set(map(d, wij)); Z = set(map(d, zij))
+            weg = B - W
+            uit = [x for x in zij if d(x) not in weg]
+            gezien = set(map(d, uit))
+            for x in wij:
+                k = d(x)
+                if k not in B and k not in gezien:
+                    uit.append(x); gezien.add(k)
+            return uit
+        except TypeError:
+            pass
     conflicten.append('/'.join(pad))
     return zij
 
