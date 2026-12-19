@@ -60,11 +60,11 @@
   },
   {
    "id": "bc-lever",
-   "status": "open",
-   "datum": null,
-   "notities": "",
-   "voordelen": false,
-   "opzet2": false
+   "status": "af",
+   "datum": "2026-12-19",
+   "notities": "Richtlijnen: ESMO 2026 (volledige tekst via iris.uniupo.it) en NL-richtlijn Borstkanker (richtlijnendatabase, hoofdstuk en module chirurgie en radiotherapie) nagelezen; de NL-richtlijn heeft inmiddels een module oligometastasen (beeldvorming), dus de oude zin \"geen module locoregionale behandeling van metastasen\" is vervangen door wat aantoonbaar ontbreekt (levermetastasen, ablatie, TACE, TARE). ABC 6/7 (karger), CIRSE TACE-standaard (springer) en het SIR-consensuspanel waren niet te openen; hun gl_kort volgt het bestaande, al concrete standpunt. Opzet 2 (19 december): lay 2 met vier groepen (beperkte ziekte, radio-embolisatie, trans-arteriële chemotherapie, veiligheid en techniek) en een vgl_sam-object voor alle vier vergelijkingen (ablatie+systemisch, chirurgie+systemisch, TARE+systemisch tegen systemisch; TARE tegen TACE). In vergelijkingen-correcties.json: TriNetX-studie (J Clin Interv Radiol ISVIR 2025) als TARE tegen TACE (stond automatisch als TARE tegen systemisch), Bryce et al. als TARE+systemisch tegen systemisch, Rouientan et al. als geen vergelijking. Results van 11 naar 6 themaregels, lim van 8 naar 3, crit van 5 naar 3, alts van 6 naar 3. Weggehaald omdat de bron niet op de pagina staat: NRG-BR002 (negatieve gerandomiseerde trial van metastase-gerichte behandeling), DESTINY-Breast09 (40,7 maanden PFS) en de kleine vergelijking TACE tegen TARE (17 tegen 30 patiënten, Anticancer Res 2018); de ongunstige boodschap blijft via ABC-consensus, ESMO en res_noot. Literatuur: Cancers 2026 heeft als eerste auteur Ahmed (niet Fotiadis; archief, auteurslijst), auteur aangevuld bij Ahmed, Fendler en Feretis; bewijsgegevens hersteld (Vogl stond als rct, Tewes n=100 multicentrisch moet n=70 één centrum zijn, cmp weg bij Ahmed en Maes). Getallen van Sun et al. (HR 0,50) niet gebruikt: niet in het abstract in de repo. Voordelencheck: onderbouwd zijn weinig majeure complicaties na ablatie en het chemotherapievrije interval (Ahmed et al., zonder vergelijkingsarm); niet te onderbouwen met studies op de pagina: opnameduur, herstel, verdoving, kosten, orgaanbehoud, tijd tot systemische therapie tegenover resectie of SBRT. Geen kostenstudie gevonden (WebSearch leverde niets bruikbaars, MDPI-pagina niet te openen). Mogelijk ontbrekende sleutelstudies: NRG-BR002 (Chmura et al.), DESTINY-Breast09, meta-analyse RFA tegen leverresectie (J Zhejiang Univ Sci B 2018, met opnameduur), Sadot et al. (Ann Surg 2016, resectie of ablatie tegen systemisch), TACE tegen TARE (Anticancer Res 2018; Tomography 2025 systematische review), Y-90 propensity-gematcht (Proc Bayl Univ Med Cent 2026) en SIRT-umbrella review (Cancers 2026).",
+   "voordelen": true,
+   "opzet2": true
   },
   {
    "id": "long-ablatie",
