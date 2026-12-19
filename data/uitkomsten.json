@@ -3,8 +3,8 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "bron_onbekend": 106,
-  "zonder_getal": 29,
-  "geen_abstract": 109,
+  "zonder_getal": 28,
+  "geen_abstract": 112,
   "niet_herleid": 19,
   "geverifieerd": 47
  },
@@ -2788,9 +2788,81 @@
    "status": "zonder_getal"
   },
   {
-   "id": "7787846a10",
+   "id": "e7df96469d",
    "kaart": "wervel-embolisatie",
    "regel": 2,
+   "tekst_nl": "Gecorrigeerde vergelijkingen (propensity score) zijn niet eenduidig. Bij hypervasculaire histologie (46 tegen 46 patienten, tumoren kleiner dan 9 cm³) embolisatie tegen geen embolisatie: bloedverlies 948 versus 1100 ml (p=0,68), zonder verschil in transfusie (Pierik et al., Spine 2024). Bij niet-hypervasculaire metastasen geen verschil in een studie met 53 paren (p=0,32) (Groot et al., Spine J 2022), maar wel in een studie met 55 paren: mediaan 600 versus 900 ml (p=0,02), met 1 ruggenmerginfarct door de embolisatie (Liao et al., J Neurosurg Spine 2025).",
+   "tekst_en": "Adjusted comparisons (propensity score) are not consistent. In hypervascular histologies (46 versus 46 patients, tumours smaller than 9 cm³) embolization versus no embolization: blood loss 948 versus 1100 mL (p=0.68), with no difference in transfusion (Pierik et al., Spine 2024). In nonhypervascular metastases no difference in a study of 53 pairs (p=0.32) (Groot et al., Spine J 2022), but a difference in a study of 55 pairs: median 600 versus 900 mL (p=0.02), with 1 embolization-related spinal cord infarction (Liao et al., J Neurosurg Spine 2025).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "948",
+    "1100",
+    "600",
+    "900"
+   ],
+   "getallen": [
+    "46",
+    "46",
+    "9",
+    "948",
+    "1100",
+    "0.68",
+    "53",
+    "0.32",
+    "55",
+    "600",
+    "900",
+    "0.02",
+    "1"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3171/2025.6.spine25223",
+    "url": "https://doi.org/10.3171/2025.6.spine25223",
+    "titel": "Effects of preoperative embolization on outcomes in histopathologically nonhypervascular spinal metastases: a propensity score-matched study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 152
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "5265a680a3",
+   "kaart": "wervel-embolisatie",
+   "regel": 3,
+   "tekst_nl": "Timing: in een meta-analyse van 7 studies (196 patienten met vroege en 194 met late chirurgie) maakte het interval over het geheel niet uit (p=0,35); na complete embolisatie gaf chirurgie binnen 24 uur 233,3 ml minder bloedverlies (95%-BI 76,0 tot 390,5; p=0,004) (Yuh et al., J Korean Neurosurg Soc 2023).",
+   "tekst_en": "Timing: in a meta-analysis of 7 studies (196 patients with early and 194 with late surgery) the interval made no overall difference (p=0.35); after complete embolization, surgery within 24 hours gave 233.3 mL less blood loss (95% CI 76.0 to 390.5; p=0.004) (Yuh et al., J Korean Neurosurg Soc 2023).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "233.3"
+   ],
+   "getallen": [
+    "7",
+    "196",
+    "194",
+    "0.35",
+    "24",
+    "233.3",
+    "95",
+    "76",
+    "390.5",
+    "0004"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3340/jkns.2022.0204",
+    "url": "https://doi.org/10.3340/jkns.2022.0204",
+    "titel": "The Optimal Time between Embolization and Surgery for Hypervascular Spinal Metastatic Tumors : A Systematic Review and Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 390
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "7787846a10",
+   "kaart": "wervel-embolisatie",
+   "regel": 4,
    "tekst_nl": "Palliatieve embolisatie kan pijn en lokale tumorlast verminderen.",
    "tekst_en": "Palliative embolization can reduce pain and local tumour burden.",
    "soort": "pijn",
@@ -2800,16 +2872,34 @@
    "status": "zonder_getal"
   },
   {
-   "id": "7ee9014566",
+   "id": "cff4478d07",
    "kaart": "wervel-embolisatie",
-   "regel": 3,
-   "tekst_nl": "Doorgaans goed verdragen, met een post-embolisatiesyndroom als meest voorkomende bijwerking.",
-   "tekst_en": "Generally well tolerated, with a post-embolisation syndrome the most common adverse event.",
+   "regel": 5,
+   "tekst_nl": "Doorgaans goed verdragen, met een post-embolisatiesyndroom als meest voorkomende bijwerking. In een meta-analyse van 37 studies (1305 patienten) was de complicatiekans 3,1% (95%-BI 1,2 tot 4,9) en werd complete devascularisatie bereikt bij 68,3% (Griessenauer et al., World Neurosurg 2015).",
+   "tekst_en": "Generally well tolerated, with a post-embolisation syndrome the most common adverse event. In a meta-analysis of 37 studies (1305 patients) the complication rate was 3.1% (95% CI 1.2 to 4.9) and complete devascularization was achieved in 68.3% (Griessenauer et al., World Neurosurg 2015).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "kerngetallen": [
+    "3.1"
+   ],
+   "getallen": [
+    "37",
+    "1305",
+    "3.1",
+    "95",
+    "1.2",
+    "4.9",
+    "68.3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.wneu.2015.11.064",
+    "url": "https://doi.org/10.1016/j.wneu.2015.11.064",
+    "titel": "Preoperative Embolization of Spinal Tumors: A Systematic Review and Meta-Analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 1305
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "5bcdd14be7",

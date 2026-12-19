@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1128,
+  "totaal": 1127,
   "per_prioriteit": {
    "1": 72,
-   "2": 800,
-   "3": 256
+   "2": 801,
+   "3": 254
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 93,
-   "nl_en_verschil": 15,
+   "nl_en_verschil": 16,
    "belasting_invullen": 40,
    "bron_koppelen": 106,
-   "getal_toevoegen": 29,
-   "verouderd": 7
+   "getal_toevoegen": 28,
+   "verouderd": 6
   }
  },
  "taken": [
@@ -10617,6 +10617,14 @@
    "veld": "ongoing[1]"
   },
   {
+   "id": "7b89c87b4a",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "wervel-embolisatie",
+   "wat": "latest[8]: getallen verschillen tussen NL ['1'] en EN [].",
+   "veld": "latest[8]"
+  },
+  {
    "id": "8ddada13eb",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -12632,15 +12640,7 @@
    "soort": "getal_toevoegen",
    "kaart": "wervel-embolisatie",
    "wat": "Resultaatregel zonder getal: Palliatieve embolisatie kan pijn en lokale tumorlast verminderen.",
-   "veld": "results[2]"
-  },
-  {
-   "id": "b719d9ece3",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "wervel-embolisatie",
-   "wat": "Resultaatregel zonder getal: Doorgaans goed verdragen, met een post-embolisatiesyndroom als meest voorkomende bijwerking.",
-   "veld": "results[3]"
+   "veld": "results[4]"
   },
   {
    "id": "ef188857bd",
@@ -12683,13 +12683,6 @@
    "soort": "verouderd",
    "kaart": "vcs-stent",
    "wat": "Nieuwste publicatie is 13 maanden oud (202511)."
-  },
-  {
-   "id": "f299dd7d04",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "wervel-embolisatie",
-   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
   }
  ]
 }

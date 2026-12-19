@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1712,
-  "nl_en_verschil": 16,
-  "publicaties": 612,
+  "paren": 1720,
+  "nl_en_verschil": 17,
+  "publicaties": 618,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 297,
-  "regels": 310,
+  "zonder_abstract": 303,
+  "regels": 312,
   "regels_bron_onbekend": 106,
-  "regels_zonder_getal": 29,
-  "regels_geen_abstract": 109,
+  "regels_zonder_getal": 28,
+  "regels_geen_abstract": 112,
   "regels_niet_herleid": 19,
   "regels_geverifieerd": 47
  },
@@ -765,6 +765,15 @@
    "veld": "results[3]",
    "id": "fdf5b58632",
    "tekst": "Snelle pijnrespons, vaak binnen 1 tot 4 weken."
+  },
+  {
+   "soort": "nl_en_getal",
+   "kaart": "wervel-embolisatie",
+   "veld": "latest[8]",
+   "alleen_nl": [
+    "1"
+   ],
+   "alleen_en": []
   },
   {
    "soort": "samenvatting_getal",
@@ -2259,12 +2268,6 @@
    "veld": "results[4]",
    "id": "99c017fa89",
    "tekst": "Adjuvant na resectie bij microvasculaire invasie (315 patiënten): ziektevrije overleving 20,3 tegen 10,0 maanden (HR 0,59), maar geen significante overlevingswi"
-  },
-  {
-   "soort": "verouderd",
-   "kaart": "wervel-embolisatie",
-   "nieuwste": 202501,
-   "maanden": 23
   },
   {
    "soort": "verouderd",
