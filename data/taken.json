@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 681,
+  "totaal": 682,
   "per_prioriteit": {
    "1": 1,
-   "2": 488,
+   "2": 489,
    "3": 192
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 191,
+   "getal_herleiden": 192,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
@@ -458,6 +458,16 @@
    "veld": "results[3]",
    "url": "https://link.springer.com/article/10.1245/s10434-012-2643-5",
    "uitkomst": "db80be147a"
+  },
+  {
+   "id": "c3c7506ada",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel: ['12.9', '28.6'] staat niet in het abstract van 'Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y",
+   "uitkomst": "b9e6a21be5"
   },
   {
    "id": "072508d9de",

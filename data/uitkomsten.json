@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 47,
+  "geen_abstract": 46,
   "bron_onbekend": 22,
-  "geverifieerd": 70,
-  "niet_herleid": 75,
+  "geverifieerd": 69,
+  "niet_herleid": 76,
   "zonder_getal": 9
  },
  "records": [
@@ -739,11 +739,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "ef25f363a6",
+   "id": "c3aab59310",
    "kaart": "hcc-ablatie",
    "regel": 0,
-   "tekst_nl": "Veiligheid: majeure complicaties 3,0% (95% BI 2,50 tot 3,67), procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026).",
-   "tekst_en": "Safety: major complications 3.0% (95% CI 2.50 to 3.67), procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026).",
+   "tekst_nl": "Veiligheid: majeure complicaties 3,0%, procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026).",
+   "tekst_en": "Safety: major complications 3.0%, procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026).",
    "soort": "veiligheid",
    "tijdstip": [
     "90 dagen"
@@ -753,9 +753,6 @@
    ],
    "getallen": [
     "3",
-    "95",
-    "2.5",
-    "3.67",
     "90",
     "1",
     "4149"
@@ -772,14 +769,15 @@
    "status": "geverifieerd"
   },
   {
-   "id": "bca903fd4b",
+   "id": "b9e6a21be5",
    "kaart": "hcc-ablatie",
    "regel": 1,
-   "tekst_nl": "Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (p<0,001; Kim et al., J Vasc Interv Radiol 2025); peribiliair na microwave meer majeure complicaties (25,7% versus 8,0%; Hu et al., Int J Hyperthermia 2021).",
-   "tekst_en": "Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (p<0.001; Kim et al., J Vasc Interv Radiol 2025); peribiliary more major complications after microwave (25.7% versus 8.0%; Hu et al., Int J Hyperthermia 2021).",
+   "tekst_nl": "Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (p<0,001; Kim et al., J Vasc Interv Radiol 2025); peribiliair na microwave meer majeure complicaties (25,7% versus 8,0%; Hu et al., Int J Hyperthermia 2021); waar thermale ablatie niet kan, na IRE lokale-tumorprogressievrije overleving na 2 jaar 73,7%, complicaties 10,7% (54 patiënten; Peddu et al., CVIR Oncology 2025).",
+   "tekst_en": "Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (p<0.001; Kim et al., J Vasc Interv Radiol 2025); peribiliary more major complications after microwave (25.7% versus 8.0%; Hu et al., Int J Hyperthermia 2021); where thermal ablation is not possible, local tumour progression-free survival at 2 years 73.7% after IRE, complications 10.7% (54 patients; Peddu et al., CVIR Oncology 2025).",
    "soort": "veiligheid",
    "tijdstip": [
-    "5 jaar"
+    "5 jaar",
+    "2 jaar"
    ],
    "kerngetallen": [
     "28.6",
@@ -789,17 +787,26 @@
     "5",
     "28.6",
     "12.9",
-    "0001"
+    "0001",
+    "25.7",
+    "8",
+    "2",
+    "73.7",
+    "10.7"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2025.107958",
-    "url": "https://doi.org/10.1016/j.jvir.2025.107958",
-    "titel": "Percutaneous Radiofrequency Ablation of Perivascular versus Nonperivascular Hepatocellular Carcinomas ≤3 cm: Local Tumor Progression and Survival in an Inverse Probability of Treatment Weighting Analysis",
+    "sleutel": "link.springer.com/article/10.1007/s44343-025-00018-y",
+    "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y",
+    "titel": "Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for thermal ablation: insights from a tertiary liver centre",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 650
+    "n": 54
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "12.9",
+    "28.6"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "6fc6b676ed",
@@ -828,38 +835,9 @@
    "status": "geen_abstract"
   },
   {
-   "id": "9f4a346c67",
-   "kaart": "hcc-ablatie",
-   "regel": 3,
-   "tekst_nl": "IRE bij een ligging ongeschikt voor thermale ablatie: lokale-tumorprogressievrije overleving na 2 jaar 73,7%, complicaties 10,7% (54 patiënten; Peddu et al., CVIR Oncology 2025).",
-   "tekst_en": "IRE for a location unsuitable for thermal ablation: local tumour progression-free survival at 2 years 73.7%, complications 10.7% (54 patients; Peddu et al., CVIR Oncology 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "2 jaar"
-   ],
-   "kerngetallen": [
-    "73.7"
-   ],
-   "getallen": [
-    "2",
-    "73.7",
-    "10.7"
-   ],
-   "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s44343-025-00018-y",
-    "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y",
-    "titel": "Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for thermal ablation: insights from a tertiary liver centre",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 54
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
    "id": "5aac6801ed",
    "kaart": "hcc-ablatie",
-   "regel": 4,
+   "regel": 3,
    "tekst_nl": "Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
    "tekst_en": "After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019).",
    "soort": "overleving",
