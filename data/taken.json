@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 763,
+  "totaal": 762,
   "per_prioriteit": {
    "1": 1,
-   "2": 476,
+   "2": 475,
    "3": 286
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 165,
+   "getal_herleiden": 164,
    "nl_en_verschil": 18,
    "belasting_invullen": 41,
    "bron_koppelen": 104,
@@ -234,16 +234,6 @@
    "veld": "results[1]",
    "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
    "uitkomst": "727a97b4ed"
-  },
-  {
-   "id": "06e09c6b2d",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel: ['0.05', '0330', '0458', '11.4', '120', '20', '31', '6.79', '6.9', '60'] staat niet in het abstract van 'Usage characteristics and adverse event rates of the direct puncture and pull techniques f'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[7]",
-   "url": "https://doi.org/10.1055/s-0043-121879",
-   "uitkomst": "1be13718f5"
   },
   {
    "id": "d649a5a8c4",
@@ -6513,7 +6503,7 @@
    "veld": "results[1]"
   },
   {
-   "id": "f2f4e640bd",
+   "id": "d4529b1809",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "gastrostomie",
