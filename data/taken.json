@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 710,
+  "totaal": 709,
   "per_prioriteit": {
    "1": 1,
    "2": 500,
-   "3": 209
+   "3": 208
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
@@ -14,7 +14,7 @@
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
    "bron_koppelen": 37,
-   "getal_toevoegen": 11,
+   "getal_toevoegen": 10,
    "verouderd": 4
   }
  },
@@ -7793,14 +7793,6 @@
    "kaart": "crc-ire",
    "wat": "Resultaatregel zonder getal: De laesies die met IRE worden behandeld zijn per definitie de moeilijkste; de lokale controle is daarom niet af te zetten tegen die van ther",
    "veld": "results[4]"
-  },
-  {
-   "id": "4af8635cc9",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "ect",
-   "wat": "Resultaatregel zonder getal: Snelle pijn- en symptoomverlichting met een gunstig veiligheidsprofiel.",
-   "veld": "results[5]"
   },
   {
    "id": "92cbd5bcc1",

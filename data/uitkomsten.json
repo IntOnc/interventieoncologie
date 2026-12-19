@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 44,
+  "geen_abstract": 45,
   "bron_onbekend": 37,
   "geverifieerd": 73,
   "niet_herleid": 70,
-  "zonder_getal": 11
+  "zonder_getal": 10
  },
  "records": [
   {
@@ -3118,16 +3118,31 @@
    "status": "geverifieerd"
   },
   {
-   "id": "eda8a7e5db",
+   "id": "ff2db2ec60",
    "kaart": "ect",
    "regel": 5,
-   "tekst_nl": "Snelle pijn- en symptoomverlichting met een gunstig veiligheidsprofiel.",
-   "tekst_en": "Rapid pain and symptom relief with a favourable safety profile.",
-   "soort": "pijn",
+   "tekst_nl": "Snelle pijn- en symptoomverlichting met een gunstig veiligheidsprofiel. Bij weke-delensarcomen (34 patiënten, fase II, mediane tumorgrootte 4,0 cm) waren huidulceratie graad 3 (35%) en weke-delennecrose (23%) wel frequent, bij een objectieve respons van 92,2% (Campana et al., World J Surg 2014).",
+   "tekst_en": "Rapid pain and symptom relief with a favourable safety profile. In soft tissue sarcomas (34 patients, phase II, median tumour size 4.0 cm) grade 3 skin ulceration (35%) and soft tissue necrosis (23%) were frequent, with an objective response of 92.2% (Campana et al., World J Surg 2014).",
+   "soort": "respons",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "34",
+    "4",
+    "3",
+    "35",
+    "23",
+    "92.2"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00268-013-2321-1",
+    "url": "https://doi.org/10.1007/s00268-013-2321-1",
+    "titel": "Electrochemotherapy treatment of locally advanced and metastatic soft tissue sarcomas: results of a non-comparative phase II study",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 34
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "12adc660c3",
