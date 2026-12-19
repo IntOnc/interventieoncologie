@@ -3,6 +3,88 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "tekst",
+   "wat": "Percutane ablatie van longtumoren",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Radiofrequency versus microwave ablation for treatment of the lung tumours: LUMIRA (lung microwave radiofrequency) randomized trial",
+     "bron": "https://doi.org/10.1007/s12032-017-0946-x"
+    },
+    {
+     "wat": "Comparison of the Effectiveness of Radiofrequency Ablation With Stereotactic Body Radiation Therapy in Inoperable Stage I Non-Small Cell Lung Cancer: A Systemic Review and Pooled Analysis",
+     "bron": "https://doi.org/10.1016/j.ijrobp.2016.04.016"
+    },
+    {
+     "wat": "Treatment-Related Toxicity in Patients With Early-Stage Non-Small Cell Lung Cancer and Coexisting Interstitial Lung Disease: A Systematic Review",
+     "bron": "https://doi.org/10.1016/j.ijrobp.2017.03.010"
+    },
+    {
+     "wat": "Irreversible electroporation (IRE) fails to demonstrate efficacy in a prospective multicenter phase II trial on lung malignancies: the ALICE trial",
+     "bron": "https://doi.org/10.1007/s00270-014-1049-0"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Tumor groter dan ongeveer 3 cm: de kans op lokale progressie stijgt met 50% per centimeter (Gits et al., Chest 2024). • Tumor tegen het pericard: meer lokaal recidief en een slechtere overleving dan na wigresectie (Hu et al., Cardiovasc Intervent Radiol 2020). • Operabel vroeg NSCLC: chirurgie heeft de voorkeur als die veilig kan (AATS-consensus, Semin Thorac Cardiovasc Surg 2025).",
+      "en": "Tumour larger than about 3 cm: the risk of local progression rises by 50% per centimetre (Gits et al., Chest 2024). • Tumour against the pericardium: more local recurrence and worse survival than after wedge resection (Hu et al., Cardiovasc Intervent Radiol 2020). • Operable early NSCLC: surgery is preferred when it is safe (AATS consensus, Semin Thorac Cardiovasc Surg 2025)."
+     },
+     "nieuw": {
+      "nl": "Tumor groter dan ongeveer 3 cm: de kans op lokale progressie stijgt met 50% per centimeter (Gits et al., Chest 2024). • Tumor tegen het pericard: meer lokaal recidief en een slechtere overleving dan na wigresectie (Hu et al., Cardiovasc Intervent Radiol 2020). • Interstitiële longziekte: behandelingsgerelateerde sterfte 8,7% na RFA (15,6% na SBRT; systematische review, Chen et al., Int J Radiat Oncol Biol Phys 2017). • Operabel vroeg NSCLC: chirurgie heeft de voorkeur als die veilig kan (AATS-consensus, Semin Thorac Cardiovasc Surg 2025).",
+      "en": "Tumour larger than about 3 cm: the risk of local progression rises by 50% per centimetre (Gits et al., Chest 2024). • Tumour against the pericardium: more local recurrence and worse survival than after wedge resection (Hu et al., Cardiovasc Intervent Radiol 2020). • Interstitial lung disease: treatment-related mortality 8.7% after RFA (15.6% after SBRT; systematic review, Chen et al., Int J Radiat Oncol Biol Phys 2017). • Operable early NSCLC: surgery is preferred when it is safe (AATS consensus, Semin Thorac Cardiovasc Surg 2025)."
+     }
+    }
+   ],
+   "reden": "Archiefronde long-ablatie (werker 2): 40 items beoordeeld, 4 opgenomen (LUMIRA, Bi 2016, Chen 2017 ILD, ALICE), vergelijking RFA-microwave en beperkingen bijgewerkt; bc-cryo had geen open items (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Irreversible electroporation (IRE) fails to demonstrate efficacy in a prospective multicenter phase II trial on lung malignancies: the ALICE trial",
+   "bron": "https://doi.org/10.1007/s00270-014-1049-0",
+   "reden": "Archiefronde long-ablatie (werker 2): 40 items beoordeeld, 4 opgenomen (LUMIRA, Bi 2016, Chen 2017 ILD, ALICE), vergelijking RFA-microwave en beperkingen bijgewerkt; bc-cryo had geen open items (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Treatment-Related Toxicity in Patients With Early-Stage Non-Small Cell Lung Cancer and Coexisting Interstitial Lung Disease: A Systematic Review",
+   "bron": "https://doi.org/10.1016/j.ijrobp.2017.03.010",
+   "reden": "Archiefronde long-ablatie (werker 2): 40 items beoordeeld, 4 opgenomen (LUMIRA, Bi 2016, Chen 2017 ILD, ALICE), vergelijking RFA-microwave en beperkingen bijgewerkt; bc-cryo had geen open items (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of the Effectiveness of Radiofrequency Ablation With Stereotactic Body Radiation Therapy in Inoperable Stage I Non-Small Cell Lung Cancer: A Systemic Review and Pooled Analysis",
+   "bron": "https://doi.org/10.1016/j.ijrobp.2016.04.016",
+   "reden": "Archiefronde long-ablatie (werker 2): 40 items beoordeeld, 4 opgenomen (LUMIRA, Bi 2016, Chen 2017 ILD, ALICE), vergelijking RFA-microwave en beperkingen bijgewerkt; bc-cryo had geen open items (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radiofrequency versus microwave ablation for treatment of the lung tumours: LUMIRA (lung microwave radiofrequency) randomized trial",
+   "bron": "https://doi.org/10.1007/s12032-017-0946-x",
+   "reden": "Archiefronde long-ablatie (werker 2): 40 items beoordeeld, 4 opgenomen (LUMIRA, Bi 2016, Chen 2017 ILD, ALICE), vergelijking RFA-microwave en beperkingen bijgewerkt; bc-cryo had geen open items (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "biopsie",
    "kort": "Biopsie",
    "type": "toegevoegd",
@@ -7696,80 +7778,6 @@
    "wat": "Neoadjuvant transarterial chemoembolization with tyrosine kinase and immune checkpoint inhibitors improves survival from resectable hepatocellular carcinoma in a multicenter, retrospective study (GUIDANCE002)",
    "bron": "https://doi.org/10.1038/s43856-025-01303-w",
    "reden": "Archiefronde: hcc-tace 2026 (40 items) en 20 grensgevallen"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transarterial radioembolization versus transarterial chemoembolization for tumor control and survival outcomes in early to intermediate stage hepatocellular carcinoma: systematic review and meta-analysis",
-   "bron": "https://doi.org/10.1186/s12957-026-04380-w",
-   "reden": "Archiefronde: hcc-tace 2026 (40 items) en 20 grensgevallen"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Yttrium-90 radioembolization is associated with a lower risk of liver transplant waitlist dropout than chemoembolization in hepatocellular carcinoma",
-   "bron": "https://doi.org/10.1016/j.jhep.2026.01.008",
-   "reden": "Archiefronde: hcc-tace 2026 (40 items) en 20 grensgevallen"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "lymfocele",
-   "kort": "Lymfocele",
-   "type": "tekst",
-   "wat": "Percutane behandeling van postoperatieve lymfocele",
-   "velden": [
-    "alts"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic abdominopelvic lymphoceles following oncological surgery",
-     "bron": "https://doi.org/10.4274/dir.2023.232135"
-    },
-    {
-     "wat": "Therapeutic lymphangiography with ethiodized oil for the management of lymphoceles and chylous ascites",
-     "bron": "https://doi.org/10.1016/j.diii.2023.05.003"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "alts",
-     "oud": {
-      "nl": "•",
-      "en": "•"
-     },
-     "nieuw": {
-      "nl": "• •",
-      "en": "• •"
-     }
-    }
-   ],
-   "reden": "Lymfocele: lymfangiografie met embolisatie als alternatief (Moussa 2023, Maleux 2023)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "lymfocele",
-   "kort": "Lymfocele",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Therapeutic lymphangiography with ethiodized oil for the management of lymphoceles and chylous ascites",
-   "bron": "https://doi.org/10.1016/j.diii.2023.05.003",
-   "reden": "Lymfocele: lymfangiografie met embolisatie als alternatief (Moussa 2023, Maleux 2023)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "lymfocele",
-   "kort": "Lymfocele",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic abdominopelvic lymphoceles following oncological surgery",
-   "bron": "https://doi.org/10.4274/dir.2023.232135",
-   "reden": "Lymfocele: lymfangiografie met embolisatie als alternatief (Moussa 2023, Maleux 2023)"
   }
  ]
 }
