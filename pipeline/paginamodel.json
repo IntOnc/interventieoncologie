@@ -212,11 +212,11 @@
   },
   {
    "id": "effusie-drainage",
-   "status": "open",
-   "datum": null,
-   "notities": "",
-   "voordelen": false,
-   "opzet2": false
+   "status": "af",
+   "datum": "2026-12-19",
+   "notities": "19-12-2026 werker 4: alle stappen en stap 5 (lay 2). Richtlijnen: BTS 2023 (Thorax), ATS/STS/STR 2018 (thoracic.org-pdf) en ERS/EACTS 2019 (OUP) geopend en nagelezen; gl_kort voor alle drie. Geen Nederlandse richtlijn op de pagina, dus geen nl_regel; voor maligne ascites geen richtlijn. Vergelijkingen: modaliteiten 'pleurakatheter' en 'pleurodese' toegevoegd aan pipeline/vergelijkingen.py (alleen label, geen automatische herkenning; 'pleura' omvatte beide armen) en zes studies handmatig vastgelegd als pleurakatheter|pleurodese (TIME2, AMPLE, Wang, Iyer, Mosalanejad, Penz); IPC-PLUS, AMPLE-2 en ASAP als regime binnen dezelfde behandeling. Correcties: Mosalanejad (Eur J Med Res 2026) stond als rct, is een prospectief niet-gerandomiseerd cohort; Petzold (Cancers 2021) mat het aandeel dagen in het ziekenhuis, geen opnamepercentage. Eerste auteurs aangevuld (Davies, Thomas, Iyer, Wahidi, Petzold, Mosalanejad). Toegevoegd omdat al geciteerd of voor de kosten: Qu et al., CVIR 2016 (84 patiënten, ziekenhuisgebruik bij ascites) en Penz et al., Chest 2014 (kosten binnen TIME2). Weggehaald omdat de bron niet op de pagina of in de repo staat: een vierde ascitescohort van 56 patiënten met 100% technisch succes, graad 3-peritonitis 7% en lokale infectie 4% 'in een ander cohort', een mediane overleving van 18 dagen naast de 18,5 van Knight. Voordelencheck: onderbouwd zijn opname (TIME2, AMPLE), nieuwe ingrepen (AMPLE, Iyer), ziekenhuisgebruik bij ascites (Qu, voor-na) en kosten (Penz: gelijk, alleen bij overleving korter dan 14 weken lager; kanttekening). Niet te onderbouwen met vergelijkende getallen: verdoving (lokaal tegen sedatie bij thoracoscopie), herstel en terugkeer naar dagelijks leven, tijd tot systemische therapie, dagbehandeling als vast gegeven (alleen 88% dezelfde dag naar huis bij Khamooshi, zonder vergelijking), kosten bij ascites tegenover herhaalde puncties (alleen congresabstracts JVIR 2014 en JVIR 2021 zonder abstracttekst; Qu noemt een besparing in dollars zonder basis voor een verhouding). Ontbrekende sleutelstudies om te beoordelen: TACTIC (Lancet Respir Med 2025, talkpoudrage met of zonder katheter; stond als niet in te zien in lim, daar weggehaald), Olfert et al. (Respirology 2017, kosteneffectiviteit katheter tegen talk), CVIR Oncology 2026 (Aspira-katheter bij ascites, 124 patiënten, doi 10.1007/s44343-026-00047-1, in het archief), AMPLE-3 (katheter tegen VATS-pleurodese).",
+   "voordelen": true,
+   "opzet2": true
   },
   {
    "id": "ect-wervel",
