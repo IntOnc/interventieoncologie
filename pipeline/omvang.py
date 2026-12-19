@@ -8,7 +8,7 @@ overschreden zijn. De rondes cureren pagina's die over een grens gaan (zie redac
 import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GRENS = {'bl_woorden': 120, 'results': 6, 'crit': 5, 'lim': 5, 'alts': 5, 'sterk': 3,
-         'vgl_sam_woorden': 60, 'vgl_res_woorden': 30, 'zichtbaar_woorden': 900}
+         'vgl_sam_woorden': 60, 'sterk_woorden': 45, 'vgl_res_woorden': 30, 'zichtbaar_woorden': 900}
 
 def woorden(x):
     return len(re.sub(r'<[^>]+>', ' ', x if isinstance(x, str) else json.dumps(x, ensure_ascii=False)).split())
@@ -21,6 +21,7 @@ def main():
         m = {'bl_woorden': woorden(d.get('bl', '')), 'results': len(d.get('results', [])),
              'crit': len(d.get('crit', [])), 'lim': len(d.get('lim', [])), 'alts': len(d.get('alts', [])),
              'sterk': len((d.get('sterk') or {}).get('punten', [])),
+             'sterk_woorden': max([woorden(x) for x in (d.get('sterk') or {}).get('punten', [])] or [0]),
              'vgl_sam_woorden': max([woorden(v) for v in (d.get('vgl_sam') or {}).values()] or [0]),
              'vgl_res_woorden': max([woorden(v) for v in (d.get('vgl_res') or {}).values()] or [0])}
         m['zichtbaar_woorden'] = sum(woorden(d.get(f, '')) for f in ('bl', 'results', 'crit', 'lim', 'alts', 'vgl_sam')) \

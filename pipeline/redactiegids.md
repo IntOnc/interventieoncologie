@@ -277,7 +277,7 @@ Een pagina is een overzicht, geen literatuurlijst. De literatuur mag groeien (di
 "Alle literatuur"); de zichtbare tekst niet. Grenzen per pagina (Nederlands; `pipeline/omvang.py` meet ze in
 `data/omvang.json`):
 - kernboodschap (`bl`) hooguit 120 woorden; `results` hooguit 6 themaregels; `crit`, `lim` en `alts` elk hooguit 5;
-  Kracht van IR hooguit 3 punten; samenvatting per vergelijking hooguit 60 woorden, één regel per studie hooguit
+  Kracht van IR hooguit 3 punten van elk hooguit 45 woorden; samenvatting per vergelijking hooguit 60 woorden, één regel per studie hooguit
   30 woorden; alles zichtbaar samen hooguit ongeveer 900 woorden.
 - Per vergelijking toont de site de drie sterkste studies; de rest zit achter "nog N studies". Schrijf `vgl_res`
   dus vooral voor de sterkste studies goed uit.
