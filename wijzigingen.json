@@ -3,6 +3,138 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "prostaat-ablatie",
+   "kort": "Ablatie prostaat",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Hemigland cryoablation versus high-intensity focused ultrasound for localized prostate cancer: a propensity-weighted comparison of functional and oncologic outcomes",
+   "bron": "https://doi.org/10.1007/s00345-026-06378-1",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "neurolyse",
+   "kort": "Coeliacusneurolyse",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Pulsed radiofrequency of S2-4 nerve roots vs ganglion impar neurolysis for severe perineal cancer pain",
+   "bron": "https://doi.org/10.1097/pr9.0000000000001393",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "thyroid-ablatie",
+   "kort": "Ablatie schildklier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Risk Factors for Recurrence after US-Guided Thermal Ablation of Papillary Thyroid Carcinoma: Analysis of 5592 Patients",
+   "bron": "https://doi.org/10.1148/radiol.253546",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "tekst",
+   "wat": "Irreversibele elektroporatie (IRE) bij lokaal gevorderd pancreascarcinoom",
+   "velden": [
+    "lim",
+    "pos"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Radiofrequency Ablation and Chemotherapy vs Chemotherapy Only in Locally Advanced Pancreatic Cancer: The PELICAN Randomized Clinical Trial",
+     "bron": "https://doi.org/10.1001/jamanetworkopen.2026.3861"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. Ook een RCT met open RFA als eerste behandeling (100 patiënten) vond geen overlevingswinst tegenover chemoradiotherapie: mediaan 14,2 tegen 18,1 maanden (p=0,639) (Pancreatology 2021). • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
+      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. A randomised trial of upfront open RFA (100 patients) also found no survival benefit over chemoradiotherapy: median 14.2 versus 18.1 months (p=0.639) (Pancreatology 2021). • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
+     },
+     "nieuw": {
+      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. Ook een RCT met open RFA als eerste behandeling (100 patiënten) vond geen overlevingswinst tegenover chemoradiotherapie: mediaan 14,2 tegen 18,1 maanden (p=0,639) (Pancreatology 2021). Ook de gerandomiseerde PELICAN-trial (188 patiënten) vond geen overlevingswinst van RFA bovenop chemotherapie (HR 1,07; p=0,64), wel een klinisch relevante daling van de kwaliteit van leven (Seelen et al., JAMA Netw Open 2026). • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
+      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. A randomised trial of upfront open RFA (100 patients) also found no survival benefit over chemoradiotherapy: median 14.2 versus 18.1 months (p=0.639) (Pancreatology 2021). The randomised PELICAN trial (188 patients) likewise found no survival benefit of RFA on top of chemotherapy (HR 1.07; p=0.64), but a clinically relevant decline in quality of life (Seelen et al., JAMA Netw Open 2026). • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
+     }
+    },
+    {
+     "veld": "pos",
+     "oud": {
+      "nl": "Opkomend, bij voorkeur in studieverband. Richtlijnen beschouwen IRE bij lokaal gevorderd pancreascarcinoom niet als standaardbehandeling; toepassing na inductiechemotherapie en in ervaren centra. • Niet-resectabel, lokaal gevorderd pancreascarcinoom zonder metastasen, doorgaans na 3 tot 6 maanden inductiechemotherapie, met een tumor tot ongeveer 5 cm. • PANFIRE-2 (50 patiënten, prospectief): mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE, lokale progressie bij 46%, complicaties bij 58% en 1 waarschijnlijk behandelgerelateerd sterfgeval (Ruarus et al., Radiology 2019). De morbiditeit is dus hoog. Tegenover SBRT na FOLFIRINOX was de mediane overleving in de gerandomiseerde fase II-studie CROSSFIRE (68 patiënten) 12,5 maanden na IRE en 16,1 maanden na SBRT (HR 1,39; p=0,21), met graad 3 tot 5 bijwerkingen bij 25% en 16%; de studie stopte vroegtijdig wegens futiliteit (Timmer et al., Lancet Gastroenterol Hepatol 2024). Winst bovenop chemotherapie alleen is niet gerandomiseerd onderzocht; cohortstudies wijzen wisselend uit (Sugumar et al., HPB 2021).",
+      "en": "Emerging, preferably within trials. Guidelines do not regard IRE for locally advanced pancreatic cancer as standard of care; use after induction chemotherapy and in experienced centres. • Unresectable, locally advanced pancreatic cancer without metastases, usually after 3 to 6 months of induction chemotherapy, with a tumour up to about 5 cm. • PANFIRE-2 (50 patients, prospective): median survival 17 months from diagnosis and 10 months from IRE, local progression in 46%, complications in 58% and 1 probably treatment-related death (Ruarus et al., Radiology 2019). Morbidity is therefore high. Against SBRT after FOLFIRINOX, median survival in the randomised phase II CROSSFIRE trial (68 patients) was 12.5 months after IRE and 16.1 months after SBRT (HR 1.39; p=0.21), with grade 3 to 5 adverse events in 25% and 16%; the trial stopped early for futility (Timmer et al., Lancet Gastroenterol Hepatol 2024). Benefit on top of chemotherapy alone has not been tested in a randomised trial; cohort studies point in different directions (Sugumar et al., HPB 2021)."
+     },
+     "nieuw": {
+      "nl": "Opkomend, bij voorkeur in studieverband. Richtlijnen beschouwen IRE bij lokaal gevorderd pancreascarcinoom niet als standaardbehandeling; toepassing na inductiechemotherapie en in ervaren centra. • Niet-resectabel, lokaal gevorderd pancreascarcinoom zonder metastasen, doorgaans na 3 tot 6 maanden inductiechemotherapie, met een tumor tot ongeveer 5 cm. • PANFIRE-2 (50 patiënten, prospectief): mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE, lokale progressie bij 46%, complicaties bij 58% en 1 waarschijnlijk behandelgerelateerd sterfgeval (Ruarus et al., Radiology 2019). De morbiditeit is dus hoog. Tegenover SBRT na FOLFIRINOX was de mediane overleving in de gerandomiseerde fase II-studie CROSSFIRE (68 patiënten) 12,5 maanden na IRE en 16,1 maanden na SBRT (HR 1,39; p=0,21), met graad 3 tot 5 bijwerkingen bij 25% en 16%; de studie stopte vroegtijdig wegens futiliteit (Timmer et al., Lancet Gastroenterol Hepatol 2024). Voor IRE is winst bovenop chemotherapie alleen niet gerandomiseerd onderzocht; cohortstudies wijzen wisselend uit (Sugumar et al., HPB 2021). Voor RFA wel: in de gerandomiseerde PELICAN-trial (188 patiënten) gaf RFA bovenop chemotherapie geen langere overleving (mediaan 12,1 tegen 11,6 maanden; HR 1,07; p=0,64), met meer ernstige bijwerkingen (27% tegen 11%) (Seelen et al., JAMA Netw Open 2026).",
+      "en": "Emerging, preferably within trials. Guidelines do not regard IRE for locally advanced pancreatic cancer as standard of care; use after induction chemotherapy and in experienced centres. • Unresectable, locally advanced pancreatic cancer without metastases, usually after 3 to 6 months of induction chemotherapy, with a tumour up to about 5 cm. • PANFIRE-2 (50 patients, prospective): median survival 17 months from diagnosis and 10 months from IRE, local progression in 46%, complications in 58% and 1 probably treatment-related death (Ruarus et al., Radiology 2019). Morbidity is therefore high. Against SBRT after FOLFIRINOX, median survival in the randomised phase II CROSSFIRE trial (68 patients) was 12.5 months after IRE and 16.1 months after SBRT (HR 1.39; p=0.21), with grade 3 to 5 adverse events in 25% and 16%; the trial stopped early for futility (Timmer et al., Lancet Gastroenterol Hepatol 2024). For IRE, benefit on top of chemotherapy alone has not been tested in a randomised trial; cohort studies point in different directions (Sugumar et al., HPB 2021). For RFA it has: in the randomised PELICAN trial (188 patients) RFA on top of chemotherapy did not prolong survival (median 12.1 versus 11.6 months; HR 1.07; p=0.64), with more serious adverse events (27% versus 11%) (Seelen et al., JAMA Netw Open 2026)."
+     }
+    }
+   ],
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Radiofrequency Ablation and Chemotherapy vs Chemotherapy Only in Locally Advanced Pancreatic Cancer: The PELICAN Randomized Clinical Trial",
+   "bron": "https://doi.org/10.1001/jamanetworkopen.2026.3861",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Ablation versus sublobar resection for stage IA non-small cell lung cancer: a multicenter retrospective cohort study using a deep learning model in the ablation group",
+   "bron": "https://doi.org/10.1097/js9.0000000000004580",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Liver resection versus transarterial chemoembolization plus PD-1 inhibitors and lenvatinib for hepatocellular carcinoma with portal vein tumour thrombus",
+   "bron": "https://doi.org/10.1093/bjsopen/zrag007",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Atezolizumab plus Bevacizumab with Transcatheter Arterial Chemoembolization (Sandwich Strategy) versus Atezolizumab plus Bevacizumab Alone in Hepatocellular Carcinoma: A Multicenter Retrospective Study",
+   "bron": "https://doi.org/10.1159/000549979",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of repeat hepatectomy with radiofrequency ablation for the survival of hepatocellular carcinoma with solitary intrahepatic recurrence after hepatectomy",
+   "bron": "https://doi.org/10.1016/j.clinre.2025.102750",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Quantifying Functional Liver Volume Loss after CT-guided Percutaneous Thermal Ablation: A COVER-ALL Trial Post Hoc Analysis",
+   "bron": "https://doi.org/10.1148/rycan.250385",
+   "reden": "Dagelijkse scan 19 december (avond): PELICAN-RCT bij ire-pancreas met aanpassing positie en beperkingen, acht nieuwe publicaties (schildklier, long, prostaat, hcc-tace, hcc-ablatie, neurolyse, crc-ablatie), 33 afwijzingen en status"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-ablatie",
    "kort": "Ablatie HCC",
    "type": "tekst",
@@ -7549,164 +7681,6 @@
    "wat": "Interventional Radiology Society of Australasia Quality Care Guidelines for Renal Tumour Ablation in Australia and New Zealand",
    "bron": "https://doi.org/10.1111/1754-9485.70148",
    "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "tekst",
-   "wat": "Thermale ablatie bij colorectale levermetastasen",
-   "velden": [
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Tumor Debulking in Combination With Chemotherapy in Multiorgan Metastatic Colorectal Cancer: The ORCHESTRA Randomized Clinical Trial",
-     "bron": "https://doi.org/10.1001/jama.2026.1929"
-    },
-    {
-     "wat": "Results from the Pan-European CIEMAR study: Local Tumour Control After Microwave Ablation of Colorectal Liver Metastases and Exploratory Associations with Ablation Margins and Confirmation Software",
-     "bron": "https://doi.org/10.1007/s00270-026-04578-1"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Boven ongeveer 3 cm neemt het lokale recidief toe; voor grotere laesies heeft resectie meestal de voorkeur. • Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden. • Bij uitpuilende (protruding) subcapsulaire metastasen gaf resectie in een retrospectieve gematchte studie een betere lokale-progressievrije overleving dan microwave-ablatie (p=0,037); over alle subcapsulaire metastasen samen was er geen verschil (p=0,374). • Langetermijndata specifiek voor microwave is nog in opbouw. • COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt.",
-      "en": "Above about 3 cm local recurrence rises; for larger lesions resection is generally preferred. • Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here. • For protruding subcapsular metastases, resection gave better local tumour progression-free survival than microwave ablation in a retrospective matched study (p=0.037); across all subcapsular metastases there was no difference (p=0.374). • Long-term data specific to microwave is still building. • COLLISION stopped early at interim analysis; longer follow-up is ongoing."
-     },
-     "nieuw": {
-      "nl": "Boven ongeveer 3 cm neemt het lokale recidief toe; voor grotere laesies heeft resectie meestal de voorkeur. • Ongunstige lokalisatie (naast grote vaten met heat-sink, of centrale galwegen) verlaagt de effectiviteit of verhoogt het risico; hier kan IRE uitkomst bieden. • Bij uitpuilende (protruding) subcapsulaire metastasen gaf resectie in een retrospectieve gematchte studie een betere lokale-progressievrije overleving dan microwave-ablatie (p=0,037); over alle subcapsulaire metastasen samen was er geen verschil (p=0,374). • Langetermijndata specifiek voor microwave is nog in opbouw. • COLLISION stopte vroegtijdig bij de interim-analyse; langere follow-up loopt. • Bij multiorgaan gemetastaseerd colorectaal carcinoom gaf tumordebulking (resectie, radiotherapie en/of thermale ablatie) naast palliatieve chemotherapie in de gerandomiseerde ORCHESTRA-trial (382 patienten) geen langere totale overleving: mediaan 30,0 versus 27,5 maanden (HR 0,88; p=0,26), met meer ernstige bijwerkingen (53% versus 39%; p=0,006).",
-      "en": "Above about 3 cm local recurrence rises; for larger lesions resection is generally preferred. • Unfavourable location (adjacent to large vessels with heat-sink, or central bile ducts) reduces efficacy or raises risk; IRE can be an option here. • For protruding subcapsular metastases, resection gave better local tumour progression-free survival than microwave ablation in a retrospective matched study (p=0.037); across all subcapsular metastases there was no difference (p=0.374). • Long-term data specific to microwave is still building. • COLLISION stopped early at interim analysis; longer follow-up is ongoing. • In multiorgan metastatic colorectal cancer, tumour debulking (resection, radiotherapy and/or thermal ablation) added to palliative chemotherapy did not prolong overall survival in the randomised ORCHESTRA trial (382 patients): median 30.0 versus 27.5 months (HR 0.88; p=0.26), with more serious adverse events (53% versus 39%; p=0.006)."
-     }
-    }
-   ],
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Results from the Pan-European CIEMAR study: Local Tumour Control After Microwave Ablation of Colorectal Liver Metastases and Exploratory Associations with Ablation Margins and Confirmation Software",
-   "bron": "https://doi.org/10.1007/s00270-026-04578-1",
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Tumor Debulking in Combination With Chemotherapy in Multiorgan Metastatic Colorectal Cancer: The ORCHESTRA Randomized Clinical Trial",
-   "bron": "https://doi.org/10.1001/jama.2026.1929",
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "richtlijn",
-   "lijst": "guides",
-   "wat": "International multisociety Delphi consensus for liver tumour thermal ablation: margin assessment",
-   "bron": "https://doi.org/10.1016/S1470-2045(26)00143-9",
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "richtlijn",
-   "lijst": "guides",
-   "wat": "International multisociety Delphi consensus for liver tumour thermal ablation: procedural and practice standards",
-   "bron": "https://doi.org/10.1016/S1470-2045(26)00114-2",
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "tekst",
-   "wat": "Beeldgeleide biopsie voor diagnose en moleculaire diagnostiek",
-   "velden": [
-    "crit",
-    "results",
-    "alts"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Preoperative percutaneous transthoracic needle biopsy and pleural recurrence after curative resection for stage I non-small cell lung cancer: a systematic review and meta-analysis",
-     "bron": "https://doi.org/10.21037/jtd-2026-0697"
-    },
-    {
-     "wat": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing Sublobar Resection for Stage I Lung Cancer",
-     "bron": "https://doi.org/10.1148/radiol.250415"
-    },
-    {
-     "wat": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
-     "bron": "https://doi.org/10.1245/s10434-026-19195-y"
-    },
-    {
-     "wat": "Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic review",
-     "bron": "https://doi.org/10.1111/bju.70045"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "crit",
-     "oud": {
-      "nl": "Weefseldiagnose bij een verdachte laesie, subtypering bij een bekende maligniteit, of hernieuwde biopsie bij progressie wanneer het moleculaire profiel kan zijn veranderd. • Plan de biopsie op de moleculaire vraag en niet alleen op de histologische: spreek vooraf met de patholoog af welk panel of welke sequencing er gaat volgen, want de vereiste hoeveelheid tumorweefsel verschilt per platform. • Voor whole genome sequencing in Nederland zijn een tumorcelpercentage van ten minste 20% en ten minste 50 ng DNA nodig. Kies daarom de laesie met de hoogste verwachte tumorfractie en niet de best bereikbare. • Gebruik een coaxiale techniek wanneer meerdere cores nodig zijn: die ontkoppelt het aantal cores van het aantal puncties, en juist het aantal puncties bepaalt de complicatiekans. • Bij scleroserend bot is de attenuatie een betere voorspeller dan het etiket sclerotisch of lytisch: onder 610 HU is de kans op een diagnostisch biopt hoog, onder 370 HU is de kans op een NGS-geschikt monster hoog. • Weeg naaldtractzaaiing alleen daar waar die reëel is. Bij colorectale levermetastasen in een resectabele patiënt is de gerapporteerde kans 16 tot 19% en is terughoudendheid terecht; bij niercelcarcinoom, long en pancreas is de kans zo klein dat de biopsie er niet om moet worden nagelaten.",
-      "en": "Tissue diagnosis of a suspicious lesion, subtyping in a known malignancy, or rebiopsy at progression when the molecular profile may have changed. • Plan the biopsy around the molecular question and not the histological one alone: agree in advance with the pathologist which panel or sequencing will follow, since the tumour tissue required differs by platform. • Whole genome sequencing in the Netherlands requires a tumour cell percentage of at least 20% and at least 50 ng of DNA. Choose the lesion with the highest expected tumour fraction rather than the most accessible one. • Use a coaxial technique whenever multiple cores are needed: it decouples core number from puncture number, and it is the puncture number that drives the complication rate. • In sclerotic bone, attenuation predicts better than the sclerotic versus lytic label: below 610 HU the chance of a diagnostic biopsy is high, and below 370 HU the chance of an NGS-suitable sample is high. • Weigh needle tract seeding only where it is real. In colorectal liver metastases in a resectable patient the reported rate is 16 to 19% and caution is justified; in renal cell carcinoma, lung and pancreas the rate is so low that biopsy should not be withheld for it."
-     },
-     "nieuw": {
-      "nl": "Weefseldiagnose bij een verdachte laesie, subtypering bij een bekende maligniteit, of hernieuwde biopsie bij progressie wanneer het moleculaire profiel kan zijn veranderd. • Plan de biopsie op de moleculaire vraag en niet alleen op de histologische: spreek vooraf met de patholoog af welk panel of welke sequencing er gaat volgen, want de vereiste hoeveelheid tumorweefsel verschilt per platform. • Voor whole genome sequencing in Nederland zijn een tumorcelpercentage van ten minste 20% en ten minste 50 ng DNA nodig. Kies daarom de laesie met de hoogste verwachte tumorfractie en niet de best bereikbare. • Gebruik een coaxiale techniek wanneer meerdere cores nodig zijn: die ontkoppelt het aantal cores van het aantal puncties, en juist het aantal puncties bepaalt de complicatiekans. • Bij scleroserend bot is de attenuatie een betere voorspeller dan het etiket sclerotisch of lytisch: onder 610 HU is de kans op een diagnostisch biopt hoog, onder 370 HU is de kans op een NGS-geschikt monster hoog. • Weeg naaldtractzaaiing alleen daar waar die reëel is. Bij colorectale levermetastasen in een resectabele patiënt is de gerapporteerde kans 16 tot 19% en is terughoudendheid terecht; bij niercelcarcinoom en pancreas is de kans zo klein dat de biopsie er niet om moet worden nagelaten. Bij vroeg longcarcinoom dat voor resectie in aanmerking komt, vooral subpleuraal, is wel een individuele afweging nodig: daar is na biopsie in observationele studies vaker pleuraal of locoregionaal recidief gezien.",
-      "en": "Tissue diagnosis of a suspicious lesion, subtyping in a known malignancy, or rebiopsy at progression when the molecular profile may have changed. • Plan the biopsy around the molecular question and not the histological one alone: agree in advance with the pathologist which panel or sequencing will follow, since the tumour tissue required differs by platform. • Whole genome sequencing in the Netherlands requires a tumour cell percentage of at least 20% and at least 50 ng of DNA. Choose the lesion with the highest expected tumour fraction rather than the most accessible one. • Use a coaxial technique whenever multiple cores are needed: it decouples core number from puncture number, and it is the puncture number that drives the complication rate. • In sclerotic bone, attenuation predicts better than the sclerotic versus lytic label: below 610 HU the chance of a diagnostic biopsy is high, and below 370 HU the chance of an NGS-suitable sample is high. • Weigh needle tract seeding only where it is real. In colorectal liver metastases in a resectable patient the reported rate is 16 to 19% and caution is justified; in renal cell carcinoma and pancreas the rate is so low that biopsy should not be withheld for it. In early lung cancer that is a candidate for resection, especially subpleural, an individual decision is needed: observational studies have shown more pleural or local-regional recurrence after biopsy there."
-     }
-    }
-   ],
-   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Incidence, timing, and risk factors of severe complications after percutaneous ultrasound-guided tumor biopsy: a proposal for safe aftercare based on 30 years´ experience",
-   "bron": "https://doi.org/10.1186/s12880-026-02430-z",
-   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "A Comparison of Commonly Utilized Diagnostic Biopsy Techniques for Pediatric Patients With Cancer: A Systematic Review by the APSA Cancer Committee",
-   "bron": "https://doi.org/10.1016/j.jpedsurg.2024.161893",
-   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic review",
-   "bron": "https://doi.org/10.1111/bju.70045",
-   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
-   "bron": "https://doi.org/10.1245/s10434-026-19195-y",
-   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
