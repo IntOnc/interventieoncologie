@@ -3,6 +3,108 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "tekst",
+   "wat": "Transarteriële embolisatie bij NET-levermetastasen",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Liver Embolisation for Patients with Neuroendocrine Neoplasms: Systematic Review",
+     "bron": "https://doi.org/10.1159/000507194"
+    },
+    {
+     "wat": "Radioembolization Versus Bland Embolization for Hepatic Metastases from Small Intestinal Neuroendocrine Tumors: Short-Term Results of a Randomized Clinical Trial",
+     "bron": "https://doi.org/10.1007/s00268-017-4324-9"
+    },
+    {
+     "wat": "Chemoembolization Versus Radioembolization for Neuroendocrine Liver Metastases: A Meta-analysis Comparing Clinical Outcomes",
+     "bron": "https://doi.org/10.1245/s10434-020-09469-4"
+    },
+    {
+     "wat": "Additional holmium-166 radioembolisation after lutetium-177-dotatate in patients with neuroendocrine tumour liver metastases (HEPAR PLuS): a single-centre, single-arm, open-label, phase 2 study",
+     "bron": "https://doi.org/10.1016/s1470-2045(20)30027-9"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Lever-progressievrije overleving gelijk voor bland embolisatie (TAE) en chemo-embolisatie (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0,2). • Over 2 jaar vergelijkbare, aanhoudende symptoomcontrole tussen TAE en cTACE (RETNET; Soulen et al., JVIR 2025). • Radio-embolisatie (Y-90, hars), meta-analyse van 12 studies (435 procedures): objectieve respons 50% (95% BI 38 tot 62), ziektecontrole 86% (95% BI 78 tot 92), mediane totale overleving 28,5 maanden (Devcic et al., J Nucl Med 2014). • Hoge symptomatische respons bij functionele NET (carcinoïdsyndroom).",
+      "en": "Hepatic progression-free survival equivalent for bland embolization (TAE) and chemoembolization (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0.2). • Comparable, durable symptom control over 2 years between TAE and cTACE (RETNET; Soulen et al., JVIR 2025). • Radioembolization (Y-90, resin), meta-analysis of 12 studies (435 procedures): objective response 50% (95% CI 38 to 62), disease control 86% (95% CI 78 to 92), median overall survival 28.5 months (Devcic et al., J Nucl Med 2014). • High symptomatic response in functional NET (carcinoid syndrome)."
+     },
+     "nieuw": {
+      "nl": "Lever-progressievrije overleving gelijk voor bland embolisatie (TAE) en chemo-embolisatie (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0,2). • Over 2 jaar vergelijkbare, aanhoudende symptoomcontrole tussen TAE en cTACE (RETNET; Soulen et al., JVIR 2025). • Chemo-embolisatie met streptozotocine (TACE-STZ) tegen TAE, cohort met propensity-correctie (116 patiënten): objectieve respons 43% versus 22% (p=0,045); langere progressievrije overleving alleen bij pancreas-NET (12,9 versus 6,4 maanden, p=0,026), niet bij dunnedarm-NET (p=0,47) (Védie et al., Endocr Relat Cancer 2025). • TACE tegen radio-embolisatie, meta-analyse van 6 cohortstudies (643 patiënten): betere totale overleving na TACE (OR 1,92; 95% BI 1,14 tot 3,22; p=0,014), zonder verschil in lever-progressievrije overleving (p=0,96) of majeure complicaties (6,9% versus 8,5%, p=0,71); er zijn geen gerandomiseerde vergelijkingen (Ngo et al., Ann Surg Oncol 2021). • Radio-embolisatie tegen TAE bij dunnedarm-NET, gerandomiseerde pilot (11 patiënten): partiële respons na 3 maanden bij geen van de 6 versus alle 5 patiënten (p=0,0022), na 6 maanden 33% versus 80% (niet significant); te klein voor conclusies (Elf et al., World J Surg 2018). • Radio-embolisatie (Y-90, hars), meta-analyse van 12 studies (435 procedures): objectieve respons 50% (95% BI 38 tot 62), ziektecontrole 86% (95% BI 78 tot 92), mediane totale overleving 28,5 maanden (Devcic et al., J Nucl Med 2014). • Holmium-166-radio-embolisatie na PRRT bij drie of meer levermetastasen (HEPAR PLuS, eenarmige fase 2, 31 patiënten): objectieve respons in het behandelde lev…",
+      "en": "Hepatic progression-free survival equivalent for bland embolization (TAE) and chemoembolization (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0.2). • Comparable, durable symptom control over 2 years between TAE and cTACE (RETNET; Soulen et al., JVIR 2025). • Chemoembolisation with streptozotocin (TACE-STZ) versus TAE, propensity-adjusted cohort (116 patients): objective response 43% versus 22% (p=0.045); longer progression-free survival only in pancreatic NET (12.9 versus 6.4 months, p=0.026), not in small intestine NET (p=0.47) (Védie et al., Endocr Relat Cancer 2025). • TACE versus radioembolisation, meta-analysis of 6 cohort studies (643 patients): better overall survival after TACE (OR 1.92; 95% CI 1.14 to 3.22; p=0.014), with no difference in hepatic progression-free survival (p=0.96) or major complications (6.9% versus 8.5%, p=0.71); there are no randomised comparisons (Ngo et al., Ann Surg Oncol 2021). • Radioembolisation versus TAE in small intestinal NET, randomised pilot (11 patients): partial response at 3 months in none of 6 versus all 5 patients (p=0.0022), at 6 months 33% versus 80% (not significant); too small for conclusions (Elf et al., World J Surg 2018). • Radioembolization (Y-90, resin), meta-analysis of 12 studies (435 procedures): objective response 50% (95% CI 38 to 62), disease control 86% (95% CI 78 to 92), median overall survival 28.5 months (Devcic et al., J Nucl Med 2014). • Holmium-166 radioembolisation after PRRT in three or more liver metastases (HEPAR PLuS, single-arm phase 2, 31 patients): objective response in the treated liver volume 43% (9…"
+     }
+    }
+   ],
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Surgical liver debulking and bland embolization for controlling liver metastases in patients with neuroendocrine tumors: A comparative effectiveness analysis",
+   "bron": "https://doi.org/10.1016/j.surg.2026.110594",
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Chemoembolization using streptozotocin versus embolization in metastatic NETs",
+   "bron": "https://doi.org/10.1530/erc-25-0298",
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Additional holmium-166 radioembolisation after lutetium-177-dotatate in patients with neuroendocrine tumour liver metastases (HEPAR PLuS): a single-centre, single-arm, open-label, phase 2 study",
+   "bron": "https://doi.org/10.1016/s1470-2045(20)30027-9",
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Chemoembolization Versus Radioembolization for Neuroendocrine Liver Metastases: A Meta-analysis Comparing Clinical Outcomes",
+   "bron": "https://doi.org/10.1245/s10434-020-09469-4",
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Radioembolization Versus Bland Embolization for Hepatic Metastases from Small Intestinal Neuroendocrine Tumors: Short-Term Results of a Randomized Clinical Trial",
+   "bron": "https://doi.org/10.1007/s00268-017-4324-9",
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "net-embolisatie",
+   "kort": "Embolisatie NET",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Liver Embolisation for Patients with Neuroendocrine Neoplasms: Systematic Review",
+   "bron": "https://doi.org/10.1159/000507194",
+   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "cca-arterieel",
    "kort": "TARE/TACE CCA",
    "type": "tekst",
