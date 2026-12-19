@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Geleerd uit pipeline/gezien.json. De ophaalronde weegt tijdschriften met minstens 15 besluiten: nooit opgenomen telt zwaar af, vaak opgenomen telt op. schrap_kandidaten: bladen die de verkenningsronde kan voorstellen om te schrappen.",
  "tijdschrift": {
+  "2234-943X": {
+   "naam": "Front Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 20,
+   "aandeel": 0.0
+  },
   "2072-6694": {
    "naam": "Cancers",
    "opgenomen": 2,
    "beoordeeld": 20,
    "aandeel": 0.1
-  },
-  "2234-943X": {
-   "naam": "Front Oncol",
-   "opgenomen": 0,
-   "beoordeeld": 19,
-   "aandeel": 0.0
   },
   "2253-5969": {
    "naam": "Journal of Hepatocellular Carcinoma",
@@ -20,29 +20,29 @@
    "beoordeeld": 17,
    "aandeel": 0.12
   },
+  "2168-8184": {
+   "naam": "Cureus",
+   "opgenomen": 1,
+   "beoordeeld": 16,
+   "aandeel": 0.06
+  },
   "1664-3224": {
    "naam": "Front Immunol",
    "opgenomen": 0,
    "beoordeeld": 14,
    "aandeel": 0.0
   },
-  "2168-8184": {
-   "naam": "Cureus",
-   "opgenomen": 1,
-   "beoordeeld": 14,
-   "aandeel": 0.07
+  "1432-086X": {
+   "naam": "CardioVascular and Interventional Radiology",
+   "opgenomen": 7,
+   "beoordeeld": 12,
+   "aandeel": 0.58
   },
   "1051-0443": {
    "naam": "Journal of Vascular and Interventional Radiology",
    "opgenomen": 2,
    "beoordeeld": 12,
    "aandeel": 0.17
-  },
-  "1432-086X": {
-   "naam": "CardioVascular and Interventional Radiology",
-   "opgenomen": 7,
-   "beoordeeld": 11,
-   "aandeel": 0.64
   },
   "2235-1795": {
    "naam": "Liver Cancer",
@@ -470,8 +470,20 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "2227-9059": {
+   "naam": "Biomedicines",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
   "1749-8090": {
    "naam": "J Cardiothorac Surg",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "1535-7732": {
+   "naam": "J Vasc Interv Radiol",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -1178,12 +1190,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "2227-9059": {
-   "naam": "Biomedicines",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "1179-5549": {
    "naam": "Clin Med Insights Oncol",
    "opgenomen": 0,
@@ -1318,12 +1324,6 @@
   },
   "1615-5947": {
    "naam": "Ann Vasc Surg",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "1535-7732": {
-   "naam": "J Vasc Interv Radiol",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -1585,28 +1585,46 @@
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
+  },
+  "2456-4869": {
+   "naam": "Journal of Clinical Interventional Radiology ISVIR",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1724-6075": {
+   "naam": "Urologia",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0364-2348": {
+   "naam": "Skeletal Radiology",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
   }
  },
  "groep": {
   "pubmed": {
    "opgenomen": 47,
-   "beoordeeld": 363,
+   "beoordeeld": 368,
    "aandeel": 0.13
   },
   "groep_b": {
    "opgenomen": 20,
-   "beoordeeld": 61,
-   "aandeel": 0.33
+   "beoordeeld": 62,
+   "aandeel": 0.32
   },
   "mega": {
    "opgenomen": 2,
-   "beoordeeld": 49,
+   "beoordeeld": 50,
    "aandeel": 0.04
   },
   "groep_a": {
    "opgenomen": 9,
-   "beoordeeld": 30,
-   "aandeel": 0.3
+   "beoordeeld": 32,
+   "aandeel": 0.28
   },
   "overig": {
    "opgenomen": 1,
@@ -1617,13 +1635,13 @@
  "route": {
   "pubmed": {
    "opgenomen": 78,
-   "beoordeeld": 491,
+   "beoordeeld": 499,
    "aandeel": 0.16
   },
   "tijdschrift": {
    "opgenomen": 29,
-   "beoordeeld": 113,
-   "aandeel": 0.26
+   "beoordeeld": 116,
+   "aandeel": 0.25
   },
   "auteur": {
    "opgenomen": 5,
@@ -1635,8 +1653,8 @@
   "zwak bewijs: retrospectief single-center": 8,
   "geen kaart: preoperatieve embolisatie va": 6,
   "geen kaart: bronchiale arteriele chemo-e": 6,
+  "geen getallen: congresabstract zonder ab": 5,
   "narratieve review": 4,
-  "geen getallen: congresabstract zonder ab": 4,
   "zwak bewijs: single-center retrospectief": 4,
   "narratieve review (screening foutief als": 4,
   "geen oncologie: osteoporotische fracture": 4,
@@ -1663,7 +1681,7 @@
    "issn": "2234-943X",
    "naam": "Front Oncol",
    "opgenomen": 0,
-   "beoordeeld": 19,
+   "beoordeeld": 20,
    "aandeel": 0.0
   }
  ]
