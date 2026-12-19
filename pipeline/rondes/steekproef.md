@@ -32,6 +32,22 @@ Controleer geen item dat in de afgelopen 30 dagen al in `pipeline/steekproef.jso
 - Let ook op tegenstrijdigheden tussen plekken op dezelfde pagina (bijvoorbeeld een ander getal in `bl` dan in
   `results`) en op tekst die door twee rondes over elkaar heen is geschreven.
 
+## 2b. Eerlijke selectie (pagina's in de nieuwe opzet, `lay: 2`)
+Kies elke dag één pagina met `lay: 2` (de langst niet gecontroleerde; houd dat bij in `pipeline/steekproef.json`) en
+toets of de zichtbare selectie eerlijk is. Leg de zichtbare tekst (`bl`, `sterk.kort`, `regels`, en `k` per
+vergelijking) naast de volledige literatuur en `vgl_res` van de pagina:
+- Staat de sterkste ongunstige studie (RCT, meta-analyse of groot gecorrigeerd cohort) zichtbaar, in de conclusie
+  `k` of in `o`, `l` of `b` van die vergelijking? Zo niet: voeg haar toe.
+- Is er een vergelijking met zulke studies die geen `vgl_sam` heeft en dus niet getoond wordt? Schrijf dan een `vgl_sam`.
+- Komen de zichtbare `regels` uit de sterkste studies volgens "Welke studies dragen de pagina", en is een gepoold
+  getal met oudere techniek als zodanig benoemd? Is een gunstig hoofdgetal niet afkomstig uit een zwakke of kleine
+  studie terwijl er een sterkere is?
+- Dekt de kernboodschap de lading: noemt ze de grens van de indicatie en beweert ze niets wat de vergelijkingen
+  eronder tegenspreken?
+- Hebben groene accenten een onderbouwing op dezelfde regel, en staat een nadeel er niet kleiner bij dan het voordeel?
+Herstel wat niet klopt, in beide talen, en noteer per pagina: `{"kaart", "selectie": "eerlijk|bijgesteld", "wat"}`.
+Meld een bijstelling in de dagmelding met "Let op: selectie bijgesteld op <pagina>: <wat>".
+
 ## 3. Oordeel en herstel
 Per item: **klopt**, **kleine fout** (afronding, eenheid, label), **inhoudelijke fout** (verkeerd getal, verkeerde
 arm, verkeerde studie, niet in de bron te vinden) of **niet te controleren**.

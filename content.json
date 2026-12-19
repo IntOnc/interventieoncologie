@@ -32867,13 +32867,14 @@
     "crumb": "Interventieoncologie · Lymfestelsel",
     "title": "Percutane behandeling van postoperatieve lymfocele",
     "proc": "Behandeling: percutane drainage met of zonder sclerotherapie",
-    "grade": "Bewijs: matig (retrospectieve series)",
-    "date": "Herzien: 5 aug 2026 · v1.0",
-    "bl": "Een lymfocele is een veelvoorkomende complicatie na lymfeklierdissectie bij uro-oncologische en gynaecologische ingrepen; alleen de symptomatische (pijn, compressie, infectie) hoeven behandeld. Percutane katheterdrainage, zo nodig aangevuld met sclerotherapie, is daarvoor de standaard interventieradiologische behandeling en maakt heroperatie meestal overbodig.\n\nIn een serie van 64 patiënten (70 lymfoceles) na lymfeklierdissectie was het klinisch succes 97% met drainage alleen en 100% wanneer povidonjood-sclerotherapie werd toegevoegd (CVIR 2013). Met OK-432 als scleroticum was het technisch succes 100% en het klinisch succes 93% bij 16 patiënten, zonder recidief tijdens gemiddeld 17 maanden follow-up (CVIR Endovascular 2022).",
+    "grade": "Bewijs: retrospectieve series, één prospectieve studie en één meta-analyse; geen gerandomiseerde studies",
+    "date": "Herzien: 19 dec 2026 · v2.0",
+    "bl": "Een symptomatische lymfocele na lymfeklierdissectie is bijna altijd percutaan te behandelen, zonder heroperatie.\n\nSclerotherapie met ethanol gaf klinisch succes bij 97% in een meta-analyse van 16 studies (Lippi et al., Cardiovasc Intervent Radiol 2026). Blijft de lymfocele produceren, dan toont lymfangiografie het lek bij 96% en is embolisatie bij 84% succesvol (Ridouani et al., J Urol 2026). Het bewijs komt uit series zonder gerandomiseerde vergelijking.",
     "pos": null,
     "crit": [
-     "<b>Symptomatische</b> postoperatieve lymfocele (pijn, compressie van vaten of ureter, of infectie) na lymfeklierdissectie; asymptomatische lymfoceles behoeven meestal geen behandeling.",
-     "Sclerotherapie wordt vooral toegevoegd bij <b>aanhoudende hoge drainageproductie</b> (bijvoorbeeld >50 mL/dag) of recidief na drainage alleen."
+     "Symptomatische lymfocele na lymfeklierdissectie: pijn, compressie van vaten of ureter, of infectie.",
+     "Aanhoudend hoge productie (meer dan 50 mL per dag) of recidief na drainage: sclerotherapie (Kashiwagi et al., CVIR Endovasc 2022).",
+     "Blijvende productie ondanks drainage of sclerotherapie: lymfangiografie met embolisatie (Moussa et al., Diagn Interv Radiol 2023)."
     ],
     "results": [
      "Klinisch succes <b>97%</b> met percutane drainage alleen en <b>100%</b> met aanvullende povidonjood-sclerotherapie bij 64 patiënten/70 lymfoceles (CVIR 2013).",
@@ -32883,9 +32884,8 @@
      "Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie."
     ],
     "lim": [
-     "Het bewijs is <b>retrospectief</b> en uit kleine, single-center series; een meta-analyse van 16 studies poolt deze, maar gerandomiseerde vergelijkingen tussen scleroticumsoorten ontbreken nog steeds.",
-     "Er kunnen <b>meerdere sclerotherapie-sessies</b> nodig zijn, en de drainageduur kan enkele weken bedragen.",
-     "Zeldzame maar ernstige complicaties zijn mogelijk (bijvoorbeeld fistelvorming)."
+     "Asymptomatische lymfocele: afwachten.",
+     "Geen succes na percutane behandeling: chirurgische marsupialisatie; in één serie bij 4 van 34 patiënten (Maleux et al., Diagn Interv Imaging 2023)."
     ],
     "alts": [
      [
@@ -32909,7 +32909,7 @@
       "https://doi.org/10.1007/s00270-012-0375-3",
       "<b>Opzet:</b> retrospectieve single-center studie bij 64 patiënten met 70 symptomatische lymfoceles na lymfeklierdissectie voor urogenitale of gynaecologische maligniteit, behandeld met percutane drainage (PCD) alleen of PCD met transkatheter-povidonjood-sclerotherapie. <b>Resultaten:</b> 46 patiënten (72%) kregen PCD alleen en 18 (28%) sclerotherapie; het klinisch succes was 97% (PCD) tegen 100% (sclerotherapie), met een gemiddelde katheterduur van 16 tegen 29 dagen. <b>Conclusie:</b> percutane drainage is effectief bij postoperatieve lymfoceles, en sclerotherapie is veilig en effectief bij aanhoudend hoge output.",
       201304,
-      "",
+      "Alago et al.",
       {
        "d": "retro",
        "n": 64,
@@ -32924,7 +32924,7 @@
       "https://doi.org/10.1186/s42155-022-00332-z",
       "<b>Opzet:</b> retrospectieve studie bij 16 patiënten met een postoperatieve lymfocele na pelviene of para-aortale lymfeklierdissectie, behandeld met percutane drainage gevolgd door OK-432-sclerotherapie bij een output >50 mL/dag of recidief. <b>Resultaten:</b> technisch succes 100% en klinisch succes 93% (15/16); 13 patiënten hadden één en 3 twee sclerotherapie-sessies; milde complicaties (koorts) bij 50% en één ernstige (dunnedarmfistel, 7%), zonder recidief bij gemiddeld 17 maanden follow-up. <b>Conclusie:</b> OK-432-sclerotherapie is een effectieve behandeling van postoperatieve lymfoceles, met overwegend milde complicaties.",
       202206,
-      "",
+      "Kashiwagi et al.",
       {
        "d": "retro",
        "n": 16,
@@ -32984,19 +32984,123 @@
     ],
     "ongoing": [],
     "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. Eerste versie (v1.0).",
-    "centrum": "Het Antoni van Leeuwenhoek in Amsterdam is in Nederland een expertisecentrum voor lymfatische interventies, waaronder lymfangiografie en lymfatische embolisatie."
+    "centrum": "Het Antoni van Leeuwenhoek in Amsterdam is in Nederland een expertisecentrum voor lymfatische interventies, waaronder lymfangiografie en lymfatische embolisatie.",
+    "lay": 2,
+    "naam_kort": "Percutane behandeling",
+    "res_noot": "Het bewijs komt uit retrospectieve series en één prospectieve studie in één centrum; gerandomiseerde vergelijkingen ontbreken.",
+    "res_groepen": [
+     {
+      "id": "scl",
+      "titel": "Drainage en sclerotherapie",
+      "vgl_sam": {},
+      "regels": [
+       {
+        "m": "Klinisch succes met drainage alleen",
+        "g": "97%",
+        "b": "64 patiënten; 100% met povidonjood-sclerotherapie (Alago et al., Cardiovasc Intervent Radiol 2013)"
+       },
+       {
+        "m": "Sclerotherapie met ethanol: klinisch succes",
+        "g": "97%",
+        "b": "Recidief 6,7%; meta-analyse van 16 studies, 335 lymfoceles (Lippi et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Sclerotherapie met OK-432: klinisch succes",
+        "g": "93%",
+        "b": "15 van 16 patiënten; geen recidief na gemiddeld 17 maanden (Kashiwagi et al., CVIR Endovasc 2022)"
+       }
+      ]
+     },
+     {
+      "id": "emb",
+      "titel": "Lymfangiografie met embolisatie",
+      "vgl_sam": {},
+      "regels": [
+       {
+        "m": "Lek zichtbaar bij lymfangiografie",
+        "g": "96%",
+        "b": "43 van 45 lymfoceles, prospectief (Ridouani et al., J Urol 2026)"
+       },
+       {
+        "m": "Klinisch succes van embolisatie",
+        "g": "84%",
+        "b": "Na lymfeklierdissectie voor prostaatkanker (Ridouani et al., J Urol 2026)"
+       },
+       {
+        "m": "Klinisch succes na één procedure",
+        "g": "83%",
+        "b": "Tegen 47% met sclerotherapie; niet gerandomiseerd (Moussa et al., Diagn Interv Radiol 2023)"
+       },
+       {
+        "m": "Therapieresistente lymfocele of chyleuze ascites: klinisch succes",
+        "g": "88%",
+        "b": "Na gemiddeld 1,4 sessies (Maleux et al., Diagn Interv Imaging 2023)"
+       }
+      ]
+     },
+     {
+      "id": "alg",
+      "titel": "Veiligheid",
+      "vgl_sam": {},
+      "regels": [
+       {
+        "m": "Milde complicaties na sclerotherapie",
+        "g": "12%",
+        "b": "Meta-analyse (Lippi et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Ernstige complicatie na OK-432",
+        "g": "1 van 16",
+        "b": "Dunnedarmfistel (Kashiwagi et al., CVIR Endovasc 2022)"
+       },
+       {
+        "m": "Drainduur",
+        "g": "16–29 dagen",
+        "b": "Drainage alleen tegen drainage met sclerotherapie (Alago et al., Cardiovasc Intervent Radiol 2013)"
+       }
+      ]
+     }
+    ],
+    "vgl_pop": {},
+    "sterk": {
+     "punten": [
+      "<b>Heroperatie meestal vermeden</b>: van 34 patiënten met een therapieresistente lymfocele of chyleuze ascites hadden er na lymfangiografie 30 klinisch succes; 4 werden alsnog geopereerd (Maleux et al., Diagn Interv Imaging 2023).",
+      "<b>Drain sneller eruit na embolisatie</b>: mediaan na 6 dagen, tegen 13 dagen na sclerotherapie, zonder ernstige complicaties in beide groepen; de operateur koos de behandeling (Moussa et al., Diagn Interv Radiol 2023)."
+     ],
+     "bronnen": [
+      {
+       "t": "Maleux et al., Diagn Interv Imaging 2023",
+       "u": "https://doi.org/10.1016/j.diii.2023.05.003"
+      },
+      {
+       "t": "Moussa et al., Diagn Interv Radiol 2023",
+       "u": "https://doi.org/10.4274/dir.2023.232135"
+      }
+     ],
+     "kort": [
+      [
+       "Heroperatie meestal vermeden",
+       "30 van 34 therapieresistente patiënten zonder operatie"
+      ],
+      [
+       "Drain sneller eruit",
+       "6 tegen 13 dagen na embolisatie in plaats van sclerotherapie"
+      ]
+     ]
+    }
    },
    "en": {
     "crumb": "Interventional oncology · Lymphatic system",
     "title": "Percutaneous treatment of postoperative lymphocele",
     "proc": "Treatment: percutaneous drainage with or without sclerotherapy",
-    "grade": "Evidence: moderate (retrospective series)",
-    "date": "Reviewed: 5 Aug 2026 · v1.0",
-    "bl": "A lymphocele is a common complication after lymph node dissection in urologic and gynecologic oncology. Only symptomatic ones (pain, compression, infection) require treatment. Percutaneous catheter drainage, supplemented with sclerotherapy when needed, is the standard interventional radiology treatment and usually avoids reoperation.\n\nIn a series of 64 patients (70 lymphoceles) after lymph node dissection, clinical success was 97% with drainage alone. Adding povidone-iodine sclerotherapy raised it to 100% (CVIR 2013). With OK-432 as sclerosant, technical success was 100% and clinical success 93% in 16 patients, with no recurrence over a mean follow-up of 17 months (CVIR Endovascular 2022).",
+    "grade": "Evidence: retrospective series, one prospective study and one meta-analysis; no randomised trials",
+    "date": "Reviewed: 19 Dec 2026 · v2.0",
+    "bl": "A symptomatic lymphocele after lymph node dissection can almost always be treated percutaneously, without reoperation.\n\nEthanol sclerotherapy gave clinical success in 97% in a meta-analysis of 16 studies (Lippi et al., Cardiovasc Intervent Radiol 2026). If the lymphocele keeps producing, lymphangiography shows the leak in 96% and embolisation succeeds in 84% (Ridouani et al., J Urol 2026). The evidence comes from series without randomised comparison.",
     "pos": null,
     "crit": [
-     "<b>Symptomatic</b> postoperative lymphocele (pain, compression of vessels or ureter, or infection) after lymph node dissection; asymptomatic lymphoceles usually need no treatment.",
-     "Sclerotherapy is added mainly for <b>persistent high drainage output</b> (e.g. >50 mL/day) or recurrence after drainage alone."
+     "Symptomatic lymphocele after lymph node dissection: pain, compression of vessels or ureter, or infection.",
+     "Persistently high output (over 50 mL per day) or recurrence after drainage: sclerotherapy (Kashiwagi et al., CVIR Endovasc 2022).",
+     "Ongoing output despite drainage or sclerotherapy: lymphangiography with embolisation (Moussa et al., Diagn Interv Radiol 2023)."
     ],
     "results": [
      "Clinical success <b>97%</b> with percutaneous drainage alone and <b>100%</b> with added povidone-iodine sclerotherapy in 64 patients/70 lymphoceles (CVIR 2013).",
@@ -33006,9 +33110,8 @@
      "Sclerotherapy generally shortens drainage duration and lowers the recurrence risk at high output."
     ],
     "lim": [
-     "The evidence is <b>retrospective</b> and from small, single-center series; a meta-analysis of 16 studies pools these, but randomized comparisons between sclerosants are still lacking.",
-     "<b>Multiple sclerotherapy sessions</b> may be needed, and drainage can last several weeks.",
-     "Rare but serious complications are possible (e.g. fistula formation)."
+     "Asymptomatic lymphocele: watchful waiting.",
+     "No success after percutaneous treatment: surgical marsupialisation; in one series in 4 of 34 patients (Maleux et al., Diagn Interv Imaging 2023)."
     ],
     "alts": [
      [
@@ -33032,7 +33135,7 @@
       "https://doi.org/10.1007/s00270-012-0375-3",
       "<b>Design:</b> retrospective single-center study in 64 patients with 70 symptomatic lymphoceles after lymph node dissection for genitourinary or gynecologic malignancy, treated with percutaneous drainage (PCD) alone or PCD with transcatheter povidone-iodine sclerotherapy. <b>Results:</b> 46 patients (72%) received PCD alone and 18 (28%) sclerotherapy; clinical success was 97% (PCD) versus 100% (sclerotherapy), with mean catheter duration 16 versus 29 days. <b>Conclusion:</b> percutaneous drainage effectively manages postoperative lymphoceles, and sclerotherapy is safe and effective for persistent high output.",
       201304,
-      "",
+      "Alago et al.",
       {
        "d": "retro",
        "n": 64,
@@ -33047,7 +33150,7 @@
       "https://doi.org/10.1186/s42155-022-00332-z",
       "<b>Design:</b> retrospective study in 16 patients with a postoperative lymphocele after pelvic or para-aortic lymph node dissection, treated with percutaneous drainage followed by OK-432 sclerotherapy for output >50 mL/day or recurrence. <b>Results:</b> technical success 100% and clinical success 93% (15/16); 13 patients had one and 3 had two sclerotherapy sessions; minor complications (fever) in 50% and one major (small-bowel fistula, 7%), with no recurrence at a mean 17-month follow-up. <b>Conclusion:</b> OK-432 sclerotherapy effectively treats postoperative lymphoceles, with mostly minor complications.",
       202206,
-      "",
+      "Kashiwagi et al.",
       {
        "d": "retro",
        "n": 16,
@@ -33107,7 +33210,110 @@
     ],
     "ongoing": [],
     "editorial": "Author: TBD · Reviewer: TBD · No industry funding. First version (v1.0).",
-    "centrum": "The Netherlands Cancer Institute (Antoni van Leeuwenhoek) in Amsterdam is a Dutch centre of expertise for lymphatic interventions, including lymphangiography and lymphatic embolization."
+    "centrum": "The Netherlands Cancer Institute (Antoni van Leeuwenhoek) in Amsterdam is a Dutch centre of expertise for lymphatic interventions, including lymphangiography and lymphatic embolization.",
+    "lay": 2,
+    "naam_kort": "Percutaneous treatment",
+    "res_noot": "The evidence comes from retrospective series and one single-centre prospective study; randomised comparisons are lacking.",
+    "res_groepen": [
+     {
+      "id": "scl",
+      "titel": "Drainage and sclerotherapy",
+      "vgl_sam": {},
+      "regels": [
+       {
+        "m": "Clinical success with drainage alone",
+        "g": "97%",
+        "b": "64 patients; 100% with povidone-iodine sclerotherapy (Alago et al., Cardiovasc Intervent Radiol 2013)"
+       },
+       {
+        "m": "Ethanol sclerotherapy: clinical success",
+        "g": "97%",
+        "b": "Recurrence 6.7%; meta-analysis of 16 studies, 335 lymphoceles (Lippi et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "OK-432 sclerotherapy: clinical success",
+        "g": "93%",
+        "b": "15 of 16 patients; no recurrence at a mean 17 months (Kashiwagi et al., CVIR Endovasc 2022)"
+       }
+      ]
+     },
+     {
+      "id": "emb",
+      "titel": "Lymphangiography with embolisation",
+      "vgl_sam": {},
+      "regels": [
+       {
+        "m": "Leak visible on lymphangiography",
+        "g": "96%",
+        "b": "43 of 45 lymphoceles, prospective (Ridouani et al., J Urol 2026)"
+       },
+       {
+        "m": "Clinical success of embolisation",
+        "g": "84%",
+        "b": "After lymph node dissection for prostate cancer (Ridouani et al., J Urol 2026)"
+       },
+       {
+        "m": "Clinical success after one procedure",
+        "g": "83%",
+        "b": "Versus 47% with sclerotherapy; non-randomised (Moussa et al., Diagn Interv Radiol 2023)"
+       },
+       {
+        "m": "Refractory lymphocele or chylous ascites: clinical success",
+        "g": "88%",
+        "b": "After a mean 1.4 sessions (Maleux et al., Diagn Interv Imaging 2023)"
+       }
+      ]
+     },
+     {
+      "id": "alg",
+      "titel": "Safety",
+      "vgl_sam": {},
+      "regels": [
+       {
+        "m": "Mild complications after sclerotherapy",
+        "g": "12%",
+        "b": "Meta-analysis (Lippi et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Serious complication after OK-432",
+        "g": "1 of 16",
+        "b": "Small-bowel fistula (Kashiwagi et al., CVIR Endovasc 2022)"
+       },
+       {
+        "m": "Drain duration",
+        "g": "16–29 days",
+        "b": "Drainage alone versus drainage with sclerotherapy (Alago et al., Cardiovasc Intervent Radiol 2013)"
+       }
+      ]
+     }
+    ],
+    "vgl_pop": {},
+    "sterk": {
+     "punten": [
+      "<b>Reoperation usually avoided</b>: of 34 patients with a refractory lymphocele or chylous ascites, 30 had clinical success after lymphangiography; 4 went on to surgery (Maleux et al., Diagn Interv Imaging 2023).",
+      "<b>Drain removed sooner after embolisation</b>: at a median of 6 days versus 13 days after sclerotherapy, without serious complications in either group; the operator chose the treatment (Moussa et al., Diagn Interv Radiol 2023)."
+     ],
+     "bronnen": [
+      {
+       "t": "Maleux et al., Diagn Interv Imaging 2023",
+       "u": "https://doi.org/10.1016/j.diii.2023.05.003"
+      },
+      {
+       "t": "Moussa et al., Diagn Interv Radiol 2023",
+       "u": "https://doi.org/10.4274/dir.2023.232135"
+      }
+     ],
+     "kort": [
+      [
+       "Reoperation usually avoided",
+       "30 of 34 refractory patients without surgery"
+      ],
+      [
+       "Drain out sooner",
+       "6 versus 13 days after embolisation instead of sclerotherapy"
+      ]
+     ]
+    }
    }
   },
   "sarcoom-lokaal": {

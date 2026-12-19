@@ -2774,19 +2774,19 @@ function pasOpzetToe(){
   kaart.classList.toggle('lay2',l2); document.getElementById('c-bl').dataset.kop=NE('Kernboodschap','Key message');
   const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
   { const sk=l2&&d.sterk&&d.sterk.kort;
-    document.getElementById('c-kern').innerHTML=(sk&&sk.length?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${refLinks(x[1])}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing van de voordelen','evidence for the advantages')}'">${NE('onderbouwing van de voordelen','evidence for the advantages')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:'')+((l2&&d.nl_regel)?`<p class="nlregel">${d.nl_regel}</p>`:''); }
+    document.getElementById('c-kern').innerHTML=(sk&&sk.length?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${refLinks(x[1])}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing van de voordelen','evidence for the advantages')}'">${NE('onderbouwing van de voordelen','evidence for the advantages')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:'')+((l2&&d.nl_regel)?`<p class="nlregel">${d.nl_regel}</p>`:'')+((l2&&d.centrum)?`<p class="nlregel"><b>${NE('Expertisecentrum','Centre of expertise')}</b> ${d.centrum}</p>`:''); }
   document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
   const plus=document.getElementById('sec-plus'), st=d.sterk&&d.sterk.punten&&d.sterk.punten.length;
   plus.style.display=(l2&&st&&!d.sterk.kort)?'':'none';
   if(l2&&st){ document.getElementById('c-pluskop').textContent=NE('Bijkomende voordelen','Additional advantages');
     document.getElementById('c-plus').innerHTML=`<ul class="plus">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`; }
-  document.getElementById('sec-alt').style.display=(l2&&!d.centrum)?'none':'';
+  document.getElementById('sec-alt').style.display=l2?'none':'';
   const lit=document.getElementById('sec-litall');
   const gl=document.getElementById('sec-gl');
-  if(l2){ klapSec(gl); const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; klapTel(gl,n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):''));
+  if(l2){ klapSec(gl); const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; klapTel(gl,n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):'')); gl.style.display=n?'':'none';
     klapSec(lit); const pubs=[...(d.core||[]),...(d.latest||[])], nv=VGL?pubs.filter(p=>{ const v=vglVan(p[2]); return v&&v.vs&&v.vs.length; }).length:0;
     klapTel(lit,pubs.length+NE(' publicaties',' publications')+(nv?' · '+nv+NE(' vergelijkend',' comparative'):'')); }
-  else { [gl,lit].forEach(s=>{ s.classList.remove('dicht'); const tel=s.querySelector('.kl-tel'); if(tel) tel.remove(); }); }
+  else { gl.style.display=''; [gl,lit].forEach(s=>{ s.classList.remove('dicht'); const tel=s.querySelector('.kl-tel'); if(tel) tel.remove(); }); }
   renderLopend();
   if(l2){ zet('#sec-pos h4',NE('Kern','Essentials')); zet('#sec-crit .tweekol>div:first-child h4',NE('Geschikt','Suitable')); zet('#sec-lim h4',NE('Minder geschikt','Less suitable'));
     document.getElementById('secnav').innerHTML=[['sec-pos',NE('Kern','Essentials')],['sec-crit',NE('Geschikt','Suitable')],['sec-res',NE('Resultaten','Results')],...(st?[['sec-plus',NE('Voordelen','Advantages')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],['sec-litall',NE('Literatuur','Literature')]]
