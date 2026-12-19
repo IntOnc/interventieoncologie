@@ -4,8 +4,8 @@
  "samenvatting": {
   "bron_onbekend": 107,
   "zonder_getal": 28,
-  "geen_abstract": 119,
-  "niet_herleid": 19,
+  "geen_abstract": 122,
+  "niet_herleid": 18,
   "geverifieerd": 46
  },
  "records": [
@@ -6997,14 +6997,15 @@
    "status": "geverifieerd"
   },
   {
-   "id": "e5ad1c45d6",
+   "id": "e47210ea6a",
    "kaart": "leverperfusie",
    "regel": 3,
-   "tekst_nl": "De chirurgische variant (SCANDIUM, 43 tegen 44 patiënten): respons 40% tegen 4,5% (p&lt;0,0001) en progressievrije overleving 7,4 tegen 3,3 maanden met HR 0,21 (95% BI 0,12-0,36; p&lt;0,0001), de sterkste gerandomiseerde hazard ratio in dit hele veld. De totale overleving, het primaire eindpunt, was 21,7 tegen 17,6 maanden met HR 0,64 (95% BI 0,37-1,10) en daarmee niet significant.",
-   "tekst_en": "The surgical variant (SCANDIUM, 43 versus 44 patients): response 40% versus 4.5% (p&lt;0.0001) and progression-free survival 7.4 versus 3.3 months with HR 0.21 (95% CI 0.12-0.36; p&lt;0.0001), the strongest randomised hazard ratio in this whole field. Overall survival, the primary endpoint, was 21.7 versus 17.6 months with HR 0.64 (95% CI 0.37-1.10) and therefore not significant.",
+   "tekst_nl": "De chirurgische variant (SCANDIUM, 43 tegen 44 patiënten): respons 40% tegen 4,5% (p&lt;0,0001) en progressievrije overleving 7,4 tegen 3,3 maanden met HR 0,21 (95% BI 0,12-0,36; p&lt;0,0001), de sterkste gerandomiseerde hazard ratio in dit hele veld. Het primaire eindpunt, de 24-maandsoverleving, werd niet gehaald: 46,5% tegen 29,5% (p=0,12), met een mediane totale overleving van 21,7 tegen 17,6 maanden en HR 0,64 (95% BI 0,37-1,10) (Olofsson Bagge et al., Ann Surg 2024).",
+   "tekst_en": "The surgical variant (SCANDIUM, 43 versus 44 patients): response 40% versus 4.5% (p&lt;0.0001) and progression-free survival 7.4 versus 3.3 months with HR 0.21 (95% CI 0.12-0.36; p&lt;0.0001), the strongest randomised hazard ratio in this whole field. The primary endpoint, 24-month survival, was not met: 46.5% versus 29.5% (p=0.12), with median overall survival of 21.7 versus 17.6 months and HR 0.64 (95% CI 0.37-1.10) (Olofsson Bagge et al., Ann Surg 2024).",
    "soort": "overleving",
    "tijdstip": [
     "3,3 maanden",
+    "24-maands",
     "17,6 maanden"
    ],
    "kerngetallen": [
@@ -7013,6 +7014,8 @@
     "7.4",
     "3.3",
     "0.21",
+    "46.5",
+    "29.5",
     "21.7",
     "17.6"
    ],
@@ -7029,6 +7032,10 @@
     "0.12",
     "0.36",
     "0.0001",
+    "24",
+    "46.5",
+    "29.5",
+    "0.12",
     "21.7",
     "17.6",
     "0.64",
@@ -7077,18 +7084,14 @@
     "19.1"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00270-022-03225-9",
-    "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
-    "titel": "Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan for Unresectable Liver Metastases from Uveal Melanoma: A Retrospective Pooled Analysis",
+    "sleutel": "doi.org/10.1245/s10434-020-08741-x",
+    "url": "https://doi.org/10.1245/s10434-020-08741-x",
+    "titel": "Percutaneous Hepatic Perfusion with Melphalan in Patients with Unresectable Ocular Melanoma Metastases Confined to the Liver: A Prospective Phase II Study",
     "lijst": "core",
-    "opzet": "meta",
-    "n": 212
+    "opzet": "prosp",
+    "n": 35
    },
-   "niet_in_abstract": [
-    "47",
-    "72"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "efd7f5a507",
@@ -7127,9 +7130,49 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "714c386f1d",
+   "id": "c3fe309a3b",
    "kaart": "leverperfusie",
    "regel": 6,
+   "tekst_nl": "Tegenover radio-embolisatie (SIRT) geven twee retrospectieve vergelijkingen een wisselend beeld: in een multicentrische studie (55 tegen 51 patiënten) een mediane totale overleving van 24,9 tegen 25,1 maanden (HR 1,14; p=0,63) (Koch et al., The Oncologist 2026), en in een single-center studie met propensity-correctie (28 tegen 34 patiënten) een langere mediane overleving na chemosaturatie, 516 tegen 300,5 dagen (p=0,006) (Kolb et al., Cancers 2023). Geen van beide is gerandomiseerd.",
+   "tekst_en": "Against radioembolisation (SIRT), two retrospective comparisons give a mixed picture: in a multicentre study (55 versus 51 patients) median overall survival of 24.9 versus 25.1 months (HR 1.14; p=0.63) (Koch et al., The Oncologist 2026), and in a single-centre study with propensity adjustment (28 versus 34 patients) longer median survival after chemosaturation, 516 versus 300.5 days (p=0.006) (Kolb et al., Cancers 2023). Neither is randomised.",
+   "soort": "overleving",
+   "tijdstip": [
+    "25,1 maanden",
+    "300,5 dagen"
+   ],
+   "kerngetallen": [
+    "24.9",
+    "25.1",
+    "516",
+    "300.5"
+   ],
+   "getallen": [
+    "55",
+    "51",
+    "24.9",
+    "25.1",
+    "1.14",
+    "0.63",
+    "28",
+    "34",
+    "516",
+    "300.5",
+    "0006"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3390/cancers15204942",
+    "url": "https://doi.org/10.3390/cancers15204942",
+    "titel": "Selective Internal Radiotherapy (SIRT) and Chemosaturation Percutaneous Hepatic Perfusion (CS-PHP) for Metastasized Uveal Melanoma: A Retrospective Comparative Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 62
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "714c386f1d",
+   "kaart": "leverperfusie",
+   "regel": 7,
    "tekst_nl": "Toxiciteit is aanzienlijk: graad 3 of 4 bijwerkingen bij 81,1% in FOCUS, met trombopenie graad 3-4 bij 54,7%, leukopenie bij 33,7%, anemie bij 32,6% en neutropenie bij 29,5%. Alle patiënten kregen G-CSF binnen 72 uur na elke procedure. Bloedplaatjestransfusie was in praktijkseries nodig bij 24,2% tot 78,4%.",
    "tekst_en": "Toxicity is considerable: grade 3 or 4 adverse events in 81.1% in FOCUS, with grade 3-4 thrombocytopenia in 54.7%, leukopenia in 33.7%, anaemia in 32.6% and neutropenia in 29.5%. Every patient received G-CSF within 72 hours of each procedure. Platelet transfusion was needed in 24.2% to 78.4% in real-world series.",
    "soort": "veiligheid",
@@ -7156,7 +7199,7 @@
   {
    "id": "7c953a4c90",
    "kaart": "leverperfusie",
-   "regel": 7,
+   "regel": 8,
    "tekst_nl": "Peroperatief is het een hemodynamisch ingrijpende procedure: na ballonocclusie trad hypotensie op bij 85% van de procedures en kreeg 100% noradrenaline, met een mediane piekdosering van 0,5 microgram per kilogram per minuut en een mediane vochtgift van 5 liter (Struck et al., PLOS One 2021).",
    "tekst_en": "Intraprocedurally this is a haemodynamically demanding procedure: after balloon occlusion, hypotension occurred in 85% of procedures and 100% received noradrenaline, at a median peak dose of 0.5 micrograms per kilogram per minute and a median fluid volume of 5 litres (Struck et al., PLOS One 2021).",
    "soort": "overig",
@@ -7176,7 +7219,7 @@
   {
    "id": "baafe14d92",
    "kaart": "leverperfusie",
-   "regel": 8,
+   "regel": 9,
    "tekst_nl": "Behandelingsgerelateerde sterfte is met de tweedegeneratiefilter laag: nul in FOCUS (95 patiënten) en in meerdere series, met 1,1% tot 2,1% periprocedurele mortaliteit in twee cohorten. De vier behandelingsgerelateerde sterfgevallen uit de trial van 2016 stammen uit het tijdperk van de eerstegeneratiefilter en horen niet als actueel risico te worden gepresenteerd.",
    "tekst_en": "Treatment-related mortality with the second-generation filter is low: zero in FOCUS (95 patients) and in several series, with 1.1% to 2.1% periprocedural mortality in two cohorts. The four treatment-related deaths in the 2016 trial date from the first-generation filter era and should not be presented as current risk.",
    "soort": "veiligheid",
@@ -7192,7 +7235,7 @@
   {
    "id": "64bc047c43",
    "kaart": "leverperfusie",
-   "regel": 9,
+   "regel": 10,
    "tekst_nl": "Het toevoegen van immuuntherapie werkt wel: in de Nederlandse CHOPIN-trial (76 patiënten, LUMC) gaf percutane leverperfusie met ipilimumab en nivolumab een 1-jaars progressievrije overleving van 54,7% tegen 15,8% en een mediane progressievrije overleving van 12,8 tegen 8,3 maanden met HR 0,34 (95% BI 0,19-0,60; p=0,0002), tegen graad 3-4 bijwerkingen bij 82% tegen 41% en één behandelingsgerelateerd overlijden. De controlearm was perfusie alleen, dus dit toont de winst van het toevoegen van immuuntherapie en niet die van de perfusie zelf.",
    "tekst_en": "Adding immunotherapy does work: in the Dutch CHOPIN trial (76 patients, LUMC), percutaneous hepatic perfusion with ipilimumab and nivolumab gave a 1-year progression-free survival of 54.7% versus 15.8% and median progression-free survival of 12.8 versus 8.3 months with HR 0.34 (95% CI 0.19-0.60; p=0.0002), at grade 3-4 adverse events of 82% versus 41% and one treatment-related death. The control arm was perfusion alone, so this shows the benefit of adding immunotherapy and not that of the perfusion itself.",
    "soort": "veiligheid",
@@ -7227,7 +7270,7 @@
   {
    "id": "9320d48e56",
    "kaart": "leverperfusie",
-   "regel": 10,
+   "regel": 11,
    "tekst_nl": "De systemische maatstaf werkt precies andersom: tebentafusp gaf een objectieve respons van slechts 9,1% tegen 4,8% en een progressievrije overleving van 3,3 tegen 2,9 maanden (HR 0,73), maar wel een totale overleving van 21,7 tegen 16,0 maanden met HR 0,51 (95% BI 0,37-0,71; p&lt;0,0001), bij drie jaar afgezwakt tot HR 0,68 (95% BI 0,54-0,87). Het middel is beperkt tot HLA-A*02:01-positieve patiënten.",
    "tekst_en": "The systemic benchmark works the other way round: tebentafusp gave an objective response of only 9.1% versus 4.8% and progression-free survival of 3.3 versus 2.9 months (HR 0.73), but an overall survival of 21.7 versus 16.0 months with HR 0.51 (95% CI 0.37-0.71; p&lt;0.0001), attenuating at three years to HR 0.68 (95% CI 0.54-0.87). The drug is restricted to HLA-A*02:01-positive patients.",
    "soort": "overleving",
@@ -7267,7 +7310,7 @@
   {
    "id": "94a3bcc497",
    "kaart": "leverperfusie",
-   "regel": 11,
+   "regel": 12,
    "tekst_nl": "Meta-analyse van 11 studies (455 patiënten met leverperfusie, 125 met best alternative care): objectieve respons 47,4% tegen 6,0%, mediane progressievrije overleving 7,7 tegen 2,6 maanden, maar 1-jaars totale overleving 65,5% tegen 64,3% en mediane totale overleving 17,3 tegen 14,0 maanden, zonder duidelijke overlevingswinst (van den Hoek et al., Eur J Cancer 2026).",
    "tekst_en": "Meta-analysis of 11 studies (455 patients with hepatic perfusion, 125 with best alternative care): objective response 47.4% versus 6.0%, median progression-free survival 7.7 versus 2.6 months, but 1-year overall survival 65.5% versus 64.3% and median overall survival 17.3 versus 14.0 months, without a clear survival benefit (van den Hoek et al., Eur J Cancer 2026).",
    "soort": "overleving",
@@ -7305,6 +7348,40 @@
     "lijst": "latest",
     "opzet": "meta",
     "n": 580
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "1fb22348a9",
+   "kaart": "leverperfusie",
+   "regel": 13,
+   "tekst_nl": "Een meta-analyse van individuele overlevingsdata (78 artikelen, 2494 patiënten) vond na geïsoleerde leverperfusie een mediane overleving van 1,34 jaar tegen 0,91 jaar na chemotherapie (HR 0,92; 95% BI 0,87 tot 0,97), maar de auteurs zien geen klinisch relevant overlevingsverschil tussen modaliteiten en schrijven de verschillen grotendeels toe aan surveillance-, selectie- en publicatiebias (Rantala et al., Melanoma Res 2019).",
+   "tekst_en": "A meta-analysis of individual survival data (78 articles, 2494 patients) found median survival of 1.34 years after isolated hepatic perfusion versus 0.91 years after chemotherapy (HR 0.92; 95% CI 0.87 to 0.97), but the authors see no clinically significant survival difference between modalities and attribute the differences largely to surveillance, selection and publication bias (Rantala et al., Melanoma Res 2019).",
+   "soort": "overleving",
+   "tijdstip": [
+    "1,34 jaar",
+    "0,91 jaar"
+   ],
+   "kerngetallen": [
+    "1.34"
+   ],
+   "getallen": [
+    "78",
+    "2494",
+    "1.34",
+    "0.91",
+    "0.92",
+    "95",
+    "0.87",
+    "0.97"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/cmr.0000000000000575",
+    "url": "https://doi.org/10.1097/CMR.0000000000000575",
+    "titel": "Overall survival after treatment for metastatic uveal melanoma: a systematic review and meta-analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 2494
    },
    "status": "geen_abstract"
   },

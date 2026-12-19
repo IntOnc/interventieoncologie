@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1752,
+  "paren": 1758,
   "nl_en_verschil": 17,
-  "publicaties": 642,
+  "publicaties": 646,
   "getallen_samenvatting": 3034,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 327,
-  "regels": 319,
+  "zonder_abstract": 331,
+  "regels": 321,
   "regels_bron_onbekend": 107,
   "regels_zonder_getal": 28,
-  "regels_geen_abstract": 119,
-  "regels_niet_herleid": 19,
+  "regels_geen_abstract": 122,
+  "regels_niet_herleid": 18,
   "regels_geverifieerd": 46
  },
  "bevindingen": [
@@ -1650,7 +1650,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "leverperfusie",
-   "veld": "core[5]",
+   "veld": "core[6]",
    "titel": "Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan",
    "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
    "niet_in_abstract": [
@@ -1668,7 +1668,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "leverperfusie",
-   "veld": "core[6]",
+   "veld": "core[7]",
    "titel": "Overall Survival Benefit with Tebentafusp in Metastatic Uveal Melanoma",
    "url": "https://doi.org/10.1056/NEJMoa2103485",
    "niet_in_abstract": [
@@ -1725,19 +1725,6 @@
    "tekst": "FOCUS, gerandomiseerde arm (40 tegen 32 behandelde patiënten): objectieve respons 27,5% tegen 9,4%, ziektecontrole 80,0% tegen 46,9%, progressievrije overleving 9,1 tegen 3,3 maanden en totale overlev"
   },
   {
-   "soort": "regel_getal",
-   "kaart": "leverperfusie",
-   "veld": "results[4]",
-   "id": "c2c2d8dc02",
-   "bron": "Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan",
-   "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
-   "niet_in_abstract": [
-    "47",
-    "72"
-   ],
-   "tekst": "Europese praktijkseries laten hogere responspercentages zien dan de trial: 47% tot 72% met een mediane overleving van 14,9 tot 29,1 maanden. In de gepoolde Nederlands-Duitse analyse (101 patiënten, LU"
-  },
-  {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
    "veld": "results[5]",
@@ -1747,35 +1734,35 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[6]",
+   "veld": "results[7]",
    "id": "714c386f1d",
    "tekst": "Toxiciteit is aanzienlijk: graad 3 of 4 bijwerkingen bij 81,1% in FOCUS, met trombopenie graad 3-4 bij 54,7%, leukopenie bij 33,7%, anemie bij 32,6% en neutrope"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[7]",
+   "veld": "results[8]",
    "id": "7c953a4c90",
    "tekst": "Peroperatief is het een hemodynamisch ingrijpende procedure: na ballonocclusie trad hypotensie op bij 85% van de procedures en kreeg 100% noradrenaline, met een"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[8]",
+   "veld": "results[9]",
    "id": "baafe14d92",
    "tekst": "Behandelingsgerelateerde sterfte is met de tweedegeneratiefilter laag: nul in FOCUS (95 patiënten) en in meerdere series, met 1,1% tot 2,1% periprocedurele mort"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[9]",
+   "veld": "results[10]",
    "id": "64bc047c43",
    "tekst": "Het toevoegen van immuuntherapie werkt wel: in de Nederlandse CHOPIN-trial (76 patiënten, LUMC) gaf percutane leverperfusie met ipilimumab en nivolumab een 1-ja"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "leverperfusie",
-   "veld": "results[10]",
+   "veld": "results[11]",
    "id": "9320d48e56",
    "tekst": "De systemische maatstaf werkt precies andersom: tebentafusp gaf een objectieve respons van slechts 9,1% tegen 4,8% en een progressievrije overleving van 3,3 teg"
   },
