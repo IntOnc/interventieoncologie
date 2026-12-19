@@ -50,6 +50,8 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    alsnog in een eigen run, vóór de volgende open pagina.
 3d. **Resultaten ordenen.** Breng `results` terug tot hooguit zes themaregels en verplaats vergelijkende
    studies naar `vgl_sam` en `vgl_res` (redactiegids "Resultaten: overzicht, geen oerwoud").
+3d2. **Indeling per indicatie.** Heeft de pagina meerdere indicaties, deel `Resultaten` dan in met `res_groepen` en
+   `vgl_pop` (redactiegids "Resultaten per indicatie").
 3e. **Cureren.** Breng de pagina binnen de grenzen van de redactiegids ("Cureren: behapbaar blijven") en
    controleer met `python3 pipeline/omvang.py`. Pagina's die al af zijn maar in `data/omvang.json` onder
    `te_groot` staan, krijgen deze stap alsnog, net als de voordelencheck.

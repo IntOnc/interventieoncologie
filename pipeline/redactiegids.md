@@ -288,6 +288,16 @@ Cureren is kiezen, niet inkorten tot het onleesbaar is:
   ongunstig is; als ze tot de sterkste bronnen hoort, blijft ze staan.
 - Verwijder nooit een publicatie uit de literatuur om de pagina korter te maken; cureren gaat over de zichtbare tekst.
 
+## Resultaten per indicatie (`res_groepen`)
+Behandelt een pagina duidelijk verschillende indicaties (bijvoorbeeld primair NSCLC en longmetastasen, of HCC en
+levermetastasen), dan volgt "Resultaten" die indeling met `res_groepen`: een lijst van groepen
+`{"id", "titel", "results": [...], "vgl_sam": {paar: tekst}}`, in volgorde van belang, met als laatste een algemene
+groep (bijvoorbeeld "Veiligheid en techniek"). Per groep eerst de eigen uitkomsten van de IR-behandeling (themaregels),
+daarna de vergelijkingen in vaste volgorde: tegenover chirurgie, tegenover radiotherapie, toegevoegd aan systemische
+therapie, techniek tegen techniek. `vgl_pop` koppelt elke vergelijkende studie (genormaliseerde URL) aan een groep-id;
+een studie zonder koppeling valt in de laatste groep. `results` blijft de platte lijst van alle themaregels (voor het
+MDO-blad en de zoekfunctie). Dezelfde grenzen gelden per pagina; het themakopje herhaalt de groepstitel niet.
+
 ## Resultaten: overzicht, geen oerwoud
 `results` ("Wat levert het op") geeft per pagina **hooguit zes regels, één per thema**: bijvoorbeeld lokale controle,
 overleving, een specifieke groep (inoperabel, oud, metastasen), veiligheid, en wat de uitkomst bepaalt. Elke regel
