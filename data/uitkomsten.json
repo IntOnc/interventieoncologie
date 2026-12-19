@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 52,
+  "geen_abstract": 53,
   "bron_onbekend": 88,
   "zonder_getal": 16,
-  "geverifieerd": 114,
+  "geverifieerd": 113,
   "niet_herleid": 47
  },
  "records": [
@@ -1763,32 +1763,39 @@
    "status": "geverifieerd"
   },
   {
-   "id": "011aa57689",
+   "id": "c9fea81a01",
    "kaart": "hcc-tare",
    "regel": 4,
-   "tekst_nl": "Met immuuncheckpointremmers: gepoolde objectieve respons 58,08% en bijwerkingen van graad 3 tot 4 bij 16,17%, zonder vergelijkingsarm (7 studies, 184 patiënten; Mariussi et al., Dig Dis Sci 2025).",
-   "tekst_en": "With immune checkpoint inhibitors: pooled objective response 58.08% and grade 3 to 4 adverse events in 16.17%, without a comparison arm (7 studies, 184 patients; Mariussi et al., Dig Dis Sci 2025).",
+   "tekst_nl": "Met immuuncheckpointremmers: gepoolde objectieve respons 58,08% en bijwerkingen van graad 3 tot 4 bij 16,17%, zonder vergelijkingsarm (7 studies, 184 patiënten; Mariussi et al., Dig Dis Sci 2025); in de prospectieve fase 2-trial CA 209-678 met nivolumab 30,6% bij 36 patiënten (Tai et al., Lancet Gastroenterol Hepatol 2021).",
+   "tekst_en": "With immune checkpoint inhibitors: pooled objective response 58.08% and grade 3 to 4 adverse events in 16.17%, without a comparison arm (7 studies, 184 patients; Mariussi et al., Dig Dis Sci 2025); in the prospective phase 2 trial CA 209-678 with nivolumab 30.6% in 36 patients (Tai et al., Lancet Gastroenterol Hepatol 2021).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
-    "58.08"
+    "58.08",
+    "30.6"
    ],
    "getallen": [
     "58.08",
     "3",
     "4",
-    "16.17"
+    "16.17",
+    "7",
+    "184",
+    "2",
+    "209",
+    "678",
+    "30.6",
+    "36"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s10620-025-09139-z",
-    "url": "https://doi.org/10.1007/s10620-025-09139-z",
-    "titel": "Selective Internal Radiation Therapy Combined with Immune Checkpoint Inhibitors in the Treatment of Hepatocellular Carcinoma: A Systematic Review and Single-Arm Meta-Analysis",
+    "sleutel": "doi.org/10.1016/s2468-1253(21)00305-8",
+    "url": "https://doi.org/10.1016/S2468-1253(21)00305-8",
+    "titel": "Radioembolisation with Y90-resin microspheres followed by nivolumab for advanced hepatocellular carcinoma (CA 209-678): a single arm, single centre, phase 2 trial",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 184
+    "opzet": "prosp",
+    "n": 40
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "dcac4421ae",
