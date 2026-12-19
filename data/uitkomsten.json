@@ -2,8 +2,8 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 55,
-  "bron_onbekend": 88,
+  "geen_abstract": 56,
+  "bron_onbekend": 87,
   "zonder_getal": 16,
   "geverifieerd": 113,
   "niet_herleid": 45
@@ -81,19 +81,22 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "4e74136d03",
+   "id": "cb0388297e",
    "kaart": "crc-ablatie",
    "regel": 2,
-   "tekst_nl": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was 30 maanden met versus 48 maanden zonder restweefsel (p=0,009).",
-   "tekst_en": "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was 30 months with versus 48 months without residual tumour (p=0.009).",
-   "soort": "overleving",
+   "tekst_nl": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was 30 maanden met versus 48 maanden zonder restweefsel (p=0,009). Een gematcht cohort (104 tegen 104, percutane RFA) vond daarentegen geen verschil: lokale tumorprogressie na 5 jaar 18,9% versus 15,5% perivasculair tegen niet-perivasculair (p=0,567; Jiang et al., Front Oncol 2020).",
+   "tekst_en": "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was 30 months with versus 48 months without residual tumour (p=0.009). A matched cohort (104 versus 104, percutaneous RFA), however, found no difference: 5-year local tumour progression 18.9% versus 15.5% perivascular versus non-perivascular (p=0.567; Jiang et al., Front Oncol 2020).",
+   "soort": "lokale_controle",
    "tijdstip": [
     "30 maanden",
-    "48 maanden"
+    "48 maanden",
+    "5 jaar"
    ],
    "kerngetallen": [
     "30",
-    "48"
+    "48",
+    "18.9",
+    "15.5"
    ],
    "getallen": [
     "200",
@@ -103,9 +106,22 @@
     "3925",
     "30",
     "48",
-    "0009"
+    "0009",
+    "104",
+    "104",
+    "5",
+    "18.9",
+    "15.5"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.3389/fonc.2020.553556",
+    "url": "https://doi.org/10.3389/fonc.2020.553556",
+    "titel": "Ten-Year Outcomes of Percutaneous Radiofrequency Ablation for Colorectal Cancer Liver Metastases in Perivascular vs. Non-Perivascular Locations: A Propensity-Score Matched Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 388
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "21d767f4db",
