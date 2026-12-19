@@ -709,9 +709,6 @@
   .regels .rg-b a.ref{color:var(--muted)}
   .kerntegels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 4px}
   @media(min-width:760px){.kerntegels{grid-template-columns:repeat(4,minmax(0,1fr))}}
-  .kt{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;display:flex;flex-direction:column;gap:1px}
-  .kt-g{font-size:22px;font-weight:750;color:var(--brand);line-height:1.15;letter-spacing:-.01em}
-  .kt-t{font-size:12.5px;color:var(--ink);line-height:1.35} .kt-s{font-size:11px;color:var(--muted);line-height:1.35}
   .restabs{display:flex;gap:6px;margin:2px 0 14px;overflow-x:auto;scrollbar-width:none} .restabs::-webkit-scrollbar{display:none}
   .restabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:#38495a;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
   .restabs button.aan{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -720,9 +717,10 @@
   .lay2 .vglgroep{background:#fff}
   .resnoot{font-size:12.5px;line-height:1.5;color:var(--muted);margin:4px 0 0}
   ul.plus{list-style:none;margin:0;padding:0 0 0 12px;border-left:3px solid #1d8a66} ul.plus li{font-size:14px;line-height:1.55;color:#22323f;margin:0 0 8px} ul.plus li>b:first-child{color:#147a5a}
-  .lay2 #sec-litall h4{cursor:pointer;display:flex;align-items:center;justify-content:space-between}
-  .lay2 #sec-litall h4::after{content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
-  .lay2 #sec-litall.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4){display:none}
+  .lay2 #sec-litall h4,.lay2 #sec-gl h4{cursor:pointer;display:flex;align-items:center;gap:8px}
+  .kl-tel{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted);font-size:12.5px}
+  .lay2 #sec-litall h4::after,.lay2 #sec-gl h4::after{margin-left:auto;content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
+  .lay2 #sec-litall.dicht h4::after,.lay2 #sec-gl.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4),.lay2 #sec-gl.dicht>:not(h4){display:none}
   .lay2 #sec-gl>.lead{display:none}
   .resgroep{margin:4px 0 22px}
   .rg-kop{font-size:17px;font-weight:700;color:var(--ink);margin:6px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--brand)}
@@ -2657,13 +2655,15 @@ function vglVolg(v){ // chirurgie, dan radiotherapie, dan systemische therapie, 
   for(let i=0;i<VGL_VOLG.length;i++){ if(b===VGL_VOLG[i]||a===VGL_VOLG[i]) return i; }
   for(let i=0;i<VGL_VOLG.length;i++){ if(b.includes(VGL_VOLG[i])||a.includes(VGL_VOLG[i])) return i+0.5; }
   return 9; }
-function vglTitel(v){ // "Tegenover chirurgie" als de IR-behandeling tegenover één standaardbehandeling staat
-  const a=familie(v.vs[0]), b=familie(v.vs[1]);
+function vglTitel(v){ // "Longablatie vs. chirurgie": de behandeling van de pagina tegenover het alternatief
+  const a=familie(v.vs[0]), b=familie(v.vs[1]), d=(CARDS[current]||{})[lang]||{};
+  const klein=m=>modNaam(m).toLowerCase().replace('sbrt','SBRT');
   const t=VGL_VOLG.find(x=>x===a||x===b);
-  if(t && !(a.includes('+')||b.includes('+'))) return NE('Tegenover ','Versus ')+modNaam(t).toLowerCase().replace('sbrt','SBRT');
-  if(a.includes('+')&&a.split('+').includes(b)) return NE('Toegevoegd aan ','Added to ')+modNaam(b).toLowerCase();
-  if(b.includes('+')&&b.split('+').includes(a)) return NE('Toegevoegd aan ','Added to ')+modNaam(a).toLowerCase();
-  return groepNaam(v); }
+  if(t && !(a.includes('+')||b.includes('+'))){ const ir=t===a?b:a; return (d.naam_kort||modNaam(ir))+' vs. '+klein(t); }
+  const plus=(x,y)=>x.includes('+')&&x.split('+').includes(y);
+  if(plus(a,b)||plus(b,a)){ const basis=plus(a,b)?b:a, combi=plus(a,b)?a:b, ir=combi.split('+').filter(x=>x!==basis).join('+');
+    return (d.naam_kort||modNaam(ir))+' + '+klein(basis)+' vs. '+klein(basis)+NE(' alleen',' alone'); }
+  return groepNaam(v).replace(' vs ',' vs. '); }
 function paarIR(v){ // ligt de IR-behandeling tegenover een niet-IR-behandeling?
   const ir=m=>m.split('+').some(x=>(VGL.modaliteiten[x]||{}).ir);
   return ir(v.vs[0])!==ir(v.vs[1]) || (v.vs[0].includes('+')!==v.vs[1].includes('+'));
@@ -2729,7 +2729,7 @@ function pasOpzetToe(){
   const d=CARDS[current][lang], kaart=document.querySelector('#detail .doccard'), l2=d.lay===2;
   kaart.classList.toggle('lay2',l2); document.getElementById('c-bl').dataset.kop=NE('Kernboodschap','Key message');
   const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
-  document.getElementById('c-kern').innerHTML=l2?(d.kern||[]).map(k=>`<div class="kt"><span class="kt-g">${k.g}</span><span class="kt-t">${k.t}</span>${k.s?`<span class="kt-s">${refLinks(k.s)}</span>`:''}</div>`).join(''):'';
+  document.getElementById('c-kern').innerHTML='';
   document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
   const plus=document.getElementById('sec-plus'), st=d.sterk&&d.sterk.punten&&d.sterk.punten.length;
   plus.style.display=(l2&&st)?'':'none';
@@ -2737,11 +2737,15 @@ function pasOpzetToe(){
     document.getElementById('c-plus').innerHTML=`<ul class="plus">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`; }
   document.getElementById('sec-alt').style.display=(l2&&!d.centrum)?'none':'';
   const lit=document.getElementById('sec-litall');
+  const gl=document.getElementById('sec-gl');
+  if(l2){ if(!gl.dataset.klap){ gl.dataset.klap='1'; gl.classList.add('dicht'); const h=gl.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>gl.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); gl.classList.toggle('dicht'); } }; }
+    const n=(d.guides||[]).length, oud=(d.guides||[]).filter(g=>glStatus(g,d.guides)).length; let tel=gl.querySelector('.kl-tel'); if(!tel){ tel=document.createElement('span'); tel.className='kl-tel'; gl.querySelector('h4').appendChild(tel); } tel.textContent=n+(oud?NE(` · ${oud} mogelijk verouderd`,` · ${oud} possibly outdated`):''); }
+  else { gl.classList.remove('dicht'); const tel=gl.querySelector('.kl-tel'); if(tel) tel.remove(); }
   if(l2){ if(!lit.dataset.klap){ lit.dataset.klap='1'; lit.classList.add('dicht'); const h=lit.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>lit.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); lit.classList.toggle('dicht'); } }; } }
   else lit.classList.remove('dicht');
   if(l2){ zet('#sec-pos h4',NE('Kern','Essentials')); zet('#sec-crit .tweekol>div:first-child h4',NE('Geschikt','Suitable')); zet('#sec-lim h4',NE('Minder geschikt','Less suitable'));
     document.getElementById('secnav').innerHTML=[['sec-pos',NE('Kern','Essentials')],['sec-crit',NE('Geschikt','Suitable')],['sec-res',NE('Resultaten','Results')],...(st?[['sec-plus',NE('Voordelen','Advantages')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],['sec-litall',NE('Literatuur','Literature')]]
-      .map(([id,t])=>`<a href="#" onclick="event.preventDefault();${id==='sec-litall'?"document.getElementById('sec-litall').classList.remove('dicht');":''}naarSectie('${id}')">${t}</a>`).join(''); }
+      .map(([id,t])=>`<a href="#" onclick="event.preventDefault();document.getElementById('${id}').classList.remove('dicht');naarSectie('${id}')">${t}</a>`).join(''); }
 }
 function renderResGroepen(){
   const box=document.getElementById('c-resg'); if(!box) return false;
