@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1123,
+  "totaal": 1124,
   "per_prioriteit": {
    "1": 72,
-   "2": 799,
+   "2": 800,
    "3": 252
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 92,
-   "nl_en_verschil": 15,
+   "nl_en_verschil": 16,
    "belasting_invullen": 40,
    "bron_koppelen": 106,
    "getal_toevoegen": 28,
@@ -10503,12 +10503,12 @@
    "veld": "core[5]"
   },
   {
-   "id": "4bbd995b59",
+   "id": "e968e67407",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "crc-ablatie",
-   "wat": "latest[18]: getallen verschillen tussen NL ['2'] en EN [].",
-   "veld": "latest[18]"
+   "wat": "latest[19]: getallen verschillen tussen NL ['2'] en EN [].",
+   "veld": "latest[19]"
   },
   {
    "id": "b509b90870",
@@ -10551,6 +10551,14 @@
    "veld": "core[8]"
   },
   {
+   "id": "81f6c2b47b",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tare",
+   "wat": "latest[16]: getallen verschillen tussen NL ['1', '2'] en EN [].",
+   "veld": "latest[16]"
+  },
+  {
    "id": "c4c78cb3e7",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -10575,28 +10583,28 @@
    "veld": "core[5]"
   },
   {
-   "id": "2692c46610",
+   "id": "d409b3a917",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "rcc-ablatie",
-   "wat": "latest[8]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[8]"
+   "wat": "latest[10]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[10]"
   },
   {
-   "id": "6effed5a30",
+   "id": "025d3f0317",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "rcc-ablatie",
-   "wat": "latest[9]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[9]"
+   "wat": "latest[11]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[11]"
   },
   {
-   "id": "aa1540370d",
+   "id": "84465d1fb9",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "tumorbloeding",
-   "wat": "latest[13]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[13]"
+   "wat": "latest[14]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[14]"
   },
   {
    "id": "7b89c87b4a",
@@ -11938,7 +11946,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van '3D Quantitative Ablation Margins for Prediction of Ablation Site Recurrence After Stereota': ['10', '2.4'] (van 5) niet in het abstract.",
-   "veld": "latest[13]",
+   "veld": "latest[14]",
    "url": "https://doi.org/10.3389/fonc.2021.757167"
   },
   {
@@ -11947,7 +11955,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van 'Local Treatment of Colorectal Liver Metastases in the Presence of Extrahepatic Disease: Su': ['1.03', '1.48', '1.98', '2.12'] (van 11) niet in het abstract.",
-   "veld": "latest[17]",
+   "veld": "latest[18]",
    "url": "https://doi.org/10.3390/cancers16061098"
   },
   {
@@ -12055,7 +12063,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for ': ['3.6', '47'] (van 19) niet in het abstract.",
-   "veld": "latest[3]",
+   "veld": "latest[5]",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y"
   },
   {
@@ -12118,7 +12126,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tare",
    "wat": "Samenvatting van 'Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit': ['14', '16.1', '18.3'] (van 15) niet in het abstract.",
-   "veld": "latest[9]",
+   "veld": "latest[12]",
    "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5"
   },
   {
@@ -12208,7 +12216,7 @@
    "soort": "getal_herleiden",
    "kaart": "net-embolisatie",
    "wat": "Samenvatting van 'Trans-arterial embolization versus chemoembolization for neuroendocrine liver metastases: ': ['10.7', '29.3'] (van 10) niet in het abstract.",
-   "veld": "latest[4]",
+   "veld": "latest[5]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/39271375/"
   },
   {
@@ -12262,7 +12270,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Long-term outcomes of stereotactic ablative body radiotherapy for primary kidney cancer (T': ['64', '78'] (van 13) niet in het abstract.",
-   "veld": "latest[4]",
+   "veld": "latest[6]",
    "url": "https://doi.org/10.1016/S1470-2045(26)00091-4"
   },
   {
@@ -12271,7 +12279,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer': ['14', '24'] (van 7) niet in het abstract.",
-   "veld": "latest[5]",
+   "veld": "latest[7]",
    "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w"
   },
   {
@@ -12280,7 +12288,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Percutaneous Ablation of T1 Renal Masses: Comparative Local Control and Complications afte': ['82', '90', '93.1', '97.9'] (van 11) niet in het abstract.",
-   "veld": "latest[6]",
+   "veld": "latest[8]",
    "url": "https://doi.org/10.3390/diagnostics13193059"
   },
   {
@@ -12289,7 +12297,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'MulticentRe rEal World outcomes of IrReversible Electroporation for complex small kiDney c': ['15.5', '88', '91', '98'] (van 22) niet in het abstract.",
-   "veld": "latest[9]",
+   "veld": "latest[11]",
    "url": "https://link.springer.com/article/10.1007/s44343-026-00049-z"
   },
   {
@@ -12298,7 +12306,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Partial Nephrectomy versus Percutaneous Cryoablation of Small Renal Cell Carcinomas: A Com': ['0.15', '0.48', '0.98'] (van 10) niet in het abstract.",
-   "veld": "latest[12]",
+   "veld": "latest[14]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35842025/"
   },
   {
