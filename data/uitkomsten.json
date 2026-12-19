@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geverifieerd": 134,
-  "bron_onbekend": 106,
+  "bron_onbekend": 107,
   "niet_herleid": 47,
   "zonder_getal": 24,
-  "geen_abstract": 30
+  "geen_abstract": 32
  },
  "records": [
   {
@@ -3584,9 +3584,48 @@
    "status": "geverifieerd"
   },
   {
-   "id": "a23d869504",
+   "id": "0fc7ff1e30",
    "kaart": "long-ablatie",
    "regel": 19,
+   "tekst_nl": "Thermale ablatie tegen SBRT bij vroeg-stadium NSCLC in de National Cancer Database (twee retrospectieve analyses met propensity score matching, met tegengestelde uitkomst): in de ene (1070 patiënten per groep) een 5-jaarsoverleving van 24,6% versus 26,1% (p=0,81) (Uhlig et al., Radiology 2018), in de andere (ablatie gecodeerd als laser-, cryoablatie of elektrocauterisatie, 27.734 patiënten) een kortere overleving na ablatie, 5-jaarsoverleving 26,4% versus 34,4% (p=0,003) (Baine et al., J Natl Compr Canc Netw 2019); registerdata zonder gegevens over lokale controle of techniek laten geen oorzakelijke conclusie toe.",
+   "tekst_en": "Thermal ablation versus SBRT for early-stage NSCLC in the National Cancer Database (two retrospective propensity-matched analyses with opposite results): in one (1070 patients per group) 5-year survival of 24.6% versus 26.1% (p=0.81) (Uhlig et al., Radiology 2018), in the other (ablation coded as laser/cryoablation or electrocautery, 27,734 patients) shorter survival after ablation, 5-year survival 26.4% versus 34.4% (p=0.003) (Baine et al., J Natl Compr Canc Netw 2019); registry data without information on local control or technique do not allow causal conclusions.",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "5-jaars",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "24.6",
+    "26.1",
+    "26.4",
+    "34.4"
+   ],
+   "getallen": [
+    "1070",
+    "5",
+    "24.6",
+    "26.1",
+    "0.81",
+    "27734",
+    "5",
+    "26.4",
+    "34.4",
+    "0003"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.6004/jnccn.2018.7269",
+    "url": "https://doi.org/10.6004/jnccn.2018.7269",
+    "titel": "Stereotactic Body Radiation Therapy Versus Nonradiotherapeutic Ablative Procedures (Laser/Cryoablation and Electrocautery) for Early-Stage Non-Small Cell Lung Cancer",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 27734
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "a23d869504",
+   "kaart": "long-ablatie",
+   "regel": 20,
    "tekst_nl": "Thermale ablatie tegen wigresectie bij NSCLC stadium I tot 2 cm (retrospectief, SEER, propensity score matching, 328 patiënten): onder 1 cm geen verschil in totale en kankerspecifieke overleving; over de hele groep een slechtere totale overleving na ablatie (aHR 1,34; p=0,004) zonder significant verschil in kankerspecifieke overleving (aHR 1,28; p=0,094) (Yim et al., Cancer Imaging 2024).",
    "tekst_en": "Thermal ablation versus wedge resection for stage I NSCLC up to 2 cm (retrospective, SEER, propensity score matching, 328 patients): below 1 cm no difference in overall and cancer-specific survival; across the whole group worse overall survival after ablation (aHR 1.34; p=0.004) without a significant difference in cancer-specific survival (aHR 1.28; p=0.094) (Yim et al., Cancer Imaging 2024).",
    "soort": "overleving",
@@ -3615,9 +3654,39 @@
    "status": "geverifieerd"
   },
   {
+   "id": "9399d00c61",
+   "kaart": "long-ablatie",
+   "regel": 21,
+   "tekst_nl": "Microwave-ablatie tegen wigresectie bij NSCLC stadium I tegen het pericard aan (retrospectief, propensity score matching, 56 paren, mediane follow-up 47 maanden): 5-jaarsoverleving 55,0% versus 72,0% (p=0,031) en 5-jaars progressievrije overleving 36,0% versus 56,0% (p=0,029), in het voordeel van resectie; tumoren die het pericard raakten deden het slechter dan tumoren dichtbij zonder contact (Hu et al., CVIR 2020).",
+   "tekst_en": "Microwave ablation versus wedge resection for stage I NSCLC adjacent to the pericardium (retrospective, propensity score matching, 56 pairs, median follow-up 47 months): 5-year overall survival 55.0% versus 72.0% (p=0.031) and 5-year progression-free survival 36.0% versus 56.0% (p=0.029), favouring resection; tumours touching the pericardium fared worse than tumours close by without contact (Hu et al., CVIR 2020).",
+   "soort": "overleving",
+   "tijdstip": [
+    "47 maanden",
+    "5-jaars",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "55",
+    "72"
+   ],
+   "getallen": [
+    "56",
+    "47",
+    "5",
+    "55",
+    "72",
+    "0031",
+    "5",
+    "36",
+    "56",
+    "0029"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
    "id": "a5df43c0d1",
    "kaart": "long-ablatie",
-   "regel": 20,
+   "regel": 22,
    "tekst_nl": "Ablatie tegen chirurgie bij NSCLC stadium I (twee meta-analyses van elk 8 niet-gerandomiseerde studies): in de ene (792 patiënten) geen verschil in 1- tot 5-jaarsoverleving en kankerspecifieke overleving, wel een betere ziektevrije overleving na 1 en 2 jaar na chirurgie (OR 2,22 en 2,60) en een betere 1- en 2-jaarsoverleving na sublobaire resectie dan na RFA (OR 2,85 en 4,54) (Chan et al., Eur Radiol 2021). De andere vond tegen sublobaire resectie een kortere opnameduur na ablatie (p=0,02), maar meer lokaal recidief (25,4% versus 5,0%; p<0,0001) en een slechtere totale overleving (HR 1,23; 95% BI 1,13 tot 1,33) (Li et al., J Cardiothorac Surg 2022). In beide kan de selectie van oudere en inoperabele patiënten voor ablatie het verschil deels verklaren.",
    "tekst_en": "Ablation versus surgery for stage I NSCLC (two meta-analyses of 8 non-randomised studies each): in one (792 patients) no difference in 1- to 5-year overall and cancer-specific survival, but better disease-free survival at 1 and 2 years after surgery (OR 2.22 and 2.60) and better 1- and 2-year survival after sublobar resection than after RFA (OR 2.85 and 4.54) (Chan et al., Eur Radiol 2021). The other found, versus sublobar resection, a shorter hospital stay after ablation (p=0.02), but more local recurrence (25.4% versus 5.0%; p<0.0001) and worse overall survival (HR 1.23; 95% CI 1.13 to 1.33) (Li et al., J Cardiothorac Surg 2022). In both, the selection of older and inoperable patients for ablation may partly explain the difference.",
    "soort": "opname",
@@ -3668,9 +3737,42 @@
    "status": "niet_herleid"
   },
   {
+   "id": "f9e5096464",
+   "kaart": "long-ablatie",
+   "regel": 23,
+   "tekst_nl": "RFA, SBRT en sublobaire resectie bij klinisch stadium I NSCLC (retrospectief, één centrum, 289 patiënten, IPTW): 5-jaarsoverleving 58,9%, 42,0% en 85,5%; na correctie geen significant verschil, behalve een lager risico op progressie of overlijden na resectie dan na RFA in één model. De opname na RFA was ruim de helft korter dan na resectie (Japan) en complicaties van graad 3 of hoger kwamen alleen na resectie voor (Iguchi et al., JVIR 2020).",
+   "tekst_en": "RFA, SBRT and sublobar resection for clinical stage I NSCLC (retrospective, single centre, 289 patients, IPTW): 5-year overall survival 58.9%, 42.0% and 85.5%; after adjustment no significant difference, except a lower hazard of progression or death after resection than after RFA in one model. Hospital stay after RFA was less than half that after resection (Japan) and grade 3 or higher adverse events occurred only after resection (Iguchi et al., JVIR 2020).",
+   "soort": "opname",
+   "tijdstip": [
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "58.9",
+    "42",
+    "85.5"
+   ],
+   "getallen": [
+    "289",
+    "5",
+    "58.9",
+    "42",
+    "85.5",
+    "3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jvir.2019.11.035",
+    "url": "https://doi.org/10.1016/j.jvir.2019.11.035",
+    "titel": "Survival Outcomes of Treatment with Radiofrequency Ablation, Stereotactic Body Radiotherapy, or Sublobar Resection for Patients with Clinical Stage I Non-Small-Cell Lung Cancer: A Single-Center Evaluation",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 289
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "609f43e23a",
    "kaart": "long-ablatie",
-   "regel": 21,
+   "regel": 24,
    "tekst_nl": "Microwave-ablatie tegen VATS voor een tweede primaire longkanker stadium IA na eerdere resectie (retrospectief, één centrum, propensity score matching, 202 patiënten per groep, mediane follow-up 24,47 maanden): geen verschil in totale overleving (HR 1,41; p=0,56) en volgens de auteurs minder complicaties van graad II of hoger, maar een kortere progressievrije overleving na ablatie (HR 2,74; p=0,006) (Li et al., Front Surg 2025).",
    "tekst_en": "Microwave ablation versus VATS for a second primary stage IA lung cancer after prior resection (retrospective, single centre, propensity score matching, 202 patients per group, median follow-up 24.47 months): no difference in overall survival (HR 1.41; p=0.56) and according to the authors fewer grade II or higher complications, but shorter progression-free survival after ablation (HR 2.74; p=0.006) (Li et al., Front Surg 2025).",
    "soort": "veiligheid",
