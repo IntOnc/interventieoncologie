@@ -3,6 +3,16 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Image-guided tumour biopsies in a prospective molecular triage study (MOSCATO-01): What are the real risks?",
+   "bron": "https://doi.org/10.1016/j.ejca.2018.08.003",
+   "reden": "Archiefronde grensgevallen (werker 6): 60 grensgevallen uit 2019 en 2018 beoordeeld; MOSCATO-01-complicatiestudie (Eur J Cancer 2018) opgenomen op biopsie (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-ablatie",
    "kort": "Ablatie HCC",
    "type": "tekst",
@@ -7760,48 +7770,6 @@
    "wat": "A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic abdominopelvic lymphoceles following oncological surgery",
    "bron": "https://doi.org/10.4274/dir.2023.232135",
    "reden": "Lymfocele: lymfangiografie met embolisatie als alternatief (Moussa 2023, Maleux 2023)"
-  },
-  {
-   "datum": "2026-12-18",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "tekst",
-   "wat": "Trans-arteriële chemo-embolisatie (TACE) bij HCC",
-   "velden": [
-    "results"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Transarterial Chemoembolization Combined With Camrelizumab and Rivoceranib for Unresectable Hepatocellular Carcinoma (CHANCE2005/CARES-005): A Randomized Phase II Trial",
-     "bron": "https://doi.org/10.1200/jco-25-01796"
-    },
-    {
-     "wat": "Transarterial chemoembolization combined with immunotherapy-based treatments versus TACE alone in unresectable hepatocellular carcinoma: a systematic review and network meta-analysis",
-     "bron": "https://doi.org/10.1016/j.esmogo.2026.100445"
-    },
-    {
-     "wat": "Sorafenib plus hepatic arterial infusion chemotherapy versus sorafenib plus transarterial chemoembolization in advanced hepatocellular carcinoma: a phase III trial and biomarker analyses",
-     "bron": "https://doi.org/10.1016/j.jncc.2026.04.002"
-    },
-    {
-     "wat": "Transarterial Chemoembolization Versus Transarterial Radioembolization in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis of Real-World and Clinical Trial Evidence",
-     "bron": "https://doi.org/10.3390/cancers18121985"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Overlevingswinst van TACE ten opzichte van ondersteunende zorg bij intermediair HCC (Llovet et al., Lancet 2002). • DEB-TACE: vergelijkbare effectiviteit en betere verdraagbaarheid dan conventionele TACE (PRECISION V; Lammer et al., CVIR 2010). • Objectieve tumorrespons bij een groot deel van de patiënten; herhaalbaar bij respons. • Kan downstaging of bridging naar levertransplantatie mogelijk maken. • TACE gecombineerd met thermale ablatie gaf een langere mediane totale overleving dan TACE alleen bij niet-resectabel HCC: 88,6 versus 35,1 maanden (HR 0,50; TORCH-trial, gerandomiseerd fase 3; Lyu et al., JAMA Oncol 2026). • TACE plus systeemtherapie verlengde in fase 3-trials de progressievrije overleving, maar nog niet de totale overleving: EMERALD-3 13,0 versus 9,8 maanden PFS (HR 0,70) met OS HR 0,84 (p=0,18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11,30 versus 7,03 maanden (HR 0,71) met OS HR 0,96 bij de interimanalyse (Kudo et al., Lancet Gastroenterol Hepatol 2026). Over 10 trials samen was de totale overleving wel langer (HR 0,83; Liu et al., Liver Cancer 2026). • Bland embolisatie (TAE) gaf in een meta-analyse van 6 gerandomiseerde trials (683 patienten) dezelfde totale overleving als TACE (HR 1,10; p=0,36), bij overwegend onduidelijk tot hoog risico op bias (Wang et al., BMC Gastroenterol 2024).",
-      "en": "Survival benefit of TACE over supportive care in intermediate HCC (Llovet et al., Lancet 2002). • DEB-TACE: comparable efficacy and better tolerability than conventional TACE (PRECISION V; Lammer et al., CVIR 2010). • Objective tumour response in a large proportion of patients; repeatable with response. • Can enable downstaging or bridging to liver transplantation. • TACE combined with thermal ablation gave longer median overall survival than TACE alone in unresectable HCC: 88.6 versus 35.1 months (HR 0.50; TORCH trial, randomized phase 3; Lyu et al., JAMA Oncol 2026). • In phase 3 trials TACE plus systemic therapy prolonged progression-free survival but not yet overall survival: EMERALD-3 13.0 versus 9.8 months PFS (HR 0.70) with OS HR 0.84 (p=0.18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11.30 versus 7.03 months (HR 0.71) with OS HR 0.96 at interim analysis (Kudo et al., Lancet Gastroenterol Hepatol 2026). Pooled across 10 trials overall survival was longer (HR 0.83; Liu et al., Liver Cancer 2026). • In a meta-analysis of 6 randomised trials (683 patients) bland embolisation (TAE) gave the same overall survival as TACE (HR 1.10; p=0.36), with mostly unclear to high risk of bias (Wang et al., BMC Gastroenterol 2024)."
-     },
-     "nieuw": {
-      "nl": "Overlevingswinst van TACE ten opzichte van ondersteunende zorg bij intermediair HCC (Llovet et al., Lancet 2002). • DEB-TACE: vergelijkbare effectiviteit en betere verdraagbaarheid dan conventionele TACE (PRECISION V; Lammer et al., CVIR 2010). • Objectieve tumorrespons bij een groot deel van de patiënten; herhaalbaar bij respons. • Kan downstaging of bridging naar levertransplantatie mogelijk maken. • TACE gecombineerd met thermale ablatie gaf een langere mediane totale overleving dan TACE alleen bij niet-resectabel HCC: 88,6 versus 35,1 maanden (HR 0,50; TORCH-trial, gerandomiseerd fase 3; Lyu et al., JAMA Oncol 2026). • TACE plus systeemtherapie verlengde in fase 3-trials de progressievrije overleving, maar nog niet de totale overleving: EMERALD-3 13,0 versus 9,8 maanden PFS (HR 0,70) met OS HR 0,84 (p=0,18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11,30 versus 7,03 maanden (HR 0,71) met OS HR 0,96 bij de interimanalyse (Kudo et al., Lancet Gastroenterol Hepatol 2026). Over 10 trials samen was de totale overleving wel langer (HR 0,83; Liu et al., Liver Cancer 2026). Over alleen de 5 fase 3-trials (2414 patienten) was de totale overleving niet significant langer (HR 0,88; 95%-BI 0,78 tot 1,00), met meer graad 3 tot 4 bijwerkingen (RR 2,49; Trovato et al., ESMO Gastrointest Oncol 2026). • Bland embolisatie (TAE) gaf in een meta-analyse van 6 gerandomiseerde trials (683 patienten) dezelfde totale overleving als TACE (HR 1,10; p=0,36), bij overwegend onduidelijk tot hoog risico op bias (Wang et al., BMC Gastroenterol 2024). • In de gerandomiseerde fase 2-trial CHA…",
-      "en": "Survival benefit of TACE over supportive care in intermediate HCC (Llovet et al., Lancet 2002). • DEB-TACE: comparable efficacy and better tolerability than conventional TACE (PRECISION V; Lammer et al., CVIR 2010). • Objective tumour response in a large proportion of patients; repeatable with response. • Can enable downstaging or bridging to liver transplantation. • TACE combined with thermal ablation gave longer median overall survival than TACE alone in unresectable HCC: 88.6 versus 35.1 months (HR 0.50; TORCH trial, randomized phase 3; Lyu et al., JAMA Oncol 2026). • In phase 3 trials TACE plus systemic therapy prolonged progression-free survival but not yet overall survival: EMERALD-3 13.0 versus 9.8 months PFS (HR 0.70) with OS HR 0.84 (p=0.18; Kudo et al., Lancet Oncol 2026), TALENTACE TACE-PFS 11.30 versus 7.03 months (HR 0.71) with OS HR 0.96 at interim analysis (Kudo et al., Lancet Gastroenterol Hepatol 2026). Pooled across 10 trials overall survival was longer (HR 0.83; Liu et al., Liver Cancer 2026). Across the 5 phase 3 trials alone (2414 patients) overall survival was not significantly longer (HR 0.88; 95% CI 0.78 to 1.00), with more grade 3 to 4 adverse events (RR 2.49; Trovato et al., ESMO Gastrointest Oncol 2026). • In a meta-analysis of 6 randomised trials (683 patients) bland embolisation (TAE) gave the same overall survival as TACE (HR 1.10; p=0.36), with mostly unclear to high risk of bias (Wang et al., BMC Gastroenterol 2024). • In the randomised phase 2 trial CHANCE2005 (200 patients), TACE plus camrelizumab and rivoceranib versus TACE alone gave a me…"
-     }
-    }
-   ],
-   "reden": "Archiefronde hcc-tace: 40 niveau-A-items 2026 en 20 grensgevallen beoordeeld; CHANCE2005, fase 3 SoraHAIC tegen SoraTACE en vier meta-analyses opgenomen"
   }
  ]
 }
