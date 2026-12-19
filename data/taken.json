@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 766,
+  "totaal": 764,
   "per_prioriteit": {
    "1": 1,
    "2": 474,
-   "3": 291
+   "3": 289
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 167,
+   "getal_herleiden": 166,
    "nl_en_verschil": 15,
    "belasting_invullen": 41,
    "bron_koppelen": 104,
-   "getal_toevoegen": 23,
+   "getal_toevoegen": 22,
    "verouderd": 4
   }
  },
@@ -66,14 +66,14 @@
    "uitkomst": "825aa35bc0"
   },
   {
-   "id": "47f6ada0ef",
+   "id": "2b235caef4",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "bc-cryo",
-   "wat": "Resultaatregel: ['1.5'] staat niet in het abstract van 'A Phase II Trial Exploring the Success of Cryoablation Therapy in the Treatment of Invasiv'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['75.9'] staat niet in het abstract van 'Cryoablation for Treatment of Early-Stage Breast Cancer: Efficacy and Quality of Life Asse'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[1]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27221361/",
-   "uitkomst": "588a7b7a55"
+   "url": "https://doi.org/10.1016/j.clbc.2025.12.004",
+   "uitkomst": "dac5421574"
   },
   {
    "id": "64a2cba4c0",
@@ -538,8 +538,8 @@
    "doi": "10.1007/s00270-026-04512-5",
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast "
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast ",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -553,7 +553,7 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast ",
     "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S",
     "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini"
    ],
@@ -569,7 +569,7 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Ultrasound-Guided Breast Cancer Cryoablation",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast ",
     "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S",
     "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini"
    ],
@@ -587,7 +587,7 @@
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Ultrasound-Guided Breast Cancer Cryoablation",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast "
    ],
    "lijkt_op": null
   },
@@ -602,8 +602,8 @@
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Local recurrence and residual tumor rates following cryoablation for s"
+    "Local recurrence and residual tumor rates following cryoablation for s",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -628,7 +628,7 @@
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Ultrasound-Guided Breast Cancer Cryoablation",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast ",
     "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S"
    ],
    "lijkt_op": null
@@ -642,10 +642,10 @@
    "doi": "10.1016/j.clbc.2026.10.015",
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast ",
     "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S",
     "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini",
-    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast "
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -659,9 +659,9 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
     "Local recurrence and residual tumor rates following cryoablation for s",
-    "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S"
+    "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S",
+    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini"
    ],
    "lijkt_op": null
   },
@@ -677,7 +677,7 @@
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Ultrasound-Guided Breast Cancer Cryoablation",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
+    "Local recurrence and residual tumor rates following cryoablation for s"
    ],
    "lijkt_op": null
   },
@@ -701,8 +701,8 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini"
+    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -716,8 +716,8 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini"
+    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -731,8 +731,8 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini"
+    "Cryoablation of Primary Breast Cancer in Patients Ineligible for Clini",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -756,8 +756,8 @@
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Percutaneous ultrasound-guided cryoablation for early-stage primary br",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S"
+    "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -780,8 +780,8 @@
    "doi": "10.1097/ms9.0000000000005275",
    "raakt": [
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S"
+    "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor S",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -834,8 +834,8 @@
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: ",
     "Ultrasound-Guided Breast Cancer Cryoablation",
-    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the ",
-    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast "
+    "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast ",
+    "A Phase II Trial Exploring the Success of Cryoablation Therapy in the "
    ],
    "lijkt_op": null
   },
@@ -6995,15 +6995,6 @@
    "veld": "results[4]"
   },
   {
-   "id": "f098cdd2de",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bc-cryo",
-   "wat": "Samenvatting van 'A Phase II Trial Exploring the Success of Cryoablation Therapy in the Treatment of Invasiv': ['1.5'] (van 1) niet in het abstract.",
-   "veld": "core[1]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27221361/"
-  },
-  {
    "id": "227e6b290c",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -8080,14 +8071,6 @@
    "kaart": "adrenal-ablatie",
    "wat": "Resultaatregel zonder getal: Bijniersparend, met behoud van functie bij unilaterale behandeling.",
    "veld": "results[5]"
-  },
-  {
-   "id": "0653d520de",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "bc-cryo",
-   "wat": "Resultaatregel zonder getal: Gunstige langetermijnuitkomsten in de FROST-trial (6-jaars; Ann Surg Oncol 2025).",
-   "veld": "results[3]"
   },
   {
    "id": "a81ac26ed9",

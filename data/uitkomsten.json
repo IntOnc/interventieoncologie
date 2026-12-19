@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 121,
+  "geverifieerd": 122,
   "bron_onbekend": 104,
   "niet_herleid": 48,
-  "zonder_getal": 23,
+  "zonder_getal": 22,
   "geen_abstract": 36
  },
  "records": [
@@ -2502,27 +2502,39 @@
    "status": "niet_herleid"
   },
   {
-   "id": "588a7b7a55",
+   "id": "dac5421574",
    "kaart": "bc-cryo",
    "regel": 1,
-   "tekst_nl": "Hoge complete-ablatiepercentages bij tumoren , lager bij grotere tumoren (ACOSOG Z1072; Simmons et al., Ann Surg Oncol 2016).",
-   "tekst_en": "High complete-ablation rates for tumours , lower for larger tumours (ACOSOG Z1072; Simmons et al., Ann Surg Oncol 2016).",
-   "soort": "overig",
+   "tekst_nl": "Complete ablatie na resectie in de multicentrische fase 2-studie ACOSOG Z1072 (invasief ductaal carcinoom tot 2 cm): 75,9% (66 van 87 tumoren), 92% als multifocale ziekte buiten de ablatiezone niet als falen telt; negatief voorspellende waarde van MRI 81,2% (Simmons et al., Ann Surg Oncol 2016). In een kleine prospectieve serie (39 tumoren) 100% tot 15 mm tegen 84,6% daarboven (Nori Cucchiari et al., Clin Breast Cancer 2025).",
+   "tekst_en": "Complete ablation at resection in the multicentre phase 2 study ACOSOG Z1072 (invasive ductal carcinoma up to 2 cm): 75.9% (66 of 87 tumours), 92% if multifocal disease outside the ablation zone is not counted as failure; negative predictive value of MRI 81.2% (Simmons et al., Ann Surg Oncol 2016). In a small prospective series (39 tumours) 100% up to 15 mm versus 84.6% above (Nori Cucchiari et al., Clin Breast Cancer 2025).",
+   "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
-    "1.5"
+    "75.9"
    ],
-   "getallen": [],
+   "getallen": [
+    "2",
+    "2",
+    "75.9",
+    "66",
+    "87",
+    "92",
+    "81.2",
+    "39",
+    "100",
+    "15",
+    "84.6"
+   ],
    "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/27221361",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/27221361/",
-    "titel": "A Phase II Trial Exploring the Success of Cryoablation Therapy in the Treatment of Invasive Breast Carcinoma: Results from ACOSOG (Alliance) Z1072",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
+    "sleutel": "doi.org/10.1016/j.clbc.2025.12.004",
+    "url": "https://doi.org/10.1016/j.clbc.2025.12.004",
+    "titel": "Cryoablation for Treatment of Early-Stage Breast Cancer: Efficacy and Quality of Life Assessment",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 36
    },
    "niet_in_abstract": [
-    "1.5"
+    "75.9"
    ],
    "status": "niet_herleid"
   },
@@ -2562,18 +2574,37 @@
    "status": "niet_herleid"
   },
   {
-   "id": "4420d35903",
+   "id": "5d4ac0ad5e",
    "kaart": "bc-cryo",
    "regel": 3,
-   "tekst_nl": "Gunstige langetermijnuitkomsten in de FROST-trial (6-jaars; Ann Surg Oncol 2025).",
-   "tekst_en": "Favourable long-term outcomes in the FROST trial (6-year; Ann Surg Oncol 2025).",
-   "soort": "overig",
+   "tekst_nl": "Langetermijnuitkomsten in de FROST-trial (83 patiënten, stadium I, mediane tumor 9 mm, mediane follow-up 6,1 jaar): 5-jaars ipsilateraal borsttumorrecidief 3,64% en invasief-recidiefvrije overleving 97,59%, zonder ernstige bijwerkingen (FROST; Ann Surg Oncol 2025).",
+   "tekst_en": "Long-term outcomes in the FROST trial (83 patients, stage I, median tumour 9 mm, median follow-up 6.1 years): 5-year ipsilateral breast tumour recurrence 3.64% and invasive recurrence-free survival 97.59%, with no serious adverse events (FROST; Ann Surg Oncol 2025).",
+   "soort": "veiligheid",
    "tijdstip": [
-    "6-jaars"
+    "6,1 jaar",
+    "5-jaars"
    ],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "kerngetallen": [
+    "3.64"
+   ],
+   "getallen": [
+    "83",
+    "9",
+    "6.1",
+    "5",
+    "3.64",
+    "97.59"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1245/s10434-025-18991-2",
+    "url": "https://link.springer.com/article/10.1245/s10434-025-18991-2",
+    "titel": "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast Cancer: 6-Year Outcomes of the FROST Clinical Trial",
+    "lijst": "core",
+    "opzet": null,
+    "n": null
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "09c785fb54",
