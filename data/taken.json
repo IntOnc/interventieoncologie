@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 732,
+  "totaal": 728,
   "per_prioriteit": {
    "1": 1,
-   "2": 479,
-   "3": 252
+   "2": 478,
+   "3": 249
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
    "getal_herleiden": 166,
-   "nl_en_verschil": 20,
+   "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 74,
+   "bron_koppelen": 71,
    "getal_toevoegen": 15,
    "verouderd": 4
   }
@@ -266,14 +266,14 @@
    "uitkomst": "727a97b4ed"
   },
   {
-   "id": "329aae4554",
+   "id": "5739d676c4",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel: ['75.8', '92.7'] staat niet in het abstract van 'Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocell'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1200/JCO-26-01003",
-   "uitkomst": "8c23f0e378"
+   "wat": "Resultaatregel: ['6'] staat niet in het abstract van 'Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Electrodes for Small He'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33708641/",
+   "uitkomst": "6f803e534f"
   },
   {
    "id": "072508d9de",
@@ -1700,8 +1700,8 @@
    "doi": "10.14366/usg.25264",
    "raakt": [
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "Surgery versus Radiofrequency Ablation for Small Hepatocellular Carcin",
-    "Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Ele"
+    "Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Ele",
+    "Surgery versus Radiofrequency Ablation for Small Hepatocellular Carcin"
    ],
    "lijkt_op": null
   },
@@ -5812,14 +5812,6 @@
    "veld": "core[3]"
   },
   {
-   "id": "3f2073ba08",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-ablatie",
-   "wat": "results[14]: getallen verschillen tussen NL [] en EN ['5'].",
-   "veld": "results[14]"
-  },
-  {
    "id": "508ad19b56",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -6441,30 +6433,6 @@
    "kaart": "gastrostomie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties van ontlastende gastrostomie lopen uiteen van 13,7% tot 44,3%, met peristomale infectie 3,2 tot 14,1%, lekkage 1,4 tot 8,5%, dislocatie 2,7 tot 13,",
    "veld": "results[11]"
-  },
-  {
-   "id": "ecc45e05a7",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Thermale ablatie tegen SBRT bij onbehandeld HCC zonder vaatinvasie (retrospectief, multicentrisch in de Verenigde Staten, 642 patienten met 786 laesies, mediane",
-   "veld": "results[5]"
-  },
-  {
-   "id": "767b748dad",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: IRE tegen SBRT bij een solitair HCC tot 5 cm (retrospectieve studie in vijf centra, 315 patienten, propensity-matching): minder lokaal recidief na 3 jaar na IRE",
-   "veld": "results[6]"
-  },
-  {
-   "id": "bb8a79e6ea",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%",
-   "veld": "results[12]"
   },
   {
    "id": "3433741134",
