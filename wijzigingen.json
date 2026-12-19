@@ -3,6 +3,120 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "tekst",
+   "wat": "Percutane ablatie van longtumoren",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Survival outcomes for surgical resection versus CT-guided percutaneous ablation for stage I non-small cell lung cancer (NSCLC): a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1007/s00330-020-07634-7"
+    },
+    {
+     "wat": "Sublobar resection versus ablation for stage I non-small-cell lung cancer: a meta-analysis",
+     "bron": "https://doi.org/10.1186/s13019-022-01766-1"
+    },
+    {
+     "wat": "Curative-intent treatment of pulmonary metastases from colorectal cancer: A comparison between imaging-guided thermal ablation and surgery",
+     "bron": "https://doi.org/10.1002/jso.27108"
+    },
+    {
+     "wat": "Microwave Ablation for Inoperable Stage I Non-Small Cell Lung Cancer in Patients Aged ≥70 Years: A Prospective, Single-Center Study",
+     "bron": "https://doi.org/10.1016/j.jvir.2023.06.014"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "1-jaars lokale controle 91% en mediane overleving 5,1 jaar bij longmetastase-ablatie (Nguyenhuy et al., CVIR 2022). • Majeure complicaties 1% en geen periprocedurele mortaliteit; pneumothorax bij ongeveer 44% van de sessies, waarvan de helft een drain nodig heeft (Nguyenhuy et al., CVIR 2022). • Cryoablatie: duurzame lokale controle en een gunstige 5-jaarsoverleving (ECLIPSE; J Thorac Oncol 2021). • RFA bevestigd veilig en effectief bij long-maligniteiten (RAPTURE; Lencioni et al., Lancet Oncol 2008). • RFA tegen microwave (gerandomiseerd, 6 centra, 138 patiënten): geen verschil in longfunctie na 1 maand (FEV1 2,24 versus 2,20 L; p=0,77), microwave sneller (48,1 versus 61,4 minuten; p=0,004), pneumothorax met drain 20% versus 26% (p=0,38) en volledige ablatie 98% versus 93% (p=0,33) (Wang et al., Radiol Imaging Cancer 2026). • Gevorderd NSCLC (gerandomiseerde fase III, 293 patiënten): microwave-ablatie plus chemotherapie gaf een mediane PFS van 10,3 tegen 4,9 maanden met chemotherapie alleen (HR 0,44; p26,7 tegen 11,7 maanden (HR 0,213; p90%, lokaal recidief 7%, pneumothorax 25% (met drain 11%) en 30-dagenmortaliteit 0% (Zhang et al., J Thorac Dis 2026). • Thermale ablatie bij NSCLC stadium I (meta-analyse van 33 studies, 1400 patiënten): 5-jaarsoverleving 42% en kankerspecifieke 5-jaarsoverleving 58%, lokaal recidief 23% (95% BI 17 tot 29%); geen verschil in overleving tussen RFA en microwave (He et al., Acad Radiol 2024). • RFA bij hoogrisicopatiënten met NSCLC stadium I (111 patiënten, ingrepen door thoraxchirurgen over 17 jaar, mediane follow-up 30 maanden): 3-jaarsover…",
+      "en": "1-year local control 91% and median survival 5.1 years for lung metastasis ablation (Nguyenhuy et al., CVIR 2022). • Major complications 1% and no periprocedural mortality; pneumothorax in about 44% of sessions, half needing a chest tube (Nguyenhuy et al., CVIR 2022). • Cryoablation: durable local control and favourable 5-year survival (ECLIPSE; J Thorac Oncol 2021). • RFA confirmed safe and effective for lung malignancies (RAPTURE; Lencioni et al., Lancet Oncol 2008). • RFA versus microwave (randomised, 6 centres, 138 patients): no difference in pulmonary function at 1 month (FEV1 2.24 versus 2.20 L; p=0.77), microwave faster (48.1 versus 61.4 minutes; p=0.004), pneumothorax requiring a chest tube 20% versus 26% (p=0.38) and complete ablation 98% versus 93% (p=0.33) (Wang et al., Radiol Imaging Cancer 2026). • Advanced NSCLC (randomised phase III, 293 patients): microwave ablation plus chemotherapy gave a median PFS of 10.3 versus 4.9 months with chemotherapy alone (HR 0.44; p26.7 versus 11.7 months (HR 0.213; p90%, local recurrence 7%, pneumothorax 25% (requiring a chest tube 11%) and 30-day mortality 0% (Zhang et al., J Thorac Dis 2026). • Thermal ablation for stage I NSCLC (meta-analysis of 33 studies, 1400 patients): 5-year survival 42% and 5-year cancer-specific survival 58%, local recurrence 23% (95% CI 17 to 29%); no difference in survival between RFA and microwave (He et al., Acad Radiol 2024). • RFA in high-risk patients with stage I NSCLC (111 patients, procedures by thoracic surgeons over 17 years, median follow-up 30 months): 3-year survival 54%; local progress…"
+     },
+     "nieuw": {
+      "nl": "1-jaars lokale controle 91% en mediane overleving 5,1 jaar bij longmetastase-ablatie (Nguyenhuy et al., CVIR 2022). • Majeure complicaties 1% en geen periprocedurele mortaliteit; pneumothorax bij ongeveer 44% van de sessies, waarvan de helft een drain nodig heeft (Nguyenhuy et al., CVIR 2022). • Cryoablatie bij longmetastasen (prospectief, 4 centra, 40 patiënten met 1 tot 5 metastasen van ten hoogste 3,5 cm): lokale controle per tumor 87,9% na 3 jaar en 79,2% na 5 jaar (19 van 24 tumoren), per patiënt 83,3% en 75,0%; totale overleving 63,2% en 46,7% (ECLIPSE; J Thorac Oncol 2021). • RFA bevestigd veilig en effectief bij long-maligniteiten (RAPTURE; Lencioni et al., Lancet Oncol 2008). • RFA tegen microwave (gerandomiseerd, 6 centra, 138 patiënten): geen verschil in longfunctie na 1 maand (FEV1 2,24 versus 2,20 L; p=0,77), microwave sneller (48,1 versus 61,4 minuten; p=0,004), pneumothorax met drain 20% versus 26% (p=0,38) en volledige ablatie 98% versus 93% (p=0,33) (Wang et al., Radiol Imaging Cancer 2026). • Gevorderd NSCLC (gerandomiseerde fase III, 293 patiënten): microwave-ablatie plus chemotherapie gaf een mediane PFS van 10,3 tegen 4,9 maanden met chemotherapie alleen (HR 0,44; p26,7 tegen 11,7 maanden (HR 0,213; p90%, lokaal recidief 7%, pneumothorax 25% (met drain 11%) en 30-dagenmortaliteit 0% (Zhang et al., J Thorac Dis 2026). • Thermale ablatie bij NSCLC stadium I (meta-analyse van 33 studies, 1400 patiënten): 5-jaarsoverleving 42% en kankerspecifieke 5-jaarsoverleving 58%, lokaal recidief 23% (95% BI 17 tot 29%); geen verschil in overleving tussen RFA en microw…",
+      "en": "1-year local control 91% and median survival 5.1 years for lung metastasis ablation (Nguyenhuy et al., CVIR 2022). • Major complications 1% and no periprocedural mortality; pneumothorax in about 44% of sessions, half needing a chest tube (Nguyenhuy et al., CVIR 2022). • Cryoablation for lung metastases (prospective, 4 centres, 40 patients with 1 to 5 metastases of at most 3.5 cm): local control per tumour 87.9% at 3 years and 79.2% at 5 years (19 of 24 tumours), per patient 83.3% and 75.0%; overall survival 63.2% and 46.7% (ECLIPSE; J Thorac Oncol 2021). • RFA confirmed safe and effective for lung malignancies (RAPTURE; Lencioni et al., Lancet Oncol 2008). • RFA versus microwave (randomised, 6 centres, 138 patients): no difference in pulmonary function at 1 month (FEV1 2.24 versus 2.20 L; p=0.77), microwave faster (48.1 versus 61.4 minutes; p=0.004), pneumothorax requiring a chest tube 20% versus 26% (p=0.38) and complete ablation 98% versus 93% (p=0.33) (Wang et al., Radiol Imaging Cancer 2026). • Advanced NSCLC (randomised phase III, 293 patients): microwave ablation plus chemotherapy gave a median PFS of 10.3 versus 4.9 months with chemotherapy alone (HR 0.44; p26.7 versus 11.7 months (HR 0.213; p90%, local recurrence 7%, pneumothorax 25% (requiring a chest tube 11%) and 30-day mortality 0% (Zhang et al., J Thorac Dis 2026). • Thermal ablation for stage I NSCLC (meta-analysis of 33 studies, 1400 patients): 5-year survival 42% and 5-year cancer-specific survival 58%, local recurrence 23% (95% CI 17 to 29%); no difference in survival between RFA and microwave (He et al., A…"
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Boven ongeveer 3 cm en bij een centrale ligging nemen lokaal recidief en het complicatiekans toe. • Pneumothorax is de meest voorkomende complicatie; meestal mild en behandelbaar. • Het heat-sink-effect bij grote vaten beperkt de effectiviteit; cryoablatie kan hier soms beter uitpakken. • De evidence is overwegend prospectief en observationeel; een gerandomiseerde vergelijking met SBRT is beperkt. • Ablatie behandelt de lokale laesie; systemische ziekte vraagt systemische therapie.",
+      "en": "Above about 3 cm and with a central location, local recurrence and complication risk rise. • Pneumothorax is the most common complication; usually mild and treatable. • The heat-sink effect near large vessels reduces efficacy; cryoablation may do better here. • The evidence is mostly prospective and observational; a randomised comparison with SBRT is limited. • Ablation treats the local lesion; systemic disease requires systemic therapy."
+     },
+     "nieuw": {
+      "nl": "Boven ongeveer 3 cm en bij een centrale ligging nemen lokaal recidief en het complicatiekans toe. • Pneumothorax is de meest voorkomende complicatie; meestal mild en behandelbaar. • Het heat-sink-effect bij grote vaten beperkt de effectiviteit; cryoablatie kan hier soms beter uitpakken. • De evidence is overwegend prospectief en observationeel; een gerandomiseerde vergelijking met SBRT is beperkt. • Overleving na lokale behandeling van longmetastasen weerspiegelt grotendeels de selectie: in de enige gerandomiseerde trial, naar resectie van colorectale longmetastasen (PulMiCC, 93 patiënten), was de mediane overleving 3,5 jaar na metastasectomie en 3,8 jaar zonder (HR 0,93; 95% BI 0,56 tot 1,56); een gerandomiseerde trial voor ablatie ontbreekt. • Ablatie behandelt de lokale laesie; systemische ziekte vraagt systemische therapie.",
+      "en": "Above about 3 cm and with a central location, local recurrence and complication risk rise. • Pneumothorax is the most common complication; usually mild and treatable. • The heat-sink effect near large vessels reduces efficacy; cryoablation may do better here. • The evidence is mostly prospective and observational; a randomised comparison with SBRT is limited. • Survival after local treatment of lung metastases largely reflects selection: in the only randomised trial, of resection for colorectal lung metastases (PulMiCC, 93 patients), median survival was 3.5 years after metastasectomy and 3.8 years without (HR 0.93; 95% CI 0.56 to 1.56); a randomised trial of ablation is lacking. • Ablation treats the local lesion; systemic disease requires systemic therapy."
+     }
+    }
+   ],
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Pulmonary Metastasectomy in Colorectal Cancer: updated analysis of 93 randomized patients - control survival is much better than previously assumed",
+   "bron": "https://doi.org/10.1111/codi.15113",
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Impact of the Ablative Margin on Local Tumor Progression after Radiofrequency Ablation for Lung Metastases from Colorectal Carcinoma: Supplementary Analysis of a Phase II Trial (MLCSG-0802)",
+   "bron": "https://doi.org/10.1016/j.jvir.2022.08.032",
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Microwave Ablation for Inoperable Stage I Non-Small Cell Lung Cancer in Patients Aged ≥70 Years: A Prospective, Single-Center Study",
+   "bron": "https://doi.org/10.1016/j.jvir.2023.06.014",
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Curative-intent treatment of pulmonary metastases from colorectal cancer: A comparison between imaging-guided thermal ablation and surgery",
+   "bron": "https://doi.org/10.1002/jso.27108",
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Sublobar resection versus ablation for stage I non-small-cell lung cancer: a meta-analysis",
+   "bron": "https://doi.org/10.1186/s13019-022-01766-1",
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "long-ablatie",
+   "kort": "Ablatie long",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Survival outcomes for surgical resection versus CT-guided percutaneous ablation for stage I non-small cell lung cancer (NSCLC): a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1007/s00330-020-07634-7",
+   "reden": "Archiefronde long-ablatie (werker 3): 38 beoordeeld, 6 opgenomen (twee meta-analyses ablatie tegen chirurgie stadium I, CRC-longmetastasen ablatie tegen resectie, prospectieve MWA vanaf 70 jaar, ablatiemarge MLCSG-0802, PulMiCC), 6 tekstwijzigingen (4 resultaatregels, ECLIPSE gekwantificeerd, lim over selectie bij longmetastasen) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "thyroid-ablatie",
    "kort": "Ablatie schildklier",
    "type": "tekst",
@@ -7046,76 +7160,6 @@
    "lijst": "latest",
    "wat": "Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver Metastases: International Multicenter Study on Efficacy and Toxicity",
    "bron": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transarterial Chemoembolization vs Radioembolization for Neuroendocrine Liver Metastases: A Multi-Institutional Analysis",
-   "bron": "https://pubmed.ncbi.nlm.nih.gov/32032719/",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Trans-arterial embolization versus chemoembolization for neuroendocrine liver metastases: a propensity matched analysis",
-   "bron": "https://pubmed.ncbi.nlm.nih.gov/39271375/",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Yttrium-90 Selective Internal Radiation Therapy for Neuroendocrine Liver Metastases: An Institutional Case Series, Updated Systematic Review, and Meta-Analysis",
-   "bron": "https://www.mdpi.com/2075-4418/16/1/111",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Hepatic arterial embolization and chemoembolization for the treatment of patients with metastatic neuroendocrine tumors: variables affecting response rates and survival",
-   "bron": "https://pubmed.ncbi.nlm.nih.gov/16134179/",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Hepatic Arterial Embolization versus Chemoembolization in the Treatment of Liver Metastases from Well-Differentiated Midgut Endocrine Tumors: A Prospective Randomized Study",
-   "bron": "https://karger.com/nen/article/96/4/294/227190",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Thermal Ablation versus Surgical Resection for Intermediate-Size (3-5 cm) Colorectal Liver Metastases: Results from the Amsterdam Colorectal Liver Met Registry (AmCORE)",
-   "bron": "https://www.mdpi.com/2072-6694/18/6/1017",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "richtlijn",
-   "lijst": "guides",
-   "wat": "Richtlijn Colorectaal carcinoom - Locoregionale behandeling levermetastasen",
-   "bron": "https://richtlijnendatabase.nl/richtlijn/colorectaal_carcinoom_crc/gemetastaseerd_colorectaalcarcinoom_crc/locoregionale_behandeling_levermetastasen.html",
    "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
   }
  ]
