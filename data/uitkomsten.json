@@ -6257,11 +6257,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "54500dd3aa",
+   "id": "5f23661a64",
    "kaart": "tumorbloeding",
    "regel": 9,
-   "tekst_nl": "Carotid-blowoutsyndroom na bestraling van hoofd-halskanker (systematische review, 39 artikelen, 917 patiënten): embolisatie en stent waren de meest gebruikte behandelingen; 30-daagse, 1-jaars- en 2-jaarsoverleving 85,2%, 48,9% en 37,0%. Nabloeding was het hoogst na een stent (35,6%) en het laagst na bypasschirurgie bij geselecteerde patiënten (1,4%) (Zhu et al., Radiother Oncol 2024). In een prospectieve, niet-gerandomiseerde vergelijking bij 59 patiënten met laag-cervicale tumoren gaf reconstructie met een stentgraft tegen occlusie van de arterie geen significant verschil in nabloeding (46% versus 32%; p=0,27) of neurologische complicaties (14% versus 16%; p=0,84) (Yu et al., Eur J Vasc Endovasc Surg 2024).",
-   "tekst_en": "Carotid blowout syndrome after radiotherapy for head and neck cancer (systematic review, 39 articles, 917 patients): embolisation and stenting were the most used treatments; 30-day, 1-year and 2-year survival 85.2%, 48.9% and 37.0%. Rebleeding was highest after a stent (35.6%) and lowest after bypass surgery in selected patients (1.4%) (Zhu et al., Radiother Oncol 2024). In a prospective, non-randomised comparison of 59 patients with lower neck tumours, reconstruction with a stent graft versus arterial occlusion showed no significant difference in rebleeding (46% versus 32%; p=0.27) or neurological complications (14% versus 16%; p=0.84) (Yu et al., Eur J Vasc Endovasc Surg 2024).",
+   "tekst_nl": "Carotid-blowoutsyndroom na bestraling van hoofd-halskanker (systematische review, 39 artikelen, 917 patiënten): embolisatie en stent waren de meest gebruikte behandelingen; 30-daagse, 1-jaars- en 2-jaarsoverleving 85,2%, 48,9% en 37,0%. Nabloeding was het hoogst na een stent (35,6%) en het laagst na bypasschirurgie bij geselecteerde patiënten (1,4%) (Zhu et al., Radiother Oncol 2024). In een prospectieve, niet-gerandomiseerde vergelijking bij 59 patiënten met laag-cervicale tumoren gaf reconstructie met een stentgraft tegen occlusie van de arterie geen significant verschil in nabloeding (46% versus 32%; p=0,27) of neurologische complicaties (14% versus 16%; p=0,84) (Yu et al., Eur J Vasc Endovasc Surg 2024). Een systematische review met eigen serie (266 patiënten) vond bij de arteria carotis interna of communis na embolisatie tegen een stentgraft meer procedurele beroertes (10,3% versus 2,5%; p9,1% versus 31,9%; p<0,01) (Wong et al., Head Neck 2017).",
+   "tekst_en": "Carotid blowout syndrome after radiotherapy for head and neck cancer (systematic review, 39 articles, 917 patients): embolisation and stenting were the most used treatments; 30-day, 1-year and 2-year survival 85.2%, 48.9% and 37.0%. Rebleeding was highest after a stent (35.6%) and lowest after bypass surgery in selected patients (1.4%) (Zhu et al., Radiother Oncol 2024). In a prospective, non-randomised comparison of 59 patients with lower neck tumours, reconstruction with a stent graft versus arterial occlusion showed no significant difference in rebleeding (46% versus 32%; p=0.27) or neurological complications (14% versus 16%; p=0.84) (Yu et al., Eur J Vasc Endovasc Surg 2024). A systematic review with an own series (266 patients) found, for the internal or common carotid artery, more procedural strokes after embolisation versus a stent graft (10.3% versus 2.5%; p9.1% versus 31.9%; p<0.01) (Wong et al., Head Neck 2017).",
    "soort": "veiligheid",
    "tijdstip": [
     "30-daagse",
@@ -6269,7 +6269,11 @@
     "2-jaars"
    ],
    "kerngetallen": [
-    "85.2"
+    "85.2",
+    "10.3",
+    "2.5",
+    "9.1",
+    "31.9"
    ],
    "getallen": [
     "39",
@@ -6288,15 +6292,20 @@
     "0.27",
     "14",
     "16",
-    "0.84"
+    "0.84",
+    "266",
+    "10.3",
+    "2.5",
+    "31.9",
+    "0.01"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.radonc.2024.110502",
-    "url": "https://doi.org/10.1016/j.radonc.2024.110502",
-    "titel": "Management of post-radiation carotid blowout syndrome in patients with head and neck cancer: A systematic review",
+    "sleutel": "doi.org/10.1002/hed.25018",
+    "url": "https://doi.org/10.1002/hed.25018",
+    "titel": "Safety and effectiveness of endovascular embolization or stent-graft reconstruction for treatment of acute carotid blowout syndrome in patients with head and neck cancer: Case series and systematic review of observational studies",
     "lijst": "latest",
     "opzet": "meta",
-    "n": 917
+    "n": 266
    },
    "status": "geen_abstract"
   },
