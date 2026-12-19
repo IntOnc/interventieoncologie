@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 106,
   "zonder_getal": 28,
-  "geen_abstract": 116,
+  "geen_abstract": 119,
   "niet_herleid": 19,
   "geverifieerd": 46
  },
@@ -3417,19 +3417,28 @@
    "status": "geverifieerd"
   },
   {
-   "id": "eca8b0b899",
+   "id": "00ddaa5b42",
    "kaart": "ire-pancreas",
    "regel": 2,
-   "tekst_nl": "Aanzienlijke morbiditeit: majeure complicaties bij 58%, met 2 behandelgerelateerde sterfgevallen (PANFIRE-2; Ruarus et al., Radiology 2019).",
-   "tekst_en": "Substantial morbidity: major complications in 58%, with 2 treatment-related deaths (PANFIRE-2; Ruarus et al., Radiology 2019).",
+   "tekst_nl": "Aanzienlijke morbiditeit: 35 complicaties, waarvan 21 majeur, bij 29 van de 50 patiënten (58%); 2 patiënten overleden binnen 90 dagen, van wie 1 waarschijnlijk door IRE (PANFIRE-2; Ruarus et al., Radiology 2019).",
+   "tekst_en": "Substantial morbidity: 35 complications, 21 of them major, in 29 of 50 patients (58%); 2 patients died within 90 days, 1 of them probably due to IRE (PANFIRE-2; Ruarus et al., Radiology 2019).",
    "soort": "veiligheid",
-   "tijdstip": [],
+   "tijdstip": [
+    "90 dagen"
+   ],
    "kerngetallen": [
-    "58"
+    "29",
+    "50"
    ],
    "getallen": [
+    "35",
+    "21",
+    "29",
+    "50",
     "58",
-    "2"
+    "2",
+    "90",
+    "1"
    ],
    "bron": {
     "sleutel": "pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
@@ -3443,9 +3452,47 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b52a42a5b0",
+   "id": "3ef9d2b77b",
    "kaart": "ire-pancreas",
    "regel": 3,
+   "tekst_nl": "In een prospectief multi-institutioneel register (201 patiënten) bijwerkingen bij 25% en 90-dagenmortaliteit 2,4%; meer ernstige bijwerkingen na hooggedoseerde neoadjuvante radiotherapie (HR 2,4), bij elektroden rond AMS, VMS en v. portae (HR 1,9) en bij een galwegstent langer dan 6 maanden (HR 1,7) (Stephens et al., Surgery 2023). Een systematische review van percutane IRE telde 4 IRE-gerelateerde sterfgevallen op 584 (0,68%) (J Clin Interv Radiol ISVIR 2025).",
+   "tekst_en": "In a prospective multi-institutional registry (201 patients) adverse events in 25% and 90-day mortality 2.4%; severe adverse events were more frequent after high-dose neoadjuvant radiotherapy (HR 2.4), with electrodes bracketing the SMA, SMV and portal vein (HR 1.9) and with a biliary stent for more than 6 months (HR 1.7) (Stephens et al., Surgery 2023). A systematic review of percutaneous IRE counted 4 IRE-related deaths in 584 (0.68%) (J Clin Interv Radiol ISVIR 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "90-dagen",
+    "6 maanden"
+   ],
+   "kerngetallen": [
+    "25",
+    "2.4"
+   ],
+   "getallen": [
+    "201",
+    "25",
+    "90",
+    "2.4",
+    "2.4",
+    "1.9",
+    "6",
+    "1.7",
+    "4",
+    "584",
+    "0.68"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.surg.2023.08.042",
+    "url": "https://doi.org/10.1016/j.surg.2023.08.042",
+    "titel": "Multi-institutional review of adverse events associated with irreversible electroporation in the treatment of locally advanced pancreatic cancer",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 201
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "b52a42a5b0",
+   "kaart": "ire-pancreas",
+   "regel": 4,
    "tekst_nl": "Cohortstudies suggereren een overlevingswinst van IRE bovenop chemotherapie ten opzichte van chemotherapie alleen (Martin et al., Ann Surg).",
    "tekst_en": "Cohort studies suggest a survival benefit of IRE added to chemotherapy versus chemotherapy alone (Martin et al., Ann Surg).",
    "soort": "overleving",
@@ -3453,6 +3500,61 @@
    "kerngetallen": [],
    "getallen": [],
    "status": "zonder_getal"
+  },
+  {
+   "id": "ea02f7cb37",
+   "kaart": "ire-pancreas",
+   "regel": 5,
+   "tekst_nl": "Daartegenover vond een meta-analyse van niet-vergelijkende series (1420 patiënten met en 1348 zonder IRE) een 12-maandsoverleving van 84% tegen 80% en een 24-maandsoverleving van 28% tegen 12%; de auteurs concluderen tot een vergelijkbare overleving (Sugumar et al., HPB 2021).",
+   "tekst_en": "By contrast, a meta-analysis of non-comparative series (1420 patients with and 1348 without IRE) found 12-month survival of 84% versus 80% and 24-month survival of 28% versus 12%; the authors conclude that survival is similar (Sugumar et al., HPB 2021).",
+   "soort": "overleving",
+   "tijdstip": [
+    "12-maands",
+    "24-maands"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "1420",
+    "1348",
+    "12",
+    "84",
+    "80",
+    "24",
+    "28",
+    "12"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.hpb.2021.12.014",
+    "url": "https://doi.org/10.1016/j.hpb.2021.12.014",
+    "titel": "Multimodal therapy with or without irreversible electroporation for unresectable locally advanced pancreatic adenocarcinoma: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 2768
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "b0c9ead5c0",
+   "kaart": "ire-pancreas",
+   "regel": 6,
+   "tekst_nl": "Kwaliteit van leven: in een prospectief cohort (41 patiënten) verslechterden algemene gezondheid, fysiek functioneren en pijninterferentie op korte en middellange termijn (p<0,05), zonder positief langetermijneffect (Flak et al., Pancreatology 2021).",
+   "tekst_en": "Quality of life: in a prospective cohort (41 patients) global health status, physical functioning and pain interference worsened in the short and medium term (p<0.05), without a positive long-term effect (Flak et al., Pancreatology 2021).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "41",
+    "0.05"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.pan.2021.04.011",
+    "url": "https://doi.org/10.1016/j.pan.2021.04.011",
+    "titel": "Irreversible electroporation of pancreatic cancer - Effect on quality of life and pain perception",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 41
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "3d5f2d628b",
