@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 47,
+  "geen_abstract": 48,
   "bron_onbekend": 21,
-  "geverifieerd": 74,
-  "niet_herleid": 75,
+  "geverifieerd": 72,
+  "niet_herleid": 76,
   "zonder_getal": 6
  },
  "records": [
@@ -2798,62 +2798,20 @@
    "status": "geverifieerd"
   },
   {
-   "id": "3d5f2d628b",
+   "id": "c6cfd7222c",
    "kaart": "ect",
    "regel": 0,
-   "tekst_nl": "Objectieve respons ongeveer 85% en complete respons rond 74% bij cutane en subcutane metastasen (ESOPE; Marty et al., EJC Suppl 2006).",
-   "tekst_en": "Objective response about 85% and complete response around 74% for cutaneous and subcutaneous metastases (ESOPE; Marty et al., EJC Suppl 2006).",
+   "tekst_nl": "Alle tumortypen: objectieve respons 85% en complete respons 70% (InspECT, 987 patiënten; Clover et al., Eur J Cancer 2020); in de palliatieve setting gepoold 82,2% en 46,6% (29 studies; Morley et al., Eur J Surg Oncol 2019).",
+   "tekst_en": "All tumour types: objective response 85% and complete response 70% (InspECT, 987 patients; Clover et al., Eur J Cancer 2020); in the palliative setting pooled 82.2% and 46.6% (29 studies; Morley et al., Eur J Surg Oncol 2019).",
    "soort": "respons",
    "tijdstip": [],
-   "kerngetallen": [
-    "85",
-    "74"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "85",
-    "74"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.ejcsup.2006.08.002",
-    "url": "https://doi.org/10.1016/j.ejcsup.2006.08.002",
-    "titel": "Electrochemotherapy - An easy, highly effective and safe treatment of cutaneous and subcutaneous metastases: Results of ESOPE",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "727a97b4ed",
-   "kaart": "ect",
-   "regel": 1,
-   "tekst_nl": "Over histologieen heen (InspECT-register, 28 Europese centra, 987 patienten en 2482 laesies, 2008 tot 2019): objectieve respons 85% en complete respons 70%, met complete respons 64% bij melanoommetastasen, 62% bij metastasen van mammacarcinoom, 63% bij plaveiselcelcarcinoom, 85% bij basaalcelcarcinoom en 91% bij kaposisarcoom. De respons verschilde naar histologie en naar laesiegrootte (grens 3 cm; beide p<0,0001), en boven 2 cm gaf intraveneuze bleomycine een betere respons dan intratumorale (p<0,05) (Clover et al., Eur J Cancer 2020). Een meta-analyse van 29 studies (1503 patienten) in de palliatieve setting vond complete respons 46,6% en objectieve respons 82,2%; kleine tumoren hadden een 2,25 keer zo grote kans op complete respons als grote (Morley et al., Eur J Surg Oncol 2019).",
-   "tekst_en": "Across histologies (InspECT register, 28 European centres, 987 patients and 2482 lesions, 2008 to 2019): objective response 85% and complete response 70%, with complete response 64% for melanoma metastases, 62% for breast cancer metastases, 63% for squamous cell carcinoma, 85% for basal cell carcinoma and 91% for Kaposi sarcoma. Response varied by histology and by lesion size (cut-off 3 cm; both p<0.0001), and above 2 cm intravenous bleomycin gave a better response than intratumoral (p<0.05) (Clover et al., Eur J Cancer 2020). A meta-analysis of 29 studies (1503 patients) in the palliative setting found complete response 46.6% and objective response 82.2%; small tumours were 2.25 times as likely to achieve complete response as large ones (Morley et al., Eur J Surg Oncol 2019).",
-   "soort": "respons",
-   "tijdstip": [],
-   "kerngetallen": [
-    "85"
-   ],
-   "getallen": [
-    "28",
-    "987",
-    "2482",
     "85",
     "70",
-    "64",
-    "62",
-    "63",
-    "85",
-    "91",
-    "3",
-    "0.0001",
-    "2",
-    "0.05",
-    "29",
-    "1503",
-    "46.6",
+    "987",
     "82.2",
-    "2.25"
+    "46.6"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.ejso.2019.07.003",
@@ -2864,112 +2822,108 @@
     "n": 1503
    },
    "niet_in_abstract": [
-    "85"
+    "70",
+    "85",
+    "987"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "aefb332bcc",
+   "id": "e24777222c",
    "kaart": "ect",
-   "regel": 2,
-   "tekst_nl": "Huidmetastasen van mammacarcinoom: in een systematische review van 11 studies (464 patienten) was de gepoolde complete respons per patient 46,2% (95%-BI 33,2 tot 59,4) en de objectieve respons 74,6% (95%-BI 60,6 tot 86,4); per laesie 61,9% en 86,9%. Grotere laesies reageerden slechter in drie studies; de lokale progressievrije overleving was 86,2% na 1 jaar en 81,0% na 3 jaar, gemeld in twee studies (Ferioli et al., Clin Exp Metastasis 2021).",
-   "tekst_en": "Skin metastases of breast cancer: in a systematic review of 11 studies (464 patients) pooled complete response per patient was 46.2% (95% CI 33.2 to 59.4) and objective response 74.6% (95% CI 60.6 to 86.4); per lesion 61.9% and 86.9%. Larger lesions responded worse in three studies; local progression-free survival was 86.2% at 1 year and 81.0% at 3 years, reported in two studies (Ferioli et al., Clin Exp Metastasis 2021).",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "1 jaar",
-    "3 jaar"
-   ],
-   "kerngetallen": [
-    "46.2"
-   ],
-   "getallen": [
-    "11",
-    "464",
-    "46.2",
-    "95",
-    "33.2",
-    "59.4",
-    "74.6",
-    "95",
-    "60.6",
-    "86.4",
-    "61.9",
-    "86.9",
-    "86.2",
-    "1",
-    "81",
-    "3"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1007/s10585-020-10063-x",
-    "url": "https://doi.org/10.1007/s10585-020-10063-x",
-    "titel": "Electrochemotherapy of skin metastases from breast cancer: a systematic review",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 464
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "61764f6b2c",
-   "kaart": "ect",
-   "regel": 3,
-   "tekst_nl": "Cutane melanoommetastasen: in een meta-analyse van 27 studies (1161 patienten, 5308 tumoren) was de objectieve respons 77,6% (95%-BI 71,0 tot 83,2) en de complete respons 48% (95%-BI 42 tot 54), zonder verschil tussen intraveneuze en intratumorale bleomycine (69,2% versus 81,9%, p=0,37) (Petrelli et al., Acta Oncol 2021).",
-   "tekst_en": "Cutaneous melanoma metastases: in a meta-analysis of 27 studies (1161 patients, 5308 tumours) objective response was 77.6% (95% CI 71.0 to 83.2) and complete response 48% (95% CI 42 to 54), with no difference between intravenous and intratumoral bleomycin (69.2% versus 81.9%, p=0.37) (Petrelli et al., Acta Oncol 2021).",
+   "regel": 1,
+   "tekst_nl": "Melanoom: objectieve respons 77,6% en complete respons 48% (27 studies; Petrelli et al., Acta Oncol 2021); elektroporatie verhoogde de complete respons van intralesionale bleomycine van 8% naar 36% per metastase (12 patiënten; Gaudy et al., J Cutan Med Surg 2006).",
+   "tekst_en": "Melanoma: objective response 77.6% and complete response 48% (27 studies; Petrelli et al., Acta Oncol 2021); electroporation raised the complete response of intralesional bleomycin from 8% to 36% per metastasis (12 patients; Gaudy et al., J Cutan Med Surg 2006).",
    "soort": "respons",
    "tijdstip": [],
-   "kerngetallen": [
-    "77.6"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "27",
-    "1161",
-    "5308",
     "77.6",
-    "95",
-    "71",
-    "83.2",
     "48",
-    "95",
-    "42",
-    "54",
-    "69.2",
-    "81.9",
-    "0.37"
+    "27",
+    "8",
+    "36"
    ],
    "bron": {
-    "sleutel": "tandfonline.com/doi/full/10.1080/0284186x.2021.2006776",
-    "url": "https://www.tandfonline.com/doi/full/10.1080/0284186X.2021.2006776",
-    "titel": "Impact of electrochemotherapy in metastatic cutaneous melanoma: a contemporary systematic review and meta-analysis",
+    "sleutel": "doi.org/10.2310/7750.2006.00037",
+    "url": "https://doi.org/10.2310/7750.2006.00037",
+    "titel": "Randomized controlled study of electrochemotherapy in the local treatment of skin metastases of melanoma",
     "lijst": "core",
-    "opzet": "meta",
-    "n": 1161
+    "opzet": "rct",
+    "n": 12
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
-   "id": "805a7637a7",
+   "id": "161bb9019b",
    "kaart": "ect",
-   "regel": 4,
-   "tekst_nl": "Kwaliteit van leven: in het InspECT-register (378 melanoompatienten, mediane tumorgrootte 2 cm) verschilde de kwaliteit van leven bij aanvang niet van de algemene Europese bevolking en bleef ze na ECT binnen de grens van een minimaal relevant verschil, bij een complete respons van 47%, graad 3 toxiciteit 5% en 1-jaars lokale progressievrije overleving 78%. Pijn en mobiliteit verslechterden tijdelijk (hersteld binnen vier maanden), zelfzorg en dagelijkse activiteiten bleven verminderd (Campana et al., J Eur Acad Dermatol Venereol 2022).",
-   "tekst_en": "Quality of life: in the InspECT register (378 melanoma patients, median tumour size 2 cm) baseline quality of life did not differ from the general European population and after ECT remained within minimal important difference boundaries, with complete response 47%, grade 3 toxicity 5% and 1-year local progression-free survival 78%. Pain and mobility deteriorated transiently (restored within four months), self-care and usual activities remained reduced (Campana et al., J Eur Acad Dermatol Venereol 2022).",
-   "soort": "veiligheid",
+   "regel": 2,
+   "tekst_nl": "Mammacarcinoom: complete respons per patiënt 46,2% en objectieve respons 74,6% (11 studies; Ferioli et al., Clin Exp Metastasis 2021); prospectief 55% en 82%, met 1-jaars lokale progressievrije overleving 86% (195 patiënten; Russano et al., Clin Exp Metastasis 2025).",
+   "tekst_en": "Breast cancer: complete response per patient 46.2% and objective response 74.6% (11 studies; Ferioli et al., Clin Exp Metastasis 2021); prospectively 55% and 82%, with 1-year local progression-free survival 86% (195 patients; Russano et al., Clin Exp Metastasis 2025).",
+   "soort": "lokale_controle",
    "tijdstip": [
     "1-jaars"
    ],
-   "kerngetallen": [
-    "47"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "378",
-    "2",
-    "47",
-    "3",
-    "5",
+    "46.2",
+    "74.6",
+    "11",
+    "55",
+    "82",
     "1",
-    "78"
+    "86"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s10585-025-10350-5",
+    "url": "https://link.springer.com/article/10.1007/s10585-025-10350-5",
+    "titel": "Prospective multicentre study of patients with cutaneous metastases from breast cancer treated with electrochemotherapy",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 195
+   },
+   "niet_in_abstract": [
+    "46.2",
+    "74.6"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "5c643f9030",
+   "kaart": "ect",
+   "regel": 3,
+   "tekst_nl": "Primaire huidtumoren: complete respons 85% bij basaalcelcarcinoom en 63% bij plaveiselcelcarcinoom (Clover et al., Eur J Cancer 2020); in het hoofd-halsgebied objectieve respons 97% bij basaalcelcarcinoom en 74% bij andere histologie (Bertino et al., Eur J Cancer 2016).",
+   "tekst_en": "Primary skin tumours: complete response 85% in basal cell carcinoma and 63% in squamous cell carcinoma (Clover et al., Eur J Cancer 2020); in the head and neck area objective response 97% in basal cell carcinoma and 74% in other histologies (Bertino et al., Eur J Cancer 2016).",
+   "soort": "respons",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "85",
+    "63",
+    "97",
+    "74"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.ejca.2016.05.001",
+    "url": "https://doi.org/10.1016/j.ejca.2016.05.001",
+    "titel": "European Research on Electrochemotherapy in Head and Neck Cancer (EURECA) project: Results of the treatment of skin cancer",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 105
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "90c2952a24",
+   "kaart": "ect",
+   "regel": 4,
+   "tekst_nl": "Kwaliteit van leven: bij 378 melanoompatiënten bleef de kwaliteit van leven na ECT binnen de grens van een minimaal relevant verschil; pijn en mobiliteit verslechterden tijdelijk, zelfzorg en dagelijkse activiteiten bleven verminderd (Campana et al., J Eur Acad Dermatol Venereol 2022).",
+   "tekst_en": "Quality of life: in 378 melanoma patients quality of life after ECT remained within minimal important difference boundaries; pain and mobility deteriorated transiently, self-care and usual activities remained reduced (Campana et al., J Eur Acad Dermatol Venereol 2022).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "378"
    ],
    "bron": {
     "sleutel": "doi.org/10.1111/jdv.18456",
@@ -2983,21 +2937,22 @@
    "status": "geverifieerd"
   },
   {
-   "id": "ff2db2ec60",
+   "id": "87fd4a2d63",
    "kaart": "ect",
    "regel": 5,
-   "tekst_nl": "Snelle pijn- en symptoomverlichting met een gunstig veiligheidsprofiel. Bij weke-delensarcomen (34 patiënten, fase II, mediane tumorgrootte 4,0 cm) waren huidulceratie graad 3 (35%) en weke-delennecrose (23%) wel frequent, bij een objectieve respons van 92,2% (Campana et al., World J Surg 2014).",
-   "tekst_en": "Rapid pain and symptom relief with a favourable safety profile. In soft tissue sarcomas (34 patients, phase II, median tumour size 4.0 cm) grade 3 skin ulceration (35%) and soft tissue necrosis (23%) were frequent, with an objective response of 92.2% (Campana et al., World J Surg 2014).",
-   "soort": "respons",
+   "tekst_nl": "Veiligheid: huidtoxiciteit graad 3 of hoger bij 7,8%, lager bij tumoren kleiner dan 2 cm (Campana et al., Eur J Surg Oncol 2016); bij weke-delensarcoom (mediaan 4,0 cm) huidulceratie graad 3 bij 35% en necrose bij 23% (Campana et al., World J Surg 2014).",
+   "tekst_en": "Safety: grade 3 or higher skin toxicity in 7.8%, lower in tumours smaller than 2 cm (Campana et al., Eur J Surg Oncol 2016); in soft tissue sarcoma (median 4.0 cm) grade 3 skin ulceration in 35% and necrosis in 23% (Campana et al., World J Surg 2014).",
+   "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "34",
+    "3",
+    "7.8",
+    "2",
     "4",
     "3",
     "35",
-    "23",
-    "92.2"
+    "23"
    ],
    "bron": {
     "sleutel": "doi.org/10.1007/s00268-013-2321-1",

@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1906,
+  "paren": 1902,
   "nl_en_verschil": 19,
   "publicaties": 1019,
   "getallen_samenvatting": 6643,
   "niet_herleid_samenvatting": 649,
   "zonder_abstract": 411,
   "regels": 223,
-  "regels_geen_abstract": 47,
+  "regels_geen_abstract": 48,
   "regels_bron_onbekend": 21,
-  "regels_geverifieerd": 74,
-  "regels_niet_herleid": 75,
+  "regels_geverifieerd": 72,
+  "regels_niet_herleid": 76,
   "regels_zonder_getal": 6
  },
  "bevindingen": [
@@ -1370,14 +1370,29 @@
   {
    "soort": "regel_getal",
    "kaart": "ect",
-   "veld": "results[1]",
-   "id": "727a97b4ed",
+   "veld": "results[0]",
+   "id": "c6cfd7222c",
    "bron": "Electrochemotherapy for the palliative management of cutaneous metastases: A systematic re",
    "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
    "niet_in_abstract": [
-    "85"
+    "70",
+    "85",
+    "987"
    ],
-   "tekst": "Over histologieen heen (InspECT-register, 28 Europese centra, 987 patienten en 2482 laesies, 2008 tot 2019): objectieve respons 85% en complete respons 70%, met complete respons 64% bij melanoommetast"
+   "tekst": "Alle tumortypen: objectieve respons 85% en complete respons 70% (InspECT, 987 patiënten; Clover et al., Eur J Cancer 2020); in de palliatieve setting gepoold 82,2% en 46,6% (29 studies; Morley et al.,"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "ect",
+   "veld": "results[2]",
+   "id": "161bb9019b",
+   "bron": "Prospective multicentre study of patients with cutaneous metastases from breast cancer tre",
+   "url": "https://link.springer.com/article/10.1007/s10585-025-10350-5",
+   "niet_in_abstract": [
+    "46.2",
+    "74.6"
+   ],
+   "tekst": "Mammacarcinoom: complete respons per patiënt 46,2% en objectieve respons 74,6% (11 studies; Ferioli et al., Clin Exp Metastasis 2021); prospectief 55% en 82%, met 1-jaars lokale progressievrije overle"
   },
   {
    "soort": "nl_en_getal",

@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 676,
+  "totaal": 677,
   "per_prioriteit": {
    "1": 1,
-   "2": 488,
+   "2": 489,
    "3": 187
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 190,
+   "getal_herleiden": 191,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
@@ -410,14 +410,24 @@
    "uitkomst": "08774b21ab"
   },
   {
-   "id": "8367835a5a",
+   "id": "4910013de7",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "ect",
-   "wat": "Resultaatregel: ['85'] staat niet in het abstract van 'Electrochemotherapy for the palliative management of cutaneous metastases: A systematic re'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
+   "wat": "Resultaatregel: ['70', '85', '987'] staat niet in het abstract van 'Electrochemotherapy for the palliative management of cutaneous metastases: A systematic re'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
    "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
-   "uitkomst": "727a97b4ed"
+   "uitkomst": "c6cfd7222c"
+  },
+  {
+   "id": "137b2da87a",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "ect",
+   "wat": "Resultaatregel: ['46.2', '74.6'] staat niet in het abstract van 'Prospective multicentre study of patients with cutaneous metastases from breast cancer tre'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://link.springer.com/article/10.1007/s10585-025-10350-5",
+   "uitkomst": "161bb9019b"
   },
   {
    "id": "a572fd6d03",
@@ -2391,8 +2401,8 @@
    "doi": "10.2478/raon-2026-0051",
    "raakt": [
     "Electrochemotherapy in the Treatment of Bone Metastases: A Phase II Tr",
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
     "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
+    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
     "Electrochemotherapy Is Effective in the Treatment of Bone Metastases"
    ],
    "lijkt_op": null
@@ -2443,9 +2453,9 @@
    "wat": "Feasibility of bone-targeted electrochemotherapy for palliation of bone tumors in dogs and cats. (J Am Vet Med Assoc): citeert 4 publicaties van de site.",
    "doi": "10.2460/javma.26.06.0439",
    "raakt": [
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
     "Electrochemotherapy in the Treatment of Bone Metastases: A Systematic ",
     "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
+    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
     "Electrochemotherapy of spinal metastasis using transpedicular approach"
    ],
    "lijkt_op": null
@@ -2459,10 +2469,10 @@
    "doi": "10.3390/reports9020172",
    "raakt": [
     "Electrochemotherapy in the Treatment of Bone Metastases: A Phase II Tr",
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
     "Operating procedures for electrochemotherapy in bone metastases: Resul",
     "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
-    "Electrochemotherapy in metastatic epidural spinal cord compression: a "
+    "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
+    "Electrochemotherapy - An easy, highly effective and safe treatment of "
    ],
    "lijkt_op": null
   },
