@@ -16,5 +16,213 @@
   "bijgewerkt": "2026-12-18",
   "toelichting": "Op verzoek van Kenneth als onderwerp toegevoegd; hij is co-auteur van deze review (Current Oncology Reports 2026, PMID 43013146). Zoek de primaire studies (cohorten en meta-analyses over ablatie van sarcoommetastasen in long en lever, metastasectomie, SBRT), verifieer de getallen en schrijf met voorrang een conceptkaart; neem de review op als overzichtsartikel. Ook een nieuw ziektebeeld 'Sarcoom' in diseases. Live gezet als kaart sarcoom-lokaal op 18-12-2026 met akkoord van Kenneth (ook lokaal recidief).",
   "kaart": "sarcoom-lokaal"
+ },
+ {
+  "onderwerp": "Focale en partiele ablatie van gelokaliseerd prostaatcarcinoom (primair en salvage na radiotherapie)",
+  "orgaan": "Prostaat",
+  "techniek": "IRE, cryoablatie, transperineale laserablatie, TULSA, HIFU",
+  "status": "concept",
+  "bewijs": [
+   {
+    "titel": "Focal therapy vs radical prostatectomy for localized prostate cancer: a systematic review, meta-analysis, bayesian network, and trial sequential analysis",
+    "doi": "10.1007/s11255-026-05466-w",
+    "opzet": "meta",
+    "n": 8399
+   },
+   {
+    "titel": "Magnetic Resonance Imaging-Guided Transurethral Ultrasound Ablation for Localized Prostate Cancer: A GRADE-Assessed Systematic Review and Meta-Analysis",
+    "doi": "10.1007/s00270-026-04561-w",
+    "opzet": "meta",
+    "n": 650
+   },
+   {
+    "titel": "Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries",
+    "doi": "10.1016/j.eururo.2026.05.007",
+    "opzet": "prosp",
+    "n": 3477
+   },
+   {
+    "titel": "Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cancer",
+    "doi": "10.1001/jamaoncol.2025.6448",
+    "opzet": "prosp",
+    "n": 923
+   },
+   {
+    "titel": "One-year Follow-up after US-guided Transperineal Focal Laser Ablation of Localized Prostate Cancer: Worldwide Registry Study",
+    "doi": "10.1148/radiol.251658",
+    "opzet": "retro",
+    "n": 195
+   },
+   {
+    "titel": "(Cost-)effectiveness of focal therapy versus radical therapy (standard of care) in the treatment of men with intermediate-risk prostate cancer: study protocol for the ENFORCE focal randomised controlled trial",
+    "doi": "10.1136/bmjopen-2026-117276",
+    "opzet": "rct (protocol)",
+    "n": 356
+   }
+  ],
+  "toelichting": "Sterkste weescluster in data/archief/wezen.json (ABL prostaat: 846 publicaties, 256 in drie jaar, 88 RCT's of meta-analyses). Twee meta-analyses en twee grote vergelijkende of prospectieve cohorten geverifieerd op het letterlijke abstract in nieuw.json. Lopende RCT's: ENFORCE focal (zes Nederlandse centra, NCT06223295), PART (VK), CAPTAIN (TULSA tegen RARP, NCT05027477). Conceptpagina pipeline/conceptkaarten/prostaat-ablatie.json; nieuw orgaan PROST en ziektebeeld PCA nodig. De EAU-aanbeveling is alleen via een samenvatting gelezen: woordelijk nalezen voordat de pagina live gaat. Wacht op akkoord van Kenneth.",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Weescluster ABL overig",
+  "orgaan": "",
+  "techniek": "",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Heterogeen restcluster (AF-ablatie, LLM-chatbot, histotripsie) zonder eigen onderwerp; histotripsie heeft al een pagina.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Weescluster ABL hoofd-hals",
+  "orgaan": "",
+  "techniek": "",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Vrijwel alleen niet-oncologische ablatie (cardiale ablatie, endoveneuze laser); geen IR-oncologisch onderwerp.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Weescluster ABL gynaecologisch (CIN, VIN)",
+  "orgaan": "",
+  "techniek": "",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Thermocoagulatie van premaligne cervix- en vulvalaesies is gynaecologische poliklinische zorg, buiten IR.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Weescluster ABL maag/darm (Barrett, vroeg slokdarmcarcinoom)",
+  "orgaan": "",
+  "techniek": "",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Endoscopische RFA door MDL-artsen, buiten IR.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "EUS-geleide RFA van pancreastumoren (NET, insulinoom)",
+  "orgaan": "",
+  "techniek": "",
+  "status": "signaal",
+  "bewijs": [],
+  "toelichting": "Groeiend (meta-analyses 2026), maar endoscopisch; percutane ablatie van pancreas-NET heeft te weinig eigen bewijs. Volgende ronde opnieuw bekijken.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Preoperatieve embolisatie van meningeomen",
+  "orgaan": "",
+  "techniek": "",
+  "status": "signaal",
+  "bewijs": [],
+  "toelichting": "Meerdere meta-analyses 2026 (neurointerventie). Valt buiten de huidige focus van de site op lichaams-IR; ter beslissing aan Kenneth of neuro-IR in scope is.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Embolisatie van renale angiomyolipomen",
+  "orgaan": "",
+  "techniek": "",
+  "status": "signaal",
+  "bewijs": [],
+  "toelichting": "Benigne tumor; meta-analyses en een JVIR evidence review 2026. Past mogelijk als sectie bij tumorbloeding of rcc-ablatie, niet als eigen oncologische pagina.",
+  "type": "wees",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal net-embolisatie: TACE naast TARE",
+  "orgaan": "",
+  "techniek": "TACE naast TARE",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Twee varianten van arteriele leverbehandeling bij dezelfde patienten, onderling vergeleken; samen houden.",
+  "type": "splitsing",
+  "pagina": "net-embolisatie",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal hcc-tace: HAIC opkomend",
+  "orgaan": "",
+  "techniek": "HAIC opkomend",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Al gedekt door de eigen pagina haic-hcc.",
+  "type": "opkomend",
+  "pagina": "hcc-tace",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal hcc-tare: blande embolisatie opkomend",
+  "orgaan": "",
+  "techniek": "blande embolisatie opkomend",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Klein (16 publicaties) en geen eigen indicatie naast TACE/TARE.",
+  "type": "opkomend",
+  "pagina": "hcc-tare",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal pve: radiation lobectomy (TARE) opkomend",
+  "orgaan": "",
+  "techniek": "radiation lobectomy (TARE) opkomend",
+  "status": "signaal",
+  "bewijs": [],
+  "toelichting": "14 publicaties, 5 sterk; alternatief voor PVE bij dezelfde patienten. Eerst als alinea op de PVE-pagina overwegen; opnieuw bekijken bij een vergelijkende studie.",
+  "type": "opkomend",
+  "pagina": "pve",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal cca-arterieel: TACE naast TARE",
+  "orgaan": "",
+  "techniek": "TACE naast TARE",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Dezelfde patienten en onderling vergeleken; samen houden.",
+  "type": "splitsing",
+  "pagina": "cca-arterieel",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal cca-biliair: endobiliaire RFA naast drainage en stent",
+  "orgaan": "",
+  "techniek": "endobiliaire RFA naast drainage en stent",
+  "status": "afgewezen",
+  "bewijs": [],
+  "toelichting": "Endobiliaire RFA is een aanvulling op stenting bij dezelfde patienten; de pagina dekt beide al.",
+  "type": "splitsing",
+  "pagina": "cca-biliair",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
+ },
+ {
+  "onderwerp": "Splitsingssignaal bc-lever: TARE naast thermische ablatie",
+  "orgaan": "",
+  "techniek": "TARE naast thermische ablatie",
+  "status": "signaal",
+  "bewijs": [],
+  "toelichting": "Andere patienten (diffuse tegenover oligometastatische ziekte), maar zonder gerandomiseerd bewijs is splitsen nu geen winst voor de lezer. Opnieuw bekijken als een van beide eigen sterk bewijs krijgt.",
+  "type": "splitsing",
+  "pagina": "bc-lever",
+  "eerst_gezien": "2026-12-19",
+  "bijgewerkt": "2026-12-19"
  }
 ]

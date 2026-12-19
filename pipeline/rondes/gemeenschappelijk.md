@@ -192,6 +192,16 @@ gastrostomy, neurolysis, celiac plexus, lymphatic, thoracic duct, pleural cathet
 stent bij een maligne indicatie. Gewone radiotherapie zonder interventieradiologische
 component hoort er niet in, tenzij het de vergelijkingsarm van een kaart is.
 
+## Toegevoegd door de verkenning
+
+Groep B, filter streng:
+
+    0013-726X Endoscopy (groep B, 2026-12-19): herhaaldelijk gemiste vergelijkende studies over EUS- tegen percutane galwegdrainage en endobiliaire RFA.
+    1533-3159 Pain Physician (groep B, 2026-12-19): herhaaldelijk gemiste studies over coeliacus- en splanchnicusneurolyse en ablatie met cement bij wervelmetastasen.
+    0016-5107 Gastrointestinal Endoscopy (groep B, 2026-12-19): herhaaldelijk gemiste studies over endoscopische galweg- en galblaasdrainage als vergelijkingsarm.
+
+PubMed-zoekvraag op 2026-12-19 aangevuld met: biliary drainage, nephrostomy, gastrostomy, celiac/coeliac plexus, splanchnic nerve, pleural catheter, core needle biopsy, focal therapy.
+
 ## 3b. Takenlijst eerst
 
 Begin elke ronde met `data/taken.json`. Neem de taken met prioriteit 1 die bij je
