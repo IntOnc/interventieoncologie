@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1898,
+  "paren": 1894,
   "nl_en_verschil": 19,
   "publicaties": 996,
-  "getallen_samenvatting": 6607,
-  "niet_herleid_samenvatting": 653,
+  "getallen_samenvatting": 6637,
+  "niet_herleid_samenvatting": 651,
   "zonder_abstract": 388,
   "regels": 224,
-  "regels_geen_abstract": 45,
+  "regels_geen_abstract": 46,
   "regels_bron_onbekend": 22,
-  "regels_geverifieerd": 75,
-  "regels_niet_herleid": 73,
+  "regels_geverifieerd": 73,
+  "regels_niet_herleid": 74,
   "regels_zonder_getal": 9
  },
  "bevindingen": [
@@ -1004,50 +1004,64 @@
    "soort": "regel_getal",
    "kaart": "bc-cryo",
    "veld": "results[0]",
-   "id": "825aa35bc0",
-   "bron": "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 5-Year Ipsilateral B",
-   "url": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+   "id": "58d289f08c",
+   "bron": "Local recurrence and residual tumor rates following cryoablation for small early-stage bre",
+   "url": "https://doi.org/10.1007/s12282-024-01643-w",
    "niet_in_abstract": [
-    "96.3"
+    "3.64",
+    "4.3"
    ],
-   "tekst": "5-jaars ipsilaterale recidiefvrije overleving 96,3% bij vroeg, laag-risico mammacarcinoom (ICE3; Fine et al., Ann Surg Oncol 2024)."
+   "tekst": "Recidief zonder excisie: ipsilateraal borsttumorrecidief na 5 jaar 4,3% in ICE3 (194 vrouwen van 60 jaar en ouder, ≤1,5 cm; Fine et al., Ann Surg Oncol 2024) en 3,64% in FROST (83 patiënten, mediane f"
   },
   {
    "soort": "regel_getal",
    "kaart": "bc-cryo",
    "veld": "results[1]",
-   "id": "dac5421574",
-   "bron": "Cryoablation for Treatment of Early-Stage Breast Cancer: Efficacy and Quality of Life Asse",
-   "url": "https://doi.org/10.1016/j.clbc.2025.12.004",
+   "id": "6daa58dbee",
+   "bron": "A Phase II Trial Exploring the Success of Cryoablation Therapy in the Treatment of Invasiv",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27221361/",
    "niet_in_abstract": [
-    "75.9"
+    "97.9"
    ],
-   "tekst": "Complete ablatie na resectie in de multicentrische fase 2-studie ACOSOG Z1072 (invasief ductaal carcinoom tot 2 cm): 75,9% (66 van 87 tumoren), 92% als multifocale ziekte buiten de ablatiezone niet al"
+   "tekst": "Volledige ablatie bij behandelen en reseceren: geen resterend invasief carcinoom bij 97,9% in FIRST (48 patiënten tot 2,5 cm; Sanvido et al., Breast Cancer Res 2026); volledige ablatie van invasief ca"
   },
   {
    "soort": "regel_getal",
    "kaart": "bc-cryo",
    "veld": "results[2]",
-   "id": "128c8fef77",
-   "bron": "Pre-surgical cryoablation in ≤ 2 cm ER + /HER2-tumors. Prognostic factors for the presence",
-   "url": "https://doi.org/10.1007/s10549-024-07325-7",
+   "id": "91e3375eac",
+   "bron": "Cryoablation for Treatment of Early-Stage Breast Cancer: Efficacy and Quality of Life Asse",
+   "url": "https://doi.org/10.1016/j.clbc.2025.12.004",
    "niet_in_abstract": [
-    "1"
+    "22",
+    "38",
+    "4"
    ],
-   "tekst": "In een prospectieve treat-and-resect-studie (59 patiënten, ER-positief/HER2-negatief tot 2 cm) bleef invasief carcinoom achter bij 1 van 38 zuiver invasief ductale tumoren tegen 4 van 22 met een DCIS-"
+   "tekst": "DCIS en tumorgrootte bepalen de restziekte: resterend invasief carcinoom bij 1 van 38 zuiver invasief ductale tumoren tegen 4 van 22 met een DCIS-component (Roca Navarro et al., Breast Cancer Res Trea"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bc-cryo",
+   "veld": "results[3]",
+   "id": "5cb099b8e4",
+   "bron": "Breast Cancer Recurrence after Cryoablation in Patients Who Are Poor Surgical Candidates o",
+   "url": "https://doi.org/10.1016/j.jvir.2025.01.048",
+   "niet_in_abstract": [
+    "18.2"
+   ],
+   "tekst": "Buiten de trialcriteria: cumulatief ipsilateraal recidief 18,2% na 3 jaar bij 112 patiënten die niet voor trials in aanmerking kwamen (Ward et al., AJR 2024); lokaal recidief 10% (6 van 60) bij tumore"
   },
   {
    "soort": "regel_getal",
    "kaart": "bc-cryo",
    "veld": "results[5]",
-   "id": "f3e6950def",
-   "bron": "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 5-Year Ipsilateral B",
-   "url": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+   "id": "f16ba76446",
+   "bron": "Cryoablation for early-stage invasive breast cancer: pathologic and imaging outcomes from ",
+   "url": "https://doi.org/10.1186/s13058-026-02302-y",
    "niet_in_abstract": [
-    "0.01",
-    "0.09"
+    "6.3"
    ],
-   "tekst": "In een Amerikaans kosteneffectiviteitsmodel (5 jaar, payerperspectief, uitkomsten uit ICE3) gaf cryoablatie tegen borstsparende chirurgie 0,01 tot 0,09 QALY meer bij lagere kosten; chirurgie werd guns"
+   "tekst": "Veiligheid en beeldvorming: geen ernstige apparaatgerelateerde bijwerkingen in ICE3 en geen ernstige bijwerkingen in FROST; lichte complicaties bij 6,3% (Ward et al., AJR 2024). MRI sluit restziekte h"
   },
   {
    "soort": "samenvatting_getal",
