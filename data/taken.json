@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 727,
+  "totaal": 726,
   "per_prioriteit": {
    "1": 1,
-   "2": 485,
-   "3": 241
+   "2": 486,
+   "3": 239
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 173,
+   "getal_herleiden": 174,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 63,
+   "bron_koppelen": 61,
    "getal_toevoegen": 15,
    "verouderd": 4
   }
@@ -196,24 +196,34 @@
    "uitkomst": "5c76aabea8"
   },
   {
-   "id": "bed20c7966",
+   "id": "f9900234ec",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "bot-ablatie",
    "wat": "Resultaatregel: ['92'] staat niet in het abstract van 'Cryoablation for Palliation of Painful Bone Metastases: The MOTION Multicenter Study'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[0]",
    "url": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101",
-   "uitkomst": "a862522198"
+   "uitkomst": "0262a3301c"
   },
   {
-   "id": "8996722a72",
+   "id": "524e9298f8",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "bot-ablatie",
-   "wat": "Resultaatregel: ['69'] staat niet in het abstract van 'Image-guided cryoablation for palliation of painful bone metastases: a systematic review a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
+   "wat": "Resultaatregel: ['48', '49', '54'] staat niet in het abstract van 'Image-guided cryoablation for palliation of painful bone metastases: a systematic review a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
    "url": "https://doi.org/10.1007/s00256-025-04877-7",
-   "uitkomst": "f63da01eec"
+   "uitkomst": "d14a939e6d"
+  },
+  {
+   "id": "9b89d49b61",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bot-ablatie",
+   "wat": "Resultaatregel: ['4.6'] staat niet in het abstract van 'Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
+   "uitkomst": "cc6a60317e"
   },
   {
    "id": "c53189887f",
@@ -6271,22 +6281,6 @@
    "kaart": "adrenal-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024).",
    "veld": "results[0]"
-  },
-  {
-   "id": "d6a5c3441d",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bot-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: In diezelfde studie bereikte 33,9% de maximale pijnverlichting al in week 1; bijwerkingen mogelijk gerelateerd aan de procedure bij 22% (14 van 65) en ernstige ",
-   "veld": "results[1]"
-  },
-  {
-   "id": "4a81b4f76f",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bot-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (14",
-   "veld": "results[8]"
   },
   {
    "id": "a77b460f9e",

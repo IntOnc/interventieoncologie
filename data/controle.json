@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1946,
+  "paren": 1938,
   "nl_en_verschil": 19,
   "publicaties": 931,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 323,
-  "regels": 273,
-  "regels_geen_abstract": 52,
-  "regels_bron_onbekend": 63,
+  "regels": 270,
+  "regels_geen_abstract": 51,
+  "regels_bron_onbekend": 61,
   "regels_zonder_getal": 15,
-  "regels_geverifieerd": 88,
-  "regels_niet_herleid": 55
+  "regels_geverifieerd": 87,
+  "regels_niet_herleid": 56
  },
  "bevindingen": [
   {
@@ -1439,39 +1439,39 @@
    "soort": "regel_getal",
    "kaart": "bot-ablatie",
    "veld": "results[0]",
-   "id": "a862522198",
+   "id": "0262a3301c",
    "bron": "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Multicenter Study",
    "url": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101",
    "niet_in_abstract": [
     "92"
    ],
-   "tekst": "MOTION (prospectief, multicentrisch, 65 behandelde patiënten; overwegend rib 16, ilium 13, bekken 8 en thoraxwand 4): ergste pijnscore daalde gemiddeld 2,61 punten (95% BI -3,45 tot -1,78) van baselin"
+   "tekst": "Pijn na cryoablatie: in MOTION (prospectief, multicentrisch, 65 behandelde patiënten, overwegend rib en bekken) daalde de ergste pijnscore 2,61 punten op 8 weken en bereikte 92% (59 van 64) palliatie;"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "bot-ablatie",
-   "veld": "results[1]",
-   "id": "9c346de4db",
-   "tekst": "In diezelfde studie bereikte 33,9% de maximale pijnverlichting al in week 1; bijwerkingen mogelijk gerelateerd aan de procedure bij 22% (14 van 65) en ernstige "
+   "veld": "results[3]",
+   "id": "d14a939e6d",
+   "bron": "Image-guided cryoablation for palliation of painful bone metastases: a systematic review a",
+   "url": "https://doi.org/10.1007/s00256-025-04877-7",
+   "niet_in_abstract": [
+    "48",
+    "49",
+    "54"
+   ],
+   "tekst": "Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablati"
   },
   {
    "soort": "regel_getal",
    "kaart": "bot-ablatie",
    "veld": "results[5]",
-   "id": "f63da01eec",
-   "bron": "Image-guided cryoablation for palliation of painful bone metastases: a systematic review a",
-   "url": "https://doi.org/10.1007/s00256-025-04877-7",
+   "id": "cc6a60317e",
+   "bron": "Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided",
+   "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
    "niet_in_abstract": [
-    "69"
+    "4.6"
    ],
-   "tekst": "Cryoablatie als enige behandeling (meta-analyse, 12 studies, 309 patiënten): pijnverlichting bij 69% (95% BI 62-75%) op 4 weken, met de grootste daling van de pijnscore op 12 weken (gestandaardiseerd "
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "bot-ablatie",
-   "veld": "results[8]",
-   "id": "9c532fa2d6",
-   "tekst": "Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (14"
+   "tekst": "Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; "
   },
   {
    "soort": "samenvatting_getal",
