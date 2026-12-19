@@ -76,11 +76,11 @@
   },
   {
    "id": "thyroid-ablatie",
-   "status": "open",
-   "datum": null,
-   "notities": "",
-   "voordelen": false,
-   "opzet2": false
+   "status": "af",
+   "datum": "2026-12-19",
+   "notities": "Richtlijnen: geen van de vier richtlijnpagina's was te openen (Radiology-consensus, ETA/CIRSE 2021, ATA 2025 en ETA 2020 benigne; ophalen geweigerd, richtlijnen.json meldt ze ook als onbereikbaar); gl_kort steunt op de bestaande, concrete standpunten in guides; standpunt en datum niet bijgewerkt. Het erratum bij de consensus is niet nagetrokken. Geen Nederlandse richtlijn op de pagina, dus geen nl_regel; de NL-richtlijn schildkliercarcinoom zou nagelezen moeten worden op een uitspraak over ablatie. Getallen Xie et al. (Front Endocrinol 2026: permanente heesheid 2,8% tegen 7,0%, complicaties 11,3% tegen 45,1%, opname 1,07 tegen 10,24 dagen) staan niet in het abstract; nagelezen in de volledige tekst op frontiersin.org (tabel 2 en 5; de opnameduur komt uit tabel 2, mogelijk voor matching). Voordelencheck: onderbouwd zijn complicaties (Gatta, Feng, Yan Int J Surg 2024, Xie), opname en dagbehandeling (Yan Int J Surg 2024, Jing Eur Radiol 2025), kosten (Yan Int J Surg 2024, China, ruim 15% lager; Jing Eur Radiol 2025; Ontario HTA 2026, Canadees model: RFA goedkoper en effectiever dan chirurgie), behoud van schildklierfunctie (Wang Eur Radiol 2026), kwaliteit van leven op korte termijn (van Dijk, Zhou). Kanttekening: geen verschil in majeure complicaties (Wei Radiology 2022) en vergelijkbare complicaties in het prospectieve cohort (Dou) en bij heroperatie (Ye); active surveillance zonder ingreep. Niet te onderbouwen met vergelijkende getallen: verdoving (lokaal tegen algeheel staat niet in de abstracts), herstel en terugkeer naar werk, herhaalbaarheid (alleen Cho: 4 van 5 nieuwe tumoren opnieuw geableerd, niet vergelijkend). Niet meer zichtbaar (staan in de literatuur): Gland Surgery 2024 (abstract niet in de repo, archief noemt n=19 tegen 68 op de pagina: samenvatting controleren). Mogelijk ontbrekende sleutelstudies: Chen et al., Endocrine 2022 (doi 10.1007/s12020-022-02991-3, meta-analyse kosten en complicaties ablatie tegen chirurgie) en He et al., Endocr Pract 2026 (doi 10.1016/j.eprac.2026.11.017, meta-analyse active surveillance of ablatie tegen chirurgie, met littekenlast in het voordeel van surveillance). Opzet 2: lay 2 met vier groepen (laag-risico T1N0M0; T1b, T2 en multifocaal; recidief in de halsklieren; veiligheid en techniek), vgl_sam als object voor ablatie|chirurgie (drie groepen) en mwa|rfa; correcties in vergelijkingen-correcties.json voor Jing Eur Radiol 2025, Yan Eur Radiol 2025, Yan Int J Surg 2024 en van Dijk 2026. Auteurs aangevuld: Zhou (Sci Rep 2026), Wang (Eur Radiol 2026). JAMA Surgery 2024 (Li et al.) bewust zonder auteur gelaten: anders linkt \"Li et al., Acad Radiol 2025\" naar het verkeerde artikel. Bij auteurs met meer publicaties (Yan, Lee, Jing) staat de verwijzing als tijdschrift en jaar; voor Yan Eur Radiol 2025 en Jing Int J Hyperthermia 2026 met een harde spatie voor et al. (site linkt dan via auteur plus tijdschrift en jaar).",
+   "voordelen": true,
+   "opzet2": true
   },
   {
    "id": "sarcoom-lokaal",
