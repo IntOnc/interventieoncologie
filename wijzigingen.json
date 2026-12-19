@@ -3,6 +3,120 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "tekst",
+   "wat": "Trans-arteriële behandeling (TARE / TACE) bij intrahepatisch cholangiocarcinoom",
+   "velden": [
+    "results",
+    "pos"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Transarterial Chemoembolization and Radioembolization for Unresectable Intrahepatic Cholangiocarcinoma-a Systemic Review and Meta-Analysis",
+     "bron": "https://doi.org/10.1007/s00270-021-02800-w"
+    },
+    {
+     "wat": "Selective Internal Radiation Therapy with Yttrium-90 Resin Microspheres Followed by Gemcitabine plus Cisplatin for Unresectable Intrahepatic Cholangiocarcinoma: A Phase 2 Single-Arm Multicenter Clinical Trial",
+     "bron": "https://doi.org/10.1159/000525489"
+    },
+    {
+     "wat": "The effect of adjuvant therapy for patients with intrahepatic cholangiocarcinoma after surgical resection: A systematic review and meta-analysis",
+     "bron": "https://doi.org/10.1371/journal.pone.0229292"
+    },
+    {
+     "wat": "First-line chemotherapy with selective internal radiation therapy for intrahepatic cholangiocarcinoma: The French ACABi GERCOR PRONOBIL cohort",
+     "bron": "https://doi.org/10.1016/j.jhepr.2024.101279"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "MISPHEC (Y-90 + chemo, eerste lijn): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie, mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020). • TARE bij niet-resectabel iCCA: mediane overleving rond 14 maanden in een systematische review en meta-analyse (JVIR 2022). • Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie.",
+      "en": "MISPHEC (Y-90 + chemo, first line): objective response 39%, about 22% downstaged to resection, median survival 22 months (Edeline et al., JAMA Oncol 2020). • TARE for unresectable iCCA: median survival around 14 months in a systematic review and meta-analysis (JVIR 2022). • High disease control with a tolerable adverse-event profile in prospective cohorts (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is an alternative for patients not eligible for radioembolization."
+     },
+     "nieuw": {
+      "nl": "MISPHEC (Y-90 + chemo, eerste lijn): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie, mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020). • SIRT plus eerstelijns chemotherapie tegen chemotherapie alleen: in een gecorrigeerde Franse landelijke cohortstudie (277 patienten) mediane progressievrije overleving 10,8 tegen 5,5 maanden (HR 0,54; p12,7 maanden (95%-BI 10,6 tot 14,8), ziektecontrole 82,3% en downstaging naar resectie bij 11% in een systematische review en meta-analyse van 21 studies (921 patienten) (Schartz et al., JVIR 2022). • Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie. In een meta-analyse van 31 studies (1695 patienten) was de mediane overleving 14,2 maanden na TACE en 13,5 maanden na TARE, met klinische bijwerkingen bij 58,5% tegen 43,0% (Mosconi et al., CVIR 2021). Binnen TACE wijst een retrospectieve studie (181 patienten) op een kortere overleving na cTACE dan na HAIC (5,1 tegen 10,3 maanden; p=0,0042), terwijl DEB-TACE en HAIC niet verschilden (12,5 tegen 10,3 maanden; p=0,61) (Eur Radiol 2025). • Adjuvante TACE na resectie: een meta-analyse vond een HR voor totale overleving van 0,56 (95%-BI 0,31 tot 0,82; 309 patienten met TACE) (Ke et al., PLoS One 2020), maar in een gewogen cohort van 356 patienten met HBV-geassocieerd iCCA gaf adjuvante TACE geen langere overleving (p=0,629) en een hoger recidiefrisico (HR 1,53; p=0,0071) (J Hepatocell Carcinoma 2025). Het…",
+      "en": "MISPHEC (Y-90 + chemo, first line): objective response 39%, about 22% downstaged to resection, median survival 22 months (Edeline et al., JAMA Oncol 2020). • SIRT plus first-line chemotherapy versus chemotherapy alone: in an adjusted French nationwide cohort study (277 patients) median progression-free survival 10.8 versus 5.5 months (HR 0.54; p12.7 months (95% CI 10.6 to 14.8), disease control 82.3% and downstaging to resection in 11% in a systematic review and meta-analysis of 21 studies (921 patients) (Schartz et al., JVIR 2022). • High disease control with a tolerable adverse-event profile in prospective cohorts (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is an alternative for patients not eligible for radioembolization. In a meta-analysis of 31 studies (1695 patients) median survival was 14.2 months after TACE and 13.5 months after TARE, with clinical adverse events in 58.5% versus 43.0% (Mosconi et al., CVIR 2021). Within TACE, a retrospective study (181 patients) points to shorter survival after cTACE than after HAIC (5.1 versus 10.3 months; p=0.0042), while DEB-TACE and HAIC did not differ (12.5 versus 10.3 months; p=0.61) (Eur Radiol 2025). • Adjuvant TACE after resection: a meta-analysis found an HR for overall survival of 0.56 (95% CI 0.31 to 0.82; 309 patients with TACE) (Ke et al., PLoS One 2020), but in a weighted cohort of 356 patients with HBV associated iCCA adjuvant TACE gave no longer survival (p=0.629) and a higher recurrence risk (HR 1.53; p=0.0071) (J Hepatocell Carcinoma 2025). The evidence is observational and conflicting."
+     }
+    },
+    {
+     "veld": "pos",
+     "oud": {
+      "nl": "Optie bij leverdominante, niet-resectabele ziekte. Richtlijnen noemen lokoregionale trans-arteriële behandeling bij niet-resectabel iCCA, naast of na eerstelijns chemotherapie. • Niet-resectabel, leverdominant iCCA met behouden leverfunctie. Geen harde grootte-grens; tumorlast, leverfunctie en de mate van leverbetrokkenheid bepalen de keuze tussen TARE en TACE. • Y-90 gecombineerd met eerstelijns chemotherapie (fase 2): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie en een mediane overleving van 22 maanden (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE alleen geeft een mediane overleving rond 14 maanden (meta-analyse, JVIR 2022). Een gerandomiseerde vergelijking met chemotherapie alleen ontbreekt.",
+      "en": "Option in liver-dominant, unresectable disease. Guidelines list locoregional transarterial treatment for unresectable iCCA, alongside or after first-line chemotherapy. • Unresectable, liver-dominant iCCA with preserved liver function. No hard size threshold; tumour burden, liver function and extent of liver involvement drive the choice between TARE and TACE. • Y-90 combined with first-line chemotherapy (phase 2): objective response 39%, about 22% downstaged to resection and median survival 22 months (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE alone gives median survival around 14 months (meta-analysis, JVIR 2022). A randomised comparison with chemotherapy alone is lacking."
+     },
+     "nieuw": {
+      "nl": "Optie bij leverdominante, niet-resectabele ziekte. Richtlijnen noemen lokoregionale trans-arteriële behandeling bij niet-resectabel iCCA, naast of na eerstelijns chemotherapie. • Niet-resectabel, leverdominant iCCA met behouden leverfunctie. Geen harde grootte-grens; tumorlast, leverfunctie en de mate van leverbetrokkenheid bepalen de keuze tussen TARE en TACE. • Y-90 gecombineerd met eerstelijns chemotherapie (fase 2): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie en een mediane overleving van 22 maanden (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE gaf in een meta-analyse van 21 studies een mediane overleving van 12,7 maanden (JVIR 2022). Een gerandomiseerde vergelijking met chemotherapie alleen ontbreekt.",
+      "en": "Option in liver-dominant, unresectable disease. Guidelines list locoregional transarterial treatment for unresectable iCCA, alongside or after first-line chemotherapy. • Unresectable, liver-dominant iCCA with preserved liver function. No hard size threshold; tumour burden, liver function and extent of liver involvement drive the choice between TARE and TACE. • Y-90 combined with first-line chemotherapy (phase 2): objective response 39%, about 22% downstaged to resection and median survival 22 months (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE gave a median survival of 12.7 months in a meta-analysis of 21 studies (JVIR 2022). A randomised comparison with chemotherapy alone is lacking."
+     }
+    }
+   ],
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transarterial Chemoembolization Following Curative Resection May Not Improve Survival for Hepatitis B Virus Associated Intrahepatic Cholangiocarcinoma: Propensity Score Weighting Analysis",
+   "bron": "https://doi.org/10.2147/jhc.s518418",
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Hepatic arterial infusion chemotherapy versus transarterial chemoembolization in patients with unresectable intrahepatic cholangiocarcinoma: a multicenter retrospective cohort study",
+   "bron": "https://doi.org/10.1007/s00330-025-11557-6",
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "First-line chemotherapy with selective internal radiation therapy for intrahepatic cholangiocarcinoma: The French ACABi GERCOR PRONOBIL cohort",
+   "bron": "https://doi.org/10.1016/j.jhepr.2024.101279",
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "The effect of adjuvant therapy for patients with intrahepatic cholangiocarcinoma after surgical resection: A systematic review and meta-analysis",
+   "bron": "https://doi.org/10.1371/journal.pone.0229292",
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Selective Internal Radiation Therapy with Yttrium-90 Resin Microspheres Followed by Gemcitabine plus Cisplatin for Unresectable Intrahepatic Cholangiocarcinoma: A Phase 2 Single-Arm Multicenter Clinical Trial",
+   "bron": "https://doi.org/10.1159/000525489",
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Transarterial Chemoembolization and Radioembolization for Unresectable Intrahepatic Cholangiocarcinoma-a Systemic Review and Meta-Analysis",
+   "bron": "https://doi.org/10.1007/s00270-021-02800-w",
+   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "tumorbloeding",
    "kort": "Tumorbloeding",
    "type": "tekst",
