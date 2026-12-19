@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1910,
+  "paren": 1906,
   "nl_en_verschil": 19,
   "publicaties": 956,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
   "zonder_abstract": 348,
-  "regels": 245,
-  "regels_geen_abstract": 53,
+  "regels": 244,
+  "regels_geen_abstract": 47,
   "regels_bron_onbekend": 41,
-  "regels_geverifieerd": 75,
-  "regels_niet_herleid": 65,
-  "regels_zonder_getal": 11
+  "regels_geverifieerd": 78,
+  "regels_niet_herleid": 66,
+  "regels_zonder_getal": 12
  },
  "bevindingen": [
   {
@@ -944,6 +944,19 @@
     "19.8"
    ],
    "van": 18
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "cca-biliair",
+   "veld": "results[2]",
+   "id": "b654ce7eaa",
+   "bron": "Improving biliary stent patency for malignant obstructive jaundice using endobiliary radio",
+   "url": "https://link.springer.com/article/10.1007/s00464-021-08457-3",
+   "niet_in_abstract": [
+    "150",
+    "42"
+   ],
+   "tekst": "Endobiliaire RFA is herhaalbaar: in een percutane serie van 150 patiënten kreeg 42% twee of drie sessies; mediane stent-doorgankelijkheid 11,2 maanden (Kong et al., Surg Endosc 2021)."
   },
   {
    "soort": "regel_getal",

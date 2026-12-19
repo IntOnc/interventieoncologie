@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 53,
+  "geen_abstract": 47,
   "bron_onbekend": 41,
-  "geverifieerd": 75,
-  "niet_herleid": 65,
-  "zonder_getal": 11
+  "geverifieerd": 78,
+  "niet_herleid": 66,
+  "zonder_getal": 12
  },
  "records": [
   {
@@ -1789,253 +1789,131 @@
    "status": "geen_abstract"
   },
   {
-   "id": "78a117d0c7",
+   "id": "38ca229601",
    "kaart": "cca-biliair",
    "regel": 0,
-   "tekst_nl": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ramai et al., Endoscopy 2024). In een meta-analyse van vijf RCT's bij cholangiocarcinoom (370 patiënten) was juist de doorgankelijkheid beter (HR 0,64; p=0,01) en verschilde de overleving niet significant (HR 0,62; p=0,09) (Balducci et al., Cancers 2024). Een Britse HTA-analyse (4 gepoolde studies, 336 patiënten) vond een HR voor mortaliteit van 0,34 en achtte primaire endoscopische RFA waarschijnlijk kosteneffectief (£14.392 per QALY, drempel £20.000), maar dateert van voor de negatieve RCT's (Beyer et al., Health Technol Assess 2023).",
-   "tekst_en": "Endobiliary RFA plus stent versus stent alone (meta-analysis of nine RCTs, 750 patients): better survival at 6 months (RR 0.84; p=0.01), equal stent patency at 3 months (RR 1.01) (Ramai et al., Endoscopy 2024). In a meta-analysis of five RCTs in cholangiocarcinoma (370 patients) patency was better (HR 0.64; p=0.01) while survival did not differ significantly (HR 0.62; p=0.09) (Balducci et al., Cancers 2024). A UK HTA analysis (4 pooled studies, 336 patients) found an HR for mortality of 0.34 and judged primary endoscopic RFA likely cost-effective (£14,392 per QALY, threshold £20,000), but predates the negative RCTs (Beyer et al., Health Technol Assess 2023).",
+   "tekst_nl": "Percutane drainage: technisch succes 100% en klinisch succes 81,6% bij 175 patiënten, met betere kwaliteit van leven na 1 maand; complicaties bij 50%, meestal lekkage langs de katheter (Sahoo et al., Abdom Radiol 2025).",
+   "tekst_en": "Percutaneous drainage: technical success 100% and clinical success 81.6% in 175 patients, with better quality of life at 1 month; complications in 50%, mostly leakage along the catheter (Sahoo et al., Abdom Radiol 2025).",
    "soort": "veiligheid",
    "tijdstip": [
-    "6 maanden",
-    "3 maanden"
+    "1 maand"
    ],
    "kerngetallen": [
-    "0.84",
-    "0.64"
+    "100"
    ],
    "getallen": [
-    "750",
-    "6",
-    "0.84",
-    "0.01",
-    "3",
-    "1.01",
-    "370",
-    "0.64",
-    "0.01",
-    "0.62",
-    "0.09",
-    "4",
-    "336",
-    "0.34",
-    "14392",
-    "20000"
+    "100",
+    "81.6",
+    "175",
+    "1",
+    "50"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3310/yymn9802",
-    "url": "https://doi.org/10.3310/yymn9802",
-    "titel": "Clinical and cost effectiveness of endoscopic bipolar radiofrequency ablation for the treatment of malignant biliary obstruction: a systematic review",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": 1742
+    "sleutel": "doi.org/10.1007/s00261-025-05140-2",
+    "url": "https://doi.org/10.1007/s00261-025-05140-2",
+    "titel": "Clinical outcomes of percutaneous biliary drainage and quality of life assessment: a prospective observational study",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 175
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "d2d8a39366",
+   "id": "19be4b56c3",
    "kaart": "cca-biliair",
    "regel": 1,
-   "tekst_nl": "Afzonderlijke RCT's wisselen: endoscopische RFA verlengde de gemiddelde overleving bij niet-resectabel extrahepatisch CCA (13,2 versus 8,3 maanden; Yang et al., Endoscopy 2018) en in de grootste positieve RCT (174 patiënten, plastic stents, zonder systemische therapie) de mediane overleving (14,3 versus 9,2 maanden; HR 0,488; p<0,001) zonder langere doorgankelijkheid (Gao et al., Gastrointest Endosc 2021), maar in een multicentrische RCT met ongecoverde metalen stents (86 patiënten) gaf RFA geen langere doorgankelijkheid (na 6 maanden 33,3% versus 52,4%; p=0,6) of overleving (HR 0,72; p=0,389) (Albers et al., Gastrointest Endosc 2022). Ook een RCT met 76 patiënten vond geen overlevingswinst (mediaan 5,2 versus 6,8 maanden met stent alleen; p=0,495), met alleen in de subgroep cholangiocarcinoom een langere doorgankelijkheid (9,6 versus 4,5 maanden; p=0,029) (Andrasina et al., Eur J Radiol 2021).",
-   "tekst_en": "Individual RCTs differ: endoscopic RFA prolonged mean survival in unresectable extrahepatic CCA (13.2 versus 8.3 months; Yang et al., Endoscopy 2018) and in the largest positive RCT (174 patients, plastic stents, without systemic therapy) median survival (14.3 versus 9.2 months; HR 0.488; p<0.001) without longer patency (Gao et al., Gastrointest Endosc 2021), but in a multicentre RCT with uncovered metal stents (86 patients) RFA gave no longer patency (at 6 months 33.3% versus 52.4%; p=0.6) or survival (HR 0.72; p=0.389) (Albers et al., Gastrointest Endosc 2022). An RCT of 76 patients also found no survival benefit (median 5.2 versus 6.8 months with stent alone; p=0.495), with longer patency only in the cholangiocarcinoma subgroup (9.6 versus 4.5 months; p=0.029) (Andrasina et al., Eur J Radiol 2021).",
-   "soort": "overleving",
-   "tijdstip": [
-    "8,3 maanden",
-    "9,2 maanden",
-    "6 maanden",
-    "6,8 maanden"
-   ],
-   "kerngetallen": [
-    "14.3",
-    "9.2"
-   ],
-   "getallen": [
-    "13.2",
-    "8.3",
-    "174",
-    "14.3",
-    "9.2",
-    "0488",
-    "0001",
-    "86",
-    "6",
-    "33.3",
-    "52.4",
-    "0.6",
-    "0.72",
-    "0389",
-    "76",
-    "5.2",
-    "6.8",
-    "0495",
-    "9.6",
-    "4.5",
-    "0029"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.ejrad.2021.109830",
-    "url": "https://doi.org/10.1016/j.ejrad.2021.109830",
-    "titel": "The combination of endoluminal radiofrequency ablation and metal stent implantation for the treatment of malignant biliary stenosis - Randomized study",
-    "lijst": "latest",
-    "opzet": "rct",
-    "n": 76
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "e955081c4d",
-   "kaart": "cca-biliair",
-   "regel": 2,
-   "tekst_nl": "Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst. Een retrospectieve propensity-gematchte studie (163 patiënten, 54 paren) wijst op een langere primaire doorgankelijkheid (8,5 versus 5,1 maanden; p<0,001) en overleving (8,0 versus 4,0 maanden; p=0,007) bij vergelijkbare complicaties (Cui et al., BMC Gastroenterol 2024); een kleinere gematchte serie (36 patiënten) vond geen overlevingsverschil (6,1 versus 5,8 maanden; p=0,45) (Medicine 2016).",
-   "tekst_en": "Percutaneous intraductal RFA improves stent patency, with a less consistent survival benefit. A retrospective propensity-matched study (163 patients, 54 pairs) points to longer primary patency (8.5 versus 5.1 months; p<0.001) and survival (8.0 versus 4.0 months; p=0.007) with comparable complications (Cui et al., BMC Gastroenterol 2024); a smaller matched series (36 patients) found no survival difference (6.1 versus 5.8 months; p=0.45) (Medicine 2016).",
+   "tekst_nl": "Primaire percutane metalen stent zonder externe drain bij hilaire obstructie: ernstige drainagecomplicaties binnen 90 dagen bij 17,9%, geen cholangitis na de eerste drainage, en 62,7% startte systemische therapie (TESLA fase II; Franssen et al., JHEP Rep 2025).",
+   "tekst_en": "Primary percutaneous metal stent without external drain in hilar obstruction: severe drainage-related complications within 90 days in 17.9%, no cholangitis after the first drainage, and 62.7% started systemic therapy (TESLA phase II; Franssen et al., JHEP Rep 2025).",
    "soort": "veiligheid",
    "tijdstip": [
-    "5,1 maanden",
-    "4,0 maanden",
-    "5,8 maanden"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "163",
-    "54",
-    "8.5",
-    "5.1",
-    "0001",
-    "8",
-    "4",
-    "0007",
-    "36",
-    "6.1",
-    "5.8",
-    "0.45"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1186/s12876-024-03357-x",
-    "url": "https://doi.org/10.1186/s12876-024-03357-x",
-    "titel": "Percutaneous endobiliary radiofrequency ablation and stent placement for unresectable malignant biliary obstruction: a propensity score matching retrospective study",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 163
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "3bc9bc6d5d",
-   "kaart": "cca-biliair",
-   "regel": 3,
-   "tekst_nl": "Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk. Percutane tegen endoscopische drainage: in een meta-analyse van zes RCT's (407 patiënten) slaagde PTCD technisch vaker (OR voor ERCP 0,31; p=0,001), met minder pancreatitis (OR voor ERCP 5,29; p=0,005) en zonder verschil in klinische effectiviteit (Bian et al., Front Oncol 2023). Bij palliatief perihilair CCA wijst een meta-analyse van 17 overwegend niet-gerandomiseerde studies (2284 patiënten) op een hogere klinische slaagkans en minder cholangitis na PTBD (Moll et al., Clinics 2023); bij resectabel perihilair CCA werd de RCT DRAINAGE gestopt wegens hogere mortaliteit na percutane drainage (41% versus 11%; p=0,03).",
-   "tekst_en": "Biliary drainage relieves jaundice and cholangitis and enables systemic therapy. Percutaneous versus endoscopic drainage: in a meta-analysis of six RCTs (407 patients) PTCD was technically successful more often (OR for ERCP 0.31; p=0.001), with less pancreatitis (OR for ERCP 5.29; p=0.005) and no difference in clinical efficacy (Bian et al., Front Oncol 2023). In palliative perihilar CCA a meta-analysis of 17 mostly non-randomised studies (2284 patients) points to higher clinical success and less cholangitis after PTBD (Moll et al., Clinics 2023); in resectable perihilar CCA the DRAINAGE RCT was stopped for higher mortality after percutaneous drainage (41% versus 11%; p=0.03).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
-    "407",
-    "0.31",
-    "0001",
-    "5.29",
-    "0005",
-    "17",
-    "2284",
-    "41",
-    "11",
-    "0.03"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.clinsp.2022.100163",
-    "url": "https://doi.org/10.1016/j.clinsp.2022.100163",
-    "titel": "Endoscopic Biliary Darinage (EBD) versus Percutaneous Transhepatic Biliary Drainage (PTBD) for biliary drainage in patients with Perihilar Cholangiocarcinoma (PCCA): A systematic review and meta-analysis",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": 2284
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "588be47e7b",
-   "kaart": "cca-biliair",
-   "regel": 4,
-   "tekst_nl": "Primaire percutane metalen stent zonder externe drain bij hilaire obstructie (eenarmige fase II-studie TESLA, 67 patiënten): ernstige drainagegerelateerde complicaties binnen 90 dagen bij 17,9%, geen cholangitis na de eerste drainage, en 62,7% kon systemische therapie starten (Franssen et al., JHEP Reports 2025). In twee RCT's na mislukte endoscopie gaven gecoverde percutane nitinolstents geen langere doorgankelijkheid of overleving dan ongecoverde: bij hilaire obstructie (120 patiënten) mediane doorgankelijkheid 229 versus 130 dagen (p=0,1) en overleving 79 versus 92 dagen (p=0,3), bij infrahilaire obstructie (154 patiënten) 308 versus 442 dagen (p=0,1) en 96 versus 75 dagen (p=0,6) (Dhondt et al., Eur Radiol 2019; J Vasc Interv Radiol 2019).",
-   "tekst_en": "Primary percutaneous metal stenting without an external drain in hilar obstruction (single-arm phase II TESLA trial, 67 patients): drainage-related severe complications within 90 days in 17.9%, no cholangitis after the first drainage, and 62.7% could start systemic therapy (Franssen et al., JHEP Reports 2025). In two RCTs after failed endoscopy, covered percutaneous nitinol stents gave no longer patency or survival than uncovered stents: in hilar obstruction (120 patients) median patency 229 versus 130 days (p=0.1) and survival 79 versus 92 days (p=0.3), in infrahilar obstruction (154 patients) 308 versus 442 days (p=0.1) and 96 versus 75 days (p=0.6) (Dhondt et al., Eur Radiol 2019; J Vasc Interv Radiol 2019).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "90 dagen",
-    "130 dagen",
-    "92 dagen",
-    "442 dagen"
+    "90 dagen"
    ],
    "kerngetallen": [
     "17.9"
    ],
    "getallen": [
-    "67",
     "90",
     "17.9",
-    "62.7",
-    "120",
-    "229",
-    "130",
-    "0.1",
-    "79",
-    "92",
-    "0.3",
-    "154",
-    "308",
-    "442",
-    "0.1",
-    "96",
-    "75",
-    "0.6"
+    "62.7"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00330-019-06374-7",
-    "url": "https://doi.org/10.1007/s00330-019-06374-7",
-    "titel": "No evidence of improved efficacy of covered stents over uncovered stents in percutaneous palliation of malignant hilar biliary obstruction: results of a prospective randomized trial",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 120
+    "sleutel": "doi.org/10.1016/j.jhepr.2025.101541",
+    "url": "https://doi.org/10.1016/j.jhepr.2025.101541",
+    "titel": "Primary percutaneous stenting for palliative biliary drainage of patients with malignant hilar biliary obstruction: TESLA trial",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 67
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "517e2a0fec",
+   "id": "b654ce7eaa",
    "kaart": "cca-biliair",
-   "regel": 5,
-   "tekst_nl": "PTBD tegen EUS-geleide drainage bij distale obstructie na mislukte of niet haalbare ERCP (prospectief, niet gerandomiseerd, propensity-gematcht, 209 patiënten in 14 centra): technisch succes 91,2% versus 97,1% (non-inferioriteit van PTBD niet aangetoond, p=0,17), klinisch succes 55,9% versus 73,5% (p=0,05) en meer reïnterventies binnen 30 dagen na PTBD; complicaties en overleving verschilden niet (Schmitz et al., Endoscopy 2026). Een meta-analyse van 9 studies (469 patiënten) na mislukte ERCP wijst dezelfde kant op: met EUS-geleide drainage minder complicaties (OR 0,33; p<0,00001) en vaker klinisch succes (OR 2,11; p=0,02), bij gelijk technisch succes (Wang et al., J Laparoendosc Adv Surg Tech A 2022).",
-   "tekst_en": "PTBD versus EUS-guided drainage in distal obstruction after failed or unfeasible ERCP (prospective, non-randomised, propensity-matched, 209 patients in 14 centres): technical success 91.2% versus 97.1% (non-inferiority of PTBD not demonstrated, p=0.17), clinical success 55.9% versus 73.5% (p=0.05) and more reinterventions within 30 days after PTBD; adverse events and survival did not differ (Schmitz et al., Endoscopy 2026). A meta-analysis of 9 studies (469 patients) after failed ERCP points the same way: fewer adverse events (OR 0.33; p<0.00001) and more clinical success (OR 2.11; p=0.02) with EUS-guided drainage, at similar technical success (Wang et al., J Laparoendosc Adv Surg Tech A 2022).",
-   "soort": "veiligheid",
+   "regel": 2,
+   "tekst_nl": "Endobiliaire RFA is herhaalbaar: in een percutane serie van 150 patiënten kreeg 42% twee of drie sessies; mediane stent-doorgankelijkheid 11,2 maanden (Kong et al., Surg Endosc 2021).",
+   "tekst_en": "Endobiliary RFA is repeatable: in a percutaneous series of 150 patients 42% had two or three sessions; median stent patency 11.2 months (Kong et al., Surg Endosc 2021).",
+   "soort": "technisch",
    "tijdstip": [
-    "30 dagen"
+    "11,2 maanden"
    ],
-   "kerngetallen": [
-    "91.2",
-    "97.1",
-    "0.33"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "209",
-    "14",
-    "91.2",
-    "97.1",
-    "0.17",
-    "55.9",
-    "73.5",
-    "0.05",
-    "30",
-    "9",
-    "469",
-    "0.33",
-    "0.00001",
-    "2.11",
-    "0.02"
+    "150",
+    "42",
+    "11.2"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1089/lap.2021.0587",
-    "url": "https://doi.org/10.1089/lap.2021.0587",
-    "titel": "Comparing Outcomes Following Endoscopic Ultrasound-Guided Biliary Drainage Versus Percutaneous Transhepatic Biliary Drainage for Malignant Biliary Obstruction: A Systematic Review and Meta-Analysis",
+    "sleutel": "link.springer.com/article/10.1007/s00464-021-08457-3",
+    "url": "https://link.springer.com/article/10.1007/s00464-021-08457-3",
+    "titel": "Improving biliary stent patency for malignant obstructive jaundice using endobiliary radiofrequency ablation: experience in 150 patients",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 469
+    "opzet": "retro",
+    "n": 277
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "150",
+    "42"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "f5130f9181",
+   "kaart": "cca-biliair",
+   "regel": 3,
+   "tekst_nl": "Stenttechniek: gecoverde stents gaven in twee RCT's geen langere doorgankelijkheid of overleving dan ongecoverde (Eur Radiol 2019; J Vasc Interv Radiol 2019); unilateraal en bilateraal stenten gaven vergelijkbare overleving (Fu et al., Abdom Radiol 2019).",
+   "tekst_en": "Stent technique: covered stents gave no longer patency or survival than uncovered stents in two RCTs (Eur Radiol 2019; J Vasc Interv Radiol 2019); unilateral and bilateral stenting gave similar survival (Fu et al., Abdom Radiol 2019).",
+   "soort": "overleving",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [],
+   "status": "zonder_getal"
+  },
+  {
+   "id": "d6c05f5fa3",
+   "kaart": "cca-biliair",
+   "regel": 4,
+   "tekst_nl": "Diagnostiek: percutane cholangioscopie had een negatief voorspellende waarde van 52,6%; een normaal ogende galweg sluit maligniteit niet uit (Gonçalves et al., CVIR Oncology 2026).",
+   "tekst_en": "Diagnosis: percutaneous cholangioscopy had a negative predictive value of 52.6%; a normal-looking bile duct does not exclude malignancy (Gonçalves et al., CVIR Oncology 2026).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "52.6"
+   ],
+   "getallen": [
+    "52.6"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s44343-026-00045-3",
+    "url": "https://link.springer.com/article/10.1007/s44343-026-00045-3",
+    "titel": "Percutaneous transhepatic cholangioscopy for complex biliary lesions: multicenter real-world diagnostic performance and safety study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 68
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "825aa35bc0",

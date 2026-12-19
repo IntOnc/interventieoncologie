@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 709,
+  "totaal": 711,
   "per_prioriteit": {
    "1": 1,
-   "2": 495,
-   "3": 213
+   "2": 496,
+   "3": 214
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 181,
+   "getal_herleiden": 182,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
    "bron_koppelen": 41,
-   "getal_toevoegen": 11,
+   "getal_toevoegen": 12,
    "verouderd": 4
   }
  },
@@ -274,6 +274,16 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
+  },
+  {
+   "id": "dbeb16f8b9",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel: ['150', '42'] staat niet in het abstract van 'Improving biliary stent patency for malignant obstructive jaundice using endobiliary radio'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://link.springer.com/article/10.1007/s00464-021-08457-3",
+   "uitkomst": "b654ce7eaa"
   },
   {
    "id": "49185aa1ce",
@@ -1505,8 +1515,8 @@
    "wat": "Percutaneous Transhepatic Endobiliary Microwave Ablation Before Stenting for Malignant Obstructive Jaundice: Evidence Synthesis and Preliminary Technical Experience. (Medicina (Kaunas)): citeert 4 publicaties van de site.",
    "doi": "10.3390/medicina62040611",
    "raakt": [
-    "Local palliative therapies for unresectable malignant biliary obstruct",
     "Improving biliary stent patency for malignant obstructive jaundice usi",
+    "Local palliative therapies for unresectable malignant biliary obstruct",
     "Percutaneous Intraductal Radiofrequency Ablation Combined with Biliary",
     "Efficacy and safety of endoscopic radiofrequency ablation for unresect"
    ],
@@ -7766,6 +7776,14 @@
    "soort": "getal_toevoegen",
    "kaart": "cca-arterieel",
    "wat": "Resultaatregel zonder getal: Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023).",
+   "veld": "results[3]"
+  },
+  {
+   "id": "b925d563f1",
+   "prioriteit": 3,
+   "soort": "getal_toevoegen",
+   "kaart": "cca-biliair",
+   "wat": "Resultaatregel zonder getal: Stenttechniek: gecoverde stents gaven in twee RCT's geen langere doorgankelijkheid of overleving dan ongecoverde (Eur Radiol 2019; J Vasc In",
    "veld": "results[3]"
   },
   {
