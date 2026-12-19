@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 747,
+  "totaal": 744,
   "per_prioriteit": {
    "1": 1,
-   "2": 478,
+   "2": 475,
    "3": 268
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 165,
-   "nl_en_verschil": 20,
+   "getal_herleiden": 163,
+   "nl_en_verschil": 19,
    "belasting_invullen": 41,
    "bron_koppelen": 89,
    "getal_toevoegen": 16,
@@ -254,26 +254,6 @@
    "veld": "results[16]",
    "url": "https://link.springer.com/article/10.1007/s00270-026-04522-3",
    "uitkomst": "b2c04bd6c7"
-  },
-  {
-   "id": "b04ab24adf",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel: ['2.74', '2.93', '47', '90'] staat niet in het abstract van 'Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolizati'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1159/000552229",
-   "uitkomst": "7cf1d53bd6"
-  },
-  {
-   "id": "6c76c799ba",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel: ['38', '7.5'] staat niet in het abstract van 'Five-year Survival after Conventional Transarterial Chemoembolization for Hepatocellular C'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1007/s00270-026-04688-w",
-   "uitkomst": "05c344866a"
   },
   {
    "id": "c7102b5690",
@@ -870,10 +850,10 @@
    "doi": "10.1016/j.hoc.2026.05.007",
    "raakt": [
     "Predictive Factors for Adverse Event Outcomes After Transarterial Radi",
+    "Prospective randomized study of doxorubicin-eluting-bead embolization ",
     "Durvalumab with or without bevacizumab with transarterial chemoembolis",
     "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Transarterial chemoembolisation (TACE) with gemcitabine: phase II stud",
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line"
+    "Transarterial chemoembolisation (TACE) with gemcitabine: phase II stud"
    ],
    "lijkt_op": null
   },
@@ -2871,8 +2851,8 @@
    "wat": "Vietnamese expert consensus on the treatment of hepatocellular carcinoma with transarterial chemoembolization. (Front Radiol): citeert 4 publicaties van de site.",
    "doi": "10.3389/fradi.2026.1763042",
    "raakt": [
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
     "Prospective randomized study of doxorubicin-eluting-bead embolization ",
+    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
     "Arterial embolisation or chemoembolisation versus symptomatic treatmen",
     "Randomised, multicentre prospective trial of transarterial chemoemboli"
    ],
@@ -2934,9 +2914,9 @@
    "wat": "Advancing the frontiers of hepatocellular carcinoma treatment: a comprehensive review of past, ongoing, and future clinical trials. (Chin Clin Oncol): citeert 9 publicaties van de site.",
    "doi": "10.21037/cco-25-53",
    "raakt": [
+    "Prospective randomized study of doxorubicin-eluting-bead embolization ",
     "Durvalumab with or without bevacizumab with transarterial chemoembolis",
     "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "Prospective randomized study of doxorubicin-eluting-bead embolization ",
     "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
     "Surgery versus Radiofrequency Ablation for Small Hepatocellular Carcin"
    ],
@@ -5834,14 +5814,6 @@
    "veld": "latest[24]"
   },
   {
-   "id": "7e85ea3c6f",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "results[1]: getallen verschillen tussen NL ['163'] en EN [].",
-   "veld": "results[1]"
-  },
-  {
    "id": "0c483a7ce0",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -6489,11 +6461,11 @@
    "veld": "results[13]"
   },
   {
-   "id": "de40452f7b",
+   "id": "3433741134",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "hcc-tace",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Leverabces na TACE (meta-analyse van 32 overwegend observationele studies, 254.408 patiënten met HCC of levermetastasen): gepoolde incidentie 0,54%, gedaald van",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
    "veld": "results[4]"
   },
   {

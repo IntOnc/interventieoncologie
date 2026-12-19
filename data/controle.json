@@ -3,17 +3,17 @@
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
   "paren": 1966,
-  "nl_en_verschil": 20,
+  "nl_en_verschil": 19,
   "publicaties": 848,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 240,
   "regels": 319,
-  "regels_geen_abstract": 52,
+  "regels_geen_abstract": 51,
   "regels_bron_onbekend": 89,
   "regels_zonder_getal": 16,
-  "regels_geverifieerd": 115,
-  "regels_niet_herleid": 47
+  "regels_geverifieerd": 118,
+  "regels_niet_herleid": 45
  },
  "bevindingen": [
   {
@@ -620,15 +620,6 @@
   {
    "soort": "nl_en_getal",
    "kaart": "hcc-tace",
-   "veld": "results[1]",
-   "alleen_nl": [
-    "163"
-   ],
-   "alleen_en": []
-  },
-  {
-   "soort": "nl_en_getal",
-   "kaart": "hcc-tace",
    "veld": "latest[20]",
    "alleen_nl": [
     "5"
@@ -811,39 +802,11 @@
    "van": 10
   },
   {
-   "soort": "regel_getal",
-   "kaart": "hcc-tace",
-   "veld": "results[2]",
-   "id": "7cf1d53bd6",
-   "bron": "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolizati",
-   "url": "https://doi.org/10.1159/000552229",
-   "niet_in_abstract": [
-    "2.74",
-    "2.93",
-    "47",
-    "90"
-   ],
-   "tekst": "TACE met cisplatine tegen epirubicine (ACE 500, gerandomiseerd, 455 patiënten): mediane totale overleving 2,93 versus 2,74 jaar (HR 0,90; p=0,22); de keuze van het cytostaticum maakte geen aantoonbaar"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "hcc-tace",
-   "veld": "results[3]",
-   "id": "05c344866a",
-   "bron": "Five-year Survival after Conventional Transarterial Chemoembolization for Hepatocellular C",
-   "url": "https://doi.org/10.1007/s00270-026-04688-w",
-   "niet_in_abstract": [
-    "38",
-    "7.5"
-   ],
-   "tekst": "De selectiviteit van TACE is alleen in retrospectieve studies onderzocht. Bij HCC kleiner dan 3 cm gaf subsegmentale TACE vaker lokale tumorprogressie dan segmentale TACE (38% versus 7,5%; na matching"
-  },
-  {
    "soort": "regel_zonder_bron",
    "kaart": "hcc-tace",
    "veld": "results[4]",
-   "id": "007809c80b",
-   "tekst": "Leverabces na TACE (meta-analyse van 32 overwegend observationele studies, 254.408 patiënten met HCC of levermetastasen): gepoolde incidentie 0,54%, gedaald van"
+   "id": "99efcbcfdc",
+   "tekst": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025)."
   },
   {
    "soort": "samenvatting_getal",
