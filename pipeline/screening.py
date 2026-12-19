@@ -222,7 +222,10 @@ def volledigheid():
     content = lees(os.path.join(O.ROOT, 'content.json'), {})
     kaart_ids = {c['id'] for c in content.get('index', [])}
     site, _, _ = O.site_inventaris(content)
-    gezien = {norm_doi(g.get('doi')) for g in lees(os.path.join(O.ROOT, 'pipeline', 'gezien.json'), []) if g.get('doi')}
+    gezien_lijst = lees(os.path.join(O.ROOT, 'pipeline', 'gezien.json'), [])
+    gezien = {norm_doi(g.get('doi')) for g in gezien_lijst if g.get('doi')}
+    # archiefrecords zonder DOI (alleen PMID) tellen anders altijd als open, ook na een besluit
+    gezien |= {'pmid:' + str(g['pmid']).strip() for g in gezien_lijst if g.get('pmid')}
     mijlpalen = {c['doi'] for c in lees(os.path.join(O.ROOT, 'data', 'kandidaten.json'), {}).get('kandidaten', [])
                  if (c.get('routes') or {}).get('terug', 0) >= 2 and c.get('doi')}
     nu = date.today().year
@@ -309,7 +312,7 @@ def volledigheid():
             if it.get('doi') and it['doi'] in site:
                 op_site += 1
                 continue
-            if it.get('doi') and it['doi'] in gezien:
+            if (it.get('doi') and it['doi'] in gezien) or (it.get('pmid') and 'pmid:' + str(it['pmid']) in gezien):
                 continue
             w, label = tijdweging({'jaar': it['jaar'], 'opzet': it.get('opzet'), 'doi': it.get('doi')}, mijlpalen, nu)
             score = GEWICHT.get(it.get('opzet') if it.get('opzet') in GEWICHT else None, 2) + min(4, (it.get('n') or 0) // 100) \
@@ -390,7 +393,8 @@ def dubbele_cohorten(per_kaart):
 
 def schrijf_extra(grens, wezen, gemist, per_kaart, site, gezien, nu):
     # 2. grensgevallen voor de modelscreening in de archiefronde
-    open_ = [g for g in grens if not ((g.get('doi') or '') in site or (g.get('doi') or '') in gezien)]
+    open_ = [g for g in grens if not ((g.get('doi') or '') in site or (g.get('doi') or '') in gezien
+                                     or (g.get('pmid') and 'pmid:' + str(g['pmid']) in gezien))]
     rang = {'sterke opzet maar geen kaart op regels': 0, 'opzet onbekend': 1, 'n rond de grens A/B': 2, 'geen abstract': 3}
     open_.sort(key=lambda g: (rang.get(g['grens'], 9), -g['jaar']))
     with open(os.path.join(ARCH, 'grens.json'), 'w', encoding='utf-8') as f:
