@@ -3148,11 +3148,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "12adc660c3",
+   "id": "f6beeca9a6",
    "kaart": "ect-wervel",
    "regel": 0,
-   "tekst_nl": "Objectieve respons 77% op 1 maand (waarvan 46% complete respons) en 66,5% op 3 maanden bij 40 patiënten (Deschamps et al., Eur J Cancer 2023).",
-   "tekst_en": "Objective response 77% at 1 month (46% complete) and 66.5% at 3 months in 40 patients (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_nl": "Respons op MRI: objectieve respons 77% na 1 maand (46% compleet; 35 patiënten) en 66,5% na 3 maanden (21 patiënten), progressie bij 9,5% (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_en": "Response on MRI: objective response 77% at 1 month (46% complete; 35 patients) and 66.5% at 3 months (21 patients), progression in 9.5% (Deschamps et al., Eur J Cancer 2023).",
    "soort": "respons",
    "tijdstip": [
     "1 maand",
@@ -3160,34 +3160,34 @@
    ],
    "kerngetallen": [
     "77",
-    "1",
-    "66.5",
-    "3"
+    "66.5"
    ],
    "getallen": [
     "77",
     "1",
     "46",
+    "35",
     "66.5",
     "3",
-    "40"
+    "21",
+    "9.5"
    ],
    "bron": {
     "sleutel": "ejcancer.com/article/s0959-8049(23)00148-x/fulltext",
     "url": "https://www.ejcancer.com/article/S0959-8049(23)00148-X/fulltext",
     "titel": "Electrochemotherapy in radiotherapy-resistant epidural spinal cord compression in metastatic cancer patients",
     "lijst": "core",
-    "opzet": "prosp",
+    "opzet": "retro",
     "n": 40
    },
    "status": "geen_abstract"
   },
   {
-   "id": "e689ec38e5",
+   "id": "a7df8aa9a9",
    "kaart": "ect-wervel",
    "regel": 1,
-   "tekst_nl": "Pijn daalde van NRS 7,0 naar 1,0 op 1 maand (p67% hield de pijnwinst op 3 maanden vast (Deschamps et al., Eur J Cancer 2023).",
-   "tekst_en": "Pain fell from NRS 7.0 to 1.0 at 1 month (p67% maintained the improvement at 3 months (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_nl": "Pijn: mediane NRS van 7,0 naar 1,0 na 1 maand en van 6,0 naar 2,0 na 3 maanden, beide p<0,001 (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_en": "Pain: median NRS from 7.0 to 1.0 at 1 month and from 6.0 to 2.0 at 3 months, both p<0.001 (Deschamps et al., Eur J Cancer 2023).",
    "soort": "pijn",
    "tijdstip": [
     "1 maand",
@@ -3195,31 +3195,33 @@
    ],
    "kerngetallen": [
     "7",
-    "1",
-    "67"
+    "1"
    ],
    "getallen": [
     "7",
     "1",
     "1",
-    "3"
+    "6",
+    "2",
+    "3",
+    "0001"
    ],
    "bron": {
     "sleutel": "ejcancer.com/article/s0959-8049(23)00148-x/fulltext",
     "url": "https://www.ejcancer.com/article/S0959-8049(23)00148-X/fulltext",
     "titel": "Electrochemotherapy in radiotherapy-resistant epidural spinal cord compression in metastatic cancer patients",
     "lijst": "core",
-    "opzet": "prosp",
+    "opzet": "retro",
     "n": 40
    },
    "status": "geen_abstract"
   },
   {
-   "id": "fd60b5d579",
+   "id": "4f84d3bca5",
    "kaart": "ect-wervel",
    "regel": 2,
-   "tekst_nl": "Neurologische verbetering bij 55% op 1 maand en 57% op 3 maanden (Deschamps et al., Eur J Cancer 2023).",
-   "tekst_en": "Neurological improvement in 55% at 1 month and 57% at 3 months (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_nl": "Neurologie: verbetering bij 55% na 1 maand en 57% na 3 maanden; achteruitgang bij 8% en 9,5% (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_en": "Neurology: improvement in 55% at 1 month and 57% at 3 months; deterioration in 8% and 9.5% (Deschamps et al., Eur J Cancer 2023).",
    "soort": "overig",
    "tijdstip": [
     "1 maand",
@@ -3233,82 +3235,76 @@
     "55",
     "1",
     "57",
-    "3"
+    "3",
+    "8",
+    "9.5"
    ],
    "bron": {
     "sleutel": "ejcancer.com/article/s0959-8049(23)00148-x/fulltext",
     "url": "https://www.ejcancer.com/article/S0959-8049(23)00148-X/fulltext",
     "titel": "Electrochemotherapy in radiotherapy-resistant epidural spinal cord compression in metastatic cancer patients",
     "lijst": "core",
-    "opzet": "prosp",
+    "opzet": "retro",
     "n": 40
    },
    "status": "geen_abstract"
   },
   {
-   "id": "6feca54e91",
+   "id": "bc5c8604da",
    "kaart": "ect-wervel",
    "regel": 3,
-   "tekst_nl": "Complicaties: acute radiculaire pijn 25% (binnen dagen hersteld), langdurige hypesthesie 10%, subacute paraplegie 5% en acute paraplegie 2,5%; geen mortaliteit (Deschamps et al., Br J Radiol 2025).",
-   "tekst_en": "Complications: acute radicular pain 25% (resolved within days), prolonged hypoesthesia 10%, sub-acute paraplegia 5% and acute paraplegia 2.5%; no mortality (Deschamps et al., Br J Radiol 2025).",
-   "soort": "veiligheid",
+   "tekst_nl": "Veiligheid: paraplegie bij 7,5% (3 van 40: 1 acuut, 2 subacuut), langdurige radiculaire hypesthesie bij 10% en voorbijgaande radiculaire pijn bij 25%; geen procedure-gebonden overlijden gemeld (Deschamps et al., Eur J Cancer 2023).",
+   "tekst_en": "Safety: paraplegia in 7.5% (3 of 40: 1 acute, 2 subacute), prolonged radicular hypoesthesia in 10% and transient radicular pain in 25%; no procedure-related death reported (Deschamps et al., Eur J Cancer 2023).",
+   "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
-    "25",
-    "10",
-    "5",
-    "2.5"
+    "7.5"
    ],
    "getallen": [
-    "25",
+    "7.5",
+    "3",
+    "40",
+    "1",
+    "2",
     "10",
-    "5",
-    "2.5"
+    "25"
    ],
    "bron": {
-    "sleutel": "academic.oup.com/bjr/article/98/1170/828/7997703",
-    "url": "https://academic.oup.com/bjr/article/98/1170/828/7997703",
-    "titel": "Electrochemotherapy in metastatic epidural spinal cord compression: a review and technical update",
+    "sleutel": "ejcancer.com/article/s0959-8049(23)00148-x/fulltext",
+    "url": "https://www.ejcancer.com/article/S0959-8049(23)00148-X/fulltext",
+    "titel": "Electrochemotherapy in radiotherapy-resistant epidural spinal cord compression in metastatic cancer patients",
     "lijst": "core",
-    "opzet": null,
-    "n": null
+    "opzet": "retro",
+    "n": 40
    },
    "status": "geen_abstract"
   },
   {
-   "id": "1a0b29b53f",
+   "id": "bb1dd141a3",
    "kaart": "ect-wervel",
    "regel": 4,
-   "tekst_nl": "Ter vergelijking: na radiotherapie krijgt 20 tot 30% pijnrecidief, en wervelchirurgie kent een 30-daagse mortaliteit van 6,3 tot 9% met complicaties bij 23 tot 29,6% (Deschamps et al., Br J Radiol 2025).",
-   "tekst_en": "For comparison: 20 to 30% of irradiated patients develop pain recurrence, and spine surgery carries a 30-day mortality of 6.3 to 9% with complications in 23 to 29.6% (Deschamps et al., Br J Radiol 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "30-daagse"
-   ],
+   "tekst_nl": "Botmetastasen elders: objectieve respons 40,4% en stabiele ziekte 50,6% in een multicentrische prospectieve studie (102 patiënten; Campanacci et al., Eur J Surg Oncol 2021); in een systematische review van 8 studies daalde de VAS van 6,9 naar 2,7 (246 patiënten; Bocchi et al., J Clin Med 2023).",
+   "tekst_en": "Bone metastases elsewhere: objective response 40.4% and stable disease 50.6% in a multicentre prospective study (102 patients; Campanacci et al., Eur J Surg Oncol 2021); in a systematic review of 8 studies VAS fell from 6.9 to 2.7 (246 patients; Bocchi et al., J Clin Med 2023).",
+   "soort": "respons",
+   "tijdstip": [],
    "kerngetallen": [
-    "20",
-    "30",
-    "6.3",
-    "9",
-    "23",
-    "29.6"
+    "40.4"
    ],
    "getallen": [
-    "20",
-    "30",
-    "30",
-    "6.3",
-    "9",
-    "23",
-    "29.6"
+    "40.4",
+    "50.6",
+    "102",
+    "8",
+    "6.9",
+    "2.7"
    ],
    "bron": {
-    "sleutel": "academic.oup.com/bjr/article/98/1170/828/7997703",
-    "url": "https://academic.oup.com/bjr/article/98/1170/828/7997703",
-    "titel": "Electrochemotherapy in metastatic epidural spinal cord compression: a review and technical update",
+    "sleutel": "mdpi.com/2077-0383/12/19/6150",
+    "url": "https://www.mdpi.com/2077-0383/12/19/6150",
+    "titel": "Electrochemotherapy in the Treatment of Bone Metastases: A Systematic Review",
     "lijst": "core",
-    "opzet": null,
-    "n": null
+    "opzet": "meta",
+    "n": 246
    },
    "status": "geen_abstract"
   },
