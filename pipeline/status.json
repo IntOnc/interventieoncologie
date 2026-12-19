@@ -1,128 +1,130 @@
 {
-  "toelichting": "Per ronde de laatste run. Wordt door elke ronde bijgewerkt en door de bewakingstaak gelezen.",
-  "rondes": {
-    "dagelijks": {
-      "datum": "2026-12-18",
-      "geslaagd": true,
-      "venster_van": "2026-11-18",
-      "venster_tot": "2026-12-18",
-      "bekeken": 62,
-      "opgenomen": 13,
-      "tekstwijzigingen": 5,
-      "toelichting": "Avondrun op de bestanden in data/bronnen (verslag 2026-12-18, 7474 open items, achterstandsgrens 20/12). 13 opgenomen (o.a. LAVA-CRLM, RFA tegen microwave long-RCT, PHP-meta-analyse, PROACTIF, SPARTA, FIRST), 11 afgewezen of uitgesteld (twee meta-analyses na publicatie teruggenomen: aantal patienten niet te verifieren), 38 trial_resultaat-taken afgehandeld (geen resultatenpublicaties). Tekst: crc-ablatie alts SBRT, results long-ablatie, leverperfusie, neurolyse, thyroid-ablatie. data/kandidaten.json ontbreekt; 6 OpenAlex-auteur/instituutpagina's faalden in de ophaalronde. Gmail: geen literatuursuggesties."
+ "toelichting": "Per ronde de laatste run. Wordt door elke ronde bijgewerkt en door de bewakingstaak gelezen.",
+ "rondes": {
+  "dagelijks": {
+   "datum": "2026-12-18",
+   "geslaagd": true,
+   "venster_van": "2026-11-18",
+   "venster_tot": "2026-12-18",
+   "bekeken": 62,
+   "opgenomen": 13,
+   "tekstwijzigingen": 5,
+   "toelichting": "Avondrun op de bestanden in data/bronnen (verslag 2026-12-18, 7474 open items, achterstandsgrens 20/12). 13 opgenomen (o.a. LAVA-CRLM, RFA tegen microwave long-RCT, PHP-meta-analyse, PROACTIF, SPARTA, FIRST), 11 afgewezen of uitgesteld (twee meta-analyses na publicatie teruggenomen: aantal patienten niet te verifieren), 38 trial_resultaat-taken afgehandeld (geen resultatenpublicaties). Tekst: crc-ablatie alts SBRT, results long-ablatie, leverperfusie, neurolyse, thyroid-ablatie. data/kandidaten.json ontbreekt; 6 OpenAlex-auteur/instituutpagina's faalden in de ophaalronde. Gmail: geen literatuursuggesties."
+  },
+  "studies": {
+   "datum": "2026-12-18",
+   "geslaagd": false,
+   "venster_van": "2026-12-18",
+   "venster_tot": "2026-12-18",
+   "bekeken": 0,
+   "opgenomen": 0,
+   "tekstwijzigingen": 0,
+   "toelichting": "Tweede run op 2026-12-18. ichgcp.net niet leesbaar: WebFetch gaf PROVENANCE_REQUIRED (toestemming onbeantwoord, niemand aanwezig). Geen NCT-records gecontroleerd, geen WebSearch-ontdekking, niets gewijzigd aan content.json of verwacht.json. Nog open uit de eerdere run: NCT04803994 en NCT05063565 laatste update, NCT07090122, NCT03465774, NCT06184321 updatedatum, en de zes onleesbare records (NCT04242589, NCT05820087, NCT05286814, NCT05806385, NCT07291973, NCT04951804). Volgende ronde begint opnieuw bij deze lijst."
+  },
+  "richtlijnen": {
+   "datum": "2026-12-18",
+   "geslaagd": false,
+   "venster_van": "2025-01-01",
+   "venster_tot": "2026-12-18",
+   "bekeken": 40,
+   "opgenomen": 2,
+   "tekstwijzigingen": 1,
+   "toelichting": "Guides per kaart nagelopen; CIRSE-lijst, ESMO (OpenAlex), Richtlijnendatabase, AUA. bc-lever: ESMO MBC 2026 + pos g. pve: CIRSE-link gecorrigeerd. Niet bereikbaar: nice.org.uk (IPG-lijst, IPG672), volledige tekst EASL HCC 2025 en ESMO HCC 2025, Springer-pagina CIRSE biliair; NCCN-versies niet gecontroleerd. Volgende ronde: EASL/ESMO HCC-standpunten en NICE."
+  },
+  "archief": {
+   "datum": "2026-12-19",
+   "geslaagd": true,
+   "klaar": false,
+   "kaart": "hcc-tace, biopsie, bot-ablatie, vertebroplastiek, neurolyse + grensgevallen",
+   "venster_van": "2021-01-01",
+   "venster_tot": "2026-12-31",
+   "bekeken": 260,
+   "beoordeeld": 260,
+   "opgenomen": 29,
+   "gezien_archief": 55,
+   "afgewezen": 166,
+   "uitgesteld": 4,
+   "wacht_op_index": 1,
+   "tekstwijzigingen": 26,
+   "open_niveau_A": 6622,
+   "open_grensgevallen": 17526,
+   "werkers": [
+    {
+     "werker": 1,
+     "kaart": "hcc-tace",
+     "beoordeeld": 40,
+     "opgenomen": 6,
+     "gezien_archief": 10,
+     "afgewezen": 24,
+     "uitgesteld": 0,
+     "tekstwijzigingen": 5
     },
-    "studies": {
-      "datum": "2026-12-18",
-      "geslaagd": false,
-      "venster_van": "2026-12-18",
-      "venster_tot": "2026-12-18",
-      "bekeken": 0,
-      "opgenomen": 0,
-      "tekstwijzigingen": 0,
-      "toelichting": "Tweede run op 2026-12-18. ichgcp.net niet leesbaar: WebFetch gaf PROVENANCE_REQUIRED (toestemming onbeantwoord, niemand aanwezig). Geen NCT-records gecontroleerd, geen WebSearch-ontdekking, niets gewijzigd aan content.json of verwacht.json. Nog open uit de eerdere run: NCT04803994 en NCT05063565 laatste update, NCT07090122, NCT03465774, NCT06184321 updatedatum, en de zes onleesbare records (NCT04242589, NCT05820087, NCT05286814, NCT05806385, NCT07291973, NCT04951804). Volgende ronde begint opnieuw bij deze lijst."
+    {
+     "werker": 2,
+     "kaart": "biopsie",
+     "beoordeeld": 40,
+     "opgenomen": 6,
+     "gezien_archief": 13,
+     "afgewezen": 16,
+     "uitgesteld": 1,
+     "tekstwijzigingen": 5,
+     "opmerking": "4 sterke kandidaten bewust open gelaten (opnamelimiet bereikt)"
     },
-    "richtlijnen": {
-      "datum": "2026-12-18",
-      "geslaagd": false,
-      "venster_van": "2025-01-01",
-      "venster_tot": "2026-12-18",
-      "bekeken": 40,
-      "opgenomen": 2,
-      "tekstwijzigingen": 1,
-      "toelichting": "Guides per kaart nagelopen; CIRSE-lijst, ESMO (OpenAlex), Richtlijnendatabase, AUA. bc-lever: ESMO MBC 2026 + pos g. pve: CIRSE-link gecorrigeerd. Niet bereikbaar: nice.org.uk (IPG-lijst, IPG672), volledige tekst EASL HCC 2025 en ESMO HCC 2025, Springer-pagina CIRSE biliair; NCCN-versies niet gecontroleerd. Volgende ronde: EASL/ESMO HCC-standpunten en NICE."
+    {
+     "werker": 3,
+     "kaart": "bot-ablatie",
+     "beoordeeld": 40,
+     "opgenomen": 4,
+     "gezien_archief": 1,
+     "afgewezen": 32,
+     "uitgesteld": 3,
+     "tekstwijzigingen": 4,
+     "opmerking": "3 uitgesteld met kaart bot-consolidatie"
     },
-    "archief": {
-      "datum": "2026-12-19",
-      "geslaagd": true,
-      "klaar": false,
-      "kaart": "hcc-tare, crc-ablatie, rcc-ablatie, pve, cca-biliair + grensgevallen",
-      "venster_van": "2023-01-01",
-      "venster_tot": "2026-12-31",
-      "bekeken": 261,
-      "beoordeeld": 261,
-      "opgenomen": 27,
-      "gezien_archief": 61,
-      "afgewezen": 161,
-      "uitgesteld": 10,
-      "wacht_op_index": 1,
-      "tekstwijzigingen": 29,
-      "open_niveau_A": 6843,
-      "open_grensgevallen": 17598,
-      "werkers": [
-        {
-          "werker": 1,
-          "kaart": "hcc-tare",
-          "beoordeeld": 41,
-          "opgenomen": 4,
-          "gezien_archief": 10,
-          "afgewezen": 25,
-          "uitgesteld": 2,
-          "tekstwijzigingen": 5
-        },
-        {
-          "werker": 2,
-          "kaart": "crc-ablatie",
-          "beoordeeld": 40,
-          "opgenomen": 6,
-          "gezien_archief": 15,
-          "afgewezen": 17,
-          "uitgesteld": 1,
-          "tekstwijzigingen": 5,
-          "opmerking": "1 item al door werker 4 vastgelegd"
-        },
-        {
-          "werker": 3,
-          "kaart": "rcc-ablatie",
-          "beoordeeld": 40,
-          "opgenomen": 6,
-          "gezien_archief": 10,
-          "afgewezen": 20,
-          "uitgesteld": 4,
-          "tekstwijzigingen": 6
-        },
-        {
-          "werker": 4,
-          "kaart": "pve",
-          "beoordeeld": 40,
-          "opgenomen": 6,
-          "gezien_archief": 14,
-          "afgewezen": 19,
-          "uitgesteld": 1,
-          "tekstwijzigingen": 6
-        },
-        {
-          "werker": 5,
-          "kaart": "cca-biliair",
-          "beoordeeld": 40,
-          "opgenomen": 5,
-          "gezien_archief": 10,
-          "afgewezen": 24,
-          "uitgesteld": 1,
-          "tekstwijzigingen": 6
-        },
-        {
-          "werker": 6,
-          "kaart": "grensgevallen",
-          "beoordeeld": 60,
-          "opgenomen": 0,
-          "gezien_archief": 2,
-          "afgewezen": 56,
-          "uitgesteld": 1,
-          "wacht_op_index": 1,
-          "tekstwijzigingen": 0
-        }
-      ],
-      "toelichting": "Achtste run, zes parallelle werkers. Opgenomen: hcc-tare 4 (MaVI-meta-analyse Hepatology 2025, UTMD-RCT Radiology 2025, TARE tegen atezolizumab-bevacizumab bij PVTT, SIRT plus ICI meta-analyse; Gogna-meta-analyse van hcc-tace overgenomen), crc-ablatie 6 (o.a. COVER-ALL), rcc-ablatie 6 (o.a. NCDB T1b ongunstig voor ablatie, netwerk-meta-analyse, SABR tegen RFA), pve 6 (o.a. LVD-meta-analyse, DRAGON1, ALPPS/PVE/LVD), cca-biliair 5 (o.a. Ramai-meta-analyse van RCT's; bl gecorrigeerd: overlevingswinst en doorgankelijkheid niet beide significant). Alle besluiten van alle werkers staan op main (nagekeken). gezien.json gaf bij vier werkers CONFLICTEN (lijst niet per item samengevoegd), opgelost door herpubliceren. Crossref, OpenAlex en PubMed geblokkeerd (403): geen auteurs/instituten, sorteermaand 01. Coordinator: en-dash in titel \"Fluoroscopy and Cone-Beam CT-guided Fixation\" (bot-consolidatie) vervangen door koppelteken; dat was de enige harde fout in controle.py. Signaleringen rcc-ablatie (SABR-nierfunctie, lokaal recidief, T1b-overleving) en cca-biliair (cholecystitis na RFA) niet gewijzigd."
+    {
+     "werker": 4,
+     "kaart": "vertebroplastiek",
+     "beoordeeld": 40,
+     "opgenomen": 5,
+     "gezien_archief": 15,
+     "afgewezen": 20,
+     "uitgesteld": 0,
+     "tekstwijzigingen": 4
     },
-    "paginamodel": {
-      "datum": "2026-12-19",
-      "geslaagd": true,
-      "venster_van": "2026-12-19",
-      "venster_tot": "2026-12-19",
-      "bekeken": 42,
-      "opgenomen": 0,
-      "tekstwijzigingen": 12,
-      "toelichting": "Inhaalslag paginamodel: hcc-tace herzien (pagina af, met voordelencheck). Kernboodschap ingekort; gl_kort voor BCLC, AASLD en de NL-module; Kracht van IR (leverfunctie bij selectieve TACE, minder toxiciteit dan TACE plus systemische therapie, herhaalbaar en kort opgenomen, kanttekening TARE); vgl_sam voor 7 vergelijkingen en vgl_res voor 31 studies; 27 vergelijkingen gecorrigeerd. Resultaten teruggebracht tot niet-vergelijkende uitkomsten. Niet gelukt: BCLC 2026 en EASL 2025 niet te openen (EASL 2018 nog als richtlijn vermeld); kostenstudies alleen modelmatig. Bronbestanden van 2026-12-18 (verslag.json)."
+    {
+     "werker": 5,
+     "kaart": "neurolyse",
+     "beoordeeld": 40,
+     "opgenomen": 6,
+     "gezien_archief": 13,
+     "afgewezen": 20,
+     "uitgesteld": 0,
+     "tekstwijzigingen": 6,
+     "opmerking": "twee dubbele records (doi en pmid) samengevoegd"
+    },
+    {
+     "werker": 6,
+     "kaart": "grensgevallen",
+     "beoordeeld": 60,
+     "opgenomen": 2,
+     "gezien_archief": 3,
+     "afgewezen": 54,
+     "uitgesteld": 0,
+     "wacht_op_index": 1,
+     "tekstwijzigingen": 2
     }
+   ],
+   "toelichting": "Negende run, zes parallelle werkers (jaar 2026 met open niveau-A-items). Opgenomen: hcc-tace 6 (o.a. adjuvante TACE-RCT negatief, SELECT, EBRT-meta-analyse), biopsie 6 (PTNB en pleuraal recidief, nierbiopsie), bot-ablatie 4, vertebroplastiek 5 (o.a. NASS AUC), neurolyse 6 (Dong-RCT kortere overleving, NMA EUS beter dan percutaan), grensgevallen 2. Conflicten op gezien.json bij meerdere werkers door gelijktijdige pushes; door herhaalde publicatie opgelost en op main gecontroleerd. Signaleringen zonder tekstwijziging: bl vertebroplastiek over RFA-meerwaarde te stellig; bl neurolyse 'geen effect op overleving' versus Dong-RCT. Crossref/OpenAlex niet bereikbaar voor werkers (proxy 403), auteurslijsten via de Action."
+  },
+  "paginamodel": {
+   "datum": "2026-12-19",
+   "geslaagd": true,
+   "venster_van": "2026-12-19",
+   "venster_tot": "2026-12-19",
+   "bekeken": 42,
+   "opgenomen": 0,
+   "tekstwijzigingen": 12,
+   "toelichting": "Inhaalslag paginamodel: hcc-tace herzien (pagina af, met voordelencheck). Kernboodschap ingekort; gl_kort voor BCLC, AASLD en de NL-module; Kracht van IR (leverfunctie bij selectieve TACE, minder toxiciteit dan TACE plus systemische therapie, herhaalbaar en kort opgenomen, kanttekening TARE); vgl_sam voor 7 vergelijkingen en vgl_res voor 31 studies; 27 vergelijkingen gecorrigeerd. Resultaten teruggebracht tot niet-vergelijkende uitkomsten. Niet gelukt: BCLC 2026 en EASL 2025 niet te openen (EASL 2018 nog als richtlijn vermeld); kostenstudies alleen modelmatig. Bronbestanden van 2026-12-18 (verslag.json)."
   }
+ }
 }
