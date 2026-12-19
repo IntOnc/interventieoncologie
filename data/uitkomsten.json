@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 51,
+  "geen_abstract": 52,
   "bron_onbekend": 89,
   "zonder_getal": 16,
-  "geverifieerd": 116,
+  "geverifieerd": 115,
   "niet_herleid": 47
  },
  "records": [
@@ -1034,15 +1034,17 @@
    "status": "niet_herleid"
   },
   {
-   "id": "02e8f66524",
+   "id": "f50065789d",
    "kaart": "hcc-ablatie",
    "regel": 5,
-   "tekst_nl": "Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandomiseerde vergelijkende studies (2768 patienten) geen verschil in totale overleving (HR 1,24; p=0,291) of ernstige toxiciteit, maar minder lokaal recidief na radiotherapie (OR 0,36; 95% BI 0,25 tot 0,50; p<0,001) (Bae et al., Clin Mol Hepatol 2026).",
-   "tekst_en": "External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no difference in overall survival (HR 1.24; p=0.291) or severe toxicity, but less local recurrence after radiotherapy (OR 0.36; 95% CI 0.25 to 0.50; p<0.001) (Bae et al., Clin Mol Hepatol 2026).",
+   "tekst_nl": "Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandomiseerde vergelijkende studies (2768 patienten) geen verschil in totale overleving (HR 1,24; p=0,291) of ernstige toxiciteit, maar minder lokaal recidief na radiotherapie (OR 0,36; 95% BI 0,25 tot 0,50; p92,8% tegen 83,2%, intention-to-treat); 19 van de 72 patiënten in de RFA-arm kregen protonentherapie, omdat overstap bij technische onuitvoerbaarheid was toegestaan (Kim et al., J Hepatol 2021).",
+   "tekst_en": "External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no difference in overall survival (HR 1.24; p=0.291) or severe toxicity, but less local recurrence after radiotherapy (OR 0.36; 95% CI 0.25 to 0.50; p92.8% versus 83.2%, intention to treat); 19 of the 72 patients in the RFA arm received proton therapy, as crossover was allowed when treatment was technically infeasible (Kim et al., J Hepatol 2021).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
-    "0.36"
+    "0.36",
+    "92.8",
+    "83.2"
    ],
    "getallen": [
     "12",
@@ -1053,18 +1055,19 @@
     "95",
     "0.25",
     "0.5",
-    "0001"
+    "83.2",
+    "19",
+    "72"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3350/cmh.2026.0535",
-    "url": "https://doi.org/10.3350/cmh.2026.0535",
-    "titel": "External beam radiotherapy versus local ablation therapy for the treatment of hepatocellular carcinoma: a systematic review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 2768
+    "sleutel": "doi.org/10.1016/j.jhep.2020.09.026",
+    "url": "https://doi.org/10.1016/j.jhep.2020.09.026",
+    "titel": "Proton beam radiotherapy vs. radiofrequency ablation for recurrent hepatocellular carcinoma: A randomized phase III trial",
+    "lijst": "core",
+    "opzet": "rct3",
+    "n": 144
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "ed92276be3",
@@ -1396,14 +1399,15 @@
    "status": "geen_abstract"
   },
   {
-   "id": "ad7a3d291e",
+   "id": "a48c891354",
    "kaart": "hcc-ablatie",
    "regel": 15,
-   "tekst_nl": "Ligging: na RFA van een solitair HCC van 3 cm of kleiner (650 patiënten, gewogen analyse) was lokale tumorprogressie na vijf jaar hoger bij een perivasculaire tumor (28,6% tegen 12,9%; p<0,001) en de 15-jaarsoverleving lager (35,0% tegen 51,8%; p=0,011) (Kim et al., JVIR 2025). Bij een subcapsulair HCC binnen Milaan gaf IRE minder lokale tumorprogressie na twee jaar dan RFA (8,8% tegen 21,1%; p=0,008) bij gelijke overleving, na een mediane follow-up van 22 maanden (Wang et al., Acad Radiol 2025). Een peribiliaire ligging gaf in een retrospectieve studie (282 patiënten, propensity-matching) geen hogere lokale tumorprogressie na RFA (na vijf jaar 26,3% tegen 28,2%; p=0,857) (Cui et al., Insights Imaging 2025).",
-   "tekst_en": "Location: after RFA of a single HCC of 3 cm or smaller (650 patients, weighted analysis), 5-year local tumour progression was higher for a perivascular tumour (28.6% versus 12.9%; p<0.001) and 15-year overall survival lower (35.0% versus 51.8%; p=0.011) (Kim et al., JVIR 2025). For a subcapsular HCC within Milan, IRE gave less 2-year local tumour progression than RFA (8.8% versus 21.1%; p=0.008) with similar survival, after a median follow-up of 22 months (Wang et al., Acad Radiol 2025). A peribiliary location did not increase local tumour progression after RFA in a retrospective study (282 patients, propensity matching) (26.3% versus 28.2% at five years; p=0.857) (Cui et al., Insights Imaging 2025).",
-   "soort": "lokale_controle",
+   "tekst_nl": "Ligging: na RFA van een solitair HCC van 3 cm of kleiner (650 patiënten, gewogen analyse) was lokale tumorprogressie na vijf jaar hoger bij een perivasculaire tumor (28,6% tegen 12,9%; p<0,001) en de 15-jaarsoverleving lager (35,0% tegen 51,8%; p=0,011) (Kim et al., JVIR 2025). Bij een subcapsulair HCC van 3 cm of kleiner (964 patiënten, twee centra, propensity-matching) waren na RFA de lokale tumorprogressie na tien jaar (31% tegen 26%; p=0,015) en de majeure complicaties hoger, en de 10-jaarsoverleving lager (50% tegen 59%; p=0,004) (Han et al., Eur Radiol 2023). Bij een subcapsulair HCC binnen Milaan gaf IRE minder lokale tumorprogressie na twee jaar dan RFA (8,8% tegen 21,1%; p=0,008) bij gelijke overleving, na een mediane follow-up van 22 maanden (Wang et al., Acad Radiol 2025). Een peribiliaire ligging gaf in een retrospectieve studie (282 patiënten, propensity-matching) geen hogere lokale tumorprogressie na RFA (na vijf jaar 26,3% tegen 28,2%; p=0,857) (Cui et al., Insights Imaging 2025).",
+   "tekst_en": "Location: after RFA of a single HCC of 3 cm or smaller (650 patients, weighted analysis), 5-year local tumour progression was higher for a perivascular tumour (28.6% versus 12.9%; p<0.001) and 15-year overall survival lower (35.0% versus 51.8%; p=0.011) (Kim et al., JVIR 2025). For a subcapsular HCC of 3 cm or smaller (964 patients, two centres, propensity matching) local tumour progression at ten years (31% versus 26%; p=0.015) and major complications after RFA were higher, and 10-year survival lower (50% versus 59%; p=0.004) (Han et al., Eur Radiol 2023). For a subcapsular HCC within Milan, IRE gave less 2-year local tumour progression than RFA (8.8% versus 21.1%; p=0.008) with similar survival, after a median follow-up of 22 months (Wang et al., Acad Radiol 2025). A peribiliary location did not increase local tumour progression after RFA in a retrospective study (282 patients, propensity matching) (26.3% versus 28.2% at five years; p=0.857) (Cui et al., Insights Imaging 2025).",
+   "soort": "veiligheid",
    "tijdstip": [
     "15-jaars",
+    "10-jaars",
     "22 maanden"
    ],
    "kerngetallen": [
@@ -1420,6 +1424,15 @@
     "35",
     "51.8",
     "0011",
+    "3",
+    "964",
+    "31",
+    "26",
+    "0015",
+    "10",
+    "50",
+    "59",
+    "0004",
     "8.8",
     "21.1",
     "0008",
