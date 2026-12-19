@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 743,
+  "totaal": 742,
   "per_prioriteit": {
    "1": 1,
-   "2": 477,
-   "3": 265
+   "2": 479,
+   "3": 262
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 164,
+   "getal_herleiden": 166,
    "nl_en_verschil": 20,
    "belasting_invullen": 41,
-   "bron_koppelen": 87,
+   "bron_koppelen": 84,
    "getal_toevoegen": 15,
    "verouderd": 4
   }
@@ -96,24 +96,44 @@
    "uitkomst": "f3e6950def"
   },
   {
-   "id": "aed2819ecb",
+   "id": "f8d69cf759",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "bc-lever",
-   "wat": "Resultaatregel: ['9.8'] staat niet in het abstract van 'Comparison of Clinical Characteristics and Outcomes of Patients with Breast Cancer and Liv'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1016/j.jvir.2024.08.019",
-   "uitkomst": "67e65d472e"
+   "wat": "Resultaatregel: ['44', '95'] staat niet in het abstract van 'Stereotactic Radiofrequency Ablation of Breast Cancer Liver Metastases: Short- and Long-Te'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33825059/",
+   "uitkomst": "db774fd30d"
   },
   {
-   "id": "1dff8366d9",
+   "id": "814a2a1f84",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "bc-lever",
-   "wat": "Resultaatregel: ['7'] staat niet in het abstract van 'Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with l'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['10.7'] staat niet in het abstract van 'Selective internal radiation therapy of metastatic breast cancer to the liver: A meta-anal'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://doi.org/10.3389/fonc.2022.887653",
+   "uitkomst": "8147e6b85c"
+  },
+  {
+   "id": "1757bcca53",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel: ['10.2'] staat niet in het abstract van 'Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
+   "uitkomst": "8d84455572"
+  },
+  {
+   "id": "13408db620",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Resultaatregel: ['10'] staat niet in het abstract van 'Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[5]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/",
-   "uitkomst": "6ccdfac25f"
+   "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
+   "uitkomst": "05e3404ce2"
   },
   {
    "id": "55048b11bc",
@@ -830,8 +850,8 @@
     "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabin",
     "Hepatic arterial infusion chemotherapy for extensive liver metastases ",
     "Safety, Efficacy, and Prognostic Factors After Radioembolization of He",
-    "Transarterial chemoembolisation (TACE) with gemcitabine: phase II stud",
-    "Thermal Ablation of Breast Cancer Liver Metastases Is Associated with "
+    "Thermal Ablation of Breast Cancer Liver Metastases Is Associated with ",
+    "Transarterial chemoembolisation (TACE) with gemcitabine: phase II stud"
    ],
    "lijkt_op": null
   },
@@ -863,7 +883,7 @@
     "Prospective randomized study of doxorubicin-eluting-bead embolization ",
     "Durvalumab with or without bevacizumab with transarterial chemoembolis",
     "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Transarterial chemoembolisation (TACE) with gemcitabine: phase II stud"
+    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line"
    ],
    "lijkt_op": null
   },
@@ -901,9 +921,9 @@
    "wat": "Progression-free survival exceeding four years after transarterial embolization for liver metastases from triple-negative breast cancer: a case report (Frontiers in Oncology): citeert 3 publicaties van de site.",
    "doi": "10.3389/fonc.2026.1804977",
    "raakt": [
-    "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabin",
     "Hepatectomy, RFA, and Other Liver Directed Therapies for Treatment of ",
-    "Intra-Arterial Therapies for Liver Metastatic Breast Cancer: A Systema"
+    "Intra-Arterial Therapies for Liver Metastatic Breast Cancer: A Systema",
+    "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabin"
    ],
    "lijkt_op": null
   },
@@ -6189,30 +6209,6 @@
    "kaart": "adrenal-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024).",
    "veld": "results[0]"
-  },
-  {
-   "id": "9ab2c17f84",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bc-lever",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Thermale ablatie (46 patiënten, 80 metastasen, Royal Marsden): primaire techniekeffectiviteit 95% en secundair 99%, lokale progressie bij 20% van de tumoren, me",
-   "veld": "results[0]"
-  },
-  {
-   "id": "a21a13b1bf",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bc-lever",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een kleine directe vergelijking tussen chemo-embolisatie en radio-embolisatie bij deze ziekte (17 tegen 30 patiënten) gaf een mediane overleving van 4,6 maanden",
-   "veld": "results[7]"
-  },
-  {
-   "id": "6677931add",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bc-lever",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De maatstaf is verschoven: in DESTINY-Breast09 (1157 patiënten) haalde eerstelijns systemische therapie bij HER2-positieve ziekte een mediane progressievrije ov",
-   "veld": "results[10]"
   },
   {
    "id": "d6a5c3441d",

@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 57,
-  "bron_onbekend": 87,
+  "geen_abstract": 56,
+  "bron_onbekend": 84,
   "zonder_getal": 15,
-  "geverifieerd": 111,
-  "niet_herleid": 46
+  "geverifieerd": 108,
+  "niet_herleid": 48
  },
  "records": [
   {
@@ -8134,69 +8134,27 @@
    "status": "geverifieerd"
   },
   {
-   "id": "552904309a",
+   "id": "db774fd30d",
    "kaart": "bc-lever",
    "regel": 0,
-   "tekst_nl": "Thermale ablatie (46 patiënten, 80 metastasen, Royal Marsden): primaire techniekeffectiviteit 95% en secundair 99%, lokale progressie bij 20% van de tumoren, mediane totale overleving 44 maanden (1-, 3- en 5-jaars 94%, 58% en 40%), mediane progressievrije overleving 8,3 maanden, mediaan chemotherapievrij interval 16,4 maanden en majeure complicaties bij 3% van de sessies (Fotiadis et al., Cancers 2026).",
-   "tekst_en": "Thermal ablation (46 patients, 80 metastases, Royal Marsden): primary technique efficacy 95% and secondary 99%, local progression in 20% of tumours, median overall survival 44 months (1, 3 and 5-year 94%, 58% and 40%), median progression-free survival 8.3 months, median chemotherapy-free interval 16.4 months and major complications in 3% of sessions (Fotiadis et al., Cancers 2026).",
-   "soort": "veiligheid",
+   "tekst_nl": "Thermale ablatie: techniekeffectiviteit 95% (99% na herhaling), lokale progressie bij 20% van de tumoren en mediane overleving 44 maanden (46 patiënten; Ahmed et al., Cancers 2026); in Innsbruck mediane overleving 32,3 maanden (42 patiënten; Schullian et al., Cardiovasc Intervent Radiol 2021).",
+   "tekst_en": "Thermal ablation: technique efficacy 95% (99% after repeat treatment), local progression in 20% of tumours and median survival 44 months (46 patients; Ahmed et al., Cancers 2026); in Innsbruck median survival 32.3 months (42 patients; Schullian et al., Cardiovasc Intervent Radiol 2021).",
+   "soort": "lokale_controle",
    "tijdstip": [
     "44 maanden",
-    "5-jaars",
-    "8,3 maanden",
-    "16,4 maanden"
+    "32,3 maanden"
    ],
    "kerngetallen": [
     "95",
-    "44",
-    "16.4"
+    "44"
    ],
    "getallen": [
-    "46",
-    "80",
     "95",
     "99",
     "20",
     "44",
-    "1",
-    "3",
-    "5",
-    "94",
-    "58",
-    "40",
-    "8.3",
-    "16.4",
-    "3"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "ddf1311c68",
-   "kaart": "bc-lever",
-   "regel": 1,
-   "tekst_nl": "Stereotactische RFA (42 patiënten, 110 metastasen, Innsbruck): succesvolle ablatie bij 92,3%, lokaal recidief 7,3%, mediane overleving 32,3 maanden met 1-, 3- en 5-jaars 84,1%, 49,3% en 20,8%, en geen periprocedurele sterfte (Schullian et al., CVIR 2021).",
-   "tekst_en": "Stereotactic RFA (42 patients, 110 metastases, Innsbruck): successful ablation in 92.3%, local recurrence 7.3%, median survival 32.3 months with 1, 3 and 5-year 84.1%, 49.3% and 20.8%, and no periprocedural mortality (Schullian et al., CVIR 2021).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "32,3 maanden",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "92.3",
+    "46",
     "32.3"
-   ],
-   "getallen": [
-    "42",
-    "110",
-    "92.3",
-    "7.3",
-    "32.3",
-    "1",
-    "3",
-    "5",
-    "84.1",
-    "49.3",
-    "20.8"
    ],
    "bron": {
     "sleutel": "pubmed.ncbi.nlm.nih.gov/33825059",
@@ -8206,255 +8164,90 @@
     "opzet": "retro",
     "n": 42
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "1a9ed9e1b8",
-   "kaart": "bc-lever",
-   "regel": 2,
-   "tekst_nl": "Radio-embolisatie (81 patiënten, München): mediane overleving ongeveer 8 maanden (35 weken), respons bij 52 tot 61% en graad 3 of hoger toxiciteit bij 10% of minder; een tumorlast van 50% of meer voorspelde slechte overleving (HR 5,67; p&lt;0,001) (Fendler et al., J Nucl Med 2016). In de systematische review over 12 cohorten en 452 patiënten was de ziektecontrole 81% met een geschatte gemiddelde overleving van 11,3 maanden, en werd expliciet vastgesteld dat er geen gerandomiseerde trials bestaan.",
-   "tekst_en": "Radioembolisation (81 patients, Munich): median survival about 8 months (35 weeks), response in 52 to 61% and grade 3 or higher toxicity in 10% or fewer; a tumour burden of 50% or more predicted poor survival (HR 5.67; p&lt;0.001) (Fendler et al., J Nucl Med 2016). In the systematic review of 12 cohorts and 452 patients, disease control was 81% with an estimated mean survival of 11.3 months, and it explicitly established that no randomised trials exist.",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "8 maanden",
-    "35 weken",
-    "11,3 maanden"
-   ],
-   "kerngetallen": [
-    "8"
-   ],
-   "getallen": [
-    "81",
-    "8",
-    "35",
-    "52",
-    "61",
-    "3",
-    "10",
-    "50",
-    "5.67",
-    "0001",
-    "12",
-    "452",
-    "81",
-    "11.3"
-   ],
-   "bron": {
-    "sleutel": "jnm.snmjournals.org/content/57/4/517",
-    "url": "https://jnm.snmjournals.org/content/57/4/517",
-    "titel": "Safety, Efficacy, and Prognostic Factors After Radioembolization of Hepatic Metastases from Breast Cancer: A Large Single-Center Experience in 81 Patients",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 81
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "67e65d472e",
-   "kaart": "bc-lever",
-   "regel": 3,
-   "tekst_nl": "In een meta-analyse van 24 studies (412 patiënten) was de mediane overleving na radio-embolisatie 9,8 maanden (95%-BI 9,0 tot 11,6), met 5,3 maanden bij bijkomende extrahepatische metastasen tegen 15 maanden bij ziekte beperkt tot de lever (Liu et al., Front Oncol 2022). In de grootste vergelijkende serie (166 patiënten met radio-embolisatie tegen 4332 zonder) was de mediane overleving na propensity score matching 67,1 tegen 38,0 maanden, maar de radio-embolisatiegroep was jonger en kreeg meer systemische behandellijnen (8,6 tegen 5,2): dat wijst op selectie en niet op een aangetoond behandeleffect (Bryce et al., JVIR 2024).",
-   "tekst_en": "In a meta-analysis of 24 studies (412 patients) median survival after radioembolisation was 9.8 months (95% CI 9.0 to 11.6), with 5.3 months with additional extrahepatic metastases versus 15 months with liver-only disease (Liu et al., Front Oncol 2022). In the largest comparative series (166 patients with radioembolisation versus 4332 without) median survival after propensity score matching was 67.1 versus 38.0 months, but the radioembolisation group was younger and received more systemic treatment regimens (8.6 versus 5.2): this points to selection rather than a demonstrated treatment effect (Bryce et al., JVIR 2024).",
-   "soort": "overleving",
-   "tijdstip": [
-    "9,8 maanden",
-    "5,3 maanden",
-    "15 maanden",
-    "38,0 maanden"
-   ],
-   "kerngetallen": [
-    "9.8"
-   ],
-   "getallen": [
-    "24",
-    "412",
-    "9.8",
-    "95",
-    "9",
-    "11.6",
-    "5.3",
-    "15",
-    "166",
-    "4332",
-    "67.1",
-    "38",
-    "8.6",
-    "5.2"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2024.08.019",
-    "url": "https://doi.org/10.1016/j.jvir.2024.08.019",
-    "titel": "Comparison of Clinical Characteristics and Outcomes of Patients with Breast Cancer and Liver Metastases Who Have or Have Not Undergone Radioembolization.",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 4332
-   },
    "niet_in_abstract": [
-    "9.8"
+    "44",
+    "95"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "32976cc7ec",
+   "id": "8147e6b85c",
    "kaart": "bc-lever",
-   "regel": 4,
-   "tekst_nl": "Trans-arteriële chemo-embolisatie met mitomycine-C, de grootste serie (208 patiënten, 1068 procedures, Frankfurt): objectieve respons slechts 13% met ziektecontrole 63,5%; mediane overleving 18,5 maanden voor de hele groep, maar 13,3 maanden met mitomycine-C alleen, 11 maanden met gemcitabine alleen en 24,8 maanden met de combinatie. De verdeling over die drie protocollen was niet gerandomiseerd en er was geen controlegroep (Vogl et al., Eur Radiol 2010).",
-   "tekst_en": "Transarterial chemoembolisation with mitomycin C, the largest series (208 patients, 1068 procedures, Frankfurt): objective response of only 13% with disease control 63.5%; median survival 18.5 months for the whole group, but 13.3 months with mitomycin C alone, 11 months with gemcitabine alone and 24.8 months with the combination. Allocation across those three protocols was not randomised and there was no control group (Vogl et al., Eur Radiol 2010).",
+   "regel": 1,
+   "tekst_nl": "Radio-embolisatie: mediane overleving 10,7 maanden in het prospectieve CIRT-register (47 patiënten; Arnold et al., CVIR Oncology 2026) en 9,8 maanden in een meta-analyse van 412 patiënten (Liu et al., Front Oncol 2022).",
+   "tekst_en": "Radioembolisation: median survival 10.7 months in the prospective CIRT registry (47 patients; Arnold et al., CVIR Oncology 2026) and 9.8 months in a meta-analysis of 412 patients (Liu et al., Front Oncol 2022).",
+   "soort": "overleving",
+   "tijdstip": [
+    "10,7 maanden",
+    "9,8 maanden"
+   ],
+   "kerngetallen": [
+    "10.7",
+    "9.8"
+   ],
+   "getallen": [
+    "10.7",
+    "47",
+    "9.8",
+    "412"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3389/fonc.2022.887653",
+    "url": "https://doi.org/10.3389/fonc.2022.887653",
+    "titel": "Selective internal radiation therapy of metastatic breast cancer to the liver: A meta-analysis.",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 412
+   },
+   "niet_in_abstract": [
+    "10.7"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "8d84455572",
+   "kaart": "bc-lever",
+   "regel": 2,
+   "tekst_nl": "Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van hetzelfde centrum (Eichler et al., Eur J Radiol 2013) en 7 maanden in twee onafhankelijke centra (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017).",
+   "tekst_en": "Transarterial chemotherapy: median survival 18.5 months in a non-randomised series (208 patients; Vogl et al., Eur Radiol 2010), but 10.2 months in the prospective phase 2 study from the same centre (Eichler et al., Eur J Radiol 2013) and 7 months in two independent centres (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017).",
    "soort": "overleving",
    "tijdstip": [
     "18,5 maanden",
-    "13,3 maanden",
-    "11 maanden",
-    "24,8 maanden"
+    "10,2 maanden",
+    "7 maanden"
    ],
    "kerngetallen": [
-    "13",
-    "13.3"
+    "10.2",
+    "7"
    ],
    "getallen": [
-    "208",
-    "1068",
-    "13",
-    "63.5",
     "18.5",
-    "13.3",
-    "11",
-    "24.8"
+    "208",
+    "10.2",
+    "2",
+    "7"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00330-009-1525-0",
-    "url": "https://link.springer.com/article/10.1007/s00330-009-1525-0",
-    "titel": "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabine for liver metastases in breast cancer",
+    "sleutel": "link.springer.com/article/10.1007/s10549-007-9707-4",
+    "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
+    "titel": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of breast cancer",
     "lijst": "core",
-    "opzet": "rct",
-    "n": 208
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "6ccdfac25f",
-   "kaart": "bc-lever",
-   "regel": 5,
-   "tekst_nl": "Datzelfde centrum vond in een prospectieve fase 2-studie met afbreekbare zetmeelmicrosferen bij 43 patiënten veel slechtere uitkomsten: objectieve respons 7%, ziektecontrole 44%, mediane progressievrije overleving 3,3 maanden en mediane overleving 10,2 maanden (Eichler et al., Eur J Radiol 2013). Het verschil tussen de retrospectieve en de prospectieve serie van dezelfde groep is het duidelijkste signaal van selectiebias in deze literatuur.",
-   "tekst_en": "The same centre found much worse outcomes in a prospective phase 2 study with degradable starch microspheres in 43 patients: objective response 7%, disease control 44%, median progression-free survival 3.3 months and median survival 10.2 months (Eichler et al., Eur J Radiol 2013). The gap between the retrospective and the prospective series from the same group is the clearest signal of selection bias in this literature.",
-   "soort": "overleving",
-   "tijdstip": [
-    "3,3 maanden",
-    "10,2 maanden"
-   ],
-   "kerngetallen": [
-    "2",
-    "7",
-    "10.2"
-   ],
-   "getallen": [
-    "2",
-    "43",
-    "7",
-    "44",
-    "3.3",
-    "10.2"
-   ],
-   "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/24055389",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/",
-    "titel": "Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with liver metastases of breast cancer",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 43
+    "opzet": "retro",
+    "n": 30
    },
    "niet_in_abstract": [
-    "7"
+    "10.2"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "bb0e6f8d7c",
+   "id": "97678e8fb5",
    "kaart": "bc-lever",
-   "regel": 6,
-   "tekst_nl": "Onafhankelijke replicatie ontbreekt en wijst de andere kant op. In Leuven (30 patiënten, mitomycine-C 12 mg elke 4 weken intra-arterieel) was de lokale respons 33%, de mediane progressievrije overleving 3 maanden en de mediane overleving 7 maanden, met trombopenie bij 67% en leukopenie bij 40% (Maes et al., Breast Cancer Res Treat 2008). In Essen (70 patiënten, overwegend mitomycine met 5-FU) was de respons 20,0% en de mediane overleving eveneens 7 maanden (Tewes et al., J Cancer Res Clin Oncol 2017).",
-   "tekst_en": "Independent replication is absent and points the other way. In Leuven (30 patients, mitomycin C 12 mg every 4 weeks intra-arterially), local response was 33%, median progression-free survival 3 months and median survival 7 months, with thrombocytopenia in 67% and leukopenia in 40% (Maes et al., Breast Cancer Res Treat 2008). In Essen (70 patients, predominantly mitomycin with 5-FU), response was 20.0% and median survival likewise 7 months (Tewes et al., J Cancer Res Clin Oncol 2017).",
+   "regel": 3,
+   "tekst_nl": "Intra-arteriële behandelingen samen (26 studies, 1266 patiënten): gepoolde respons 49% na radio-embolisatie, 34% na chemo-embolisatie en 19% na chemo-infusie; mediane overleving na chemo-embolisatie 4,6 tot 47,0 maanden (Aarts et al., Cardiovasc Intervent Radiol 2021).",
+   "tekst_en": "Intra-arterial treatments combined (26 studies, 1266 patients): pooled response 49% after radioembolisation, 34% after chemoembolisation and 19% after chemo-infusion; median survival after chemoembolisation 4.6 to 47.0 months (Aarts et al., Cardiovasc Intervent Radiol 2021).",
    "soort": "overleving",
    "tijdstip": [
-    "4 weken",
-    "3 maanden",
-    "7 maanden",
-    "7 maanden"
-   ],
-   "kerngetallen": [
-    "7",
-    "7"
-   ],
-   "getallen": [
-    "30",
-    "12",
-    "4",
-    "33",
-    "3",
-    "7",
-    "67",
-    "40",
-    "70",
-    "5",
-    "20",
-    "7"
-   ],
-   "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00432-017-2462-y",
-    "url": "https://link.springer.com/article/10.1007/s00432-017-2462-y",
-    "titel": "Hepatic arterial infusion chemotherapy for extensive liver metastases of breast cancer: efficacy, safety and prognostic parameters",
-    "lijst": "core",
-    "opzet": "retro",
-    "n": 100
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "3b414053e9",
-   "kaart": "bc-lever",
-   "regel": 7,
-   "tekst_nl": "Een kleine directe vergelijking tussen chemo-embolisatie en radio-embolisatie bij deze ziekte (17 tegen 30 patiënten) gaf een mediane overleving van 4,6 maanden na chemo-embolisatie tegen 12,9 maanden na radio-embolisatie, niet significant, met meer bijwerkingen na chemo-embolisatie (71% tegen 44%; p=0,02). In de grootste vergelijking, een retrospectieve analyse van Amerikaanse elektronische dossiers (334 patiënten met radio-embolisatie tegen 84 met chemo-embolisatie, na een tot drie lijnen systemische therapie), was de mediane overleving 36 tegen 25 maanden (p=0,04), met meer bijwerkingen na chemo-embolisatie; tumorlast en de reden voor de keuze zijn daar niet bekend (J Clin Interv Radiol ISVIR 2025).",
-   "tekst_en": "A small direct comparison of chemoembolisation with radioembolisation in this disease (17 versus 30 patients) gave a median survival of 4.6 months after chemoembolisation versus 12.9 months after radioembolisation, not significant, with more adverse events after chemoembolisation (71% versus 44%; p=0.02). In the largest comparison, a retrospective analysis of US electronic records (334 patients with radioembolisation versus 84 with chemoembolisation, after one to three lines of systemic therapy), median survival was 36 versus 25 months (p=0.04), with more adverse events after chemoembolisation; tumour burden and the reason for the choice are not known there (J Clin Interv Radiol ISVIR 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "4,6 maanden",
-    "12,9 maanden",
-    "25 maanden"
-   ],
-   "kerngetallen": [
-    "4.6",
-    "12.9",
-    "36",
-    "25"
-   ],
-   "getallen": [
-    "17",
-    "30",
-    "4.6",
-    "12.9",
-    "71",
-    "44",
-    "0.02",
-    "334",
-    "84",
-    "36",
-    "25",
-    "0.04"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "930ba29b2f",
-   "kaart": "bc-lever",
-   "regel": 8,
-   "tekst_nl": "Meta-analyse van alle intra-arteriële behandelingen (26 studies, 1266 patiënten, geen enkele gerandomiseerd): gepoolde respons 49% na radio-embolisatie, 34% na chemo-embolisatie en 19% na chemo-infusie; mediane overleving 17,8 maanden na chemo-embolisatie met een spreiding van 4,6 tot 47,0 maanden. Die tienvoudige spreiding laat zien dat deze studies niet dezelfde grootheid schatten (Aarts et al., CVIR 2021).",
-   "tekst_en": "Meta-analysis of all intra-arterial therapies (26 studies, 1266 patients, none randomised): pooled response 49% after radioembolisation, 34% after chemoembolisation and 19% after chemo-infusion; median survival 17.8 months after chemoembolisation with a range of 4.6 to 47.0 months. That tenfold spread shows these studies are not estimating the same quantity (Aarts et al., CVIR 2021).",
-   "soort": "overleving",
-   "tijdstip": [
-    "17,8 maanden",
     "47,0 maanden"
    ],
    "kerngetallen": [
@@ -8467,7 +8260,6 @@
     "49",
     "34",
     "19",
-    "17.8",
     "4.6",
     "47"
    ],
@@ -8483,38 +8275,21 @@
    "status": "geverifieerd"
   },
   {
-   "id": "7a90d71c7f",
+   "id": "79e9b2101f",
    "kaart": "bc-lever",
-   "regel": 9,
-   "tekst_nl": "Systematische review over alle modaliteiten (Rivera et al., Front Oncol 2021), met de expliciete vaststelling dat er geen gerandomiseerde studies werden gevonden: mediane overleving 45 maanden na resectie (23 studies, 751 patiënten), 38 maanden na RFA (6 studies, 186 patiënten), 19,6 maanden na chemo-embolisatie (8 studies, 362 patiënten), 11,5 maanden na radio-embolisatie (10 studies, 380 patiënten) en 11,3 maanden na hepatische arteriële infusie. Die volgorde weerspiegelt vooral patiëntselectie en niet de werkzaamheid van de techniek.",
-   "tekst_en": "Systematic review across all modalities (Rivera et al., Front Oncol 2021), with the explicit finding that no randomised studies were identified: median survival 45 months after resection (23 studies, 751 patients), 38 months after RFA (6 studies, 186 patients), 19.6 months after chemoembolisation (8 studies, 362 patients), 11.5 months after radioembolisation (10 studies, 380 patients) and 11.3 months after hepatic arterial infusion. That ordering reflects patient selection rather than the efficacy of the techniques.",
+   "regel": 4,
+   "tekst_nl": "Selectie bepaalt de getallen: mediane overleving 45 maanden na resectie, 38 na RFA, 19,6 na chemo-embolisatie en 11,5 na radio-embolisatie, met een lagere ziektelast bij resectie en RFA (Rivera et al., Front Oncol 2021).",
+   "tekst_en": "Selection drives the numbers: median survival 45 months after resection, 38 after RFA, 19.6 after chemoembolisation and 11.5 after radioembolisation, with lower disease burden in resection and RFA (Rivera et al., Front Oncol 2021).",
    "soort": "overleving",
    "tijdstip": [
-    "45 maanden",
-    "38 maanden",
-    "19,6 maanden",
-    "11,5 maanden"
+    "45 maanden"
    ],
-   "kerngetallen": [
+   "kerngetallen": [],
+   "getallen": [
     "45",
     "38",
     "19.6",
     "11.5"
-   ],
-   "getallen": [
-    "45",
-    "23",
-    "751",
-    "38",
-    "6",
-    "186",
-    "19.6",
-    "8",
-    "362",
-    "11.5",
-    "10",
-    "380",
-    "11.3"
    ],
    "bron": {
     "sleutel": "frontiersin.org/journals/oncology/articles/10.3389/fonc.2021.643383/full",
@@ -8527,29 +8302,35 @@
    "status": "geen_abstract"
   },
   {
-   "id": "af5ce4d39b",
+   "id": "05e3404ce2",
    "kaart": "bc-lever",
-   "regel": 10,
-   "tekst_nl": "De maatstaf is verschoven: in DESTINY-Breast09 (1157 patiënten) haalde eerstelijns systemische therapie bij HER2-positieve ziekte een mediane progressievrije overleving van 40,7 tegen 26,9 maanden (HR 0,56; p&lt;0,00001). Die 40,7 maanden overtreft de mediane tótale overleving van elke trans-arteriële serie op deze kaart.",
-   "tekst_en": "The benchmark has shifted: in DESTINY-Breast09 (1157 patients), first-line systemic therapy in HER2-positive disease achieved a median progression-free survival of 40.7 versus 26.9 months (HR 0.56; p&lt;0.00001). Those 40.7 months exceed the median overall survival of every transarterial series on this card.",
-   "soort": "overleving",
-   "tijdstip": [
-    "26,9 maanden",
-    "40,7 maanden"
-   ],
+   "regel": 5,
+   "tekst_nl": "Veiligheid: na radio-embolisatie graad 3 of hogere toxiciteit bij 10% of minder, met 2 van 81 patiënten overleden aan stralingsgeïnduceerde leverziekte (Fendler et al., J Nucl Med 2016); na intra-arterieel mitomycine-C trombopenie bij 67% (Maes et al., Breast Cancer Res Treat 2008).",
+   "tekst_en": "Safety: after radioembolisation grade 3 or higher toxicity in 10% or less, with 2 of 81 patients dying of radioembolisation-induced liver disease (Fendler et al., J Nucl Med 2016); after intra-arterial mitomycin C thrombocytopenia in 67% (Maes et al., Breast Cancer Res Treat 2008).",
+   "soort": "veiligheid",
+   "tijdstip": [],
    "kerngetallen": [
-    "40.7",
-    "26.9"
+    "10"
    ],
    "getallen": [
-    "1157",
-    "40.7",
-    "26.9",
-    "0.56",
-    "0.00001",
-    "40.7"
+    "3",
+    "10",
+    "2",
+    "81",
+    "67"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s10549-007-9707-4",
+    "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
+    "titel": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of breast cancer",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 30
+   },
+   "niet_in_abstract": [
+    "10"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "ba7033f8f5",

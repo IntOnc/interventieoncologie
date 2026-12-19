@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1985,
+  "paren": 1973,
   "nl_en_verschil": 20,
   "publicaties": 901,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 293,
-  "regels": 316,
-  "regels_geen_abstract": 57,
-  "regels_bron_onbekend": 87,
+  "regels": 311,
+  "regels_geen_abstract": 56,
+  "regels_bron_onbekend": 84,
   "regels_zonder_getal": 15,
-  "regels_geverifieerd": 111,
-  "regels_niet_herleid": 46
+  "regels_geverifieerd": 108,
+  "regels_niet_herleid": 48
  },
  "bevindingen": [
   {
@@ -2500,49 +2500,53 @@
    "van": 25
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "bc-lever",
    "veld": "results[0]",
-   "id": "552904309a",
-   "tekst": "Thermale ablatie (46 patiënten, 80 metastasen, Royal Marsden): primaire techniekeffectiviteit 95% en secundair 99%, lokale progressie bij 20% van de tumoren, me"
+   "id": "db774fd30d",
+   "bron": "Stereotactic Radiofrequency Ablation of Breast Cancer Liver Metastases: Short- and Long-Te",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33825059/",
+   "niet_in_abstract": [
+    "44",
+    "95"
+   ],
+   "tekst": "Thermale ablatie: techniekeffectiviteit 95% (99% na herhaling), lokale progressie bij 20% van de tumoren en mediane overleving 44 maanden (46 patiënten; Ahmed et al., Cancers 2026); in Innsbruck media"
   },
   {
    "soort": "regel_getal",
    "kaart": "bc-lever",
-   "veld": "results[3]",
-   "id": "67e65d472e",
-   "bron": "Comparison of Clinical Characteristics and Outcomes of Patients with Breast Cancer and Liv",
-   "url": "https://doi.org/10.1016/j.jvir.2024.08.019",
+   "veld": "results[1]",
+   "id": "8147e6b85c",
+   "bron": "Selective internal radiation therapy of metastatic breast cancer to the liver: A meta-anal",
+   "url": "https://doi.org/10.3389/fonc.2022.887653",
    "niet_in_abstract": [
-    "9.8"
+    "10.7"
    ],
-   "tekst": "In een meta-analyse van 24 studies (412 patiënten) was de mediane overleving na radio-embolisatie 9,8 maanden (95%-BI 9,0 tot 11,6), met 5,3 maanden bij bijkomende extrahepatische metastasen tegen 15 "
+   "tekst": "Radio-embolisatie: mediane overleving 10,7 maanden in het prospectieve CIRT-register (47 patiënten; Arnold et al., CVIR Oncology 2026) en 9,8 maanden in een meta-analyse van 412 patiënten (Liu et al.,"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bc-lever",
+   "veld": "results[2]",
+   "id": "8d84455572",
+   "bron": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of",
+   "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
+   "niet_in_abstract": [
+    "10.2"
+   ],
+   "tekst": "Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van h"
   },
   {
    "soort": "regel_getal",
    "kaart": "bc-lever",
    "veld": "results[5]",
-   "id": "6ccdfac25f",
-   "bron": "Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with l",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/",
+   "id": "05e3404ce2",
+   "bron": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of",
+   "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
    "niet_in_abstract": [
-    "7"
+    "10"
    ],
-   "tekst": "Datzelfde centrum vond in een prospectieve fase 2-studie met afbreekbare zetmeelmicrosferen bij 43 patiënten veel slechtere uitkomsten: objectieve respons 7%, ziektecontrole 44%, mediane progressievri"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "bc-lever",
-   "veld": "results[7]",
-   "id": "3b414053e9",
-   "tekst": "Een kleine directe vergelijking tussen chemo-embolisatie en radio-embolisatie bij deze ziekte (17 tegen 30 patiënten) gaf een mediane overleving van 4,6 maanden"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "bc-lever",
-   "veld": "results[10]",
-   "id": "af5ce4d39b",
-   "tekst": "De maatstaf is verschoven: in DESTINY-Breast09 (1157 patiënten) haalde eerstelijns systemische therapie bij HER2-positieve ziekte een mediane progressievrije ov"
+   "tekst": "Veiligheid: na radio-embolisatie graad 3 of hogere toxiciteit bij 10% of minder, met 2 van 81 patiënten overleden aan stralingsgeïnduceerde leverziekte (Fendler et al., J Nucl Med 2016); na intra-arte"
   },
   {
    "soort": "samenvatting_getal",
