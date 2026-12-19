@@ -294,7 +294,7 @@ indicatie (`res_groepen`, met `kort` als tabnaam en `regels`: lijst van `{"m": m
 voordelen (`sterk`); Richtlijnen; Literatuur ingeklapt. Alternatieven en de richtlijnen bovenaan worden niet getoond.
 Per vergelijking is `vgl_sam` in een groep een object met vaste regels: `o` overleving, `p` progressievrije overleving
 (alleen als dat het eindpunt is), `l` lokale controle, `b` belasting en kosten (opname, complicaties, kosten; hier hoort
-de winst voor patiënt en zorg, en ook een nadeel zoals heropnames), `n` korte noot over de bewijskracht. `sterk.kort`
+de winst voor patiënt en zorg, en ook een nadeel zoals heropnames), `n` korte noot over de bewijskracht, en `k`: de conclusie in één zin, die altijd zichtbaar is (de rest klapt uit). Alle indicaties staan onder elkaar, zonder tabs. `sterk.kort`
 is een lijst van hooguit drie `[trefwoord, halve zin]` die direct onder de kernboodschap staat; de volledige punten
 staan achter "onderbouwing". De eerste alinea van `bl` is één korte zin.
 `naam_kort` (bijvoorbeeld "Longablatie") is de naam in de titels van de vergelijkingen ("Longablatie vs. chirurgie").

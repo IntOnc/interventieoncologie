@@ -718,6 +718,13 @@
   @media(min-width:760px){.lay2 .vgldl{display:grid;grid-template-columns:190px minmax(0,1fr)} .lay2 .vgldl dt{padding:10px 0;border-bottom:1px solid var(--line)} .lay2 .vgldl dd{padding:9px 0}}
   .lay2 .vglres{border-top:0;margin:2px 0 0} .lay2 .vglnoot{margin:8px 0 2px}
   .lay2 .resnoot{margin-top:22px;padding-top:10px;border-top:1px solid var(--line)}
+  .lay2 .resgroep{margin:0 0 26px} .lay2 .rg-kop{font-size:16.5px;margin:4px 0 0;padding-bottom:6px;border-bottom:2px solid var(--brand)}
+  .rg-vglkop{margin:14px 0 4px}
+  .vglklap{border-bottom:1px solid var(--line)} .vglklap summary{list-style:none;cursor:pointer;padding:9px 26px 9px 0;position:relative;display:block}
+  .vglklap summary::-webkit-details-marker{display:none}
+  .vglklap summary::after{content:'';position:absolute;right:6px;top:16px;width:7px;height:7px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(45deg)} .vglklap[open] summary::after{transform:rotate(225deg);top:19px}
+  .vk-t{display:block;font-size:14px;font-weight:700;color:var(--ink)} .vk-k{display:block;font-size:13.5px;line-height:1.5;color:#38495a;margin-top:1px}
+  .vk-in{padding:0 0 10px} .vk-in .vgldl dd:last-of-type{border-bottom:0}
   .regels{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--line)}
   .regels li{padding:8px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline}
   .regels .rg-m{font-size:14px;color:#22323f} .regels .rg-g{font-size:15px;font-weight:700;color:var(--ink);text-align:right}
@@ -19656,11 +19663,13 @@ const __INGEBAKKEN__ = {
         "o": "Colorectale longmetastasen: 5-jaarsoverleving 80% in beide groepen (Karam et al.). Geen verschil tussen ablatie, sublobaire resectie en SBRT bij 511 patiënten (Chest 2024).",
         "l": "Geen verschil met sublobaire resectie; minder lokale progressie na SBRT (HR 0,26; Chest 2024).",
         "b": "<span class=\"irplus\">Opname 2,6 tegen 5,1 dagen</span> (Karam et al.).",
-        "n": "Observationele studies met correctie voor verschillen tussen de groepen."
+        "n": "Observationele studies met correctie voor verschillen tussen de groepen.",
+        "k": "Gelijke 5-jaarsoverleving bij colorectale metastasen (80%), met <span class=\"irplus\">een half zo lange opname</span>."
        },
        "ablatie+systemisch|systemisch": {
         "o": "Langere overleving na toevoeging van ablatie bij longmetastasen van HCC onder lenvatinib (HR 0,60; Li et al. 2026).",
-        "n": "Niet gerandomiseerd."
+        "n": "Niet gerandomiseerd.",
+        "k": "Langere overleving bij longmetastasen van HCC onder lenvatinib (HR 0,60); niet gerandomiseerd."
        }
       },
       "kort": "Longmetastasen",
@@ -19699,19 +19708,22 @@ const __INGEBAKKEN__ = {
         "o": "Geen verschil over 1 tot 5 jaar in de ene meta-analyse (Chan et al.); slechter dan sublobaire resectie in de andere (HR 1,23; Li et al. 2022). Onder 1 cm geen verschil met wigresectie (Yim et al.).",
         "l": "Meer lokaal recidief na ablatie: 25,4% tegen 5,0% (Li et al. 2022).",
         "b": "<span class=\"irplus\">Opname bijna 6 dagen korter</span> bij vergelijkbare complicaties (Li et al. 2022); <span class=\"irplus\">eerstejaarskosten ongeveer de helft</span> (Mukherjee et al.).",
-        "n": "Alleen observationele studies; ablatie gaat vaker naar oudere en kwetsbaardere patiënten."
+        "n": "Alleen observationele studies; ablatie gaat vaker naar oudere en kwetsbaardere patiënten.",
+        "k": "Overleving wisselend en meer lokaal recidief (25,4% tegen 5,0%); <span class=\"irplus\">kortere opname en ongeveer de helft van de kosten</span>."
        },
        "ablatie|radiotherapie": {
         "o": "Gelijk in een meta-analyse (HR 1,03; Chen et al.) en in één analyse van de National Cancer Database (Uhlig et al.); slechter in een andere (Baine et al.).",
         "l": "Minder lokale progressie na SBRT: na 1 jaar 4% tegen 11% (indirecte vergelijking; Laeseke et al.). SBRT is beter boven 2 cm (Chen et al.).",
         "b": "<span class=\"irplus\">Eerstejaarskosten ruim een vijfde lager</span> (Mukherjee et al.) en <span class=\"irplus\">een biopt in dezelfde sessie</span>. Wel meer heropnames na ablatie: 3,7% tegen 0,2% (Uhlig et al.).",
-        "n": "Geen gerandomiseerde vergelijking."
+        "n": "Geen gerandomiseerde vergelijking.",
+        "k": "Gelijke overleving (HR 1,03); SBRT geeft minder lokale progressie en is beter boven 2 cm."
        },
        "ablatie+systemisch|systemisch": {
         "p": "<span class=\"irplus\">10,3 tegen 4,9 maanden</span> met chemotherapie (Wei et al.) en <span class=\"irplus\">26,7 tegen 11,7 maanden</span> met immunotherapie bij oligo-residuele ziekte (BOOSTER).",
         "o": "Nog onrijp; in BOOSTER alleen een trend.",
         "b": "Geen verschil in bijwerkingen (Wei et al.).",
-        "n": "Twee gerandomiseerde studies bij gevorderd NSCLC."
+        "n": "Twee gerandomiseerde studies bij gevorderd NSCLC.",
+        "k": "<span class=\"irplus\">Progressievrije overleving ruim verdubbeld</span> in twee RCT's bij gevorderd NSCLC; winst in overleving nog onrijp."
        }
       },
       "kort": "Primair NSCLC",
@@ -19764,11 +19776,6 @@ const __INGEBAKKEN__ = {
         "m": "Meer lokaal recidief bij een marge onder 2 mm",
         "g": "",
         "b": "MLCSG-0802 (Hasegawa et al., J Vasc Interv Radiol 2022)"
-       },
-       {
-        "m": "Colorectaal: lokale progressie na 3 jaar bij KRAS-mutatie",
-        "g": "25% vs 15%",
-        "b": "Ook bij een diameter van 2 cm of meer (Fan et al., Int J Surg 2025)"
        }
       ]
      }
@@ -20587,11 +20594,13 @@ const __INGEBAKKEN__ = {
         "o": "Colorectal lung metastases: 5-year survival 80% in both groups (Karam et al.). No difference between ablation, sublobar resection and SBRT in 511 patients (Chest 2024).",
         "l": "No difference from sublobar resection; less local progression after SBRT (HR 0.26; Chest 2024).",
         "b": "<span class=\"irplus\">Stay 2.6 versus 5.1 days</span> (Karam et al.).",
-        "n": "Observational studies adjusted for differences between groups."
+        "n": "Observational studies adjusted for differences between groups.",
+        "k": "Equal 5-year survival in colorectal metastases (80%), with <span class=\"irplus\">a hospital stay half as long</span>."
        },
        "ablatie+systemisch|systemisch": {
         "o": "Longer survival with added ablation in lung metastases from HCC on lenvatinib (HR 0.60; Li et al. 2026).",
-        "n": "Non-randomised."
+        "n": "Non-randomised.",
+        "k": "Longer survival in lung metastases from HCC on lenvatinib (HR 0.60); non-randomised."
        }
       },
       "kort": "Lung metastases",
@@ -20630,19 +20639,22 @@ const __INGEBAKKEN__ = {
         "o": "No difference over 1 to 5 years in one meta-analysis (Chan et al.); worse than sublobar resection in the other (HR 1.23; Li et al. 2022). Below 1 cm no difference from wedge resection (Yim et al.).",
         "l": "More local recurrence after ablation: 25.4% versus 5.0% (Li et al. 2022).",
         "b": "<span class=\"irplus\">Stay almost 6 days shorter</span> with similar complications (Li et al. 2022); <span class=\"irplus\">first-year costs about half</span> (Mukherjee et al.).",
-        "n": "Observational studies only; older and frailer patients are more often ablated."
+        "n": "Observational studies only; older and frailer patients are more often ablated.",
+        "k": "Mixed survival results and more local recurrence (25.4% versus 5.0%); <span class=\"irplus\">shorter stay and about half the cost</span>."
        },
        "ablatie|radiotherapie": {
         "o": "Equal in a meta-analysis (HR 1.03; Chen et al.) and in one National Cancer Database analysis (Uhlig et al.); worse in another (Baine et al.).",
         "l": "Less local progression after SBRT: at 1 year 4% versus 11% (indirect comparison; Laeseke et al.). SBRT is better above 2 cm (Chen et al.).",
         "b": "<span class=\"irplus\">First-year costs over a fifth lower</span> (Mukherjee et al.) and <span class=\"irplus\">a biopsy in the same session</span>. More readmissions after ablation, however: 3.7% versus 0.2% (Uhlig et al.).",
-        "n": "No randomised comparison."
+        "n": "No randomised comparison.",
+        "k": "Equal survival (HR 1.03); SBRT gives less local progression and is better above 2 cm."
        },
        "ablatie+systemisch|systemisch": {
         "p": "<span class=\"irplus\">10.3 versus 4.9 months</span> with chemotherapy (Wei et al.) and <span class=\"irplus\">26.7 versus 11.7 months</span> with immunotherapy in oligo-residual disease (BOOSTER).",
         "o": "Still immature; only a trend in BOOSTER.",
         "b": "No difference in adverse events (Wei et al.).",
-        "n": "Two randomised trials in advanced NSCLC."
+        "n": "Two randomised trials in advanced NSCLC.",
+        "k": "<span class=\"irplus\">Progression-free survival more than doubled</span> in two RCTs in advanced NSCLC; survival gain still immature."
        }
       },
       "kort": "Primary NSCLC",
@@ -20695,11 +20707,6 @@ const __INGEBAKKEN__ = {
         "m": "More local recurrence with a margin below 2 mm",
         "g": "",
         "b": "MLCSG-0802 (Hasegawa et al., J Vasc Interv Radiol 2022)"
-       },
-       {
-        "m": "Colorectal: 3-year local progression with KRAS mutation",
-        "g": "25% vs 15%",
-        "b": "Also with a diameter of 2 cm or more (Fan et al., Int J Surg 2025)"
        }
       ]
      }
@@ -42232,8 +42239,16 @@ const VGL_MAX=2, vglOpen={};
 // Resultaten per indicatie (res_groepen): eerst de eigen uitkomsten, dan per vergelijking alleen de studies van die indicatie
 function themaHTML(x){ const m=String(x).match(/^\s*<b>([^<]{2,60})<\/b>\s*:?\s*([\s\S]*)$/);
   return m?`<li class="thema"><span class="th-k">${m[1]}</span><span class="th-t">${refLinks(m[2].charAt(0).toUpperCase()+m[2].slice(1))}</span></li>`:`<li class="thema"><span class="th-t">${refLinks(x)}</span></li>`; }
+const vglDet={};
 function vglBlokHTML(n,groep,sam,d){
   const MAXV=(d.lay===2&&sam)?0:VGL_MAX;
+  if(d.lay===2&&sam){
+    const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9, its=groep.items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
+    const obj=typeof sam!=='string', kort=obj?(sam.k||''):sam, id=encodeURIComponent(n);
+    const rijen=obj?`<dl class="vgldl">${[['o',NE('Overleving','Survival')],['p',NE('Progressievrije overleving','Progression-free survival')],['l',NE('Lokale controle','Local control')],['b',NE('Belasting en kosten','Burden and cost')]].filter(([k])=>sam[k]).map(([k,lab])=>`<dt>${lab}</dt><dd>${refLinks(sam[k])}</dd>`).join('')}</dl>${sam.n?`<p class="vglnoot">${refLinks(sam.n)}</p>`:''}`:'';
+    return `<details class="vglklap" data-g="${n.replace(/"/g,'')}" ${vglDet[n]?'open':''} ontoggle="vglDet[decodeURIComponent('${id}')]=this.open"><summary><span class="vk-t">${hesc(vglTitel(groep.v))}</span><span class="vk-k">${refLinks(kort)}</span></summary>
+      <div class="vk-in">${rijen}<div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
+      <ul class="vglres">${vglOpen[n]?its.map(x=>vglResRegel(x.p,x.v,d,false)).join(''):''}<li class="vr-meer"><button class="meerlink" data-g="${id}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderResGroepen()">${vglOpen[n]?NE('verberg studies','hide studies'):NE(`toon ${its.length} ${its.length===1?'studie':'studies'}`,`show ${its.length} ${its.length===1?'study':'studies'}`)}</button></li></ul></div></details>`; }
   const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
   const its=groep.items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
   return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${hesc(vglTitel(groep.v))}</div><div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
@@ -42277,13 +42292,13 @@ function renderResGroepen(){
     (alle[gid][n]=alle[gid][n]||{v:v,items:[]}).items.push({p:p,k:k,v:v}); }));
   const lay2=CARDS[current][lang].lay===2;
   if(lay2&&!RG.some(r=>r.id===resTab[current])) resTab[current]=RG[0].id;
-  const tabs=lay2?`<div class="restabs" role="tablist">${RG.map(r=>`<button type="button" role="tab" aria-selected="${r.id===resTab[current]}" class="${r.id===resTab[current]?'aan':''}" onclick="resTab[current]='${r.id}';renderResGroepen()">${r.kort||r.titel}</button>`).join('')}</div>`:'';
-  box.innerHTML=tabs+RG.filter(r=>!lay2||r.id===resTab[current]).map(r=>{
+  const tabs=(lay2&&d.res_tabs)?`<div class="restabs" role="tablist">${RG.map(r=>`<button type="button" role="tab" aria-selected="${r.id===resTab[current]}" class="${r.id===resTab[current]?'aan':''}" onclick="resTab[current]='${r.id}';renderResGroepen()">${r.kort||r.titel}</button>`).join('')}</div>`:'';
+  box.innerHTML=tabs+RG.filter(r=>!(lay2&&d.res_tabs)||r.id===resTab[current]).map(r=>{
     const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
     const res=(lay2&&r.regels)?'':(r.results||[]).map(themaHTML).join('');
-    const regels=(lay2&&r.regels)?`<div class="vglpaar rg-eigen">${r.id==='alg'?r.titel:NE('Uitkomsten van ','Outcomes of ')+(d.naam_kort||'').toLowerCase()}</div><ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
+    const regels=(lay2&&r.regels)?`<ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
     const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
-    return `<div class="resgroep">${lay2?'':`<h5 class="rg-kop">${r.titel}</h5>`}${regels}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
+    return `<div class="resgroep"><h5 class="rg-kop">${r.titel}</h5>${regels}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${lay2?`<div class="minikop rg-vglkop">${NE('Vergeleken met andere behandelingen','Compared with other treatments')}</div>`:''}${vgl}</div>`:''}</div>`; }).join('')
     + (d.res_noot?`<p class="resnoot">${refLinks(d.res_noot)}</p>`:'') + (VGL&&!lay2?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
   document.getElementById('sec-vgl').style.display='none';
   document.getElementById('c-res').innerHTML=''; const rk=document.getElementById('c-reskop'); rk.style.display='none';
