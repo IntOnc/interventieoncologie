@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1124,
+  "totaal": 1125,
   "per_prioriteit": {
    "1": 72,
    "2": 801,
-   "3": 251
+   "3": 252
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 93,
    "nl_en_verschil": 16,
    "belasting_invullen": 40,
-   "bron_koppelen": 104,
+   "bron_koppelen": 106,
    "getal_toevoegen": 28,
-   "verouderd": 5
+   "verouderd": 4
   }
  },
  "taken": [
@@ -1274,7 +1274,7 @@
    "soort": "getal_herleiden",
    "kaart": "urineweg-drainage",
    "wat": "Resultaatregel: ['34.7'] staat niet in het abstract van 'Predicting the failure of retrograde ureteral stent insertion for managing malignant urete'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
+   "veld": "results[4]",
    "url": "https://www.spandidos-publications.com/10.3892/ol.2015.3961",
    "uitkomst": "f2efcd68d0"
   },
@@ -11673,12 +11673,28 @@
    "veld": "results[0]"
   },
   {
+   "id": "96de91cf9c",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een systematische review van 25 directe vergelijkingen (1864 patiënten) vond een technisch succes van 98,8% voor nefrostomie tegen 70,3% voor de retrograde sten",
+   "veld": "results[3]"
+  },
+  {
+   "id": "0106586547",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De breedste systematische review (82 studies, 8796 patiënten, nefrostomie en ureterstent) kwam uit op een gerapporteerde mediane overleving na interventie van o",
+   "veld": "results[6]"
+  },
+  {
    "id": "e80ef7ca24",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "urineweg-drainage",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij pyonefrose treedt septische shock op bij 7 tot 9% op het moment van de nefrostomie; onbehandelde geïnfecteerde obstructie kent een mortaliteit tot 19% (CIRS",
-   "veld": "results[5]"
+   "veld": "results[8]"
   },
   {
    "id": "57e3f877e1",
@@ -11686,7 +11702,7 @@
    "soort": "bron_koppelen",
    "kaart": "urineweg-drainage",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Overige majeure complicaties van nefrostomie (SIR-drempelwaarden): bloeding met transfusiebehoefte 4%, vaatletsel 1%, darmperforatie 1% en pleurale complicaties",
-   "veld": "results[6]"
+   "veld": "results[9]"
   },
   {
    "id": "dc1f134373",
@@ -11694,7 +11710,7 @@
    "soort": "bron_koppelen",
    "kaart": "urineweg-drainage",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nierfunctie herstelt vaak maar niet volledig: in een cohort van 62 patiënten verbeterde het creatinine bij 45,2% en het ureum bij 50,0%, maar bleef de waarde va",
-   "veld": "results[7]"
+   "veld": "results[11]"
   },
   {
    "id": "29b9a8b488",
@@ -12646,13 +12662,6 @@
    "soort": "verouderd",
    "kaart": "ect-wervel",
    "wat": "Nieuwste publicatie is 15 maanden oud (202509)."
-  },
-  {
-   "id": "c870b752a4",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "urineweg-drainage",
-   "wat": "Nieuwste publicatie is 26 maanden oud (202410)."
   },
   {
    "id": "7de5023458",

@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 104,
+  "bron_onbekend": 106,
   "zonder_getal": 28,
-  "geen_abstract": 111,
+  "geen_abstract": 113,
   "niet_herleid": 19,
   "geverifieerd": 46
  },
@@ -5032,9 +5032,30 @@
    "status": "niet_herleid"
   },
   {
-   "id": "f2efcd68d0",
+   "id": "46cb64efcb",
    "kaart": "urineweg-drainage",
    "regel": 3,
+   "tekst_nl": "Een systematische review van 25 directe vergelijkingen (1864 patiënten) vond een technisch succes van 98,8% voor nefrostomie tegen 70,3% voor de retrograde stent, met conversie van stent naar nefrostomie bij gemiddeld 22,5%. Nierfunctieherstel, complicaties en kwaliteit van leven waren vergelijkbaar, opnameduur en kosten hoger na nefrostomie; door heterogeniteit werd niet gepoold (SIUJ 2023).",
+   "tekst_en": "A systematic review of 25 head-to-head comparisons (1864 patients) found technical success of 98.8% for nephrostomy versus 70.3% for the retrograde stent, with conversion from stent to nephrostomy in a mean of 22.5%. Renal function improvement, complications and quality of life were similar, length of stay and cost higher after nephrostomy; data were not pooled because of heterogeneity (SIUJ 2023).",
+   "soort": "opname",
+   "tijdstip": [],
+   "kerngetallen": [
+    "98.8",
+    "70.3"
+   ],
+   "getallen": [
+    "25",
+    "1864",
+    "98.8",
+    "70.3",
+    "22.5"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "f2efcd68d0",
+   "kaart": "urineweg-drainage",
+   "regel": 4,
    "tekst_nl": "Retrograde stentplaatsing mislukt vaak: bij 34,7% van 202 ureters in 164 patiënten met maligne obstructie, met ECOG 2 of hoger (66,7% falen), hydronefrose boven 30 mm (87,5% falen) en blaaswandinvasie als onafhankelijke voorspellers (Wang et al., Oncol Lett 2016). In een groter cohort van 284 patiënten was het faalpercentage per patiënt 14,1%, met graad 4-hydronefrose (HR 4,10) en blaasinvasie (HR 4,78) als voorspellers.",
    "tekst_en": "Retrograde stenting often fails: in 34.7% of 202 ureters in 164 patients with malignant obstruction, with ECOG 2 or higher (66.7% failure), hydronephrosis above 30 mm (87.5% failure) and bladder wall invasion as independent predictors (Wang et al., Oncol Lett 2016). In a larger cohort of 284 patients the per-patient failure rate was 14.1%, with grade 4 hydronephrosis (HR 4.10) and bladder invasion (HR 4.78) as predictors.",
    "soort": "pijn",
@@ -5072,7 +5093,7 @@
   {
    "id": "ef28f9f2b8",
    "kaart": "urineweg-drainage",
-   "regel": 4,
+   "regel": 5,
    "tekst_nl": "Systematische review van nefrostomie bij maligne obstructie (21 artikelen, 1674 patiënten): gemiddelde overleving na plaatsing 5,6 maanden (spreiding 2 tot 8,5), overlijden tijdens dezelfde opname bij gemiddeld 30,8% (spreiding 12,5 tot 70%), complicatiepercentage 7 tot 87%, en slechts ongeveer de helft van de patiënten bereikte een adequate kwaliteit van leven (New et al., J Clin Med 2021).",
    "tekst_en": "Systematic review of nephrostomy in malignant obstruction (21 articles, 1674 patients): mean survival after placement 5.6 months (range 2 to 8.5), death during the same admission in a mean of 30.8% (range 12.5 to 70%), complication rate 7 to 87%, and only about half of patients achieved an adequate quality of life (New et al., J Clin Med 2021).",
    "soort": "opname",
@@ -5106,9 +5127,56 @@
    "status": "geen_abstract"
   },
   {
+   "id": "0d9b7a5936",
+   "kaart": "urineweg-drainage",
+   "regel": 6,
+   "tekst_nl": "De breedste systematische review (82 studies, 8796 patiënten, nefrostomie en ureterstent) kwam uit op een gerapporteerde mediane overleving na interventie van ongeveer 11,7 maanden; de meeste studies zijn retrospectief, met heterogene maligniteiten en niet-gestandaardiseerde uitkomsten (BJUI Compass 2024).",
+   "tekst_en": "The broadest systematic review (82 studies, 8796 patients, nephrostomy and ureteric stent) arrived at an overall reported median survival after intervention of around 11.7 months; most studies are retrospective, with heterogeneous malignancies and non-standardised outcomes (BJUI Compass 2024).",
+   "soort": "overleving",
+   "tijdstip": [
+    "11,7 maanden"
+   ],
+   "kerngetallen": [
+    "11.7"
+   ],
+   "getallen": [
+    "82",
+    "8796",
+    "11.7"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "70b6162bf2",
+   "kaart": "urineweg-drainage",
+   "regel": 7,
+   "tekst_nl": "Drainage tegenover afzien ervan: in een prospectief cohort van 198 patiënten met gevorderd cervixcarcinoom (93 met drainage, 56 met een indicatie die afzagen) gaf drainage alleen op korte termijn een betere overleving; na 12 maanden en in kwaliteit van leven was er geen verschil. Niet gerandomiseerd, dus selectie kan meespelen (Lapitan et al., J Obstet Gynaecol Res 2011).",
+   "tekst_en": "Drainage versus no drainage: in a prospective cohort of 198 patients with advanced cervical cancer (93 drained, 56 who required drainage but declined), drainage gave better survival only in the short term; at 12 months and in quality of life there was no difference. Not randomised, so selection may play a role (Lapitan et al., J Obstet Gynaecol Res 2011).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "12 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "198",
+    "93",
+    "56",
+    "12"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1111/j.1447-0756.2010.01486.x",
+    "url": "https://doi.org/10.1111/j.1447-0756.2010.01486.x",
+    "titel": "Impact of palliative urinary diversion by percutaneous nephrostomy drainage and ureteral stenting among patients with advanced cervical cancer and obstructive uropathy: a prospective cohort",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 198
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "8b1a19da5b",
    "kaart": "urineweg-drainage",
-   "regel": 5,
+   "regel": 8,
    "tekst_nl": "Bij pyonefrose treedt septische shock op bij 7 tot 9% op het moment van de nefrostomie; onbehandelde geïnfecteerde obstructie kent een mortaliteit tot 19% (CIRSE 2026).",
    "tekst_en": "In pyonephrosis, septic shock occurs in 7 to 9% at the time of nephrostomy; untreated infected obstruction carries a mortality of up to 19% (CIRSE 2026).",
    "soort": "veiligheid",
@@ -5127,7 +5195,7 @@
   {
    "id": "c5a935661b",
    "kaart": "urineweg-drainage",
-   "regel": 6,
+   "regel": 9,
    "tekst_nl": "Overige majeure complicaties van nefrostomie (SIR-drempelwaarden): bloeding met transfusiebehoefte 4%, vaatletsel 1%, darmperforatie 1% en pleurale complicaties 1%; niet-doelorgaanpunctie komt bij 0,1 tot 0,2% voor en de mortaliteit binnen 30 dagen is 0,192%.",
    "tekst_en": "Other major complications of nephrostomy (SIR thresholds): haemorrhage requiring transfusion 4%, vascular injury 1%, bowel transgression 1% and pleural complications 1%; non-target organ puncture occurs in 0.1 to 0.2% and 30-day mortality is 0.192%.",
    "soort": "veiligheid",
@@ -5148,9 +5216,42 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "2fa74592c0",
+   "kaart": "urineweg-drainage",
+   "regel": 10,
+   "tekst_nl": "Infectie is de meest voorkomende late complicatie: in een prospectief cohort van 115 kankerpatiënten kreeg 56,5% binnen twee jaar een pyelonefritis, die onafhankelijk mortaliteit voorspelde (Selman Mert et al., Actas Urol Esp 2026). Antibioticaprofylaxe bij de eerste plaatsing ging samen met minder urineweginfecties (0/158 tegen 3/66; p=0,025), maar niet bij wissels, en een meta-analyse vond geen bescherming (OR 0,883; 95% BI 0,400 tot 1,951) bij matig tot kritiek risico op bias (Zanon et al., Front Radiol 2026).",
+   "tekst_en": "Infection is the most frequent late complication: in a prospective cohort of 115 cancer patients, 56.5% developed pyelonephritis within two years, which independently predicted mortality (Selman Mert et al., Actas Urol Esp 2026). Antibiotic prophylaxis at first placement was associated with fewer urinary tract infections (0/158 versus 3/66; p=0.025), but not at exchange, and a meta-analysis found no protection (OR 0.883; 95% CI 0.400 to 1.951) with a moderate to critical risk of bias (Zanon et al., Front Radiol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "56.5"
+   ],
+   "getallen": [
+    "115",
+    "56.5",
+    "0",
+    "158",
+    "3",
+    "66",
+    "0025",
+    "0883",
+    "95",
+    "0400"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3389/fradi.2026.1787168",
+    "url": "https://doi.org/10.3389/fradi.2026.1787168",
+    "titel": "Antibiotic prophylaxis in percutaneous nephrostomy placements and replacements for malignant urinary tract obstruction. Retrospective cohort study with systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 4606
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "96de97f36c",
    "kaart": "urineweg-drainage",
-   "regel": 7,
+   "regel": 11,
    "tekst_nl": "Nierfunctie herstelt vaak maar niet volledig: in een cohort van 62 patiënten verbeterde het creatinine bij 45,2% en het ureum bij 50,0%, maar bleef de waarde vaak afwijkend (BMC Urol 2024).",
    "tekst_en": "Renal function often recovers but not fully: in a cohort of 62 patients, creatinine improved in 45.2% and urea in 50.0%, but values often remained abnormal (BMC Urol 2024).",
    "soort": "overig",
