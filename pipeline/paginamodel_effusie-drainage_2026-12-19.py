@@ -313,12 +313,12 @@ sla('content.json', c)
 vp = P('pipeline', 'vergelijkingen.py')
 src = open(vp, encoding='utf-8').read()
 if "'pleurakatheter'" not in src:
-    src = src.replace("    'biopsie': ('Beeldgeleide naaldbiopsie', 'Image-guided needle biopsy'),  # alleen via vergelijkingen-correcties, niet automatisch\n",
-                      "    'biopsie': ('Beeldgeleide naaldbiopsie', 'Image-guided needle biopsy'),  # alleen via vergelijkingen-correcties, niet automatisch\n"
-                      "    'pleurakatheter': ('Getunnelde pleurakatheter', 'Indwelling pleural catheter'),  # alleen via vergelijkingen-correcties\n"
-                      "    'pleurodese': ('Talkpleurodese', 'Talc pleurodesis'),  # alleen via vergelijkingen-correcties\n")
-    src = src.replace("'pleura', 'neurolyse', 'biopsie'}", "'pleura', 'neurolyse', 'biopsie', 'pleurakatheter'}")
-    assert "'pleurakatheter'}" in src and "'pleurodese': (" in src
+    # robuust tegen labels die andere rondes toevoegen: vlak voor het einde van LABEL invoegen
+    src = src.replace("\n}\nIR = ABL | {",
+                      "\n    'pleurakatheter': ('Getunnelde pleurakatheter', 'Indwelling pleural catheter'),  # alleen via vergelijkingen-correcties\n"
+                      "    'pleurodese': ('Talkpleurodese', 'Talc pleurodesis'),  # alleen via vergelijkingen-correcties\n"
+                      "}\nIR = ABL | {'pleurakatheter', ", 1)
+    assert "IR = ABL | {'pleurakatheter', " in src and "'pleurodese': (" in src
     open(vp, 'w', encoding='utf-8').write(src)
 
 corr = laad('pipeline/vergelijkingen-correcties.json')
