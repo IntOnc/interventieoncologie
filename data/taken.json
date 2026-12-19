@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 749,
+  "totaal": 750,
   "per_prioriteit": {
    "1": 1,
-   "2": 477,
+   "2": 478,
    "3": 271
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
    "getal_herleiden": 166,
-   "nl_en_verschil": 18,
+   "nl_en_verschil": 19,
    "belasting_invullen": 41,
    "bron_koppelen": 91,
    "getal_toevoegen": 17,
@@ -5762,6 +5762,14 @@
    "kaart": "cca-ablatie",
    "wat": "core[5]: getallen verschillen tussen NL ['5'] en EN [].",
    "veld": "core[5]"
+  },
+  {
+   "id": "f3f83f3596",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "cca-ablatie",
+   "wat": "core[6]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "core[6]"
   },
   {
    "id": "b09f009d46",
