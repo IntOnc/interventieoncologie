@@ -3,6 +3,132 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "tekst",
+   "wat": "Cryoablatie van vroeg mammacarcinoom",
+   "velden": [
+    "bl",
+    "crit",
+    "results",
+    "lim",
+    "pos"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Cryoablation Without Excision for Early-Stage Breast Cancer: ICE3 Trial 5-Year Follow-Up on Ipsilateral Breast Tumor Recurrence",
+     "bron": "https://link.springer.com/article/10.1245/s10434-024-16181-0"
+    },
+    {
+     "wat": "Local recurrence and residual tumor rates following cryoablation for small early-stage breast cancers: systemic review and meta-analysis",
+     "bron": "https://doi.org/10.1007/s12282-024-01643-w"
+    },
+    {
+     "wat": "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 3-Year Interim Analysis of Ipsilateral Breast Tumor Recurrence in the ICE3 Trial",
+     "bron": "https://link.springer.com/article/10.1245/s10434-021-10501-4"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "bl",
+     "oud": {
+      "nl": "Bij klein, vroeg, laag-risico mammacarcinoom is percutane cryoablatie een opkomende, minimaal invasieve en borstsparende behandeling zonder chirurgische excisie. In de ICE3-trial (194 patiënten, tumoren ≤1,5 cm, ER-positief/HER2-negatief) was de 5-jaars ipsilaterale recidiefvrije overleving 96,3% (Fine et al., Ann Surg Oncol 2024). De FROST-trial bevestigt gunstige langetermijnuitkomsten. Cryoablatie is nog geen standaardbehandeling; ze wordt vooral onderzocht bij oudere patiënten of als borstsparend alternatief in studieverband, in combinatie met endocriene therapie en meestal radiotherapie.",
+      "en": "For small, early, low-risk breast cancer, percutaneous cryoablation is an emerging, minimally invasive and breast-conserving treatment without surgical excision. In the ICE3 trial (194 patients, tumours ≤1.5 cm, ER-positive/HER2-negative), 5-year ipsilateral recurrence-free survival was 96.3% (Fine et al., Ann Surg Oncol 2024). The FROST trial confirms favourable long-term outcomes. Cryoablation is not yet a standard treatment; it is mainly studied in older patients or as a breast-conserving alternative within trials, combined with endocrine therapy and usually radiotherapy."
+     },
+     "nieuw": {
+      "nl": "Percutane cryoablatie is een borstsparende behandeling zonder operatie voor klein (≤1,5 cm), laag-risico mammacarcinoom bij oudere vrouwen, voorlopig in studieverband of in een register. In de prospectieve, niet-gerandomiseerde ICE3-trial (194 vrouwen van 60 jaar en ouder) was het ipsilateraal borsttumorrecidief na 5 jaar 4,3% (Fine et al., Ann Surg Oncol 2024). FROST vond 3,64% bij een mediane follow-up van 6,1 jaar (Holmes et al., Ann Surg Oncol 2025). De indicatie is smal: unifocaal, hormoonreceptorpositief, HER2-negatief en graad 1 tot 2. Een gerandomiseerde vergelijking met chirurgie ontbreekt; COOL-IT loopt.",
+      "en": "Percutaneous cryoablation is a breast-conserving treatment without surgery for small (≤1.5 cm), low-risk breast cancer in older women, for now within a trial or a registry. In the prospective, non-randomised ICE3 trial (194 women aged 60 or older) the 5-year ipsilateral breast tumour recurrence was 4.3% (Fine et al., Ann Surg Oncol 2024). FROST found 3.64% at a median follow-up of 6.1 years (Holmes et al., Ann Surg Oncol 2025). The indication is narrow: unifocal, hormone receptor-positive, HER2-negative and grade 1 to 2. A randomised comparison with surgery is lacking; COOL-IT is ongoing."
+     }
+    },
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Klein (meestal ≤1,5 cm), unifocaal, laag-risico invasief mammacarcinoom (vaak ER-positief/HER2-negatief), goed zichtbaar op echografie. • Vooral bij oudere of niet-operabele patiënten, of als borstsparend alternatief in studieverband. • Bevestigde histologie en beeldvorming; uitsluiten van uitgebreide DCIS of multifocaliteit. • Combinatie met endocriene therapie en meestal radiotherapie volgens de standaard. • Beoordeling in een mamma-MDO; cryoablatie is buiten studies nog geen standaard.",
+      "en": "Small (usually ≤1.5 cm), unifocal, low-risk invasive breast cancer (often ER-positive/HER2-negative), well visible on ultrasound. • Mainly for older or non-operable patients, or as a breast-conserving alternative within trials. • Confirmed histology and imaging; exclude extensive DCIS or multifocality. • Combination with endocrine therapy and usually radiotherapy per standard. • Assessment in a breast MDT; outside trials cryoablation is not yet standard."
+     },
+     "nieuw": {
+      "nl": "Unifocaal invasief ductaal carcinoom ≤1,5 cm, graad 1 tot 2, hormoonreceptorpositief en HER2-negatief, goed zichtbaar op echografie en klinisch kliernegatief (ASBrS 2026; ICE3, Fine et al., Ann Surg Oncol 2024). • Vooral vrouwen van 70 jaar en ouder (ASBrS 2026), of patiënten die niet geopereerd kunnen of willen worden (Jean et al., JVIR 2025). • Met endocriene therapie; onder 70 jaar meestal ook radiotherapie (FROST; Holmes et al., Ann Surg Oncol 2025). Besproken in een mamma-MDO.",
+      "en": "Unifocal invasive ductal carcinoma ≤1.5 cm, grade 1 to 2, hormone receptor-positive and HER2-negative, well visible on ultrasound and clinically node-negative (ASBrS 2026; ICE3, Fine et al., Ann Surg Oncol 2024). • Mainly women aged 70 or older (ASBrS 2026), or patients who cannot or will not undergo surgery (Jean et al., JVIR 2025). • With endocrine therapy; under 70 usually also radiotherapy (FROST; Holmes et al., Ann Surg Oncol 2025). Discussed in a breast MDT."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "5-jaars ipsilaterale recidiefvrije overleving 96,3% bij vroeg, laag-risico mammacarcinoom (ICE3; Fine et al., Ann Surg Oncol 2024). • Complete ablatie na resectie in de multicentrische fase 2-studie ACOSOG Z1072 (invasief ductaal carcinoom tot 2 cm): 75,9% (66 van 87 tumoren), 92% als multifocale ziekte buiten de ablatiezone niet als falen telt; negatief voorspellende waarde van MRI 81,2% (Simmons et al., Ann Surg Oncol 2016). In een kleine prospectieve serie (39 tumoren) 100% tot 15 mm tegen 84,6% daarboven (Nori Cucchiari et al., Clin Breast Cancer 2025). • In een prospectieve treat-and-resect-studie (59 patiënten, ER-positief/HER2-negatief tot 2 cm) bleef invasief carcinoom achter bij 1 van 38 zuiver invasief ductale tumoren tegen 4 van 22 met een DCIS-component (Roca Navarro et al., Breast Cancer Res Treat 2024). • Langetermijnuitkomsten in de FROST-trial (83 patiënten, stadium I, mediane tumor 9 mm, mediane follow-up 6,1 jaar): 5-jaars ipsilateraal borsttumorrecidief 3,64% en invasief-recidiefvrije overleving 97,59%, zonder ernstige bijwerkingen (FROST; Ann Surg Oncol 2025). • Goed verdragen en borstsparend, met een goed cosmetisch resultaat. Cryoablatie tegen borstsparende therapie in een retrospectieve Japanse vergelijking met propensity score matching (76 patiënten, BREAST-Q): tevredenheid 71,0 versus 56,3, al kreeg 26,8% na borstsparende therapie chemotherapie en niemand na cryoablatie (Matsumoto et al., Gland Surg 2025). • In een Amerikaans kosteneffectiviteitsmodel (5 jaar, payerperspectief, uitkomsten uit ICE3) gaf cryoablatie tegen borstsparende chirurgie 0,01 …",
+      "en": "5-year ipsilateral recurrence-free survival 96.3% for early, low-risk breast cancer (ICE3; Fine et al., Ann Surg Oncol 2024). • Complete ablation at resection in the multicentre phase 2 study ACOSOG Z1072 (invasive ductal carcinoma up to 2 cm): 75.9% (66 of 87 tumours), 92% if multifocal disease outside the ablation zone is not counted as failure; negative predictive value of MRI 81.2% (Simmons et al., Ann Surg Oncol 2016). In a small prospective series (39 tumours) 100% up to 15 mm versus 84.6% above (Nori Cucchiari et al., Clin Breast Cancer 2025). • In a prospective treat-and-resect study (59 patients, ER-positive/HER2-negative up to 2 cm) residual invasive carcinoma remained in 1 of 38 pure invasive ductal tumours versus 4 of 22 with a DCIS component (Roca Navarro et al., Breast Cancer Res Treat 2024). • Long-term outcomes in the FROST trial (83 patients, stage I, median tumour 9 mm, median follow-up 6.1 years): 5-year ipsilateral breast tumour recurrence 3.64% and invasive recurrence-free survival 97.59%, with no serious adverse events (FROST; Ann Surg Oncol 2025). • Well tolerated and breast-conserving, with good cosmetic outcome. Cryoablation versus breast conservation therapy in a retrospective Japanese propensity score matched comparison (76 patients, BREAST-Q): satisfaction 71.0 versus 56.3, although 26.8% received chemotherapy after breast conservation therapy and none after cryoablation (Matsumoto et al., Gland Surg 2025). • In a US cost-effectiveness model (5 years, payer perspective, outcomes from ICE3) cryoablation versus breast-conserving surgery gave 0.01 t…"
+     },
+     "nieuw": {
+      "nl": "Recidief zonder excisie: ipsilateraal borsttumorrecidief na 5 jaar 4,3% in ICE3 (194 vrouwen van 60 jaar en ouder, ≤1,5 cm; Fine et al., Ann Surg Oncol 2024) en 3,64% in FROST (83 patiënten, mediane follow-up 6,1 jaar; Holmes et al., Ann Surg Oncol 2025); gepoold 1,1% in een meta-analyse van 7 niet-vergelijkende studies (Tan et al., Breast Cancer 2025). • Volledige ablatie bij behandelen en reseceren: geen resterend invasief carcinoom bij 97,9% in FIRST (48 patiënten tot 2,5 cm; Sanvido et al., Breast Cancer Res 2026); volledige ablatie van invasief carcinoom en DCIS bij 75,9% in ACOSOG Z1072 (66 van 87 tumoren tot 2 cm; Simmons et al., Ann Surg Oncol 2016). • DCIS en tumorgrootte bepalen de restziekte: resterend invasief carcinoom bij 1 van 38 zuiver invasief ductale tumoren tegen 4 van 22 met een DCIS-component (Roca Navarro et al., Breast Cancer Res Treat 2024); volledige ablatie 100% tot 15 mm tegen 84,6% daarboven (Nori Cucchiari et al., Clin Breast Cancer 2025). • Buiten de trialcriteria: cumulatief ipsilateraal recidief 18,2% na 3 jaar bij 112 patiënten die niet voor trials in aanmerking kwamen (Ward et al., AJR 2024); lokaal recidief 10% (6 van 60) bij tumoren tot 9 cm (Jean et al., JVIR 2025). • Kwetsbare en gemetastaseerde patiënten: volledige ablatie bij 100% van 20 patiënten met een mediane leeftijd van 87 jaar (Chang et al., Eur J Surg Oncol 2026); bij gemetastaseerde ziekte lokaal recidief bij 20% (7 van 35) na gemiddeld 46 maanden (Pusceddu et al., Biomed Res Int 2017). • Veiligheid en beeldvorming: geen ernstige apparaatgerelateerde bijwerkingen in ICE3 en g…",
+      "en": "Recurrence without excision: 5-year ipsilateral breast tumour recurrence 4.3% in ICE3 (194 women aged 60 or older, ≤1.5 cm; Fine et al., Ann Surg Oncol 2024) and 3.64% in FROST (83 patients, median follow-up 6.1 years; Holmes et al., Ann Surg Oncol 2025); pooled 1.1% in a meta-analysis of 7 non-comparative studies (Tan et al., Breast Cancer 2025). • Complete ablation in treat-and-resect studies: no residual invasive carcinoma in 97.9% in FIRST (48 patients up to 2.5 cm; Sanvido et al., Breast Cancer Res 2026); complete ablation of invasive carcinoma and DCIS in 75.9% in ACOSOG Z1072 (66 of 87 tumours up to 2 cm; Simmons et al., Ann Surg Oncol 2016). • DCIS and tumour size determine residual disease: residual invasive carcinoma in 1 of 38 pure invasive ductal tumours versus 4 of 22 with a DCIS component (Roca Navarro et al., Breast Cancer Res Treat 2024); complete ablation 100% up to 15 mm versus 84.6% above (Nori Cucchiari et al., Clin Breast Cancer 2025). • Outside trial criteria: cumulative ipsilateral recurrence 18.2% at 3 years in 112 patients ineligible for trials (Ward et al., AJR 2024); local recurrence 10% (6 of 60) with tumours up to 9 cm (Jean et al., JVIR 2025). • Frail and metastatic patients: complete ablation in 100% of 20 patients with a median age of 87 years (Chang et al., Eur J Surg Oncol 2026); in metastatic disease local recurrence in 20% (7 of 35) after a mean of 46 months (Pusceddu et al., Biomed Res Int 2017). • Safety and imaging: no serious device-related adverse events in ICE3 and no serious adverse events in FROST; minor complications in 6.3% (War…"
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Nog geen standaardbehandeling; een grote gerandomiseerde vergelijking met chirurgie ontbreekt. • Geen chirurgisch resectiepreparaat, dus geen pathologische marge-beoordeling uit het ablatiegebied. • Minder geschikt bij grotere tumoren, multifocaliteit of uitgebreide DCIS. • Vereist zorgvuldige beeldvorming-follow-up; een recidief kan lastig te detecteren zijn. • Meestal in combinatie met radiotherapie en systeemtherapie; cryoablatie vervangt die niet.",
+      "en": "Not yet a standard treatment; a large randomised comparison with surgery is lacking. • No surgical specimen, so no pathological margin assessment from the ablated area. • Less suitable for larger tumours, multifocality or extensive DCIS. • Requires careful imaging follow-up; recurrence can be hard to detect. • Usually combined with radiotherapy and systemic therapy; cryoablation does not replace these."
+     },
+     "nieuw": {
+      "nl": "Lobulair carcinoom, uitgebreide intraductale component, multifocale ziekte, lymfangioinvasie of na neoadjuvante therapie (ASBrS 2026); een DCIS-component gaf vaker restziekte (4 van 22; Roca Navarro et al., Breast Cancer Res Treat 2024). • Buiten de trialcriteria (grotere of ongunstige tumoren): cumulatief recidief 18,2% na 3 jaar (Ward et al., AJR 2024). • Geen resectiepreparaat voor marge- en okselstadiëring; echografie en mammografie sluiten restziekte slecht uit, MRI beter (Sanvido et al., Breast Cancer Res 2026).",
+      "en": "Lobular carcinoma, extensive intraductal component, multifocal disease, lymphovascular invasion or after neoadjuvant therapy (ASBrS 2026); a DCIS component more often left residual disease (4 of 22; Roca Navarro et al., Breast Cancer Res Treat 2024). • Outside trial criteria (larger or unfavourable tumours): cumulative recurrence 18.2% at 3 years (Ward et al., AJR 2024). • No surgical specimen for margin and axillary staging; ultrasound and mammography exclude residual disease poorly, MRI better (Sanvido et al., Breast Cancer Res 2026)."
+     }
+    },
+    {
+     "veld": "pos",
+     "oud": {
+      "nl": "Nog geen standaard. Richtlijnen beschouwen ablatie van mammacarcinoom als onderzoek; cryoablatie wordt toegepast binnen studieverband of bij geselecteerde niet-operabele patiënten. • Klein (meestal ≤1,5 cm), unifocaal, laag-risico invasief carcinoom, vaak ER-positief en HER2-negatief, goed zichtbaar op echografie. Boven 1,5 cm daalt de kans op complete ablatie: 100% tot 15 mm tegen 84,6% daarboven in een kleine prospectieve serie (Nori Cucchiari et al., Clin Breast Cancer 2025); in ACOSOG Z1072 (tot 2 cm) was de ablatie volledig bij 75,9% van de tumoren (Simmons et al., Ann Surg Oncol 2016). • ICE3 (194 patiënten, eenarmig): 5-jaars ipsilaterale recidiefvrije overleving 96,3% (Fine et al., Ann Surg Oncol 2024). Er is geen gerandomiseerde vergelijking met borstsparende chirurgie; cryoablatie vervangt de standaardbehandeling dus niet en wordt gecombineerd met endocriene therapie en meestal radiotherapie.",
+      "en": "Not yet standard. Guidelines regard breast cancer ablation as investigational; cryoablation is used within trials or in selected inoperable patients. • Small (usually ≤1.5 cm), unifocal, low-risk invasive carcinoma, often ER-positive and HER2-negative, well visible on ultrasound. Above 1.5 cm the chance of complete ablation falls: 100% up to 15 mm versus 84.6% above in a small prospective series (Nori Cucchiari et al., Clin Breast Cancer 2025); in ACOSOG Z1072 (up to 2 cm) ablation was complete in 75.9% of tumours (Simmons et al., Ann Surg Oncol 2016). • ICE3 (194 patients, single arm): 5-year ipsilateral recurrence-free survival 96.3% (Fine et al., Ann Surg Oncol 2024). There is no randomised comparison with breast-conserving surgery; cryoablation therefore does not replace standard treatment and is combined with endocrine therapy and usually radiotherapy."
+     },
+     "nieuw": {
+      "nl": "Nog geen standaard. NCCN (versie 5.2025) noemt cryoablatie niet; de ASBrS (2026) beperkt haar tot vrouwen van 70 jaar en ouder met een laag-risico tumor ≤1,5 cm en adviseert registers en trials. • ICE3 (194 patiënten, eenarmig): ipsilateraal borsttumorrecidief na 5 jaar 4,3% (Fine et al., Ann Surg Oncol 2024). Er is geen gerandomiseerde vergelijking met borstsparende chirurgie; COOL-IT loopt.",
+      "en": "Not yet standard. NCCN (version 5.2025) does not include cryoablation; the ASBrS (2026) limits it to women aged 70 or older with a low-risk tumour ≤1.5 cm and advises registries and trials. • ICE3 (194 patients, single arm): 5-year ipsilateral breast tumour recurrence 4.3% (Fine et al., Ann Surg Oncol 2024). There is no randomised comparison with breast-conserving surgery; COOL-IT is ongoing."
+     }
+    }
+   ],
+   "reden": "Inhaalslag paginamodel 19 december 22:37, werker 6 (bc-cryo): lay 2, ICE3-getal en titels gecorrigeerd, richtlijnen nagelezen, vergelijking met chirurgie en voordelen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Cryoablation Without Excision for Low-Risk Early-Stage Breast Cancer: 3-Year Interim Analysis of Ipsilateral Breast Tumor Recurrence in the ICE3 Trial",
+   "bron": "https://link.springer.com/article/10.1245/s10434-021-10501-4",
+   "reden": "Inhaalslag paginamodel 19 december 22:37, werker 6 (bc-cryo): lay 2, ICE3-getal en titels gecorrigeerd, richtlijnen nagelezen, vergelijking met chirurgie en voordelen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Local recurrence and residual tumor rates following cryoablation for small early-stage breast cancers: systemic review and meta-analysis",
+   "bron": "https://doi.org/10.1007/s12282-024-01643-w",
+   "reden": "Inhaalslag paginamodel 19 december 22:37, werker 6 (bc-cryo): lay 2, ICE3-getal en titels gecorrigeerd, richtlijnen nagelezen, vergelijking met chirurgie en voordelen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Cryoablation Without Excision for Early-Stage Breast Cancer: ICE3 Trial 5-Year Follow-Up on Ipsilateral Breast Tumor Recurrence",
+   "bron": "https://link.springer.com/article/10.1245/s10434-024-16181-0",
+   "reden": "Inhaalslag paginamodel 19 december 22:37, werker 6 (bc-cryo): lay 2, ICE3-getal en titels gecorrigeerd, richtlijnen nagelezen, vergelijking met chirurgie en voordelen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "richtlijn",
+   "lijst": "guides",
+   "wat": "Use of Transcutaneous and Percutaneous Ablation for the Treatment of Benign and Malignant Tumors of the Breast",
+   "bron": "https://www.breastsurgeons.org/docs/statements/asbrs-treatment-of-benign-and-malignant-tumors-of-the-breast-2026-02-24.pdf",
+   "reden": "Inhaalslag paginamodel 19 december 22:37, werker 6 (bc-cryo): lay 2, ICE3-getal en titels gecorrigeerd, richtlijnen nagelezen, vergelijking met chirurgie en voordelen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "effusie-drainage",
    "kort": "Pleura en ascites",
    "type": "tekst",
@@ -7809,56 +7935,6 @@
    "lijst": "latest",
    "wat": "Endovascular Management of Post-Irradiated Carotid Blowout Syndrome in Patients with Lower Neck Cancers",
    "bron": "https://doi.org/10.1016/j.ejvs.2023.12.036",
-   "reden": "Archiefronde 19 december, tumorbloeding: zes publicaties (maagcarcinoombloeding, geruptureerd HCC, niercelcarcinoom, carotid blowout), resultaten, crit en lim bijgewerkt; 30 archiefbesluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "tumorbloeding",
-   "kort": "Tumorbloeding",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Management of post-radiation carotid blowout syndrome in patients with head and neck cancer: A systematic review",
-   "bron": "https://doi.org/10.1016/j.radonc.2024.110502",
-   "reden": "Archiefronde 19 december, tumorbloeding: zes publicaties (maagcarcinoombloeding, geruptureerd HCC, niercelcarcinoom, carotid blowout), resultaten, crit en lim bijgewerkt; 30 archiefbesluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "tumorbloeding",
-   "kort": "Tumorbloeding",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Trans-arterial embolization of renal cell carcinoma: a systematic review and meta-analysis",
-   "bron": "https://doi.org/10.1007/s00261-022-03502-8",
-   "reden": "Archiefronde 19 december, tumorbloeding: zes publicaties (maagcarcinoombloeding, geruptureerd HCC, niercelcarcinoom, carotid blowout), resultaten, crit en lim bijgewerkt; 30 archiefbesluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "tumorbloeding",
-   "kort": "Tumorbloeding",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Research progress of spontaneous ruptured hepatocellular carcinoma: Systematic review and meta-analysis",
-   "bron": "https://doi.org/10.3389/fonc.2022.973857",
-   "reden": "Archiefronde 19 december, tumorbloeding: zes publicaties (maagcarcinoombloeding, geruptureerd HCC, niercelcarcinoom, carotid blowout), resultaten, crit en lim bijgewerkt; 30 archiefbesluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "tumorbloeding",
-   "kort": "Tumorbloeding",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Comparative analysis among therapeutic modalities in ruptured hepatocellular carcinoma and identification of imaging predictors for survival",
-   "bron": "https://doi.org/10.1186/s12885-024-12829-y",
-   "reden": "Archiefronde 19 december, tumorbloeding: zes publicaties (maagcarcinoombloeding, geruptureerd HCC, niercelcarcinoom, carotid blowout), resultaten, crit en lim bijgewerkt; 30 archiefbesluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "tumorbloeding",
-   "kort": "Tumorbloeding",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transcatheter arterial embolisation (TAE) to treat acute upper gastrointestinal bleeding secondary to gastric cancer: A systematic review and meta-analysis",
-   "bron": "https://doi.org/10.1016/j.surge.2024.09.009",
    "reden": "Archiefronde 19 december, tumorbloeding: zes publicaties (maagcarcinoombloeding, geruptureerd HCC, niercelcarcinoom, carotid blowout), resultaten, crit en lim bijgewerkt; 30 archiefbesluiten (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
