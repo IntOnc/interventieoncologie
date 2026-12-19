@@ -9,9 +9,9 @@
    "aandeel": 0.0
   },
   "2072-6694": {
-   "naam": "Cancers",
+   "naam": "Cancers (Basel)",
    "opgenomen": 2,
-   "beoordeeld": 20,
+   "beoordeeld": 21,
    "aandeel": 0.1
   },
   "2253-5969": {
@@ -104,6 +104,12 @@
    "beoordeeld": 5,
    "aandeel": 0.0
   },
+  "2072-1439": {
+   "naam": "J Thorac Dis",
+   "opgenomen": 2,
+   "beoordeeld": 5,
+   "aandeel": 0.4
+  },
   "1470-2045": {
    "naam": "The Lancet Oncology",
    "opgenomen": 3,
@@ -175,12 +181,6 @@
    "opgenomen": 0,
    "beoordeeld": 4,
    "aandeel": 0.0
-  },
-  "2072-1439": {
-   "naam": "J Thorac Dis",
-   "opgenomen": 2,
-   "beoordeeld": 4,
-   "aandeel": 0.5
   },
   "1743-7563": {
    "naam": "Asia Pac J Clin Oncol",
@@ -1723,12 +1723,24 @@
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
+  },
+  "2691-3593": {
+   "naam": "Ann Surg Open",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1735-1995": {
+   "naam": "J Res Med Sci",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
   }
  },
  "groep": {
   "pubmed": {
    "opgenomen": 50,
-   "beoordeeld": 405,
+   "beoordeeld": 408,
    "aandeel": 0.12
   },
   "groep_b": {
@@ -1738,7 +1750,7 @@
   },
   "mega": {
    "opgenomen": 2,
-   "beoordeeld": 56,
+   "beoordeeld": 57,
    "aandeel": 0.04
   },
   "groep_a": {
@@ -1755,7 +1767,7 @@
  "route": {
   "pubmed": {
    "opgenomen": 90,
-   "beoordeeld": 560,
+   "beoordeeld": 564,
    "aandeel": 0.16
   },
   "tijdschrift": {
@@ -1771,12 +1783,14 @@
  },
  "afwijsredenen": {
   "zwak bewijs: retrospectief single-center": 10,
-  "geen kaart: preoperatieve embolisatie va": 6,
-  "geen kaart: bronchiale arteriele chemo-e": 6,
+  "geen kaart: preoperatieve embolisatie va": 9,
+  "buiten ir: radiojodium": 8,
+  "geen kaart: bronchiale arteriele chemo-e": 7,
   "buiten ir": 6,
   "geen getallen: congresabstract zonder ab": 5,
   "narratieve review": 4,
   "zwak bewijs: single-center retrospectief": 4,
+  "geen kaart: focale therapie prostaatcarc": 4,
   "narratieve review (screening foutief als": 4,
   "geen oncologie: osteoporotische fracture": 4,
   "biomarker": 3,
@@ -1792,9 +1806,7 @@
   "dubbel: titel staat al in latest": 2,
   "geen oncologie: benigne noduli": 2,
   "geen kaart: embolisatie van renaal angio": 2,
-  "case report": 2,
-  "congresabstract zonder tekst in de besta": 2,
-  "geen kaart: ire bij prostaatcarcinoom (n": 2
+  "case report": 2
  },
  "schrap_kandidaten": [
   {
