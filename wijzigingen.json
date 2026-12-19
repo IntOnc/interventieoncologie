@@ -3,6 +3,77 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "tumorbloeding",
+   "kort": "Tumorbloeding",
+   "type": "tekst",
+   "wat": "Trans-arteriële embolisatie bij tumorbloeding",
+   "velden": [
+    "results",
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Treatment response after palliative radiotherapy for bleeding gastric cancer: a multicenter prospective observational study (JROSG 17-3)",
+     "bron": "https://doi.org/10.1007/s10120-021-01254-w"
+    },
+    {
+     "wat": "Safety and effectiveness of endovascular embolization or stent-graft reconstruction for treatment of acute carotid blowout syndrome in patients with head and neck cancer: Case series and systematic review of observational studies",
+     "bron": "https://doi.org/10.1002/hed.25018"
+    }
+   ],
+   "diff": [],
+   "reden": "Archiefronde: tumorbloeding, 30 archiefitems beoordeeld, 2 opgenomen (Wong 2017 carotid blowout, JROSG 17-3 radiotherapie maagbloeding), results en alts bijgewerkt"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "tumorbloeding",
+   "kort": "Tumorbloeding",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Safety and effectiveness of endovascular embolization or stent-graft reconstruction for treatment of acute carotid blowout syndrome in patients with head and neck cancer: Case series and systematic review of observational studies",
+   "bron": "https://doi.org/10.1002/hed.25018",
+   "reden": "Archiefronde: tumorbloeding, 30 archiefitems beoordeeld, 2 opgenomen (Wong 2017 carotid blowout, JROSG 17-3 radiotherapie maagbloeding), results en alts bijgewerkt"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "tumorbloeding",
+   "kort": "Tumorbloeding",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Treatment response after palliative radiotherapy for bleeding gastric cancer: a multicenter prospective observational study (JROSG 17-3)",
+   "bron": "https://doi.org/10.1007/s10120-021-01254-w",
+   "reden": "Archiefronde: tumorbloeding, 30 archiefitems beoordeeld, 2 opgenomen (Wong 2017 carotid blowout, JROSG 17-3 radiotherapie maagbloeding), results en alts bijgewerkt"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "tekst",
+   "wat": "Beeldgeleide biopsie voor diagnose en moleculaire diagnostiek",
+   "velden": [
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Comparative Assessment of Endoscopic Ultrasound-Guided Biopsies vs. Percutaneous Biopsies of Pancreatic Lesions: A Systematic Review and Meta-Analysis of Diagnostic Performance",
+     "bron": "https://doi.org/10.3390/jcm13113108"
+    }
+   ],
+   "diff": [],
+   "reden": "Archiefronde grensgevallen (werker 6): 60 beoordeeld, meta-analyse percutane tegen EUS-biopsie bij pancreaslaesies op biopsie (latest en alternatieven) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparative Assessment of Endoscopic Ultrasound-Guided Biopsies vs. Percutaneous Biopsies of Pancreatic Lesions: A Systematic Review and Meta-Analysis of Diagnostic Performance",
+   "bron": "https://doi.org/10.3390/jcm13113108",
+   "reden": "Archiefronde grensgevallen (werker 6): 60 beoordeeld, meta-analyse percutane tegen EUS-biopsie bij pancreaslaesies op biopsie (latest en alternatieven) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "ire-pancreas",
    "kort": "IRE pancreas",
    "type": "tekst",
@@ -6531,56 +6602,6 @@
    "lijst": "ongoing",
    "wat": "Randomized Phase II Study of Radiation Therapy Alone Versus Radiation Therapy Plus Radiofrequency Ablation With Vertebral Augmentation for Localized Spine Metastasis",
    "bron": "https://clinicaltrials.gov/study/NCT04375891",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "wervel-ablatie",
-   "kort": "Ablatie wervel",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "Radiofrequency Ablation With Bone Augmentation Plus Radiotherapy Versus Radiotherapy Alone for Spinal Metastases",
-   "bron": "https://clinicaltrials.gov/study/NCT07090122",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "bc-cryo",
-   "kort": "Cryo mamma",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "LOGIC: Grouping Immune-modulation With Cryoablation for Breast Cancers",
-   "bron": "https://clinicaltrials.gov/study/NCT05806385",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "bc-cryo",
-   "kort": "Cryo mamma",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "COOL-IT: Cryoablation vs Lumpectomy in T1 Breast Cancers: A Randomized Controlled Trial With Safety Lead-in",
-   "bron": "https://clinicaltrials.gov/study/NCT05505643",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "TESLA: Primary Percutaneous Stenting Above the Ampulla Versus Endoscopic Drainage for Unresectable Malignant Hilar Biliary Obstruction",
-   "bron": "https://clinicaltrials.gov/study/NCT06671418",
-   "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
-  },
-  {
-   "datum": "2026-07-26",
-   "kaart": "cca-arterieel",
-   "kort": "TARE/TACE CCA",
-   "type": "toegevoegd",
-   "lijst": "ongoing",
-   "wat": "PDS01ADC in Combination With Hepatic Artery Infusion Pump and Systemic Therapy for Metastatic Colorectal Cancer, Intrahepatic Cholangiocarcinoma or Metastatic Adrenocortical Carcinoma",
-   "bron": "https://clinicaltrials.gov/study/NCT05286814",
    "reden": "Lopende studies per kaart uit trialregisters toegevoegd"
   }
  ]
