@@ -1,0 +1,117 @@
+[
+ {
+  "datum": "2026-12-19",
+  "items": [
+   {
+    "kaart": "biopsie",
+    "veld": "res_groepen[nier].regels (sensitiviteit 98%)",
+    "bron": "doi.org/10.1111/bju.70045",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tare",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1159/000515302",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "biopsie",
+    "veld": "res_groepen[weke delen].regels (88,5%)",
+    "bron": "doi.org/10.3390/cancers13225659",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "gastrostomie",
+    "veld": "results[4]",
+    "bron": "doi.org/10.1002/jpen.2365",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "crc-tare",
+    "veld": "results[8]",
+    "bron": "link.springer.com/article/10.1007/s00270-023-03391-4; doi.org/10.1007/s00270-013-0579-1",
+    "oordeel": "klein",
+    "wat": "getallen kloppen (REILD 1,3% staat in de volledige tekst); Lam et al. 2013 werd geciteerd maar stond niet in de literatuur, rij toegevoegd"
+   },
+   {
+    "kaart": "wervel-ablatie",
+    "veld": "latest (SC.24)",
+    "bron": "doi.org/10.1016/s1470-2045(21)00196-0",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tare",
+    "veld": "latest (Lemieux, PLOS ONE 2021)",
+    "bron": "doi.org/10.1371/journal.pone.0247958",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "biopsie",
+    "veld": "gl_kort + guides (richtlijn HCC)",
+    "bron": "richtlijnendatabase.nl hepatocellulair_carcinoom_2023 biopt_pro_diagnosi",
+    "oordeel": "klein",
+    "wat": "uitspraak over ziekteverloop en overleving is een ESMO-citaat in de richtlijn, niet een eigen standpunt; link naar oude startpagina werkte niet; herschreven en gelinkt naar module 2023"
+   },
+   {
+    "kaart": "rcc-ablatie",
+    "veld": "vgl_res (irplus, Morkos)",
+    "bron": "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "neurolyse",
+    "veld": "ongoing NCT06160323",
+    "bron": "data/bronnen/trials.json",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "gezien archief",
+    "bron": "doi.org/10.1016/j.ejso.2024.108427",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": null,
+    "veld": "afgewezen archief",
+    "bron": "doi.org/10.3390/curroncol33030157",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tare",
+    "veld": "afgewezen archief",
+    "bron": "doi.org/10.3389/fphar.2024.1449722",
+    "oordeel": "klopt"
+   }
+  ],
+  "gecontroleerd": 13,
+  "klopt": 11,
+  "klein": 2,
+  "inhoudelijk": 0,
+  "niet_te_controleren": 0,
+  "selectie": [
+   {
+    "kaart": "vertebroplastiek",
+    "selectie": "eerlijk",
+    "wat": "Mattie (4 van 7 RCT's klinisch relevant) en lage bewijskwaliteit zichtbaar in f en n"
+   },
+   {
+    "kaart": "histotripsie",
+    "selectie": "eerlijk",
+    "wat": "30-dagenmortaliteit 11,1% en FDA-meldingen zichtbaar; geen vergelijkende studies, dat staat in bl"
+   },
+   {
+    "kaart": "rcc-ablatie",
+    "selectie": "eerlijk",
+    "wat": "meer lokaal recidief, Rivero HR 3,84 en ongunstige cT1b-gegevens zichtbaar"
+   }
+  ],
+  "patroon": null,
+  "aanpassingen": [
+   "biopsie: gl_kort en richtlijnrij HCC gecorrigeerd en gelinkt naar module 2023 (nl+en)",
+   "crc-tare: bronrij Lam et al. 2013 toegevoegd (nl+en)"
+  ],
+  "signalen": [
+   "De oude link naar de startpagina van de HCC-richtlijn staat nog op vijf andere plekken in content.json en werkt niet meer"
+  ]
+ }
+]
