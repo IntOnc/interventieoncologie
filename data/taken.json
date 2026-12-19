@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 711,
+  "totaal": 713,
   "per_prioriteit": {
    "1": 1,
-   "2": 496,
-   "3": 214
+   "2": 499,
+   "3": 213
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 182,
+   "getal_herleiden": 185,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
    "bron_koppelen": 41,
-   "getal_toevoegen": 12,
+   "getal_toevoegen": 11,
    "verouderd": 4
   }
  },
@@ -274,6 +274,36 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
+  },
+  {
+   "id": "6303d778f6",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "cca-arterieel",
+   "wat": "Resultaatregel: ['22', '39'] staat niet in het abstract van 'Factors Impacting Survival After Transarterial Radioembolization in Patients with Unresect'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://link.springer.com/article/10.1007/s00270-023-03657-x",
+   "uitkomst": "5123c1b1d4"
+  },
+  {
+   "id": "9c67b3db17",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "cca-arterieel",
+   "wat": "Resultaatregel: ['29.4', '51.2'] staat niet in het abstract van 'Transarterial Chemoembolization and Radioembolization for Unresectable Intrahepatic Cholan'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1007/s00270-021-02800-w",
+   "uitkomst": "cae3764051"
+  },
+  {
+   "id": "09a12f2905",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "cca-arterieel",
+   "wat": "Resultaatregel: ['5.9'] staat niet in het abstract van 'Radioembolization Plus Chemotherapy for First-line Treatment of Locally Advanced Intrahepa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31670746/",
+   "uitkomst": "e3cd873118"
   },
   {
    "id": "dbeb16f8b9",
@@ -1308,10 +1338,10 @@
    "wat": "Locoregional therapy for intrahepatic cholangiocarcinoma. (Expert Rev Gastroenterol Hepatol): citeert 4 publicaties van de site.",
    "doi": "10.1080/17474124.2026.2776215",
    "raakt": [
+    "Survival After Transarterial Radioembolization in Unresectable Intrahe",
     "Radioembolization Plus Chemotherapy for First-line Treatment of Locall",
     "Assessment of Hepatic Arterial Infusion of Floxuridine in Combination ",
-    "Hepatic artery infusion pump chemotherapy for unresectable intrahepati",
-    "Survival After Transarterial Radioembolization in Unresectable Intrahe"
+    "Hepatic artery infusion pump chemotherapy for unresectable intrahepati"
    ],
    "lijkt_op": null
   },
@@ -1366,8 +1396,8 @@
    "doi": "10.1111/jgh.70357",
    "raakt": [
     "Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: ",
-    "Assessment of Hepatic Arterial Infusion of Floxuridine in Combination ",
     "Survival After Transarterial Radioembolization in Unresectable Intrahe",
+    "Assessment of Hepatic Arterial Infusion of Floxuridine in Combination ",
     "Randomised, multicentre prospective trial of transarterial chemoemboli"
    ],
    "lijkt_op": null
@@ -1381,8 +1411,8 @@
    "doi": "10.7759/cureus.101629",
    "raakt": [
     "Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: ",
-    "Radioembolization Plus Chemotherapy for First-line Treatment of Locall",
     "Survival After Transarterial Radioembolization in Unresectable Intrahe",
+    "Radioembolization Plus Chemotherapy for First-line Treatment of Locall",
     "Arterial embolisation or chemoembolisation versus symptomatic treatmen"
    ],
    "lijkt_op": null
@@ -3955,9 +3985,9 @@
    "wat": "Screening the advantageous population for liver cancer undergoing yttrium-90 microsphere selective internal radiation therapy. (Liver Res): citeert 16 publicaties van de site.",
    "doi": "10.1016/j.livres.2025.12.002",
    "raakt": [
+    "Factors Impacting Survival After Transarterial Radioembolization in Pa",
     "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
     "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
-    "Factors Impacting Survival After Transarterial Radioembolization in Pa",
     "Survival after yttrium-90 resin microsphere radioembolization of hepat",
     "Durvalumab with or without bevacizumab with transarterial chemoembolis"
    ],
@@ -7768,14 +7798,6 @@
    "soort": "getal_toevoegen",
    "kaart": "cca-ablatie",
    "wat": "Resultaatregel zonder getal: Bruikbaar als herhaalbare lokale behandeling bij recidief na resectie.",
-   "veld": "results[3]"
-  },
-  {
-   "id": "81750e1edc",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-arterieel",
-   "wat": "Resultaatregel zonder getal: Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023).",
    "veld": "results[3]"
   },
   {
