@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 123,
+  "geverifieerd": 122,
   "bron_onbekend": 91,
   "niet_herleid": 48,
   "zonder_getal": 17,
-  "geen_abstract": 43
+  "geen_abstract": 44
  },
  "records": [
   {
@@ -1546,14 +1546,16 @@
    "status": "geverifieerd"
   },
   {
-   "id": "8a3f899c0b",
+   "id": "931baa1e08",
    "kaart": "hcc-tace",
    "regel": 1,
-   "tekst_nl": "DEB-TACE tegen conventionele TACE (PRECISION V, gerandomiseerd, 212 patiënten): objectieve respons na 6 maanden 52% versus 44% (superioriteit niet gehaald, p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (p<0,001) (Lammer et al., CVIR 2010).",
-   "tekst_en": "DEB-TACE against conventional TACE (PRECISION V, randomised, 212 patients): objective response at 6 months 52% versus 44% (superiority not met, p=0.11), with less serious liver toxicity after DEB-TACE (p<0.001) (Lammer et al., CVIR 2010).",
+   "tekst_nl": "DEB-TACE tegen conventionele TACE (PRECISION V, gerandomiseerd, 212 patiënten): objectieve respons na 6 maanden 52% versus 44% (superioriteit niet gehaald, p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (p<0,001) (Lammer et al., CVIR 2010). Bij een tumortrombus in de vena portae gaf DEB-TACE in een Chinese gerandomiseerde eencentrumtrial (163 patiënten) wel een langere mediane progressievrije overleving (6,0 versus 4,0 maanden; HR 0,63) en totale overleving (12,0 versus 8,0 maanden) dan conventionele TACE (Zhou et al., Int J Surg 2024).",
+   "tekst_en": "DEB-TACE against conventional TACE (PRECISION V, randomised, 212 patients): objective response at 6 months 52% versus 44% (superiority not met, p=0.11), with less serious liver toxicity after DEB-TACE (p<0.001) (Lammer et al., CVIR 2010). With portal vein tumour thrombus, DEB-TACE did give longer median progression-free survival (6.0 versus 4.0 months; HR 0.63) and overall survival (12.0 versus 8.0 months) than conventional TACE in a Chinese randomised single-centre trial (163 patients; Zhou et al., Int J Surg 2024).",
    "soort": "veiligheid",
    "tijdstip": [
-    "6 maanden"
+    "6 maanden",
+    "4,0 maanden",
+    "8,0 maanden"
    ],
    "kerngetallen": [
     "52",
@@ -1565,18 +1567,23 @@
     "52",
     "44",
     "0.11",
-    "0001"
+    "0001",
+    "163",
+    "6",
+    "4",
+    "0.63",
+    "12",
+    "8"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00270-009-9711-7",
-    "url": "https://doi.org/10.1007/s00270-009-9711-7",
-    "titel": "Prospective randomized study of doxorubicin-eluting-bead embolization in the treatment of hepatocellular carcinoma: results of the PRECISION V study",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1097/js9.0000000000001691",
+    "url": "https://doi.org/10.1097/js9.0000000000001691",
+    "titel": "Comparison of drug-eluting bead with conventional transcatheter arterial chemoembolization for hepatocellular carcinoma with portal vein tumor thrombus: a randomized clinical trial",
+    "lijst": "latest",
     "opzet": "rct",
-    "n": 212
+    "n": 163
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "7cf1d53bd6",
