@@ -6,7 +6,7 @@
   "bron_onbekend": 107,
   "niet_herleid": 47,
   "zonder_getal": 24,
-  "geen_abstract": 32
+  "geen_abstract": 33
  },
  "records": [
   {
@@ -707,9 +707,41 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "3eab04f8f9",
+   "id": "85ecee32d1",
    "kaart": "rcc-ablatie",
    "regel": 4,
+   "tekst_nl": "Nierfunctie na percutane cryoablatie bij stadium I, meta-analyse van 38 cohortstudies (3202 deelnemers): gemiddelde eGFR-daling 3,06 ml/min/1,73 m2 (95% BI -4,12 tot -2,01); bij T1b (-5,19) en bij een solitaire nier (-3,27) was de daling niet significant, met brede intervallen (Chlorogiannis et al., JVIR 2024).",
+   "tekst_en": "Renal function after percutaneous cryoablation for stage I, meta-analysis of 38 cohort studies (3202 participants): mean eGFR reduction 3.06 mL/min/1.73 m2 (95% CI -4.12 to -2.01); in T1b (-5.19) and in a solitary kidney (-3.27) the reduction was not significant, with wide intervals (Chlorogiannis et al., JVIR 2024).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "3.06"
+   ],
+   "getallen": [
+    "38",
+    "3202",
+    "3.06",
+    "1.73",
+    "95",
+    "4.12",
+    "2.01",
+    "5.19",
+    "3.27"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jvir.2024.06.013",
+    "url": "https://doi.org/10.1016/j.jvir.2024.06.013",
+    "titel": "Impact of Percutaneous Cryoablation on Renal Function in Patients with Stage I Renal Cell Carcinoma: A Systematic Review and Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 3202
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "3eab04f8f9",
+   "kaart": "rcc-ablatie",
+   "regel": 5,
    "tekst_nl": "Antibioticaprofylaxe bij percutane thermale ablatie van T1a-niercelcarcinoom (895 patienten, vijf centra, IPTW): infecties 1,8% versus 3,7% zonder profylaxe (p0,4% versus 1,1% (niet significant), maar met profylaxe langere opname (5,1 versus 3,4 dagen) en meer acute nierschade (10,1% versus 5,5%). De auteurs achten routinematige profylaxe niet nodig (retrospectief; Cai et al., Int J Surg 2025).",
    "tekst_en": "Antibiotic prophylaxis in percutaneous thermal ablation of T1a renal cell carcinoma (895 patients, five centres, IPTW): infections 1.8% versus 3.7% without prophylaxis (p0.4% versus 1.1% (not significant), but with prophylaxis longer stay (5.1 versus 3.4 days) and more acute kidney injury (10.1% versus 5.5%). The authors consider routine prophylaxis unnecessary (retrospective; Cai et al., Int J Surg 2025).",
    "soort": "opname",
