@@ -2,7 +2,7 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1967,
+  "paren": 1962,
   "nl_en_verschil": 20,
   "publicaties": 863,
   "getallen_samenvatting": 6604,
@@ -12,8 +12,8 @@
   "regels_geen_abstract": 52,
   "regels_bron_onbekend": 88,
   "regels_zonder_getal": 16,
-  "regels_geverifieerd": 116,
-  "regels_niet_herleid": 45
+  "regels_geverifieerd": 114,
+  "regels_niet_herleid": 47
  },
  "bevindingen": [
   {
@@ -2674,50 +2674,84 @@
    "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[0]",
-   "id": "397994de0b",
-   "bron": "Optimising CT-guided biopsies of sclerotic bone lesions in cancer patients",
-   "url": "https://link.springer.com/article/10.1007/s00330-022-09011-y",
+   "id": "ba7033f8f5",
+   "bron": "Determining the Optimal Number of Core Needle Biopsy Passes for Molecular Diagnostics",
+   "url": "https://link.springer.com/article/10.1007/s00270-017-1861-4",
    "niet_in_abstract": [
-    "98.2"
+    "57",
+    "888",
+    "89",
+    "89.5",
+    "91"
    ],
-   "tekst": "Diagnostische opbrengst: bot 98,2% in 2321 core-biopsieën (Winkler et al., Eur Radiol 2024); long 94,1% in 827 coaxiale biopsieën (Kim et al., Radiology 2024); niertumoren 90% in een meta-analyse van "
+   "tekst": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters, cytologie 57% tegen"
   },
   {
    "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[1]",
-   "id": "4ae9d497c8",
-   "bron": "Factors associated with success of image-guided tumour biopsies: Results from a prospectiv",
-   "url": "https://doi.org/10.1016/j.ejca.2016.02.006",
+   "id": "27ee9b42d3",
+   "bron": "Complication rates of CT-guided transthoracic lung biopsy: meta-analysis",
+   "url": "https://link.springer.com/article/10.1007/s00330-016-4357-8",
    "niet_in_abstract": [
-    "89.5"
+    "20.7",
+    "827",
+    "94.1"
    ],
-   "tekst": "Moleculaire geschiktheid: een meta-analyse bij niet-kleincellig longcarcinoom geeft gepoold 89,5% (95% BI 84,3 tot 93,2), met een predictie-interval van 48,4 tot 98,7% (Eur J Radiol 2026). In de Neder"
+   "tekst": "Long: diagnostisch bij 94,1% van 827 coaxiale biopsieën, pneumothorax 20,7%, zonder verband met het aantal cores (Kim et al., Radiology 2024); majeure complicaties 5,7% in een meta-analyse (Heerink et"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "biopsie",
+   "veld": "results[2]",
+   "id": "bf16a731cd",
+   "bron": "Complications of image-guided liver biopsies: Results of a nationwide database analysis",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323695",
+   "niet_in_abstract": [
+    "93",
+    "96"
+   ],
+   "tekst": "Lever en pancreas: CEUS-geleid 96% accuraat tegen 93% met echo in een RCT (Wu et al., Radiology 2022); complicaties 1,9% en mortaliteit 0,02% bij 12.117 biopsieën (Graf et al., PLOS ONE 2025); zaaiing"
   },
   {
    "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[3]",
-   "id": "5e64f27800",
-   "bron": "Incidence, timing, and risk factors of severe complications after percutaneous ultrasound-",
-   "url": "https://doi.org/10.1186/s12880-026-02430-z",
+   "id": "812dbc2db2",
+   "bron": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matche",
+   "url": "https://doi.org/10.1245/s10434-026-19195-y",
    "niet_in_abstract": [
-    "0.02"
+    "90"
    ],
-   "tekst": "Complicaties: lever 1,9% in 12.117 biopsieën, met een mortaliteit van 0,02% en minder complicaties na echo- dan na CT-geleide biopsie (p&lt;0,001; Graf et al., PLOS ONE 2025). Long: majeure complicati"
+   "tekst": "Nier: diagnostische opbrengst 90%, complicaties 3%, zaaiing gepoold 0% (Mjaess et al., Eur Urol 2026); geen verschil in 5-jaars recidiefvrije overleving na biopsie, 96,7% tegen 97,8% (Yoo et al., Ann "
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "biopsie",
+   "veld": "results[4]",
+   "id": "3a71429632",
+   "bron": "Accuracy and Safety of Ultrasound-Guided Core Needle Biopsy of Soft Tissue Tumors in an Ou",
+   "url": "https://doi.org/10.3390/cancers13225659",
+   "niet_in_abstract": [
+    "2321",
+    "74",
+    "98.2"
+   ],
+   "tekst": "Bot en weke delen: bot 98,2% diagnostisch in 2321 core-biopsieën (Winkler et al., Eur Radiol 2024), scleroserend bot gepoold 74% (Suh et al., AJR 2018); weke delen 88,5% conclusief (Weigl et al., Canc"
   },
   {
    "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[5]",
-   "id": "d01266d7a8",
+   "id": "5c76aabea8",
    "bron": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing ",
    "url": "https://doi.org/10.1148/radiol.250415",
    "niet_in_abstract": [
     "13.7",
+    "2.58",
     "21.1"
    ],
-   "tekst": "Recidief na longbiopsie bij vroeg longcarcinoom: het bewijs is observationeel en niet eenduidig. Een meta-analyse met individuele patiëntgegevens (2394 patiënten) vond na biopsie meer ipsilateraal ple"
+   "tekst": "Recidief na longbiopsie: observationeel en niet eenduidig; meer ipsilateraal pleuraal recidief (sHR 2,58; Hong et al., Thorax 2021) en na lobectomie 21,1% tegen 13,7% recidief na 5 jaar (Jung et al., "
   },
   {
    "soort": "samenvatting_getal",
