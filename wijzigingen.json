@@ -3,6 +3,108 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "tekst",
+   "wat": "Percutane ablatie van niercelcarcinoom",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Limitations of Available Studies Prevent Reliable Comparison Between Tumour Ablation and Partial Nephrectomy for Patients with Localised Renal Masses: A Systematic Review from the European Association of Urology Renal Cell Cancer Guideline Panel",
+     "bron": "https://doi.org/10.1016/j.euo.2020.02.001"
+    },
+    {
+     "wat": "Percutaneous Microwave Ablation versus Laparoscopic Partial Nephrectomy for cT1a Renal Cell Carcinoma: A Propensity-matched Cohort Study of 1955 Patients",
+     "bron": "https://doi.org/10.1148/radiol.2020190919"
+    },
+    {
+     "wat": "Stereotactic Body Radiotherapy for Stage I Renal Cell Carcinoma: National Treatment Trends and Outcomes Compared to Partial Nephrectomy and Thermal Ablation",
+     "bron": "https://doi.org/10.1016/j.jvir.2019.11.009"
+    },
+    {
+     "wat": "Partial nephrectomy vs cryoablation for T1a renal cell carcinoma: A comparison of survival benefit stratified by tumour size",
+     "bron": "https://doi.org/10.1016/j.canep.2019.02.016"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Bij tumoren groter dan 3 cm (RFA) of 4 cm (cryoablatie) neemt het recidiefrisico toe; ablatie wordt daar niet routinematig aanbevolen. Bij 3,1 tot 4 cm wijzen registergegevens op een hogere kankerspecifieke sterfte na hitte-ablatie dan na cryoablatie (Sorce et al., J Urol 2022). • Centrale, hilaire of endofytische tumoren geven meer risico op complicaties (verzamelsysteem, urineleider); voor zulke tumoren is IRE een mogelijkheid (REWIRED, CVIR Oncology 2026). • Het hogere lokale recidief vraagt langdurige beeldvormende controle na de ablatie (Zorzi et al., J Robot Surg 2026).",
+      "en": "For tumours larger than 3 cm (RFA) or 4 cm (cryoablation), recurrence risk rises; ablation is not routinely recommended there. At 3.1 to 4 cm, registry data suggest higher cancer-specific mortality after heat-based ablation than after cryoablation (Sorce et al., J Urol 2022). • Central, hilar or endophytic tumours carry more risk of complications (collecting system, ureter); for such tumours IRE is a possibility (REWIRED, CVIR Oncology 2026). • The higher local recurrence rate requires long-term imaging surveillance after ablation (Zorzi et al., J Robot Surg 2026)."
+     },
+     "nieuw": {
+      "nl": "Bij tumoren groter dan 3 cm (RFA) of 4 cm (cryoablatie) neemt het recidiefrisico toe; ablatie wordt daar niet routinematig aanbevolen. Bij 3,1 tot 4 cm wijzen registergegevens op een hogere kankerspecifieke sterfte na hitte-ablatie dan na cryoablatie (Sorce et al., J Urol 2022). Ook na cryoablatie was de kankerspecifieke sterfte bij 3 tot 4 cm hoger dan na partiële nefrectomie (HR 3,76; p=0,002), bij ≤2 cm niet (HR 1,41; p=0,65) (Liao et al., Cancer Epidemiol 2019). • Centrale, hilaire of endofytische tumoren geven meer risico op complicaties (verzamelsysteem, urineleider); voor zulke tumoren is IRE een mogelijkheid (REWIRED, CVIR Oncology 2026). • Het hogere lokale recidief vraagt langdurige beeldvormende controle na de ablatie (Zorzi et al., J Robot Surg 2026).",
+      "en": "For tumours larger than 3 cm (RFA) or 4 cm (cryoablation), recurrence risk rises; ablation is not routinely recommended there. At 3.1 to 4 cm, registry data suggest higher cancer-specific mortality after heat-based ablation than after cryoablation (Sorce et al., J Urol 2022). After cryoablation too, cancer-specific mortality at 3 to 4 cm was higher than after partial nephrectomy (HR 3.76; p=0.002), but not at ≤2 cm (HR 1.41; p=0.65) (Liao et al., Cancer Epidemiol 2019). • Central, hilar or endophytic tumours carry more risk of complications (collecting system, ureter); for such tumours IRE is a possibility (REWIRED, CVIR Oncology 2026). • The higher local recurrence rate requires long-term imaging surveillance after ablation (Zorzi et al., J Robot Surg 2026)."
+     }
+    }
+   ],
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Partial Nephrectomy versus Thermal Ablation for Clinical Stage T1 Renal Masses: Systematic Review and Meta-Analysis of More than 3,900 Patients",
+   "bron": "https://doi.org/10.1016/j.jvir.2017.08.013",
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Cryoablation Predisposes to Higher Cancer Specific Mortality Relative to Partial Nephrectomy in Patients with Nonmetastatic pT1b Kidney Cancer",
+   "bron": "https://doi.org/10.1097/ju.0000000000000460",
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Partial nephrectomy vs cryoablation for T1a renal cell carcinoma: A comparison of survival benefit stratified by tumour size",
+   "bron": "https://doi.org/10.1016/j.canep.2019.02.016",
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Stereotactic Body Radiotherapy for Stage I Renal Cell Carcinoma: National Treatment Trends and Outcomes Compared to Partial Nephrectomy and Thermal Ablation",
+   "bron": "https://doi.org/10.1016/j.jvir.2019.11.009",
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous Microwave Ablation versus Laparoscopic Partial Nephrectomy for cT1a Renal Cell Carcinoma: A Propensity-matched Cohort Study of 1955 Patients",
+   "bron": "https://doi.org/10.1148/radiol.2020190919",
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "rcc-ablatie",
+   "kort": "Ablatie nier",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Limitations of Available Studies Prevent Reliable Comparison Between Tumour Ablation and Partial Nephrectomy for Patients with Localised Renal Masses: A Systematic Review from the European Association of Urology Renal Cell Cancer Guideline Panel",
+   "bron": "https://doi.org/10.1016/j.euo.2020.02.001",
+   "reden": "Archiefronde rcc-ablatie (run 4, werker 3): 40 publicaties 2022 tot 2018 beoordeeld, 6 opgenomen (EAU-review, Rivero, Yu, Uhlig, Liao, Pecoraro), vergelijkingen en beperking bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "effusie-drainage",
    "kort": "Pleura en ascites",
    "type": "tekst",
@@ -7627,76 +7729,6 @@
    "wat": "Local Treatment of Colorectal Liver Metastases in the Presence of Extrahepatic Disease: Survival Outcomes from the Amsterdam Colorectal Liver Met Registry (AmCORE)",
    "bron": "https://doi.org/10.3390/cancers16061098",
    "reden": "Literatuur-uitbreiding blok 1 (crc-ablatie): 4 nieuwe publicaties toegevoegd"
-  },
-  {
-   "datum": "2026-08-03",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Trends and overall survival after combined liver resection and thermal ablation of colorectal liver metastases: a nationwide population-based propensity score-matched study",
-   "bron": "https://doi.org/10.1016/j.hpb.2023.09.012",
-   "reden": "Literatuur-uitbreiding blok 1 (crc-ablatie): 4 nieuwe publicaties toegevoegd"
-  },
-  {
-   "datum": "2026-08-03",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Thermal Ablation Versus Surgical Resection for Intermediate-Size (3-5 cm) Colorectal Liver Metastases: Results from the Amsterdam Colorectal Liver Met Registry (AmCORE)",
-   "bron": "https://doi.org/10.3390/cancers18061017",
-   "reden": "Literatuur-uitbreiding blok 1 (crc-ablatie): 4 nieuwe publicaties toegevoegd"
-  },
-  {
-   "datum": "2026-08-03",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Outcomes of Suprapapillary Versus Transpapillary Biliary Stent Placement for Palliation of Malignant Hilar Biliary Obstruction",
-   "bron": "https://link.springer.com/article/10.1007/s00270-026-04461-z",
-   "reden": "Onderhoudsronde 1 (3 aug 2026): EAU RCC-richtlijn 2026 + CVIR-stentstudie"
-  },
-  {
-   "datum": "2026-08-03",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "richtlijn",
-   "lijst": "guides",
-   "wat": "European Association of Urology Guidelines on Renal Cell Carcinoma: The 2026 Update",
-   "bron": "https://uroweb.org/guidelines/renal-cell-carcinoma",
-   "reden": "Onderhoudsronde 1 (3 aug 2026): EAU RCC-richtlijn 2026 + CVIR-stentstudie"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Partial Nephrectomy Versus Thermal Ablation for Cystic Renal Tumors: A Registry-Based, Propensity Score Matched Analysis (UroCCR n°177)",
-   "bron": "https://link.springer.com/article/10.1007/s00270-026-04482-8",
-   "reden": "Ronde 1 (herstel): voeg UroCCR n177 (ablatie vs partiele nefrectomie bij cysteuze niertumoren, CVIR 2026) toe aan rcc-ablatie, geverifieerd via Springer-abstract"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Stereotactic Microwave Ablation of Early-Stage Hepatocellular Carcinoma in Patients with Transjugular Intrahepatic Portosystemic Shunts: A Matched Case-Control Study",
-   "bron": "https://link.springer.com/article/10.1007/s00270-026-04522-3",
-   "reden": "Ronde 1: voeg gematchte case-controlstudie stereotactische MWA bij vroeg HCC met TIPS toe aan hcc-ablatie (CVIR 2026)"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Accelerating Lung Cancer Diagnosis Through Liquid Biopsy (ACCELERATE)",
-   "bron": "https://doi.org/10.1001/jamanetworkopen.2023.25332",
-   "reden": "Lopende studies ververst: CHOPIN-dubbel verwijderd, ACCELERATE en DOORwaY90 met gerapporteerde uitkomsten naar de literatuurlijst verplaatst; overige trials nog lopend"
   }
  ]
 }
