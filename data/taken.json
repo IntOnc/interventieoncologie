@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 685,
+  "totaal": 681,
   "per_prioriteit": {
    "1": 1,
-   "2": 481,
-   "3": 203
+   "2": 482,
+   "3": 198
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 186,
+   "getal_herleiden": 187,
    "nieuwe_publicatie": 411,
    "belasting_invullen": 41,
-   "bron_koppelen": 32,
-   "getal_toevoegen": 10,
+   "bron_koppelen": 28,
+   "getal_toevoegen": 9,
    "verouderd": 4
   }
  },
@@ -527,6 +527,16 @@
    "veld": "results[1]",
    "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015",
    "uitkomst": "0cb7010902"
+  },
+  {
+   "id": "c04fd7b379",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "lymfe-interventies",
+   "wat": "Resultaatregel: ['55'] staat niet in het abstract van 'Thoracic duct embolization in treating postoperative chylothorax: does bail-out retrograde'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1007/s00330-021-08145-9",
+   "uitkomst": "739a4524ac"
   },
   {
    "id": "d7b43d2047",
@@ -6360,38 +6370,6 @@
    "veld": "results[4]"
   },
   {
-   "id": "be84cb8e65",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen",
-   "veld": "results[0]"
-  },
-  {
-   "id": "6878731622",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Embolisatie tegen thoracoscopische ligatie bij chylothorax na oesofagectomie (Japans landelijk cohort, propensity score matching, 312 tegen 167): eerste ingreep",
-   "veld": "results[1]"
-  },
-  {
-   "id": "ae970de1b9",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd ",
-   "veld": "results[2]"
-  },
-  {
-   "id": "24f4bfad01",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met ",
-   "veld": "results[3]"
-  },
-  {
    "id": "15eebc1b2a",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -7593,14 +7571,6 @@
    "soort": "getal_toevoegen",
    "kaart": "crc-ire",
    "wat": "Resultaatregel zonder getal: De laesies die met IRE worden behandeld zijn per definitie de moeilijkste; de lokale controle is daarom niet af te zetten tegen die van ther",
-   "veld": "results[4]"
-  },
-  {
-   "id": "92cbd5bcc1",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel zonder getal: Ernstige complicaties zijn zeldzaam (in beide series één geval).",
    "veld": "results[4]"
   },
   {

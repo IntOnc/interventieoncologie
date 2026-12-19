@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1911,
+  "paren": 1910,
   "nl_en_verschil": 19,
-  "publicaties": 993,
+  "publicaties": 994,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
-  "zonder_abstract": 385,
+  "zonder_abstract": 386,
   "regels": 229,
-  "regels_geen_abstract": 44,
-  "regels_bron_onbekend": 32,
-  "regels_geverifieerd": 73,
-  "regels_niet_herleid": 70,
-  "regels_zonder_getal": 10
+  "regels_geen_abstract": 45,
+  "regels_bron_onbekend": 28,
+  "regels_geverifieerd": 76,
+  "regels_niet_herleid": 71,
+  "regels_zonder_getal": 9
  },
  "bevindingen": [
   {
@@ -2730,32 +2730,16 @@
    "tekst": "Ascites: primair technisch succes 72% en secundair 77,4%, complicaties 13,9% (majeur 9,7%) en mediane overleving 28,5 dagen (Shaw et al., Ann Surg Oncol 2013); na drainage van volumineuze ascites func"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "lymfe-interventies",
-   "veld": "results[0]",
-   "id": "d874262c7f",
-   "tekst": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "lymfe-interventies",
-   "veld": "results[1]",
-   "id": "dabf0a95c5",
-   "tekst": "Embolisatie tegen thoracoscopische ligatie bij chylothorax na oesofagectomie (Japans landelijk cohort, propensity score matching, 312 tegen 167): eerste ingreep"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "lymfe-interventies",
-   "veld": "results[2]",
-   "id": "be5ec9d067",
-   "tekst": "Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd "
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "lymfe-interventies",
-   "veld": "results[3]",
-   "id": "99b7946451",
-   "tekst": "Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met "
+   "veld": "results[4]",
+   "id": "739a4524ac",
+   "bron": "Thoracic duct embolization in treating postoperative chylothorax: does bail-out retrograde",
+   "url": "https://doi.org/10.1007/s00330-021-08145-9",
+   "niet_in_abstract": [
+    "55"
+   ],
+   "tekst": "Veiligheid: vier graad 1-complicaties bij 55 procedures (Aly et al., J Vasc Interv Radiol 2024); één ernstige complicatie, galperitonitis, bij 45 patiënten (Jun et al., Eur Radiol 2022)."
   },
   {
    "soort": "samenvatting_getal",

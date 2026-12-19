@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 44,
-  "bron_onbekend": 32,
-  "geverifieerd": 73,
-  "niet_herleid": 70,
-  "zonder_getal": 10
+  "geen_abstract": 45,
+  "bron_onbekend": 28,
+  "geverifieerd": 76,
+  "niet_herleid": 71,
+  "zonder_getal": 9
  },
  "records": [
   {
@@ -6027,11 +6027,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "d874262c7f",
+   "id": "a1d4490c73",
    "kaart": "lymfe-interventies",
    "regel": 0,
-   "tekst_nl": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen 50% zonder embolisatie (European Radiology 2022, n=45).",
-   "tekst_en": "Postoperative chylothorax: thoracic duct cannulation 78% antegrade, rising to 93% with retrograde bail-out; clinical success after embolization 89% versus 50% without (European Radiology 2022, n=45).",
+   "tekst_nl": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% (31 van 35) tegen 50% (5 van 10) zonder embolisatie (Jun et al., Eur Radiol 2022).",
+   "tekst_en": "Postoperative chylothorax: thoracic duct cannulation 78% antegrade, rising to 93% with retrograde bail-out; clinical success after embolisation 89% (31 of 35) versus 50% (5 of 10) without embolisation (Jun et al., Eur Radiol 2022).",
    "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [
@@ -6044,66 +6044,61 @@
     "78",
     "93",
     "89",
-    "50"
+    "31",
+    "35",
+    "50",
+    "5",
+    "10"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00330-021-08145-9",
+    "url": "https://doi.org/10.1007/s00330-021-08145-9",
+    "titel": "Thoracic duct embolization in treating postoperative chylothorax: does bail-out retrograde access improve outcomes?",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 45
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "dabf0a95c5",
+   "id": "9689df98f9",
    "kaart": "lymfe-interventies",
    "regel": 1,
-   "tekst_nl": "Embolisatie tegen thoracoscopische ligatie bij chylothorax na oesofagectomie (Japans landelijk cohort, propensity score matching, 312 tegen 167): eerste ingreep vaker geslaagd na ligatie (OR 6,13; 95%-BI 3,25 tot 11,55), opname na de ingreep 14,8 dagen korter en lagere opnamekosten; administratieve gegevens zonder lekproductie of technisch succes (Surg Oncol 2025).",
-   "tekst_en": "Embolization versus thoracoscopic ligation for chylothorax after oesophagectomy (Japanese nationwide cohort, propensity score matching, 312 versus 167): first intervention more often successful after ligation (OR 6.13; 95% CI 3.25 to 11.55), post-interventional stay 14.8 days shorter and lower hospitalization cost; administrative data without leak output or technical success (Surg Oncol 2025).",
-   "soort": "opname",
-   "tijdstip": [
-    "14,8 dagen"
-   ],
-   "kerngetallen": [
-    "6.13",
-    "14.8"
-   ],
-   "getallen": [
-    "312",
-    "167",
-    "6.13",
-    "95",
-    "3.25",
-    "11.55",
-    "14.8"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "be5ec9d067",
-   "kaart": "lymfe-interventies",
-   "regel": 2,
-   "tekst_nl": "Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd lek (CVIR 2018, n=31).",
-   "tekst_en": "Refractory chylous ascites: ascites resolved after embolization in 9 of 11 patients with a visible leak (82%); success 76% with versus 21% without a localized leak (CVIR 2018, n=31).",
-   "soort": "overig",
+   "tekst_nl": "Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek; resolutie 76% mét tegen 21% zonder gelokaliseerd lek (p=0,0038; Nadolski et al., Cardiovasc Intervent Radiol 2018).",
+   "tekst_en": "Refractory chylous ascites: ascites resolved after embolisation in 9 of 11 patients with a visible leak; resolution 76% with versus 21% without a localised leak (p=0.0038; Nadolski et al., Cardiovasc Intervent Radiol 2018).",
+   "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
     "9",
     "11",
-    "82",
     "76",
     "21"
    ],
    "getallen": [
     "9",
     "11",
-    "82",
     "76",
     "21"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-017-1856-1",
+    "url": "https://doi.org/10.1007/s00270-017-1856-1",
+    "titel": "Lymphangiography and Lymphatic Embolization for the Treatment of Refractory Chylous Ascites",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 31
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "99b7946451",
+   "id": "6c52294724",
    "kaart": "lymfe-interventies",
-   "regel": 3,
-   "tekst_nl": "Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met een kleinere kans op succes wanneer herhaalprocedures nodig waren (OR 0,16; p=0,012) (JVIR 2024).",
-   "tekst_en": "Chylous ascites after oncological surgery (n=39): intranodal lymphangiography technically successful in 98% and embolization in 92%; clinical success in 56%, with lower odds of success when repeat procedures were needed (OR 0.16; p=0.012) (JVIR 2024).",
-   "soort": "technisch",
+   "regel": 2,
+   "tekst_nl": "Chyleuze ascites na oncologische chirurgie: intranodale lymfangiografie technisch geslaagd bij 98%, embolisatie bij 92%; klinisch succes 56% (22 van 39) (Aly et al., J Vasc Interv Radiol 2024).",
+   "tekst_en": "Chylous ascites after oncological surgery: intranodal lymphangiography technically successful in 98%, embolisation in 92%; clinical success 56% (22 of 39) (Aly et al., J Vasc Interv Radiol 2024).",
+   "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
     "98",
@@ -6111,26 +6106,75 @@
     "56"
    ],
    "getallen": [
-    "39",
     "98",
     "92",
     "56",
-    "0.16",
-    "0012"
+    "22",
+    "39"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jvir.2024.02.015",
+    "url": "https://doi.org/10.1016/j.jvir.2024.02.015",
+    "titel": "Intranodal Lymphangiography and Embolization for Management of Iatrogenic Chylous Ascites after Oncological Surgery",
+    "lijst": "latest",
+    "opzet": "serie",
+    "n": 39
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "a880403ec2",
+   "id": "231f31f1f9",
+   "kaart": "lymfe-interventies",
+   "regel": 3,
+   "tekst_nl": "Heroperaties: na invoering van embolisatie kreeg na oesofagectomie 11,1% een chirurgische ligatie, tegen 50% ervoor; vergelijking van tijdperken, niet gerandomiseerd (Jeon et al., Thorac Cancer 2021).",
+   "tekst_en": "Reoperations: after embolisation was introduced, 11.1% underwent surgical ligation after oesophagectomy, versus 50% before; era comparison, not randomised (Jeon et al., Thorac Cancer 2021).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "11.1",
+    "50"
+   ],
+   "getallen": [
+    "11.1",
+    "50"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1111/1759-7714.13914",
+    "url": "https://doi.org/10.1111/1759-7714.13914",
+    "titel": "Management of chyle leakage after general thoracic surgery: Impact of thoracic duct embolization",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 105
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "739a4524ac",
    "kaart": "lymfe-interventies",
    "regel": 4,
-   "tekst_nl": "Ernstige complicaties zijn zeldzaam (in beide series één geval).",
-   "tekst_en": "Major complications are rare (one case in each series).",
+   "tekst_nl": "Veiligheid: vier graad 1-complicaties bij 55 procedures (Aly et al., J Vasc Interv Radiol 2024); één ernstige complicatie, galperitonitis, bij 45 patiënten (Jun et al., Eur Radiol 2022).",
+   "tekst_en": "Safety: four grade 1 adverse events in 55 procedures (Aly et al., J Vasc Interv Radiol 2024); one major complication, bile peritonitis, in 45 patients (Jun et al., Eur Radiol 2022).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "1",
+    "55",
+    "45"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00330-021-08145-9",
+    "url": "https://doi.org/10.1007/s00330-021-08145-9",
+    "titel": "Thoracic duct embolization in treating postoperative chylothorax: does bail-out retrograde access improve outcomes?",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 45
+   },
+   "niet_in_abstract": [
+    "55"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "b9606a315d",
