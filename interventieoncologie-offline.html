@@ -687,6 +687,12 @@
   .vglsam{margin:0 0 6px;font-size:14px;line-height:1.6;color:#22323f}
   .vglres{margin:6px 0 4px;border-top:1px solid var(--line)}
   .vglres li{font-size:13px;color:#38495a}
+  .resgroep{margin:4px 0 22px}
+  .rg-kop{font-size:17px;font-weight:700;color:var(--ink);margin:6px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--brand)}
+  .rg-res{list-style:none;padding:0;margin:0 0 10px}
+  .rg-res li.thema{margin:0 0 10px;padding:10px 12px;border-left:3px solid var(--brand);background:#f7f9fb;border-radius:0 10px 10px 0}
+  .rg-res .th-k{display:block;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--brand);text-transform:uppercase;margin-bottom:2px}
+  .rg-res .th-t{display:block;font-size:14px;line-height:1.55;color:#22323f}
   #c-res{list-style:none;padding:0;margin:6px 0 0}
   #c-res li.thema{margin:0 0 10px;padding:10px 12px;border-left:3px solid var(--brand);background:#f7f9fb;border-radius:0 10px 10px 0}
   #c-res .th-k{display:block;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--brand);text-transform:uppercase;margin-bottom:2px}
@@ -839,7 +845,7 @@
       <div class="sec" id="sec-crit"><p class="seclead" id="c-posl"></p><div class="tweekol"><div><h4 data-i="s2"></h4><ul class="crit" id="c-crit"></ul></div><div id="sec-lim"><h4 data-i="s5"></h4><ul class="crit" id="c-lim"></ul></div></div></div>
       <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><p class="seclead" id="c-posv"></p>
         <div id="sec-vgl" style="display:none"><div class="minikop" id="c-vglkop"></div><div id="c-vgl"></div><div class="lead" id="c-vgllead" style="margin:0 0 6px"></div></div>
-        <div class="minikop" id="c-reskop"></div><ul class="crit" id="c-res"></ul></div>
+        <div class="minikop" id="c-reskop"></div><ul class="crit" id="c-res"></ul><div id="c-resg"></div></div>
       <div class="sec" id="sec-alt"><h4 data-i="s_alt"></h4><div id="c-alts"></div></div>
 
       <div class="evgroup" id="sec-lit">
@@ -19077,6 +19083,63 @@ const __INGEBAKKEN__ = {
      "https://link.springer.com/article/10.1007/s00270-020-02432-6": "Indicaties, techniek, selectie en veiligheid van ablatie bij primaire en secundaire longtumoren.",
      "https://doi.org/10.1053/j.semtcvs.2024.10.004": "Bij hoog-risico stadium I NSCLC: sublobaire resectie als dat veilig kan, SABR als tweede keus, ablatie bij geselecteerde patiënten.",
      "https://doi.org/10.1016/j.jvir.2021.04.024": "Aanvaardbare optie bij inoperabel stadium I NSCLC, recidief NSCLC en longmetastasen (SIR, onderschreven door CIRSE)."
+    },
+    "res_groepen": [
+     {
+      "id": "nsclc",
+      "titel": "Primair longcarcinoom (NSCLC stadium I)",
+      "results": [
+       "<b>Vroeg NSCLC</b>: 5-jaarsoverleving <b>42%</b>, kankerspecifiek 58%, en lokaal recidief 23% (meta-analyse van 33 studies, 1400 patiënten; He et al., Acad Radiol 2024). Na cryoablatie lokaal recidief 7% en 3-jaarsoverleving 90% (7 enkelarmige studies; Zhang et al., J Thorac Dis 2026).",
+       "<b>Inoperabele en oudere patiënten</b>: na microwave-ablatie vanaf 70 jaar een 1-jaarsoverleving van <b>99%</b>, met een biopt in dezelfde sessie (prospectief, 97 patiënten; Peng et al., J Vasc Interv Radiol 2023). Met oudere RFA-techniek over 17 jaar: 3-jaarsoverleving 54% en lokale progressie op beeldvorming bij 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "Geen gerandomiseerde vergelijking; ablatie gaat vaker naar oudere en kwetsbaardere patiënten. De ene meta-analyse vond geen verschil in overleving tegenover resectie, de andere meer lokaal recidief (25,4% tegen 5,0%) en een slechtere overleving tegenover sublobaire resectie. Onder 1 cm geen verschil met wigresectie. <span class=\"irplus\">Kosten in het eerste jaar ongeveer de helft.</span>",
+       "ablatie|radiotherapie": "Gelijke overleving in een meta-analyse (HR 1,03) en in één analyse van de National Cancer Database, maar slechter in een andere. SBRT gaf minder lokale progressie (na 1 jaar 4% tegen 11%, indirect) en was beter boven 2 cm.",
+       "ablatie+systemisch|systemisch": "Bij gevorderd NSCLC verlengde toevoeging van ablatie in twee RCT's de progressievrije overleving: aan chemotherapie en aan immunotherapie bij oligo-residuele ziekte. De winst in overleving is nog onrijp."
+      }
+     },
+     {
+      "id": "meta",
+      "titel": "Longmetastasen",
+      "results": [
+       "<b>Longmetastasen</b>: lokale controle na 1 jaar <b>91%</b> en mediane overleving 5,1 jaar (meta-analyse; Nguyenhuy et al., CVIR 2022). Na cryoablatie lokale controle per tumor <b>87,9%</b> na 3 jaar en 79,2% na 5 jaar (ECLIPSE, prospectief; de Baère et al., J Thorac Oncol 2021)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "Bij colorectale longmetastasen gelijke 5-jaarsoverleving (80%) na ablatie en resectie, met <span class=\"irplus\">een half zo lange opname</span>. In een cohort van 511 patiënten met longmetastasen geen verschil in overleving tussen ablatie, sublobaire resectie en SBRT.",
+       "ablatie+systemisch|systemisch": "Bij longmetastasen van HCC onder lenvatinib een langere overleving na toevoeging van ablatie (HR 0,60), in een niet-gerandomiseerde vergelijking."
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Veiligheid en techniek",
+      "results": [
+       "<b>Veiligheid</b>: majeure complicaties <b>1%</b>, zonder sterfte rond de ingreep; pneumothorax bij ongeveer 44% van de sessies, bij de helft daarvan met drain (Nguyenhuy et al.).",
+       "<b>Wat de lokale controle bepaalt</b>: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en bij colorectale metastasen een KRAS-mutatie (lokale progressie na 3 jaar 25% tegen 15%; Fan et al., Int J Surg 2025)."
+      ],
+      "vgl_sam": {
+       "mwa|rfa": "In de enige RCT geen verschil in longfunctie of volledige ablatie; microwave-ablatie was sneller."
+      }
+     }
+    ],
+    "vgl_pop": {
+     "doi.org/10.1007/s00330-020-07634-7": "nsclc",
+     "doi.org/10.1186/s13019-022-01766-1": "nsclc",
+     "doi.org/10.1186/s40644-024-00733-4": "nsclc",
+     "doi.org/10.1007/s00270-020-02601-7": "nsclc",
+     "doi.org/10.3389/fsurg.2025.1547048": "nsclc",
+     "doi.org/10.3389/fonc.2022.962630": "nsclc",
+     "doi.org/10.1016/j.acra.2021.07.009": "nsclc",
+     "doi.org/10.1016/j.jvir.2019.11.035": "nsclc",
+     "doi.org/10.1016/j.jtcvs.2019.11.132": "nsclc",
+     "pubs.rsna.org/doi/10.1148/radiol.2018180979": "nsclc",
+     "pubmed.ncbi.nlm.nih.gov/35830244": "nsclc",
+     "doi.org/10.6004/jnccn.2018.7269": "nsclc",
+     "doi.org/10.1016/j.lungcan.2023.107259": "nsclc",
+     "doi.org/10.1007/s00330-019-06613-x": "nsclc",
+     "doi.org/10.1038/s41392-025-02460-z": "nsclc",
+     "doi.org/10.1002/jso.27108": "meta",
+     "doi.org/10.1016/j.chest.2023.12.013": "meta",
+     "doi.org/10.1177/17588359261432042": "meta"
     }
    },
    "en": {
@@ -19839,6 +19902,63 @@ const __INGEBAKKEN__ = {
      "https://link.springer.com/article/10.1007/s00270-020-02432-6": "Indications, technique, selection and safety of ablation for primary and secondary lung tumours.",
      "https://doi.org/10.1053/j.semtcvs.2024.10.004": "In high-risk stage I NSCLC: sublobar resection if safe, SABR second, ablation in selected patients.",
      "https://doi.org/10.1016/j.jvir.2021.04.024": "Acceptable option in inoperable stage I NSCLC, recurrent NSCLC and lung metastases (SIR, endorsed by CIRSE)."
+    },
+    "res_groepen": [
+     {
+      "id": "nsclc",
+      "titel": "Primary lung cancer (stage I NSCLC)",
+      "results": [
+       "<b>Early NSCLC</b>: 5-year survival <b>42%</b>, cancer-specific 58%, and local recurrence 23% (meta-analysis of 33 studies, 1,400 patients; He et al., Acad Radiol 2024). After cryoablation, local recurrence 7% and 3-year survival 90% (7 single-arm studies; Zhang et al., J Thorac Dis 2026).",
+       "<b>Inoperable and older patients</b>: after microwave ablation from age 70, 1-year survival <b>99%</b>, with a biopsy in the same session (prospective, 97 patients; Peng et al., J Vasc Interv Radiol 2023). With older RFA technique over 17 years: 3-year survival 54% and local progression on imaging in 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "No randomised comparison; older and frailer patients are more often ablated. One meta-analysis found no survival difference versus resection, the other more local recurrence (25.4% versus 5.0%) and worse survival versus sublobar resection. Below 1 cm no difference from wedge resection. <span class=\"irplus\">First-year costs about half.</span>",
+       "ablatie|radiotherapie": "Equal survival in a meta-analysis (HR 1.03) and in one National Cancer Database analysis, but worse in another. SBRT gave less local progression (at 1 year 4% versus 11%, indirect) and was better above 2 cm.",
+       "ablatie+systemisch|systemisch": "In advanced NSCLC, adding ablation prolonged progression-free survival in two RCTs: to chemotherapy and to immunotherapy in oligo-residual disease. The survival gain is still immature."
+      }
+     },
+     {
+      "id": "meta",
+      "titel": "Lung metastases",
+      "results": [
+       "<b>Lung metastases</b>: 1-year local control <b>91%</b> and median survival 5.1 years (meta-analysis; Nguyenhuy et al., CVIR 2022). After cryoablation, local control per tumour <b>87.9%</b> at 3 years and 79.2% at 5 years (ECLIPSE, prospective; de Baère et al., J Thorac Oncol 2021)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "In colorectal lung metastases equal 5-year survival (80%) after ablation and resection, with <span class=\"irplus\">a hospital stay half as long</span>. In a cohort of 511 patients with lung metastases no survival difference between ablation, sublobar resection and SBRT.",
+       "ablatie+systemisch|systemisch": "In lung metastases from HCC on lenvatinib, longer survival with added ablation (HR 0.60), in a non-randomised comparison."
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Safety and technique",
+      "results": [
+       "<b>Safety</b>: major complications <b>1%</b>, without periprocedural death; pneumothorax in about 44% of sessions, half of them requiring a drain (Nguyenhuy et al.).",
+       "<b>What determines local control</b>: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and in colorectal metastases a KRAS mutation (3-year local progression 25% versus 15%; Fan et al., Int J Surg 2025)."
+      ],
+      "vgl_sam": {
+       "mwa|rfa": "In the only RCT no difference in lung function or complete ablation; microwave ablation was faster."
+      }
+     }
+    ],
+    "vgl_pop": {
+     "doi.org/10.1007/s00330-020-07634-7": "nsclc",
+     "doi.org/10.1186/s13019-022-01766-1": "nsclc",
+     "doi.org/10.1186/s40644-024-00733-4": "nsclc",
+     "doi.org/10.1007/s00270-020-02601-7": "nsclc",
+     "doi.org/10.3389/fsurg.2025.1547048": "nsclc",
+     "doi.org/10.3389/fonc.2022.962630": "nsclc",
+     "doi.org/10.1016/j.acra.2021.07.009": "nsclc",
+     "doi.org/10.1016/j.jvir.2019.11.035": "nsclc",
+     "doi.org/10.1016/j.jtcvs.2019.11.132": "nsclc",
+     "pubs.rsna.org/doi/10.1148/radiol.2018180979": "nsclc",
+     "pubmed.ncbi.nlm.nih.gov/35830244": "nsclc",
+     "doi.org/10.6004/jnccn.2018.7269": "nsclc",
+     "doi.org/10.1016/j.lungcan.2023.107259": "nsclc",
+     "doi.org/10.1007/s00330-019-06613-x": "nsclc",
+     "doi.org/10.1038/s41392-025-02460-z": "nsclc",
+     "doi.org/10.1002/jso.27108": "meta",
+     "doi.org/10.1016/j.chest.2023.12.013": "meta",
+     "doi.org/10.1177/17588359261432042": "meta"
     }
    }
   },
@@ -39454,8 +39574,7 @@ const __INGEBAKKEN__ = {
    "China"
   ]
  }
-}
-;
+};
 async function laadInhoud(){
   const d = __INGEBAKKEN__;
   SITE=d.site; ORGANS=d.organs; DISEASES=d.diseases; TECHS=d.techs;
@@ -40343,7 +40462,7 @@ function renderCard(){
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
   renderRichtlijnen();
-  renderLit(); renderVglKaart(); { const rk=document.getElementById('c-reskop'), heeftV=document.getElementById('sec-vgl').style.display!=='none', heeftR=(CARDS[current][lang].results||[]).length; rk.textContent=(heeftV&&heeftR)?NE('Overige uitkomsten','Other outcomes'):''; rk.style.display=(heeftV&&heeftR)?'':'none'; } renderVglSamenvatting(); renderPop(); renderSindsRichtlijn(); renderSecnav();
+  renderLit(); renderVglKaart(); { const rk=document.getElementById('c-reskop'), heeftV=document.getElementById('sec-vgl').style.display!=='none', heeftR=(CARDS[current][lang].results||[]).length; rk.textContent=(heeftV&&heeftR)?NE('Overige uitkomsten','Other outcomes'):''; rk.style.display=(heeftV&&heeftR)?'':'none'; } renderVglSamenvatting(); renderResGroepen(); renderPop(); renderSindsRichtlijn(); renderSecnav();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
 function techVanTekst(tekst){
@@ -41076,6 +41195,35 @@ function vglResRegel(p,v,d,zonderTekst){
   return `<li><a class="ref vr-n" href="#" data-ref="${u.replace(/"/g,'')}" onclick="event.preventDefault();naarPub('${u.replace(/'/g,'')}')">${hesc(studieLabel(p))}</a> <span class="vr-m">${hesc(meta)}</span>${tekst?`<div class="vr-t">${tekst}</div>`:''}</li>`;
 }
 const VGL_MAX=2, vglOpen={};
+// Resultaten per indicatie (res_groepen): eerst de eigen uitkomsten, dan per vergelijking alleen de studies van die indicatie
+function themaHTML(x){ const m=String(x).match(/^\s*<b>([^<]{2,60})<\/b>\s*:?\s*([\s\S]*)$/);
+  return m?`<li class="thema"><span class="th-k">${m[1]}</span><span class="th-t">${refLinks(m[2].charAt(0).toUpperCase()+m[2].slice(1))}</span></li>`:`<li class="thema"><span class="th-t">${refLinks(x)}</span></li>`; }
+function vglBlokHTML(n,groep,sam,d){
+  const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
+  const its=groep.items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
+  return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${hesc(vglTitel(groep.v))}</div><div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
+      ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
+      <ul class="vglres">${(vglOpen[n]?its:its.slice(0,VGL_MAX)).map(x=>vglResRegel(x.p,x.v,d,sam&&its.length===1)).join('')}${its.length>VGL_MAX?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`nog ${its.length-VGL_MAX} ${its.length-VGL_MAX===1?'studie':'studies'}`,`${its.length-VGL_MAX} more ${its.length-VGL_MAX===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
+function renderResGroepen(){
+  const box=document.getElementById('c-resg'); if(!box) return false;
+  const d=CARDS[current][lang]; const RG=d.res_groepen;
+  if(!RG||!RG.length){ box.innerHTML=''; return false; }
+  const pop=d.vgl_pop||{}, rang=v=>(VGL&&VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
+  const alle={}; RG.forEach(r=>alle[r.id]={});
+  const standaard=RG[RG.length-1].id;
+  if(VGL) ['core','latest'].forEach(k=>(d[k]||[]).forEach(p=>{ const v=vglVan(p[2]); if(!v||!v.vs||!v.vs.length) return;
+    const gid=pop[normUrl(p[2])]||standaard; if(!alle[gid]) return; const n=gid+'·'+groepNaam(v);
+    (alle[gid][n]=alle[gid][n]||{v:v,items:[]}).items.push({p:p,k:k,v:v}); }));
+  box.innerHTML=RG.map(r=>{
+    const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
+    const res=(r.results||[]).map(themaHTML).join('');
+    const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
+    return `<div class="resgroep"><h5 class="rg-kop">${r.titel}</h5>${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
+    + (VGL?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
+  document.getElementById('sec-vgl').style.display='none';
+  document.getElementById('c-res').innerHTML=''; const rk=document.getElementById('c-reskop'); rk.style.display='none';
+  return true;
+}
 function renderVglKaart(){
   const sec=document.getElementById('sec-vgl'); if(!sec) return;
   if(!VGL){ sec.style.display='none'; return; }

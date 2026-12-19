@@ -18179,6 +18179,63 @@
      "https://link.springer.com/article/10.1007/s00270-020-02432-6": "Indicaties, techniek, selectie en veiligheid van ablatie bij primaire en secundaire longtumoren.",
      "https://doi.org/10.1053/j.semtcvs.2024.10.004": "Bij hoog-risico stadium I NSCLC: sublobaire resectie als dat veilig kan, SABR als tweede keus, ablatie bij geselecteerde patiënten.",
      "https://doi.org/10.1016/j.jvir.2021.04.024": "Aanvaardbare optie bij inoperabel stadium I NSCLC, recidief NSCLC en longmetastasen (SIR, onderschreven door CIRSE)."
+    },
+    "res_groepen": [
+     {
+      "id": "nsclc",
+      "titel": "Primair longcarcinoom (NSCLC stadium I)",
+      "results": [
+       "<b>Vroeg NSCLC</b>: 5-jaarsoverleving <b>42%</b>, kankerspecifiek 58%, en lokaal recidief 23% (meta-analyse van 33 studies, 1400 patiënten; He et al., Acad Radiol 2024). Na cryoablatie lokaal recidief 7% en 3-jaarsoverleving 90% (7 enkelarmige studies; Zhang et al., J Thorac Dis 2026).",
+       "<b>Inoperabele en oudere patiënten</b>: na microwave-ablatie vanaf 70 jaar een 1-jaarsoverleving van <b>99%</b>, met een biopt in dezelfde sessie (prospectief, 97 patiënten; Peng et al., J Vasc Interv Radiol 2023). Met oudere RFA-techniek over 17 jaar: 3-jaarsoverleving 54% en lokale progressie op beeldvorming bij 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "Geen gerandomiseerde vergelijking; ablatie gaat vaker naar oudere en kwetsbaardere patiënten. De ene meta-analyse vond geen verschil in overleving tegenover resectie, de andere meer lokaal recidief (25,4% tegen 5,0%) en een slechtere overleving tegenover sublobaire resectie. Onder 1 cm geen verschil met wigresectie. <span class=\"irplus\">Kosten in het eerste jaar ongeveer de helft.</span>",
+       "ablatie|radiotherapie": "Gelijke overleving in een meta-analyse (HR 1,03) en in één analyse van de National Cancer Database, maar slechter in een andere. SBRT gaf minder lokale progressie (na 1 jaar 4% tegen 11%, indirect) en was beter boven 2 cm.",
+       "ablatie+systemisch|systemisch": "Bij gevorderd NSCLC verlengde toevoeging van ablatie in twee RCT's de progressievrije overleving: aan chemotherapie en aan immunotherapie bij oligo-residuele ziekte. De winst in overleving is nog onrijp."
+      }
+     },
+     {
+      "id": "meta",
+      "titel": "Longmetastasen",
+      "results": [
+       "<b>Longmetastasen</b>: lokale controle na 1 jaar <b>91%</b> en mediane overleving 5,1 jaar (meta-analyse; Nguyenhuy et al., CVIR 2022). Na cryoablatie lokale controle per tumor <b>87,9%</b> na 3 jaar en 79,2% na 5 jaar (ECLIPSE, prospectief; de Baère et al., J Thorac Oncol 2021)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "Bij colorectale longmetastasen gelijke 5-jaarsoverleving (80%) na ablatie en resectie, met <span class=\"irplus\">een half zo lange opname</span>. In een cohort van 511 patiënten met longmetastasen geen verschil in overleving tussen ablatie, sublobaire resectie en SBRT.",
+       "ablatie+systemisch|systemisch": "Bij longmetastasen van HCC onder lenvatinib een langere overleving na toevoeging van ablatie (HR 0,60), in een niet-gerandomiseerde vergelijking."
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Veiligheid en techniek",
+      "results": [
+       "<b>Veiligheid</b>: majeure complicaties <b>1%</b>, zonder sterfte rond de ingreep; pneumothorax bij ongeveer 44% van de sessies, bij de helft daarvan met drain (Nguyenhuy et al.).",
+       "<b>Wat de lokale controle bepaalt</b>: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en bij colorectale metastasen een KRAS-mutatie (lokale progressie na 3 jaar 25% tegen 15%; Fan et al., Int J Surg 2025)."
+      ],
+      "vgl_sam": {
+       "mwa|rfa": "In de enige RCT geen verschil in longfunctie of volledige ablatie; microwave-ablatie was sneller."
+      }
+     }
+    ],
+    "vgl_pop": {
+     "doi.org/10.1007/s00330-020-07634-7": "nsclc",
+     "doi.org/10.1186/s13019-022-01766-1": "nsclc",
+     "doi.org/10.1186/s40644-024-00733-4": "nsclc",
+     "doi.org/10.1007/s00270-020-02601-7": "nsclc",
+     "doi.org/10.3389/fsurg.2025.1547048": "nsclc",
+     "doi.org/10.3389/fonc.2022.962630": "nsclc",
+     "doi.org/10.1016/j.acra.2021.07.009": "nsclc",
+     "doi.org/10.1016/j.jvir.2019.11.035": "nsclc",
+     "doi.org/10.1016/j.jtcvs.2019.11.132": "nsclc",
+     "pubs.rsna.org/doi/10.1148/radiol.2018180979": "nsclc",
+     "pubmed.ncbi.nlm.nih.gov/35830244": "nsclc",
+     "doi.org/10.6004/jnccn.2018.7269": "nsclc",
+     "doi.org/10.1016/j.lungcan.2023.107259": "nsclc",
+     "doi.org/10.1007/s00330-019-06613-x": "nsclc",
+     "doi.org/10.1038/s41392-025-02460-z": "nsclc",
+     "doi.org/10.1002/jso.27108": "meta",
+     "doi.org/10.1016/j.chest.2023.12.013": "meta",
+     "doi.org/10.1177/17588359261432042": "meta"
     }
    },
    "en": {
@@ -18941,6 +18998,63 @@
      "https://link.springer.com/article/10.1007/s00270-020-02432-6": "Indications, technique, selection and safety of ablation for primary and secondary lung tumours.",
      "https://doi.org/10.1053/j.semtcvs.2024.10.004": "In high-risk stage I NSCLC: sublobar resection if safe, SABR second, ablation in selected patients.",
      "https://doi.org/10.1016/j.jvir.2021.04.024": "Acceptable option in inoperable stage I NSCLC, recurrent NSCLC and lung metastases (SIR, endorsed by CIRSE)."
+    },
+    "res_groepen": [
+     {
+      "id": "nsclc",
+      "titel": "Primary lung cancer (stage I NSCLC)",
+      "results": [
+       "<b>Early NSCLC</b>: 5-year survival <b>42%</b>, cancer-specific 58%, and local recurrence 23% (meta-analysis of 33 studies, 1,400 patients; He et al., Acad Radiol 2024). After cryoablation, local recurrence 7% and 3-year survival 90% (7 single-arm studies; Zhang et al., J Thorac Dis 2026).",
+       "<b>Inoperable and older patients</b>: after microwave ablation from age 70, 1-year survival <b>99%</b>, with a biopsy in the same session (prospective, 97 patients; Peng et al., J Vasc Interv Radiol 2023). With older RFA technique over 17 years: 3-year survival 54% and local progression on imaging in 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "No randomised comparison; older and frailer patients are more often ablated. One meta-analysis found no survival difference versus resection, the other more local recurrence (25.4% versus 5.0%) and worse survival versus sublobar resection. Below 1 cm no difference from wedge resection. <span class=\"irplus\">First-year costs about half.</span>",
+       "ablatie|radiotherapie": "Equal survival in a meta-analysis (HR 1.03) and in one National Cancer Database analysis, but worse in another. SBRT gave less local progression (at 1 year 4% versus 11%, indirect) and was better above 2 cm.",
+       "ablatie+systemisch|systemisch": "In advanced NSCLC, adding ablation prolonged progression-free survival in two RCTs: to chemotherapy and to immunotherapy in oligo-residual disease. The survival gain is still immature."
+      }
+     },
+     {
+      "id": "meta",
+      "titel": "Lung metastases",
+      "results": [
+       "<b>Lung metastases</b>: 1-year local control <b>91%</b> and median survival 5.1 years (meta-analysis; Nguyenhuy et al., CVIR 2022). After cryoablation, local control per tumour <b>87.9%</b> at 3 years and 79.2% at 5 years (ECLIPSE, prospective; de Baère et al., J Thorac Oncol 2021)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": "In colorectal lung metastases equal 5-year survival (80%) after ablation and resection, with <span class=\"irplus\">a hospital stay half as long</span>. In a cohort of 511 patients with lung metastases no survival difference between ablation, sublobar resection and SBRT.",
+       "ablatie+systemisch|systemisch": "In lung metastases from HCC on lenvatinib, longer survival with added ablation (HR 0.60), in a non-randomised comparison."
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Safety and technique",
+      "results": [
+       "<b>Safety</b>: major complications <b>1%</b>, without periprocedural death; pneumothorax in about 44% of sessions, half of them requiring a drain (Nguyenhuy et al.).",
+       "<b>What determines local control</b>: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and in colorectal metastases a KRAS mutation (3-year local progression 25% versus 15%; Fan et al., Int J Surg 2025)."
+      ],
+      "vgl_sam": {
+       "mwa|rfa": "In the only RCT no difference in lung function or complete ablation; microwave ablation was faster."
+      }
+     }
+    ],
+    "vgl_pop": {
+     "doi.org/10.1007/s00330-020-07634-7": "nsclc",
+     "doi.org/10.1186/s13019-022-01766-1": "nsclc",
+     "doi.org/10.1186/s40644-024-00733-4": "nsclc",
+     "doi.org/10.1007/s00270-020-02601-7": "nsclc",
+     "doi.org/10.3389/fsurg.2025.1547048": "nsclc",
+     "doi.org/10.3389/fonc.2022.962630": "nsclc",
+     "doi.org/10.1016/j.acra.2021.07.009": "nsclc",
+     "doi.org/10.1016/j.jvir.2019.11.035": "nsclc",
+     "doi.org/10.1016/j.jtcvs.2019.11.132": "nsclc",
+     "pubs.rsna.org/doi/10.1148/radiol.2018180979": "nsclc",
+     "pubmed.ncbi.nlm.nih.gov/35830244": "nsclc",
+     "doi.org/10.6004/jnccn.2018.7269": "nsclc",
+     "doi.org/10.1016/j.lungcan.2023.107259": "nsclc",
+     "doi.org/10.1007/s00330-019-06613-x": "nsclc",
+     "doi.org/10.1038/s41392-025-02460-z": "nsclc",
+     "doi.org/10.1002/jso.27108": "meta",
+     "doi.org/10.1016/j.chest.2023.12.013": "meta",
+     "doi.org/10.1177/17588359261432042": "meta"
     }
    }
   },
