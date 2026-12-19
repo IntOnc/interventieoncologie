@@ -2,8 +2,8 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 138,
-  "bron_onbekend": 106,
+  "geen_abstract": 139,
+  "bron_onbekend": 105,
   "zonder_getal": 25,
   "niet_herleid": 19,
   "geverifieerd": 47
@@ -8409,11 +8409,11 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "9995229913",
+   "id": "bc3f8183ea",
    "kaart": "biopsie",
    "regel": 4,
-   "tekst_nl": "Moleculaire adequaatheid is de nieuwe beperkende factor. In een gemengde serie van 153 patiënten was 69,9% van de biopten geschikt voor NGS, waarbij tweederde van de mislukkingen door onvoldoende DNA kwam en niet door onvoldoende weefsel. Met een gestandaardiseerd protocol bij longbiopsie steeg de moleculaire adequaatheid van 82,6% naar 91,2% zonder toename van complicaties.",
-   "tekst_en": "Molecular adequacy is the new limiting factor. In a mixed series of 153 patients, 69.9% of biopsies were adequate for NGS, with two thirds of failures caused by insufficient DNA rather than insufficient tissue. With a standardised lung biopsy protocol, molecular adequacy rose from 82.6% to 91.2% without any increase in complications.",
+   "tekst_nl": "Moleculaire adequaatheid is de nieuwe beperkende factor. In een gemengde serie van 153 patiënten was 69,9% van de biopten geschikt voor NGS, waarbij tweederde van de mislukkingen door onvoldoende DNA kwam en niet door onvoldoende weefsel. Met een gestandaardiseerd protocol bij longbiopsie steeg de moleculaire adequaatheid van 82,6% naar 91,2% zonder toename van complicaties. In de prospectieve MOSCATO-01-studie (334 patiënten met een beeldgeleide biopsie) slaagde de moleculaire analyse bij 87% en nam de tumorcellulariteit toe met het aantal monsters (p&lt;0,0001), terwijl de naalddikte er niet mee samenhing (Tacher et al., Eur J Cancer 2016).",
+   "tekst_en": "Molecular adequacy is the new limiting factor. In a mixed series of 153 patients, 69.9% of biopsies were adequate for NGS, with two thirds of failures caused by insufficient DNA rather than insufficient tissue. With a standardised lung biopsy protocol, molecular adequacy rose from 82.6% to 91.2% without any increase in complications. In the prospective MOSCATO-01 study (334 patients with an image-guided biopsy) molecular analysis succeeded in 87% and tumour cellularity increased with the number of samples (p&lt;0.0001), whereas needle size was not associated with it (Tacher et al., Eur J Cancer 2016).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -8423,9 +8423,20 @@
     "153",
     "69.9",
     "82.6",
-    "91.2"
+    "91.2",
+    "334",
+    "87",
+    "0.0001"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.ejca.2016.02.006",
+    "url": "https://doi.org/10.1016/j.ejca.2016.02.006",
+    "titel": "Factors associated with success of image-guided tumour biopsies: Results from a prospective molecular triage study (MOSCATO-01)",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 334
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "0a48f264e3",
@@ -8614,18 +8625,19 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "7adeaf6bca",
+   "id": "8ce4b62ad2",
    "kaart": "biopsie",
    "regel": 13,
-   "tekst_nl": "Nier: core-biopsie had in een systematische review van 21 cohorten (1735 patienten) een sensitiviteit voor maligniteit van 98% en een specificiteit van 94%, met 8% niet-diagnostisch bij de eerste poging en een exacte concordantie van de graad van slechts 60% (Stokes et al., BJU Int 2025). Preoperatieve biopsie bij cT1 niercelcarcinoom ging in een gematchte studie (386 tegen 772 patienten, mediane follow-up 58 maanden) niet samen met meer recidief: 5-jaars recidiefvrije overleving 96,7% tegen 97,8% (HR 0,71; p=0,35) (Yoo et al., Ann Surg Oncol 2026).",
-   "tekst_en": "Kidney: in a systematic review of 21 cohorts (1735 patients) core biopsy had a sensitivity for malignancy of 98% and a specificity of 94%, with 8% non-diagnostic at the first attempt and exact grade concordance of only 60% (Stokes et al., BJU Int 2025). Preoperative biopsy in cT1 renal cell carcinoma was not associated with more recurrence in a matched study (386 versus 772 patients, median follow-up 58 months): 5-year recurrence-free survival 96.7% versus 97.8% (HR 0.71; p=0.35) (Yoo et al., Ann Surg Oncol 2026).",
-   "soort": "lokale_controle",
+   "tekst_nl": "Nier: core-biopsie had in een systematische review van 21 cohorten (1735 patienten) een sensitiviteit voor maligniteit van 98% en een specificiteit van 94%, met 8% niet-diagnostisch bij de eerste poging en een exacte concordantie van de graad van slechts 60% (Stokes et al., BJU Int 2025). Preoperatieve biopsie bij cT1 niercelcarcinoom ging in een gematchte studie (386 tegen 772 patienten, mediane follow-up 58 maanden) niet samen met meer recidief: 5-jaars recidiefvrije overleving 96,7% tegen 97,8% (HR 0,71; p=0,35) (Yoo et al., Ann Surg Oncol 2026). Een grotere meta-analyse van 103 overwegend retrospectieve studies vond een diagnostische opbrengst van 90%, een sensitiviteit van 99% en een specificiteit van 85%, 3% complicaties met bloeding bij 1% (twee patiënten met embolisatie) en een beleidswijziging na de biopsie bij 39% (Mjaess et al., Eur Urol 2026).",
+   "tekst_en": "Kidney: in a systematic review of 21 cohorts (1735 patients) core biopsy had a sensitivity for malignancy of 98% and a specificity of 94%, with 8% non-diagnostic at the first attempt and exact grade concordance of only 60% (Stokes et al., BJU Int 2025). Preoperative biopsy in cT1 renal cell carcinoma was not associated with more recurrence in a matched study (386 versus 772 patients, median follow-up 58 months): 5-year recurrence-free survival 96.7% versus 97.8% (HR 0.71; p=0.35) (Yoo et al., Ann Surg Oncol 2026). A larger meta-analysis of 103 mostly retrospective studies found a diagnostic yield of 90%, a sensitivity of 99% and a specificity of 85%, 3% complications with bleeding in 1% (two patients needing embolisation) and a change in management after biopsy in 39% (Mjaess et al., Eur Urol 2026).",
+   "soort": "veiligheid",
    "tijdstip": [
     "58 maanden",
     "5-jaars"
    ],
    "kerngetallen": [
-    "98"
+    "98",
+    "3"
    ],
    "getallen": [
     "21",
@@ -8641,15 +8653,22 @@
     "96.7",
     "97.8",
     "0.71",
-    "0.35"
+    "0.35",
+    "103",
+    "90",
+    "99",
+    "85",
+    "3",
+    "1",
+    "39"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1245/s10434-026-19195-y",
-    "url": "https://doi.org/10.1245/s10434-026-19195-y",
-    "titel": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
+    "sleutel": "doi.org/10.1016/j.eururo.2026.07.002",
+    "url": "https://doi.org/10.1016/j.eururo.2026.07.002",
+    "titel": "Systematic Review and Meta-analysis on Renal Tumor Biopsy: Accuracy, Safety, and Impact on Clinical Decision-making",
     "lijst": "latest",
-    "opzet": "retro",
-    "n": 1158
+    "opzet": "meta",
+    "n": null
    },
    "status": "geen_abstract"
   },
