@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 51,
+  "geen_abstract": 52,
   "bron_onbekend": 71,
   "zonder_getal": 15,
-  "geverifieerd": 98,
+  "geverifieerd": 97,
   "niet_herleid": 48
  },
  "records": [
@@ -517,11 +517,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "9b0c2944b9",
+   "id": "c82d747fa5",
    "kaart": "vertebroplastiek",
    "regel": 3,
-   "tekst_nl": "Veiligheid: in een systematische review van 76 studies (3234 patiënten) gewogen 25,5% complicaties maar 3,41% symptomatisch; cementlekkage 20,7% (meestal asymptomatisch, vaker gevonden bij CT-controle: 28,6% versus 11,9%) en longcementembolie 1,08% (Correia et al., J Bone Oncol 2026).",
-   "tekst_en": "Safety: in a systematic review of 76 studies (3234 patients) weighted 25.5% complications but 3.41% symptomatic; cement leakage 20.7% (mostly asymptomatic, found more often with CT follow-up: 28.6% versus 11.9%) and pulmonary cement embolism 1.08% (Correia et al., J Bone Oncol 2026).",
+   "tekst_nl": "Veiligheid: in een systematische review van 76 studies (3234 patiënten) gewogen 25,5% complicaties maar 3,41% symptomatisch; cementlekkage 20,7% (meestal asymptomatisch, vaker gevonden bij CT-controle: 28,6% versus 11,9%) en longcementembolie 1,08% (Correia et al., J Bone Oncol 2026). Bij cervicale vertebroplastiek (130 patiënten) 1,5% ernstige complicaties, waaronder één fatale cementmigratie (0,7%) (Clarençon et al., Eur Radiol 2019).",
+   "tekst_en": "Safety: in a systematic review of 76 studies (3234 patients) weighted 25.5% complications but 3.41% symptomatic; cement leakage 20.7% (mostly asymptomatic, found more often with CT follow-up: 28.6% versus 11.9%) and pulmonary cement embolism 1.08% (Correia et al., J Bone Oncol 2026). In cervical vertebroplasty (130 patients) 1.5% major complications, including one fatal cement migration (0.7%) (Clarençon et al., Eur Radiol 2019).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -535,18 +535,20 @@
     "20.7",
     "28.6",
     "11.9",
-    "1.08"
+    "1.08",
+    "130",
+    "1.5",
+    "0.7"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.jbo.2026.100802",
-    "url": "https://doi.org/10.1016/j.jbo.2026.100802",
-    "titel": "Complications of vertebral augmentation in metastatic spinal fractures: a systematic review of multiple study designs.",
+    "sleutel": "doi.org/10.1007/s00330-019-06525-w",
+    "url": "https://doi.org/10.1007/s00330-019-06525-w",
+    "titel": "Safety and effectiveness of cervical vertebroplasty: report of a large cohort and systematic review",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 3234
+    "opzet": "retro",
+    "n": 130
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "e3e8775e3b",
