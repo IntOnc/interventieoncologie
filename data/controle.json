@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1679,
-  "nl_en_verschil": 15,
-  "publicaties": 592,
+  "paren": 1689,
+  "nl_en_verschil": 16,
+  "publicaties": 598,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 277,
-  "regels": 298,
+  "zonder_abstract": 283,
+  "regels": 302,
   "regels_bron_onbekend": 105,
   "regels_zonder_getal": 31,
-  "regels_geen_abstract": 97,
+  "regels_geen_abstract": 101,
   "regels_geverifieerd": 47,
   "regels_niet_herleid": 18
  },
@@ -1418,6 +1418,15 @@
    "tekst": "Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeur"
   },
   {
+   "soort": "nl_en_getal",
+   "kaart": "tumorbloeding",
+   "veld": "latest[12]",
+   "alleen_nl": [
+    "5"
+   ],
+   "alleen_en": []
+  },
+  {
    "soort": "samenvatting_getal",
    "kaart": "tumorbloeding",
    "veld": "core[2]",
@@ -1435,28 +1444,28 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "tumorbloeding",
-   "veld": "results[1]",
+   "veld": "results[2]",
    "id": "7c8190cc36",
    "tekst": "Gastro-intestinale bloeding (systematische review, 32 artikelen, 1019 patiënten): technisch succes gemiddeld 97,7% (spreiding 62 tot 100%), klinisch succes gemi"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "tumorbloeding",
-   "veld": "results[2]",
+   "veld": "results[4]",
    "id": "36f34eea98",
    "tekst": "Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "tumorbloeding",
-   "veld": "results[7]",
+   "veld": "results[10]",
    "id": "151b95b5fc",
    "tekst": "Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald n"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "tumorbloeding",
-   "veld": "results[9]",
+   "veld": "results[13]",
    "id": "cc3f7f0512",
    "tekst": "Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie"
   },

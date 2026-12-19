@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 105,
   "zonder_getal": 31,
-  "geen_abstract": 97,
+  "geen_abstract": 101,
   "geverifieerd": 47,
   "niet_herleid": 18
  },
@@ -5372,9 +5372,42 @@
    "status": "geverifieerd"
   },
   {
-   "id": "7c8190cc36",
+   "id": "b852692ce0",
    "kaart": "tumorbloeding",
    "regel": 1,
+   "tekst_nl": "Niercelcarcinoom (meta-analyse van 9 studies, 237 patiënten, gemiddelde tumordiameter 9,3 cm, 121 in stadium IV): bij de 60 patiënten die voor pijn en hematurie werden behandeld, verbeterde de hematurie na embolisatie bij 95% (57 patiënten) en de pijn bij 98,3%, met koorts bij 48,5% en flankpijn bij 30,4% van alle patiënten. Het bewijs bestaat uit acht retrospectieve series en één niet-gerandomiseerde prospectieve studie (Wright et al., Abdom Radiol 2022).",
+   "tekst_en": "Renal cell carcinoma (meta-analysis of 9 studies, 237 patients, mean tumour diameter 9.3 cm, 121 in stage IV): of the 60 patients treated for pain and haematuria, haematuria improved after embolisation in 95% (57 patients) and pain in 98.3%, with fever in 48.5% and flank pain in 30.4% of all patients. The evidence consists of eight retrospective series and one non-randomised prospective study (Wright et al., Abdom Radiol 2022).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "95"
+   ],
+   "getallen": [
+    "9",
+    "237",
+    "9.3",
+    "121",
+    "60",
+    "95",
+    "57",
+    "98.3",
+    "48.5",
+    "30.4"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00261-022-03502-8",
+    "url": "https://doi.org/10.1007/s00261-022-03502-8",
+    "titel": "Trans-arterial embolization of renal cell carcinoma: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 237
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "7c8190cc36",
+   "kaart": "tumorbloeding",
+   "regel": 2,
    "tekst_nl": "Gastro-intestinale bloeding (systematische review, 32 artikelen, 1019 patiënten): technisch succes gemiddeld 97,7% (spreiding 62 tot 100%), klinisch succes gemiddeld 80% (spreiding 51 tot 100%) en complicaties bij ongeveer 5,6%, met een duidelijk verschil per lokalisatie: 1,13% bij bovenste en 9,77% bij onderste tractus digestivus (Ini et al., CVIR Endovasc 2023).",
    "tekst_en": "Gastrointestinal bleeding (systematic review, 32 articles, 1019 patients): technical success mean 97.7% (range 62 to 100%), clinical success mean 80% (range 51 to 100%) and complications in about 5.6%, with a clear difference by site: 1.13% in upper and 9.77% in lower gastrointestinal bleeding (Ini et al., CVIR Endovasc 2023).",
    "soort": "veiligheid",
@@ -5400,9 +5433,48 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "3c2ddb6bde",
+   "kaart": "tumorbloeding",
+   "regel": 3,
+   "tekst_nl": "Bloeding uit de bovenste tractus door maagcarcinoom (meta-analyse van 7 retrospectieve studies): technisch succes 94,9%, klinisch succes 72% (95% BI 66 tot 79%), nabloeding 11% (95% BI 3 tot 18%), majeure complicaties 2,4% en 30-daagse mortaliteit 26,4%, vooral door progressie van de ziekte en niet door de procedure (Hall et al., Surgeon 2024).",
+   "tekst_en": "Upper gastrointestinal bleeding from gastric cancer (meta-analysis of 7 retrospective studies): technical success 94.9%, clinical success 72% (95% CI 66 to 79%), rebleeding 11% (95% CI 3 to 18%), major complications 2.4% and 30-day mortality 26.4%, mainly from disease progression rather than the procedure (Hall et al., Surgeon 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "30-daagse"
+   ],
+   "kerngetallen": [
+    "94.9",
+    "72"
+   ],
+   "getallen": [
+    "7",
+    "94.9",
+    "72",
+    "95",
+    "66",
+    "79",
+    "11",
+    "95",
+    "3",
+    "18",
+    "2.4",
+    "30",
+    "26.4"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.surge.2024.09.009",
+    "url": "https://doi.org/10.1016/j.surge.2024.09.009",
+    "titel": "Transcatheter arterial embolisation (TAE) to treat acute upper gastrointestinal bleeding secondary to gastric cancer: A systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": null
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "36f34eea98",
    "kaart": "tumorbloeding",
-   "regel": 2,
+   "regel": 4,
    "tekst_nl": "Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie na embolisatie 7,5%; maligniteit was een voorspeller van nabloeding (p=0,002) en van mortaliteit (p&lt;0,001) (Yu et al., Br J Radiol 2024).",
    "tekst_en": "Acute lower gastrointestinal bleeding (meta-analysis, 66 studies, 2121 patients, not tumour-specific): technical success 97.0%, rebleeding 20.7% and post-embolisation ischaemia 7.5%; malignancy predicted rebleeding (p=0.002) and mortality (p&lt;0.001) (Yu et al., Br J Radiol 2024).",
    "soort": "veiligheid",
@@ -5424,7 +5496,7 @@
   {
    "id": "ad785c9e96",
    "kaart": "tumorbloeding",
-   "regel": 3,
+   "regel": 5,
    "tekst_nl": "Tegenover chirurgie bij refractaire niet-variceuze bovenste GI-bloeding (meta-analyse van 13 vergelijkende studies, 1077 patiënten): recidiefbloeding significant hoger na embolisatie (OR 2,44; 95% BI 1,77-3,36), complicaties duidelijk lager (OR 0,45; 95% BI 0,30-0,47) en mortaliteit niet significant verschillend (OR 0,77; 95% BI 0,50-1,18). Er bestaat geen gerandomiseerde trial (Tarasconi et al., World J Emerg Surg 2019).",
    "tekst_en": "Against surgery for refractory non-variceal upper GI bleeding (meta-analysis of 13 comparative studies, 1077 patients): rebleeding significantly higher after embolisation (OR 2.44; 95% CI 1.77-3.36), complications clearly lower (OR 0.45; 95% CI 0.30-0.47) and mortality not significantly different (OR 0.77; 95% CI 0.50-1.18). No randomised trial exists (Tarasconi et al., World J Emerg Surg 2019).",
    "soort": "veiligheid",
@@ -5460,7 +5532,7 @@
   {
    "id": "a149b678cc",
    "kaart": "tumorbloeding",
-   "regel": 4,
+   "regel": 6,
    "tekst_nl": "Maligne tegenover benigne hemoptoë (114 procedures, vergelijkende single-center studie): technisch succes 91,2% tegen 92,5% (p=0,811) en klinisch succes 73,5% tegen 82,5% (p=0,275), dus vergelijkbaar; de gemiddelde overleving was echter 447 tegen 1359 dagen (p=0,005) en de totale mortaliteit 69,0% tegen 48,4% (p=0,065). Klinisch succes was beschermend tegen overlijden (HR 0,19; p&lt;0,001) (Sun et al., Am J Interv Radiol 2023).",
    "tekst_en": "Malignant versus benign haemoptysis (114 procedures, comparative single-centre study): technical success 91.2% versus 92.5% (p=0.811) and clinical success 73.5% versus 82.5% (p=0.275), therefore comparable; mean survival, however, was 447 versus 1359 days (p=0.005) and overall mortality 69.0% versus 48.4% (p=0.065). Clinical success was protective against death (HR 0.19; p&lt;0.001) (Sun et al., Am J Interv Radiol 2023).",
    "soort": "veiligheid",
@@ -5505,7 +5577,7 @@
   {
    "id": "af63db7b85",
    "kaart": "tumorbloeding",
-   "regel": 5,
+   "regel": 7,
    "tekst_nl": "Maligne hemoptoë specifiek (26 patiënten): technisch succes 77%, klinisch succes 75% van de technisch geslaagde procedures, recidief 15%, ziekenhuismortaliteit 25% en zesmaandsmortaliteit 55%, met een complicatiepercentage van 0% volgens de SIR-definities (Mehta et al., J Thorac Dis 2015).",
    "tekst_en": "Malignant haemoptysis specifically (26 patients): technical success 77%, clinical success 75% of technically successful procedures, recurrence 15%, in-hospital mortality 25% and six-month mortality 55%, with a complication rate of 0% by SIR definitions (Mehta et al., J Thorac Dis 2015).",
    "soort": "veiligheid",
@@ -5535,7 +5607,7 @@
   {
    "id": "7ebad4e886",
    "kaart": "tumorbloeding",
-   "regel": 6,
+   "regel": 8,
    "tekst_nl": "Bloedend gevorderd longcarcinoom met massieve hemoptoë (multicentrische retrospectieve vergelijking, 144 patiënten): hemostase na DEB-BACE met epirubicine 88,16% en na blanke embolisatie 86,76%, niet significant verschillend; de hemoptoëvrije periode was mediaan 96 tegen 50 dagen en de mediane overleving 11 tegen 7 maanden, maar zonder randomisatie kan dat verschil door selectie komen (Liu et al., Biomol Biomed 2025).",
    "tekst_en": "Bleeding advanced lung cancer with massive haemoptysis (multicentre retrospective comparison, 144 patients): haemostasis after DEB-BACE with epirubicin 88.16% and after bland embolisation 86.76%, not significantly different; the median haemoptysis-free period was 96 versus 50 days and median survival 11 versus 7 months, but without randomisation the difference may reflect selection (Liu et al., Biomol Biomed 2025).",
    "soort": "overleving",
@@ -5567,9 +5639,53 @@
    "status": "geen_abstract"
   },
   {
+   "id": "54500dd3aa",
+   "kaart": "tumorbloeding",
+   "regel": 9,
+   "tekst_nl": "Carotid-blowoutsyndroom na bestraling van hoofd-halskanker (systematische review, 39 artikelen, 917 patiënten): embolisatie en stent waren de meest gebruikte behandelingen; 30-daagse, 1-jaars- en 2-jaarsoverleving 85,2%, 48,9% en 37,0%. Nabloeding was het hoogst na een stent (35,6%) en het laagst na bypasschirurgie bij geselecteerde patiënten (1,4%) (Zhu et al., Radiother Oncol 2024). In een prospectieve, niet-gerandomiseerde vergelijking bij 59 patiënten met laag-cervicale tumoren gaf reconstructie met een stentgraft tegen occlusie van de arterie geen significant verschil in nabloeding (46% versus 32%; p=0,27) of neurologische complicaties (14% versus 16%; p=0,84) (Yu et al., Eur J Vasc Endovasc Surg 2024).",
+   "tekst_en": "Carotid blowout syndrome after radiotherapy for head and neck cancer (systematic review, 39 articles, 917 patients): embolisation and stenting were the most used treatments; 30-day, 1-year and 2-year survival 85.2%, 48.9% and 37.0%. Rebleeding was highest after a stent (35.6%) and lowest after bypass surgery in selected patients (1.4%) (Zhu et al., Radiother Oncol 2024). In a prospective, non-randomised comparison of 59 patients with lower neck tumours, reconstruction with a stent graft versus arterial occlusion showed no significant difference in rebleeding (46% versus 32%; p=0.27) or neurological complications (14% versus 16%; p=0.84) (Yu et al., Eur J Vasc Endovasc Surg 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "30-daagse",
+    "1-jaars",
+    "2-jaars"
+   ],
+   "kerngetallen": [
+    "85.2"
+   ],
+   "getallen": [
+    "39",
+    "917",
+    "30",
+    "1",
+    "2",
+    "85.2",
+    "48.9",
+    "37",
+    "35.6",
+    "1.4",
+    "59",
+    "46",
+    "32",
+    "0.27",
+    "14",
+    "16",
+    "0.84"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.radonc.2024.110502",
+    "url": "https://doi.org/10.1016/j.radonc.2024.110502",
+    "titel": "Management of post-radiation carotid blowout syndrome in patients with head and neck cancer: A systematic review",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 917
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "151b95b5fc",
    "kaart": "tumorbloeding",
-   "regel": 7,
+   "regel": 10,
    "tekst_nl": "Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald naar 19,1% in studies uit 2020-2021 tegen 31,6% in 2001-2010; leverfalen was de belangrijkste doodsoorzaak (42,3% van de sterfgevallen), met cirrose en bilobaire tumorverdeling als risicofactoren (Ma et al., Iran J Radiol 2023).",
    "tekst_en": "Ruptured hepatocellular carcinoma (meta-analysis, 24 studies, 1083 patients): 30-day mortality after emergency embolisation 28.8% (95% CI 23.4-34.4), falling to 19.1% in studies from 2020-2021 against 31.6% in 2001-2010; hepatic failure was the leading cause of death (42.3% of deaths), with cirrhosis and bilobar tumour distribution as risk factors (Ma et al., Iran J Radiol 2023).",
    "soort": "veiligheid",
@@ -5595,9 +5711,51 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "48de55be7a",
+   "kaart": "tumorbloeding",
+   "regel": 11,
+   "tekst_nl": "Geruptureerd hepatocellulair carcinoom, behandelingen vergeleken: in een retrospectieve studie (186 patiënten, gewogen met IPTW) gaven embolisatie en chirurgie een vergelijkbaar overlevingsvoordeel tegenover alleen ondersteunende zorg, met een lagere 1-jaarsmortaliteit (HR 0,56 na embolisatie en 0,52 na chirurgie) en ongeveer 2 maanden winst; de 1-jaarsmortaliteit over de hele groep was 84% (Nimitrungtawee et al., BMC Cancer 2024). Een meta-analyse van 8 retrospectieve studies (556 patiënten) vond na embolisatie met uitgestelde resectie minder bloedverlies en transfusie dan na spoedresectie, zonder verschil in complicaties, mortaliteit en 1- tot 3-jaarsoverleving, en een lagere 5-jaarsoverleving na spoedresectie (HR 1,52; p=0,005) (Wang et al., Front Oncol 2022).",
+   "tekst_en": "Ruptured hepatocellular carcinoma, treatments compared: in a retrospective study (186 patients, weighted with IPTW) embolisation and surgery gave a comparable survival benefit over best supportive care alone, with lower 1-year mortality (HR 0.56 after embolisation and 0.52 after surgery) and a gain of about 2 months; 1-year mortality across the cohort was 84% (Nimitrungtawee et al., BMC Cancer 2024). A meta-analysis of 8 retrospective studies (556 patients) found less blood loss and transfusion after embolisation with staged resection than after emergency resection, with no difference in complications, mortality and 1- to 3-year survival, and lower 5-year survival after emergency resection (HR 1.52; p=0.005) (Wang et al., Front Oncol 2022).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "1-jaars",
+    "2 maanden",
+    "1-jaars",
+    "3-jaars"
+   ],
+   "kerngetallen": [
+    "0.56"
+   ],
+   "getallen": [
+    "186",
+    "1",
+    "0.56",
+    "0.52",
+    "2",
+    "1",
+    "84",
+    "8",
+    "556",
+    "1",
+    "3",
+    "5",
+    "1.52",
+    "0005"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3389/fonc.2022.973857",
+    "url": "https://doi.org/10.3389/fonc.2022.973857",
+    "titel": "Research progress of spontaneous ruptured hepatocellular carcinoma: Systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 556
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "e6aeb7843c",
    "kaart": "tumorbloeding",
-   "regel": 8,
+   "regel": 12,
    "tekst_nl": "CIRSE noemt voor bronchiale arterie-embolisatie een technisch succes van 90 tot 100%, direct klinisch succes 82 tot 100% en langetermijn klinisch succes 70 tot 92%, met recidiverende hemoptoë tot 47%; recidief was geassocieerd met significant hogere mortaliteit (p=0,021). Maligniteit is een voorspeller van recidief. Een meta-analyse van 32 studies (6032 patiënten) vond een significant lager klinisch succes bij maligne dan bij benigne oorzaken (Tao et al., Cardiovasc Diagn Ther 2024), maar in een systematische review van 65 studies (12143 patiënten) was longmaligniteit in multivariabele analyses geen onafhankelijke voorspeller van recidief (Sethi et al., CVIR 2026).",
    "tekst_en": "CIRSE cites for bronchial artery embolisation a technical success of 90 to 100%, immediate clinical success 82 to 100% and long-term clinical success 70 to 92%, with recurrent haemoptysis up to 47%; recurrence was associated with significantly increased mortality (p=0.021). Malignancy is a predictor of recurrence. A meta-analysis of 32 studies (6032 patients) found significantly lower clinical success for malignant than for benign causes (Tao et al., Cardiovasc Diagn Ther 2024), but in a systematic review of 65 studies (12143 patients) pulmonary malignancy was not an independent predictor of recurrence in multivariable analyses (Sethi et al., CVIR 2026).",
    "soort": "veiligheid",
@@ -5633,7 +5791,7 @@
   {
    "id": "cc3f7f0512",
    "kaart": "tumorbloeding",
-   "regel": 9,
+   "regel": 13,
    "tekst_nl": "Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie vereisend, bij 2% van de onderste-GI-procedures.",
    "tekst_en": "For gastrointestinal embolisation, CIRSE cites an overall average complication rate of about 9%, with bowel ischaemia in mild form in 10% and severe, requiring surgery, in 2% of lower GI procedures.",
    "soort": "veiligheid",

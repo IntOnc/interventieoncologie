@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1127,
+  "totaal": 1128,
   "per_prioriteit": {
    "1": 72,
-   "2": 798,
+   "2": 799,
    "3": 257
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 92,
-   "nl_en_verschil": 14,
+   "nl_en_verschil": 15,
    "belasting_invullen": 40,
    "bron_koppelen": 105,
    "getal_toevoegen": 31,
@@ -10591,6 +10591,14 @@
    "veld": "latest[9]"
   },
   {
+   "id": "7139c5a472",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "tumorbloeding",
+   "wat": "latest[12]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[12]"
+  },
+  {
    "id": "3afec4403b",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -11620,7 +11628,7 @@
    "soort": "bron_koppelen",
    "kaart": "tumorbloeding",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gastro-intestinale bloeding (systematische review, 32 artikelen, 1019 patiënten): technisch succes gemiddeld 97,7% (spreiding 62 tot 100%), klinisch succes gemi",
-   "veld": "results[1]"
+   "veld": "results[2]"
   },
   {
    "id": "0770d2fad6",
@@ -11628,7 +11636,7 @@
    "soort": "bron_koppelen",
    "kaart": "tumorbloeding",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie",
-   "veld": "results[2]"
+   "veld": "results[4]"
   },
   {
    "id": "faa11baca9",
@@ -11636,7 +11644,7 @@
    "soort": "bron_koppelen",
    "kaart": "tumorbloeding",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald n",
-   "veld": "results[7]"
+   "veld": "results[10]"
   },
   {
    "id": "4c0b301c96",
@@ -11644,7 +11652,7 @@
    "soort": "bron_koppelen",
    "kaart": "tumorbloeding",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie",
-   "veld": "results[9]"
+   "veld": "results[13]"
   },
   {
    "id": "5eecc897b6",
