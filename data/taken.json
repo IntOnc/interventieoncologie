@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 680,
+  "totaal": 681,
   "per_prioriteit": {
    "1": 1,
-   "2": 487,
+   "2": 488,
    "3": 192
   },
   "per_soort": {
    "trial_resultaat": 1,
    "getal_herleiden": 191,
    "nieuwe_publicatie": 411,
-   "nl_en_verschil": 1,
+   "nl_en_verschil": 2,
    "belasting_invullen": 41,
    "bron_koppelen": 22,
    "getal_toevoegen": 9,
@@ -6018,6 +6018,14 @@
    "doi": "10.1016/j.jpra.2026.08.006",
    "raakt": [],
    "lijkt_op": null
+  },
+  {
+   "id": "6030baf22c",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "crc-tare",
+   "wat": "core[10]: getallen verschillen tussen NL [] en EN ['90'].",
+   "veld": "core[10]"
   },
   {
    "id": "bbfe642bbb",
