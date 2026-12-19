@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1898,
-  "nl_en_verschil": 19,
-  "publicaties": 1002,
+  "paren": 1900,
+  "nl_en_verschil": 20,
+  "publicaties": 1004,
   "getallen_samenvatting": 6645,
   "niet_herleid_samenvatting": 651,
-  "zonder_abstract": 394,
+  "zonder_abstract": 396,
   "regels": 223,
   "regels_geen_abstract": 47,
   "regels_bron_onbekend": 22,
@@ -736,6 +736,15 @@
    "veld": "results[4]",
    "id": "99efcbcfdc",
    "tekst": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025)."
+  },
+  {
+   "soort": "nl_en_getal",
+   "kaart": "hcc-tare",
+   "veld": "latest[41]",
+   "alleen_nl": [
+    "7"
+   ],
+   "alleen_en": []
   },
   {
    "soort": "samenvatting_getal",
