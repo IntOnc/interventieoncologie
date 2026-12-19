@@ -4,9 +4,9 @@
  "samenvatting": {
   "geen_abstract": 47,
   "bron_onbekend": 21,
-  "geverifieerd": 71,
-  "niet_herleid": 76,
-  "zonder_getal": 7
+  "geverifieerd": 74,
+  "niet_herleid": 75,
+  "zonder_getal": 6
  },
  "records": [
   {
@@ -1336,56 +1336,24 @@
    "status": "niet_herleid"
   },
   {
-   "id": "3387a19dc3",
+   "id": "654cd717e9",
    "kaart": "cca-ablatie",
    "regel": 0,
-   "tekst_nl": "Technische effectiviteit 91,9%; 1-, 3- en 5-jaars overleving 82%, 42% en 29% (Kim et al., Eur Radiol 2022).",
-   "tekst_en": "Technical efficacy 91.9%; 1-, 3- and 5-year survival 82%, 42% and 29% (Kim et al., Eur Radiol 2022).",
+   "tekst_nl": "Overleving: na 1, 3 en 5 jaar 82,4%, 42,1% en 28,5% over 917 patiënten, RFA en microwave, primair en recidief (Kim et al., Eur Radiol 2022).",
+   "tekst_en": "Survival: at 1, 3 and 5 years 82.4%, 42.1% and 28.5% across 917 patients, RFA and microwave, primary and recurrent (Kim et al., Eur Radiol 2022).",
    "soort": "lokale_controle",
    "tijdstip": [
-    "5-jaars"
+    "5 jaar"
    ],
-   "kerngetallen": [
-    "91.9",
-    "82",
-    "42",
-    "29"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "91.9",
     "1",
     "3",
     "5",
-    "82",
-    "42",
-    "29"
-   ],
-   "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/34347159",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
-    "titel": "Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: a systematic review and meta-analysis",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": 917
-   },
-   "niet_in_abstract": [
-    "29"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "bd43aacefb",
-   "kaart": "cca-ablatie",
-   "regel": 1,
-   "tekst_nl": "Majeure complicaties 5,7% (Kim et al., Eur Radiol 2022).",
-   "tekst_en": "Major complications 5.7% (Kim et al., Eur Radiol 2022).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "5.7"
-   ],
-   "getallen": [
-    "5.7"
+    "82.4",
+    "42.1",
+    "28.5",
+    "917"
    ],
    "bron": {
     "sleutel": "pubmed.ncbi.nlm.nih.gov/34347159",
@@ -1399,16 +1367,17 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b8e08699d2",
+   "id": "2c700cc07c",
    "kaart": "cca-ablatie",
-   "regel": 2,
-   "tekst_nl": "Slechtere overleving bij tumoren >3 cm, multifocaliteit en hogere leeftijd (Kim et al., Eur Radiol 2022).",
-   "tekst_en": "Worse survival with tumours >3 cm, multifocality and older age (Kim et al., Eur Radiol 2022).",
-   "soort": "overleving",
+   "regel": 1,
+   "tekst_nl": "Veiligheid: technische effectiviteit 91,9% en majeure complicaties 5,7% (Kim et al., Eur Radiol 2022).",
+   "tekst_en": "Safety: technical efficacy 91.9% and major complications 5.7% (Kim et al., Eur Radiol 2022).",
+   "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "3"
+    "91.9",
+    "5.7"
    ],
    "bron": {
     "sleutel": "pubmed.ncbi.nlm.nih.gov/34347159",
@@ -1422,16 +1391,88 @@
    "status": "geverifieerd"
   },
   {
-   "id": "2d451ac682",
+   "id": "21fd0efd73",
+   "kaart": "cca-ablatie",
+   "regel": 2,
+   "tekst_nl": "Wat de uitkomst bepaalt: kortere overleving bij tumoren >3 cm (HR 2,12), meerdere tumoren (HR 1,67) en leeftijd boven 65 jaar (Kim et al., Eur Radiol 2022).",
+   "tekst_en": "What determines outcome: shorter survival with tumours >3 cm (HR 2.12), multiple tumours (HR 1.67) and age over 65 years (Kim et al., Eur Radiol 2022).",
+   "soort": "overleving",
+   "tijdstip": [
+    "65 jaar"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "3",
+    "2.12",
+    "1.67",
+    "65"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/34347159",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
+    "titel": "Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: a systematic review and meta-analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 917
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
+  },
+  {
+   "id": "2aa2cf4ade",
    "kaart": "cca-ablatie",
    "regel": 3,
-   "tekst_nl": "Bruikbaar als herhaalbare lokale behandeling bij recidief na resectie.",
-   "tekst_en": "Usable as a repeatable local treatment for recurrence after resection.",
+   "tekst_nl": "Lokale progressie: bij 11 van 50 laesies, vaker bij primaire en oppervlakkig gelegen tumoren; 76% van de tumoren was een recidief na resectie (Takahashi et al., Abdom Radiol 2018).",
+   "tekst_en": "Local progression: in 11 of 50 lesions, more often in primary and superficially located tumours; 76% of tumours were recurrences after resection (Takahashi et al., Abdom Radiol 2018).",
    "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "11",
+    "50",
+    "76"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/29869103",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29869103/",
+    "titel": "Thermal ablation of intrahepatic cholangiocarcinoma: safety, efficacy, and factors affecting local tumor progression",
+    "lijst": "core",
+    "opzet": null,
+    "n": null
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
+  },
+  {
+   "id": "924838b85b",
+   "kaart": "cca-ablatie",
+   "regel": 4,
+   "tekst_nl": "Microwave: overleving na 1, 3 en 5 jaar 83,7%, 51,0% en 33,3%, majeure complicaties 2,8% (Song et al., Quant Imaging Med Surg 2025).",
+   "tekst_en": "Microwave: survival at 1, 3 and 5 years 83.7%, 51.0% and 33.3%, major complications 2.8% (Song et al., Quant Imaging Med Surg 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5 jaar"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "1",
+    "3",
+    "5",
+    "83.7",
+    "51",
+    "33.3",
+    "2.8"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.21037/qims-24-607",
+    "url": "https://doi.org/10.21037/qims-24-607",
+    "titel": "Efficacy of microwave ablation for intrahepatic cholangiocarcinoma: a systematic review and meta-analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 423
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "5123c1b1d4",

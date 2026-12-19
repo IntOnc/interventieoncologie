@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 679,
+  "totaal": 676,
   "per_prioriteit": {
    "1": 1,
-   "2": 489,
-   "3": 189
+   "2": 488,
+   "3": 187
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 192,
+   "getal_herleiden": 190,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
    "bron_koppelen": 21,
-   "getal_toevoegen": 7,
+   "getal_toevoegen": 6,
    "verouderd": 4
   }
  },
@@ -268,16 +268,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1007/s00270-019-02320-8",
    "uitkomst": "d4d94fb195"
-  },
-  {
-   "id": "c53189887f",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "cca-ablatie",
-   "wat": "Resultaatregel: ['29'] staat niet in het abstract van 'Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: a systematic review '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
-   "uitkomst": "3387a19dc3"
   },
   {
    "id": "6303d778f6",
@@ -6627,15 +6617,6 @@
    "url": "https://doi.org/10.5435/JAAOS-D-25-00569"
   },
   {
-   "id": "e409fc5afb",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency Ablation vs. Surgical Resection for Small Early-Stage Primary Intrahepatic ': ['150', '34'] (van 7) niet in het abstract.",
-   "veld": "core[5]",
-   "url": "https://doi.org/10.3389/fonc.2020.540662"
-  },
-  {
    "id": "fe1b487d0b",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -7543,14 +7524,6 @@
    "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases originating from non-': ['0.32', '441'] (van 7) niet in het abstract.",
    "veld": "latest[2]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35263662/"
-  },
-  {
-   "id": "a81ac26ed9",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-ablatie",
-   "wat": "Resultaatregel zonder getal: Bruikbaar als herhaalbare lokale behandeling bij recidief na resectie.",
-   "veld": "results[3]"
   },
   {
    "id": "b925d563f1",
