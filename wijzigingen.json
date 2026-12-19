@@ -3,6 +3,99 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab for high-risk hepatocellular carcinoma",
+     "bron": "https://doi.org/10.1016/j.jhep.2026.01.006"
+    },
+    {
+     "wat": "Ablative and non-surgical therapies for early and very early hepatocellular carcinoma: a systematic review and network meta-analysis",
+     "bron": "https://doi.org/10.3310/gk5221"
+    },
+    {
+     "wat": "Loco-regional therapies competing with radiofrequency ablation in potential indications for hepatocellular carcinoma: a network meta-analysis",
+     "bron": "https://doi.org/10.3350/cmh.2023.0131"
+    },
+    {
+     "wat": "Current use of percutaneous image-guided tumor ablation for the therapy of liver tumors: lessons learned from the registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (DeGIR) 2018-2022",
+     "bron": "https://doi.org/10.1007/s00330-023-10412-w"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Boven 3 cm en bij meerdere tumoren neemt lokaal recidief toe; dan resectie, TACE of een gecombineerde behandeling overwegen. • Perivasculaire of subcapsulaire ligging en het heat-sink-effect verlagen de effectiviteit. • HCC recidiveert vaak elders in de (cirrotische) lever; ablatie behandelt de lokale laesie, niet de onderliggende leverziekte. • Slechte visualisatie of een onbereikbare ligging kan ablatie ongeschikt maken. • Bij gedecompenseerde cirrose is levertransplantatie vaak passender.",
+      "en": "Above 3 cm and with multiple tumours local recurrence rises; consider resection, TACE or a combined treatment. • Perivascular or subcapsular location and the heat-sink effect reduce efficacy. • HCC often recurs elsewhere in the (cirrhotic) liver; ablation treats the local lesion, not the underlying liver disease. • Poor visualisation or an inaccessible location can make ablation unsuitable. • With decompensated cirrhosis, liver transplantation is often more appropriate."
+     },
+     "nieuw": {
+      "nl": "Boven 3 cm en bij meerdere tumoren neemt lokaal recidief toe; dan resectie, TACE of een gecombineerde behandeling overwegen. • Perivasculaire of subcapsulaire ligging en het heat-sink-effect verlagen de effectiviteit. • HCC recidiveert vaak elders in de (cirrotische) lever; ablatie behandelt de lokale laesie, niet de onderliggende leverziekte. Een adjuvante behandeling waarvan bewezen is dat ze dat recidief vermindert, ontbreekt: sorafenib verbeterde de recidiefvrije overleving niet (STORM) en het aanvankelijke voordeel van atezolizumab plus bevacizumab bleef bij langere follow-up niet behouden (IMbrave050). • Slechte visualisatie of een onbereikbare ligging kan ablatie ongeschikt maken. • Bij gedecompenseerde cirrose is levertransplantatie vaak passender.",
+      "en": "Above 3 cm and with multiple tumours local recurrence rises; consider resection, TACE or a combined treatment. • Perivascular or subcapsular location and the heat-sink effect reduce efficacy. • HCC often recurs elsewhere in the (cirrhotic) liver; ablation treats the local lesion, not the underlying liver disease. No adjuvant treatment has been shown to reduce that recurrence: sorafenib did not improve recurrence-free survival (STORM) and the initial benefit of atezolizumab plus bevacizumab was not sustained with longer follow-up (IMbrave050). • Poor visualisation or an inaccessible location can make ablation unsuitable. • With decompensated cirrhosis, liver transplantation is often more appropriate."
+     }
+    }
+   ],
+   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of Surgical Resection and Radiofrequency Ablation in Elderly Patients with Hepatocellular Carcinoma",
+   "bron": "https://doi.org/10.1007/s10620-023-08245-0",
+   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Current use of percutaneous image-guided tumor ablation for the therapy of liver tumors: lessons learned from the registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (DeGIR) 2018-2022",
+   "bron": "https://doi.org/10.1007/s00330-023-10412-w",
+   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Loco-regional therapies competing with radiofrequency ablation in potential indications for hepatocellular carcinoma: a network meta-analysis",
+   "bron": "https://doi.org/10.3350/cmh.2023.0131",
+   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Ablative and non-surgical therapies for early and very early hepatocellular carcinoma: a systematic review and network meta-analysis",
+   "bron": "https://doi.org/10.3310/gk5221",
+   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab for high-risk hepatocellular carcinoma",
+   "bron": "https://doi.org/10.1016/j.jhep.2026.01.006",
+   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "rcc-ablatie",
    "kort": "Ablatie nier",
    "type": "tekst",
@@ -7615,110 +7708,6 @@
      }
     }
    ],
-   "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Cost-effectiveness of hepatic resection versus percutaneous radiofrequency ablation for early hepatocellular carcinoma",
-   "bron": "https://doi.org/10.1016/j.jhep.2013.04.009",
-   "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "tekst",
-   "wat": "Percutane ablatie van niercelcarcinoom",
-   "velden": [
-    "pos"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Cost-effectiveness of minimally invasive partial nephrectomy and percutaneous cryoablation for cT1a renal cell carcinoma",
-     "bron": "https://doi.org/10.1007/s00330-022-09211-6"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "pos",
-     "oud": {
-      "nl": "EAU 2025 zet tumorablatie en stereotactische radiotherapie naast elkaar: bied een van beide aan bij cT1-tumoren met een behandelindicatie bij patiënten die niet operabel zijn (zwakke aanbeveling). Een percutane biopsie vóór, en niet gelijktijdig met, de ablatie is een sterke aanbeveling. Partiële nefrectomie blijft de standaard bij operabele patiënten. • EAU 2025: bied RFA niet routinematig aan boven 3 cm en cryoablatie niet boven 4 cm. Bij cT1a is de 5-jaars kankerspecifieke overleving gelijkwaardig (96% na RFA en 100% na cryoablatie tegen 99% na partiële nefrectomie), bij cT1b loopt het uiteen (91% na cryoablatie tegen 98% na partiële nefrectomie) (Andrews et al., Eur Urol 2019). • Tegenover chirurgie bij T1a (4310 patiënten): 30-daagse niet-urologische complicaties 6% na ablatie tegen 29% na partiële en 30% na radicale nefrectomie, en acuut nierfalen minder dan 3% tegen 7% en 11%, bij een kankerspecifieke overleving van 95% tegen 98% respectievelijk 96% tegen 95% (Uhlig et al., Ann Intern Med 2018). De prijs is een hoger lokaal recidief (OR 3,81; p<0,00001), zonder verschil in overleving (Li et al., J Robot Surg 2024). Tegenover radiotherapie: SABR haalt 100% lokale controle tot 84 maanden met graad 3-toxiciteit bij 10% (FASTRACK II, Lancet Oncol 2026), maar kost meer nierfunctie: mediane eGFR-daling 14 ml/min/1,73 m2 en CKD-stadium 4-5 bij 24% (Ali et al., Radiat Oncol 2024).",
-      "en": "EAU 2025 places tumour ablation and stereotactic ablative radiotherapy side by side: offer either for cT1 tumours with an indication for treatment in patients unfit for surgery (weak recommendation). A percutaneous biopsy before, and not concomitant with, ablation is a strong recommendation. Partial nephrectomy remains standard in operable patients. • EAU 2025: do not routinely offer RFA above 3 cm or cryoablation above 4 cm. In cT1a, 5-year cancer-specific survival is equivalent (96% after RFA and 100% after cryoablation versus 99% after partial nephrectomy); in cT1b the curves separate (91% after cryoablation versus 98% after partial nephrectomy) (Andrews et al., Eur Urol 2019). • Against surgery in T1a (4310 patients): 30-day non-urologic complications 6% after ablation versus 29% after partial and 30% after radical nephrectomy, and acute renal failure under 3% versus 7% and 11%, with cancer-specific survival of 95% versus 98% and 96% versus 95% respectively (Uhlig et al., Ann Intern Med 2018). The price is higher local recurrence (OR 3.81; p<0.00001), without a survival difference (Li et al., J Robot Surg 2024). Against radiotherapy: SABR achieves 100% local control to 84 months with grade 3 toxicity in 10% (FASTRACK II, Lancet Oncol 2026), but costs more kidney function: median eGFR decline 14 mL/min/1.73 m2 and CKD stage 4-5 in 24% (Ali et al., Radiat Oncol 2024)."
-     },
-     "nieuw": {
-      "nl": "EAU 2025 zet tumorablatie en stereotactische radiotherapie naast elkaar: bied een van beide aan bij cT1-tumoren met een behandelindicatie bij patiënten die niet operabel zijn (zwakke aanbeveling). Een percutane biopsie vóór, en niet gelijktijdig met, de ablatie is een sterke aanbeveling. Partiële nefrectomie blijft de standaard bij operabele patiënten. • EAU 2025: bied RFA niet routinematig aan boven 3 cm en cryoablatie niet boven 4 cm. Bij cT1a is de 5-jaars kankerspecifieke overleving gelijkwaardig (96% na RFA en 100% na cryoablatie tegen 99% na partiële nefrectomie), bij cT1b loopt het uiteen (91% na cryoablatie tegen 98% na partiële nefrectomie) (Andrews et al., Eur Urol 2019). • Tegenover chirurgie bij T1a (4310 patiënten): 30-daagse niet-urologische complicaties 6% na ablatie tegen 29% na partiële en 30% na radicale nefrectomie, en acuut nierfalen minder dan 3% tegen 7% en 11%, bij een kankerspecifieke overleving van 95% tegen 98% respectievelijk 96% tegen 95% (Uhlig et al., Ann Intern Med 2018). De prijs is een hoger lokaal recidief (OR 3,81; pBij cT1a is percutane cryoablatie kosteneffectiever dan partiele nefrectomie, tegen lagere kosten en gelijke QALY (Wu et al., Eur Radiol 2023).",
-      "en": "EAU 2025 places tumour ablation and stereotactic ablative radiotherapy side by side: offer either for cT1 tumours with an indication for treatment in patients unfit for surgery (weak recommendation). A percutaneous biopsy before, and not concomitant with, ablation is a strong recommendation. Partial nephrectomy remains standard in operable patients. • EAU 2025: do not routinely offer RFA above 3 cm or cryoablation above 4 cm. In cT1a, 5-year cancer-specific survival is equivalent (96% after RFA and 100% after cryoablation versus 99% after partial nephrectomy); in cT1b the curves separate (91% after cryoablation versus 98% after partial nephrectomy) (Andrews et al., Eur Urol 2019). • Against surgery in T1a (4310 patients): 30-day non-urologic complications 6% after ablation versus 29% after partial and 30% after radical nephrectomy, and acute renal failure under 3% versus 7% and 11%, with cancer-specific survival of 95% versus 98% and 96% versus 95% respectively (Uhlig et al., Ann Intern Med 2018). The price is higher local recurrence (OR 3.81; pFor cT1a, percutaneous cryoablation is more cost-effective than partial nephrectomy, at lower cost and equal QALY (Wu et al., Eur Radiol 2023)."
-     }
-    }
-   ],
-   "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Cost-effectiveness of minimally invasive partial nephrectomy and percutaneous cryoablation for cT1a renal cell carcinoma",
-   "bron": "https://doi.org/10.1007/s00330-022-09211-6",
-   "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "vertebroplastiek",
-   "kort": "Vertebroplastiek",
-   "type": "tekst",
-   "wat": "Cementaugmentatie (vertebroplastiek / kyfoplastiek) bij wervelmetastasen",
-   "velden": [
-    "pos"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Percutaneous Vertebroplasty and Kyphoplasty for Pathologic Vertebral Fractures in the Medicare Population: Safer and Less Expensive than Open Surgery",
-     "bron": "https://doi.org/10.1016/j.jvir.2012.08.010"
-    },
-    {
-     "wat": "Comparison of inpatient treatment costs after balloon kyphoplasty and non-surgical treatment of vertebral body compression fractures",
-     "bron": "https://doi.org/10.1007/s00586-011-1692-y"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "pos",
-     "oud": {
-      "nl": "Aanvullend op radiotherapie en systemische therapie, niet vervangend. Richtlijnen positioneren cementaugmentatie bij pijnlijke pathologische wervelfracturen wanneer conservatieve behandeling tekortschiet. • Pijnlijke wervelmetastase, myeloomlokalisatie of pathologische inzakkingsfractuur die op MRI correspondeert met de klachten, bij voorkeur met intacte achterste wervelwand. Niet bij ernstige epidurale compressie met myelopathie of instabiliteit die eerst chirurgie vraagt. • Tegenover niet-chirurgische behandeling: pijnscore 3,8 punten lager op dag 7 tegen 0,3 punten, en rugfunctie (Roland-Morris) 8,5 punten beter op 1 maand (CAFE, RCT; Berenson et al., Lancet Oncol 2011, P<0,0001). Radiotherapie behandelt de tumor maar herstelt de mechanische stabiliteit niet en geeft doorgaans pas na enkele weken pijnrespons.",
-      "en": "Additive to radiotherapy and systemic therapy, not a replacement. Guidelines position cement augmentation for painful pathological vertebral fractures when conservative treatment falls short. • Painful vertebral metastasis, myeloma lesion or pathological compression fracture matching the symptoms on MRI, preferably with an intact posterior wall. Not for severe epidural compression with myelopathy or instability requiring surgery first. • Against non-surgical management: pain score 3.8 points lower at day 7 versus 0.3 points, and back function (Roland-Morris) 8.5 points better at 1 month (CAFE, RCT; Berenson et al., Lancet Oncol 2011, P<0.0001). Radiotherapy treats the tumour but does not restore mechanical stability and typically takes several weeks for pain response."
-     },
-     "nieuw": {
-      "nl": "Aanvullend op radiotherapie en systemische therapie, niet vervangend. Richtlijnen positioneren cementaugmentatie bij pijnlijke pathologische wervelfracturen wanneer conservatieve behandeling tekortschiet. • Pijnlijke wervelmetastase, myeloomlokalisatie of pathologische inzakkingsfractuur die op MRI correspondeert met de klachten, bij voorkeur met intacte achterste wervelwand. Niet bij ernstige epidurale compressie met myelopathie of instabiliteit die eerst chirurgie vraagt. • Tegenover niet-chirurgische behandeling: pijnscore 3,8 punten lager op dag 7 tegen 0,3 punten, en rugfunctie (Roland-Morris) 8,5 punten beter op 1 maand (CAFE, RCT; Berenson et al., Lancet Oncol 2011, PBij maligne wervelfracturen is de percutane route goedkoper dan open chirurgie, met 13.565 USD lagere kosten en 4,1 minder opnamedagen (Itagaki et al., JVIR 2012).",
-      "en": "Additive to radiotherapy and systemic therapy, not a replacement. Guidelines position cement augmentation for painful pathological vertebral fractures when conservative treatment falls short. • Painful vertebral metastasis, myeloma lesion or pathological compression fracture matching the symptoms on MRI, preferably with an intact posterior wall. Not for severe epidural compression with myelopathy or instability requiring surgery first. • Against non-surgical management: pain score 3.8 points lower at day 7 versus 0.3 points, and back function (Roland-Morris) 8.5 points better at 1 month (CAFE, RCT; Berenson et al., Lancet Oncol 2011, PFor malignant vertebral fractures the percutaneous route is cheaper than open surgery, with 13,565 USD lower cost and 4.1 fewer inpatient days (Itagaki et al., JVIR 2012)."
-     }
-    }
-   ],
-   "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "vertebroplastiek",
-   "kort": "Vertebroplastiek",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Comparison of inpatient treatment costs after balloon kyphoplasty and non-surgical treatment of vertebral body compression fractures",
-   "bron": "https://doi.org/10.1007/s00586-011-1692-y",
-   "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "vertebroplastiek",
-   "kort": "Vertebroplastiek",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous Vertebroplasty and Kyphoplasty for Pathologic Vertebral Fractures in the Medicare Population: Safer and Less Expensive than Open Surgery",
-   "bron": "https://doi.org/10.1016/j.jvir.2012.08.010",
    "reden": "Standouts als zelfstandige zinnen met vergelijker benoemd; kostenevidence (7 studies) toegevoegd en de kostensterkte van IR uitgelicht per kaart; wisknop in de zoekbalk"
   }
  ]
