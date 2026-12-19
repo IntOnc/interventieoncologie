@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 750,
+  "totaal": 749,
   "per_prioriteit": {
    "1": 1,
-   "2": 476,
-   "3": 273
+   "2": 477,
+   "3": 271
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 165,
+   "getal_herleiden": 166,
    "nl_en_verschil": 18,
    "belasting_invullen": 41,
    "bron_koppelen": 91,
-   "getal_toevoegen": 19,
+   "getal_toevoegen": 17,
    "verouderd": 4
   }
  },
@@ -244,6 +244,16 @@
    "veld": "results[1]",
    "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
    "uitkomst": "727a97b4ed"
+  },
+  {
+   "id": "329aae4554",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-ablatie",
+   "wat": "Resultaatregel: ['75.8', '92.7'] staat niet in het abstract van 'Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocell'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1200/JCO-26-01003",
+   "uitkomst": "8c23f0e378"
   },
   {
    "id": "d649a5a8c4",
@@ -8021,22 +8031,6 @@
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder getal: Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018).",
    "veld": "results[1]"
-  },
-  {
-   "id": "5aa22dfb55",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder getal: Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA v",
-   "veld": "results[4]"
-  },
-  {
-   "id": "e0c4e74956",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder getal: Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
-   "veld": "results[8]"
   },
   {
    "id": "5c3f2efb55",

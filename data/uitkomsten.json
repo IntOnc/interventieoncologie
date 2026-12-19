@@ -4,9 +4,9 @@
  "samenvatting": {
   "geverifieerd": 123,
   "bron_onbekend": 91,
-  "niet_herleid": 47,
-  "zonder_getal": 19,
-  "geen_abstract": 42
+  "niet_herleid": 48,
+  "zonder_getal": 17,
+  "geen_abstract": 43
  },
  "records": [
   {
@@ -1031,16 +1031,43 @@
    "status": "geverifieerd"
   },
   {
-   "id": "9f8ec07214",
+   "id": "8c23f0e378",
    "kaart": "hcc-ablatie",
    "regel": 4,
-   "tekst_nl": "Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026).",
-   "tekst_en": "Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026).",
+   "tekst_nl": "Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). Bij een klein recidief (één tumor tot 5 cm; gerandomiseerde trial, 166 patiënten) gaf SBRT een betere lokale progressievrije overleving dan RFA (2 jaar 92,7% tegen 75,8%; HR 0,45; p=0,014), zonder verschil in totale overleving (HR 0,91; p=0,830) (Xi et al., J Clin Oncol 2024).",
+   "tekst_en": "Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). For a small recurrence (single tumour up to 5 cm; randomised trial, 166 patients) SBRT gave better local progression-free survival than RFA (2 years 92.7% versus 75.8%; HR 0.45; p=0.014), without a difference in overall survival (HR 0.91; p=0.830) (Xi et al., J Clin Oncol 2024).",
    "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tijdstip": [
+    "2 jaar"
+   ],
+   "kerngetallen": [
+    "92.7",
+    "75.8"
+   ],
+   "getallen": [
+    "5",
+    "166",
+    "2",
+    "92.7",
+    "75.8",
+    "0.45",
+    "0014",
+    "0.91",
+    "0830"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1200/jco-26-01003",
+    "url": "https://doi.org/10.1200/JCO-26-01003",
+    "titel": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
+    "lijst": "core",
+    "opzet": "rct3",
+    "n": 178
+   },
+   "niet_in_abstract": [
+    "75.8",
+    "92.7"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "02e8f66524",
@@ -1132,16 +1159,56 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "9754a5aff1",
+   "id": "6049008353",
    "kaart": "hcc-ablatie",
    "regel": 8,
-   "tekst_nl": "Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
-   "tekst_en": "Comparable outcomes for percutaneous ablation versus partial hepatectomy in small HCC (Chen et al., Ann Surg 2006).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tekst_nl": "Overige gerandomiseerde vergelijkingen met resectie: vergelijkbare uitkomsten met percutane ablatie bij een solitair HCC tot 5 cm (Chen et al., Ann Surg 2006). Tegen laparoscopische resectie (150 patiënten) 5-jaarsoverleving 67,9% na RFA tegen 74,7%, zonder significant verschil (p=0,451) (Song et al., Br J Surg 2024). Bij klinisch significante portale hypertensie (160 patiënten) 5-jaarsoverleving 64,9% na ablatie tegen 69,5% na resectie (p=0,325), met complicaties bij 20% tegen 67,5% (Yuan et al., Cancer Commun 2024). In meta-analyses van alleen gerandomiseerde trials was ablatie niet non-inferieur voor totale overleving (11 trials, 1736 patiënten; RR 0,92; 95% BI 0,85 tot 1,00) en was de recidiefvrije overleving lager, met wel minder majeure complicaties (RR 0,22) (Charbonneau et al., HPB 2024); over trials van 2010 tot 2023 gaf resectie een betere totale overleving dan RFA (HR 0,71; 95% BI 0,54 tot 0,95) (Patel et al., JAMA Netw Open 2024).",
+   "tekst_en": "Other randomised comparisons with resection: comparable outcomes for percutaneous ablation of a solitary HCC up to 5 cm (Chen et al., Ann Surg 2006). Against laparoscopic resection (150 patients) 5-year overall survival 67.9% after RFA versus 74.7%, without a significant difference (p=0.451) (Song et al., Br J Surg 2024). In clinically significant portal hypertension (160 patients) 5-year overall survival 64.9% after ablation versus 69.5% after resection (p=0.325), with complications in 20% versus 67.5% (Yuan et al., Cancer Commun 2024). In meta-analyses of randomised trials only, ablation was not non-inferior for overall survival (11 trials, 1736 patients; RR 0.92; 95% CI 0.85 to 1.00) and recurrence-free survival was lower, though with fewer major complications (RR 0.22) (Charbonneau et al., HPB 2024); across trials from 2010 to 2023 resection gave better overall survival than RFA (HR 0.71; 95% CI 0.54 to 0.95) (Patel et al., JAMA Netw Open 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5-jaars",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "64.9",
+    "69.5",
+    "0.71"
+   ],
+   "getallen": [
+    "5",
+    "150",
+    "5",
+    "67.9",
+    "74.7",
+    "0451",
+    "160",
+    "5",
+    "64.9",
+    "69.5",
+    "0325",
+    "20",
+    "67.5",
+    "11",
+    "1736",
+    "0.92",
+    "95",
+    "0.85",
+    "1",
+    "0.22",
+    "0.71",
+    "95",
+    "0.54",
+    "0.95"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1001/jamanetworkopen.2024.47995",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2024.47995",
+    "titel": "Locoregional Therapies for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta_rct",
+    "n": 11576
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "d20abdd234",
