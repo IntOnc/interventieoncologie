@@ -3,6 +3,83 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "lymfe-interventies",
+   "kort": "Chyluslekkage",
+   "type": "tekst",
+   "wat": "Lymfatische interventies bij chyluslekkage",
+   "velden": [
+    "bl",
+    "crit",
+    "results",
+    "lim",
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Management of chyle leakage after general thoracic surgery: Impact of thoracic duct embolization",
+     "bron": "https://doi.org/10.1111/1759-7714.13914"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "bl",
+     "oud": {
+      "nl": "Een chyluslek (chylothorax of chyleuze ascites, ook wel chyloabdomen) ontstaat vaak na oncologische chirurgie in hals, thorax of retroperitoneum. Bij een lek met veel productie dat niet op conservatief beleid reageert, is behandeling lastig. Percutane lymfangiografie met embolisatie van de ductus thoracicus of het lekkende vat is dan het interventieradiologische alternatief voor heroperatie. Bij postoperatieve chylothorax lukte canulatie van de ductus thoracicus in 78% antegrade en 93% met een retrograde bail-out (serie van 45 patiënten). Klinisch succes na embolisatie was 89% tegen 50% zonder embolisatie (European Radiology 2022). Bij refractaire chyleuze ascites verdween de ascites na embolisatie bij 82% van de patiënten met een zichtbaar lek. Het succes hing sterk af van het lokaliseren van dat lek (76% mét tegen 21% zonder; CVIR 2018).",
+      "en": "A chylous leak (chylothorax or chylous ascites) often follows oncological surgery in the neck, chest or retroperitoneum. When output is large and conservative treatment fails, it is difficult to manage. Percutaneous lymphangiography with embolization of the thoracic duct or the leaking lymphatic vessel is then the interventional radiology alternative to reoperation. In postoperative chylothorax, thoracic duct cannulation succeeded in 78% antegrade and 93% with an added retrograde bail-out in a series of 45 patients. Clinical success after embolization was 89% versus 50% without (European Radiology 2022). In refractory chylous ascites, ascites resolved after embolization in 82% of patients with a visible leak, with success strongly dependent on localizing that leak (76% with vs 21% without; CVIR 2018)."
+     },
+     "nieuw": {
+      "nl": "Lymfangiografie met embolisatie is een percutane behandeling voor een chyluslek na oncologische chirurgie dat niet op conservatief beleid reageert. Na embolisatie van de ductus thoracicus had 89% van 35 patiënten met postoperatieve chylothorax klinisch succes (Jun et al., Eur Radiol 2022). Bij chyleuze ascites na oncologische chirurgie was dat 56% van 39 patiënten (Aly et al., J Vasc Interv Radiol 2024). Na oesofagectomie slaagde thoracoscopische ligatie in een landelijk Japans gematcht cohort vaker als eerste ingreep (OR 6,13; Shigeno et al., Surg Oncol 2025). Gerandomiseerde vergelijkingen ontbreken.",
+      "en": "Lymphangiography with embolisation is a percutaneous treatment for a chyle leak after oncological surgery that does not respond to conservative management. After thoracic duct embolisation, 89% of 35 patients with postoperative chylothorax had clinical success (Jun et al., Eur Radiol 2022). In chylous ascites after oncological surgery this was 56% of 39 patients (Aly et al., J Vasc Interv Radiol 2024). After oesophagectomy, thoracoscopic ligation succeeded more often as the first intervention in a Japanese nationwide matched cohort (OR 6.13; Shigeno et al., Surg Oncol 2025). Randomised comparisons are lacking."
+     }
+    },
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Chylothorax of chyleuze ascites met veel productie die onvoldoende reageert op conservatief beleid (vetarm/MCT-dieet, octreotide, drainage). • Een op lymfangiografie lokaliseerbaar lek vergroot de kans op succes aanzienlijk; het resultaat hangt sterk af van het zichtbaar maken en canuleren van de ductus of het lekkende vat. • Vaak na oncologische chirurgie in hals, thorax of retroperitoneum, of na uitgebreide lymfeklierdissectie. • Bij complexe of refractaire chyluslekkage is verwijzing naar een expertisecentrum aangewezen; binnen Nederland is het Antoni van Leeuwenhoek (NKI-AVL) hierin een expertisecentrum.",
+      "en": "Chylothorax or chylous ascites with large output responding insufficiently to conservative treatment (low-fat/MCT diet, octreotide, drainage). • A localizable leak on lymphangiography markedly improves the chance of success; the result depends heavily on visualizing and cannulating the duct or leaking vessel. • Often after oncological surgery in the neck, chest or retroperitoneum, or after extensive lymph node dissection. • For complex or refractory chylous leaks, referral to an expertise center is advisable; within the Netherlands the Antoni van Leeuwenhoek (Netherlands Cancer Institute) serves as such a center."
+     },
+     "nieuw": {
+      "nl": "Chylothorax of chyleuze ascites na oncologische chirurgie die onvoldoende reageert op conservatief beleid (dieet, somatostatine-analogen, drainage); daarna had 20,9% alsnog een operatie nodig (Lloyd-Davies et al., Cancers 2026). • Een lek dat op lymfangiografie te lokaliseren is: resolutie bij 76% tegen 21% zonder gelokaliseerd lek (Nadolski et al., Cardiovasc Intervent Radiol 2018).",
+      "en": "Chylothorax or chylous ascites after oncological surgery responding insufficiently to conservative management (diet, somatostatin analogues, drainage); afterwards 20.9% still required surgery (Lloyd-Davies et al., Cancers 2026). • A leak that can be localised on lymphangiography: resolution in 76% versus 21% without a localised leak (Nadolski et al., Cardiovasc Intervent Radiol 2018)."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% tegen 50% zonder embolisatie (European Radiology 2022, n=45). • Embolisatie tegen thoracoscopische ligatie bij chylothorax na oesofagectomie (Japans landelijk cohort, propensity score matching, 312 tegen 167): eerste ingreep vaker geslaagd na ligatie (OR 6,13; 95%-BI 3,25 tot 11,55), opname na de ingreep 14,8 dagen korter en lagere opnamekosten; administratieve gegevens zonder lekproductie of technisch succes (Surg Oncol 2025). • Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek (82%); succes 76% mét tegen 21% zonder gelokaliseerd lek (CVIR 2018, n=31). • Chyleuze ascites na oncologische chirurgie (n=39): intranodale lymfangiografie technisch succesvol bij 98% en embolisatie bij 92%; klinisch succes bij 56%, met een kleinere kans op succes wanneer herhaalprocedures nodig waren (OR 0,16; p=0,012) (JVIR 2024). • Ernstige complicaties zijn zeldzaam (in beide series één geval).",
+      "en": "Postoperative chylothorax: thoracic duct cannulation 78% antegrade, rising to 93% with retrograde bail-out; clinical success after embolization 89% versus 50% without (European Radiology 2022, n=45). • Embolization versus thoracoscopic ligation for chylothorax after oesophagectomy (Japanese nationwide cohort, propensity score matching, 312 versus 167): first intervention more often successful after ligation (OR 6.13; 95% CI 3.25 to 11.55), post-interventional stay 14.8 days shorter and lower hospitalization cost; administrative data without leak output or technical success (Surg Oncol 2025). • Refractory chylous ascites: ascites resolved after embolization in 9 of 11 patients with a visible leak (82%); success 76% with versus 21% without a localized leak (CVIR 2018, n=31). • Chylous ascites after oncological surgery (n=39): intranodal lymphangiography technically successful in 98% and embolization in 92%; clinical success in 56%, with lower odds of success when repeat procedures were needed (OR 0.16; p=0.012) (JVIR 2024). • Major complications are rare (one case in each series)."
+     },
+     "nieuw": {
+      "nl": "Postoperatieve chylothorax: canulatie van de ductus thoracicus 78% antegrade, oplopend tot 93% met retrograde bail-out; klinisch succes na embolisatie 89% (31 van 35) tegen 50% (5 van 10) zonder embolisatie (Jun et al., Eur Radiol 2022). • Refractaire chyleuze ascites: ascites verdween na embolisatie bij 9 van 11 patiënten met een zichtbaar lek; resolutie 76% mét tegen 21% zonder gelokaliseerd lek (p=0,0038; Nadolski et al., Cardiovasc Intervent Radiol 2018). • Chyleuze ascites na oncologische chirurgie: intranodale lymfangiografie technisch geslaagd bij 98%, embolisatie bij 92%; klinisch succes 56% (22 van 39) (Aly et al., J Vasc Interv Radiol 2024). • Heroperaties: na invoering van embolisatie kreeg na oesofagectomie 11,1% een chirurgische ligatie, tegen 50% ervoor; vergelijking van tijdperken, niet gerandomiseerd (Jeon et al., Thorac Cancer 2021). • Veiligheid: vier graad 1-complicaties bij 55 procedures (Aly et al., J Vasc Interv Radiol 2024); één ernstige complicatie, galperitonitis, bij 45 patiënten (Jun et al., Eur Radiol 2022).",
+      "en": "Postoperative chylothorax: thoracic duct cannulation 78% antegrade, rising to 93% with retrograde bail-out; clinical success after embolisation 89% (31 of 35) versus 50% (5 of 10) without embolisation (Jun et al., Eur Radiol 2022). • Refractory chylous ascites: ascites resolved after embolisation in 9 of 11 patients with a visible leak; resolution 76% with versus 21% without a localised leak (p=0.0038; Nadolski et al., Cardiovasc Intervent Radiol 2018). • Chylous ascites after oncological surgery: intranodal lymphangiography technically successful in 98%, embolisation in 92%; clinical success 56% (22 of 39) (Aly et al., J Vasc Interv Radiol 2024). • Reoperations: after embolisation was introduced, 11.1% underwent surgical ligation after oesophagectomy, versus 50% before; era comparison, not randomised (Jeon et al., Thorac Cancer 2021). • Safety: four grade 1 adverse events in 55 procedures (Aly et al., J Vasc Interv Radiol 2024); one major complication, bile peritonitis, in 45 patients (Jun et al., Eur Radiol 2022)."
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Het bewijs is volledig retrospectief; er zijn geen gerandomiseerde vergelijkingen met chirurgische ligatie of conservatief beleid. Een grote niet-gerandomiseerde vergelijking (Japans landelijk cohort na oesofagectomie, 479 patiënten) viel uit in het voordeel van thoracoscopische ligatie. • Het succes staat of valt met het zichtbaar maken en canuleren van de ductus of het lek; bij een niet-lokaliseerbaar lek is de kans op resolutie klein. • Technisch veeleisend, met kans op complicaties zoals galperitonitis bij de transabdominale naaldpassage.",
+      "en": "The evidence is entirely retrospective; there are no randomized comparisons with surgical ligation or conservative treatment. A large non-randomized comparison (Japanese nationwide cohort after oesophagectomy, 479 patients) favoured thoracoscopic ligation. • Success depends on visualizing and cannulating the duct or leak; when the leak is not localizable, resolution is unlikely. • Technically demanding, with possible complications such as bile peritonitis from the transabdominal needle pass."
+     },
+     "nieuw": {
+      "nl": "Ductus niet te canuleren of geen lek zichtbaar: geen embolisatie mogelijk; in één serie bij 10 van 45 patiënten (Jun et al., Eur Radiol 2022). • Herhaalprocedures nodig: kleinere kans op klinisch succes (OR 0,16; p=0,012) (Aly et al., J Vasc Interv Radiol 2024). • Chylothorax na oesofagectomie: thoracoscopische ligatie slaagde vaker als eerste ingreep, zie de vergelijking bij Resultaten (Shigeno et al., Surg Oncol 2025).",
+      "en": "Duct cannot be cannulated or no leak visible: embolisation not possible; in one series in 10 of 45 patients (Jun et al., Eur Radiol 2022). • Repeat procedures needed: lower chance of clinical success (OR 0.16; p=0.012) (Aly et al., J Vasc Interv Radiol 2024). • Chylothorax after oesophagectomy: thoracoscopic ligation succeeded more often as the first intervention, see the comparison under Results (Shigeno et al., Surg Oncol 2025)."
+     }
+    }
+   ],
+   "reden": "Lymfatische interventies bij chyluslekkage herzien naar het paginamodel en de nieuwe opzet (lay 2) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "lymfe-interventies",
+   "kort": "Chyluslekkage",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Management of chyle leakage after general thoracic surgery: Impact of thoracic duct embolization",
+   "bron": "https://doi.org/10.1111/1759-7714.13914",
+   "reden": "Lymfatische interventies bij chyluslekkage herzien naar het paginamodel en de nieuwe opzet (lay 2) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "urineweg-drainage",
    "kort": "Urinewegdrainage",
    "type": "tekst",
@@ -7738,26 +7815,6 @@
    "wat": "Cryoablation Versus Breast-Conserving Surgery for Early-Stage, Low-Risk Breast Cancer ≤ 1.5 cm: A Cost-Effectiveness Analysis",
    "bron": "https://doi.org/10.1007/s00270-025-04269-3",
    "reden": "Archiefronde 2026-12-19 bc-cryo: 40 items beoordeeld, 3 publicaties opgenomen (kosteneffectiviteit, BREAST-Q-vergelijking, treat-and-resect tot 2 cm), resultaatregels bijgewerkt"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ire",
-   "kort": "IRE CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Transatlantic Multicenter Study",
-   "bron": "https://doi.org/10.1007/s00270-026-04617-x",
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Rates of Successful Bridging or Downstaging and Safety of Segmental Radioembolization for Hepatocellular Carcinoma in Patients with Baseline Hyperbilirubinemia",
-   "bron": "https://doi.org/10.1016/j.jvir.2026.108781",
-   "reden": "Dagelijkse scan 19 december: ORCHESTRA, CIEMAR, IRE-CRLM, segmentale TARE, desmoid-cryoablatie, Delphi-consensussen ablatie en IRSA-nierrichtlijn; gastrostomie klierstatus gecorrigeerd"
   }
  ]
 }
