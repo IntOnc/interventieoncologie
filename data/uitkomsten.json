@@ -6,7 +6,7 @@
   "bron_onbekend": 104,
   "niet_herleid": 48,
   "zonder_getal": 22,
-  "geen_abstract": 36
+  "geen_abstract": 37
  },
  "records": [
   {
@@ -1358,9 +1358,53 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b2c04bd6c7",
+   "id": "ad7a3d291e",
    "kaart": "hcc-ablatie",
    "regel": 15,
+   "tekst_nl": "Ligging: na RFA van een solitair HCC van 3 cm of kleiner (650 patiënten, gewogen analyse) was lokale tumorprogressie na vijf jaar hoger bij een perivasculaire tumor (28,6% tegen 12,9%; p<0,001) en de 15-jaarsoverleving lager (35,0% tegen 51,8%; p=0,011) (Kim et al., JVIR 2025). Bij een subcapsulair HCC binnen Milaan gaf IRE minder lokale tumorprogressie na twee jaar dan RFA (8,8% tegen 21,1%; p=0,008) bij gelijke overleving, na een mediane follow-up van 22 maanden (Wang et al., Acad Radiol 2025). Een peribiliaire ligging gaf in een retrospectieve studie (282 patiënten, propensity-matching) geen hogere lokale tumorprogressie na RFA (na vijf jaar 26,3% tegen 28,2%; p=0,857) (Cui et al., Insights Imaging 2025).",
+   "tekst_en": "Location: after RFA of a single HCC of 3 cm or smaller (650 patients, weighted analysis), 5-year local tumour progression was higher for a perivascular tumour (28.6% versus 12.9%; p<0.001) and 15-year overall survival lower (35.0% versus 51.8%; p=0.011) (Kim et al., JVIR 2025). For a subcapsular HCC within Milan, IRE gave less 2-year local tumour progression than RFA (8.8% versus 21.1%; p=0.008) with similar survival, after a median follow-up of 22 months (Wang et al., Acad Radiol 2025). A peribiliary location did not increase local tumour progression after RFA in a retrospective study (282 patients, propensity matching) (26.3% versus 28.2% at five years; p=0.857) (Cui et al., Insights Imaging 2025).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "15-jaars",
+    "22 maanden"
+   ],
+   "kerngetallen": [
+    "28.6",
+    "12.9"
+   ],
+   "getallen": [
+    "3",
+    "650",
+    "28.6",
+    "12.9",
+    "0001",
+    "15",
+    "35",
+    "51.8",
+    "0011",
+    "8.8",
+    "21.1",
+    "0008",
+    "22",
+    "282",
+    "26.3",
+    "28.2",
+    "0857"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1186/s13244-025-01919-5",
+    "url": "https://doi.org/10.1186/s13244-025-01919-5",
+    "titel": "Radiofrequency ablation for peribiliary hepatocellular carcinoma: propensity score matching analysis",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 282
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "b2c04bd6c7",
+   "kaart": "hcc-ablatie",
+   "regel": 16,
    "tekst_nl": "Bij een klein laat recidief van HCC (gerandomiseerde trial, 210 patienten): TACE plus RFA tegen resectie 5-jaarsoverleving 69% tegen 76% (HR 1,34; 95% BI 0,81 tot 2,23; p=0,26), met minder complicaties na TACE-RFA (24% tegen 41%; p=0,01) (Zhang et al., Radiology 2025).",
    "tekst_en": "For a small late recurrence of HCC (randomised trial, 210 patients): TACE plus RFA versus resection 5-year overall survival 69% versus 76% (HR 1.34; 95% CI 0.81 to 2.23; p=0.26), with fewer complications after TACE-RFA (24% versus 41%; p=0.01) (Zhang et al., Radiology 2025).",
    "soort": "veiligheid",

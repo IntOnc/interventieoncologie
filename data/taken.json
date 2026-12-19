@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 764,
+  "totaal": 767,
   "per_prioriteit": {
    "1": 1,
-   "2": 474,
+   "2": 477,
    "3": 289
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
    "getal_herleiden": 166,
-   "nl_en_verschil": 15,
+   "nl_en_verschil": 18,
    "belasting_invullen": 41,
    "bron_koppelen": 104,
    "getal_toevoegen": 22,
@@ -261,7 +261,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel: ['69', '76'] staat niet in het abstract van 'Stereotactic Microwave Ablation of Early-Stage Hepatocellular Carcinoma in Patients with T'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[15]",
+   "veld": "results[16]",
    "url": "https://link.springer.com/article/10.1007/s00270-026-04522-3",
    "uitkomst": "b2c04bd6c7"
   },
@@ -5804,12 +5804,36 @@
    "veld": "core[3]"
   },
   {
+   "id": "81ccd6d54d",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-ablatie",
+   "wat": "results[15]: getallen verschillen tussen NL [] en EN ['2', '5'].",
+   "veld": "results[15]"
+  },
+  {
    "id": "508ad19b56",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "hcc-ablatie",
    "wat": "core[7]: getallen verschillen tussen NL ['5'] en EN [].",
    "veld": "core[7]"
+  },
+  {
+   "id": "f73aa4312e",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-ablatie",
+   "wat": "latest[23]: getallen verschillen tussen NL [] en EN ['5'].",
+   "veld": "latest[23]"
+  },
+  {
+   "id": "7f0ec098d7",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-ablatie",
+   "wat": "latest[24]: getallen verschillen tussen NL [] en EN ['2'].",
+   "veld": "latest[24]"
   },
   {
    "id": "0c483a7ce0",
