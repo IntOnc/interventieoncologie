@@ -29,6 +29,8 @@ zodat er per uur zes porties worden beoordeeld. Jij bent de coördinator.
 1. Kloon zoals de opdracht zegt en lees de bronnen hieronder. Bepaal de **vijf kaarten** die als
    eerste aan de beurt zijn volgens stap 1 van de werkwijze (meest recente jaar met open
    niveau-A-items, daarbinnen de kaarten met de meeste open items; vijf verschillende kaarten).
+   Zijn er minder dan vijf kaarten met open niveau-A-items, dan krijgen de vrije werkers elk een eigen deel van
+   de grensgevallen (verdeel op jaar, zodat ze niet dezelfde items pakken), met dezelfde volgorde als werker 6.
    Werker 6 doet alleen grensgevallen (stap 3, tot 60 items, in de volgorde: sterke opzet, dan
    n rond de grens, dan opzet onbekend met een kaarthint, dan de rest).
 2. Maak per werker een eigen kopie van de kloon: `cp -a <kloon> /tmp/werker1` tot en met
