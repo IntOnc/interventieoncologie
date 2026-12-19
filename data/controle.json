@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1760,
+  "paren": 1768,
   "nl_en_verschil": 16,
-  "publicaties": 648,
+  "publicaties": 653,
   "getallen_samenvatting": 3034,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 333,
-  "regels": 322,
+  "zonder_abstract": 338,
+  "regels": 324,
+  "regels_geen_abstract": 125,
   "regels_bron_onbekend": 107,
   "regels_zonder_getal": 28,
-  "regels_geen_abstract": 123,
   "regels_niet_herleid": 18,
   "regels_geverifieerd": 46
  },
@@ -117,13 +117,6 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "crc-ablatie",
-   "veld": "results[0]",
-   "id": "7410eff291",
-   "tekst": "Lokale controle sterk afhankelijk van een adequate ablatiemarge (≥5 tot 10 mm)."
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "crc-ablatie",
    "veld": "results[1]",
    "id": "b0a729a287",
    "tekst": "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele "
@@ -134,6 +127,13 @@
    "veld": "results[2]",
    "id": "4e74136d03",
    "tekst": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefs"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "crc-ablatie",
+   "veld": "results[4]",
+   "id": "21d767f4db",
+   "tekst": "Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane fo"
   },
   {
    "soort": "nl_en_getal",
