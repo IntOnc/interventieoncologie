@@ -3,6 +3,46 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "crc-ire",
+   "kort": "IRE CRLM",
+   "type": "tekst",
+   "wat": "Irreversibele elektroporatie (IRE) bij perivasculaire colorectale levermetastasen",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Irreversible electroporation versus radiofrequency ablation for malignant hepatic tumor: A prospective single-center double-arm trial",
+     "bron": "https://doi.org/10.1016/j.jimed.2022.03.010"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Eenarmige fase 2-evidentie zonder gerandomiseerde vergelijking; er is geen trial die IRE tegen thermale ablatie, SBRT of systemische therapie afzet. • Lokale controle blijft achter bij thermale ablatie van gunstig gelegen laesies. IRE koopt behandelbaarheid, niet betere controle. • Complicatiekans van 40% per procedure en één behandelingsgerelateerd overlijden in de trial; dit is geen laagdrempelige ingreep. • Technisch veeleisend: meerdere parallelle elektroden, nauwkeurige onderlinge afstand, spierverslapping en ECG-synchronisatie. • Beperkt beschikbaar en sterk afhankelijk van ervaring; in Nederland geconcentreerd in enkele centra.",
+      "en": "Single-arm phase 2 evidence with no randomised comparison; no trial sets IRE against thermal ablation, SBRT or systemic therapy. • Local control lags behind thermal ablation of favourably located lesions. IRE buys treatability, not better control. • A 40% complication rate per procedure and one treatment-related death in the trial; this is not a low-threshold procedure. • Technically demanding: multiple parallel electrodes, precise inter-electrode spacing, muscle relaxation and ECG synchronisation. • Limited availability and highly experience-dependent; in the Netherlands concentrated in a few centres."
+     },
+     "nieuw": {
+      "nl": "Overwegend eenarmige fase 2-evidentie. Een kleine gerandomiseerde studie bij gemengde primaire en secundaire levertumoren vond geen aantoonbaar verschil tussen IRE en RFA, maar was te klein om dat uit te sluiten (J Interv Med 2022); er is geen trial die IRE bij colorectale levermetastasen tegen thermale ablatie, SBRT of systemische therapie afzet. • Lokale controle blijft achter bij thermale ablatie van gunstig gelegen laesies. IRE koopt behandelbaarheid, niet betere controle. • Complicatiekans van 40% per procedure en één behandelingsgerelateerd overlijden in de trial; dit is geen laagdrempelige ingreep. • Technisch veeleisend: meerdere parallelle elektroden, nauwkeurige onderlinge afstand, spierverslapping en ECG-synchronisatie. • Beperkt beschikbaar en sterk afhankelijk van ervaring; in Nederland geconcentreerd in enkele centra.",
+      "en": "Mostly single-arm phase 2 evidence. A small randomised study in mixed primary and secondary liver tumours found no demonstrable difference between IRE and RFA but was too small to rule one out (J Interv Med 2022); no trial sets IRE for colorectal liver metastases against thermal ablation, SBRT or systemic therapy. • Local control lags behind thermal ablation of favourably located lesions. IRE buys treatability, not better control. • A 40% complication rate per procedure and one treatment-related death in the trial; this is not a low-threshold procedure. • Technically demanding: multiple parallel electrodes, precise inter-electrode spacing, muscle relaxation and ECG synchronisation. • Limited availability and highly experience-dependent; in the Netherlands concentrated in a few centres."
+     }
+    }
+   ],
+   "reden": "Archief grensgevallen: 60 beoordeeld (2022), IRE tegen RFA (J Interv Med 2022) op crc-ire, beperking bijgewerkt"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "crc-ire",
+   "kort": "IRE CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Irreversible electroporation versus radiofrequency ablation for malignant hepatic tumor: A prospective single-center double-arm trial",
+   "bron": "https://doi.org/10.1016/j.jimed.2022.03.010",
+   "reden": "Archief grensgevallen: 60 beoordeeld (2022), IRE tegen RFA (J Interv Med 2022) op crc-ire, beperking bijgewerkt"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "tekst",
@@ -7164,26 +7204,6 @@
    "lijst": "latest",
    "wat": "Vertebroplasty and Kyphoplasty for Metastatic Spinal Lesions: A Systematic Review",
    "bron": "https://pubmed.ncbi.nlm.nih.gov/29283901/",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "vertebroplastiek",
-   "kort": "Vertebroplastiek",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Vertebroplasty or kyphoplasty as palliative treatment for cancer-related vertebral compression fractures: a systematic review",
-   "bron": "https://pubmed.ncbi.nlm.nih.gov/30822527/",
-   "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "vertebroplastiek",
-   "kort": "Vertebroplastiek",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Balloon kyphoplasty in malignant spinal fractures: a systematic review and meta-analysis",
-   "bron": "https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-8-12",
    "reden": "Inhaalslag golf 1: 29 geverifieerde publicaties toegevoegd aan zes kaarten"
   }
  ]
