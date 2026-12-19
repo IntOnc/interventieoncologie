@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 106,
+  "bron_onbekend": 105,
   "zonder_getal": 32,
-  "geen_abstract": 92,
+  "geen_abstract": 95,
   "geverifieerd": 47,
   "niet_herleid": 17
  },
@@ -7031,9 +7031,40 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "691532d6b4",
+   "id": "274452b791",
    "kaart": "biopsie",
    "regel": 11,
+   "tekst_nl": "Complicaties, echogeleide biopsie van thoracale en abdominale tumoren: in 7494 patienten uit één centrum waren ernstige complicaties 0,39%, 90% door bloeding en zonder sterfte. De meeste traden op binnen 6 tot 24 uur, en bloeding van 1% of meer kwam alleen voor na milt- (1,6%) en nierbiopsie (1,3%) (Weilert et al., BMC Med Imaging 2026).",
+   "tekst_en": "Complications, ultrasound-guided biopsy of thoracic and abdominal tumours: in 7494 patients from one centre serious adverse events occurred in 0.39%, 90% bleeding-related and without deaths. Most occurred within 6 to 24 hours, and bleeding of 1% or more occurred only after spleen (1.6%) and kidney biopsy (1.3%) (Weilert et al., BMC Med Imaging 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0.39"
+   ],
+   "getallen": [
+    "7494",
+    "0.39",
+    "90",
+    "6",
+    "24",
+    "1",
+    "1.6",
+    "1.3"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1186/s12880-026-02430-z",
+    "url": "https://doi.org/10.1186/s12880-026-02430-z",
+    "titel": "Incidence, timing, and risk factors of severe complications after percutaneous ultrasound-guided tumor biopsy: a proposal for safe aftercare based on 30 years´ experience",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 7494
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "691532d6b4",
+   "kaart": "biopsie",
+   "regel": 12,
    "tekst_nl": "Complicaties, nier: in een registry van 5235 biopsieën uit 176 centra waren de totale complicaties 5,04%, waarvan majeur 0,74%.",
    "tekst_en": "Complications, kidney: in a registry of 5235 biopsies from 176 centres, overall complications were 5.04%, of which major 0.74%.",
    "soort": "veiligheid",
@@ -7051,9 +7082,49 @@
    "status": "bron_onbekend"
   },
   {
+   "id": "7adeaf6bca",
+   "kaart": "biopsie",
+   "regel": 13,
+   "tekst_nl": "Nier: core-biopsie had in een systematische review van 21 cohorten (1735 patienten) een sensitiviteit voor maligniteit van 98% en een specificiteit van 94%, met 8% niet-diagnostisch bij de eerste poging en een exacte concordantie van de graad van slechts 60% (Stokes et al., BJU Int 2025). Preoperatieve biopsie bij cT1 niercelcarcinoom ging in een gematchte studie (386 tegen 772 patienten, mediane follow-up 58 maanden) niet samen met meer recidief: 5-jaars recidiefvrije overleving 96,7% tegen 97,8% (HR 0,71; p=0,35) (Yoo et al., Ann Surg Oncol 2026).",
+   "tekst_en": "Kidney: in a systematic review of 21 cohorts (1735 patients) core biopsy had a sensitivity for malignancy of 98% and a specificity of 94%, with 8% non-diagnostic at the first attempt and exact grade concordance of only 60% (Stokes et al., BJU Int 2025). Preoperative biopsy in cT1 renal cell carcinoma was not associated with more recurrence in a matched study (386 versus 772 patients, median follow-up 58 months): 5-year recurrence-free survival 96.7% versus 97.8% (HR 0.71; p=0.35) (Yoo et al., Ann Surg Oncol 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "58 maanden",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "98"
+   ],
+   "getallen": [
+    "21",
+    "1735",
+    "98",
+    "94",
+    "8",
+    "60",
+    "386",
+    "772",
+    "58",
+    "5",
+    "96.7",
+    "97.8",
+    "0.71",
+    "0.35"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1245/s10434-026-19195-y",
+    "url": "https://doi.org/10.1245/s10434-026-19195-y",
+    "titel": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 1158
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "ea70c3d36d",
    "kaart": "biopsie",
-   "regel": 12,
+   "regel": 14,
    "tekst_nl": "Naaldtractzaaiing is kleiner dan de reputatie. Bij hepatocellulair carcinoom kwam de klassieke 2,7% uit een meta-analyse van praktijk van vóór 2008; een meta-analyse uit 2024 over 8857 patiënten met overwegend coaxiale techniek komt op 1%. Bij niercelcarcinoom is de kans onder 0,01% (1 op 5228 over 57 studies), bij long 0,061% en bij pancreas (endoscopisch) 0,3% zonder verschil in peritoneale disseminatie tegenover niet-gebiopteerde patiënten. Bij mesothelioom is beeldgeleide biopsie juist veiliger dan chirurgische (4% tegen 22%).",
    "tekst_en": "Needle tract seeding is smaller than its reputation. In hepatocellular carcinoma the classic 2.7% came from a meta-analysis of pre-2008 practice; a 2024 meta-analysis of 8857 patients using predominantly coaxial technique reports 1%. In renal cell carcinoma the rate is below 0.01% (1 in 5228 across 57 studies), in lung 0.061% and in pancreas (endoscopic) 0.3% with no difference in peritoneal dissemination against non-sampled patients. In mesothelioma, image-guided biopsy is in fact safer than surgical biopsy (4% versus 22%).",
    "soort": "overig",
@@ -7081,7 +7152,7 @@
   {
    "id": "60f4b7f99a",
    "kaart": "biopsie",
-   "regel": 13,
+   "regel": 15,
    "tekst_nl": "De uitzondering is echt: bij colorectale levermetastasen in operabele patiënten noemt CIRSE een zaaiingskans van 16 tot 19%, met invloed op de overleving. Daar is de afweging wezenlijk anders.",
    "tekst_en": "The exception is genuine: in colorectal liver metastases in operable patients, CIRSE cites a seeding rate of 16 to 19%, with an impact on survival. There the balance is materially different.",
    "soort": "overleving",
@@ -7094,11 +7165,11 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "27eff98dc7",
+   "id": "cada6dbd2d",
    "kaart": "biopsie",
-   "regel": 14,
-   "tekst_nl": "Het bewijs over recidief na transthoracale naaldbiopsie bij vroeg longcarcinoom is tegenstrijdig. Een meta-analyse van 8 cohortstudies (2760 patienten) vond over het geheel geen hoger risico op recidief, wel op pleuraal recidief bij subpleurale laesies (Li et al., BMC Pulm Med 2020). Een gematchte retrospectieve studie (416 tegen 416 patienten na lobectomie) vond na biopsie een 5-jaars cumulatieve incidentie van recidief van 21,1% versus 13,7% (SHR 1,851; p<0,001) (Ann Surg Oncol 2026).",
-   "tekst_en": "Evidence on recurrence after transthoracic needle biopsy in early lung cancer is conflicting. A meta-analysis of 8 cohort studies (2760 patients) found no overall increase in recurrence, but a higher risk of pleural recurrence for subpleural lesions (Li et al., BMC Pulm Med 2020). A matched retrospective study (416 versus 416 patients after lobectomy) found a 5-year cumulative incidence of recurrence of 21.1% versus 13.7% after biopsy (SHR 1.851; p<0.001) (Ann Surg Oncol 2026).",
+   "regel": 16,
+   "tekst_nl": "Het bewijs over recidief na transthoracale naaldbiopsie bij vroeg longcarcinoom is observationeel en niet eenduidig, maar nieuwere studies wijzen op een hoger risico, vooral bij subpleurale tumoren. Een meta-analyse van 8 cohortstudies (2760 patienten) vond over het geheel geen hoger risico op recidief, wel op pleuraal recidief bij subpleurale laesies (Li et al., BMC Pulm Med 2020). Een nieuwere meta-analyse van 8 cohorten (3531 patienten) vond na biopsie meer pleuraal recidief (RR 2,15; 95%-BI 1,17 tot 3,94), vooral bij subpleurale laesies (RR 5,05), maar de gecorrigeerde schattingen waren onnauwkeurig (HR 2,26; 95%-BI 0,59 tot 8,68) (Xu et al., J Thorac Dis 2026). Een gematchte retrospectieve studie (416 tegen 416 patienten na lobectomie) vond na biopsie een 5-jaars cumulatieve incidentie van recidief van 21,1% versus 13,7% (SHR 1,851; p<0,001) (Ann Surg Oncol 2026). Na sublobaire resectie (1144 gematchte patienten) was vooral locoregionaal recidief verhoogd (HR 2,32; p=0,008), zonder verschil in pleuraal recidief (p=0,79) of overleving (HR 1,27; p=0,19) (Ahn et al., Radiology 2025).",
+   "tekst_en": "Evidence on recurrence after transthoracic needle biopsy in early lung cancer is observational and not uniform, but newer studies point to a higher risk, especially in subpleural tumours. A meta-analysis of 8 cohort studies (2760 patients) found no overall increase in recurrence, but a higher risk of pleural recurrence for subpleural lesions (Li et al., BMC Pulm Med 2020). A newer meta-analysis of 8 cohorts (3531 patients) found more pleural recurrence after biopsy (RR 2.15; 95% CI 1.17 to 3.94), especially in subpleural lesions (RR 5.05), but the adjusted estimates were imprecise (HR 2.26; 95% CI 0.59 to 8.68) (Xu et al., J Thorac Dis 2026). A matched retrospective study (416 versus 416 patients after lobectomy) found a 5-year cumulative incidence of recurrence of 21.1% versus 13.7% after biopsy (SHR 1.851; p<0.001) (Ann Surg Oncol 2026). After sublobar resection (1144 matched patients) mainly local-regional recurrence was increased (HR 2.32; p=0.008), with no difference in pleural recurrence (p=0.79) or survival (HR 1.27; p=0.19) (Ahn et al., Radiology 2025).",
    "soort": "lokale_controle",
    "tijdstip": [
     "5-jaars"
@@ -7110,15 +7181,40 @@
    "getallen": [
     "8",
     "2760",
+    "8",
+    "3531",
+    "2.15",
+    "95",
+    "1.17",
+    "3.94",
+    "5.05",
+    "2.26",
+    "95",
+    "0.59",
+    "8.68",
     "416",
     "416",
     "5",
     "21.1",
     "13.7",
     "1851",
-    "0001"
+    "0001",
+    "1144",
+    "2.32",
+    "0008",
+    "0.79",
+    "1.27",
+    "0.19"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.250415",
+    "url": "https://doi.org/10.1148/radiol.250415",
+    "titel": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing Sublobar Resection for Stage I Lung Cancer",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 2026
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "5c608e7f28",
