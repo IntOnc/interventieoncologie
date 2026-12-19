@@ -2,8 +2,8 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 127,
-  "bron_onbekend": 106,
+  "geen_abstract": 123,
+  "bron_onbekend": 102,
   "zonder_getal": 28,
   "niet_herleid": 18,
   "geverifieerd": 46
@@ -554,278 +554,17 @@
    "status": "geen_abstract"
   },
   {
-   "id": "ff18bbcc4f",
+   "id": "e3e8775e3b",
    "kaart": "rcc-ablatie",
    "regel": 0,
-   "tekst_nl": "cT1a, 5-jaars kankerspecifieke overleving: 96% na RFA (n=180) en 100% na cryoablatie (n=187) tegen 99% na partiële nefrectomie (n=1055). Bij cT1b loopt het uiteen: 91% na cryoablatie (n=52) tegen 98% na partiële nefrectomie (n=324) (Andrews et al., Eur Urol 2019).",
-   "tekst_en": "cT1a, 5-year cancer-specific survival: 96% after RFA (n=180) and 100% after cryoablation (n=187) versus 99% after partial nephrectomy (n=1055). In cT1b the curves separate: 91% after cryoablation (n=52) versus 98% after partial nephrectomy (n=324) (Andrews et al., Eur Urol 2019).",
-   "soort": "overleving",
-   "tijdstip": [
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "96",
-    "100",
-    "99",
-    "91",
-    "98"
-   ],
-   "getallen": [
-    "5",
-    "96",
-    "180",
-    "100",
-    "187",
-    "99",
-    "1055",
-    "91",
-    "52",
-    "98",
-    "324"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "4bd308e473",
-   "kaart": "rcc-ablatie",
-   "regel": 1,
-   "tekst_nl": "cT1b in de National Cancer Database (123508 patienten, propensity-matching): ablatie tegen partiele nefrectomie, 5-jaars totale overleving 59% versus 75% (934 paren; aangepaste HR 0,779 in het voordeel van partiele nefrectomie; p64% versus 76%, na correctie niet significant (HR 0,902; p=0,073). Gelijke 30- en 90-daagse mortaliteit, mediane opname 1 versus 3 tot 4 dagen (p<0,001). Recidiefgegevens ontbraken en ongemeten kwetsbaarheid kan het overlevingsverschil verklaren (Tanas et al., CVIR 2026).",
-   "tekst_en": "cT1b in the National Cancer Database (123508 patients, propensity matching): ablation versus partial nephrectomy, 5-year overall survival 59% versus 75% (934 pairs; adjusted HR 0.779 favouring partial nephrectomy; p64% versus 76%, not significant after adjustment (HR 0.902; p=0.073). Similar 30- and 90-day mortality, median stay 1 versus 3 to 4 days (p<0.001). Recurrence data were unavailable and unmeasured frailty may explain the survival difference (Tanas et al., CVIR 2026).",
-   "soort": "opname",
-   "tijdstip": [
-    "5-jaars",
-    "90-daagse",
-    "4 dagen"
-   ],
-   "kerngetallen": [
-    "59",
-    "75",
-    "64",
-    "76"
-   ],
-   "getallen": [
-    "123508",
-    "5",
-    "59",
-    "75",
-    "934",
-    "0779",
-    "76",
-    "0902",
-    "0073",
-    "30",
-    "90",
-    "1",
-    "3",
-    "4",
-    "0001"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1007/s00270-026-04712-z",
-    "url": "https://doi.org/10.1007/s00270-026-04712-z",
-    "titel": "Overall Survival and Short-term Outcomes of Thermal Ablation Compared to Surgical Resection in T1bN0M0 Renal Cell Carcinoma: A Propensity Score-Matched National Cancer Database Analysis",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 123508
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "3a7ec80cfb",
-   "kaart": "rcc-ablatie",
-   "regel": 2,
-   "tekst_nl": "Populatiestudie van 4310 patiënten van 66 jaar en ouder (T1a): 30-daagse niet-urologische complicaties bij 6% na ablatie tegen 29% na partiële en 30% na radicale nefrectomie (Uhlig et al., Ann Intern Med 2018).",
-   "tekst_en": "Population-based study of 4310 patients aged 66 and over (T1a): 30-day non-urologic complications in 6% after ablation versus 29% after partial and 30% after radical nephrectomy (Uhlig et al., Ann Intern Med 2018).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "66 jaar",
-    "30-daagse"
-   ],
-   "kerngetallen": [
-    "6",
-    "29",
-    "30"
-   ],
-   "getallen": [
-    "4310",
-    "66",
-    "30",
-    "6",
-    "29",
-    "30"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "24d8b53d96",
-   "kaart": "rcc-ablatie",
-   "regel": 3,
-   "tekst_nl": "Nierfunctie in dezelfde studie: acuut nierfalen bij minder dan 3% na ablatie tegen 7% en 11% na partiële respectievelijk radicale nefrectomie; nierinsufficiëntie tussen dag 31 en 365 bij 11% tegen 9% en 18% (Uhlig et al., Ann Intern Med 2018).",
-   "tekst_en": "Kidney function in the same study: acute renal failure in under 3% after ablation versus 7% and 11% after partial and radical nephrectomy; renal insufficiency between day 31 and 365 in 11% versus 9% and 18% (Uhlig et al., Ann Intern Med 2018).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [
-    "3",
-    "7",
-    "11",
-    "11",
-    "9",
-    "18"
-   ],
-   "getallen": [
-    "3",
-    "7",
-    "11",
-    "31",
-    "365",
-    "11",
-    "9",
-    "18"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "79abadda2e",
-   "kaart": "rcc-ablatie",
-   "regel": 4,
-   "tekst_nl": "5-jaars kankerspecifieke overleving 95% tegen 98% tegenover partiële nefrectomie en 96% tegen 95% tegenover radicale nefrectomie. Het verschil in totale overleving (77% tegen 86% versus partiële nefrectomie) is sterk vertekend doordat ablatiepatiënten ouder en zieker waren (Uhlig et al., Ann Intern Med 2018).",
-   "tekst_en": "5-year cancer-specific survival 95% versus 98% against partial nephrectomy and 96% versus 95% against radical nephrectomy. The overall survival gap (77% versus 86% against partial nephrectomy) is heavily confounded because ablation patients were older and sicker (Uhlig et al., Ann Intern Med 2018).",
-   "soort": "overleving",
-   "tijdstip": [
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "95",
-    "98",
-    "96",
-    "95",
-    "77",
-    "86"
-   ],
-   "getallen": [
-    "5",
-    "95",
-    "98",
-    "96",
-    "95",
-    "77",
-    "86"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "1fc445945b",
-   "kaart": "rcc-ablatie",
-   "regel": 5,
-   "tekst_nl": "Gepoolde analyse van 17 vergelijkende studies (2449 patiënten): complicaties OR 0,54 (p=0,0001), opname 2,13 dagen korter (p=0,0003), ingreepduur ongeveer 110 minuten korter, gelijke eGFR-daling en gelijke totale en recidiefvrije overleving, maar lokaal recidief OR 3,81 (p<0,00001) (Li et al., J Robot Surg 2024).",
-   "tekst_en": "Pooled analysis of 17 comparative studies (2449 patients): complications OR 0.54 (p=0.0001), hospital stay 2.13 days shorter (p=0.0003), procedure time about 110 minutes shorter, equal eGFR decline and equal overall and recurrence-free survival, but local recurrence OR 3.81 (p<0.00001) (Li et al., J Robot Surg 2024).",
-   "soort": "opname",
-   "tijdstip": [
-    "2,13 dagen"
-   ],
-   "kerngetallen": [
-    "0.54",
-    "2.13",
-    "110",
-    "3.81"
-   ],
-   "getallen": [
-    "17",
-    "2449",
-    "0.54",
-    "0.0001",
-    "2.13",
-    "0.0003",
-    "110",
-    "3.81",
-    "0.00001"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "3e8f262cee",
-   "kaart": "rcc-ablatie",
-   "regel": 6,
-   "tekst_nl": "Netwerk-meta-analyse van 32 studies (8568 patienten in T1a-studies, 1019 in T1b-studies): bij T1a geen verschil in 5-jaars recidiefvrije overleving tussen open partiele nefrectomie en percutane RFA (p=0,655) of percutane cryoablatie (p=0,369); percutane MWA gaf minder lokaal recidief (p=0,033) en minder complicaties (p=0,029) dan partiele nefrectomie, een losse bevinding uit veel vergelijkingen. Bij T1b geen verschil in recidiefvrije overleving, lokaal recidief of complicaties tegenover percutane RFA of cryoablatie (Shaaban Abdelgalil et al., JVIR 2025).",
-   "tekst_en": "Network meta-analysis of 32 studies (8568 patients in T1a studies, 1019 in T1b studies): for T1a no difference in 5-year recurrence-free survival between open partial nephrectomy and percutaneous RFA (p=0.655) or percutaneous cryoablation (p=0.369); percutaneous MWA had less local recurrence (p=0.033) and fewer adverse events (p=0.029) than partial nephrectomy, a single finding among many comparisons. For T1b no difference in recurrence-free survival, local recurrence or adverse events versus percutaneous RFA or cryoablation (Shaaban Abdelgalil et al., JVIR 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "5-jaars"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "32",
-    "8568",
-    "1019",
-    "5",
-    "0655",
-    "0369",
-    "0033",
-    "0029"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2025.05.032",
-    "url": "https://doi.org/10.1016/j.jvir.2025.05.032",
-    "titel": "Thermal Ablation Modalities That Best Compete with Partial Nephrectomy for T1A and T1B Renal Cell Carcinoma: A Network Meta-Analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 8568
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "afe3fa937b",
-   "kaart": "rcc-ablatie",
-   "regel": 7,
-   "tekst_nl": "RFA tegen robotgeassisteerde partiele nefrectomie bij T1a (103 gematchte paren uit 962 patienten, één centrum, mediane follow-up 55,9 versus 41,7 maanden): geen verschil in recidiefvrije, lokaal recidiefvrije of metastasevrije overleving (p=0,290; p=0,0521; p=0,129) of nierfunctie; RFA bij 93,2% onder lokale verdoving (versus 0%), opname 2 versus 6 dagen, complicaties gelijk (p=0,513) (Yang et al., Cancers 2026).",
-   "tekst_en": "RFA versus robotic partial nephrectomy for T1a (103 matched pairs from 962 patients, one centre, median follow-up 55.9 versus 41.7 months): no difference in recurrence-free, local recurrence-free or metastasis-free survival (p=0.290; p=0.0521; p=0.129) or renal function; RFA in 93.2% under local anaesthesia (versus 0%), stay 2 versus 6 days, complications similar (p=0.513) (Yang et al., Cancers 2026).",
-   "soort": "opname",
-   "tijdstip": [
-    "41,7 maanden",
-    "6 dagen"
-   ],
-   "kerngetallen": [
-    "93.2",
-    "2",
-    "6"
-   ],
-   "getallen": [
-    "103",
-    "962",
-    "55.9",
-    "41.7",
-    "0290",
-    "0.0521",
-    "0129",
-    "93.2",
-    "0",
-    "2",
-    "6",
-    "0513"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.3390/cancers18233827",
-    "url": "https://doi.org/10.3390/cancers18233827",
-    "titel": "Radiofrequency Ablation Versus Robotic Partial Nephrectomy for T1a Renal Masses: Analysis Outcome in a Propensity Score-Matched Cohort",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 962
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "2188bf12ba",
-   "kaart": "rcc-ablatie",
-   "regel": 8,
-   "tekst_nl": "Tegenover stereotactische radiotherapie: SABR gaf 100% vrijheid van lokale progressie op 36, 60 en 84 maanden en een kankerspecifieke overleving van 100%, met graad 3-bijwerkingen bij 10% en geen graad 4 of 5 (71 patiënten, mediane follow-up 62 maanden; FASTRACK II langetermijnanalyse, Lancet Oncol 2026).",
-   "tekst_en": "Against stereotactic radiotherapy: SABR gave 100% freedom from local progression at 36, 60 and 84 months and cancer-specific survival of 100%, with grade 3 adverse events in 10% and no grade 4 or 5 (71 patients, median follow-up 62 months; FASTRACK II long-term analysis, Lancet Oncol 2026).",
+   "tekst_nl": "Stereotactische radiotherapie als enkelvoudige behandeling: SABR gaf 100% vrijheid van lokale progressie op 36, 60 en 84 maanden, zonder lokale recidieven of sterfte aan niercelcarcinoom, met graad 3-bijwerkingen bij 10% en geen graad 4 of 5 (71 patiënten, overwegend T1b of groter, mediane follow-up 62 maanden; FASTRACK II langetermijnanalyse, Lancet Oncol 2026).",
+   "tekst_en": "Stereotactic radiotherapy as single treatment: SABR gave 100% freedom from local progression at 36, 60 and 84 months, with no local recurrences or renal cell carcinoma deaths, grade 3 adverse events in 10% and no grade 4 or 5 (71 patients, predominantly T1b or larger, median follow-up 62 months; FASTRACK II long-term analysis, Lancet Oncol 2026).",
    "soort": "veiligheid",
    "tijdstip": [
     "84 maanden",
     "62 maanden"
    ],
    "kerngetallen": [
-    "100",
     "100",
     "10"
    ],
@@ -834,7 +573,6 @@
     "36",
     "60",
     "84",
-    "100",
     "3",
     "10",
     "4",
@@ -852,26 +590,29 @@
    "status": "geverifieerd"
   },
   {
-   "id": "469a616b1a",
+   "id": "e821a8e778",
    "kaart": "rcc-ablatie",
-   "regel": 9,
-   "tekst_nl": "De keerzijde van SABR is nierfunctieverlies: mediane eGFR-daling 14 ml/min/1,73 m2 en CKD-stadium 4-5 bij 24% van 78 patiënten, waarvan 4 patiënten dialyse nodig hadden (Ali et al., Radiat Oncol 2024).",
-   "tekst_en": "The trade-off with SABR is loss of kidney function: median eGFR decline 14 mL/min/1.73 m2 and CKD stage 4-5 in 24% of 78 patients, of whom 4 required dialysis (Ali et al., Radiat Oncol 2024).",
+   "regel": 1,
+   "tekst_nl": "Nierfunctie na SABR: CKD-stadium 4 tot 5 bij 19 van 78 patiënten, sterk afhankelijk van de uitgangsnierfunctie: 2,8% bij CKD-stadium 1 tot 2 tegen 68,8% bij stadium 3b (retrospectief, één centrum; Ali et al., Radiat Oncol 2024).",
+   "tekst_en": "Kidney function after SABR: CKD stage 4 to 5 in 19 of 78 patients, strongly dependent on baseline kidney function: 2.8% with CKD stage 1 to 2 versus 68.8% with stage 3b (retrospective, single centre; Ali et al., Radiat Oncol 2024).",
    "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [
-    "14",
-    "1.73",
-    "24"
+    "19",
+    "78",
+    "2.8",
+    "68.8"
    ],
    "getallen": [
-    "14",
-    "1.73",
     "4",
     "5",
-    "24",
+    "19",
     "78",
-    "4"
+    "2.8",
+    "1",
+    "2",
+    "68.8",
+    "3"
    ],
    "bron": {
     "sleutel": "link.springer.com/article/10.1186/s13014-024-02413-w",
@@ -882,62 +623,14 @@
     "n": null
    },
    "niet_in_abstract": [
-    "14",
-    "24"
+    "19"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "b644fc33c8",
-   "kaart": "rcc-ablatie",
-   "regel": 10,
-   "tekst_nl": "Direct tegenover stereotactische radiotherapie (biopsie-bewezen stadium I, 123 patienten: 69 RFA, 54 SABR; IPTW, mediane follow-up 46,3 maanden): RFA tegen SABR, 3-jaars vrijheid van lokaal recidief 91,6% versus 98,8% (p=0,733), ziektevrije overleving 79,3% versus 78,5% (p=0,965), jaarlijkse eGFR-daling 1,3 versus 2,1 ml/min/1,73 m2 (p=0,364). De SABR-patienten waren ouder, met grotere tumoren en een lagere eGFR (retrospectief; Yoo et al., Clin Transl Radiat Oncol 2026).",
-   "tekst_en": "Directly versus stereotactic radiotherapy (biopsy-proven stage I, 123 patients: 69 RFA, 54 SABR; IPTW, median follow-up 46.3 months): RFA versus SABR, 3-year freedom from local recurrence 91.6% versus 98.8% (p=0.733), disease-free survival 79.3% versus 78.5% (p=0.965), annual eGFR decline 1.3 versus 2.1 mL/min/1.73 m2 (p=0.364). SABR patients were older, with larger tumours and lower eGFR (retrospective; Yoo et al., Clin Transl Radiat Oncol 2026).",
-   "soort": "lokale_controle",
-   "tijdstip": [
-    "46,3 maanden",
-    "3-jaars"
-   ],
-   "kerngetallen": [
-    "91.6",
-    "98.8",
-    "79.3",
-    "78.5",
-    "1.3",
-    "2.1",
-    "1.73"
-   ],
-   "getallen": [
-    "123",
-    "69",
-    "54",
-    "46.3",
-    "3",
-    "91.6",
-    "98.8",
-    "0733",
-    "79.3",
-    "78.5",
-    "0965",
-    "1.3",
-    "2.1",
-    "1.73",
-    "0364"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.ctro.2026.101193",
-    "url": "https://doi.org/10.1016/j.ctro.2026.101193",
-    "titel": "Oncologic outcomes and renal function preservation after stereotactic ablative body radiotherapy versus radiofrequency ablation in stage I renal cell carcinoma",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 123
-   },
-   "status": "geen_abstract"
-  },
-  {
    "id": "567ccc9c63",
    "kaart": "rcc-ablatie",
-   "regel": 11,
+   "regel": 2,
    "tekst_nl": "Marge bij cryoablatie (cT1a, 575 biopsie-bewezen tumoren, minimaal 12 maanden follow-up): lokaal falen bij 3,0%; de minimale ijsbolmarge was 0,4 versus 7,1 mm bij falen tegen lokale controle (p88,2% en specificiteit 94,1%. Alle falen binnen de ablatiezone trad op bij een marge onder 5 mm (retrospectief, gematchte analyse; Borgbjerg et al., JVIR 2026).",
    "tekst_en": "Margin in cryoablation (cT1a, 575 biopsy-proven tumours, at least 12 months of follow-up): local failure in 3.0%; the minimal iceball margin was 0.4 versus 7.1 mm in failure versus local control (p88.2% and specificity 94.1%. All in-zone failures occurred with a margin below 5 mm (retrospective, matched analysis; Borgbjerg et al., JVIR 2026).",
    "soort": "lokale_controle",
@@ -971,9 +664,36 @@
    "status": "geen_abstract"
   },
   {
+   "id": "73771d5144",
+   "kaart": "rcc-ablatie",
+   "regel": 3,
+   "tekst_nl": "Microwave-ablatie bij kwaadaardige niertumoren, meta-analyse van 27 studies (1584 patiënten): technische effectiviteit 96,2%, lokaal recidief 3,2%, ernstige complicaties 1,0%; bij T1b (208 tumoren) technische effectiviteit 85,2% en lokaal recidief 4,2% (Wu et al., J Endourol 2023).",
+   "tekst_en": "Microwave ablation of malignant renal tumours, meta-analysis of 27 studies (1584 patients): technical efficacy 96.2%, local recurrence 3.2%, major complications 1.0%; in T1b (208 tumours) technical efficacy 85.2% and local recurrence 4.2% (Wu et al., J Endourol 2023).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "96.2",
+    "3.2",
+    "1",
+    "85.2",
+    "4.2"
+   ],
+   "getallen": [
+    "27",
+    "1584",
+    "96.2",
+    "3.2",
+    "1",
+    "208",
+    "85.2",
+    "4.2"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
    "id": "3eab04f8f9",
    "kaart": "rcc-ablatie",
-   "regel": 12,
+   "regel": 4,
    "tekst_nl": "Antibioticaprofylaxe bij percutane thermale ablatie van T1a-niercelcarcinoom (895 patienten, vijf centra, IPTW): infecties 1,8% versus 3,7% zonder profylaxe (p0,4% versus 1,1% (niet significant), maar met profylaxe langere opname (5,1 versus 3,4 dagen) en meer acute nierschade (10,1% versus 5,5%). De auteurs achten routinematige profylaxe niet nodig (retrospectief; Cai et al., Int J Surg 2025).",
    "tekst_en": "Antibiotic prophylaxis in percutaneous thermal ablation of T1a renal cell carcinoma (895 patients, five centres, IPTW): infections 1.8% versus 3.7% without prophylaxis (p0.4% versus 1.1% (not significant), but with prophylaxis longer stay (5.1 versus 3.4 days) and more acute kidney injury (10.1% versus 5.5%). The authors consider routine prophylaxis unnecessary (retrospective; Cai et al., Int J Surg 2025).",
    "soort": "opname",

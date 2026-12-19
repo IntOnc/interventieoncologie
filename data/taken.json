@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1124,
+  "totaal": 1119,
   "per_prioriteit": {
    "1": 72,
    "2": 800,
-   "3": 252
+   "3": 247
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
-   "getal_herleiden": 92,
+   "getal_herleiden": 91,
    "nl_en_verschil": 16,
    "belasting_invullen": 40,
-   "bron_koppelen": 106,
+   "bron_koppelen": 102,
    "getal_toevoegen": 28,
    "verouderd": 4
   }
@@ -1239,14 +1239,14 @@
    "uitkomst": "471642b6a8"
   },
   {
-   "id": "8059bb42af",
+   "id": "309dda9695",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel: ['14', '24'] staat niet in het abstract van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[9]",
+   "wat": "Resultaatregel: ['19'] staat niet in het abstract van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
    "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w",
-   "uitkomst": "469a616b1a"
+   "uitkomst": "e821a8e778"
   },
   {
    "id": "7ee83b1990",
@@ -11495,44 +11495,12 @@
    "veld": "results[5]"
   },
   {
-   "id": "ab737f2b06",
+   "id": "62fabc103d",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: cT1a, 5-jaars kankerspecifieke overleving: 96% na RFA (n=180) en 100% na cryoablatie (n=187) tegen 99% na partiële nefrectomie (n=1055). Bij cT1b loopt het uite",
-   "veld": "results[0]"
-  },
-  {
-   "id": "779c0b2559",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Populatiestudie van 4310 patiënten van 66 jaar en ouder (T1a): 30-daagse niet-urologische complicaties bij 6% na ablatie tegen 29% na partiële en 30% na radical",
-   "veld": "results[2]"
-  },
-  {
-   "id": "1aaa5e882c",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nierfunctie in dezelfde studie: acuut nierfalen bij minder dan 3% na ablatie tegen 7% en 11% na partiële respectievelijk radicale nefrectomie; nierinsufficiënti",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave-ablatie bij kwaadaardige niertumoren, meta-analyse van 27 studies (1584 patiënten): technische effectiviteit 96,2%, lokaal recidief 3,2%, ernstige com",
    "veld": "results[3]"
-  },
-  {
-   "id": "e9026a7e7c",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: 5-jaars kankerspecifieke overleving 95% tegen 98% tegenover partiële nefrectomie en 96% tegen 95% tegenover radicale nefrectomie. Het verschil in totale overlev",
-   "veld": "results[4]"
-  },
-  {
-   "id": "d203caf936",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gepoolde analyse van 17 vergelijkende studies (2449 patiënten): complicaties OR 0,54 (p=0,0001), opname 2,13 dagen korter (p=0,0003), ingreepduur ongeveer 110 m",
-   "veld": "results[5]"
   },
   {
    "id": "362aabd70b",
@@ -12272,15 +12240,6 @@
    "wat": "Samenvatting van 'Long-term outcomes of stereotactic ablative body radiotherapy for primary kidney cancer (T': ['64', '78'] (van 13) niet in het abstract.",
    "veld": "latest[6]",
    "url": "https://doi.org/10.1016/S1470-2045(26)00091-4"
-  },
-  {
-   "id": "4851775dc5",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer': ['14', '24'] (van 7) niet in het abstract.",
-   "veld": "latest[7]",
-   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w"
   },
   {
    "id": "b05621f1ec",

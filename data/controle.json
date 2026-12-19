@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1786,
+  "paren": 1779,
   "nl_en_verschil": 16,
-  "publicaties": 670,
-  "getallen_samenvatting": 3034,
-  "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 355,
-  "regels": 325,
-  "regels_geen_abstract": 127,
-  "regels_bron_onbekend": 106,
+  "publicaties": 674,
+  "getallen_samenvatting": 3041,
+  "niet_herleid_samenvatting": 444,
+  "zonder_abstract": 359,
+  "regels": 317,
+  "regels_geen_abstract": 123,
+  "regels_bron_onbekend": 102,
   "regels_zonder_getal": 28,
   "regels_niet_herleid": 18,
   "regels_geverifieerd": 46
@@ -244,18 +244,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[7]",
-   "titel": "Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer",
-   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w",
-   "niet_in_abstract": [
-    "14",
-    "24"
-   ],
-   "van": 7
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "rcc-ablatie",
    "veld": "latest[8]",
    "titel": "Percutaneous Ablation of T1 Renal Masses: Comparative Local Control and Complications afte",
    "url": "https://doi.org/10.3390/diagnostics13193059",
@@ -295,52 +283,23 @@
    "van": 10
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "rcc-ablatie",
-   "veld": "results[0]",
-   "id": "ff18bbcc4f",
-   "tekst": "cT1a, 5-jaars kankerspecifieke overleving: 96% na RFA (n=180) en 100% na cryoablatie (n=187) tegen 99% na partiële nefrectomie (n=1055). Bij cT1b loopt het uite"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "rcc-ablatie",
-   "veld": "results[2]",
-   "id": "3a7ec80cfb",
-   "tekst": "Populatiestudie van 4310 patiënten van 66 jaar en ouder (T1a): 30-daagse niet-urologische complicaties bij 6% na ablatie tegen 29% na partiële en 30% na radical"
+   "veld": "results[1]",
+   "id": "e821a8e778",
+   "bron": "Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer",
+   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w",
+   "niet_in_abstract": [
+    "19"
+   ],
+   "tekst": "Nierfunctie na SABR: CKD-stadium 4 tot 5 bij 19 van 78 patiënten, sterk afhankelijk van de uitgangsnierfunctie: 2,8% bij CKD-stadium 1 tot 2 tegen 68,8% bij stadium 3b (retrospectief, één centrum; Ali"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "rcc-ablatie",
    "veld": "results[3]",
-   "id": "24d8b53d96",
-   "tekst": "Nierfunctie in dezelfde studie: acuut nierfalen bij minder dan 3% na ablatie tegen 7% en 11% na partiële respectievelijk radicale nefrectomie; nierinsufficiënti"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "rcc-ablatie",
-   "veld": "results[4]",
-   "id": "79abadda2e",
-   "tekst": "5-jaars kankerspecifieke overleving 95% tegen 98% tegenover partiële nefrectomie en 96% tegen 95% tegenover radicale nefrectomie. Het verschil in totale overlev"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "rcc-ablatie",
-   "veld": "results[5]",
-   "id": "1fc445945b",
-   "tekst": "Gepoolde analyse van 17 vergelijkende studies (2449 patiënten): complicaties OR 0,54 (p=0,0001), opname 2,13 dagen korter (p=0,0003), ingreepduur ongeveer 110 m"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "rcc-ablatie",
-   "veld": "results[9]",
-   "id": "469a616b1a",
-   "bron": "Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer",
-   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w",
-   "niet_in_abstract": [
-    "14",
-    "24"
-   ],
-   "tekst": "De keerzijde van SABR is nierfunctieverlies: mediane eGFR-daling 14 ml/min/1,73 m2 en CKD-stadium 4-5 bij 24% van 78 patiënten, waarvan 4 patiënten dialyse nodig hadden (Ali et al., Radiat Oncol 2024)"
+   "id": "73771d5144",
+   "tekst": "Microwave-ablatie bij kwaadaardige niertumoren, meta-analyse van 27 studies (1584 patiënten): technische effectiviteit 96,2%, lokaal recidief 3,2%, ernstige com"
   },
   {
    "soort": "nl_en_getal",
