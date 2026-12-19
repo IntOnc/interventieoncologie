@@ -451,3 +451,11 @@ Veld: `vgl_res` op de kaart (NL en EN), een object met als sleutel de link van d
   waar het bewijs dat niet doet.
 - Hetzelfde `irplus`-accent mag spaarzaam in `results` en `sterk` worden gebruikt, met dezelfde regels.
 - Voorbeeld: `crc-ablatie`.
+
+### Nieuwe opzet bij dun bewijs (voorbeeld: lymfocele)
+- Geen indicaties om op te splitsen? Groepeer de resultaten dan per behandelstap of techniek (bijvoorbeeld "Drainage en sclerotherapie", "Lymfangiografie met embolisatie") en sluit af met "Veiligheid".
+- Zijn er geen studies die de vergelijking zelf maken, dan komen er geen vergelijkingsblokken. Verzin er geen; een niet-gerandomiseerde vergelijking mag als resultaatregel, met "niet gerandomiseerd" erbij.
+- `res_noot` is dan verplicht en benoemt het soort bewijs. De kernboodschap eindigt met dezelfde beperking in één zin.
+- Bij elk getal uit een kleine serie staat de noemer (15 van 16, 30 van 34).
+- Twee voordelen is genoeg als er geen derde te onderbouwen is. `nl_regel` alleen bij een Nederlandse richtlijn of vergoeding.
+- Alternatieven gaan op in "Geschikt" en "Minder geschikt" (wanneer afwachten, wanneer opereren).
