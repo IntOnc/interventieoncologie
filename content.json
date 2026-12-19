@@ -29506,10 +29506,11 @@
      "Ter vergelijking, metastasectomie tegenover SBRT (58 studies, 4787 patienten): 3-jaars lokale controle <b>89,6% tegen 87,8%</b>, 5-jaarsoverleving 37,8% tegen 31,6%, niet significant verschillend (Kretzschmar et al., Clin Transl Radiat Oncol 2025)."
     ],
     "lim": [
-     "Vrijwel alleen retrospectieve single-centerseries met heterogene histologie; geen gerandomiseerde vergelijking met metastasectomie of SBRT.",
-     "De overleving in deze series (mediaan tot 5,4 jaar na de eerste metastase) weerspiegelt sterke selectie (klein volume, lang ziektevrij interval); ze bewijst niet dat lokale behandeling de overleving verlengt.",
+     "Vrijwel alleen retrospectieve single-centerseries met heterogene histologie; geen gerandomiseerde vergelijking met metastasectomie of SBRT. Een prospectieve fase II-studie naar ablatie na stabiele ziekte op chemotherapie stopte na 8 patienten wegens trage inclusie (Hirbe et al., Oncologist 2018).",
+     "De overleving in deze series (mediaan tot 5,4 jaar na de eerste metastase) weerspiegelt sterke selectie (klein volume, lang ziektevrij interval); ze bewijst niet dat lokale behandeling de overleving verlengt. Ook een multicentrische analyse met propensity scores (281 patienten met 1 tot 5 metastasen; HR 0,47 voor overleving na lokale behandeling, vooral chirurgie) kan die selectie niet uitsluiten (Falk et al., Clin Oncol 2015).",
      "Lokale controle daalt duidelijk bij laesies groter dan 1 tot 2 cm.",
      "Na lokale behandeling ontstaan vaak nieuwe metastasen elders (na stereotactische radiotherapie was na 2 jaar slechts 19,4% progressievrij op afstand); herhaalde behandeling of systemische therapie blijft nodig.",
+     "Cryoablatie toegevoegd aan ipilimumab en nivolumab verhoogde de respons niet: objectieve respons 4% volgens RECIST en 11% volgens irRECIST bij 27 evalueerbare patienten met gevorderd weke-delensarcoom (Bui et al., Clin Cancer Res 2023).",
      "Bij longablatie is pneumothorax met drain een veelvoorkomende complicatie (tot ongeveer een kwart van de sessies)."
     ],
     "alts": [
@@ -29643,6 +29644,21 @@
        "t": "C",
        "n": 92
       }
+     ],
+     [
+      "Effect on survival of local ablative treatment of metastases from sarcomas: a study of the French sarcoma group",
+      "Clinical Oncology · 2015",
+      "https://doi.org/10.1016/j.clon.2014.09.010",
+      "<b>Opzet:</b> retrospectieve multicentrische studie van de Franse Sarcoomgroep (2000 tot 2012) bij 281 patienten met 1 tot 5 metastasen van weke-delen- of botsarcoom, van wie 164 lokale behandeling kregen (chirurgie, radiofrequente ablatie of radiotherapie); analyse met propensity scores. <b>Resultaten:</b> mediane follow-up 25,7 maanden; mediane totale overleving 45,3 maanden (95% BI 34 tot 73) na lokale behandeling tegen 12,6 maanden (95% BI 9,33 tot 22,9) zonder, HR 0,47 (95% BI 0,29 tot 0,78; p<0,001); ook bij een solitaire metastase HR 0,48. <b>Conclusie:</b> lokale behandeling ging samen met een langere overleving, het duidelijkst na chirurgie; het effect van ablatie is niet apart gekwantificeerd, en ook met propensity scores blijft selectie (wie lokaal behandelbaar is) een waarschijnlijke deelverklaring.",
+      201501,
+      "Falk et al.",
+      {
+       "d": "retro",
+       "n": 281,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "latest": [
@@ -29709,6 +29725,34 @@
        "t": "B",
        "n": 138
       }
+     ],
+     [
+      "Monitoring Sarcoma Response to Immune Checkpoint Inhibition and Local Cryotherapy with Circulating Tumor DNA Analysis",
+      "Clinical Cancer Research · 2023",
+      "https://doi.org/10.1158/1078-0432.ccr-23-0250",
+      "<b>Opzet:</b> fase II-studie bij 30 patienten met niet-resectabel of gemetastaseerd weke-delensarcoom: ipilimumab en nivolumab, met cryoablatie tussen cyclus 1 en 2; primair eindpunt objectieve respons na 14 weken; deze publicatie analyseert vooral circulerend tumor-DNA (ctDNA). <b>Resultaten:</b> bij 27 evalueerbare patienten objectieve respons 4% volgens RECIST en 11% volgens irRECIST; mediane progressievrije overleving 2,7 en totale overleving 12,0 maanden; ctDNA steeg na cryoablatie bij 90% van de patienten; geen nieuwe veiligheidssignalen. <b>Conclusie:</b> cryoablatie verhoogde de respons op immunotherapie niet; een negatief resultaat voor het idee dat ablatie de werking van immunotherapie versterkt.",
+      202301,
+      "Bui et al.",
+      {
+       "d": "prosp",
+       "n": 30,
+       "cmp": 0,
+       "t": "C"
+      }
+     ],
+     [
+      "A Phase II Study of Tumor Ablation in Patients with Metastatic Sarcoma Stable on Chemotherapy",
+      "The Oncologist · 2018",
+      "https://doi.org/10.1634/theoncologist.2017-0536",
+      "<b>Opzet:</b> prospectieve fase II-studie (een arm) bij gemetastaseerd sarcoom dat stabiel was na zes cycli chemotherapie: ablatie van de resterende ziekte (long en retroperitoneum, tot 3 laesies per sessie), daarna alleen controle zonder verdere therapie; vroegtijdig gestopt wegens trage inclusie, 8 patienten. <b>Resultaten:</b> progressievrij na 3 maanden 75%; mediane progressievrije overleving 19,74 maanden; mediane totale overleving niet bereikt. <b>Conclusie:</b> prospectief signaal dat ablatie als consolidatie na chemotherapie een therapievrij interval kan geven; met 8 patienten alleen hypothesevormend.",
+      201801,
+      "Hirbe et al.",
+      {
+       "d": "prosp",
+       "n": 8,
+       "cmp": 0,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -29747,10 +29791,11 @@
      "For comparison, metastasectomy versus SBRT (58 studies, 4787 patients): 3-year local control <b>89.6% vs 87.8%</b>, 5-year survival 37.8% vs 31.6%, not significantly different (Kretzschmar et al., Clin Transl Radiat Oncol 2025)."
     ],
     "lim": [
-     "Almost only retrospective single-centre series with heterogeneous histology; no randomised comparison with metastasectomy or SBRT.",
-     "Survival in these series (median up to 5.4 years after first metastasis) reflects strong selection (low volume, long disease-free interval); it does not prove that local treatment prolongs survival.",
+     "Almost only retrospective single-centre series with heterogeneous histology; no randomised comparison with metastasectomy or SBRT. A prospective phase II trial of ablation after stable disease on chemotherapy closed after 8 patients because of slow accrual (Hirbe et al., Oncologist 2018).",
+     "Survival in these series (median up to 5.4 years after first metastasis) reflects strong selection (low volume, long disease-free interval); it does not prove that local treatment prolongs survival. Even a multicentre propensity score analysis (281 patients with 1 to 5 metastases; HR 0.47 for survival after local treatment, mostly surgery) cannot exclude that selection (Falk et al., Clin Oncol 2015).",
      "Local control drops clearly for lesions larger than 1 to 2 cm.",
      "New metastases elsewhere are common after local treatment (after stereotactic radiotherapy only 19.4% were free of distant progression at 2 years); repeat treatment or systemic therapy remains necessary.",
+     "Adding cryoablation to ipilimumab and nivolumab did not increase response: objective response 4% by RECIST and 11% by irRECIST in 27 evaluable patients with advanced soft tissue sarcoma (Bui et al., Clin Cancer Res 2023).",
      "In lung ablation, pneumothorax requiring a drain is a common complication (up to about a quarter of sessions)."
     ],
     "alts": [
@@ -29884,6 +29929,21 @@
        "t": "C",
        "n": 92
       }
+     ],
+     [
+      "Effect on survival of local ablative treatment of metastases from sarcomas: a study of the French sarcoma group",
+      "Clinical Oncology · 2015",
+      "https://doi.org/10.1016/j.clon.2014.09.010",
+      "<b>Design:</b> retrospective multicentre study of the French Sarcoma Group (2000 to 2012) in 281 patients with 1 to 5 metastases of soft tissue or bone sarcoma, 164 of whom received local treatment (surgery, radiofrequency ablation or radiotherapy); propensity score analysis. <b>Results:</b> median follow-up 25.7 months; median overall survival 45.3 months (95% CI 34 to 73) after local treatment versus 12.6 months (95% CI 9.33 to 22.9) without, HR 0.47 (95% CI 0.29 to 0.78; p<0.001); also for a single metastasis HR 0.48. <b>Conclusion:</b> local treatment was associated with longer survival, most clearly after surgery; the effect of ablation was not quantified separately, and even with propensity scores selection (who is amenable to local treatment) remains a likely partial explanation.",
+      201501,
+      "Falk et al.",
+      {
+       "d": "retro",
+       "n": 281,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "latest": [
@@ -29949,6 +30009,34 @@
        "d": "retro",
        "t": "B",
        "n": 138
+      }
+     ],
+     [
+      "Monitoring Sarcoma Response to Immune Checkpoint Inhibition and Local Cryotherapy with Circulating Tumor DNA Analysis",
+      "Clinical Cancer Research · 2023",
+      "https://doi.org/10.1158/1078-0432.ccr-23-0250",
+      "<b>Design:</b> phase II trial in 30 patients with unresectable or metastatic soft tissue sarcoma: ipilimumab and nivolumab, with cryoablation between cycles 1 and 2; primary endpoint objective response at 14 weeks; this publication mainly analyses circulating tumour DNA (ctDNA). <b>Results:</b> in 27 evaluable patients objective response 4% by RECIST and 11% by irRECIST; median progression-free survival 2.7 and overall survival 12.0 months; ctDNA rose after cryoablation in 90% of patients; no new safety signals. <b>Conclusion:</b> cryoablation did not increase the response to immunotherapy; a negative result for the idea that ablation enhances the effect of immunotherapy.",
+      202301,
+      "Bui et al.",
+      {
+       "d": "prosp",
+       "n": 30,
+       "cmp": 0,
+       "t": "C"
+      }
+     ],
+     [
+      "A Phase II Study of Tumor Ablation in Patients with Metastatic Sarcoma Stable on Chemotherapy",
+      "The Oncologist · 2018",
+      "https://doi.org/10.1634/theoncologist.2017-0536",
+      "<b>Design:</b> prospective single-arm phase II trial in metastatic sarcoma stable after six cycles of chemotherapy: ablation of residual disease (lung and retroperitoneum, up to 3 lesions per session), followed by surveillance without further therapy; terminated early because of slow accrual, 8 patients. <b>Results:</b> 3-month progression-free rate 75%; median progression-free survival 19.74 months; median overall survival not reached. <b>Conclusion:</b> prospective signal that ablation as consolidation after chemotherapy can provide a treatment-free interval; with 8 patients hypothesis-generating only.",
+      201801,
+      "Hirbe et al.",
+      {
+       "d": "prosp",
+       "n": 8,
+       "cmp": 0,
+       "t": "C"
       }
      ]
     ],
@@ -32931,7 +33019,8 @@
   "Insights into Imaging": "Insights Imaging",
   "Health Technology Assessment": "Health Technol Assess",
   "Pediatric Radiology": "Pediatr Radiol",
-  "Journal of Korean Medical Science": "J Korean Med Sci"
+  "Journal of Korean Medical Science": "J Korean Med Sci",
+  "Clinical Cancer Research": "Clin Cancer Res"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
