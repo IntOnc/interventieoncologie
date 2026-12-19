@@ -3888,6 +3888,21 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Surgery versus intra-arterial therapy for neuroendocrine liver metastasis: a multicenter international analysis",
+      "Annals of Surgical Oncology · 2011",
+      "https://doi.org/10.1245/s10434-011-1832-y",
+      "<b>Opzet:</b> internationale retrospectieve analyse uit negen hepatobiliaire centra (1985 tot 2010) van 753 patiënten met NET-levermetastasen: chirurgie (339) tegenover intra-arteriële therapie (414), met regressiemodellen en propensity score matching. Meestal een primaire tumor in de pancreas (32%) of dunne darm (27%); 47% had een hormonaal actieve tumor. <b>Resultaten:</b> de groepen verschilden duidelijk: hormonaal actieve tumoren 28% na chirurgie tegen 48% na intra-arteriële therapie, levertumorlast boven 25% bij 52% tegen 76%. Bij asymptomatische patiënten met meer dan 25% leverbetrokkenheid was er geen verschil in langetermijnuitkomst tussen chirurgie en intra-arteriële therapie (p=0,78). Volgens de auteurs hadden juist deze patiënten het minst baat bij chirurgie; zij reserveren chirurgie voor laag tumorvolume of symptomatische ziekte met hoog volume. <b>Kanttekening:</b> niet gerandomiseerd en verzameld van 1985 tot 2010, met wisselende technieken; het abstract splitst intra-arteriële therapie niet uit naar embolisatie, chemo-embolisatie of radio-embolisatie, en matching corrigeert alleen voor gemeten factoren.",
+      201112,
+      null,
+      {
+       "d": "retro",
+       "n": 753,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -3961,7 +3976,7 @@
      "tace|tae": "In de gerandomiseerde RETNET-trial gaven TAE en cTACE een gelijke lever-progressievrije overleving (HR 1,40; p=0,234), met meer majeure complicaties na TAE (44% tegen 29%). Maire et al. (26 patiënten) en een meta-analyse van 8 studies (Tai et al.) vonden geen overlevingsverschil. Gecorrigeerde cohorten wijzen op langere progressievrije overleving na chemo-embolisatie (HPB 2024; Védie et al.).",
      "tace|tare": "Er is geen gerandomiseerde vergelijking. Een meta-analyse van 6 cohorten vond een betere overleving na chemo-embolisatie (OR 1,92; p=0,014), zonder verschil in lever-progressievrije overleving of majeure complicaties (Ngo et al.). Een multi-institutioneel cohort vond geen overlevingsverschil, wel meer ziektecontrole na chemo-embolisatie en vaker poliklinische behandeling na radio-embolisatie (J Am Coll Surg 2020).",
      "tae|tare": "In een gerandomiseerde pilot (11 patiënten) had na 3 maanden iedereen na TAE een partiële respons en niemand na radio-embolisatie (p=0,0022); na 6 maanden was het verschil niet significant (Elf et al.). Dit berust op één studie.",
-     "tae|chirurgie": "Een retrospectieve, gewogen studie uit één centrum (78 patiënten) vond een langere progressievrije overleving met chirurgische debulking eerst dan met embolisatie eerst: 13 tegen 9 maanden (p=0,003). De embolisatiegroep had vaker Ki-67 boven 20% en meer tumorlast (Lu et al.). Dit berust op één studie."
+     "tae|chirurgie": "Er is geen gerandomiseerde vergelijking. Een gewogen studie uit één centrum (78 patiënten) vond een langere progressievrije overleving met chirurgische debulking eerst dan met embolisatie eerst: 13 tegen 9 maanden (p=0,003; Lu et al.). Een multicentrische gematchte analyse (753 patiënten) vond bij asymptomatische patiënten met meer dan 25% leverbetrokkenheid geen verschil in langetermijnuitkomst (p=0,78; Ann Surg Oncol 2011)."
     },
     "vgl_res": {
      "jvir.org/article/s1051-0443(25)00027-2/fulltext": "Lever-progressievrije overleving niet verschillend (HR 1,40; 95% BI 0,80 tot 2,46; p=0,234); majeure complicaties 44% na TAE tegen 29% na cTACE; DEB-TACE gestopt (40% ernstige bijwerkingen).",
@@ -3975,7 +3990,8 @@
      "doi.org/10.1007/s00268-017-4324-9": "Partiële respons na 3 maanden 5 van 5 na TAE tegen 0 van 6 na radio-embolisatie (p=0,0022); na 6 maanden 80% tegen 33%, niet significant.",
      "doi.org/10.1016/j.surg.2026.110594": "Gewogen mediane progressievrije overleving 9 maanden met embolisatie eerst tegen 13 maanden met chirurgie eerst (p=0,003); serotonine daalde alleen na chirurgie.",
      "doi.org/10.1007/s00330-017-4856-2": "Mediane overleving 33,8 maanden na cTACE tegen 23,6 maanden na radio-embolisatie (multivariabel p=0,02) en 21,7 maanden na DEB-TACE (p<0,01); veiligheid vergelijkbaar.",
-     "doi.org/10.1007/s00270-016-1478-z": "Totale overleving: HR 2,1 voor radio-embolisatie tegen cTACE (p=0,02), na propensity-weging HR 1,8 (p=0,11); geen verschil in lever-progressievrije overleving; TAE niet verschillend van cTACE."
+     "doi.org/10.1007/s00270-016-1478-z": "Totale overleving: HR 2,1 voor radio-embolisatie tegen cTACE (p=0,02), na propensity-weging HR 1,8 (p=0,11); geen verschil in lever-progressievrije overleving; TAE niet verschillend van cTACE.",
+     "doi.org/10.1245/s10434-011-1832-y": "Bij asymptomatische patiënten met meer dan 25% leverbetrokkenheid geen verschil in langetermijnuitkomst tussen chirurgie en intra-arteriële therapie (p=0,78); de auteurs reserveren chirurgie voor laag tumorvolume of symptomatische ziekte."
     },
     "res_groepen": [
      {
@@ -4000,9 +4016,10 @@
       ],
       "vgl_sam": {
        "tae|chirurgie": {
-        "k": "Langere progressievrije overleving met chirurgische debulking eerst dan met embolisatie eerst; retrospectief, één centrum.",
+        "k": "Geen gerandomiseerde vergelijking: in een kleine gewogen studie langere progressievrije overleving met chirurgie eerst, in een grote multicentrische gematchte analyse geen verschil bij asymptomatische patiënten met veel leverziekte.",
+        "o": "Geen verschil in langetermijnuitkomst tussen chirurgie en intra-arteriële therapie bij asymptomatische patiënten met meer dan 25% leverbetrokkenheid (p=0,78; 753 patiënten uit negen centra, Ann Surg Oncol 2011).",
         "p": "Gewogen mediaan 13 maanden (95% BI 12 tot 19) met chirurgie alleen of eerst, tegen 9 maanden (95% BI 5 tot 30) met embolisatie alleen of eerst (p=0,003; Lu et al., Surgery 2026).",
-        "n": "Eén retrospectieve studie (78 patiënten) met weging; de embolisatiegroep had vaker Ki-67 boven 20% en meer tumorlast, dus selectie op resectabiliteit blijft waarschijnlijk."
+        "n": "Twee retrospectieve studies met weging of propensity matching (78 en 753 patiënten); de embolisatiegroepen hadden meer tumorlast, dus selectie op resectabiliteit blijft waarschijnlijk."
        },
        "tace|tae": {
         "k": "Geen verschil in lever-progressievrije overleving of overleving in twee gerandomiseerde trials, maar meer majeure complicaties na TAE in RETNET; gecorrigeerde cohorten wijzen op langere progressievrije overleving na chemo-embolisatie.",
@@ -4094,7 +4111,8 @@
      "pubmed.ncbi.nlm.nih.gov/32032719": "tare",
      "doi.org/10.1007/s00268-017-4324-9": "tare",
      "doi.org/10.1007/s00330-017-4856-2": "tare",
-     "doi.org/10.1007/s00270-016-1478-z": "tare"
+     "doi.org/10.1007/s00270-016-1478-z": "tare",
+     "doi.org/10.1245/s10434-011-1832-y": "tae"
     },
     "res_noot": "RETNET is tot nu toe alleen als congresabstract verschenen; de vergelijkingen met radio-embolisatie en chirurgie komen uit niet-gerandomiseerde studies. Een gerandomiseerde vergelijking met PRRT of systemische therapie ontbreekt."
    },
@@ -4511,6 +4529,21 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Surgery versus intra-arterial therapy for neuroendocrine liver metastasis: a multicenter international analysis",
+      "Annals of Surgical Oncology · 2011",
+      "https://doi.org/10.1245/s10434-011-1832-y",
+      "<b>Design:</b> international retrospective analysis from nine hepatobiliary centres (1985 to 2010) of 753 patients with NET liver metastases: surgery (339) versus intra-arterial therapy (414), with regression modelling and propensity score matching. Most primary tumours were pancreatic (32%) or small bowel (27%); 47% had a hormonally active tumour. <b>Results:</b> the groups differed clearly: hormonally active tumours 28% after surgery versus 48% after intra-arterial therapy, hepatic tumour burden above 25% in 52% versus 76%. In asymptomatic patients with more than 25% liver involvement there was no difference in long-term outcome between surgery and intra-arterial therapy (p=0.78). According to the authors these patients benefited least from surgery; they reserve surgery for low-volume disease or symptomatic high-volume disease. <b>Caveat:</b> not randomised and collected from 1985 to 2010 with varying techniques; the abstract does not split intra-arterial therapy into embolisation, chemoembolisation or radioembolisation, and matching only corrects for measured factors.",
+      201112,
+      null,
+      {
+       "d": "retro",
+       "n": 753,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -4584,7 +4617,7 @@
      "tace|tae": "In the randomised RETNET trial, TAE and cTACE gave equal hepatic progression-free survival (HR 1.40; p=0.234), with more major complications after TAE (44% versus 29%). Maire et al. (26 patients) and a meta-analysis of 8 studies (Tai et al.) found no survival difference. Adjusted cohorts suggest longer progression-free survival after chemoembolisation (HPB 2024; Védie et al.).",
      "tace|tare": "There is no randomised comparison. A meta-analysis of 6 cohorts found better survival after chemoembolisation (OR 1.92; p=0.014), with no difference in hepatic progression-free survival or major complications (Ngo et al.). A multi-institutional cohort found no survival difference, but more disease control after chemoembolisation and more outpatient treatment after radioembolisation (J Am Coll Surg 2020).",
      "tae|tare": "In a randomised pilot (11 patients), everyone had a partial response at 3 months after TAE and no one after radioembolisation (p=0.0022); at 6 months the difference was not significant (Elf et al.). This rests on one study.",
-     "tae|chirurgie": "A retrospective, weighted single-centre study (78 patients) found longer progression-free survival with surgical debulking first than with embolisation first: 13 versus 9 months (p=0.003). The embolisation group more often had Ki-67 above 20% and more tumour burden (Lu et al.). This rests on one study."
+     "tae|chirurgie": "There is no randomised comparison. A weighted single-centre study (78 patients) found longer progression-free survival with surgical debulking first than with embolisation first: 13 versus 9 months (p=0.003; Lu et al.). A multicentre matched analysis (753 patients) found no difference in long-term outcome in asymptomatic patients with more than 25% liver involvement (p=0.78; Ann Surg Oncol 2011)."
     },
     "vgl_res": {
      "jvir.org/article/s1051-0443(25)00027-2/fulltext": "Hepatic progression-free survival not different (HR 1.40; 95% CI 0.80 to 2.46; p=0.234); major complications 44% after TAE versus 29% after cTACE; DEB-TACE stopped (40% serious adverse events).",
@@ -4598,7 +4631,8 @@
      "doi.org/10.1007/s00268-017-4324-9": "Partial response at 3 months 5 of 5 after TAE versus 0 of 6 after radioembolisation (p=0.0022); at 6 months 80% versus 33%, not significant.",
      "doi.org/10.1016/j.surg.2026.110594": "Weighted median progression-free survival 9 months with embolisation first versus 13 months with surgery first (p=0.003); serotonin fell only after surgery.",
      "doi.org/10.1007/s00330-017-4856-2": "Median survival 33.8 months after cTACE versus 23.6 months after radioembolisation (multivariable p=0.02) and 21.7 months after DEB-TACE (p<0.01); safety comparable.",
-     "doi.org/10.1007/s00270-016-1478-z": "Overall survival: HR 2.1 for radioembolisation versus cTACE (p=0.02), after propensity weighting HR 1.8 (p=0.11); no difference in hepatic progression-free survival; TAE not different from cTACE."
+     "doi.org/10.1007/s00270-016-1478-z": "Overall survival: HR 2.1 for radioembolisation versus cTACE (p=0.02), after propensity weighting HR 1.8 (p=0.11); no difference in hepatic progression-free survival; TAE not different from cTACE.",
+     "doi.org/10.1245/s10434-011-1832-y": "In asymptomatic patients with more than 25% liver involvement no difference in long-term outcome between surgery and intra-arterial therapy (p=0.78); the authors reserve surgery for low-volume or symptomatic disease."
     },
     "res_groepen": [
      {
@@ -4623,9 +4657,10 @@
       ],
       "vgl_sam": {
        "tae|chirurgie": {
-        "k": "Longer progression-free survival with surgical debulking first than with embolisation first; retrospective, single centre.",
+        "k": "No randomised comparison: in a small weighted study longer progression-free survival with surgery first, in a large multicentre matched analysis no difference in asymptomatic patients with extensive liver disease.",
+        "o": "No difference in long-term outcome between surgery and intra-arterial therapy in asymptomatic patients with more than 25% liver involvement (p=0.78; 753 patients from nine centres, Ann Surg Oncol 2011).",
         "p": "Weighted median 13 months (95% CI 12 to 19) with surgery only or first, versus 9 months (95% CI 5 to 30) with embolisation only or first (p=0.003; Lu et al., Surgery 2026).",
-        "n": "One retrospective study (78 patients) with weighting; the embolisation group more often had Ki-67 above 20% and more tumour burden, so selection by resectability remains likely."
+        "n": "Two retrospective studies with weighting or propensity matching (78 and 753 patients); the embolisation groups had more tumour burden, so selection by resectability remains likely."
        },
        "tace|tae": {
         "k": "No difference in hepatic progression-free survival or survival in two randomised trials, but more major complications after TAE in RETNET; adjusted cohorts suggest longer progression-free survival after chemoembolisation.",
@@ -4717,7 +4752,8 @@
      "pubmed.ncbi.nlm.nih.gov/32032719": "tare",
      "doi.org/10.1007/s00268-017-4324-9": "tare",
      "doi.org/10.1007/s00330-017-4856-2": "tare",
-     "doi.org/10.1007/s00270-016-1478-z": "tare"
+     "doi.org/10.1007/s00270-016-1478-z": "tare",
+     "doi.org/10.1245/s10434-011-1832-y": "tae"
     },
     "res_noot": "RETNET has so far appeared only as a conference abstract; the comparisons with radioembolisation and surgery come from non-randomised studies. A randomised comparison with PRRT or systemic therapy is lacking."
    }
