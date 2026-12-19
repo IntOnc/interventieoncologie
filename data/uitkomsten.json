@@ -9021,12 +9021,12 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "af28f38cc6",
+   "id": "b39060364e",
    "kaart": "gastrostomie",
    "regel": 9,
-   "tekst_nl": "Symptoomverlichting is de sterkste uitkomst: verlichting van misselijkheid en braken bij 77 tot 92%, consistent over de radiologische, endoscopische en transoesofageale route. In een transoesofageale serie daalde de prevalentie van misselijkheid van 87,2% naar 8,5% en van braken naar 4,3%.",
-   "tekst_en": "Symptom relief is the strongest outcome: relief of nausea and vomiting in 77 to 92%, consistent across the radiological, endoscopic and transoesophageal routes. In one transoesophageal series the prevalence of nausea fell from 87.2% to 8.5% and of vomiting to 4.3%.",
-   "soort": "overig",
+   "tekst_nl": "Symptoomverlichting is de sterkste uitkomst: verlichting van misselijkheid en braken bij 77 tot 92%, consistent over de radiologische, endoscopische en transoesofageale route. In een transoesofageale serie daalde de prevalentie van misselijkheid van 87,2% naar 8,5% en van braken naar 4,3%. In een gerandomiseerde trial (40 patiënten) gaf PTEG minder klachten en een betere kwaliteit van leven dan een neusmaagsonde (EQ-5D p=0,0036; Support Care Cancer 2020).",
+   "tekst_en": "Symptom relief is the strongest outcome: relief of nausea and vomiting in 77 to 92%, consistent across the radiological, endoscopic and transoesophageal routes. In one transoesophageal series the prevalence of nausea fell from 87.2% to 8.5% and of vomiting to 4.3%. In a randomised trial (40 patients) PTEG gave fewer symptoms and better quality of life than a nasogastric tube (EQ-5D p=0.0036; Support Care Cancer 2020).",
+   "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
     "77",
@@ -9037,7 +9037,8 @@
     "92",
     "87.2",
     "8.5",
-    "4.3"
+    "4.3",
+    "40"
    ],
    "status": "bron_onbekend"
   },
@@ -9778,12 +9779,12 @@
    "status": "geverifieerd"
   },
   {
-   "id": "4202581b95",
+   "id": "8641591f63",
    "kaart": "bot-consolidatie",
    "regel": 8,
-   "tekst_nl": "Cement met of zonder fixatie, proximaal femur (40 patiënten, prospectief, niet gerandomiseerd): goede tot uitstekende pijnverlichting bij 89% met fixatie tegen 57% met cement alleen (p=0,034) (Tian et al., Cardiovasc Intervent Radiol 2015).",
-   "tekst_en": "Cement with or without fixation, proximal femur (40 patients, prospective, not randomised): good to excellent pain relief in 89% with fixation versus 57% with cement alone (p=0.034) (Tian et al., Cardiovasc Intervent Radiol 2015).",
-   "soort": "pijn",
+   "tekst_nl": "Cement met of zonder fixatie, proximaal femur (40 patiënten, prospectief, niet gerandomiseerd): goede tot uitstekende pijnverlichting bij 89% met fixatie tegen 57% met cement alleen (p=0,034) (Tian et al., Cardiovasc Intervent Radiol 2015). Een systematische review (12 studies, 343 patiënten) vond daarentegen geen verschil in pijnvermindering (p=0,41) of latere fracturen (7% zonder en 5% met fixatie; p=0,4), wel majeure systemische complicaties bij 4% na augmentatie (Injury 2020).",
+   "tekst_en": "Cement with or without fixation, proximal femur (40 patients, prospective, not randomised): good to excellent pain relief in 89% with fixation versus 57% with cement alone (p=0.034) (Tian et al., Cardiovasc Intervent Radiol 2015). A systematic review (12 studies, 343 patients), by contrast, found no difference in pain relief (p=0.41) or subsequent fractures (7% without and 5% with fixation; p=0.4), but major systemic complications in 4% after augmentation (Injury 2020).",
+   "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
     "89"
@@ -9792,7 +9793,14 @@
     "40",
     "89",
     "57",
-    "0034"
+    "0034",
+    "12",
+    "343",
+    "0.41",
+    "7",
+    "5",
+    "0.4",
+    "4"
    ],
    "bron": {
     "sleutel": "doi.org/10.1007/s00270-015-1133-0",
