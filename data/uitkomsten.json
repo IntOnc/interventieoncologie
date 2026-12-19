@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 44,
-  "bron_onbekend": 91,
+  "geen_abstract": 47,
+  "bron_onbekend": 89,
   "zonder_getal": 16,
-  "geverifieerd": 121,
+  "geverifieerd": 120,
   "niet_herleid": 47
  },
  "records": [
@@ -1350,17 +1350,19 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "fc21e20c2c",
+   "id": "0972af4e92",
    "kaart": "hcc-ablatie",
    "regel": 14,
-   "tekst_nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patienten, RFA of microwave, tot drie tumoren van 5 cm of kleiner) majeure complicaties (SIR-graad C tot E) bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde 90-dagenmortaliteit bij 1 van de 4149 patienten, zonder verschil tussen RFA en microwave (3,21% tegen 2,65%; p=0,41) (Doppelt et al., Radiology 2026).",
-   "tekst_en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave, up to three tumours of 5 cm or smaller) major adverse events (SIR grade C to E) in 3.0% (95% CI 2.50 to 3.67) and 90-day procedure-related mortality in 1 of 4149 patients, with no difference between RFA and microwave (3.21% versus 2.65%; p=0.41) (Doppelt et al., Radiology 2026).",
+   "tekst_nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patienten, RFA of microwave, tot drie tumoren van 5 cm of kleiner) majeure complicaties (SIR-graad C tot E) bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde 90-dagenmortaliteit bij 1 van de 4149 patienten, zonder verschil tussen RFA en microwave (3,21% tegen 2,65%; p=0,41) (Doppelt et al., Radiology 2026). In het Duits-Oostenrijkse DeGIR-register (7228 leverablaties, HCC en metastasen) waren complicaties wel vaker na microwave dan na RFA (4,0% tegen 0,9%; p<0,0001), bij een hoger technisch succes (93,9% tegen 87,3%) (Zensen et al., Eur Radiol 2023).",
+   "tekst_en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave, up to three tumours of 5 cm or smaller) major adverse events (SIR grade C to E) in 3.0% (95% CI 2.50 to 3.67) and 90-day procedure-related mortality in 1 of 4149 patients, with no difference between RFA and microwave (3.21% versus 2.65%; p=0.41) (Doppelt et al., Radiology 2026). In the German-Austrian DeGIR registry (7228 liver ablations, HCC and metastases) complications were more frequent after microwave than after RFA (4.0% versus 0.9%; p<0.0001), with higher technical success (93.9% versus 87.3%) (Zensen et al., Eur Radiol 2023).",
    "soort": "veiligheid",
    "tijdstip": [
     "90-dagen"
    ],
    "kerngetallen": [
-    "3"
+    "3",
+    "4",
+    "0.9"
    ],
    "getallen": [
     "49",
@@ -1375,18 +1377,23 @@
     "4149",
     "3.21",
     "2.65",
-    "0.41"
+    "0.41",
+    "7228",
+    "4",
+    "0.9",
+    "0.0001",
+    "93.9",
+    "87.3"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1148/radiol.251517",
-    "url": "https://doi.org/10.1148/radiol.251517",
-    "titel": "The Safety Standards for Liver Percutaneous Thermal Ablation: A Meta-Analysis of Adverse Events over 15 Years",
+    "sleutel": "doi.org/10.1007/s00330-023-10412-w",
+    "url": "https://doi.org/10.1007/s00330-023-10412-w",
+    "titel": "Current use of percutaneous image-guided tumor ablation for the therapy of liver tumors: lessons learned from the registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (DeGIR) 2018-2022",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 4149
+    "opzet": "prosp",
+    "n": 7228
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "ad7a3d291e",
@@ -5539,18 +5546,19 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "53bcf0394c",
+   "id": "8aecdb9415",
    "kaart": "effusie-drainage",
    "regel": 2,
-   "tekst_nl": "De keerzijde: in TIME2 had 40% van de katheterpatiënten een bijwerking tegen 13% na talk (OR 4,70; 95% BI 1,75-12,60; p=0,002). In een meta-analyse van 4 RCT's (403 patiënten) was het pleurodesepercentage 56,4% tegen 88,0% (RR 1,56 in het voordeel van talk), met cellulitis (RR 0,14) en verstopping (RR 0,11) vaker bij de katheter, terwijl herhaalde ingrepen juist vaker nodig waren na talk (RR 3,24). Geen verschil in mortaliteit op 3 of 12 maanden.",
-   "tekst_en": "The trade-off: in TIME2, 40% of catheter patients had an adverse event versus 13% after talc (OR 4.70; 95% CI 1.75-12.60; p=0.002). In a meta-analysis of 4 RCTs (403 patients) the pleurodesis rate was 56.4% versus 88.0% (RR 1.56 favouring talc), with cellulitis (RR 0.14) and blockage (RR 0.11) more frequent with the catheter, while repeat procedures were more often needed after talc (RR 3.24). No difference in mortality at 3 or 12 months.",
+   "tekst_nl": "De keerzijde: in TIME2 had 40% van de katheterpatiënten een bijwerking tegen 13% na talk (OR 4,70; 95% BI 1,75-12,60; p=0,002). In een meta-analyse van 4 RCT's (403 patiënten) was het pleurodesepercentage 56,4% tegen 88,0% (RR 1,56 in het voordeel van talk), met cellulitis (RR 0,14) en verstopping (RR 0,11) vaker bij de katheter, terwijl herhaalde ingrepen juist vaker nodig waren na talk (RR 3,24). Geen verschil in mortaliteit op 3 of 12 maanden. In de meta-analyse voor de ATS-richtlijn (5 RCT's, 545 patiënten) waren herhaalde pleurale ingrepen minder vaak nodig met de katheter (RR 0,32; 95% BI 0,18 tot 0,55) en was cellulitis vaker (RR 5,83; 95% BI 1,56 tot 21,8), zonder verschil in overleving of kortademigheid (Ann Am Thorac Soc 2019).",
+   "tekst_en": "The trade-off: in TIME2, 40% of catheter patients had an adverse event versus 13% after talc (OR 4.70; 95% CI 1.75-12.60; p=0.002). In a meta-analysis of 4 RCTs (403 patients) the pleurodesis rate was 56.4% versus 88.0% (RR 1.56 favouring talc), with cellulitis (RR 0.14) and blockage (RR 0.11) more frequent with the catheter, while repeat procedures were more often needed after talc (RR 3.24). No difference in mortality at 3 or 12 months. In the meta-analysis for the ATS guideline (5 RCTs, 545 patients) repeat pleural interventions were less often needed with the catheter (RR 0.32; 95% CI 0.18 to 0.55) and cellulitis was more frequent (RR 5.83; 95% CI 1.56 to 21.8), with no difference in survival or breathlessness (Ann Am Thorac Soc 2019).",
    "soort": "veiligheid",
    "tijdstip": [
     "12 maanden"
    ],
    "kerngetallen": [
     "56.4",
-    "88"
+    "88",
+    "0.32"
    ],
    "getallen": [
     "40",
@@ -5569,21 +5577,33 @@
     "0.11",
     "3.24",
     "3",
-    "12"
+    "12",
+    "5",
+    "545",
+    "0.32",
+    "95",
+    "0.18",
+    "0.55",
+    "5.83",
+    "95",
+    "1.56",
+    "21.8"
    ],
    "status": "bron_onbekend"
   },
   {
-   "id": "f8d6bd212a",
+   "id": "b344ba9497",
    "kaart": "effusie-drainage",
    "regel": 3,
-   "tekst_nl": "Talk via de katheter maakt verwijdering vaker mogelijk: pleurodese op dag 35 bij 43% tegen 23% met placebo (HR 2,20; 95% BI 1,23-3,92; p=0,008) (IPC-PLUS, NEJM 2018).",
-   "tekst_en": "Talc through the catheter makes removal more often possible: pleurodesis at day 35 in 43% versus 23% with placebo (HR 2.20; 95% CI 1.23-3.92; p=0.008) (IPC-PLUS, NEJM 2018).",
-   "soort": "overig",
+   "tekst_nl": "Talk via de katheter maakt verwijdering vaker mogelijk: pleurodese op dag 35 bij 43% tegen 23% met placebo (HR 2,20; 95% BI 1,23-3,92; p=0,008) (IPC-PLUS, NEJM 2018). Dagelijks draineren doet dat ook: autopleurodese bij 47% tegen 24% met drainage om de dag (p=0,003; ASAP, RCT, 149 patiënten, Am J Respir Crit Care Med 2017).",
+   "tekst_en": "Talc through the catheter makes removal more often possible: pleurodesis at day 35 in 43% versus 23% with placebo (HR 2.20; 95% CI 1.23-3.92; p=0.008) (IPC-PLUS, NEJM 2018). Daily drainage does so too: autopleurodesis in 47% versus 24% with every other day drainage (p=0.003; ASAP, RCT, 149 patients, Am J Respir Crit Care Med 2017).",
+   "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
     "43",
-    "23"
+    "23",
+    "47",
+    "24"
    ],
    "getallen": [
     "35",
@@ -5593,16 +5613,26 @@
     "95",
     "1.23",
     "3.92",
-    "0008"
+    "0008",
+    "47",
+    "24"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1164/rccm.201607-1404oc",
+    "url": "https://doi.org/10.1164/rccm.201607-1404OC",
+    "titel": "Randomized Trial of Pleural Fluid Drainage Frequency in Patients with Malignant Pleural Effusions. The ASAP Trial",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 149
+   },
+   "status": "geen_abstract"
   },
   {
-   "id": "082437deab",
+   "id": "9be0e837d0",
    "kaart": "effusie-drainage",
    "regel": 4,
-   "tekst_nl": "Maligne ascites, technisch succes: 100% in vier onafhankelijke cohorten (137, 57, 51 en 56 patiënten).",
-   "tekst_en": "Malignant ascites, technical success: 100% in four independent cohorts (137, 57, 51 and 56 patients).",
+   "tekst_nl": "Maligne ascites, technisch succes: 100% in vier onafhankelijke cohorten (137, 57, 51 en 56 patiënten). In een prospectief cohort met Tenckhoff-katheter (50 patiënten) was dat 98% (Palliat Support Care 2019).",
+   "tekst_en": "Malignant ascites, technical success: 100% in four independent cohorts (137, 57, 51 and 56 patients). In a prospective cohort with a Tenckhoff catheter (50 patients) it was 98% (Palliat Support Care 2019).",
    "soort": "technisch",
    "tijdstip": [],
    "kerngetallen": [
@@ -5613,7 +5643,9 @@
     "137",
     "57",
     "51",
-    "56"
+    "56",
+    "50",
+    "98"
    ],
    "status": "bron_onbekend"
   },
@@ -5663,16 +5695,18 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "feffa6d760",
+   "id": "af6260096a",
    "kaart": "effusie-drainage",
    "regel": 7,
-   "tekst_nl": "Maligne ascites, complicaties: katheter-geassocieerde infectie bij 6,6% (9 van 137) met één katheter-gerelateerd overlijden (0,8%); graad 3-peritonitis bij 7% en lokale infectie bij 4% in een ander cohort. 90,4% behield de katheter tot overlijden.",
-   "tekst_en": "Malignant ascites, complications: catheter-associated infection in 6.6% (9 of 137) with one catheter-related death (0.8%); grade 3 peritonitis in 7% and local infection in 4% in another cohort. 90.4% kept the catheter until death.",
+   "tekst_nl": "Maligne ascites, complicaties: katheter-geassocieerde infectie bij 6,6% (9 van 137) met één katheter-gerelateerd overlijden (0,8%); graad 3-peritonitis bij 7% en lokale infectie bij 4% in een ander cohort. 90,4% behield de katheter tot overlijden. In dat prospectieve cohort traden 38 kathetergerelateerde complicaties op bij 24 van 45 patiënten (53%); de ernst staat niet in het abstract (Robson et al., Palliat Support Care 2019).",
+   "tekst_en": "Malignant ascites, complications: catheter-associated infection in 6.6% (9 of 137) with one catheter-related death (0.8%); grade 3 peritonitis in 7% and local infection in 4% in another cohort. 90.4% kept the catheter until death. In that prospective cohort 38 catheter-related complications occurred in 24 of 45 patients (53%); their severity is not given in the abstract (Robson et al., Palliat Support Care 2019).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
     "6.6",
-    "90.4"
+    "90.4",
+    "24",
+    "45"
    ],
    "getallen": [
     "6.6",
@@ -5682,9 +5716,21 @@
     "3",
     "7",
     "4",
-    "90.4"
+    "90.4",
+    "38",
+    "24",
+    "45",
+    "53"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1017/s1478951519000051",
+    "url": "https://doi.org/10.1017/S1478951519000051",
+    "titel": "Quality of life improves after palliative placement of percutaneous tunneled drainage catheter for refractory ascites in prospective study of patients with end-stage cancer",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 50
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "48102dd6ac",
