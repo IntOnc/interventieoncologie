@@ -13518,6 +13518,34 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "A systematic review and meta-analysis of adjuvant transarterial chemoembolization after curative resection for patients with hepatocellular carcinoma",
+      "HPB · 2020",
+      "https://doi.org/10.1016/j.hpb.2019.12.013",
+      "<b>Opzet:</b> systematische review en meta-analyse (tot juli 2019) van 40 studies (10 gerandomiseerde en 30 niet-gerandomiseerde) met 11.165 patiënten: postoperatieve adjuvante TACE tegen resectie alleen na curatieve resectie van HCC; eindpunten totale en ziektevrije overleving, met subgroepen naar tumorgrootte, aantal haarden en microvasculaire invasie. <b>Resultaten:</b> gepoold langere totale overleving met adjuvante TACE (HR 0,71; 95%-BI 0,65 tot 0,77); bij tumoren groter dan 5 cm en bij meerdere haarden betere totale en ziektevrije overleving. Zonder microvasculaire invasie geen langere totale overleving (HR 1,14; 95%-BI 0,85 tot 1,53; p=0,370) en zelfs een kortere ziektevrije overleving dan na resectie alleen (HR 1,20; 95%-BI 1,03 tot 1,39; p=0,002). <b>Betekenis:</b> adjuvante TACE lijkt alleen zinvol bij een hoog recidiefrisico en kan bij een laag risico het recidief bevorderen, in lijn met Feng et al. (Front Oncol 2023). Het gepoolde voordeel rust vooral op niet-gerandomiseerde studies; de latere fase 3-trial bij TNM-stadium I tot II vond geen voordeel (Ma et al., Hepatology 2025). De heterogeniteit staat niet in het abstract.",
+      202001,
+      "Chen et al.",
+      {
+       "d": "meta",
+       "n": 11165,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison of Partial Hepatectomy and Transarterial Chemoembolization in Intermediate-Stage Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
+      "Liver Cancer · 2020",
+      "https://doi.org/10.1159/000505093",
+      "<b>Opzet:</b> systematische review en meta-analyse volgens PRISMA van zeven studies die partiële hepatectomie en TACE vergeleken bij intermediair HCC, met alleen patiënten in BCLC-stadium B (1730: 750 na hepatectomie, 980 na TACE); primair eindpunt totale overleving, secundair sterfte binnen 90 dagen na de ingreep. <b>Resultaten:</b> langere overleving na hepatectomie (gepoolde time ratio 1,91; 95%-BI 1,24 tot 2,94; p<0,001); overleving na 1, 3 en 5 jaar 85%, 60% en 42% na hepatectomie tegen 73%, 60% en 20% na TACE. Sterfte na de ingreep gelijk: 3,7% tegen 3,4% (TR 0,95; 95%-BI 0,17 tot 5,50; p=0,879). <b>Betekenis:</b> bij resectabel intermediair HCC hangt hepatectomie samen met een langere overleving dan TACE, zonder hogere vroege sterfte. Niet gerandomiseerd: hepatectomie kreeg vermoedelijk de fittere patiënten met minder tumorlast; de grotere meta-analyse van Bogdanovic et al. (Int J Surg 2023) wijst dezelfde kant op.",
+      202001,
+      "Labgaa et al.",
+      {
+       "d": "meta",
+       "n": 1730,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -13676,7 +13704,9 @@
      "doi.org/10.1159/000523849": "Xia et al., gevorderd HCC (15 centra, retrospectief): mediane totale overleving 13,8 met DEB-TACE bovenop lenvatinib tegen 7,8 maanden met lenvatinib alleen na matching (p=0,03; aHR 0,52).",
      "doi.org/10.1093/bjs/znab268": "TACE voor transplantatie: leverarteriecomplicaties niet vaker (OR 1,73; 95%-BI 0,82 tot 3,63; p=0,149), intraoperatieve arteriële ingrepen evenmin (OR 0,94; p=0,870); zes Europese centra, gematcht.",
      "doi.org/10.1002/hep.31992": "Overbrugging: tumorcontrole na 1 jaar 92,3% na SBRT tegen 43,5% na TACE (p=0,02), uitval na 3 jaar 23,3% tegen 45,8% (p=0,034); overleving na transplantatie gelijk; historische controles.",
-     "doi.org/10.2147/jhc.s294440": "TACE eerst tegen sorafenib eerst (85 gematchte paren): langere totale overleving (gecorrigeerd HR 0,58; p=0,002), ook bij grote portatrombus (HR 0,52); objectieve respons 29,3% tegen 14,7%."
+     "doi.org/10.2147/jhc.s294440": "TACE eerst tegen sorafenib eerst (85 gematchte paren): langere totale overleving (gecorrigeerd HR 0,58; p=0,002), ook bij grote portatrombus (HR 0,52); objectieve respons 29,3% tegen 14,7%.",
+     "doi.org/10.1016/j.hpb.2019.12.013": "Over 40 studies (10 RCT's; 11.165 patiënten) langere totale overleving met adjuvante TACE (HR 0,71), maar zonder microvasculaire invasie niet (HR 1,14) en kortere ziektevrije overleving (HR 1,20); overwegend niet gerandomiseerd.",
+     "doi.org/10.1159/000505093": "Zeven studies, 1730 patiënten in BCLC B: langere overleving na hepatectomie (TR 1,91), 5-jaarsoverleving 42% tegen 20%; sterfte na de ingreep 3,7% tegen 3,4%; niet gerandomiseerd."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -13708,7 +13738,8 @@
        "tace|chirurgie": {
         "k": "Langere overleving na resectie dan na TACE bij BCLC B, in een meta-analyse van niet-gerandomiseerde studies.",
         "o": "HR 0,52 over negen studies (3355 patiënten; I² 79%), in vijf gematchte studies HR 0,45 (Bogdanovic et al., Int J Surg 2023).",
-        "n": "Geen RCT; resectie kreeg vermoedelijk de fittere patiënten."
+        "n": "Geen RCT; resectie kreeg vermoedelijk de fittere patiënten.",
+        "b": "Sterfte binnen 90 dagen gelijk: 3,7% na resectie tegen 3,4% na TACE (zeven studies, 1730 patiënten; Labgaa et al., Liver Cancer 2020)."
        },
        "tace|radiotherapie": {
         "k": "Betere lokale controle met externe radiotherapie dan met TACE, zonder verschil in totale overleving.",
@@ -13817,8 +13848,8 @@
         "n": "Dit berust op één kleine RCT (72 patiënten)."
        },
        "tace+chirurgie|chirurgie": {
-        "k": "Adjuvante of preoperatieve TACE gaf in de grootste RCT en de meta-analyse geen langere overleving.",
-        "o": "Adjuvant: recidiefvrije HR 0,88 en totale HR 1,06 (Ma et al., Hepatology 2025); bij een portatrombus met sorafenib wel langer (HR 0,57; JAMA Surg 2024), bij laag recidiefrisico juist vaker recidief in twee gematchte cohorten (HR 1,95 en 1,57; Feng et al., Front Oncol 2023). Preoperatief: geen winst over 12 studies (HR 0,87; Chan et al., Acta Chir Belg 2023); buiten de Milaan-criteria slechter in één cohort (aHR 2,72; Park et al., Eur Radiol 2026), beter in een ander (HR 0,62; Lan et al., Eur J Surg Oncol 2025).",
+        "k": "Adjuvante TACE gaf in de grootste RCT geen langere overleving en lijkt alleen bij een hoog recidiefrisico te helpen; preoperatieve TACE gaf in een meta-analyse geen winst.",
+        "o": "Adjuvant: recidiefvrije HR 0,88 en totale HR 1,06 (Ma et al., Hepatology 2025); over 40 overwegend niet-gerandomiseerde studies totale overleving HR 0,71, maar zonder microvasculaire invasie HR 1,14 en een kortere ziektevrije overleving (HR 1,20; Chen et al., HPB 2020); bij een portatrombus met sorafenib wel langer (HR 0,57; JAMA Surg 2024), bij laag recidiefrisico juist vaker recidief in twee gematchte cohorten (HR 1,95 en 1,57; Feng et al., Front Oncol 2023). Preoperatief: geen winst over 12 studies (HR 0,87; Chan et al., Acta Chir Belg 2023); buiten de Milaan-criteria slechter in één cohort (aHR 2,72; Park et al., Eur Radiol 2026), beter in een ander (HR 0,62; Lan et al., Eur J Surg Oncol 2025).",
         "n": "Eén fase 3-trial voor adjuvante TACE; preoperatief vooral cohorten.",
         "b": "Voor transplantatie: leverarteriecomplicaties na de transplantatie niet vaker na TACE (OR 1,73; 95%-BI 0,82 tot 3,63; p=0,149), intraoperatieve ingrepen aan de leverarterie evenmin (OR 0,94; p=0,870); zes Europese centra, gematcht (Sneiders et al., Br J Surg 2021)."
        },
@@ -13938,7 +13969,9 @@
      "doi.org/10.1159/000523849": "gev",
      "doi.org/10.1093/bjs/znab268": "chir",
      "doi.org/10.1002/hep.31992": "b",
-     "doi.org/10.2147/jhc.s294440": "gev"
+     "doi.org/10.2147/jhc.s294440": "gev",
+     "doi.org/10.1016/j.hpb.2019.12.013": "chir",
+     "doi.org/10.1159/000505093": "b"
     }
    },
    "en": {
@@ -15342,6 +15375,34 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "A systematic review and meta-analysis of adjuvant transarterial chemoembolization after curative resection for patients with hepatocellular carcinoma",
+      "HPB · 2020",
+      "https://doi.org/10.1016/j.hpb.2019.12.013",
+      "<b>Design:</b> systematic review and meta-analysis (to July 2019) of 40 studies (10 randomised and 30 non-randomised) with 11,165 patients: postoperative adjuvant TACE versus resection alone after curative resection of HCC; endpoints overall and disease-free survival, with subgroups by tumour size, number of nodules and microvascular invasion. <b>Results:</b> pooled longer overall survival with adjuvant TACE (HR 0.71; 95% CI 0.65 to 0.77); with tumours larger than 5 cm and with multiple nodules better overall and disease-free survival. Without microvascular invasion no longer overall survival (HR 1.14; 95% CI 0.85 to 1.53; p=0.370) and even shorter disease-free survival than after resection alone (HR 1.20; 95% CI 1.03 to 1.39; p=0.002). <b>Significance:</b> adjuvant TACE appears useful only at high recurrence risk and may promote recurrence at low risk, in line with Feng et al. (Front Oncol 2023). The pooled benefit rests mainly on non-randomised studies; the later phase 3 trial in TNM stage I to II found no benefit (Ma et al., Hepatology 2025). Heterogeneity is not reported in the abstract.",
+      202001,
+      "Chen et al.",
+      {
+       "d": "meta",
+       "n": 11165,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison of Partial Hepatectomy and Transarterial Chemoembolization in Intermediate-Stage Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
+      "Liver Cancer · 2020",
+      "https://doi.org/10.1159/000505093",
+      "<b>Design:</b> systematic review and meta-analysis following PRISMA of seven studies comparing partial hepatectomy and TACE in intermediate-stage HCC, including only patients in BCLC stage B (1730: 750 after hepatectomy, 980 after TACE); primary endpoint overall survival, secondary 90-day postprocedural mortality. <b>Results:</b> longer survival after hepatectomy (pooled time ratio 1.91; 95% CI 1.24 to 2.94; p<0.001); survival at 1, 3 and 5 years 85%, 60% and 42% after hepatectomy versus 73%, 60% and 20% after TACE. Postprocedural mortality similar: 3.7% versus 3.4% (TR 0.95; 95% CI 0.17 to 5.50; p=0.879). <b>Significance:</b> in resectable intermediate HCC, hepatectomy is associated with longer survival than TACE, without higher early mortality. Not randomised: hepatectomy probably went to fitter patients with less tumour burden; the larger meta-analysis by Bogdanovic et al. (Int J Surg 2023) points the same way.",
+      202001,
+      "Labgaa et al.",
+      {
+       "d": "meta",
+       "n": 1730,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -15500,7 +15561,9 @@
      "doi.org/10.1159/000523849": "Xia et al., advanced HCC (15 centres, retrospective): median overall survival 13.8 with DEB-TACE added to lenvatinib versus 7.8 months with lenvatinib alone after matching (p=0.03; aHR 0.52).",
      "doi.org/10.1093/bjs/znab268": "TACE before transplantation: hepatic artery complications not more frequent (OR 1.73; 95% CI 0.82 to 3.63; p=0.149), nor intraoperative arterial interventions (OR 0.94; p=0.870); six European centres, matched.",
      "doi.org/10.1002/hep.31992": "Bridging: tumour control at 1 year 92.3% after SBRT versus 43.5% after TACE (p=0.02), dropout at 3 years 23.3% versus 45.8% (p=0.034); survival after transplantation equal; historical controls.",
-     "doi.org/10.2147/jhc.s294440": "TACE first versus sorafenib first (85 matched pairs): longer overall survival (adjusted HR 0.58; p=0.002), also with major portal vein thrombosis (HR 0.52); objective response 29.3% versus 14.7%."
+     "doi.org/10.2147/jhc.s294440": "TACE first versus sorafenib first (85 matched pairs): longer overall survival (adjusted HR 0.58; p=0.002), also with major portal vein thrombosis (HR 0.52); objective response 29.3% versus 14.7%.",
+     "doi.org/10.1016/j.hpb.2019.12.013": "Across 40 studies (10 RCTs; 11,165 patients) longer overall survival with adjuvant TACE (HR 0.71), but not without microvascular invasion (HR 1.14), with shorter disease-free survival (HR 1.20); mostly non-randomised.",
+     "doi.org/10.1159/000505093": "Seven studies, 1730 patients in BCLC B: longer survival after hepatectomy (TR 1.91), 5-year survival 42% versus 20%; postprocedural mortality 3.7% versus 3.4%; not randomised."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -15532,7 +15595,8 @@
        "tace|chirurgie": {
         "k": "Longer survival after resection than after TACE in BCLC B, in a meta-analysis of non-randomised studies.",
         "o": "HR 0.52 across nine studies (3355 patients; I² 79%), in five matched studies HR 0.45 (Bogdanovic et al., Int J Surg 2023).",
-        "n": "No RCT; resection probably went to fitter patients."
+        "n": "No RCT; resection probably went to fitter patients.",
+        "b": "Mortality within 90 days similar: 3.7% after resection versus 3.4% after TACE (seven studies, 1730 patients; Labgaa et al., Liver Cancer 2020)."
        },
        "tace|radiotherapie": {
         "k": "Better local control with external-beam radiotherapy than with TACE, without a difference in overall survival.",
@@ -15641,8 +15705,8 @@
         "n": "This rests on one small RCT (72 patients)."
        },
        "tace+chirurgie|chirurgie": {
-        "k": "Adjuvant or preoperative TACE gave no longer survival in the largest RCT and the meta-analysis.",
-        "o": "Adjuvant: recurrence-free HR 0.88 and overall HR 1.06 (Ma et al., Hepatology 2025); with portal vein thrombus, with sorafenib, longer (HR 0.57; JAMA Surg 2024), with low recurrence risk more recurrence in two matched cohorts (HR 1.95 and 1.57; Feng et al., Front Oncol 2023). Preoperative: no gain across 12 studies (HR 0.87; Chan et al., Acta Chir Belg 2023); beyond the Milan criteria worse in one cohort (aHR 2.72; Park et al., Eur Radiol 2026), better in another (HR 0.62; Lan et al., Eur J Surg Oncol 2025).",
+        "k": "Adjuvant TACE gave no longer survival in the largest RCT and appears to help only at high recurrence risk; preoperative TACE gave no gain in a meta-analysis.",
+        "o": "Adjuvant: recurrence-free HR 0.88 and overall HR 1.06 (Ma et al., Hepatology 2025); across 40 mostly non-randomised studies overall survival HR 0.71, but without microvascular invasion HR 1.14 and shorter disease-free survival (HR 1.20; Chen et al., HPB 2020); with portal vein thrombus, with sorafenib, longer (HR 0.57; JAMA Surg 2024), with low recurrence risk more recurrence in two matched cohorts (HR 1.95 and 1.57; Feng et al., Front Oncol 2023). Preoperative: no gain across 12 studies (HR 0.87; Chan et al., Acta Chir Belg 2023); beyond the Milan criteria worse in one cohort (aHR 2.72; Park et al., Eur Radiol 2026), better in another (HR 0.62; Lan et al., Eur J Surg Oncol 2025).",
         "n": "One phase 3 trial for adjuvant TACE; preoperative mainly cohorts.",
         "b": "Before transplantation: hepatic artery complications after transplantation not more frequent after TACE (OR 1.73; 95% CI 0.82 to 3.63; p=0.149), nor intraoperative hepatic artery interventions (OR 0.94; p=0.870); six European centres, matched (Sneiders et al., Br J Surg 2021)."
        },
@@ -15762,7 +15826,9 @@
      "doi.org/10.1159/000523849": "gev",
      "doi.org/10.1093/bjs/znab268": "chir",
      "doi.org/10.1002/hep.31992": "b",
-     "doi.org/10.2147/jhc.s294440": "gev"
+     "doi.org/10.2147/jhc.s294440": "gev",
+     "doi.org/10.1016/j.hpb.2019.12.013": "chir",
+     "doi.org/10.1159/000505093": "b"
     }
    }
   },
