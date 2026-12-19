@@ -1370,7 +1370,7 @@
     "results": [
      "Lokale controle hangt sterk af van de ablatiemarge: in een meta-analyse van 21 studies (2005 patiënten) gaf een marge kleiner dan 5 mm een hoger risico op lokale tumorprogressie (<b>RR 3,60</b>; 95% BI 2,58 tot 5,03), en ook een marge van 5 tot 10 mm tegen meer dan 10 mm (<b>RR 3,64</b>; 95% BI 1,31 tot 10,10; Chlorogiannis et al., Cancers 2023). Een biopsie van de ablatiezone voegt daar iets aan toe: in een prospectieve fase 2-studie (107 patiënten) was de lokale tumorprogressie na 12 maanden <b>7% versus 63%</b> bij een tumornegatieve biopsie met een marge van ten minste 5 mm tegenover een positieve biopsie met een marge kleiner dan 5 mm (p<0,001; Vasiniotis Kamarinos et al., Cancers 2022).",
      "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van <b>5,9 mm versus 2,2 mm</b> bij visuele beoordeling (p<0,0001; 24 tegen 26 patiënten, 42% met colorectale levermetastasen); lokale controle is daarin nog niet gerapporteerd.",
-     "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was <b>30 maanden met versus 48 maanden zonder</b> restweefsel (p=0,009).",
+     "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was <b>30 maanden met versus 48 maanden zonder</b> restweefsel (p=0,009). Een gematcht cohort (104 tegen 104, percutane RFA) vond daarentegen geen verschil: lokale tumorprogressie na 5 jaar <b>18,9% versus 15,5%</b> perivasculair tegen niet-perivasculair (p=0,567; Jiang et al., Front Oncol 2020).",
      "Adjuvante systemische therapie na ablatie: in een landelijk Chinees retrospectief cohort (369 patiënten met een solitaire metastase kleiner dan 5 cm, mediane follow-up 8,8 jaar) na propensity score matching geen verschil in ziektevrije en totale overleving (p=0,52 en p=0,08), wel meer bijwerkingen (<b>24,1% versus 0,0%</b>; Li et al., Int J Surg 2024)."
     ],
     "lim": [
@@ -2018,6 +2018,78 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Microwave ablation versus resection for colorectal cancer liver metastases - A propensity score analysis from a population-based nationwide registry",
+      "European Journal of Surgical Oncology · 2020",
+      "https://doi.org/10.1016/j.ejso.2019.12.002",
+      "<b>Opzet:</b> landelijk populatiegebaseerd Zweeds register (2013 tot 2016) van patiënten met colorectale levermetastasen tot 3 cm die als eerste ingreep microwave-ablatie (82) of resectie (645) kregen; propensity score matching op patiënt- en tumorkenmerken (70 tegen 201 patiënten). <b>Resultaten:</b> vóór matching verschilden de groepen in leeftijd, ASA-klasse, comorbiditeit, ligging van de primaire tumor, aantal metastasen en eerdere chemotherapie, met een 3-jaarsoverleving van 69% na microwave versus 76% na resectie (p=0,005). Na matching geen verschil: 3-jaarsoverleving 76% versus 76% (p=0,253), mediane overleving 48 maanden (95% BI 40,1 tot 56,1) na microwave versus 54,7 maanden (95% BI 48,6 tot 60,9) na resectie. <b>Betekenis:</b> retrospectief en gematcht, niet gerandomiseerd, dus resterende selectie blijft mogelijk; het register dekt wel een heel land.",
+      202001,
+      "Tinguely et al.",
+      {
+       "d": "retro",
+       "n": 727,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Impact of patient, primary tumor and metastatic pattern including tumor location on survival in patients undergoing ablation or resection for colorectal liver metastases: A population-based national cohort study",
+      "European Journal of Surgical Oncology · 2020",
+      "https://doi.org/10.1016/j.ejso.2020.07.030",
+      "<b>Opzet:</b> landelijk populatiegebaseerd Zweeds cohort van patiënten die in 2009 tot 2013 radicaal aan een colorectaal carcinoom werden geopereerd en ook voor levermetastasen werden behandeld: 1200 met resectie en 125 met alleen ablatie; multivariabele analyse en gewogen propensity score-analyse. <b>Resultaten:</b> relatieve 5-jaarsoverleving 32,0% (22,4% tot 41,9%) na ablatie versus 54,7% (50,9% tot 58,4%) na resectie. Ablatie verdubbelde in de multivariabele analyse het risico op overlijden binnen 5 jaar, bevestigd na weging (HR 2,1; 95% BI 1,5 tot 3,0). Ook tumorgrootte, ligging in segment 4, 6, 7 of 8 en progressie onder voorafgaande chemotherapie waren prognostisch. <b>Betekenis:</b> een ongunstige landelijke uitkomst over alle tumorgroottes; niet gerandomiseerd, en de keuze voor ablatie hangt samen met kenmerken die een weging niet volledig opvangt (confounding by indication).",
+      202001,
+      "Scherman et al.",
+      {
+       "d": "retro",
+       "n": 1325,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Resection vs. ablation for lesions characterized as resectable-ablative within the colorectal liver oligometastases criteria: a propensity score matching from retrospective study",
+      "PeerJ · 2020",
+      "https://doi.org/10.7717/peerj.8398",
+      "<b>Opzet:</b> retrospectief cohort (januari 2008 tot mei 2018) van 421 patiënten met colorectale leveroligometastasen die zowel resectabel als ableerbaar waren (hooguit 5, tot 5 cm, beperkt tot de lever): R0-resectie (250) tegen complete ablatie (171), na propensity score matching 145 tegen 145. <b>Resultaten:</b> 5-jaarsoverleving 42,5% na ablatie versus 53,6% na resectie en 8-jaarsoverleving 32,9% versus 45,1% (p=0,075). Mediane lever-progressievrije overleving 15 versus 35 maanden (p=0,011); bij metastasen tot 3 cm geen verschil, boven 3 cm 5 versus 11 maanden (p=0,001), en bij een hoge klinische risicoscore 10 versus 18 maanden (p=0,043). <b>Betekenis:</b> niet gerandomiseerd; steunt een grens bij 3 cm, maar de subgroepanalyses zijn niet gecorrigeerd voor meervoudig toetsen.",
+      202001,
+      "Luo et al.",
+      {
+       "d": "retro",
+       "n": 421,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Liver metastases from colorectal cancer: propensity score-based comparison of stereotactic body radiation therapy vs. microwave ablation",
+      "Journal of Cancer Research and Clinical Oncology · 2018",
+      "https://doi.org/10.1007/s00432-018-2692-7",
+      "<b>Opzet:</b> retrospectief cohort (2009 tot 2016) van 135 patiënten met 214 colorectale levermetastasen (hooguit drie, kleiner dan 4 cm, zonder gelijktijdige chemotherapie), behandeld met microwave-ablatie of SBRT; correctie met inverse probability of treatment weighting. <b>Resultaten:</b> mediane follow-up 24,5 maanden. De 1-jaars vrijheid van lokale progressie was 84% (95% BI 0,72 tot 0,91) na microwave versus 91% (95% BI 81 tot 95) na SBRT (p=0,0214); minder lokaal recidief na SBRT (gecorrigeerde HR 0,31; 95% BI 0,13 tot 0,70; p=0,005; gewogen HR 0,38; 95% BI 0,18 tot 0,80; p=0,011). <b>Betekenis:</b> een ongunstige niet-gerandomiseerde uitkomst voor ablatie; de auteurs zien het voordeel van SBRT vooral boven 30 mm. De gerandomiseerde LAVA-CRLM vond geen significant verschil.",
+      201801,
+      "Franzese et al.",
+      {
+       "d": "retro",
+       "n": 135,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Ten-Year Outcomes of Percutaneous Radiofrequency Ablation for Colorectal Cancer Liver Metastases in Perivascular vs. Non-Perivascular Locations: A Propensity-Score Matched Study",
+      "Frontiers in Oncology · 2020",
+      "https://doi.org/10.3389/fonc.2020.553556",
+      "<b>Opzet:</b> retrospectief cohort van 388 opeenvolgende patiënten met colorectale levermetastasen die tussen januari 2006 en december 2018 percutane RFA kregen; propensity score matching van perivasculaire tegen niet-perivasculaire metastasen (104 tegen 104). <b>Resultaten:</b> cumulatieve lokale tumorprogressie na 1, 3 en 5 jaar 14,8%, 18,9% en 18,9% perivasculair versus 13,1%, 15,5% en 15,5% niet-perivasculair (HR 1,224; p=0,567); 5- en 10-jaarsoverleving 23,9% en 18,7% versus 27,2% en 22,6% (p=0,801). Majeure complicaties 1,0% in beide groepen. Tumorgrootte was de enige onafhankelijke voorspeller van lokale tumorprogressie (HR 2,314; p=0,002); een diameter boven 3 cm, een rechtszijdige primaire tumor, meerdere tumoren en extrahepatische metastasen voorspelden een kortere overleving. <b>Betekenis:</b> suggereert dat perivasculaire ligging op zich geen reden is om van RFA af te zien; retrospectief en niet gerandomiseerd.",
+      202001,
+      "Jiang et al.",
+      {
+       "d": "retro",
+       "n": 388,
+       "cmp": 0,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -2096,7 +2168,7 @@
      "ablatie|chirurgie": "Bij metastasen tot 3 cm is de overleving na ablatie niet slechter dan na resectie, met minder complicaties en een kortere opname: dat volgt uit de gerandomiseerde COLLISION-trial en wordt gesteund door MAVERRIC. Meta-analyses van overwegend retrospectieve cohorten laten over alle groottes samen juist een slechtere overleving en meer lokaal recidief na ablatie zien (Ansab et al.: HR 1,56; Yang et al.), maar onder de 3 cm verdwijnt dat verschil. Vanaf 3 cm is resectie in het voordeel: bij 3 tot 5 cm gaf resectie een betere lokale-progressievrije overleving bij gelijke totale overleving (AmCORE, HR 1,86). Een Noors cohort binnen een leversparende strategie (207 ablaties en 499 laparoscopische resecties, gewogen voor prognostische factoren) wijst op een gelijke 5-jaarsoverleving: 55,2% versus 55,1% (Hansen et al., Ann Surg Oncol 2026). Twee propensity-gematchte retrospectieve cohorten lopen uiteen: bij synchrone metastasen geen verschil in 5-jaars totale overleving (p=0,770) bij minder majeure complicaties (8,8% versus 36,7%), maar meer lokale progressie na ablatie (Xu et al., Eur Radiol 2022); bij metachrone metastasen een kortere ziektevrije overleving na ablatie (10 versus 33 maanden) en een kortere totale overleving (p<0,01; Yao et al., 2022).",
      "ablatie+systemisch|systemisch": "In de gerandomiseerde CLOCC-trial bij irresectabele, lever-beperkte ziekte gaf RFA bovenop chemotherapie een 8-jaars overleving van 35,9% tegen 8,9% met chemotherapie alleen, en een progressievrije overleving van 16,8 tegen 9,9 maanden (Ruers et al., JNCI 2017). Dit berust op één gerandomiseerde fase 2-trial. Een meta-analyse van drie studies (614 patiënten, deels niet-gerandomiseerd) vond een betere totale overleving met RFA erbij (HR 0,46; 95% BI 0,36 tot 0,60), maar de auteurs noemen het bewijs beperkt en heterogeen (Bakht et al., 2026).",
      "mwa|rfa": "In een gerandomiseerde fase 2-trial (82 patiënten met HCC of levermetastasen van 1,5 tot 4 cm) gaven microwave en RFA geen significant verschil in lokale tumorprogressie: 21% versus 12% van de tumoren (p=0,238; Radosevic et al., Sci Rep 2022). Een meta-analyse van vijf retrospectieve studies (316 tegen 332 patiënten) vond wel minder lokale tumorprogressie na microwave-ablatie (p<0,05) en een betere 2-jaars ziektevrije overleving (HR 1,60; p=0,02); de auteurs noemen dat bewijs van lage kwaliteit (Tang et al., Clin Res Hepatol Gastroenterol 2023). Een voorkeur voor een van beide modaliteiten is bij colorectale levermetastasen dus niet gerandomiseerd aangetoond.",
-     "ablatie|radiotherapie": "In de gerandomiseerde fase 2-trial LAVA-CRLM (100 patiënten, 1 tot 3 metastasen tot 4 cm) was de 1-jaars vrijheid van lokale progressie 77,7% na microwave versus 83,0% na SBRT (HR 0,87; p=0,70); toxiciteit graad 2 of hoger trad op bij 25% versus 3%, en toxiciteit graad 3 of hoger alleen na microwave (vier patiënten, 8%), met één behandelingsgerelateerd overlijden. Een meta-analyse van 21 overwegend niet-gerandomiseerde studies vond in de studies naar colorectale metastasen geen verschil in overleving (OR 1,002; p=0,996) of lokale controle (OR 0,649; p=0,484) tussen RFA en ablatieve radiotherapie (Rim et al., JHEP Rep 2022). Gerandomiseerd bewijs bij 3 tot 5 cm volgt uit COLLISION-XL."
+     "ablatie|radiotherapie": "In de gerandomiseerde fase 2-trial LAVA-CRLM (100 patiënten, 1 tot 3 metastasen tot 4 cm) was de 1-jaars vrijheid van lokale progressie 77,7% na microwave versus 83,0% na SBRT (HR 0,87; p=0,70); toxiciteit graad 2 of hoger trad op bij 25% versus 3%, en toxiciteit graad 3 of hoger alleen na microwave (vier patiënten, 8%), met één behandelingsgerelateerd overlijden. Een meta-analyse van 21 overwegend niet-gerandomiseerde studies vond in de studies naar colorectale metastasen geen verschil in overleving (OR 1,002; p=0,996) of lokale controle (OR 0,649; p=0,484) tussen RFA en ablatieve radiotherapie (Rim et al., JHEP Rep 2022). Een gewogen retrospectief cohort (135 patiënten) vond wel minder lokaal recidief na SBRT dan na microwave (HR 0,38; p=0,011; Franzese et al., J Cancer Res Clin Oncol 2018). Gerandomiseerd bewijs bij 3 tot 5 cm volgt uit COLLISION-XL."
     },
     "gl_kort": {
      "https://www.annalsofoncology.org/article/S0923-7534(26)00108-0/fulltext": "Lokale behandeling, waaronder thermale ablatie, is een hoeksteen bij beperkte (oligo)metastasering. De lokale strategie wordt vanaf de diagnose multidisciplinair bepaald.",
@@ -2119,7 +2191,11 @@
      "doi.org/10.1007/s00330-022-09080-z": "Synchrone metastasen, gematcht: <span class=\"irplus\">geen verschil in 5-jaars totale en ziektevrije overleving (p=0,770 en p=0,939)</span>, majeure complicaties 8,8% tegen 36,7% (p<0,001); wel meer lokale tumorprogressie na ablatie (p=0,029).",
      "doi.org/10.12182/20220560107": "Metachrone metastasen, gematcht (92 tegen 92): kortere totale overleving na ablatie (mediaan 49 maanden; p<0,01), meer intrahepatisch recidief (59,8% tegen 23,9%) en kortere ziektevrije overleving (10 tegen 33 maanden); opname 7 tegen 14 dagen.",
      "doi.org/10.1038/s41598-021-03802-x": "Gerandomiseerd (82 patiënten, HCC of levermetastasen van 1,5 tot 4 cm): lokale tumorprogressie 21% na microwave tegen 12% na RFA (p=0,238) en technisch succes 98% tegen 90% (p=0,108), geen significant verschil.",
-     "doi.org/10.1016/j.jhepr.2022.100594": "Meta-analyse van 21 studies (overwegend HCC): bij colorectale metastasen <span class=\"irplus\">geen verschil in overleving (OR 1,002; p=0,996) of lokale controle (OR 0,649; p=0,484)</span>; over alle studies betere lokale controle na radiotherapie (OR 0,458; p<0,001)."
+     "doi.org/10.1016/j.jhepr.2022.100594": "Meta-analyse van 21 studies (overwegend HCC): bij colorectale metastasen <span class=\"irplus\">geen verschil in overleving (OR 1,002; p=0,996) of lokale controle (OR 0,649; p=0,484)</span>; over alle studies betere lokale controle na radiotherapie (OR 0,458; p<0,001).",
+     "doi.org/10.1016/j.ejso.2019.12.002": "Landelijk register, tot 3 cm, gematcht: <span class=\"irplus\">3-jaarsoverleving 76% na microwave en na resectie</span> (p=0,253); mediane overleving 48 tegen 54,7 maanden.",
+     "doi.org/10.1016/j.ejso.2020.07.030": "Landelijk cohort, alle groottes, gewogen: relatieve 5-jaarsoverleving 32,0% na ablatie tegen 54,7% na resectie; sterfterisico verdubbeld na ablatie (HR 2,1; 95% BI 1,5 tot 3,0).",
+     "doi.org/10.7717/peerj.8398": "Gematcht (145 tegen 145, tot 5 cm): 5-jaarsoverleving 42,5% tegen 53,6% (p=0,075); lever-progressievrije overleving 15 tegen 35 maanden, <span class=\"irplus\">onder 3 cm geen verschil</span>, boven 3 cm 5 tegen 11 maanden.",
+     "doi.org/10.1007/s00432-018-2692-7": "Gewogen (135 patiënten, kleiner dan 4 cm): 1-jaars vrijheid van lokale progressie 84% na microwave tegen 91% na SBRT; meer lokaal recidief na microwave (gewogen HR 0,38; p=0,011)."
     },
     "lay": 2,
     "naam_kort": "Ablatie",
@@ -2154,14 +2230,14 @@
       "vgl_sam": {
        "ablatie|chirurgie": {
         "k": "Overleving niet slechter dan na resectie in een fase 3-RCT, met <span class=\"irplus\">minder dan half zoveel bijwerkingen</span>.",
-        "o": "Non-inferieur: HR 1,05 (COLLISION; van der Lei et al., Lancet Oncol 2025). 5-jaarsoverleving 50% tegen 54% (MAVERRIC; Tinguely et al., Eur J Surg Oncol 2022) en 55,2% tegen 55,1% (Hansen et al., Ann Surg Oncol 2026).",
-        "l": "Meer lokale progressie na ablatie in een gematcht cohort (Xu et al., Eur Radiol 2022). Over alle groottes samen een slechtere overleving na ablatie (HR 1,56; Ansab et al., Transl Cancer Res 2025); onder 3 cm verdwijnt dat verschil.",
+        "o": "Non-inferieur: HR 1,05 (COLLISION; van der Lei et al., Lancet Oncol 2025). 5-jaarsoverleving 50% tegen 54% (MAVERRIC; Tinguely et al., Eur J Surg Oncol 2022) en 55,2% tegen 55,1% (Hansen et al., Ann Surg Oncol 2026). Gematcht Zweeds landelijk register: 3-jaarsoverleving 76% tegen 76% (Tinguely et al., Eur J Surg Oncol 2020).",
+        "l": "Meer lokale progressie na ablatie in een gematcht cohort (Xu et al., Eur Radiol 2022). Over alle groottes samen een slechtere overleving na ablatie (HR 1,56; Ansab et al., Transl Cancer Res 2025; in een landelijk Zweeds cohort HR 2,1, Scherman et al., Eur J Surg Oncol 2020); onder 3 cm verdwijnt dat verschil.",
         "b": "<span class=\"irplus\">Bijwerkingen 19% tegen 46%, ernstige 7% tegen 20%</span> (COLLISION; van der Lei et al., Lancet Oncol 2025); <span class=\"irplus\">zorgkosten over twee jaar ruim een kwart lager</span> (Tinguely et al., Eur J Surg Oncol 2022).",
         "n": "Eén fase 3-RCT, gesteund door een prospectieve gematchte studie en cohorten."
        },
        "ablatie|radiotherapie": {
         "k": "Geen verschil in lokale controle met SBRT in een gerandomiseerde fase 2-trial; wel meer bijwerkingen na ablatie.",
-        "l": "Vrij van lokale progressie na 1 jaar: 77,7% na microwave tegen 83,0% na SBRT (HR 0,87; p=0,70) (LAVA-CRLM; Risumlund et al., Lancet Reg Health Eur 2026).",
+        "l": "Vrij van lokale progressie na 1 jaar: 77,7% na microwave tegen 83,0% na SBRT (HR 0,87; p=0,70) (LAVA-CRLM; Risumlund et al., Lancet Reg Health Eur 2026). Een gewogen cohort (135 patiënten) vond wel minder lokaal recidief na SBRT (HR 0,38; p=0,011; Franzese et al., J Cancer Res Clin Oncol 2018).",
         "o": "Bij irresectabele metastasen een langere overleving na ablatie: mediaan 53,0 tegen 27,4 maanden, niet gerandomiseerd (Nieuwenhuizen et al., Cancers 2021).",
         "b": "Meer toxiciteit na ablatie: graad 2 of hoger bij 25% tegen 3% (Risumlund et al., Lancet Reg Health Eur 2026).",
         "n": "Fase 2, niet opgezet voor non-inferioriteit."
@@ -2206,7 +2282,7 @@
        "ablatie|chirurgie": {
         "k": "Betere lokale-progressievrije overleving na resectie, gelijke totale overleving; <span class=\"irplus\">opname 3 tegen 5 dagen</span>.",
         "o": "Geen verschil in totale overleving (AmCORE; Cancers 2026).",
-        "l": "Lokale-progressievrije overleving beter na resectie (HR 1,86; p=0,0025); lokale controle niet significant verschillend (HR 1,48; p=0,31) (AmCORE; Cancers 2026).",
+        "l": "Lokale-progressievrije overleving beter na resectie (HR 1,86; p=0,0025); lokale controle niet significant verschillend (HR 1,48; p=0,31) (AmCORE; Cancers 2026). Gematcht cohort: boven 3 cm lever-progressievrije overleving 5 tegen 11 maanden (p=0,001), tot 3 cm geen verschil (Luo et al., PeerJ 2020).",
         "b": "<span class=\"irplus\">Minder complicaties en een opname van 3 tegen 5 dagen</span> (AmCORE; Cancers 2026).",
         "n": "Registerdata, niet gerandomiseerd."
        }
@@ -2255,7 +2331,11 @@
      "doi.org/10.1097/ms9.0000000000005518": "irres",
      "link.springer.com/article/10.1007/s00270-018-1959-3": "irres",
      "pubs.rsna.org/doi/10.1148/radiol.251003": "irres",
-     "doi.org/10.3390/cancers18061017": "groot"
+     "doi.org/10.3390/cancers18061017": "groot",
+     "doi.org/10.1016/j.ejso.2019.12.002": "klein",
+     "doi.org/10.1016/j.ejso.2020.07.030": "klein",
+     "doi.org/10.7717/peerj.8398": "groot",
+     "doi.org/10.1007/s00432-018-2692-7": "klein"
     }
    },
    "en": {
@@ -2273,7 +2353,7 @@
     "results": [
      "Local control depends strongly on the ablation margin: in a meta-analysis of 21 studies (2005 patients) a margin below 5 mm carried a higher risk of local tumour progression (<b>RR 3.60</b>; 95% CI 2.58 to 5.03), as did a margin of 5 to 10 mm versus more than 10 mm (<b>RR 3.64</b>; 95% CI 1.31 to 10.10; Chlorogiannis et al., Cancers 2023). Biopsy of the ablation zone adds to this: in a prospective phase 2 study (107 patients), local tumour progression at 12 months was <b>7% versus 63%</b> with a tumour-negative biopsy and a margin of at least 5 mm versus a positive biopsy and a margin below 5 mm (p<0.001; Vasiniotis Kamarinos et al., Cancers 2022).",
      "In the randomised phase 2 COVER-ALL trial, software-based margin assessment gave a mean minimal ablative margin of <b>5.9 mm versus 2.2 mm</b> with visual assessment (p<0.0001; 24 versus 26 patients, 42% with colorectal liver metastases); local control has not yet been reported.",
-     "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was <b>30 months with versus 48 months without</b> residual tumour (p=0.009).",
+     "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was <b>30 months with versus 48 months without</b> residual tumour (p=0.009). A matched cohort (104 versus 104, percutaneous RFA), however, found no difference: 5-year local tumour progression <b>18.9% versus 15.5%</b> perivascular versus non-perivascular (p=0.567; Jiang et al., Front Oncol 2020).",
      "Adjuvant systemic therapy after ablation: in a nationwide Chinese retrospective cohort (369 patients with a solitary metastasis smaller than 5 cm, median follow-up 8.8 years) no difference in disease-free and overall survival after propensity score matching (p=0.52 and p=0.08), but more adverse events (<b>24.1% versus 0.0%</b>; Li et al., Int J Surg 2024)."
     ],
     "lim": [
@@ -2921,6 +3001,78 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Microwave ablation versus resection for colorectal cancer liver metastases - A propensity score analysis from a population-based nationwide registry",
+      "European Journal of Surgical Oncology · 2020",
+      "https://doi.org/10.1016/j.ejso.2019.12.002",
+      "<b>Design:</b> nationwide population-based Swedish registry (2013 to 2016) of patients with colorectal liver metastases up to 3 cm who underwent microwave ablation (82) or resection (645) as first intervention; propensity score matching on patient and tumour factors (70 versus 201 patients). <b>Results:</b> before matching the groups differed in age, ASA class, comorbidity, primary tumour location, number of metastases and previous chemotherapy, with 3-year survival of 69% after microwave versus 76% after resection (p=0.005). After matching no difference: 3-year survival 76% versus 76% (p=0.253), median survival 48 months (95% CI 40.1 to 56.1) after microwave versus 54.7 months (95% CI 48.6 to 60.9) after resection. <b>Meaning:</b> retrospective and matched, not randomised, so residual selection remains possible; the registry does cover an entire country.",
+      202001,
+      "Tinguely et al.",
+      {
+       "d": "retro",
+       "n": 727,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Impact of patient, primary tumor and metastatic pattern including tumor location on survival in patients undergoing ablation or resection for colorectal liver metastases: A population-based national cohort study",
+      "European Journal of Surgical Oncology · 2020",
+      "https://doi.org/10.1016/j.ejso.2020.07.030",
+      "<b>Design:</b> nationwide population-based Swedish cohort of patients radically operated for colorectal cancer in 2009 to 2013 and also treated for liver metastases: 1200 with resection and 125 with ablation only; multivariable analysis and weighted propensity score analysis. <b>Results:</b> relative 5-year survival 32.0% (22.4% to 41.9%) after ablation versus 54.7% (50.9% to 58.4%) after resection. In multivariable analysis ablation doubled the risk of death within 5 years, confirmed after weighting (HR 2.1; 95% CI 1.5 to 3.0). Tumour size, location in segment 4, 6, 7 or 8 and progression on preoperative chemotherapy were also prognostic. <b>Meaning:</b> an unfavourable nationwide result across all tumour sizes; not randomised, and the choice of ablation is linked to factors that weighting does not fully capture (confounding by indication).",
+      202001,
+      "Scherman et al.",
+      {
+       "d": "retro",
+       "n": 1325,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Resection vs. ablation for lesions characterized as resectable-ablative within the colorectal liver oligometastases criteria: a propensity score matching from retrospective study",
+      "PeerJ · 2020",
+      "https://doi.org/10.7717/peerj.8398",
+      "<b>Design:</b> retrospective cohort (January 2008 to May 2018) of 421 patients with colorectal liver oligometastases that were both resectable and ablatable (at most 5, up to 5 cm, confined to the liver): R0 resection (250) versus complete ablation (171), after propensity score matching 145 versus 145. <b>Results:</b> 5-year survival 42.5% after ablation versus 53.6% after resection and 8-year survival 32.9% versus 45.1% (p=0.075). Median liver progression-free survival 15 versus 35 months (p=0.011); for metastases up to 3 cm no difference, above 3 cm 5 versus 11 months (p=0.001), and with a high clinical risk score 10 versus 18 months (p=0.043). <b>Meaning:</b> not randomised; supports a threshold at 3 cm, but the subgroup analyses are not corrected for multiple testing.",
+      202001,
+      "Luo et al.",
+      {
+       "d": "retro",
+       "n": 421,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Liver metastases from colorectal cancer: propensity score-based comparison of stereotactic body radiation therapy vs. microwave ablation",
+      "Journal of Cancer Research and Clinical Oncology · 2018",
+      "https://doi.org/10.1007/s00432-018-2692-7",
+      "<b>Design:</b> retrospective cohort (2009 to 2016) of 135 patients with 214 colorectal liver metastases (at most three, smaller than 4 cm, no concurrent chemotherapy), treated with microwave ablation or SBRT; adjusted with inverse probability of treatment weighting. <b>Results:</b> median follow-up 24.5 months. 1-year freedom from local progression was 84% (95% CI 0.72 to 0.91) after microwave versus 91% (95% CI 81 to 95) after SBRT (p=0.0214); less local relapse after SBRT (adjusted HR 0.31; 95% CI 0.13 to 0.70; p=0.005; weighted HR 0.38; 95% CI 0.18 to 0.80; p=0.011). <b>Meaning:</b> an unfavourable non-randomised result for ablation; the authors see the SBRT advantage mainly above 30 mm. The randomised LAVA-CRLM trial found no significant difference.",
+      201801,
+      "Franzese et al.",
+      {
+       "d": "retro",
+       "n": 135,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Ten-Year Outcomes of Percutaneous Radiofrequency Ablation for Colorectal Cancer Liver Metastases in Perivascular vs. Non-Perivascular Locations: A Propensity-Score Matched Study",
+      "Frontiers in Oncology · 2020",
+      "https://doi.org/10.3389/fonc.2020.553556",
+      "<b>Design:</b> retrospective cohort of 388 consecutive patients with colorectal liver metastases who underwent percutaneous RFA between January 2006 and December 2018; propensity score matching of perivascular versus non-perivascular metastases (104 versus 104). <b>Results:</b> cumulative local tumour progression at 1, 3 and 5 years 14.8%, 18.9% and 18.9% perivascular versus 13.1%, 15.5% and 15.5% non-perivascular (HR 1.224; p=0.567); 5- and 10-year survival 23.9% and 18.7% versus 27.2% and 22.6% (p=0.801). Major complications 1.0% in both groups. Tumour size was the only independent predictor of local tumour progression (HR 2.314; p=0.002); a diameter above 3 cm, a right-sided primary, multiple tumours and extrahepatic metastases predicted shorter survival. <b>Meaning:</b> suggests that perivascular location by itself is no reason to forgo RFA; retrospective and not randomised.",
+      202001,
+      "Jiang et al.",
+      {
+       "d": "retro",
+       "n": 388,
+       "cmp": 0,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -2999,7 +3151,7 @@
      "ablatie|chirurgie": "For metastases up to 3 cm, survival after ablation is not worse than after resection, with fewer complications and a shorter stay: this follows from the randomised COLLISION trial and is supported by MAVERRIC. Meta-analyses of mostly retrospective cohorts, across all sizes, show worse survival and more local recurrence after ablation (Ansab et al.: HR 1.56; Yang et al.), but below 3 cm that difference disappears. From 3 cm upwards resection has the advantage: at 3 to 5 cm resection gave better local progression-free survival with equal overall survival (AmCORE, HR 1.86). A Norwegian cohort within a parenchyma-sparing strategy (207 ablations and 499 laparoscopic resections, weighted for prognostic variables) suggests equal 5-year survival: 55.2% versus 55.1% (Hansen et al., Ann Surg Oncol 2026). Two propensity-matched retrospective cohorts diverge: for synchronous metastases no difference in 5-year overall survival (p=0.770) with fewer major complications (8.8% versus 36.7%), but more local progression after ablation (Xu et al., Eur Radiol 2022); for metachronous metastases shorter disease-free survival after ablation (10 versus 33 months) and shorter overall survival (p<0.01; Yao et al., 2022).",
      "ablatie+systemisch|systemisch": "In the randomised CLOCC trial in unresectable, liver-limited disease, RFA added to chemotherapy gave 8-year survival of 35.9% versus 8.9% with chemotherapy alone, and progression-free survival of 16.8 versus 9.9 months (Ruers et al., JNCI 2017). This rests on a single randomised phase 2 trial. A meta-analysis of three studies (614 patients, partly non-randomised) found better overall survival with RFA added (HR 0.46; 95% CI 0.36 to 0.60), but the authors call the evidence limited and heterogeneous (Bakht et al., 2026).",
      "mwa|rfa": "In a randomised phase 2 trial (82 patients with HCC or liver metastases of 1.5 to 4 cm), microwave and RFA showed no significant difference in local tumour progression: 21% versus 12% of tumours (p=0.238; Radosevic et al., Sci Rep 2022). A meta-analysis of five retrospective studies (316 versus 332 patients) did find less local tumour progression after microwave ablation (p<0.05) and better 2-year disease-free survival (HR 1.60; p=0.02); the authors rate that evidence as low quality (Tang et al., Clin Res Hepatol Gastroenterol 2023). A preference for either modality in colorectal liver metastases has therefore not been shown in a randomised setting.",
-     "ablatie|radiotherapie": "In the randomised phase 2 trial LAVA-CRLM (100 patients, 1 to 3 metastases up to 4 cm), 1-year freedom from local progression was 77.7% after microwave versus 83.0% after SBRT (HR 0.87; p=0.70); grade 2 or higher toxicity occurred in 25% versus 3%, and grade 3 or higher toxicity only after microwave (four patients, 8%), including one treatment-related death. A meta-analysis of 21 mostly non-randomised studies found no difference in survival (OR 1.002; p=0.996) or local control (OR 0.649; p=0.484) between RFA and ablative radiotherapy in the colorectal metastasis studies (Rim et al., JHEP Rep 2022). Randomised evidence for 3 to 5 cm will come from COLLISION-XL."
+     "ablatie|radiotherapie": "In the randomised phase 2 trial LAVA-CRLM (100 patients, 1 to 3 metastases up to 4 cm), 1-year freedom from local progression was 77.7% after microwave versus 83.0% after SBRT (HR 0.87; p=0.70); grade 2 or higher toxicity occurred in 25% versus 3%, and grade 3 or higher toxicity only after microwave (four patients, 8%), including one treatment-related death. A meta-analysis of 21 mostly non-randomised studies found no difference in survival (OR 1.002; p=0.996) or local control (OR 0.649; p=0.484) between RFA and ablative radiotherapy in the colorectal metastasis studies (Rim et al., JHEP Rep 2022). A weighted retrospective cohort (135 patients) did find less local relapse after SBRT than after microwave (HR 0.38; p=0.011; Franzese et al., J Cancer Res Clin Oncol 2018). Randomised evidence for 3 to 5 cm will come from COLLISION-XL."
     },
     "gl_kort": {
      "https://www.annalsofoncology.org/article/S0923-7534(26)00108-0/fulltext": "Local treatment, including thermal ablation, is a cornerstone in limited (oligo)metastatic disease. The local strategy is set by the multidisciplinary team from diagnosis.",
@@ -3022,7 +3174,11 @@
      "doi.org/10.1007/s00330-022-09080-z": "Synchronous metastases, matched: <span class=\"irplus\">no difference in 5-year overall and disease-free survival (p=0.770 and p=0.939)</span>, major complications 8.8% versus 36.7% (p<0.001); but more local tumour progression after ablation (p=0.029).",
      "doi.org/10.12182/20220560107": "Metachronous metastases, matched (92 versus 92): shorter overall survival after ablation (median 49 months; p<0.01), more intrahepatic recurrence (59.8% versus 23.9%) and shorter disease-free survival (10 versus 33 months); hospital stay 7 versus 14 days.",
      "doi.org/10.1038/s41598-021-03802-x": "Randomised (82 patients, HCC or liver metastases of 1.5 to 4 cm): local tumour progression 21% after microwave versus 12% after RFA (p=0.238) and technical success 98% versus 90% (p=0.108), no significant difference.",
-     "doi.org/10.1016/j.jhepr.2022.100594": "Meta-analysis of 21 studies (mostly HCC): for colorectal metastases <span class=\"irplus\">no difference in survival (OR 1.002; p=0.996) or local control (OR 0.649; p=0.484)</span>; across all studies better local control after radiotherapy (OR 0.458; p<0.001)."
+     "doi.org/10.1016/j.jhepr.2022.100594": "Meta-analysis of 21 studies (mostly HCC): for colorectal metastases <span class=\"irplus\">no difference in survival (OR 1.002; p=0.996) or local control (OR 0.649; p=0.484)</span>; across all studies better local control after radiotherapy (OR 0.458; p<0.001).",
+     "doi.org/10.1016/j.ejso.2019.12.002": "Nationwide registry, up to 3 cm, matched: <span class=\"irplus\">3-year survival 76% after microwave and after resection</span> (p=0.253); median survival 48 versus 54.7 months.",
+     "doi.org/10.1016/j.ejso.2020.07.030": "Nationwide cohort, all sizes, weighted: relative 5-year survival 32.0% after ablation versus 54.7% after resection; risk of death doubled after ablation (HR 2.1; 95% CI 1.5 to 3.0).",
+     "doi.org/10.7717/peerj.8398": "Matched (145 versus 145, up to 5 cm): 5-year survival 42.5% versus 53.6% (p=0.075); liver progression-free survival 15 versus 35 months, <span class=\"irplus\">no difference below 3 cm</span>, above 3 cm 5 versus 11 months.",
+     "doi.org/10.1007/s00432-018-2692-7": "Weighted (135 patients, smaller than 4 cm): 1-year freedom from local progression 84% after microwave versus 91% after SBRT; more local relapse after microwave (weighted HR 0.38; p=0.011)."
     },
     "lay": 2,
     "naam_kort": "Ablation",
@@ -3057,14 +3213,14 @@
       "vgl_sam": {
        "ablatie|chirurgie": {
         "k": "Survival not worse than after resection in a phase 3 RCT, with <span class=\"irplus\">fewer than half as many adverse events</span>.",
-        "o": "Non-inferior: HR 1.05 (COLLISION; van der Lei et al., Lancet Oncol 2025). 5-year survival 50% versus 54% (MAVERRIC; Tinguely et al., Eur J Surg Oncol 2022) and 55.2% versus 55.1% (Hansen et al., Ann Surg Oncol 2026).",
-        "l": "More local progression after ablation in a matched cohort (Xu et al., Eur Radiol 2022). Across all sizes worse survival after ablation (HR 1.56; Ansab et al., Transl Cancer Res 2025); below 3 cm that difference disappears.",
+        "o": "Non-inferior: HR 1.05 (COLLISION; van der Lei et al., Lancet Oncol 2025). 5-year survival 50% versus 54% (MAVERRIC; Tinguely et al., Eur J Surg Oncol 2022) and 55.2% versus 55.1% (Hansen et al., Ann Surg Oncol 2026). Matched Swedish nationwide registry: 3-year survival 76% versus 76% (Tinguely et al., Eur J Surg Oncol 2020).",
+        "l": "More local progression after ablation in a matched cohort (Xu et al., Eur Radiol 2022). Across all sizes worse survival after ablation (HR 1.56; Ansab et al., Transl Cancer Res 2025; in a Swedish nationwide cohort HR 2.1, Scherman et al., Eur J Surg Oncol 2020); below 3 cm that difference disappears.",
         "b": "<span class=\"irplus\">Adverse events 19% versus 46%, serious 7% versus 20%</span> (COLLISION; van der Lei et al., Lancet Oncol 2025); <span class=\"irplus\">two-year healthcare costs over a quarter lower</span> (Tinguely et al., Eur J Surg Oncol 2022).",
         "n": "One phase 3 RCT, supported by a prospective matched study and cohorts."
        },
        "ablatie|radiotherapie": {
         "k": "No difference in local control versus SBRT in a randomised phase 2 trial; more adverse events after ablation.",
-        "l": "Freedom from local progression at 1 year: 77.7% after microwave versus 83.0% after SBRT (HR 0.87; p=0.70) (LAVA-CRLM; Risumlund et al., Lancet Reg Health Eur 2026).",
+        "l": "Freedom from local progression at 1 year: 77.7% after microwave versus 83.0% after SBRT (HR 0.87; p=0.70) (LAVA-CRLM; Risumlund et al., Lancet Reg Health Eur 2026). A weighted cohort (135 patients) did find less local relapse after SBRT (HR 0.38; p=0.011; Franzese et al., J Cancer Res Clin Oncol 2018).",
         "o": "In unresectable metastases longer survival after ablation: median 53.0 versus 27.4 months, non-randomised (Nieuwenhuizen et al., Cancers 2021).",
         "b": "More toxicity after ablation: grade 2 or higher in 25% versus 3% (Risumlund et al., Lancet Reg Health Eur 2026).",
         "n": "Phase 2, not designed for non-inferiority."
@@ -3109,7 +3265,7 @@
        "ablatie|chirurgie": {
         "k": "Better local progression-free survival after resection, equal overall survival; <span class=\"irplus\">stay 3 versus 5 days</span>.",
         "o": "No difference in overall survival (AmCORE; Cancers 2026).",
-        "l": "Local progression-free survival better after resection (HR 1.86; p=0.0025); local control not significantly different (HR 1.48; p=0.31) (AmCORE; Cancers 2026).",
+        "l": "Local progression-free survival better after resection (HR 1.86; p=0.0025); local control not significantly different (HR 1.48; p=0.31) (AmCORE; Cancers 2026). Matched cohort: above 3 cm liver progression-free survival 5 versus 11 months (p=0.001), no difference up to 3 cm (Luo et al., PeerJ 2020).",
         "b": "<span class=\"irplus\">Fewer complications and a stay of 3 versus 5 days</span> (AmCORE; Cancers 2026).",
         "n": "Registry data, non-randomised."
        }
@@ -3158,7 +3314,11 @@
      "doi.org/10.1097/ms9.0000000000005518": "irres",
      "link.springer.com/article/10.1007/s00270-018-1959-3": "irres",
      "pubs.rsna.org/doi/10.1148/radiol.251003": "irres",
-     "doi.org/10.3390/cancers18061017": "groot"
+     "doi.org/10.3390/cancers18061017": "groot",
+     "doi.org/10.1016/j.ejso.2019.12.002": "klein",
+     "doi.org/10.1016/j.ejso.2020.07.030": "klein",
+     "doi.org/10.7717/peerj.8398": "groot",
+     "doi.org/10.1007/s00432-018-2692-7": "klein"
     }
    }
   },
@@ -39978,7 +40138,8 @@
   "Radiology": "Radiology",
   "Clinical Gastroenterology and Hepatology": "Clin Gastroenterol Hepatol",
   "Journal of the American College of Surgeons": "J Am Coll Surg",
-  "Pain Medicine": "Pain Med"
+  "Pain Medicine": "Pain Med",
+  "PeerJ": "PeerJ"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
