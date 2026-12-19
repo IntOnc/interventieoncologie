@@ -41027,7 +41027,7 @@ function renderVglKaart(){
     const sam=((d.vgl_sam||{})[groepSleutel(groepen[n].v)])||'';
     return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${n}<span class="rl-m">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</span></div>
       ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
-      <ul class="vglres">${(vglOpen[n]?its:its.slice(0,VGL_MAX)).map(x=>vglResRegel(x.p,x.v,d,sam&&its.length===1)).join('')}${its.length>VGL_MAX?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderVglKaart()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`nog ${its.length-VGL_MAX} studies`,`${its.length-VGL_MAX} more studies`)}</button></li>`:''}</ul></div>`;
+      <ul class="vglres">${(vglOpen[n]?its:its.slice(0,VGL_MAX)).map(x=>vglResRegel(x.p,x.v,d,sam&&its.length===1)).join('')}${its.length>VGL_MAX?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderVglKaart()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`nog ${its.length-VGL_MAX} ${its.length-VGL_MAX===1?'studie':'studies'}`,`${its.length-VGL_MAX} more ${its.length-VGL_MAX===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`;
   }).join('');
   sec.style.display='';
 }
