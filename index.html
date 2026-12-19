@@ -690,7 +690,13 @@
   .metaregel:empty,.kerntegels:empty{display:none}
   .lay2 .meta{display:none} .metaregel{font-size:12.5px;color:var(--muted);margin:2px 0 8px}
   .lay2 #c-pos{display:none}
-  .lay2 .bottomline{font-size:15.5px;line-height:1.6}
+  .lay2 #sec-pos>h4{display:none}
+  .lay2 .bottomline{background:var(--brand);color:#fff;border:0;border-radius:14px;padding:16px 18px 14px;margin:2px 0 4px;box-shadow:0 6px 18px rgba(12,84,96,.18)}
+  .lay2 .bottomline::before{content:attr(data-kop);display:block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:6px}
+  .lay2 .bottomline p{color:#fff;margin:0 0 8px} .lay2 .bottomline p:last-child{margin-bottom:0}
+  .lay2 .bottomline p:first-of-type{font-size:17px;line-height:1.45;font-weight:650}
+  .lay2 .bottomline p+p{font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.92)}
+  .lay2 .bottomline a,.lay2 .bottomline abbr{color:#fff;text-decoration-color:rgba(255,255,255,.5)}
   .lay2 h4 .fbknop,.lay2 #secnav,.lay2 .evhead{display:none}
   .lay2 #c-crit,.lay2 #c-lim{list-style:none;padding-left:0}
   .lay2 #c-crit li,.lay2 #c-lim li{position:relative;padding-left:24px}
@@ -2721,7 +2727,7 @@ function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#d
 // Opzet 2 (lay: 2): kern met tegels, geschikt/minder geschikt, resultaten in tabs, bijkomende voordelen, richtlijnen, literatuur ingeklapt
 function pasOpzetToe(){
   const d=CARDS[current][lang], kaart=document.querySelector('#detail .doccard'), l2=d.lay===2;
-  kaart.classList.toggle('lay2',l2);
+  kaart.classList.toggle('lay2',l2); document.getElementById('c-bl').dataset.kop=NE('Kernboodschap','Key message');
   const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
   document.getElementById('c-kern').innerHTML=l2?(d.kern||[]).map(k=>`<div class="kt"><span class="kt-g">${k.g}</span><span class="kt-t">${k.t}</span>${k.s?`<span class="kt-s">${refLinks(k.s)}</span>`:''}</div>`).join(''):'';
   document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
