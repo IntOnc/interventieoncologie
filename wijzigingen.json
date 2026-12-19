@@ -3,6 +3,110 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "tekst",
+   "wat": "Beeldgeleide biopsie voor diagnose en moleculaire diagnostiek",
+   "velden": [
+    "crit",
+    "results",
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Preoperative percutaneous transthoracic needle biopsy and pleural recurrence after curative resection for stage I non-small cell lung cancer: a systematic review and meta-analysis",
+     "bron": "https://doi.org/10.21037/jtd-2026-0697"
+    },
+    {
+     "wat": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing Sublobar Resection for Stage I Lung Cancer",
+     "bron": "https://doi.org/10.1148/radiol.250415"
+    },
+    {
+     "wat": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
+     "bron": "https://doi.org/10.1245/s10434-026-19195-y"
+    },
+    {
+     "wat": "Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic review",
+     "bron": "https://doi.org/10.1111/bju.70045"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Weefseldiagnose bij een verdachte laesie, subtypering bij een bekende maligniteit, of hernieuwde biopsie bij progressie wanneer het moleculaire profiel kan zijn veranderd. • Plan de biopsie op de moleculaire vraag en niet alleen op de histologische: spreek vooraf met de patholoog af welk panel of welke sequencing er gaat volgen, want de vereiste hoeveelheid tumorweefsel verschilt per platform. • Voor whole genome sequencing in Nederland zijn een tumorcelpercentage van ten minste 20% en ten minste 50 ng DNA nodig. Kies daarom de laesie met de hoogste verwachte tumorfractie en niet de best bereikbare. • Gebruik een coaxiale techniek wanneer meerdere cores nodig zijn: die ontkoppelt het aantal cores van het aantal puncties, en juist het aantal puncties bepaalt de complicatiekans. • Bij scleroserend bot is de attenuatie een betere voorspeller dan het etiket sclerotisch of lytisch: onder 610 HU is de kans op een diagnostisch biopt hoog, onder 370 HU is de kans op een NGS-geschikt monster hoog. • Weeg naaldtractzaaiing alleen daar waar die reëel is. Bij colorectale levermetastasen in een resectabele patiënt is de gerapporteerde kans 16 tot 19% en is terughoudendheid terecht; bij niercelcarcinoom, long en pancreas is de kans zo klein dat de biopsie er niet om moet worden nagelaten.",
+      "en": "Tissue diagnosis of a suspicious lesion, subtyping in a known malignancy, or rebiopsy at progression when the molecular profile may have changed. • Plan the biopsy around the molecular question and not the histological one alone: agree in advance with the pathologist which panel or sequencing will follow, since the tumour tissue required differs by platform. • Whole genome sequencing in the Netherlands requires a tumour cell percentage of at least 20% and at least 50 ng of DNA. Choose the lesion with the highest expected tumour fraction rather than the most accessible one. • Use a coaxial technique whenever multiple cores are needed: it decouples core number from puncture number, and it is the puncture number that drives the complication rate. • In sclerotic bone, attenuation predicts better than the sclerotic versus lytic label: below 610 HU the chance of a diagnostic biopsy is high, and below 370 HU the chance of an NGS-suitable sample is high. • Weigh needle tract seeding only where it is real. In colorectal liver metastases in a resectable patient the reported rate is 16 to 19% and caution is justified; in renal cell carcinoma, lung and pancreas the rate is so low that biopsy should not be withheld for it."
+     },
+     "nieuw": {
+      "nl": "Weefseldiagnose bij een verdachte laesie, subtypering bij een bekende maligniteit, of hernieuwde biopsie bij progressie wanneer het moleculaire profiel kan zijn veranderd. • Plan de biopsie op de moleculaire vraag en niet alleen op de histologische: spreek vooraf met de patholoog af welk panel of welke sequencing er gaat volgen, want de vereiste hoeveelheid tumorweefsel verschilt per platform. • Voor whole genome sequencing in Nederland zijn een tumorcelpercentage van ten minste 20% en ten minste 50 ng DNA nodig. Kies daarom de laesie met de hoogste verwachte tumorfractie en niet de best bereikbare. • Gebruik een coaxiale techniek wanneer meerdere cores nodig zijn: die ontkoppelt het aantal cores van het aantal puncties, en juist het aantal puncties bepaalt de complicatiekans. • Bij scleroserend bot is de attenuatie een betere voorspeller dan het etiket sclerotisch of lytisch: onder 610 HU is de kans op een diagnostisch biopt hoog, onder 370 HU is de kans op een NGS-geschikt monster hoog. • Weeg naaldtractzaaiing alleen daar waar die reëel is. Bij colorectale levermetastasen in een resectabele patiënt is de gerapporteerde kans 16 tot 19% en is terughoudendheid terecht; bij niercelcarcinoom en pancreas is de kans zo klein dat de biopsie er niet om moet worden nagelaten. Bij vroeg longcarcinoom dat voor resectie in aanmerking komt, vooral subpleuraal, is wel een individuele afweging nodig: daar is na biopsie in observationele studies vaker pleuraal of locoregionaal recidief gezien.",
+      "en": "Tissue diagnosis of a suspicious lesion, subtyping in a known malignancy, or rebiopsy at progression when the molecular profile may have changed. • Plan the biopsy around the molecular question and not the histological one alone: agree in advance with the pathologist which panel or sequencing will follow, since the tumour tissue required differs by platform. • Whole genome sequencing in the Netherlands requires a tumour cell percentage of at least 20% and at least 50 ng of DNA. Choose the lesion with the highest expected tumour fraction rather than the most accessible one. • Use a coaxial technique whenever multiple cores are needed: it decouples core number from puncture number, and it is the puncture number that drives the complication rate. • In sclerotic bone, attenuation predicts better than the sclerotic versus lytic label: below 610 HU the chance of a diagnostic biopsy is high, and below 370 HU the chance of an NGS-suitable sample is high. • Weigh needle tract seeding only where it is real. In colorectal liver metastases in a resectable patient the reported rate is 16 to 19% and caution is justified; in renal cell carcinoma and pancreas the rate is so low that biopsy should not be withheld for it. In early lung cancer that is a candidate for resection, especially subpleural, an individual decision is needed: observational studies have shown more pleural or local-regional recurrence after biopsy there."
+     }
+    }
+   ],
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Incidence, timing, and risk factors of severe complications after percutaneous ultrasound-guided tumor biopsy: a proposal for safe aftercare based on 30 years´ experience",
+   "bron": "https://doi.org/10.1186/s12880-026-02430-z",
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "A Comparison of Commonly Utilized Diagnostic Biopsy Techniques for Pediatric Patients With Cancer: A Systematic Review by the APSA Cancer Committee",
+   "bron": "https://doi.org/10.1016/j.jpedsurg.2024.161893",
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic review",
+   "bron": "https://doi.org/10.1111/bju.70045",
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
+   "bron": "https://doi.org/10.1245/s10434-026-19195-y",
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing Sublobar Resection for Stage I Lung Cancer",
+   "bron": "https://doi.org/10.1148/radiol.250415",
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Preoperative percutaneous transthoracic needle biopsy and pleural recurrence after curative resection for stage I non-small cell lung cancer: a systematic review and meta-analysis",
+   "bron": "https://doi.org/10.21037/jtd-2026-0697",
+   "reden": "Archiefronde biopsie: 6 publicaties (PTNB en recidief, nierbiopsie, complicaties, kinderen), 5 tekstwijzigingen, 36 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "toegevoegd",
