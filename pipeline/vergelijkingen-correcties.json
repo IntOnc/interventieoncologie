@@ -373,14 +373,20 @@
    "door": "handmatig 2026-12-18"
   },
   "pubmed.ncbi.nlm.nih.gov/29283901": {
-   "vs": [],
-   "reden": "systematische review zonder vergelijkende arm",
-   "door": "handmatig 2026-12-18"
+   "vs": [
+    "cement",
+    "conservatief"
+   ],
+   "reden": "review van trials, augmentatie tegen niet-chirurgische behandeling",
+   "door": "paginamodel 2026-12-19"
   },
   "doi.org/10.1016/j.jvir.2012.08.010": {
-   "vs": [],
-   "reden": "cohort zonder vergelijkende arm",
-   "door": "handmatig 2026-12-18"
+   "vs": [
+    "cement",
+    "chirurgie"
+   ],
+   "reden": "percutane augmentatie tegen open chirurgie (Medicare)",
+   "door": "paginamodel 2026-12-19"
   },
   "doi.org/10.1007/s00330-026-12906-9": {
    "vs": [],
@@ -1201,6 +1207,37 @@
    ],
    "reden": "meta-analyse microwave tegen RFA (automatisch herkend als mwa+rfa tegen mwa)",
    "door": "ronde 2026-12-19"
+  },
+  "pubmed.ncbi.nlm.nih.gov/33958537": {
+   "vs": [
+    "cement",
+    "conservatief"
+   ],
+   "reden": "meta-analyse van RCT's, augmentatie tegen vooral niet-chirurgische behandeling",
+   "door": "paginamodel 2026-12-19"
+  },
+  "link.springer.com/article/10.1007/s00270-013-0624-0": {
+   "vs": [
+    "cement+rfa",
+    "cement"
+   ],
+   "reden": "RCT RFA plus vertebroplastiek tegen vertebroplastiek alleen bij myeloom",
+   "door": "paginamodel 2026-12-19"
+  },
+  "doi.org/10.1007/s00586-011-1692-y": {
+   "vs": [],
+   "reden": "osteoporotische fracturen, geen oncologische populatie; niet als vergelijking op deze pagina",
+   "door": "paginamodel 2026-12-19"
+  },
+  "pubmed.ncbi.nlm.nih.gov/30822527": {
+   "vs": [],
+   "reden": "review van overwegend niet-vergelijkende studies, uitkomsten voor en na",
+   "door": "paginamodel 2026-12-19"
+  },
+  "doi.org/10.3171/2025.8.spine25764": {
+   "vs": [],
+   "reden": "volgorde van radiotherapie en cement, geen vergelijking tussen behandelingen",
+   "door": "paginamodel 2026-12-19"
   }
  }
 }
