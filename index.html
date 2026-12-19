@@ -687,6 +687,27 @@
   .vglsam{margin:0 0 6px;font-size:14px;line-height:1.6;color:#22323f}
   .vglres{margin:6px 0 4px;border-top:1px solid var(--line)}
   .vglres li{font-size:13px;color:#38495a}
+  .metaregel:empty,.kerntegels:empty{display:none}
+  .lay2 .meta{display:none} .metaregel{font-size:12.5px;color:var(--muted);margin:2px 0 8px}
+  .lay2 #c-pos{display:none}
+  .lay2 .bottomline{background:none;border:0;padding:0;margin:0 0 12px;font-size:15.5px;line-height:1.6;color:var(--ink);border-radius:0}
+  .kerntegels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 4px}
+  @media(min-width:760px){.kerntegels{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .kt{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;display:flex;flex-direction:column;gap:1px}
+  .kt-g{font-size:22px;font-weight:750;color:var(--brand);line-height:1.15;letter-spacing:-.01em}
+  .kt-t{font-size:12.5px;color:var(--ink);line-height:1.35} .kt-s{font-size:11px;color:var(--muted);line-height:1.35}
+  .restabs{display:flex;gap:6px;margin:2px 0 14px;overflow-x:auto;scrollbar-width:none} .restabs::-webkit-scrollbar{display:none}
+  .restabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:#38495a;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+  .restabs button.aan{background:var(--brand);border-color:var(--brand);color:#fff}
+  .lay2 .rg-res li.thema{background:none;border-left:0;padding:0;margin:0 0 12px;border-radius:0}
+  .lay2 .rg-res .th-k{color:var(--muted)}
+  .lay2 .vglgroep{background:#fff}
+  .resnoot{font-size:12.5px;line-height:1.5;color:var(--muted);margin:4px 0 0}
+  ul.plus{list-style:none;margin:0;padding:0 0 0 12px;border-left:3px solid #1d8a66} ul.plus li{font-size:14px;line-height:1.55;color:#22323f;margin:0 0 8px} ul.plus li>b:first-child{color:#147a5a}
+  .lay2 #sec-litall h4{cursor:pointer;display:flex;align-items:center;justify-content:space-between}
+  .lay2 #sec-litall h4::after{content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
+  .lay2 #sec-litall.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4){display:none}
+  .lay2 #sec-gl>.lead{display:none}
   .resgroep{margin:4px 0 22px}
   .rg-kop{font-size:17px;font-weight:700;color:var(--ink);margin:6px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--brand)}
   .rg-res{list-style:none;padding:0;margin:0 0 10px}
@@ -832,12 +853,14 @@
           <span class="pill" id="c-grade"></span>
           <span class="pill date" id="c-date"></span>
         </div>
+        <div class="metaregel" id="c-metaregel"></div>
         <div class="doc-deel" id="c-deel"></div>
       </div>
 
       <nav class="secnav" id="secnav" aria-label="Secties"></nav>
       <div class="sec" id="sec-pos"><h4 data-i="s_pos"></h4>
         <div class="bottomline" id="c-bl"></div>
+        <div class="kerntegels" id="c-kern"></div>
         <div class="posbox" id="c-pos"></div>
         <div id="c-vgs"></div>
         <div id="sec-pop" style="display:none"><div class="minikop" id="c-popkop"></div><div id="c-pop"></div><div class="lead" id="c-poplead" style="margin:6px 0 0"></div></div>
@@ -846,6 +869,7 @@
       <div class="sec" id="sec-res"><h4 data-i="s_res"></h4><p class="seclead" id="c-posv"></p>
         <div id="sec-vgl" style="display:none"><div class="minikop" id="c-vglkop"></div><div id="c-vgl"></div><div class="lead" id="c-vgllead" style="margin:0 0 6px"></div></div>
         <div class="minikop" id="c-reskop"></div><ul class="crit" id="c-res"></ul><div id="c-resg"></div></div>
+      <div class="sec" id="sec-plus" style="display:none"><h4 id="c-pluskop"></h4><div id="c-plus"></div></div>
       <div class="sec" id="sec-alt"><h4 data-i="s_alt"></h4><div id="c-alts"></div></div>
 
       <div class="evgroup" id="sec-lit">
@@ -1758,6 +1782,7 @@ function refTipHTML(u){
   window.addEventListener('scroll',()=>{ if(tip) tip.style.display='none'; },{passive:true});
 })();
 function naarPub(u){
+  const _l=document.getElementById('sec-litall'); if(_l) _l.classList.remove('dicht');
   if(litFilter!=='alle'){ litFilter='alle'; renderLit(); }
   const st=PAG.kaartlit; if(!st) return;
   const i=st.rijen.findIndex(r=>r.includes('data-u="'+u+'"')); if(i<0) return;
@@ -1938,7 +1963,7 @@ function renderCard(){
     pv.textContent=(lang==='nl'?'Bron: ':'Source: ')+u+(lang==='nl'?' · afgedrukt op ':' · printed on ')
       +new Date().toLocaleDateString(lang==='nl'?'nl-NL':'en-GB'); }
   renderRichtlijnen();
-  renderLit(); renderVglKaart(); { const rk=document.getElementById('c-reskop'), heeftV=document.getElementById('sec-vgl').style.display!=='none', heeftR=(CARDS[current][lang].results||[]).length; rk.textContent=(heeftV&&heeftR)?NE('Overige uitkomsten','Other outcomes'):''; rk.style.display=(heeftV&&heeftR)?'':'none'; } renderVglSamenvatting(); renderResGroepen(); renderPop(); renderSindsRichtlijn(); renderSecnav();
+  renderLit(); renderVglKaart(); { const rk=document.getElementById('c-reskop'), heeftV=document.getElementById('sec-vgl').style.display!=='none', heeftR=(CARDS[current][lang].results||[]).length; rk.textContent=(heeftV&&heeftR)?NE('Overige uitkomsten','Other outcomes'):''; rk.style.display=(heeftV&&heeftR)?'':'none'; } renderVglSamenvatting(); renderResGroepen(); renderPop(); renderSindsRichtlijn(); renderSecnav(); applyI18nKaart(); pasOpzetToe();
 }
 // ── Onderlinge verwijzingen tussen kaarten ───────────────────────────
 function techVanTekst(tekst){
@@ -2680,6 +2705,27 @@ function vglBlokHTML(n,groep,sam,d){
   return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${hesc(vglTitel(groep.v))}</div><div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
       ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
       <ul class="vglres">${(vglOpen[n]?its:its.slice(0,VGL_MAX)).map(x=>vglResRegel(x.p,x.v,d,sam&&its.length===1)).join('')}${its.length>VGL_MAX?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`nog ${its.length-VGL_MAX} ${its.length-VGL_MAX===1?'studie':'studies'}`,`${its.length-VGL_MAX} more ${its.length-VGL_MAX===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
+const resTab={};
+function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#detail h4[data-i]').forEach(el=>{ const k=el.getAttribute('data-i'); if(typeof s[k]==='string') el.innerHTML=s[k]; }); plaatsSectieKnoppen(); }
+// Opzet 2 (lay: 2): kern met tegels, geschikt/minder geschikt, resultaten in tabs, bijkomende voordelen, richtlijnen, literatuur ingeklapt
+function pasOpzetToe(){
+  const d=CARDS[current][lang], kaart=document.querySelector('#detail .doccard'), l2=d.lay===2;
+  kaart.classList.toggle('lay2',l2);
+  const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
+  document.getElementById('c-kern').innerHTML=l2?(d.kern||[]).map(k=>`<div class="kt"><span class="kt-g">${k.g}</span><span class="kt-t">${k.t}</span>${k.s?`<span class="kt-s">${refLinks(k.s)}</span>`:''}</div>`).join(''):'';
+  document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
+  const plus=document.getElementById('sec-plus'), st=d.sterk&&d.sterk.punten&&d.sterk.punten.length;
+  plus.style.display=(l2&&st)?'':'none';
+  if(l2&&st){ document.getElementById('c-pluskop').textContent=NE('Bijkomende voordelen','Additional advantages');
+    document.getElementById('c-plus').innerHTML=`<ul class="plus">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`; }
+  document.getElementById('sec-alt').style.display=(l2&&!d.centrum)?'none':'';
+  const lit=document.getElementById('sec-litall');
+  if(l2){ if(!lit.dataset.klap){ lit.dataset.klap='1'; lit.classList.add('dicht'); const h=lit.querySelector('h4'); h.setAttribute('role','button'); h.tabIndex=0; h.onclick=()=>lit.classList.toggle('dicht'); h.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); lit.classList.toggle('dicht'); } }; } }
+  else lit.classList.remove('dicht');
+  if(l2){ zet('#sec-pos h4',NE('Kern','Essentials')); zet('#sec-crit .tweekol>div:first-child h4',NE('Geschikt','Suitable')); zet('#sec-lim h4',NE('Minder geschikt','Less suitable'));
+    document.getElementById('secnav').innerHTML=[['sec-pos',NE('Kern','Essentials')],['sec-crit',NE('Geschikt','Suitable')],['sec-res',NE('Resultaten','Results')],...(st?[['sec-plus',NE('Voordelen','Advantages')]]:[]),['sec-gl',NE('Richtlijnen','Guidelines')],['sec-litall',NE('Literatuur','Literature')]]
+      .map(([id,t])=>`<a href="#" onclick="event.preventDefault();${id==='sec-litall'?"document.getElementById('sec-litall').classList.remove('dicht');":''}naarSectie('${id}')">${t}</a>`).join(''); }
+}
 function renderResGroepen(){
   const box=document.getElementById('c-resg'); if(!box) return false;
   const d=CARDS[current][lang]; const RG=d.res_groepen;
@@ -2690,12 +2736,15 @@ function renderResGroepen(){
   if(VGL) ['core','latest'].forEach(k=>(d[k]||[]).forEach(p=>{ const v=vglVan(p[2]); if(!v||!v.vs||!v.vs.length) return;
     const gid=pop[normUrl(p[2])]||standaard; if(!alle[gid]) return; const n=gid+'·'+groepNaam(v);
     (alle[gid][n]=alle[gid][n]||{v:v,items:[]}).items.push({p:p,k:k,v:v}); }));
-  box.innerHTML=RG.map(r=>{
+  const lay2=CARDS[current][lang].lay===2;
+  if(lay2&&!RG.some(r=>r.id===resTab[current])) resTab[current]=RG[0].id;
+  const tabs=lay2?`<div class="restabs" role="tablist">${RG.map(r=>`<button type="button" role="tab" aria-selected="${r.id===resTab[current]}" class="${r.id===resTab[current]?'aan':''}" onclick="resTab[current]='${r.id}';renderResGroepen()">${r.kort||r.titel}</button>`).join('')}</div>`:'';
+  box.innerHTML=tabs+RG.filter(r=>!lay2||r.id===resTab[current]).map(r=>{
     const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
     const res=(r.results||[]).map(themaHTML).join('');
     const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
-    return `<div class="resgroep"><h5 class="rg-kop">${r.titel}</h5>${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
-    + (VGL?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
+    return `<div class="resgroep">${lay2?'':`<h5 class="rg-kop">${r.titel}</h5>`}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
+    + (d.res_noot?`<p class="resnoot">${refLinks(d.res_noot)}</p>`:'') + (VGL&&!lay2?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
   document.getElementById('sec-vgl').style.display='none';
   document.getElementById('c-res').innerHTML=''; const rk=document.getElementById('c-reskop'); rk.style.display='none';
   return true;

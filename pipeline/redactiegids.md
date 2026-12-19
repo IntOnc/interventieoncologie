@@ -288,6 +288,15 @@ Cureren is kiezen, niet inkorten tot het onleesbaar is:
   ongunstig is; als ze tot de sterkste bronnen hoort, blijft ze staan.
 - Verwijder nooit een publicatie uit de literatuur om de pagina korter te maken; cureren gaat over de zichtbare tekst.
 
+## Nieuwe paginaopzet (`lay: 2`, proef op long-ablatie)
+Een pagina met `"lay": 2` toont: kern (`bl` in twee tot vier zinnen, met één zin richtlijnpositie) met vier kerngetallen
+(`kern`: lijst van `{"g": getal, "t": wat het is, "s": context}`, elk getal moet ook in `results` of een vergelijking
+met bron staan); Geschikt (`crit`) en Minder geschikt (`lim`, alleen klinische grenzen); Resultaten in tabs per
+indicatie (`res_groepen`, met `kort` als tabnaam) en `res_noot` voor de kanttekening bij het bewijs; Bijkomende
+voordelen (`sterk`); Richtlijnen; Literatuur ingeklapt. Alternatieven en de richtlijnen bovenaan worden niet getoond.
+Zet `lay: 2` niet zelf op andere pagina's; dat gebeurt pas na akkoord van Kenneth. Laat deze velden op long-ablatie
+intact en werk `kern` bij als het onderliggende getal verandert.
+
 ## Resultaten per indicatie (`res_groepen`)
 Behandelt een pagina duidelijk verschillende indicaties (bijvoorbeeld primair NSCLC en longmetastasen, of HCC en
 levermetastasen), dan volgt "Resultaten" die indeling met `res_groepen`: een lijst van groepen
