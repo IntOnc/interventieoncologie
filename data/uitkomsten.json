@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 50,
+  "geen_abstract": 51,
   "bron_onbekend": 52,
   "geverifieerd": 82,
   "niet_herleid": 56,
-  "zonder_getal": 14
+  "zonder_getal": 13
  },
  "records": [
   {
@@ -2925,16 +2925,42 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b52a42a5b0",
+   "id": "406ced2c00",
    "kaart": "ire-pancreas",
    "regel": 4,
-   "tekst_nl": "Cohortstudies suggereren een overlevingswinst van IRE bovenop chemotherapie ten opzichte van chemotherapie alleen (Martin et al., Ann Surg).",
-   "tekst_en": "Cohort studies suggest a survival benefit of IRE added to chemotherapy versus chemotherapy alone (Martin et al., Ann Surg).",
+   "tekst_nl": "Winst bovenop chemotherapie is in cohortstudies wisselend. In een propensity-gematchte vergelijking (54 patiënten met IRE, 85 met chemotherapie en radiotherapie) was de mediane overleving 20 tegen 13 maanden (p=0,03) (Martin et al., Ann Surg Oncol 2012). In het prospectieve Nederlandse IMPALA-cohort (132 patiënten) was dat na inductiechemotherapie 16 maanden na IRE tegen 15 maanden zonder resectie of IRE (Vogel et al., Ann Surg Oncol 2017).",
+   "tekst_en": "Benefit on top of chemotherapy is inconsistent in cohort studies. In a propensity matched comparison (54 patients with IRE, 85 with chemotherapy and radiotherapy) median survival was 20 versus 13 months (p=0.03) (Martin et al., Ann Surg Oncol 2012). In the prospective Dutch IMPALA cohort (132 patients) it was 16 months after IRE versus 15 months without resection or IRE after induction chemotherapy (Vogel et al., Ann Surg Oncol 2017).",
    "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tijdstip": [
+    "13 maanden",
+    "16 maanden",
+    "15 maanden"
+   ],
+   "kerngetallen": [
+    "20",
+    "13",
+    "16",
+    "15"
+   ],
+   "getallen": [
+    "54",
+    "85",
+    "20",
+    "13",
+    "0.03",
+    "132",
+    "16",
+    "15"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1245/s10434-017-5900-9",
+    "url": "https://doi.org/10.1245/s10434-017-5900-9",
+    "titel": "Induction Chemotherapy Followed by Resection or Irreversible Electroporation in Locally Advanced Pancreatic Cancer (IMPALA): A Prospective Cohort Study",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 132
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "ea02f7cb37",
