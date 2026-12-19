@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 746,
+  "totaal": 745,
   "per_prioriteit": {
    "1": 1,
-   "2": 478,
+   "2": 477,
    "3": 267
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 165,
+   "getal_herleiden": 164,
    "nl_en_verschil": 20,
    "belasting_invullen": 41,
    "bron_koppelen": 88,
@@ -204,16 +204,6 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
-  },
-  {
-   "id": "11ad722df3",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel: ['1.3'] staat niet in het abstract van 'Predictive Factors for Adverse Event Outcomes After Transarterial Radioembolization with Y'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[8]",
-   "url": "https://link.springer.com/article/10.1007/s00270-023-03391-4",
-   "uitkomst": "edbcf1a6e5"
   },
   {
    "id": "f2900c5039",
@@ -1888,8 +1878,8 @@
    "wat": "Tumor absorbed dose and outcomes after Y-90 glass radioembolization for colorectal liver metastases: does dose escalation improve survival in real-world practice? (Eur J Nucl Med Mol Imaging): citeert 5 publicaties van de site.",
    "doi": "10.1007/s00259-026-07933-z",
    "raakt": [
-    "Predictive Factors for Adverse Event Outcomes After Transarterial Radi",
     "A global evaluation of advanced dosimetry in transarterial radioemboli",
+    "Predictive Factors for Adverse Event Outcomes After Transarterial Radi",
     "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Color",
     "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
     "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A"
