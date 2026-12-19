@@ -3243,6 +3243,7 @@
  "I1322918889": {
   "kaarten": [
    "biopsie",
+   "gastrostomie",
    "long-ablatie"
   ],
   "land": "US",
@@ -3250,23 +3251,32 @@
    "I204866599",
    "I4210102099",
    "I4210114783",
-   "I4210149289"
+   "I4210149289",
+   "I4210154663"
   ],
   "naam": "United States Department of Veterans Affairs",
   "onderdelen": [
    "Atlanta VA Health Care System",
+   "Kansas City VA Medical Center",
    "VA Ann Arbor Healthcare System",
    "VA Center for Clinical Management Research",
    "VA Palo Alto Health Care System"
   ],
   "personen": [
    "A5027762171",
+   "A5032471033",
    "A5040753991",
    "A5059358791",
    "A5059915349",
-   "A5065894850"
+   "A5062196649",
+   "A5065894850",
+   "A5100718227",
+   "A5108253100",
+   "A5112387106",
+   "A5113524320"
   ],
   "publicaties": [
+   "doi.org/10.1007/s10620-022-07569-7",
    "doi.org/10.1016/j.adro.2021.100707",
    "link.springer.com/article/10.1007/s00270-017-1861-4"
   ],
@@ -3417,6 +3427,7 @@
  "I1325899441": {
   "kaarten": [
    "biopsie",
+   "gastrostomie",
    "hcc-tace",
    "leverperfusie",
    "net-embolisatie",
@@ -3442,6 +3453,7 @@
    "A5000840179",
    "A5001406528",
    "A5006363651",
+   "A5007637560",
    "A5008158683",
    "A5012748795",
    "A5019126435",
@@ -3453,12 +3465,16 @@
    "A5039772964",
    "A5040088751",
    "A5041078047",
+   "A5041720160",
    "A5041759678",
    "A5041872090",
    "A5046219779",
+   "A5047333282",
    "A5049924678",
    "A5050029611",
+   "A5053122944",
    "A5055774990",
+   "A5058058046",
    "A5059523075",
    "A5061469689",
    "A5069187235",
@@ -3476,7 +3492,9 @@
    "A5100647137",
    "A5101891646",
    "A5103063031",
+   "A5104908410",
    "A5109085492",
+   "A5109491711",
    "A5110656745",
    "A5110830415",
    "A5111013875",
@@ -3484,6 +3502,7 @@
   ],
   "publicaties": [
    "doi.org/10.1001/jamanetworkopen.2023.25332",
+   "doi.org/10.1007/s00270-021-02806-4",
    "doi.org/10.1016/s0140-6736(24)02575-3",
    "doi.org/10.1016/s1470-2045(24)00223-7",
    "doi.org/10.1056/nejmoa2103485",
@@ -3549,6 +3568,7 @@
    "cca-ablatie",
    "cca-biliair",
    "effusie-drainage",
+   "gastrostomie",
    "hcc-tace",
    "hcc-tare",
    "long-ablatie",
@@ -3588,6 +3608,7 @@
    "A5013514686",
    "A5014996045",
    "A5015086487",
+   "A5016476174",
    "A5018380826",
    "A5019742048",
    "A5021301950",
@@ -3610,10 +3631,12 @@
    "A5051289606",
    "A5053799877",
    "A5054901373",
+   "A5055836104",
    "A5057541046",
    "A5059907763",
    "A5060351845",
    "A5062848479",
+   "A5062974892",
    "A5064091011",
    "A5065197556",
    "A5065706799",
@@ -3626,6 +3649,7 @@
    "A5071743885",
    "A5072257104",
    "A5072794440",
+   "A5073891000",
    "A5074015095",
    "A5074572906",
    "A5074938332",
@@ -3634,6 +3658,7 @@
    "A5078088463",
    "A5078402900",
    "A5078849443",
+   "A5079608239",
    "A5080642516",
    "A5083513023",
    "A5083871900",
@@ -3665,6 +3690,7 @@
    "ajnr.org/content/29/4/642",
    "doi.org/10.1002/cncr.27793",
    "doi.org/10.1002/cncr.35720",
+   "doi.org/10.1002/jpen.2365",
    "doi.org/10.1016/j.adro.2021.100707",
    "doi.org/10.1016/j.chest.2023.12.013",
    "doi.org/10.1016/j.jvir.2025.05.032",
@@ -7777,6 +7803,27 @@
   "stad": "Oslo",
   "type": "education"
  },
+ "I185163786": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "SA",
+  "leden": [
+   "I185163786"
+  ],
+  "naam": "King Abdulaziz University",
+  "onderdelen": [],
+  "personen": [
+   "A5064452173",
+   "A5087672866"
+  ],
+  "publicaties": [
+   "doi.org/10.1007/s00520-026-10964-9"
+  ],
+  "ror": "02ma4wv74",
+  "stad": "Jeddah",
+  "type": "education"
+ },
  "I185261750": {
   "kaarten": [
    "bot-ablatie",
@@ -7797,21 +7844,27 @@
    "A5002111756",
    "A5003140916",
    "A5006747908",
+   "A5007637560",
    "A5008282524",
    "A5010029330",
    "A5022511452",
    "A5037355162",
    "A5037659354",
    "A5039591423",
+   "A5041720160",
    "A5044623002",
+   "A5047333282",
    "A5048554683",
+   "A5053122944",
    "A5055774990",
    "A5055888408",
+   "A5058058046",
    "A5061469689",
    "A5068472891",
    "A5074359131",
    "A5078230568",
    "A5078574778",
+   "A5082929828",
    "A5083565293",
    "A5084835848",
    "A5086376126",
@@ -7819,6 +7872,8 @@
    "A5091834563",
    "A5098999866",
    "A5103006903",
+   "A5104908410",
+   "A5109491711",
    "A5111214382",
    "A5111708969",
    "A5112688938",
@@ -7827,6 +7882,7 @@
   ],
   "publicaties": [
    "apm.amegroups.org/article/view/112590/html",
+   "doi.org/10.1007/s00270-021-02806-4",
    "doi.org/10.1016/j.jvir.2024.05.011",
    "doi.org/10.1016/s1470-2045(24)00223-7",
    "doi.org/10.21037/apm-23-573",
@@ -8188,6 +8244,26 @@
   "stad": "Changchun",
   "type": "education"
  },
+ "I195631090": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "SA",
+  "leden": [
+   "I195631090"
+  ],
+  "naam": "Majmaah University",
+  "onderdelen": [],
+  "personen": [
+   "A5106773694"
+  ],
+  "publicaties": [
+   "doi.org/10.1007/s00520-026-10964-9"
+  ],
+  "ror": "01mcrnj60",
+  "stad": "Riyadh",
+  "type": "education"
+ },
  "I196349391": {
   "kaarten": [
    "biopsie",
@@ -8430,6 +8506,26 @@
   ],
   "ror": "051escj72",
   "stad": "Montpellier",
+  "type": "education"
+ },
+ "I199693650": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "SA",
+  "leden": [
+   "I199693650"
+  ],
+  "naam": "Umm al-Qura University",
+  "onderdelen": [],
+  "personen": [
+   "A5140632535"
+  ],
+  "publicaties": [
+   "doi.org/10.1007/s00520-026-10964-9"
+  ],
+  "ror": "01xjqrm90",
+  "stad": "Makkah",
   "type": "education"
  },
  "I200166805": {
@@ -9383,28 +9479,40 @@
  },
  "I2250650973": {
   "kaarten": [
+   "gastrostomie",
    "hcc-ablatie",
    "hcc-tare"
   ],
   "land": "KR",
   "leden": [
-   "I2802194831"
+   "I2802194831",
+   "I4405260731"
   ],
   "naam": "Samsung (South Korea)",
   "onderdelen": [
+   "Research Institute for Future Medicine",
    "Samsung Medical Center"
   ],
   "personen": [
+   "A5007213477",
    "A5008976057",
+   "A5011549329",
+   "A5034533911",
+   "A5037427704",
    "A5056642475",
    "A5062328385",
+   "A5064386987",
    "A5071923388",
    "A5089872352",
+   "A5100725239",
+   "A5108060231",
+   "A5109356808",
    "A5114138715"
   ],
   "publicaties": [
    "doi.org/10.1016/j.diii.2025.09.002",
-   "doi.org/10.3350/cmh.2026.0535"
+   "doi.org/10.3350/cmh.2026.0535",
+   "doi.org/10.3390/nu12092756"
   ],
   "ror": "04w3jy968",
   "stad": "Seoul",
@@ -11557,6 +11665,27 @@
   ],
   "ror": "05tjan294",
   "stad": "Flint",
+  "type": "healthcare"
+ },
+ "I2800686125": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "DE",
+  "leden": [
+   "I2800686125"
+  ],
+  "naam": "Klinikum St. Georg",
+  "onderdelen": [],
+  "personen": [
+   "A5000364178",
+   "A5061864013"
+  ],
+  "publicaties": [
+   "doi.org/10.1055/s-0043-121879"
+  ],
+  "ror": "02y8hn179",
+  "stad": "Leipzig",
   "type": "healthcare"
  },
  "I2800695023": {
@@ -22787,6 +22916,30 @@
   "stad": "Hangzhou",
   "type": "education"
  },
+ "I4210127754": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "SA",
+  "leden": [
+   "I4405293457"
+  ],
+  "naam": "Ministry of Health",
+  "onderdelen": [
+   "Makkah Health Cluster"
+  ],
+  "personen": [
+   "A5087672866",
+   "A5111105964",
+   "A5140642692"
+  ],
+  "publicaties": [
+   "doi.org/10.1007/s00520-026-10964-9"
+  ],
+  "ror": "030atj633",
+  "stad": "Riyadh",
+  "type": "government"
+ },
  "I4210127955": {
   "kaarten": [
    "cca-biliair"
@@ -26465,6 +26618,26 @@
   "stad": "Erlangen",
   "type": "healthcare"
  },
+ "I4210149826": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "SA",
+  "leden": [
+   "I4210149826"
+  ],
+  "naam": "King Fahad Hospital Jeddah",
+  "onderdelen": [],
+  "personen": [
+   "A5033933660"
+  ],
+  "publicaties": [
+   "doi.org/10.1007/s00520-026-10964-9"
+  ],
+  "ror": "04ws1n245",
+  "stad": "Jeddah",
+  "type": "healthcare"
+ },
  "I4210149843": {
   "kaarten": [
    "vcs-stent"
@@ -29692,6 +29865,29 @@
   "stad": "Shenzhen",
   "type": "healthcare"
  },
+ "I4387154868": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "SA",
+  "leden": [
+   "I4210113049"
+  ],
+  "naam": "Ministry of Defense",
+  "onderdelen": [
+   "Armed Forces Hospitals Taif Region"
+  ],
+  "personen": [
+   "A5011073781",
+   "A5126580980"
+  ],
+  "publicaties": [
+   "doi.org/10.1007/s00520-026-10964-9"
+  ],
+  "ror": "03dtp6w69",
+  "stad": "Riyadh",
+  "type": "government"
+ },
  "I4388482747": {
   "kaarten": [
    "hcc-tace"
@@ -31266,6 +31462,26 @@
   ],
   "ror": "04fzm7v55",
   "stad": "Zielona Góra",
+  "type": "education"
+ },
+ "I4665924": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "DE",
+  "leden": [
+   "I4665924"
+  ],
+  "naam": "University of Rostock",
+  "onderdelen": [],
+  "personen": [
+   "A5072835281"
+  ],
+  "publicaties": [
+   "doi.org/10.1055/s-0043-121879"
+  ],
+  "ror": "03zdwsf69",
+  "stad": "Rostock",
   "type": "education"
  },
  "I47508984": {
@@ -33045,6 +33261,26 @@
   "stad": "Vienna",
   "type": "education"
  },
+ "I76198965": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "DE",
+  "leden": [
+   "I76198965"
+  ],
+  "naam": "Friedrich Schiller University Jena",
+  "onderdelen": [],
+  "personen": [
+   "A5061864013"
+  ],
+  "publicaties": [
+   "doi.org/10.1055/s-0043-121879"
+  ],
+  "ror": "05qpz1x62",
+  "stad": "Jena",
+  "type": "education"
+ },
  "I76214153": {
   "kaarten": [
    "biopsie",
@@ -33858,6 +34094,7 @@
  },
  "I848706": {
   "kaarten": [
+   "gastrostomie",
    "hcc-ablatie",
    "hcc-tare"
   ],
@@ -33868,16 +34105,24 @@
   "naam": "Sungkyunkwan University",
   "onderdelen": [],
   "personen": [
+   "A5007213477",
    "A5008976057",
+   "A5011549329",
+   "A5034533911",
+   "A5037427704",
    "A5056642475",
    "A5062328385",
    "A5071923388",
    "A5089872352",
+   "A5100725239",
+   "A5108060231",
+   "A5109356808",
    "A5114138715"
   ],
   "publicaties": [
    "doi.org/10.1016/j.diii.2025.09.002",
-   "doi.org/10.3350/cmh.2026.0535"
+   "doi.org/10.3350/cmh.2026.0535",
+   "doi.org/10.3390/nu12092756"
   ],
   "ror": "04q78tk20",
   "stad": "Seoul",
@@ -34666,6 +34911,29 @@
   "stad": "Lubbock",
   "type": "education"
  },
+ "I926574661": {
+  "kaarten": [
+   "gastrostomie"
+  ],
+  "land": "DE",
+  "leden": [
+   "I926574661"
+  ],
+  "naam": "Leipzig University",
+  "onderdelen": [],
+  "personen": [
+   "A5006699890",
+   "A5072954525",
+   "A5090084044",
+   "A5110405751"
+  ],
+  "publicaties": [
+   "doi.org/10.1055/s-0043-121879"
+  ],
+  "ror": "03s7gtk40",
+  "stad": "Leipzig",
+  "type": "education"
+ },
  "I92864154": {
   "kaarten": [
    "tumorbloeding"
@@ -34746,6 +35014,7 @@
   "kaarten": [
    "bc-cryo",
    "crc-tare",
+   "gastrostomie",
    "ire-pancreas",
    "leverperfusie",
    "wervel-ablatie"
@@ -34771,9 +35040,11 @@
    "A5037465701",
    "A5044175052",
    "A5045066741",
-   "A5080404941"
+   "A5080404941",
+   "A5112387106"
   ],
   "publicaties": [
+   "doi.org/10.1007/s10620-022-07569-7",
    "doi.org/10.1056/nejmoa2103485",
    "doi.org/10.1097/sla.0000000000001441",
    "doi.org/10.1148/radiol.220387",
