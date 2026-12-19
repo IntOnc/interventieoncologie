@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 690,
+  "totaal": 685,
   "per_prioriteit": {
    "1": 1,
    "2": 481,
-   "3": 208
+   "3": 203
   },
   "per_soort": {
    "trial_resultaat": 1,
    "getal_herleiden": 186,
    "nieuwe_publicatie": 411,
    "belasting_invullen": 41,
-   "bron_koppelen": 37,
+   "bron_koppelen": 32,
    "getal_toevoegen": 10,
    "verouderd": 4
   }
@@ -629,34 +629,34 @@
    "uitkomst": "fee2e8b78f"
   },
   {
-   "id": "7ee83b1990",
+   "id": "ad8bae6ccd",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel: ['0.00001', '0.0004', '18'] staat niet in het abstract van 'Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['202', '30', '34.7'] staat niet in het abstract van 'Retrograde pyelography predicts retrograde ureteral stenting failure and reduces unnecessa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0184965",
+   "uitkomst": "fa366be4ce"
+  },
+  {
+   "id": "c66bdccece",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "urineweg-drainage",
+   "wat": "Resultaatregel: ['11.7', '30.8', '5.6', '82'] staat niet in het abstract van 'Clinical outcomes and prognostic factors associated with internal ureteral stent placement'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.urology.2024.05.042",
-   "uitkomst": "3e1a3f7852"
+   "url": "https://doi.org/10.1007/s00520-020-05413-0",
+   "uitkomst": "4e009532f1"
   },
   {
-   "id": "2e91d5d5be",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel: ['34.7'] staat niet in het abstract van 'Predicting the failure of retrograde ureteral stent insertion for managing malignant urete'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://www.spandidos-publications.com/10.3892/ol.2015.3961",
-   "uitkomst": "f2efcd68d0"
-  },
-  {
-   "id": "b74c03c37c",
+   "id": "6d50224c99",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "urineweg-drainage",
    "wat": "Resultaatregel: ['56.5'] staat niet in het abstract van 'Antibiotic prophylaxis in percutaneous nephrostomy placements and replacements for maligna'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[10]",
+   "veld": "results[4]",
    "url": "https://doi.org/10.3389/fradi.2026.1787168",
-   "uitkomst": "2fa74592c0"
+   "uitkomst": "13f383b049"
   },
   {
    "id": "76b1fbbb13",
@@ -6504,52 +6504,12 @@
    "veld": "results[2]"
   },
   {
-   "id": "5eecc897b6",
+   "id": "88e39a15a8",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (C",
-   "veld": "results[0]"
-  },
-  {
-   "id": "96de91cf9c",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een systematische review van 25 directe vergelijkingen (1864 patiënten) vond een technisch succes van 98,8% voor nefrostomie tegen 70,3% voor de retrograde sten",
-   "veld": "results[3]"
-  },
-  {
-   "id": "0106586547",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De breedste systematische review (82 studies, 8796 patiënten, nefrostomie en ureterstent) kwam uit op een gerapporteerde mediane overleving na interventie van o",
-   "veld": "results[6]"
-  },
-  {
-   "id": "e80ef7ca24",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij pyonefrose treedt septische shock op bij 7 tot 9% op het moment van de nefrostomie; onbehandelde geïnfecteerde obstructie kent een mortaliteit tot 19% (CIRS",
-   "veld": "results[8]"
-  },
-  {
-   "id": "57e3f877e1",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Overige majeure complicaties van nefrostomie (SIR-drempelwaarden): bloeding met transfusiebehoefte 4%, vaatletsel 1%, darmperforatie 1% en pleurale complicaties",
-   "veld": "results[9]"
-  },
-  {
-   "id": "dc1f134373",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nierfunctie herstelt vaak maar niet volledig: in een cohort van 62 patiënten verbeterde het creatinine bij 45,2% en het ureum bij 50,0%, maar bleef de waarde va",
-   "veld": "results[11]"
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Ernstige complicaties: septische shock bij nefrostomie voor pyonefrose 7 tot 9%, niet-doelorgaanpunctie 0,1 tot 0,2% en overlijden binnen 30 dagen 0,192% (CIRSE",
+   "veld": "results[5]"
   },
   {
    "id": "227e6b290c",

@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1918,
+  "paren": 1911,
   "nl_en_verschil": 19,
-  "publicaties": 990,
+  "publicaties": 993,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
-  "zonder_abstract": 382,
-  "regels": 235,
-  "regels_geen_abstract": 45,
-  "regels_bron_onbekend": 37,
+  "zonder_abstract": 385,
+  "regels": 229,
+  "regels_geen_abstract": 44,
+  "regels_bron_onbekend": 32,
   "regels_geverifieerd": 73,
   "regels_niet_herleid": 70,
   "regels_zonder_getal": 10
@@ -1823,84 +1823,52 @@
    "van": 13
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "urineweg-drainage",
-   "veld": "results[0]",
-   "id": "48102dd6ac",
-   "tekst": "Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (C"
+   "veld": "results[1]",
+   "id": "fa366be4ce",
+   "bron": "Retrograde pyelography predicts retrograde ureteral stenting failure and reduces unnecessa",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0184965",
+   "niet_in_abstract": [
+    "202",
+    "30",
+    "34.7"
+   ],
+   "tekst": "Falen van de retrograde stent: bij 34,7% van 202 ureters, met ECOG 2 of hoger, hydronefrose boven 30 mm en blaaswandinvasie als voorspellers (Wang et al., Oncol Lett 2016); per patiënt 14,1%, met graa"
   },
   {
    "soort": "regel_getal",
    "kaart": "urineweg-drainage",
    "veld": "results[2]",
-   "id": "3e1a3f7852",
-   "bron": "Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant ",
-   "url": "https://doi.org/10.1016/j.urology.2024.05.042",
+   "id": "4e009532f1",
+   "bron": "Clinical outcomes and prognostic factors associated with internal ureteral stent placement",
+   "url": "https://doi.org/10.1007/s00520-020-05413-0",
    "niet_in_abstract": [
-    "0.00001",
-    "0.0004",
-    "18"
+    "11.7",
+    "30.8",
+    "5.6",
+    "82"
    ],
-   "tekst": "De grootste meta-analyse (18 vergelijkende studies, 1228 patienten) bevestigt dit beeld en vult het aan: nefrostomie faalde minder vaak als procedure (p&lt;0,00001) en als definitieve interventie (p=0"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "urineweg-drainage",
-   "veld": "results[3]",
-   "id": "46cb64efcb",
-   "tekst": "Een systematische review van 25 directe vergelijkingen (1864 patiënten) vond een technisch succes van 98,8% voor nefrostomie tegen 70,3% voor de retrograde sten"
+   "tekst": "Overleving na drainage: gemiddeld 5,6 maanden en 30,8% overleed tijdens dezelfde opname (New et al., J Clin Med 2021); mediaan ongeveer 11,7 maanden over 82 studies (Shah et al., BJUI Compass 2024); n"
   },
   {
    "soort": "regel_getal",
    "kaart": "urineweg-drainage",
    "veld": "results[4]",
-   "id": "f2efcd68d0",
-   "bron": "Predicting the failure of retrograde ureteral stent insertion for managing malignant urete",
-   "url": "https://www.spandidos-publications.com/10.3892/ol.2015.3961",
-   "niet_in_abstract": [
-    "34.7"
-   ],
-   "tekst": "Retrograde stentplaatsing mislukt vaak: bij 34,7% van 202 ureters in 164 patiënten met maligne obstructie, met ECOG 2 of hoger (66,7% falen), hydronefrose boven 30 mm (87,5% falen) en blaaswandinvasie"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "urineweg-drainage",
-   "veld": "results[6]",
-   "id": "0d9b7a5936",
-   "tekst": "De breedste systematische review (82 studies, 8796 patiënten, nefrostomie en ureterstent) kwam uit op een gerapporteerde mediane overleving na interventie van o"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "urineweg-drainage",
-   "veld": "results[8]",
-   "id": "8b1a19da5b",
-   "tekst": "Bij pyonefrose treedt septische shock op bij 7 tot 9% op het moment van de nefrostomie; onbehandelde geïnfecteerde obstructie kent een mortaliteit tot 19% (CIRS"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "urineweg-drainage",
-   "veld": "results[9]",
-   "id": "c5a935661b",
-   "tekst": "Overige majeure complicaties van nefrostomie (SIR-drempelwaarden): bloeding met transfusiebehoefte 4%, vaatletsel 1%, darmperforatie 1% en pleurale complicaties"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "urineweg-drainage",
-   "veld": "results[10]",
-   "id": "2fa74592c0",
+   "id": "13f383b049",
    "bron": "Antibiotic prophylaxis in percutaneous nephrostomy placements and replacements for maligna",
    "url": "https://doi.org/10.3389/fradi.2026.1787168",
    "niet_in_abstract": [
     "56.5"
    ],
-   "tekst": "Infectie is de meest voorkomende late complicatie: in een prospectief cohort van 115 kankerpatiënten kreeg 56,5% binnen twee jaar een pyelonefritis, die onafhankelijk mortaliteit voorspelde (Selman Me"
+   "tekst": "Infectie: pyelonefritis bij 56,5% binnen twee jaar (Selman Mert et al., Actas Urol Esp 2026); urineweginfectie na de eerste plaatsing 0 van 158 met en 3 van 66 zonder antibioticaprofylaxe, maar een me"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "urineweg-drainage",
-   "veld": "results[11]",
-   "id": "96de97f36c",
-   "tekst": "Nierfunctie herstelt vaak maar niet volledig: in een cohort van 62 patiënten verbeterde het creatinine bij 45,2% en het ureum bij 50,0%, maar bleef de waarde va"
+   "veld": "results[5]",
+   "id": "6b7001648c",
+   "tekst": "Ernstige complicaties: septische shock bij nefrostomie voor pyonefrose 7 tot 9%, niet-doelorgaanpunctie 0,1 tot 0,2% en overlijden binnen 30 dagen 0,192% (CIRSE"
   },
   {
    "soort": "samenvatting_getal",
