@@ -4,7 +4,7 @@
  "samenvatting": {
   "bron_onbekend": 106,
   "zonder_getal": 32,
-  "geen_abstract": 90,
+  "geen_abstract": 92,
   "geverifieerd": 47,
   "niet_herleid": 17
  },
@@ -5160,6 +5160,86 @@
     "lijst": "latest",
     "opzet": "meta_rct",
     "n": 337
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "466730f220",
+   "kaart": "neurolyse",
+   "regel": 8,
+   "tekst_nl": "Splanchnicusneurolyse, multicentrische dubbelblinde RCT (96 patiënten, alcohol tegenover fysiologisch zout): meer pijnverlichting gedurende de eerste 3 maanden (grootste verschil in maand 1: 0,7 punten; 95% BI 0,3 tot 1,0) en minder opiaatgebruik gedurende 5 maanden, geen verschil in kwaliteit van leven, maar een kortere overleving (HR 1,56; 95% BI 1,03 tot 2,35; p=0,036), vooral in stadium IV (HR 1,94) (Dong et al., Anesthesiology 2021).",
+   "tekst_en": "Splanchnic nerve neurolysis, multicentre double-blind RCT (96 patients, alcohol versus normal saline): greater pain relief during the first 3 months (largest difference at month 1: 0.7 points; 95% CI 0.3 to 1.0) and lower opioid use for 5 months, no difference in quality of life, but shorter survival (HR 1.56; 95% CI 1.03 to 2.35; p=0.036), mainly in stage IV (HR 1.94) (Dong et al., Anesthesiology 2021).",
+   "soort": "overleving",
+   "tijdstip": [
+    "3 maanden",
+    "5 maanden"
+   ],
+   "kerngetallen": [
+    "0.7"
+   ],
+   "getallen": [
+    "96",
+    "3",
+    "1",
+    "0.7",
+    "95",
+    "0.3",
+    "1",
+    "5",
+    "1.56",
+    "95",
+    "1.03",
+    "2.35",
+    "0036",
+    "1.94"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/aln.0000000000003936",
+    "url": "https://doi.org/10.1097/ALN.0000000000003936",
+    "titel": "Neurolytic Splanchnic Nerve Block and Pain Relief, Survival, and Quality of Life in Unresectable Pancreatic Cancer: A Randomized Controlled Trial",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 96
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "2da947b3ab",
+   "kaart": "neurolyse",
+   "regel": 9,
+   "tekst_nl": "Overleving, meta-analyse van 4 RCT's en 2 niet-gerandomiseerde studies (2507 patiënten): gepoold geen effect van coeliacusneurolyse of splanchnicectomie (HR 1,03; 95% BI 0,81 tot 1,32), in de subgroep stadium III wel slechter (HR 1,22; 95% BI 1,03 tot 1,45) (Ye et al., Dig Surg 2021). In SEER-Medicare-claimsdata was de mediane overleving na neurolyse 4,0 tegen 7,0 maanden bij alleen opioïden (gewogen HR 1,69; 95% BI 1,59 tot 1,79); claimsdata kennen geen pijnernst, dus selectie van ziekere patiënten kan dit verschil verklaren (Zylberberg et al., Pancreas 2022).",
+   "tekst_en": "Survival, meta-analysis of 4 RCTs and 2 non-randomised studies (2507 patients): pooled no effect of coeliac neurolysis or splanchnicectomy (HR 1.03; 95% CI 0.81 to 1.32), worse in the stage III subgroup (HR 1.22; 95% CI 1.03 to 1.45) (Ye et al., Dig Surg 2021). In SEER-Medicare claims data median survival after neurolysis was 4.0 versus 7.0 months with opioids only (weighted HR 1.69; 95% CI 1.59 to 1.79); claims data hold no pain severity, so selection of sicker patients may explain this difference (Zylberberg et al., Pancreas 2022).",
+   "soort": "overleving",
+   "tijdstip": [
+    "7,0 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "4",
+    "2",
+    "2507",
+    "1.03",
+    "95",
+    "0.81",
+    "1.32",
+    "1.22",
+    "95",
+    "1.03",
+    "1.45",
+    "4",
+    "7",
+    "1.69",
+    "95",
+    "1.59",
+    "1.79"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1097/mpa.0000000000001992",
+    "url": "https://doi.org/10.1097/MPA.0000000000001992",
+    "titel": "Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic Cancer: A Propensity Score Analysis",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 3417
    },
    "status": "geen_abstract"
   },
