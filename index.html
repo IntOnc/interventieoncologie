@@ -468,11 +468,11 @@
   #sec-pos .poslab{display:block;background:none;border:0;padding:0 0 2px;font-size:11px}
   #sec-pos .posval{padding:0}
   .glk .minikop{margin-bottom:6px}
-  .glkrij{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5}
+  .glkrij{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:14px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5}
   .glk .minikop+.glkrij{border-top:0;padding-top:0}
-  .glk-n{font-weight:650;color:var(--brand);text-decoration:none;white-space:nowrap} .glk-n:hover{text-decoration:underline}
+  .glk-n{font-weight:650;color:var(--brand);text-decoration:none;overflow-wrap:anywhere} .glk-n .gl-oud{display:table;margin:3px 0 0} .glk-n:hover{text-decoration:underline}
   .glk-t{color:#22323f}
-  @media(max-width:640px){.glkrij{display:block}.glk-n{display:block;font-size:12.5px;margin-bottom:1px}}
+  @media(max-width:640px){.glkrij{display:block}.glk-n{display:block;font-size:12.5px;margin-bottom:1px} .glk-n .gl-oud{display:inline-block;margin:0 0 0 6px}}
   #sec-pos .bottomline{margin-bottom:12px} #sec-pos .bottomline .meerlink{padding:4px 0 0}
   .minikop{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:16px 0 7px}
   #reftip{position:absolute;z-index:60;display:none;background:#fff;border:1px solid #dfe7ea;border-top:3px solid var(--brand);border-radius:8px;box-shadow:0 10px 28px rgba(15,35,50,.13),0 2px 6px rgba(15,35,50,.06);padding:10px 13px 11px;pointer-events:none;animation:rtin .12s ease-out}
@@ -1782,7 +1782,7 @@ function openVglGroep(naam){
 const GL_ORG=[[/ESMO/,'ESMO',1],[/NCCN/,'NCCN',1],[/EASL/,'EASL',1],[/AASLD/,'AASLD',1],[/\bEAU\b|European Association of Urology/,'EAU',1],[/\bAUA\b/,'AUA',1],[/ASCO/,'ASCO',1],[/ENETS/,'ENETS',1],
   [/American Thyroid Association/,'ATA',1],[/European Thyroid Association/,'ETA',1],[/British Thoracic Society/,'BTS',1],[/Am J Respir Crit Care Med/,'ATS',1],[/\bERS\b/,'ERS',1],[/\bWHO\b|World Health Organization/,'WHO',1],[/NICE/,'NICE',1],[/BCLC/,'BCLC',1],[/Practical Radiation Oncology|ASTRO/,'ASTRO',1],
   [/Zorginstituut/,'Zorginstituut',2],[/Richtlijnendatabase|IKNL|Landelijke richtlijn|Nederlandse/,'NL-richtlijn',2],
-  [/CIRSE/,'CIRSE',3],[/\(SIR\)|J Vasc Interv Radiol/,'SIR',3],[/\bACR\b/,'ACR',3],[/EANM/,'EANM',3],[/Food and Drug/,'FDA',3]];
+  [/CIRSE/,'CIRSE',3],[/\(SIR\)|J Vasc Interv Radiol|Journal of Vascular and Interventional Radiology|Society of Interventional Radiology/,'SIR',3],[/Seminars in Thoracic and Cardiovascular Surgery|\bAATS\b/,'AATS-consensus',3],[/\bACR\b/,'ACR',3],[/EANM/,'EANM',3],[/Food and Drug/,'FDA',3]];
 function glMeta(g){
   const tj=g[0]+' '+g[1]; const m=GL_ORG.find(o=>o[0].test(tj));
   let jr=g[4]?Math.floor(g[4]/100):0; if(!jr){ const y=tj.match(/\b(20[0-3]\d)\b/); if(y) jr=+y[1]; }
