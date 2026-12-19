@@ -3,8 +3,8 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "bron_onbekend": 106,
-  "zonder_getal": 33,
-  "geen_abstract": 84,
+  "zonder_getal": 32,
+  "geen_abstract": 90,
   "geverifieerd": 47,
   "niet_herleid": 17
  },
@@ -228,16 +228,83 @@
    "status": "zonder_getal"
   },
   {
-   "id": "2cc19b0341",
+   "id": "79c32cf5e1",
    "kaart": "vertebroplastiek",
    "regel": 3,
-   "tekst_nl": "Gunstig veiligheidsprofiel; cementlekkage komt voor maar is meestal asymptomatisch.",
-   "tekst_en": "Favourable safety profile; cement leakage occurs but is usually asymptomatic.",
-   "soort": "overig",
+   "tekst_nl": "Meerwaarde van ablatie bovenop cement is bescheiden: in een gerandomiseerde pilotstudie (67 patiënten) was de VAS-pijnscore na microgolfablatie plus vertebroplastiek op 6 maanden 2,7 tegen 3,2 (Hu et al., 2022). In een gematchte databasestudie bij longkanker (703 patiënten) gaf RFA bovenop kyfoplastiek en radiotherapie geen verschil in sterfte, recidief of opioïdgebruik (Shaik et al., Healthcare 2025).",
+   "tekst_en": "The added value of ablation on top of cement is modest: in a randomised pilot study (67 patients) the VAS pain score after microwave ablation plus vertebroplasty was 2.7 versus 3.2 at 6 months (Hu et al., 2022). In a matched database study in lung cancer (703 patients) RFA on top of kyphoplasty and radiotherapy made no difference in mortality, recurrence or opioid use (Shaik et al., Healthcare 2025).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "6 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "67",
+    "6",
+    "2.7",
+    "3.2",
+    "703"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3390/healthcare13233101",
+    "url": "https://doi.org/10.3390/healthcare13233101",
+    "titel": "Comparative Effectiveness of Kyphoplasty and Radiation with or Without Radiofrequency Ablation in Spinal Metastases from Lung Cancer.",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 703
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "c60327e6c3",
+   "kaart": "vertebroplastiek",
+   "regel": 4,
+   "tekst_nl": "Volgorde met radiotherapie: in een retrospectieve serie (180 patiënten) was het locoregionaal recidief lager als de bestraling vóór de cementaugmentatie viel (sHR 0,30; na propensity-score-matching 0,41); selectie kan meespelen (Jomy et al., J Neurosurg Spine 2026).",
+   "tekst_en": "Sequence with radiotherapy: in a retrospective series (180 patients) locoregional recurrence was lower when radiotherapy preceded cement augmentation (sHR 0.30; after propensity score matching 0.41); selection may play a role (Jomy et al., J Neurosurg Spine 2026).",
+   "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "180",
+    "0.3",
+    "0.41"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.3171/2025.8.spine25764",
+    "url": "https://doi.org/10.3171/2025.8.spine25764",
+    "titel": "Does timing matter? A single-institution analysis of vertebral augmentation before or after radiotherapy in the treatment of painful spine metastases.",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 180
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "7522c599ba",
+   "kaart": "vertebroplastiek",
+   "regel": 5,
+   "tekst_nl": "Complicaties in een systematische review van 76 studies (3234 patiënten): gewogen 25,5% in totaal maar 3,41% symptomatisch; cementlekkage 20,7% (meestal asymptomatisch) en longcementembolie 1,08% (Correia et al., J Bone Oncol 2026).",
+   "tekst_en": "Complications in a systematic review of 76 studies (3234 patients): weighted 25.5% overall but 3.41% symptomatic; cement leakage 20.7% (mostly asymptomatic) and pulmonary cement embolism 1.08% (Correia et al., J Bone Oncol 2026).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "76",
+    "3234",
+    "25.5",
+    "3.41",
+    "20.7",
+    "1.08"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jbo.2026.100802",
+    "url": "https://doi.org/10.1016/j.jbo.2026.100802",
+    "titel": "Complications of vertebral augmentation in metastatic spinal fractures: a systematic review of multiple study designs.",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 3234
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "ff18bbcc4f",
@@ -3597,9 +3664,108 @@
    "status": "geen_abstract"
   },
   {
-   "id": "5aff873020",
+   "id": "a5887e2e80",
    "kaart": "bot-ablatie",
    "regel": 4,
+   "tekst_nl": "Per modaliteit (systematische review, 54 studies, niet gepoold wegens heterogeniteit): gemiddelde pijnreductie bij de laatste follow-up 49% na RFA, 54% na cryoablatie en 48% na microwave, met bijwerkingen na de procedure bij 4,9%, 9,6% en 48,9% (Yao et al., J Vasc Interv Radiol 2024).",
+   "tekst_en": "By modality (systematic review, 54 studies, not pooled because of heterogeneity): mean pain reduction at final follow-up 49% after RFA, 54% after cryoablation and 48% after microwave, with post-procedural adverse events in 4.9%, 9.6% and 48.9% (Yao et al., J Vasc Interv Radiol 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "49",
+    "54",
+    "48"
+   ],
+   "getallen": [
+    "54",
+    "49",
+    "54",
+    "48",
+    "4.9",
+    "9.6",
+    "48.9"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jvir.2024.05.011",
+    "url": "https://doi.org/10.1016/j.jvir.2024.05.011",
+    "titel": "Image-Guided Energy Ablation for Palliation of Painful Bony Metastases-A Systematic Review",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": null
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "f63da01eec",
+   "kaart": "bot-ablatie",
+   "regel": 5,
+   "tekst_nl": "Cryoablatie als enige behandeling (meta-analyse, 12 studies, 309 patiënten): pijnverlichting bij 69% (95% BI 62-75%) op 4 weken, met de grootste daling van de pijnscore op 12 weken (gestandaardiseerd gemiddeld verschil -3,71; p<0,001) (Torabi et al., Skeletal Radiol 2025).",
+   "tekst_en": "Stand-alone cryoablation (meta-analysis, 12 studies, 309 patients): pain relief in 69% (95% CI 62-75%) at 4 weeks, with the largest fall in pain score at 12 weeks (standardised mean difference -3.71; p<0.001) (Torabi et al., Skeletal Radiol 2025).",
+   "soort": "pijn",
+   "tijdstip": [
+    "4 weken",
+    "12 weken"
+   ],
+   "kerngetallen": [
+    "69"
+   ],
+   "getallen": [
+    "12",
+    "309",
+    "69",
+    "95",
+    "62",
+    "75",
+    "4",
+    "12",
+    "3.71",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00256-025-04877-7",
+    "url": "https://doi.org/10.1007/s00256-025-04877-7",
+    "titel": "Image-guided cryoablation for palliation of painful bone metastases: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 309
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "43446394a1",
+   "kaart": "bot-ablatie",
+   "regel": 6,
+   "tekst_nl": "RFA tegen cryoablatie (retrospectief, propensity-matched, 274 patiënten in één centrum): majeure complicaties 1,5% versus 0,0% (p=1), minor complicaties 33,3% versus 3% (p<0,001), vooral door pijn na de procedure na RFA (De Marini et al., Int J Hyperthermia 2020).",
+   "tekst_en": "RFA against cryoablation (retrospective, propensity matched, 274 patients in one centre): major complications 1.5% versus 0.0% (p=1), minor complications 33.3% versus 3% (p<0.001), mainly post-procedural pain after RFA (De Marini et al., Int J Hyperthermia 2020).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "33.3",
+    "3"
+   ],
+   "getallen": [
+    "274",
+    "1.5",
+    "0",
+    "1",
+    "33.3",
+    "3",
+    "0001"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1080/02656736.2020.1859628",
+    "url": "https://doi.org/10.1080/02656736.2020.1859628",
+    "titel": "Percutaneous image-guided thermal ablation of bone metastases: a retrospective propensity study comparing the safety profile of radio-frequency ablation and cryo-ablation",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 274
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "5aff873020",
+   "kaart": "bot-ablatie",
+   "regel": 7,
    "tekst_nl": "Tegenover radiotherapie: bij solitaire pijnlijke botmetastasen was de complete respons op 12 weken 11,2% na radiotherapie alleen, 32% na cryoablatie en 72% na cryoablatie gevolgd door radiotherapie, met narcotica-onafhankelijkheid van 13,6%, 36% en 76% (propensity-matched, 175 patiënten; Di Staso et al., PLOS One 2015).",
    "tekst_en": "Against radiotherapy: in solitary painful bone metastases, complete response at 12 weeks was 11.2% after radiotherapy alone, 32% after cryoablation and 72% after cryoablation followed by radiotherapy, with narcotic independence of 13.6%, 36% and 76% (propensity matched, 175 patients; Di Staso et al., PLOS One 2015).",
    "soort": "respons",
@@ -3633,7 +3799,7 @@
   {
    "id": "9c532fa2d6",
    "kaart": "bot-ablatie",
-   "regel": 5,
+   "regel": 8,
    "tekst_nl": "Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (140 patiënten, J Bone Oncol 2022). Dit is een ander cohort dan de percutane series en dus geen directe vergelijking.",
    "tekst_en": "Against open surgery: after surgery for extremity and pelvic bone metastases, 30-day complications were 25.0% and 30-day mortality 9.3% (140 patients, J Bone Oncol 2022). This is a different cohort from the percutaneous series and therefore not a direct comparison.",
    "soort": "veiligheid",

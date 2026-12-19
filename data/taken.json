@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1135,
+  "totaal": 1133,
   "per_prioriteit": {
    "1": 72,
    "2": 800,
-   "3": 263
+   "3": 261
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
@@ -14,8 +14,8 @@
    "nl_en_verschil": 17,
    "belasting_invullen": 40,
    "bron_koppelen": 106,
-   "getal_toevoegen": 33,
-   "verouderd": 10
+   "getal_toevoegen": 32,
+   "verouderd": 9
   }
  },
  "taken": [
@@ -11066,7 +11066,7 @@
    "soort": "bron_koppelen",
    "kaart": "bot-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover open chirurgie: na chirurgie voor botmetastasen van extremiteiten en bekken waren de 30-daagse complicaties 25,0% en de 30-daagse mortaliteit 9,3% (14",
-   "veld": "results[5]"
+   "veld": "results[8]"
   },
   {
    "id": "a77b460f9e",
@@ -12615,14 +12615,6 @@
    "veld": "results[2]"
   },
   {
-   "id": "7294dc57c4",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "vertebroplastiek",
-   "wat": "Resultaatregel zonder getal: Gunstig veiligheidsprofiel; cementlekkage komt voor maar is meestal asymptomatisch.",
-   "veld": "results[3]"
-  },
-  {
    "id": "002f67e9ef",
    "prioriteit": 3,
    "soort": "getal_toevoegen",
@@ -12725,13 +12717,6 @@
    "soort": "verouderd",
    "kaart": "vcs-stent",
    "wat": "Nieuwste publicatie is 13 maanden oud (202511)."
-  },
-  {
-   "id": "0ffa20b2c9",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "vertebroplastiek",
-   "wat": "Nieuwste publicatie is 33 maanden oud (202403)."
   },
   {
    "id": "f299dd7d04",
