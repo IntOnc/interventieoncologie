@@ -292,6 +292,11 @@ Cureren is kiezen, niet inkorten tot het onleesbaar is:
 Een pagina met `"lay": 2` toont: een heldere kernboodschap (`bl`, twee korte alinea's, met één zin richtlijnpositie; geen tegels); Geschikt (`crit`) en Minder geschikt (`lim`, alleen klinische grenzen); Resultaten in tabs per
 indicatie (`res_groepen`, met `kort` als tabnaam en `regels`: lijst van `{"m": maat, "g": getal, "b": context en bron tussen haakjes}`, hooguit vier per indicatie; per vergelijking alleen de samenvatting, de studies zitten achter een knop) en `res_noot` voor de kanttekening bij het bewijs; Bijkomende
 voordelen (`sterk`); Richtlijnen; Literatuur ingeklapt. Alternatieven en de richtlijnen bovenaan worden niet getoond.
+Per vergelijking is `vgl_sam` in een groep een object met vaste regels: `o` overleving, `p` progressievrije overleving
+(alleen als dat het eindpunt is), `l` lokale controle, `b` belasting en kosten (opname, complicaties, kosten; hier hoort
+de winst voor patiënt en zorg, en ook een nadeel zoals heropnames), `n` korte noot over de bewijskracht. `sterk.kort`
+is een lijst van hooguit drie `[trefwoord, halve zin]` die direct onder de kernboodschap staat; de volledige punten
+staan achter "onderbouwing". De eerste alinea van `bl` is één korte zin.
 `naam_kort` (bijvoorbeeld "Longablatie") is de naam in de titels van de vergelijkingen ("Longablatie vs. chirurgie").
 Zet `lay: 2` niet zelf op andere pagina's; dat gebeurt pas na akkoord van Kenneth. Laat deze velden op long-ablatie
 intact en werk `regels` bij als het onderliggende getal verandert.

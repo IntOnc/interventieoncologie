@@ -702,19 +702,32 @@
   .lay2 #c-crit li,.lay2 #c-lim li{position:relative;padding-left:24px}
   .lay2 #c-crit li::before{content:'✓';position:absolute;left:2px;color:#147a5a;font-weight:700}
   .lay2 #c-lim li::before{content:'✕';position:absolute;left:3px;color:#a04b3c;font-weight:700}
+  .kerntegels{display:block;margin:12px 0 0}
+  .pluskort{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:6px}
+  @media(min-width:760px){.pluskort{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+  .pluskort li{padding-left:12px;border-left:3px solid #1d8a66;font-size:13.5px;line-height:1.4}
+  .pluskort b{display:block;color:#147a5a;font-size:14px} .pluskort span{color:#38495a}
+  .vgldl{margin:0 0 6px} .vgldl dt{font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);margin:8px 0 1px}
+  .vgldl dd{margin:0;font-size:14px;line-height:1.5;color:#22323f}
+  .vglnoot{font-size:12px;color:var(--muted);margin:8px 0 6px;line-height:1.45}
+  .lay2 .vglgroep{background:none;border:0;border-radius:0;padding:0;margin:26px 0 0}
+  .lay2 .vglpaar{font-size:15.5px;font-weight:700;color:var(--ink);padding-bottom:6px;border-bottom:2px solid var(--brand);margin:0}
+  .lay2 .vglsub{margin:5px 0 0}
+  .lay2 .regels{border-top:0;margin-bottom:0}
+  .lay2 .vgldl{margin:0} .lay2 .vgldl dt{margin:0;padding-top:9px} .lay2 .vgldl dd{padding-bottom:9px;border-bottom:1px solid var(--line)}
+  @media(min-width:760px){.lay2 .vgldl{display:grid;grid-template-columns:190px minmax(0,1fr)} .lay2 .vgldl dt{padding:10px 0;border-bottom:1px solid var(--line)} .lay2 .vgldl dd{padding:9px 0}}
+  .lay2 .vglres{border-top:0;margin:2px 0 0} .lay2 .vglnoot{margin:8px 0 2px}
+  .lay2 .resnoot{margin-top:22px;padding-top:10px;border-top:1px solid var(--line)}
   .regels{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--line)}
   .regels li{padding:8px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline}
   .regels .rg-m{font-size:14px;color:#22323f} .regels .rg-g{font-size:15px;font-weight:700;color:var(--ink);text-align:right}
   .regels .rg-b{grid-column:1/-1;font-size:11.5px;color:var(--muted);margin-top:1px}
   .regels .rg-b a.ref{color:var(--muted)}
-  .kerntegels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 4px}
-  @media(min-width:760px){.kerntegels{grid-template-columns:repeat(4,minmax(0,1fr))}}
   .restabs{display:flex;gap:6px;margin:2px 0 14px;overflow-x:auto;scrollbar-width:none} .restabs::-webkit-scrollbar{display:none}
   .restabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:#38495a;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
   .restabs button.aan{background:var(--brand);border-color:var(--brand);color:#fff}
   .lay2 .rg-res li.thema{background:none;border-left:0;padding:0;margin:0 0 12px;border-radius:0}
   .lay2 .rg-res .th-k{color:var(--muted)}
-  .lay2 .vglgroep{background:#fff}
   .resnoot{font-size:12.5px;line-height:1.5;color:var(--muted);margin:4px 0 0}
   ul.plus{list-style:none;margin:0;padding:0 0 0 12px;border-left:3px solid #1d8a66} ul.plus li{font-size:14px;line-height:1.55;color:#22323f;margin:0 0 8px} ul.plus li>b:first-child{color:#147a5a}
   .lay2 #sec-litall h4,.lay2 #sec-gl h4{cursor:pointer;display:flex;align-items:center;gap:8px}
@@ -18867,9 +18880,9 @@ const __INGEBAKKEN__ = {
     "crumb": "Interventieoncologie · Long",
     "title": "Percutane ablatie van longtumoren",
     "proc": "Behandeling: RFA / microwave / cryoablatie",
-    "grade": "Bewijs: Matig tot hoog (prospectief / meta)",
+    "grade": "Bewijs: meta-analyses en prospectieve studies; geen RCT tegenover chirurgie of SBRT",
     "date": "Herzien: 19 dec 2026 · v2.0",
-    "bl": "Percutane thermale ablatie (RFA, microwave of cryoablatie) is een longsparende, herhaalbare lokale behandeling voor kleine longtumoren tot ongeveer 3 cm: inoperabel vroeg NSCLC en longmetastasen.\n\nDe lokale controle na 1 jaar is ongeveer 90%, met majeure complicaties bij 1%. Bij NSCLC tot 2 cm is de overleving gelijk aan die na SBRT. NCCN en SIR noemen ablatie een optie bij inoperabele patiënten.",
+    "bl": "Longablatie is een longsparende, herhaalbare behandeling voor kleine longtumoren tot ongeveer 3 cm.\n\nVoor inoperabel vroeg NSCLC en longmetastasen, met RFA, microwave of cryoablatie. Bij longmetastasen is de lokale controle na 1 jaar 91%, met majeure complicaties bij 1%. Bij NSCLC tot 2 cm is de overleving gelijk aan die na SBRT. NCCN en SIR noemen ablatie een optie bij inoperabele patiënten.",
     "crit": [
      "Tumor bij voorkeur <b>≤2 cm</b>, tot ongeveer 3 cm.",
      "Inoperabel vroeg NSCLC, of een beperkt aantal longmetastasen bij een gecontroleerde primaire tumor.",
@@ -19592,6 +19605,20 @@ const __INGEBAKKEN__ = {
        "t": "Peasley et al., JVIR 2026",
        "u": "https://doi.org/10.1016/j.jvir.2026.109136"
       }
+     ],
+     "kort": [
+      [
+       "Lagere kosten",
+       "in het eerste jaar ongeveer de helft van chirurgie"
+      ],
+      [
+       "Weefseldiagnose",
+       "biopt in dezelfde sessie"
+      ],
+      [
+       "Herhaalbaar",
+       "een recidief is opnieuw te behandelen"
+      ]
      ]
     },
     "vgl_sam": {
@@ -19629,50 +19656,22 @@ const __INGEBAKKEN__ = {
     },
     "res_groepen": [
      {
-      "id": "nsclc",
-      "titel": "Primair longcarcinoom (NSCLC stadium I)",
-      "results": [
-       "<b>Lokale controle en overleving</b>: 5-jaarsoverleving <b>42%</b>, kankerspecifiek 58%, en lokaal recidief 23% (meta-analyse van 33 studies, 1400 patiënten; He et al., Acad Radiol 2024). Na cryoablatie lokaal recidief 7% en 3-jaarsoverleving 90% (7 enkelarmige studies; Zhang et al., J Thorac Dis 2026).",
-       "<b>Inoperabele en oudere patiënten</b>: na microwave-ablatie vanaf 70 jaar een 1-jaarsoverleving van <b>99%</b>, met een biopt in dezelfde sessie (prospectief, 97 patiënten; Peng et al., J Vasc Interv Radiol 2023). Met oudere RFA-techniek over 17 jaar: 3-jaarsoverleving 54% en lokale progressie op beeldvorming bij 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
-      ],
-      "vgl_sam": {
-       "ablatie|chirurgie": "Geen gerandomiseerde vergelijking; ablatie gaat vaker naar oudere en kwetsbaardere patiënten. De ene meta-analyse vond geen verschil in overleving tegenover resectie, de andere meer lokaal recidief (25,4% tegen 5,0%) en een slechtere overleving tegenover sublobaire resectie. Onder 1 cm geen verschil met wigresectie.",
-       "ablatie|radiotherapie": "Gelijke overleving in een meta-analyse (HR 1,03) en in één analyse van de National Cancer Database, maar slechter in een andere. SBRT gaf minder lokale progressie (na 1 jaar 4% tegen 11%, indirect) en was beter boven 2 cm.",
-       "ablatie+systemisch|systemisch": "Bij gevorderd NSCLC verlengde toevoeging van ablatie in twee RCT's de progressievrije overleving: aan chemotherapie en aan immunotherapie bij oligo-residuele ziekte. De winst in overleving is nog onrijp."
-      },
-      "kort": "Primair NSCLC",
-      "regels": [
-       {
-        "m": "Lokaal recidief",
-        "g": "23%",
-        "b": "Meta-analyse van 33 studies, 1400 patiënten (He et al., Acad Radiol 2024)"
-       },
-       {
-        "m": "5-jaarsoverleving",
-        "g": "42%",
-        "b": "Kankerspecifiek 58% (He et al., Acad Radiol 2024)"
-       },
-       {
-        "m": "Cryoablatie stadium IA: lokale controle na 3 jaar",
-        "g": "89%",
-        "b": "176 patiënten (Rehman et al., J Vasc Interv Radiol 2025)"
-       },
-       {
-        "m": "Inoperabel, vanaf 70 jaar: 1-jaarsoverleving",
-        "g": "99%",
-        "b": "Prospectief, biopt in dezelfde sessie (Peng et al., J Vasc Interv Radiol 2023)"
-       }
-      ]
-     },
-     {
       "id": "meta",
       "titel": "Longmetastasen",
       "results": [
        "<b>Lokale controle en overleving</b>: lokale controle na 1 jaar <b>91%</b> en mediane overleving 5,1 jaar (meta-analyse; Nguyenhuy et al., CVIR 2022). Na cryoablatie lokale controle per tumor <b>87,9%</b> na 3 jaar en 79,2% na 5 jaar (ECLIPSE, prospectief; de Baère et al., J Thorac Oncol 2021)."
       ],
       "vgl_sam": {
-       "ablatie|chirurgie": "Bij colorectale longmetastasen gelijke 5-jaarsoverleving (80%) na ablatie en resectie, met <span class=\"irplus\">een half zo lange opname</span>. In een cohort van 511 patiënten met longmetastasen geen verschil in overleving tussen ablatie, sublobaire resectie en SBRT.",
-       "ablatie+systemisch|systemisch": "Bij longmetastasen van HCC onder lenvatinib een langere overleving na toevoeging van ablatie (HR 0,60), in een niet-gerandomiseerde vergelijking."
+       "ablatie|chirurgie": {
+        "o": "Colorectale longmetastasen: 5-jaarsoverleving 80% in beide groepen (Karam et al.). Geen verschil tussen ablatie, sublobaire resectie en SBRT bij 511 patiënten (Chest 2024).",
+        "l": "Geen verschil met sublobaire resectie; minder lokale progressie na SBRT (HR 0,26; Chest 2024).",
+        "b": "<span class=\"irplus\">Opname 2,6 tegen 5,1 dagen</span> (Karam et al.).",
+        "n": "Observationele studies met correctie voor verschillen tussen de groepen."
+       },
+       "ablatie+systemisch|systemisch": {
+        "o": "Langere overleving na toevoeging van ablatie bij longmetastasen van HCC onder lenvatinib (HR 0,60; Li et al. 2026).",
+        "n": "Niet gerandomiseerd."
+       }
       },
       "kort": "Longmetastasen",
       "regels": [
@@ -19695,6 +19694,57 @@ const __INGEBAKKEN__ = {
         "m": "Reseceerbare colorectale metastasen: 3-jaarsoverleving",
         "g": "84%",
         "b": "MLCSG-0802, prospectief (Hasegawa et al., Radiology 2020)"
+       }
+      ]
+     },
+     {
+      "id": "nsclc",
+      "titel": "Primair longcarcinoom (NSCLC stadium I)",
+      "results": [
+       "<b>Lokale controle en overleving</b>: 5-jaarsoverleving <b>42%</b>, kankerspecifiek 58%, en lokaal recidief 23% (meta-analyse van 33 studies, 1400 patiënten; He et al., Acad Radiol 2024). Na cryoablatie lokaal recidief 7% en 3-jaarsoverleving 90% (7 enkelarmige studies; Zhang et al., J Thorac Dis 2026).",
+       "<b>Inoperabele en oudere patiënten</b>: na microwave-ablatie vanaf 70 jaar een 1-jaarsoverleving van <b>99%</b>, met een biopt in dezelfde sessie (prospectief, 97 patiënten; Peng et al., J Vasc Interv Radiol 2023). Met oudere RFA-techniek over 17 jaar: 3-jaarsoverleving 54% en lokale progressie op beeldvorming bij 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "o": "Geen verschil over 1 tot 5 jaar in de ene meta-analyse (Chan et al.); slechter dan sublobaire resectie in de andere (HR 1,23; Li et al. 2022). Onder 1 cm geen verschil met wigresectie (Yim et al.).",
+        "l": "Meer lokaal recidief na ablatie: 25,4% tegen 5,0% (Li et al. 2022).",
+        "b": "<span class=\"irplus\">Opname bijna 6 dagen korter</span> bij vergelijkbare complicaties (Li et al. 2022); <span class=\"irplus\">eerstejaarskosten ongeveer de helft</span> (Mukherjee et al.).",
+        "n": "Alleen observationele studies; ablatie gaat vaker naar oudere en kwetsbaardere patiënten."
+       },
+       "ablatie|radiotherapie": {
+        "o": "Gelijk in een meta-analyse (HR 1,03; Chen et al.) en in één analyse van de National Cancer Database (Uhlig et al.); slechter in een andere (Baine et al.).",
+        "l": "Minder lokale progressie na SBRT: na 1 jaar 4% tegen 11% (indirecte vergelijking; Laeseke et al.). SBRT is beter boven 2 cm (Chen et al.).",
+        "b": "<span class=\"irplus\">Eerstejaarskosten ruim een vijfde lager</span> (Mukherjee et al.) en <span class=\"irplus\">een biopt in dezelfde sessie</span>. Wel meer heropnames na ablatie: 3,7% tegen 0,2% (Uhlig et al.).",
+        "n": "Geen gerandomiseerde vergelijking."
+       },
+       "ablatie+systemisch|systemisch": {
+        "p": "<span class=\"irplus\">10,3 tegen 4,9 maanden</span> met chemotherapie (Wei et al.) en <span class=\"irplus\">26,7 tegen 11,7 maanden</span> met immunotherapie bij oligo-residuele ziekte (BOOSTER).",
+        "o": "Nog onrijp; in BOOSTER alleen een trend.",
+        "b": "Geen verschil in bijwerkingen (Wei et al.).",
+        "n": "Twee gerandomiseerde studies bij gevorderd NSCLC."
+       }
+      },
+      "kort": "Primair NSCLC",
+      "regels": [
+       {
+        "m": "Cryoablatie stadium IA: lokale controle na 3 jaar",
+        "g": "89%",
+        "b": "176 patiënten (Rehman et al., J Vasc Interv Radiol 2025)"
+       },
+       {
+        "m": "Inoperabel, vanaf 70 jaar: 1-jaarsoverleving",
+        "g": "99%",
+        "b": "Prospectief, microwave (Peng et al., J Vasc Interv Radiol 2023)"
+       },
+       {
+        "m": "Lokaal recidief, RFA en microwave samen",
+        "g": "23%",
+        "b": "Meta-analyse van 33 studies, 1400 patiënten (He et al., Acad Radiol 2024)"
+       },
+       {
+        "m": "5-jaarsoverleving",
+        "g": "42%",
+        "b": "Kankerspecifiek 58% (He et al., Acad Radiol 2024)"
        }
       ]
      },
@@ -19761,9 +19811,9 @@ const __INGEBAKKEN__ = {
     "crumb": "Interventional oncology · Lung",
     "title": "Percutaneous ablation of lung tumours",
     "proc": "Treatment: RFA / microwave / cryoablation",
-    "grade": "Evidence: Moderate to high (prospective / meta)",
+    "grade": "Evidence: meta-analyses and prospective studies; no RCT versus surgery or SBRT",
     "date": "Reviewed: 19 Dec 2026 · v2.0",
-    "bl": "Percutaneous thermal ablation (RFA, microwave or cryoablation) is a lung-sparing, repeatable local treatment for small lung tumours up to about 3 cm: inoperable early NSCLC and lung metastases.\n\nLocal control at 1 year is about 90%, with major complications in 1%. In NSCLC up to 2 cm, survival equals that after SBRT. NCCN and SIR list ablation as an option for inoperable patients.",
+    "bl": "Lung ablation is a lung-sparing, repeatable treatment for small lung tumours up to about 3 cm.\n\nFor inoperable early NSCLC and lung metastases, using RFA, microwave or cryoablation. In lung metastases, local control at 1 year is 91%, with major complications in 1%. In NSCLC up to 2 cm, survival equals that after SBRT. NCCN and SIR list ablation as an option for inoperable patients.",
     "crit": [
      "Tumour preferably <b>≤2 cm</b>, up to about 3 cm.",
      "Inoperable early NSCLC, or a limited number of lung metastases with a controlled primary tumour.",
@@ -20486,6 +20536,20 @@ const __INGEBAKKEN__ = {
        "t": "Peasley et al., JVIR 2026",
        "u": "https://doi.org/10.1016/j.jvir.2026.109136"
       }
+     ],
+     "kort": [
+      [
+       "Lower cost",
+       "about half that of surgery in the first year"
+      ],
+      [
+       "Tissue diagnosis",
+       "biopsy in the same session"
+      ],
+      [
+       "Repeatable",
+       "a recurrence can be treated again"
+      ]
      ]
     },
     "vgl_sam": {
@@ -20523,50 +20587,22 @@ const __INGEBAKKEN__ = {
     },
     "res_groepen": [
      {
-      "id": "nsclc",
-      "titel": "Primary lung cancer (stage I NSCLC)",
-      "results": [
-       "<b>Local control and survival</b>: 5-year survival <b>42%</b>, cancer-specific 58%, and local recurrence 23% (meta-analysis of 33 studies, 1,400 patients; He et al., Acad Radiol 2024). After cryoablation, local recurrence 7% and 3-year survival 90% (7 single-arm studies; Zhang et al., J Thorac Dis 2026).",
-       "<b>Inoperable and older patients</b>: after microwave ablation from age 70, 1-year survival <b>99%</b>, with a biopsy in the same session (prospective, 97 patients; Peng et al., J Vasc Interv Radiol 2023). With older RFA technique over 17 years: 3-year survival 54% and local progression on imaging in 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
-      ],
-      "vgl_sam": {
-       "ablatie|chirurgie": "No randomised comparison; older and frailer patients are more often ablated. One meta-analysis found no survival difference versus resection, the other more local recurrence (25.4% versus 5.0%) and worse survival versus sublobar resection. Below 1 cm no difference from wedge resection.",
-       "ablatie|radiotherapie": "Equal survival in a meta-analysis (HR 1.03) and in one National Cancer Database analysis, but worse in another. SBRT gave less local progression (at 1 year 4% versus 11%, indirect) and was better above 2 cm.",
-       "ablatie+systemisch|systemisch": "In advanced NSCLC, adding ablation prolonged progression-free survival in two RCTs: to chemotherapy and to immunotherapy in oligo-residual disease. The survival gain is still immature."
-      },
-      "kort": "Primary NSCLC",
-      "regels": [
-       {
-        "m": "Local recurrence",
-        "g": "23%",
-        "b": "Meta-analysis of 33 studies, 1,400 patients (He et al., Acad Radiol 2024)"
-       },
-       {
-        "m": "5-year survival",
-        "g": "42%",
-        "b": "Cancer-specific 58% (He et al., Acad Radiol 2024)"
-       },
-       {
-        "m": "Cryoablation stage IA: local control at 3 years",
-        "g": "89%",
-        "b": "176 patients (Rehman et al., J Vasc Interv Radiol 2025)"
-       },
-       {
-        "m": "Inoperable, age 70 and over: 1-year survival",
-        "g": "99%",
-        "b": "Prospective, biopsy in the same session (Peng et al., J Vasc Interv Radiol 2023)"
-       }
-      ]
-     },
-     {
       "id": "meta",
       "titel": "Lung metastases",
       "results": [
        "<b>Local control and survival</b>: 1-year local control <b>91%</b> and median survival 5.1 years (meta-analysis; Nguyenhuy et al., CVIR 2022). After cryoablation, local control per tumour <b>87.9%</b> at 3 years and 79.2% at 5 years (ECLIPSE, prospective; de Baère et al., J Thorac Oncol 2021)."
       ],
       "vgl_sam": {
-       "ablatie|chirurgie": "In colorectal lung metastases equal 5-year survival (80%) after ablation and resection, with <span class=\"irplus\">a hospital stay half as long</span>. In a cohort of 511 patients with lung metastases no survival difference between ablation, sublobar resection and SBRT.",
-       "ablatie+systemisch|systemisch": "In lung metastases from HCC on lenvatinib, longer survival with added ablation (HR 0.60), in a non-randomised comparison."
+       "ablatie|chirurgie": {
+        "o": "Colorectal lung metastases: 5-year survival 80% in both groups (Karam et al.). No difference between ablation, sublobar resection and SBRT in 511 patients (Chest 2024).",
+        "l": "No difference from sublobar resection; less local progression after SBRT (HR 0.26; Chest 2024).",
+        "b": "<span class=\"irplus\">Stay 2.6 versus 5.1 days</span> (Karam et al.).",
+        "n": "Observational studies adjusted for differences between groups."
+       },
+       "ablatie+systemisch|systemisch": {
+        "o": "Longer survival with added ablation in lung metastases from HCC on lenvatinib (HR 0.60; Li et al. 2026).",
+        "n": "Non-randomised."
+       }
       },
       "kort": "Lung metastases",
       "regels": [
@@ -20589,6 +20625,57 @@ const __INGEBAKKEN__ = {
         "m": "Resectable colorectal metastases: 3-year survival",
         "g": "84%",
         "b": "MLCSG-0802, prospective (Hasegawa et al., Radiology 2020)"
+       }
+      ]
+     },
+     {
+      "id": "nsclc",
+      "titel": "Primary lung cancer (stage I NSCLC)",
+      "results": [
+       "<b>Local control and survival</b>: 5-year survival <b>42%</b>, cancer-specific 58%, and local recurrence 23% (meta-analysis of 33 studies, 1,400 patients; He et al., Acad Radiol 2024). After cryoablation, local recurrence 7% and 3-year survival 90% (7 single-arm studies; Zhang et al., J Thorac Dis 2026).",
+       "<b>Inoperable and older patients</b>: after microwave ablation from age 70, 1-year survival <b>99%</b>, with a biopsy in the same session (prospective, 97 patients; Peng et al., J Vasc Interv Radiol 2023). With older RFA technique over 17 years: 3-year survival 54% and local progression on imaging in 40% (Christie et al., J Thorac Cardiovasc Surg 2025)."
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "o": "No difference over 1 to 5 years in one meta-analysis (Chan et al.); worse than sublobar resection in the other (HR 1.23; Li et al. 2022). Below 1 cm no difference from wedge resection (Yim et al.).",
+        "l": "More local recurrence after ablation: 25.4% versus 5.0% (Li et al. 2022).",
+        "b": "<span class=\"irplus\">Stay almost 6 days shorter</span> with similar complications (Li et al. 2022); <span class=\"irplus\">first-year costs about half</span> (Mukherjee et al.).",
+        "n": "Observational studies only; older and frailer patients are more often ablated."
+       },
+       "ablatie|radiotherapie": {
+        "o": "Equal in a meta-analysis (HR 1.03; Chen et al.) and in one National Cancer Database analysis (Uhlig et al.); worse in another (Baine et al.).",
+        "l": "Less local progression after SBRT: at 1 year 4% versus 11% (indirect comparison; Laeseke et al.). SBRT is better above 2 cm (Chen et al.).",
+        "b": "<span class=\"irplus\">First-year costs over a fifth lower</span> (Mukherjee et al.) and <span class=\"irplus\">a biopsy in the same session</span>. More readmissions after ablation, however: 3.7% versus 0.2% (Uhlig et al.).",
+        "n": "No randomised comparison."
+       },
+       "ablatie+systemisch|systemisch": {
+        "p": "<span class=\"irplus\">10.3 versus 4.9 months</span> with chemotherapy (Wei et al.) and <span class=\"irplus\">26.7 versus 11.7 months</span> with immunotherapy in oligo-residual disease (BOOSTER).",
+        "o": "Still immature; only a trend in BOOSTER.",
+        "b": "No difference in adverse events (Wei et al.).",
+        "n": "Two randomised trials in advanced NSCLC."
+       }
+      },
+      "kort": "Primary NSCLC",
+      "regels": [
+       {
+        "m": "Cryoablation stage IA: local control at 3 years",
+        "g": "89%",
+        "b": "176 patients (Rehman et al., J Vasc Interv Radiol 2025)"
+       },
+       {
+        "m": "Inoperable, age 70 and over: 1-year survival",
+        "g": "99%",
+        "b": "Prospective, microwave (Peng et al., J Vasc Interv Radiol 2023)"
+       },
+       {
+        "m": "Local recurrence, RFA and microwave combined",
+        "g": "23%",
+        "b": "Meta-analysis of 33 studies, 1,400 patients (He et al., Acad Radiol 2024)"
+       },
+       {
+        "m": "5-year survival",
+        "g": "42%",
+        "b": "Cancer-specific 58% (He et al., Acad Radiol 2024)"
        }
       ]
      },
@@ -42160,7 +42247,7 @@ function vglBlokHTML(n,groep,sam,d){
   const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
   const its=groep.items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
   return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${hesc(vglTitel(groep.v))}</div><div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
-      ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
+      ${sam?(typeof sam==='string'?`<p class="vglsam">${refLinks(sam)}</p>`:`<dl class="vgldl">${[['o',NE('Overleving','Survival')],['p',NE('Progressievrije overleving','Progression-free survival')],['l',NE('Lokale controle','Local control')],['b',NE('Belasting en kosten','Burden and cost')]].filter(([k])=>sam[k]).map(([k,lab])=>`<dt>${lab}</dt><dd>${refLinks(sam[k])}</dd>`).join('')}</dl>${sam.n?`<p class="vglnoot">${refLinks(sam.n)}</p>`:''}`):''}
       <ul class="vglres">${(vglOpen[n]?its:its.slice(0,MAXV)).map(x=>vglResRegel(x.p,x.v,d,MAXV&&sam&&its.length===1)).join('')}${its.length>MAXV?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`${MAXV?'nog':'toon'} ${its.length-MAXV} ${its.length-MAXV===1?'studie':'studies'}`,`${MAXV?'':'show '}${its.length-MAXV} ${MAXV?'more ':''}${its.length-MAXV===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
 const resTab={};
 function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#detail h4[data-i]').forEach(el=>{ const k=el.getAttribute('data-i'); if(typeof s[k]==='string') el.innerHTML=s[k]; }); plaatsSectieKnoppen(); }
@@ -42169,10 +42256,11 @@ function pasOpzetToe(){
   const d=CARDS[current][lang], kaart=document.querySelector('#detail .doccard'), l2=d.lay===2;
   kaart.classList.toggle('lay2',l2); document.getElementById('c-bl').dataset.kop=NE('Kernboodschap','Key message');
   const zet=(sel,t)=>{ const e=document.querySelector(sel); if(e){ const k=e.querySelector('.fbknop'); e.textContent=t; if(k) e.appendChild(k); } };
-  document.getElementById('c-kern').innerHTML='';
+  { const sk=l2&&d.sterk&&d.sterk.kort;
+    document.getElementById('c-kern').innerHTML=sk?`<ul class="pluskort">${sk.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul><button type="button" class="meerlink" onclick="const m=this.nextElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('verberg onderbouwing','hide evidence')}':'${NE('onderbouwing','evidence')}'">${NE('onderbouwing','evidence')}</button><ul class="plus" style="display:none;margin-top:8px">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`:''; }
   document.getElementById('c-metaregel').textContent=l2?[String(d.grade||'').replace(/^(Bewijs|Evidence):\s*/,NE('Bewijs: ','Evidence: ')),String(d.date||'').replace(/\s*·\s*v[\d.]+$/,'')].filter(Boolean).join(' · '):'';
   const plus=document.getElementById('sec-plus'), st=d.sterk&&d.sterk.punten&&d.sterk.punten.length;
-  plus.style.display=(l2&&st)?'':'none';
+  plus.style.display=(l2&&st&&!d.sterk.kort)?'':'none';
   if(l2&&st){ document.getElementById('c-pluskop').textContent=NE('Bijkomende voordelen','Additional advantages');
     document.getElementById('c-plus').innerHTML=`<ul class="plus">${d.sterk.punten.map(p=>`<li>${refLinks(p)}</li>`).join('')}</ul>`; }
   document.getElementById('sec-alt').style.display=(l2&&!d.centrum)?'none':'';
@@ -42203,7 +42291,7 @@ function renderResGroepen(){
   box.innerHTML=tabs+RG.filter(r=>!lay2||r.id===resTab[current]).map(r=>{
     const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
     const res=(lay2&&r.regels)?'':(r.results||[]).map(themaHTML).join('');
-    const regels=(lay2&&r.regels)?`<ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
+    const regels=(lay2&&r.regels)?`<div class="vglpaar rg-eigen">${r.id==='alg'?r.titel:NE('Uitkomsten van ','Outcomes of ')+(d.naam_kort||'').toLowerCase()}</div><ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
     const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
     return `<div class="resgroep">${lay2?'':`<h5 class="rg-kop">${r.titel}</h5>`}${regels}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
     + (d.res_noot?`<p class="resnoot">${refLinks(d.res_noot)}</p>`:'') + (VGL&&!lay2?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
