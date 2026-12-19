@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 678,
+  "totaal": 679,
   "per_prioriteit": {
    "1": 1,
-   "2": 493,
+   "2": 494,
    "3": 184
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 195,
+   "getal_herleiden": 196,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
@@ -380,34 +380,44 @@
    "uitkomst": "8769e9aa59"
   },
   {
-   "id": "f2900c5039",
+   "id": "21ed820bac",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['85'] staat niet in het abstract van 'Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['50', '73', '78', '84.5', '86'] staat niet in het abstract van 'Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[0]",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-   "uitkomst": "066209de6c"
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
+   "uitkomst": "7835d5a80a"
   },
   {
-   "id": "cb24c58b7b",
+   "id": "0087a2a871",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['87'] staat niet in het abstract van 'Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['87.5', '96.7'] staat niet in het abstract van 'Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[1]",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-   "uitkomst": "0233278abd"
+   "url": "https://doi.org/10.1007/s00270-022-03091-5",
+   "uitkomst": "c90a034eb0"
   },
   {
-   "id": "d125afbe67",
+   "id": "d80c8093b8",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['22', '4'] staat niet in het abstract van 'Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['22', '4.2'] staat niet in het abstract van 'Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[3]",
    "url": "https://doi.org/10.1007/s00270-022-03091-5",
-   "uitkomst": "08774b21ab"
+   "uitkomst": "1b980f8a01"
+  },
+  {
+   "id": "3471b064d9",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "desmoid-cryo",
+   "wat": "Resultaatregel: ['25'] staat niet in het abstract van 'Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
+   "uitkomst": "006d009d53"
   },
   {
    "id": "4910013de7",
@@ -2338,8 +2348,8 @@
    "wat": "Cryoablation of Malignancies and Aggressive Benign Diseases in Children: Proceedings from the Society of Interventional Radiology Foundation Research Consensus Panel (Journal of Vascular and Interventional Radiology): citeert 3 publicaties van de site.",
    "doi": "10.1016/j.jvir.2026.109000",
    "raakt": [
-    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
     "Cryoablation in Extra-Abdominal Desmoid Tumors: A 10-Year Experience i",
+    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
     "Percutaneous cryoablation for the treatment of extra-abdominal desmoid"
    ],
    "lijkt_op": null
@@ -2352,9 +2362,9 @@
    "wat": "Image-Guided Ablative Options for Desmoid Fibromatosis: Contemporary Evidence and Guideline Integration. (Curr Treat Options Oncol): citeert 6 publicaties van de site.",
    "doi": "10.1007/s11864-026-01422-z",
    "raakt": [
-    "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and",
-    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
     "Cryoablation in Extra-Abdominal Desmoid Tumors: A 10-Year Experience i",
+    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
+    "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and",
     "Percutaneous cryoablation for the treatment of extra-abdominal desmoid",
     "Percutaneous Cryoablation Provides Disease Control for Extra-Abdominal"
    ],
@@ -2426,9 +2436,9 @@
    "wat": "MRI-guided cryoablation for recurrent pediatric hand desmoid tumor: A longitudinal case report. (Radiol Case Rep): citeert 3 publicaties van de site.",
    "doi": "10.1016/j.radcr.2026.09.019",
    "raakt": [
+    "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid ",
     "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
-    "Percutaneous cryoablation for the treatment of extra-abdominal desmoid",
-    "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid "
+    "Percutaneous cryoablation for the treatment of extra-abdominal desmoid"
    ],
    "lijkt_op": null
   },

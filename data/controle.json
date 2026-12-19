@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1892,
+  "paren": 1889,
   "nl_en_verschil": 19,
   "publicaties": 1019,
   "getallen_samenvatting": 6643,
   "niet_herleid_samenvatting": 649,
   "zonder_abstract": 411,
-  "regels": 219,
-  "regels_geen_abstract": 46,
+  "regels": 220,
+  "regels_geen_abstract": 45,
   "regels_bron_onbekend": 17,
-  "regels_geverifieerd": 69,
-  "regels_niet_herleid": 80,
+  "regels_geverifieerd": 70,
+  "regels_niet_herleid": 81,
   "regels_zonder_getal": 7
  },
  "bevindingen": [
@@ -408,38 +408,55 @@
    "soort": "regel_getal",
    "kaart": "desmoid-cryo",
    "veld": "results[0]",
-   "id": "066209de6c",
-   "bron": "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
+   "id": "7835d5a80a",
+   "bron": "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
    "niet_in_abstract": [
-    "85"
+    "50",
+    "73",
+    "78",
+    "84.5",
+    "86"
    ],
-   "tekst": "Non-progressie ongeveer 86% en 1-jaars progressievrije overleving ongeveer 85% (3-jaars circa 78%) in een systematische review van 214 patiënten (Vora et al., PLOS One 2021)."
+   "tekst": "Ziektecontrole: na 12 maanden 86% niet progressief (95% BI 73 tot 94) bij 50 patiënten na medicamenteuze therapie, mediane tumordiameter 89 mm (Kurtz et al., Eur J Cancer 2021); gepoold progressievrij"
   },
   {
    "soort": "regel_getal",
    "kaart": "desmoid-cryo",
    "veld": "results[1]",
-   "id": "0233278abd",
-   "bron": "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
+   "id": "c90a034eb0",
+   "bron": "Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation",
+   "url": "https://doi.org/10.1007/s00270-022-03091-5",
    "niet_in_abstract": [
-    "87"
+    "87.5",
+    "96.7"
    ],
-   "tekst": "Pijn: bij een uitgangs-VAS ≥3 haalde ongeveer 87% een daling van ≥3 punten; mediane tijd tot verbetering 2,5 maanden (Vora et al., PLOS One 2021)."
+   "tekst": "Pijn en functie: pijnscore 3 punten of meer gedaald bij 87,5% van de patiënten met een uitgangs-VAS van 3 of hoger (2 studies gepoold; Vora et al., PLOS One 2021); pijnvermindering bij 96,7% bij refra"
   },
   {
    "soort": "regel_getal",
    "kaart": "desmoid-cryo",
    "veld": "results[3]",
-   "id": "08774b21ab",
+   "id": "1b980f8a01",
    "bron": "Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation",
    "url": "https://doi.org/10.1007/s00270-022-03091-5",
    "niet_in_abstract": [
     "22",
-    "4"
+    "4.2"
    ],
-   "tekst": "Majeure complicaties gepoold ongeveer 4%, met zenuwletsel als belangrijkste (Vora et al., PLOS One 2021). Per patiënt gerekend ligt het hoger: graad 3 tot 4-toxiciteit bij 22% in de prospectieve CRYOD"
+   "tekst": "Veiligheid: majeure complicaties gepoold 4,2% (Vora et al., PLOS One 2021); per patiënt graad 3 tot 4 bij 22%, geen graad 5 (Kurtz et al., Eur J Cancer 2021) en majeur bij 13,3 tot 30% van de patiënte"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "desmoid-cryo",
+   "veld": "results[4]",
+   "id": "006d009d53",
+   "bron": "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
+   "niet_in_abstract": [
+    "25"
+   ],
+   "tekst": "Wat de uitkomst bepaalt: geen lokaal recidief na de eerste cryoablatie bij hooguit één risicofactor (groter dan 5 cm, 25 jaar of jonger, lokaal recidief), wel bij allen met twee of meer (Mandel et al."
   },
   {
    "soort": "nl_en_getal",

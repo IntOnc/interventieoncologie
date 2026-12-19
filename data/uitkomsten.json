@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 46,
+  "geen_abstract": 45,
   "bron_onbekend": 17,
-  "geverifieerd": 69,
-  "niet_herleid": 80,
+  "geverifieerd": 70,
+  "niet_herleid": 81,
   "zonder_getal": 7
  },
  "records": [
@@ -607,122 +607,136 @@
    "status": "geverifieerd"
   },
   {
-   "id": "066209de6c",
+   "id": "7835d5a80a",
    "kaart": "desmoid-cryo",
    "regel": 0,
-   "tekst_nl": "Non-progressie ongeveer 86% en 1-jaars progressievrije overleving ongeveer 85% (3-jaars circa 78%) in een systematische review van 214 patiënten (Vora et al., PLOS One 2021).",
-   "tekst_en": "Non-progression about 86% and 1-year progression-free survival about 85% (3-year around 78%) in a systematic review of 214 patients (Vora et al., PLOS One 2021).",
+   "tekst_nl": "Ziektecontrole: na 12 maanden 86% niet progressief (95% BI 73 tot 94) bij 50 patiënten na medicamenteuze therapie, mediane tumordiameter 89 mm (Kurtz et al., Eur J Cancer 2021); gepoold progressievrij 84,5% na 1 en 78,0% na 3 jaar (9 studies, Vora et al., PLOS One 2021); 89%, 74% en 68% na 12, 24 en 36 maanden bij 84 patiënten (Bouhamama et al., J Vasc Interv Radiol 2023).",
+   "tekst_en": "Disease control: at 12 months 86% non-progressive (95% CI 73 to 94) in 50 patients after medical therapy, median tumour diameter 89 mm (Kurtz et al., Eur J Cancer 2021); pooled progression-free 84.5% at 1 and 78.0% at 3 years (9 studies, Vora et al., PLOS One 2021); 89%, 74% and 68% at 12, 24 and 36 months in 84 patients (Bouhamama et al., J Vasc Interv Radiol 2023).",
    "soort": "overleving",
    "tijdstip": [
-    "1-jaars",
-    "3-jaars"
-   ],
-   "kerngetallen": [
-    "86",
-    "85"
-   ],
-   "getallen": [
-    "86",
-    "1",
-    "85",
-    "3",
-    "78",
-    "214"
-   ],
-   "bron": {
-    "sleutel": "journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-    "titel": "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": 234
-   },
-   "niet_in_abstract": [
-    "85"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "0233278abd",
-   "kaart": "desmoid-cryo",
-   "regel": 1,
-   "tekst_nl": "Pijn: bij een uitgangs-VAS ≥3 haalde ongeveer 87% een daling van ≥3 punten; mediane tijd tot verbetering 2,5 maanden (Vora et al., PLOS One 2021).",
-   "tekst_en": "Pain: with baseline VAS ≥3, about 87% achieved a decrease of ≥3 points; median time to improvement 2.5 months (Vora et al., PLOS One 2021).",
-   "soort": "pijn",
-   "tijdstip": [
-    "2,5 maanden"
-   ],
-   "kerngetallen": [
-    "87"
-   ],
-   "getallen": [
-    "3",
-    "87",
-    "3",
-    "2.5"
-   ],
-   "bron": {
-    "sleutel": "journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-    "titel": "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": 234
-   },
-   "niet_in_abstract": [
-    "87"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "ab778d482f",
-   "kaart": "desmoid-cryo",
-   "regel": 2,
-   "tekst_nl": "Prospectieve bevestiging (CRYODESMO-O1; Kurtz et al., Eur J Cancer 2021): mediane progressievrije overleving niet bereikt bij 31 maanden follow-up.",
-   "tekst_en": "Prospective confirmation (CRYODESMO-O1; Kurtz et al., Eur J Cancer 2021): median progression-free survival not reached at 31 months of follow-up.",
-   "soort": "overleving",
-   "tijdstip": [
-    "31 maanden"
+    "12 maanden",
+    "3 jaar",
+    "36 maanden"
    ],
    "kerngetallen": [],
    "getallen": [
-    "31"
+    "12",
+    "86",
+    "95",
+    "73",
+    "94",
+    "50",
+    "89",
+    "84.5",
+    "1",
+    "78",
+    "3",
+    "9",
+    "89",
+    "74",
+    "68",
+    "12",
+    "24",
+    "36",
+    "84"
    ],
    "bron": {
-    "sleutel": "ejcancer.com/article/s0959-8049(20)31321-6/abstract",
-    "url": "https://www.ejcancer.com/article/S0959-8049(20)31321-6/abstract",
-    "titel": "CRYODESMO-O1: A prospective, open phase II study of cryoablation in desmoid tumour patients progressing after medical treatment",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 50
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/37182669",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
+    "titel": "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 84
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "50",
+    "73",
+    "78",
+    "84.5",
+    "86"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "08774b21ab",
+   "id": "c90a034eb0",
+   "kaart": "desmoid-cryo",
+   "regel": 1,
+   "tekst_nl": "Pijn en functie: pijnscore 3 punten of meer gedaald bij 87,5% van de patiënten met een uitgangs-VAS van 3 of hoger (2 studies gepoold; Vora et al., PLOS One 2021); pijnvermindering bij 96,7% bij refractaire ziekte (Auloge et al., Int J Clin Oncol 2021); volledige pijnverlichting bij 40 tot 66,7% (Cazzato et al., Cardiovasc Intervent Radiol 2022).",
+   "tekst_en": "Pain and function: pain score decreased by 3 points or more in 87.5% of patients with baseline VAS of 3 or higher (2 studies pooled; Vora et al., PLOS One 2021); pain reduction in 96.7% with refractory disease (Auloge et al., Int J Clin Oncol 2021); complete pain relief in 40 to 66.7% (Cazzato et al., Cardiovasc Intervent Radiol 2022).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "3",
+    "87.5",
+    "3",
+    "2",
+    "96.7",
+    "40",
+    "66.7"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-022-03091-5",
+    "url": "https://doi.org/10.1007/s00270-022-03091-5",
+    "titel": "Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 146
+   },
+   "niet_in_abstract": [
+    "87.5",
+    "96.7"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "6e0ffe2979",
+   "kaart": "desmoid-cryo",
+   "regel": 2,
+   "tekst_nl": "Kinderen en jongvolwassenen: pijnverlichting bij 18 van 18 en mRECIST complete respons bij 19%, lichte complicaties na 12% van de behandelingen, bij een mediane follow-up van 9 maanden (Shaikh et al., CardioVascular and Interventional Radiology 2024).",
+   "tekst_en": "Children and young adults: pain relief in 18 of 18 and mRECIST complete response in 19%, minor complications after 12% of treatments, at a median follow-up of 9 months (Shaikh et al., CardioVascular and Interventional Radiology 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "9 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "18",
+    "18",
+    "19",
+    "12",
+    "9"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s00270-024-03845-3",
+    "url": "https://link.springer.com/article/10.1007/s00270-024-03845-3",
+    "titel": "Cryoablation in Extra-Abdominal Desmoid Tumors: A 10-Year Experience in Pediatric and Young Adult Patients",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 21
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
+  },
+  {
+   "id": "1b980f8a01",
    "kaart": "desmoid-cryo",
    "regel": 3,
-   "tekst_nl": "Majeure complicaties gepoold ongeveer 4%, met zenuwletsel als belangrijkste (Vora et al., PLOS One 2021). Per patiënt gerekend ligt het hoger: graad 3 tot 4-toxiciteit bij 22% in de prospectieve CRYODESMO-O1-studie (50 patiënten, mediane tumordiameter 89 mm), en majeure complicaties bij 13,3 tot 30% van de patiënten tegen 2,4 tot 6,7% van de sessies in een systematische review van 5 studies met 146 patiënten (Cazzato et al., CVIR 2022).",
-   "tekst_en": "Pooled major complications about 4%, with nerve injury the most common (Vora et al., PLOS One 2021). Per patient the rate is higher: grade 3 to 4 toxicity in 22% in the prospective CRYODESMO-O1 study (50 patients, median tumour diameter 89 mm), and major complications in 13.3 to 30% of patients versus 2.4 to 6.7% of sessions in a systematic review of 5 studies with 146 patients (Cazzato et al., CVIR 2022).",
+   "tekst_nl": "Veiligheid: majeure complicaties gepoold 4,2% (Vora et al., PLOS One 2021); per patiënt graad 3 tot 4 bij 22%, geen graad 5 (Kurtz et al., Eur J Cancer 2021) en majeur bij 13,3 tot 30% van de patiënten tegen 2,4 tot 6,7% van de sessies (Cazzato et al., Cardiovasc Intervent Radiol 2022).",
+   "tekst_en": "Safety: pooled major complications 4.2% (Vora et al., PLOS One 2021); per patient grade 3 to 4 in 22%, no grade 5 (Kurtz et al., Eur J Cancer 2021) and major in 13.3 to 30% of patients versus 2.4 to 6.7% of sessions (Cazzato et al., Cardiovasc Intervent Radiol 2022).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [
-    "4",
-    "22"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "4",
+    "4.2",
     "3",
     "4",
     "22",
-    "50",
-    "89",
+    "5",
     "13.3",
     "30",
     "2.4",
-    "6.7",
-    "5",
-    "146"
+    "6.7"
    ],
    "bron": {
     "sleutel": "doi.org/10.1007/s00270-022-03091-5",
@@ -734,7 +748,36 @@
    },
    "niet_in_abstract": [
     "22",
-    "4"
+    "4.2"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "006d009d53",
+   "kaart": "desmoid-cryo",
+   "regel": 4,
+   "tekst_nl": "Wat de uitkomst bepaalt: geen lokaal recidief na de eerste cryoablatie bij hooguit één risicofactor (groter dan 5 cm, 25 jaar of jonger, lokaal recidief), wel bij allen met twee of meer (Mandel et al., Ann Surg Oncol 2022); buikwand gunstig, hals en romp HR 7,307 (Bouhamama et al., J Vasc Interv Radiol 2023).",
+   "tekst_en": "What determines the outcome: no local recurrence after the first cryoablation with at most one risk factor (larger than 5 cm, age 25 or younger, local recurrence), but recurrence in all with two or more (Mandel et al., Ann Surg Oncol 2022); abdominal wall favourable, neck and trunk HR 7.307 (Bouhamama et al., J Vasc Interv Radiol 2023).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "25 jaar"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "5",
+    "25",
+    "7307"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/37182669",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
+    "titel": "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 84
+   },
+   "niet_in_abstract": [
+    "25"
    ],
    "status": "niet_herleid"
   },
