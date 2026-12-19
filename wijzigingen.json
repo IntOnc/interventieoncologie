@@ -3,6 +3,60 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "cca-ablatie",
+   "kort": "Ablatie CCA",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij intrahepatisch cholangiocarcinoom",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Microwave ablation versus liver resection for primary intrahepatic cholangiocarcinoma within Milan criteria: a long-term multicenter cohort study",
+     "bron": "https://doi.org/10.1016/j.eclinm.2023.102336"
+    },
+    {
+     "wat": "Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable intrahepatic cholangiocarcinoma: a propensity score matching analysis",
+     "bron": "https://doi.org/10.1080/17474124.2022.2021067"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Boven 3 cm en bij multifocaliteit nemen lokaal recidief en mortaliteit toe. • iCCA groeit vaak infiltratief, wat een adequate ablatiemarge lastig maakt. • De evidence is observationeel (cohorten en meta-analyses), zonder gerandomiseerde vergelijking met resectie. • Perihilaire ligging en nabijheid van galwegen verhogen het risico. • Ablatie behandelt de lokale laesie; systemische therapie blijft vaak nodig.",
+      "en": "Above 3 cm and with multifocality, local recurrence and mortality rise. • iCCA often grows infiltratively, making an adequate ablation margin difficult. • The evidence is observational (cohorts and meta-analyses), without a randomised comparison with resection. • Perihilar location and proximity to bile ducts raise the risk. • Ablation treats the local lesion; systemic therapy often remains necessary."
+     },
+     "nieuw": {
+      "nl": "Boven 3 cm en bij multifocaliteit nemen lokaal recidief en mortaliteit toe. • iCCA groeit vaak infiltratief, wat een adequate ablatiemarge lastig maakt; in een gematcht cohort verklaarde de marge 34,5% van het verschil in ziektevrije overleving met resectie, en bij een marge van ten minste 5 mm verdween dat verschil (Pang et al., EClinicalMedicine 2024). • De evidence is observationeel (cohorten en meta-analyses), zonder gerandomiseerde vergelijking met resectie. • Perihilaire ligging en nabijheid van galwegen verhogen het risico. • Ablatie behandelt de lokale laesie; systemische therapie blijft vaak nodig.",
+      "en": "Above 3 cm and with multifocality, local recurrence and mortality rise. • iCCA often grows infiltratively, making an adequate ablation margin difficult; in a matched cohort the margin explained 34.5% of the difference in disease-free survival with resection, and with a margin of at least 5 mm that difference disappeared (Pang et al., EClinicalMedicine 2024). • The evidence is observational (cohorts and meta-analyses), without a randomised comparison with resection. • Perihilar location and proximity to bile ducts raise the risk. • Ablation treats the local lesion; systemic therapy often remains necessary."
+     }
+    }
+   ],
+   "reden": "Archief cca-ablatie: Pang 2024 (MWA tegen resectie, PSM) en Yan 2021 (ablatie plus chemotherapie) opgenomen, vergelijking ablatie-chirurgie samengevat, 15 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-ablatie",
+   "kort": "Ablatie CCA",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable intrahepatic cholangiocarcinoma: a propensity score matching analysis",
+   "bron": "https://doi.org/10.1080/17474124.2022.2021067",
+   "reden": "Archief cca-ablatie: Pang 2024 (MWA tegen resectie, PSM) en Yan 2021 (ablatie plus chemotherapie) opgenomen, vergelijking ablatie-chirurgie samengevat, 15 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "cca-ablatie",
+   "kort": "Ablatie CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Microwave ablation versus liver resection for primary intrahepatic cholangiocarcinoma within Milan criteria: a long-term multicenter cohort study",
+   "bron": "https://doi.org/10.1016/j.eclinm.2023.102336",
+   "reden": "Archief cca-ablatie: Pang 2024 (MWA tegen resectie, PSM) en Yan 2021 (ablatie plus chemotherapie) opgenomen, vergelijking ablatie-chirurgie samengevat, 15 besluiten (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-ablatie",
    "kort": "Ablatie HCC",
    "type": "tekst",
@@ -7512,36 +7566,6 @@
    "lijst": "latest",
    "wat": "Is the association of electrochemotherapy and bone fixation rational in patients with bone metastasis?",
    "bron": "https://doi.org/10.1002/jso.27247",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "ect-wervel",
-   "kort": "ECT wervel",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Operating procedures for electrochemotherapy in bone metastases: Results from a multicenter prospective study on 102 patients",
-   "bron": "https://doi.org/10.1016/j.ejso.2021.05.004",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "ect-wervel",
-   "kort": "ECT wervel",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Electrochemotherapy in the Treatment of Bone Metastases: A Phase II Trial",
-   "bron": "https://doi.org/10.1007/s00268-016-3627-6",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "ect",
-   "kort": "ECT cutaan",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Prospective cohort study by InspECT on safety and efficacy of electrochemotherapy for cutaneous tumors and metastases depending on ulceration",
-   "bron": "https://doi.org/10.1111/ddg.14699",
    "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
   }
  ]
