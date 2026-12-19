@@ -5,8 +5,8 @@
   "geen_abstract": 52,
   "bron_onbekend": 88,
   "zonder_getal": 16,
-  "geverifieerd": 118,
-  "niet_herleid": 44
+  "geverifieerd": 116,
+  "niet_herleid": 45
  },
  "records": [
   {
@@ -1634,31 +1634,29 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "1ddca6a3f3",
+   "id": "ca9185f513",
    "kaart": "hcc-tare",
    "regel": 0,
-   "tekst_nl": "Radiation segmentectomy bij solitaire HCC tot 8 cm (mediaan 2,7 cm): objectieve respons 88% en 3-jaars overleving 87% (LEGACY, retrospectief, 162 patiënten; Salem et al., Hepatology 2021). In de prospectieve RASER-studie (29 patiënten met een tumor tot 3 cm, ongunstig gelegen voor ablatie) was de initiële complete respons 83%, blijvend bij 90% (Kim et al., Lancet Gastroenterol Hepatol 2022).",
-   "tekst_en": "Radiation segmentectomy for solitary HCC up to 8 cm (median 2.7 cm): objective response 88% and 3-year survival 87% (LEGACY, retrospective, 162 patients; Salem et al., Hepatology 2021). In the prospective RASER study (29 patients with a tumour up to 3 cm, unfavourably located for ablation), initial complete response was 83%, sustained in 90% (Kim et al., Lancet Gastroenterol Hepatol 2022).",
+   "tekst_nl": "Radiation segmentectomy: bij solitaire HCC tot 8 cm objectieve respons 88% en 3-jaarsoverleving 87% (LEGACY, retrospectief, 162 patiënten; Salem et al., Hepatology 2021); bij een tumor tot 3 cm initiële complete respons bij 24 van 29 (RASER; Kim et al., Lancet Gastroenterol Hepatol 2022).",
+   "tekst_en": "Radiation segmentectomy: for solitary HCC up to 8 cm objective response 88% and 3-year survival 87% (LEGACY, retrospective, 162 patients; Salem et al., Hepatology 2021); for a tumour up to 3 cm initial complete response in 24 of 29 (RASER; Kim et al., Lancet Gastroenterol Hepatol 2022).",
    "soort": "overleving",
    "tijdstip": [
     "3-jaars"
    ],
    "kerngetallen": [
     "88",
-    "87",
-    "83"
+    "24",
+    "29"
    ],
    "getallen": [
     "8",
-    "2.7",
     "88",
     "3",
     "87",
     "162",
-    "29",
     "3",
-    "83",
-    "90"
+    "24",
+    "29"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/s2468-1253(22)00091-7",
@@ -1671,47 +1669,22 @@
    "status": "geen_abstract"
   },
   {
-   "id": "696c2e8c6e",
+   "id": "4175135c0c",
    "kaart": "hcc-tare",
    "regel": 1,
-   "tekst_nl": "Gepersonaliseerde dosimetrie (205 Gy of meer op de indexlaesie) gaf in de gerandomiseerde fase 2-trial DOSISPHERE-01 een objectieve respons van 71% versus 36% bij standaarddosering (28 tegen 28 behandelde patiënten met een tumor van 7 cm of groter; Garin et al., Lancet Gastroenterol Hepatol 2021).",
-   "tekst_en": "Personalised dosimetry (205 Gy or more to the index lesion) gave an objective response of 71% versus 36% with standard dosing in the randomised phase 2 DOSISPHERE-01 trial (28 versus 28 treated patients with a tumour of 7 cm or larger; Garin et al., Lancet Gastroenterol Hepatol 2021).",
-   "soort": "respons",
+   "tekst_nl": "Dosimetrie: gepersonaliseerde dosimetrie gaf een objectieve respons van 71% tegen 36% bij standaarddosering (DOSISPHERE-01, gerandomiseerd fase 2; Garin et al., Lancet Gastroenterol Hepatol 2021); een hogere tumordosis hing samen met langere overleving (HR 0,83 per 100 Gy; Lam et al., Eur J Nucl Med Mol Imaging 2022).",
+   "tekst_en": "Dosimetry: personalised dosimetry gave an objective response of 71% versus 36% with standard dosing (DOSISPHERE-01, randomised phase 2; Garin et al., Lancet Gastroenterol Hepatol 2021); a higher tumour dose was associated with longer survival (HR 0.83 per 100 Gy; Lam et al., Eur J Nucl Med Mol Imaging 2022).",
+   "soort": "overleving",
    "tijdstip": [],
    "kerngetallen": [
     "71",
     "36"
    ],
    "getallen": [
-    "205",
-    "2",
     "71",
-    "36"
+    "36",
+    "2"
    ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/s2468-1253(20)30290-9",
-    "url": "https://doi.org/10.1016/S2468-1253(20)30290-9",
-    "titel": "Personalised versus standard dosimetry approach of selective internal radiation therapy in patients with locally advanced hepatocellular carcinoma (DOSISPHERE-01): a randomised, multicentre, open-label phase 2 trial",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 60
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "cf453fc1e6",
-   "kaart": "hcc-tare",
-   "regel": 2,
-   "tekst_nl": "Een hogere tumor-geabsorbeerde dosis hangt samen met betere respons én langere overleving (TARGET; Lam et al., Eur J Nucl Med Mol Imaging 2022: HR 0,83 per 100 Gy, n=209).",
-   "tekst_en": "A higher tumour-absorbed dose is associated with better response and longer survival (TARGET; Lam et al., Eur J Nucl Med Mol Imaging 2022: HR 0.83 per 100 Gy, n=209).",
-   "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [
-    "0.83",
-    "100"
-   ],
-   "getallen": [],
    "bron": {
     "sleutel": "doi.org/10.1007/s00259-022-05774-0",
     "url": "https://doi.org/10.1007/s00259-022-05774-0",
@@ -1720,33 +1693,32 @@
     "opzet": "retro",
     "n": 209
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "36"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "71a63274ef",
+   "id": "0f24877918",
    "kaart": "hcc-tare",
-   "regel": 3,
-   "tekst_nl": "In het prospectieve Franse PROACTIF-cohort (989 patiënten, 57,9% BCLC C) was de mediane totale overleving 21,8 maanden, met 16,8 maanden bij een dosis op de indexlaesie onder 200 Gy tegen 26,0 maanden bij 200 Gy of meer (p<0,001); 10,7% werd daarna curatief geopereerd (Guiu et al., EClinicalMedicine 2026).",
-   "tekst_en": "In the prospective French PROACTIF cohort (989 patients, 57.9% BCLC C), median overall survival was 21.8 months, with 16.8 months at an index lesion dose below 200 Gy versus 26.0 months at 200 Gy or more (p<0.001); 10.7% subsequently underwent curative-intent surgery (Guiu et al., EClinicalMedicine 2026).",
+   "regel": 2,
+   "tekst_nl": "Praktijkcohort: mediane overleving 21,8 maanden bij 989 patiënten (57,9% BCLC C), 26,0 tegen 16,8 maanden bij een dosis op de indexlaesie van 200 Gy of meer tegen minder; 10,7% werd daarna curatief geopereerd (PROACTIF; Guiu et al., EClinicalMedicine 2026).",
+   "tekst_en": "Real-world cohort: median survival 21.8 months in 989 patients (57.9% BCLC C), 26.0 versus 16.8 months with an index lesion dose of 200 Gy or more versus less; 10.7% subsequently underwent curative-intent surgery (PROACTIF; Guiu et al., EClinicalMedicine 2026).",
    "soort": "overleving",
    "tijdstip": [
     "21,8 maanden",
-    "16,8 maanden",
-    "26,0 maanden"
+    "16,8 maanden"
    ],
    "kerngetallen": [
     "21.8"
    ],
    "getallen": [
+    "21.8",
     "989",
     "57.9",
-    "21.8",
+    "26",
     "16.8",
     "200",
-    "26",
-    "200",
-    "0001",
     "10.7"
    ],
    "bron": {
@@ -1763,11 +1735,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "4fda43a611",
+   "id": "a293e8166e",
    "kaart": "hcc-tare",
-   "regel": 4,
-   "tekst_nl": "Bij macrovasculaire invasie was TARE-monotherapie in een meta-analyse van 73 studies (10.329 patienten) de enige behandeling met lage heterogeniteit (I²=0%), met een gepoolde 1-jaarsoverleving van 34%; ogenschijnlijke voordelen van sequentiele strategieen passen volgens de auteurs bij selectie en immortal time bias (Fortuny et al., Hepatology 2025).",
-   "tekst_en": "In macrovascular invasion, TARE monotherapy was the only treatment with low heterogeneity (I²=0%) in a meta-analysis of 73 studies (10,329 patients), with a pooled 1-year survival of 34%; according to the authors, apparent benefits of sequential strategies reflect selection and immortal-time bias (Fortuny et al., Hepatology 2025).",
+   "regel": 3,
+   "tekst_nl": "Macrovasculaire invasie: gepoolde 1-jaarsoverleving 34% na TARE alleen, de enige behandeling met lage heterogeniteit (I²=0%; meta-analyse van 73 studies; Fortuny et al., Hepatology 2025).",
+   "tekst_en": "Macrovascular invasion: pooled 1-year survival 34% after TARE alone, the only treatment with low heterogeneity (I²=0%; meta-analysis of 73 studies; Fortuny et al., Hepatology 2025).",
    "soort": "overleving",
    "tijdstip": [
     "1-jaars"
@@ -1776,9 +1748,6 @@
     "34"
    ],
    "getallen": [
-    "73",
-    "10329",
-    "0",
     "1",
     "34"
    ],
@@ -1794,23 +1763,18 @@
    "status": "geverifieerd"
   },
   {
-   "id": "ce77ffa3eb",
+   "id": "011aa57689",
    "kaart": "hcc-tare",
-   "regel": 5,
-   "tekst_nl": "Combinatie met immuuncheckpointremmers: in een enkelarmige meta-analyse van 7 studies (184 patienten) gepoolde objectieve respons 58,08% en mediane totale overleving 20,43 maanden, met graad 3 tot 4 bijwerkingen bij 16,17%; zonder vergelijkingsarm (Mariussi et al., Dig Dis Sci 2025).",
-   "tekst_en": "Combination with immune checkpoint inhibitors: in a single-arm meta-analysis of 7 studies (184 patients) pooled objective response 58.08% and median overall survival 20.43 months, with grade 3 to 4 adverse events in 16.17%; without a comparison arm (Mariussi et al., Dig Dis Sci 2025).",
+   "regel": 4,
+   "tekst_nl": "Met immuuncheckpointremmers: gepoolde objectieve respons 58,08% en bijwerkingen van graad 3 tot 4 bij 16,17%, zonder vergelijkingsarm (7 studies, 184 patiënten; Mariussi et al., Dig Dis Sci 2025).",
+   "tekst_en": "With immune checkpoint inhibitors: pooled objective response 58.08% and grade 3 to 4 adverse events in 16.17%, without a comparison arm (7 studies, 184 patients; Mariussi et al., Dig Dis Sci 2025).",
    "soort": "veiligheid",
-   "tijdstip": [
-    "20,43 maanden"
-   ],
+   "tijdstip": [],
    "kerngetallen": [
     "58.08"
    ],
    "getallen": [
-    "7",
-    "184",
     "58.08",
-    "20.43",
     "3",
     "4",
     "16.17"
@@ -1827,11 +1791,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "f8be0767a3",
+   "id": "dcac4421ae",
    "kaart": "hcc-tare",
-   "regel": 6,
-   "tekst_nl": "Toevoeging van microbubbel-radiosensitisatie (UTMD) aan TARE gaf in een gerandomiseerde fase 2-studie (n=98) meer complete of partiele respons (96% versus 66%, p=0,01) en langere overleving (HR 0,51; p=0,03), zonder verschil in veiligheid (Wessner et al., Radiology 2025).",
-   "tekst_en": "Adding microbubble radiosensitisation (UTMD) to TARE gave more complete or partial responses in a randomised phase 2 trial (n=98) (96% versus 66%, p=0.01) and longer survival (HR 0.51; p=0.03), with no difference in safety (Wessner et al., Radiology 2025).",
+   "regel": 5,
+   "tekst_nl": "Radiosensitisatie: toevoeging van microbubbels (UTMD) gaf meer complete of partiële respons (96% tegen 66%) en langere overleving (HR 0,51) in een gerandomiseerde fase 2-studie met 98 patiënten (Wessner et al., Radiology 2025).",
+   "tekst_en": "Radiosensitisation: adding microbubbles (UTMD) gave more complete or partial responses (96% versus 66%) and longer survival (HR 0.51) in a randomised phase 2 trial of 98 patients (Wessner et al., Radiology 2025).",
    "soort": "overleving",
    "tijdstip": [],
    "kerngetallen": [
@@ -1839,13 +1803,11 @@
     "66"
    ],
    "getallen": [
-    "2",
-    "98",
     "96",
     "66",
-    "0.01",
     "0.51",
-    "0.03"
+    "2",
+    "98"
    ],
    "bron": {
     "sleutel": "doi.org/10.1148/radiol.250083",

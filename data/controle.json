@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1971,
+  "paren": 1967,
   "nl_en_verschil": 20,
   "publicaties": 863,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 255,
-  "regels": 318,
+  "regels": 317,
   "regels_geen_abstract": 52,
   "regels_bron_onbekend": 88,
   "regels_zonder_getal": 16,
-  "regels_geverifieerd": 118,
-  "regels_niet_herleid": 44
+  "regels_geverifieerd": 116,
+  "regels_niet_herleid": 45
  },
  "bevindingen": [
   {
@@ -862,14 +862,26 @@
   {
    "soort": "regel_getal",
    "kaart": "hcc-tare",
-   "veld": "results[3]",
-   "id": "71a63274ef",
+   "veld": "results[1]",
+   "id": "4175135c0c",
+   "bron": "A global evaluation of advanced dosimetry in transarterial radioembolization of hepatocell",
+   "url": "https://doi.org/10.1007/s00259-022-05774-0",
+   "niet_in_abstract": [
+    "36"
+   ],
+   "tekst": "Dosimetrie: gepersonaliseerde dosimetrie gaf een objectieve respons van 71% tegen 36% bij standaarddosering (DOSISPHERE-01, gerandomiseerd fase 2; Garin et al., Lancet Gastroenterol Hepatol 2021); een"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "hcc-tare",
+   "veld": "results[2]",
+   "id": "0f24877918",
    "bron": "Effectiveness and safety of selective internal radiation therapy using yttrium-90 glass mi",
    "url": "https://doi.org/10.1016/j.eclinm.2026.103884",
    "niet_in_abstract": [
     "21.8"
    ],
-   "tekst": "In het prospectieve Franse PROACTIF-cohort (989 patiënten, 57,9% BCLC C) was de mediane totale overleving 21,8 maanden, met 16,8 maanden bij een dosis op de indexlaesie onder 200 Gy tegen 26,0 maanden"
+   "tekst": "Praktijkcohort: mediane overleving 21,8 maanden bij 989 patiënten (57,9% BCLC C), 26,0 tegen 16,8 maanden bij een dosis op de indexlaesie van 200 Gy of meer tegen minder; 10,7% werd daarna curatief ge"
   },
   {
    "soort": "samenvatting_getal",
