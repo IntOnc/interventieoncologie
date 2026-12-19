@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1121,
+  "totaal": 1123,
   "per_prioriteit": {
    "1": 72,
-   "2": 802,
-   "3": 247
+   "2": 803,
+   "3": 248
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
-   "getal_herleiden": 92,
+   "getal_herleiden": 93,
    "nl_en_verschil": 17,
    "belasting_invullen": 40,
-   "bron_koppelen": 105,
+   "bron_koppelen": 106,
    "getal_toevoegen": 25,
    "verouderd": 4
   }
@@ -1249,12 +1249,22 @@
    "uitkomst": "e821a8e778"
   },
   {
+   "id": "974cb9fd79",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel: ['0.7', '3.4', '4.7', '5.2'] staat niet in het abstract van 'Thermal Ablation for Papillary Thyroid Carcinoma'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1001/jamaoto.2024.3229",
+   "uitkomst": "63151eb6ea"
+  },
+  {
    "id": "71f96c47ea",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel: ['3.7'] staat niet in het abstract van 'Thermal Ablation for Papillary Thyroid Carcinoma'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[6]",
+   "veld": "results[7]",
    "url": "https://doi.org/10.1001/jamaoto.2024.3229",
    "uitkomst": "15ccf6acde"
   },
@@ -9593,8 +9603,8 @@
    "doi": "10.1080/02656736.2026.2750644",
    "raakt": [
     "Ultrasound-Guided Radiofrequency Ablation Versus Thyroid Lobectomy for",
-    "Microwave Ablation for Papillary Thyroid Microcarcinoma with and witho",
     "Thermal Ablation for Papillary Thyroid Carcinoma",
+    "Microwave Ablation for Papillary Thyroid Microcarcinoma with and witho",
     "Efficacy and Safety of Thermal Ablation Techniques for the Treatment o"
    ],
    "lijkt_op": null
@@ -11566,7 +11576,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tienjaarsdata (179 patiënten, gemiddelde follow-up 120,8 maanden): progressie bij 6,1%, ziektevrije overleving 93,9%, technisch succes 100% en tumorverdwijning ",
-   "veld": "results[3]"
+   "veld": "results[4]"
   },
   {
    "id": "21230928b4",
@@ -11574,7 +11584,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Prospectief multicentrisch onderzoek met microwave (461 deelnemers) toonde geen verschil in uitkomst tussen tumoren met en zonder echografische kapselinvasie: c",
-   "veld": "results[5]"
+   "veld": "results[6]"
   },
   {
    "id": "fcc6769279",
@@ -11582,7 +11592,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Prospectief multicentrisch cohort (12 ziekenhuizen) bij solitair cT1aN0M0-carcinoom, microwave-ablatie tegen lobectomie na multidisciplinaire toewijzing (444 te",
-   "veld": "results[7]"
+   "veld": "results[8]"
   },
   {
    "id": "07c5292ec8",
@@ -11590,7 +11600,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover partiële thyreoïdectomie bij paratracheale microcarcinomen (183 gematchte paren): progressie 3,3% tegen 2,2% (p=0,79), 5-jaars progressievrije overlev",
-   "veld": "results[8]"
+   "veld": "results[9]"
   },
   {
    "id": "f644a5beba",
@@ -11598,7 +11608,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegenover heroperatie bij recidief kliermetastasen naast de zenuw (71 gematchte paren): permanente nervus-recurrensuitval 2,8% tegen 7,0%, totale zenuwgerelatee",
-   "veld": "results[10]"
+   "veld": "results[12]"
   },
   {
    "id": "ad5c678a81",
@@ -11606,7 +11616,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een grotere vijfjaars-meta-analyse (6 studies, 2229 patiënten, gemiddeld 66 maanden) vond wel lokaal recidief, bij 2% (95% BI 1 tot 3), zonder kliermetastasen o",
-   "veld": "results[13]"
+   "veld": "results[16]"
   },
   {
    "id": "c31e3cd62e",
@@ -11614,7 +11624,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het consensus rapporteert een gepoolde tumorprogressie van 1,61% over 60 studies en een gemiddelde majeure complicatiekans van 2,18% over 7965 procedures.",
-   "veld": "results[14]"
+   "veld": "results[17]"
   },
   {
    "id": "d14deb1d10",
@@ -11622,7 +11632,7 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Meta-analyse van 35 studies met 9787 RFA-behandelde tumoren: complete verdwijning 87,2%, ziekteprogressie 1,3% en majeure complicaties 0,02%; bij T1b verdween d",
-   "veld": "results[15]"
+   "veld": "results[18]"
   },
   {
    "id": "1accfc4ac0",
@@ -11630,7 +11640,15 @@
    "soort": "bron_koppelen",
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Umbrella review van 8 meta-analyses (7025 patiënten, mediane follow-up 25 maanden): minder complicaties na ablatie (OR 0,43; 95% BI 0,23 tot 0,80) en geen signi",
-   "veld": "results[17]"
+   "veld": "results[20]"
+  },
+  {
+   "id": "febb4b3575",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "thyroid-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een Canadese health technology assessment (Ontario Health 2026; 4 systematische reviews en 1 RCT, GRADE laag tot zeer laag) vond RFA bij klein laag-risico papil",
+   "veld": "results[21]"
   },
   {
    "id": "056b086991",
