@@ -690,7 +690,17 @@
   .metaregel:empty,.kerntegels:empty{display:none}
   .lay2 .meta{display:none} .metaregel{font-size:12.5px;color:var(--muted);margin:2px 0 8px}
   .lay2 #c-pos{display:none}
-  .lay2 .bottomline{background:none;border:0;padding:0;margin:0 0 12px;font-size:15.5px;line-height:1.6;color:var(--ink);border-radius:0}
+  .lay2 .bottomline{font-size:15.5px;line-height:1.6}
+  .lay2 h4 .fbknop,.lay2 #secnav,.lay2 .evhead{display:none}
+  .lay2 #c-crit,.lay2 #c-lim{list-style:none;padding-left:0}
+  .lay2 #c-crit li,.lay2 #c-lim li{position:relative;padding-left:24px}
+  .lay2 #c-crit li::before{content:'✓';position:absolute;left:2px;color:#147a5a;font-weight:700}
+  .lay2 #c-lim li::before{content:'✕';position:absolute;left:3px;color:#a04b3c;font-weight:700}
+  .regels{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--line)}
+  .regels li{padding:8px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline}
+  .regels .rg-m{font-size:14px;color:#22323f} .regels .rg-g{font-size:15px;font-weight:700;color:var(--ink);text-align:right}
+  .regels .rg-b{grid-column:1/-1;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .regels .rg-b a.ref{color:var(--muted)}
   .kerntegels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 4px}
   @media(min-width:760px){.kerntegels{grid-template-columns:repeat(4,minmax(0,1fr))}}
   .kt{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;display:flex;flex-direction:column;gap:1px}
@@ -2700,11 +2710,12 @@ const VGL_MAX=2, vglOpen={};
 function themaHTML(x){ const m=String(x).match(/^\s*<b>([^<]{2,60})<\/b>\s*:?\s*([\s\S]*)$/);
   return m?`<li class="thema"><span class="th-k">${m[1]}</span><span class="th-t">${refLinks(m[2].charAt(0).toUpperCase()+m[2].slice(1))}</span></li>`:`<li class="thema"><span class="th-t">${refLinks(x)}</span></li>`; }
 function vglBlokHTML(n,groep,sam,d){
+  const MAXV=(d.lay===2&&sam)?0:VGL_MAX;
   const rang=v=>(VGL.kwaliteit[v.kwaliteit]||{}).rang??9;
   const its=groep.items.sort((a,b)=>rang(a.v)-rang(b.v)||b.p[4]-a.p[4]);
   return `<div class="vglgroep" data-g="${n.replace(/"/g,'')}"><div class="vglpaar">${hesc(vglTitel(groep.v))}</div><div class="vglsub">${kwalTekst(its[0].v)} · ${its.length} ${NE(its.length===1?'studie':'studies',its.length===1?'study':'studies')}</div>
       ${sam?`<p class="vglsam">${refLinks(sam)}</p>`:''}
-      <ul class="vglres">${(vglOpen[n]?its:its.slice(0,VGL_MAX)).map(x=>vglResRegel(x.p,x.v,d,sam&&its.length===1)).join('')}${its.length>VGL_MAX?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`nog ${its.length-VGL_MAX} ${its.length-VGL_MAX===1?'studie':'studies'}`,`${its.length-VGL_MAX} more ${its.length-VGL_MAX===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
+      <ul class="vglres">${(vglOpen[n]?its:its.slice(0,MAXV)).map(x=>vglResRegel(x.p,x.v,d,MAXV&&sam&&its.length===1)).join('')}${its.length>MAXV?`<li class="vr-meer"><button class="meerlink" data-g="${encodeURIComponent(n)}" onclick="const g=decodeURIComponent(this.dataset.g);vglOpen[g]=!vglOpen[g];renderCard()">${vglOpen[n]?NE('minder tonen','show fewer'):NE(`${MAXV?'nog':'toon'} ${its.length-MAXV} ${its.length-MAXV===1?'studie':'studies'}`,`${MAXV?'':'show '}${its.length-MAXV} ${MAXV?'more ':''}${its.length-MAXV===1?'study':'studies'}`)}</button></li>`:''}</ul></div>`; }
 const resTab={};
 function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#detail h4[data-i]').forEach(el=>{ const k=el.getAttribute('data-i'); if(typeof s[k]==='string') el.innerHTML=s[k]; }); plaatsSectieKnoppen(); }
 // Opzet 2 (lay: 2): kern met tegels, geschikt/minder geschikt, resultaten in tabs, bijkomende voordelen, richtlijnen, literatuur ingeklapt
@@ -2741,9 +2752,10 @@ function renderResGroepen(){
   const tabs=lay2?`<div class="restabs" role="tablist">${RG.map(r=>`<button type="button" role="tab" aria-selected="${r.id===resTab[current]}" class="${r.id===resTab[current]?'aan':''}" onclick="resTab[current]='${r.id}';renderResGroepen()">${r.kort||r.titel}</button>`).join('')}</div>`:'';
   box.innerHTML=tabs+RG.filter(r=>!lay2||r.id===resTab[current]).map(r=>{
     const g=alle[r.id]||{}; const namen=Object.keys(g).sort((a,b)=>(vglVolg(g[a].v)-vglVolg(g[b].v))||(Math.min(...g[a].items.map(x=>rang(x.v)))-Math.min(...g[b].items.map(x=>rang(x.v)))));
-    const res=(r.results||[]).map(themaHTML).join('');
+    const res=(lay2&&r.regels)?'':(r.results||[]).map(themaHTML).join('');
+    const regels=(lay2&&r.regels)?`<ul class="regels">${r.regels.map(x=>`<li><span class="rg-m">${x.m}</span><span class="rg-g">${x.g||''}</span>${x.b?`<span class="rg-b">${refLinks(x.b)}</span>`:''}</li>`).join('')}</ul>`:'';
     const vgl=namen.map(n=>vglBlokHTML(n,g[n],(r.vgl_sam||{})[groepSleutel(g[n].v)]||'',d)).join('');
-    return `<div class="resgroep">${lay2?'':`<h5 class="rg-kop">${r.titel}</h5>`}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
+    return `<div class="resgroep">${lay2?'':`<h5 class="rg-kop">${r.titel}</h5>`}${regels}${res?`<ul class="crit rg-res">${res}</ul>`:''}${vgl?`<div class="rg-vgl">${vgl}</div>`:''}</div>`; }).join('')
     + (d.res_noot?`<p class="resnoot">${refLinks(d.res_noot)}</p>`:'') + (VGL&&!lay2?`<div class="lead" style="margin:4px 0 0">${vglUitleg()}</div>`:'');
   document.getElementById('sec-vgl').style.display='none';
   document.getElementById('c-res').innerHTML=''; const rk=document.getElementById('c-reskop'); rk.style.display='none';
