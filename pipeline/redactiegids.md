@@ -323,6 +323,18 @@ begint met het thema in vet en bundelt de sterkste één of twee bronnen; noem e
   toe te voegen. Komt `results` boven de zes regels, voeg dan samen.
 - Hulpscripts van een ronde horen niet in het repo (schrijf ze in /tmp), behalve als ze blijvend nodig zijn.
 
+## Welke studies dragen de pagina: de huidige stand van de techniek
+De zichtbare uitkomsten (`regels`, kernboodschap, de conclusie per vergelijking) laten zien wat de behandeling nu
+bereikt in ervaren handen. Kies daarvoor, in deze volgorde: prospectieve en multicentrische studies en registers;
+series uit expertisecentra met de huidige techniek (bijvoorbeeld microwave of cryoablatie met margecontrole) en lange
+follow-up; recente meta-analyses. Zet de huidige techniek bovenaan en benoem een gepoold getal waarin oudere
+techniek meeweegt als zodanig ("alle series samen, RFA en microwave"). Bij vergelijkbare kwaliteit gaat een studie uit
+een zorgsysteem dat op het Nederlandse lijkt voor.
+Dit is kiezen op kwaliteit en representativiteit, niet op uitkomst of op land alleen:
+- een RCT, meta-analyse of grote gecorrigeerde vergelijking blijft zichtbaar, ook als de uitkomst ongunstig is;
+- een gunstig getal uit een zwakke of moeilijk vergelijkbare studie krijgt evenmin een hoofdrol;
+- alles wat niet zichtbaar is, blijft in de literatuur staan.
+
 ## Toon: uit eigen kracht
 Schrijf over IR als volwaardige behandeling met eigen resultaten, niet als underdog of noodoplossing. Begin met wat
 de behandeling bereikt en voor wie, niet met "minder bekend", "denk ook aan" of "een alternatief voor". Vergelijk
