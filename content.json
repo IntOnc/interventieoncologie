@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-12-19",
+ "bijgewerkt": "2026-12-20",
  "site": {
   "nl": {
    "h1": "Evidence in oncologische interventieradiologie",
@@ -33818,6 +33818,20 @@
        "cmp": 0,
        "t": "A"
       }
+     ],
+     [
+      "Efficacy and Safety of Radiofrequency Ablation for Treatment of Locally Recurrent Thyroid Cancers Smaller than 2 cm",
+      "Radiology · 2015",
+      "https://doi.org/10.1148/radiol.15140079",
+      "<b>Opzet:</b> retrospectieve studie (december 2008 tot december 2011) bij 73 patiënten met lokaal recidief schildkliercarcinoom kleiner dan 2 cm, drie of minder laesies en ten minste 1 jaar follow-up: RFA (27) tegen heroperatie (46), vergeleken na weging met inverse probability of treatment weights. RFA werd gedaan als opereren niet kon, zoals bij weigering of een slechte conditie. <b>Resultaten:</b> 1- en 3-jaars recidiefvrije overleving 96,0% en 92,6% na RFA tegen 92,2% en 92,2% na heroperatie (p=0,681). Heesheid 7,3% tegen 9,0% (p=0,812); hypocalciëmie alleen na heroperatie (0% tegen 11,6%; p=0,083). <b>Betekenis:</b> de eerste gecorrigeerde vergelijking met heroperatie bij halsrecidief; klein, met RFA bij patiënten die niet geopereerd konden of wilden worden, zodat restconfounding blijft, en te weinig patiënten om een verschil in complicaties aan te tonen.",
+      201501,
+      "Kim et al.",
+      {
+       "d": "retro",
+       "n": 73,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -33995,9 +34009,9 @@
       "vgl_sam": {
        "ablatie|chirurgie": {
         "k": "Lokaal recidief gelijk aan heroperatie, met <span class=\"irplus\">minder complicaties</span> in een gematchte studie.",
-        "l": "5,6% tegen 7,0% (p=1,000) bij klieren naast de zenuw (Xie et al., Front Endocrinol 2026); geen verschil na 36 maanden (Ye et al., Int J Hyperthermia 2026).",
+        "l": "5,6% tegen 7,0% (p=1,000) bij klieren naast de zenuw (Xie et al., Front Endocrinol 2026); geen verschil na 36 maanden (Ye et al., Int J Hyperthermia 2026); 3-jaars recidiefvrije overleving 92,6% tegen 92,2% (p=0,681; Kim et al., Radiology 2015).",
         "b": "<span class=\"irplus\">Complicaties 11,3% tegen 45,1%</span>, permanente heesheid 2,8% tegen 7,0%, opname 1,07 tegen 10,24 dagen (Xie et al., Front Endocrinol 2026); in de tweede studie vergelijkbare complicaties (alle p&gt;0,7; Ye et al., Int J Hyperthermia 2026).",
-        "n": "Twee retrospectieve studies, één gematcht; follow-up twee tot drie jaar."
+        "n": "Drie retrospectieve studies, twee gecorrigeerd voor verschillen (matching of weging); in de oudste kregen alleen niet-opereerbare patiënten RFA."
        }
       }
      },
@@ -34052,7 +34066,8 @@
      "doi.org/10.1097/js9.0000000000001595": "Mediaan 96,5 maanden: progressie 4,7% tegen 3,4% (p=0,307), niet significant; <span class=\"irplus\">complicaties 0,7% tegen 5,2%</span>, opname 0 tegen 4,0 dagen.",
      "pubs.rsna.org/doi/10.1148/radiol.230459": "Multifocaal, 229 tegen 453: 5-jaars progressievrije overleving 77,2% tegen 83,1% (p=0,36), korte follow-up; permanente heesheid en hypoparathyreoïdie alleen na resectie.",
      "pubs.rsna.org/doi/10.1148/radiol.212313": "Progressie 4,0% tegen 4,0% (T1b 6,8% tegen 5,0%); majeure complicaties 5,4% tegen 6,3% (p=0,75); permanente heesheid alleen na resectie (1,7%).",
-     "link.springer.com/article/10.1007/s00330-024-11326-x": "183 gematchte paren, paratracheaal: progressie 3,3% tegen 2,2% (p=0,79); complicaties 1,1% tegen 3,3% (p=0,28); <span class=\"irplus\">opname 0 tegen 6,0 dagen</span>."
+     "link.springer.com/article/10.1007/s00330-024-11326-x": "183 gematchte paren, paratracheaal: progressie 3,3% tegen 2,2% (p=0,79); complicaties 1,1% tegen 3,3% (p=0,28); <span class=\"irplus\">opname 0 tegen 6,0 dagen</span>.",
+     "doi.org/10.1148/radiol.15140079": "Na weging 27 tegen 46: 3-jaars recidiefvrije overleving 92,6% tegen 92,2% (p=0,681); hypocalciëmie 0% tegen 11,6% (p=0,083). RFA alleen bij niet-opereerbare patiënten."
     },
     "vgl_pop": {
      "doi.org/10.1089/thy.2021.0100": "t1",
@@ -34070,7 +34085,8 @@
      "pubs.rsna.org/doi/10.1148/radiol.230459": "buiten",
      "frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1852967/full": "recidief",
      "doi.org/10.1080/02656736.2025.2602514": "recidief",
-     "doi.org/10.1007/s00330-024-11286-2": "veilig"
+     "doi.org/10.1007/s00330-024-11286-2": "veilig",
+     "doi.org/10.1148/radiol.15140079": "recidief"
     }
    },
    "en": {
@@ -34606,6 +34622,20 @@
        "cmp": 0,
        "t": "A"
       }
+     ],
+     [
+      "Efficacy and Safety of Radiofrequency Ablation for Treatment of Locally Recurrent Thyroid Cancers Smaller than 2 cm",
+      "Radiology · 2015",
+      "https://doi.org/10.1148/radiol.15140079",
+      "<b>Design:</b> retrospective study (December 2008 to December 2011) of 73 patients with locally recurrent thyroid cancer smaller than 2 cm, three or fewer lesions and at least 1 year of follow-up: RFA (27) versus repeat surgery (46), compared after weighting with inverse probability of treatment weights. RFA was performed in cases of surgical ineligibility, such as patient refusal and poor medical condition. <b>Results:</b> 1- and 3-year recurrence-free survival 96.0% and 92.6% after RFA versus 92.2% and 92.2% after reoperation (p=0.681). Hoarseness 7.3% versus 9.0% (p=0.812); hypocalcaemia only after reoperation (0% versus 11.6%; p=0.083). <b>Meaning:</b> the first adjusted comparison with reoperation for neck recurrence; small, with RFA in patients who could not or would not undergo surgery, so residual confounding remains, and too few patients to show a difference in complications.",
+      201501,
+      "Kim et al.",
+      {
+       "d": "retro",
+       "n": 73,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -34783,9 +34813,9 @@
       "vgl_sam": {
        "ablatie|chirurgie": {
         "k": "Local recurrence equal to reoperation, with <span class=\"irplus\">fewer complications</span> in a matched study.",
-        "l": "5.6% versus 7.0% (p=1.000) for nodes adjacent to the nerve (Xie et al., Front Endocrinol 2026); no difference at 36 months (Ye et al., Int J Hyperthermia 2026).",
+        "l": "5.6% versus 7.0% (p=1.000) for nodes adjacent to the nerve (Xie et al., Front Endocrinol 2026); no difference at 36 months (Ye et al., Int J Hyperthermia 2026); 3-year recurrence-free survival 92.6% versus 92.2% (p=0.681; Kim et al., Radiology 2015).",
         "b": "<span class=\"irplus\">Complications 11.3% versus 45.1%</span>, permanent hoarseness 2.8% versus 7.0%, hospital stay 1.07 versus 10.24 days (Xie et al., Front Endocrinol 2026); in the second study similar complications (all p&gt;0.7; Ye et al., Int J Hyperthermia 2026).",
-        "n": "Two retrospective studies, one matched; follow-up two to three years."
+        "n": "Three retrospective studies, two adjusted for differences (matching or weighting); in the oldest only surgically ineligible patients received RFA."
        }
       }
      },
@@ -34840,7 +34870,8 @@
      "doi.org/10.1097/js9.0000000000001595": "Median 96.5 months: progression 4.7% versus 3.4% (p=0.307), not significant; <span class=\"irplus\">complications 0.7% versus 5.2%</span>, hospital stay 0 versus 4.0 days.",
      "pubs.rsna.org/doi/10.1148/radiol.230459": "Multifocal, 229 versus 453: 5-year progression-free survival 77.2% versus 83.1% (p=0.36), short follow-up; permanent hoarseness and hypoparathyroidism only after resection.",
      "pubs.rsna.org/doi/10.1148/radiol.212313": "Progression 4.0% versus 4.0% (T1b 6.8% versus 5.0%); major complications 5.4% versus 6.3% (p=0.75); permanent hoarseness only after resection (1.7%).",
-     "link.springer.com/article/10.1007/s00330-024-11326-x": "183 matched pairs, paratracheal: progression 3.3% versus 2.2% (p=0.79); complications 1.1% versus 3.3% (p=0.28); <span class=\"irplus\">hospital stay 0 versus 6.0 days</span>."
+     "link.springer.com/article/10.1007/s00330-024-11326-x": "183 matched pairs, paratracheal: progression 3.3% versus 2.2% (p=0.79); complications 1.1% versus 3.3% (p=0.28); <span class=\"irplus\">hospital stay 0 versus 6.0 days</span>.",
+     "doi.org/10.1148/radiol.15140079": "After weighting, 27 versus 46: 3-year recurrence-free survival 92.6% versus 92.2% (p=0.681); hypocalcaemia 0% versus 11.6% (p=0.083). RFA only in surgically ineligible patients."
     },
     "vgl_pop": {
      "doi.org/10.1089/thy.2021.0100": "t1",
@@ -34858,7 +34889,8 @@
      "pubs.rsna.org/doi/10.1148/radiol.230459": "buiten",
      "frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1852967/full": "recidief",
      "doi.org/10.1080/02656736.2025.2602514": "recidief",
-     "doi.org/10.1007/s00330-024-11286-2": "veilig"
+     "doi.org/10.1007/s00330-024-11286-2": "veilig",
+     "doi.org/10.1148/radiol.15140079": "recidief"
     }
    }
   },
