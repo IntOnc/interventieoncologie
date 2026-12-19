@@ -5029,14 +5029,13 @@
     "crumb": "Interventieoncologie · Nier",
     "title": "Percutane ablatie van niercelcarcinoom",
     "proc": "Behandeling: cryoablatie / RFA / microwave",
-    "grade": "Bewijs: Matig (observationeel + richtlijn)",
-    "date": "Herzien: 19 dec 2026 · v1.1",
-    "bl": "Percutane thermale ablatie (cryoablatie, RFA of microwave) is een nefronsparende behandeling voor kleine niertumoren (cT1a, ≤4 cm), vooral bij ouderen, comorbiditeit, een solitaire nier of chronische nierschade. Meta-analyses van vergelijkende, overwegend observationele studies tonen een kankerspecifieke overleving gelijk aan die na partiële nefrectomie (Chan et al., Int J Surg 2022; Wen et al., Front Oncol 2023).\n\nDe keerzijde is meer lokaal recidief dan na partiële nefrectomie, waarvoor soms een tweede ablatie nodig is. Bij cT1b is het bewijs dunner en minder gunstig, en gerandomiseerde vergelijkingen ontbreken.",
+    "grade": "Bewijs: meta-analyses van observationele vergelijkingen en grote gecorrigeerde registers; geen RCT met oncologische eindpunten tegenover partiële nefrectomie of SABR",
+    "date": "Herzien: 19 dec 2026 · v2.0",
+    "bl": "Percutane ablatie van niertumoren tot 4 cm (cT1a) spaart nierweefsel en gaf in vergelijkende studies een kankerspecifieke overleving gelijk aan die na partiële nefrectomie, met meer lokaal recidief.\n\nDat volgt uit meta-analyses van overwegend observationele studies (Chan et al., Int J Surg 2022; Wen et al., Front Oncol 2023). Het EAU-richtlijnpanel noemt die studies vatbaar voor bias (Abu-Ghanem et al., Eur Urol Oncol 2020), en een gerandomiseerde vergelijking met oncologische eindpunten ontbreekt. EAU biedt ablatie aan bij patiënten die niet operabel zijn (zwakke aanbeveling). Boven 4 cm (cT1b) is het bewijs dunner en minder gunstig.",
     "crit": [
-     "Kleine niertumor <b>cT1a (≤4 cm)</b>, met het sterkste bewijs; exofytische, goed bereikbare laesies zijn het meest geschikt.",
-     "Vooral bij <b>oudere of comorbide</b> patiënten, een solitaire nier, bilaterale tumoren of chronische nierschade, waar nefronsparen belangrijk is.",
-     "<b>Percutane biopsie vooraf</b> (niet gelijktijdig) voor histologische diagnose; dat voorkomt behandeling van benigne laesies.",
-     "Beoordeling in een uro-oncologisch MDO, met partiële nefrectomie, active surveillance en stereotactische radiotherapie als alternatieven."
+     "Niertumor <b>cT1a (≤4 cm)</b>, bij voorkeur exofytisch en goed bereikbaar (EAU 2026).",
+     "<b>Oudere of comorbide</b> patiënten, een solitaire nier, bilaterale tumoren of chronische nierschade, waar nefronsparen telt (Chan et al., Int J Surg 2022).",
+     "<b>Percutane biopsie vooraf</b>, niet gelijktijdig, zodat benigne laesies niet worden behandeld (EAU 2026, sterke aanbeveling)."
     ],
     "results": [
      "Stereotactische radiotherapie als enkelvoudige behandeling: SABR gaf <b>100%</b> vrijheid van lokale progressie op 36, 60 en 84 maanden, zonder lokale recidieven of sterfte aan niercelcarcinoom, met graad 3-bijwerkingen bij <b>10%</b> en geen graad 4 of 5 (71 patiënten, overwegend T1b of groter, mediane follow-up 62 maanden; FASTRACK II langetermijnanalyse, Lancet Oncol 2026).",
@@ -5047,9 +5046,9 @@
      "Antibioticaprofylaxe bij percutane thermale ablatie van T1a-niercelcarcinoom (895 patienten, vijf centra, IPTW): infecties <b>1,8% versus 3,7%</b> zonder profylaxe (p<0,05), ernstige infecties <b>0,4% versus 1,1%</b> (niet significant), maar met profylaxe langere opname (5,1 versus 3,4 dagen) en meer acute nierschade (<b>10,1% versus 5,5%</b>). De auteurs achten routinematige profylaxe niet nodig (retrospectief; Cai et al., Int J Surg 2025)."
     ],
     "lim": [
-     "Bij tumoren groter dan 3 cm (RFA) of 4 cm (cryoablatie) neemt het recidiefrisico toe; ablatie wordt daar niet routinematig aanbevolen. Bij 3,1 tot 4 cm wijzen registergegevens op een hogere kankerspecifieke sterfte na hitte-ablatie dan na cryoablatie (Sorce et al., J Urol 2022). Ook na cryoablatie was de kankerspecifieke sterfte bij 3 tot 4 cm hoger dan na partiële nefrectomie (HR 3,76; p=0,002), bij ≤2 cm niet (HR 1,41; p=0,65) (Liao et al., Cancer Epidemiol 2019).",
-     "Centrale, hilaire of endofytische tumoren geven meer risico op complicaties (verzamelsysteem, urineleider); voor zulke tumoren is IRE een mogelijkheid (REWIRED, CVIR Oncology 2026).",
-     "Het hogere lokale recidief vraagt langdurige beeldvormende controle na de ablatie (Zorzi et al., J Robot Surg 2026)."
+     "Groter dan 3 cm (RFA) of 4 cm (cryoablatie): meer recidief. Bij 3 tot 4 cm hogere kankerspecifieke sterfte na cryoablatie dan na partiële nefrectomie (HR 3,76; Liao et al., Cancer Epidemiol 2019) en na hitte-ablatie dan na cryoablatie (HR 2,02; Sorce et al., J Urol 2022).",
+     "Centrale, hilaire of endofytische ligging: meer risico op letsel van verzamelsysteem of urineleider; IRE is dan een mogelijkheid (REWIRED; Wah et al., CVIR Oncology 2026).",
+     "Het hogere lokaal recidief vraagt langdurige beeldvormende controle (Zorzi et al., J Robot Surg 2026)."
     ],
     "alts": [
      [
@@ -5890,43 +5889,30 @@
     "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. De auteurs verklaren geen belangenconflicten. Volgende herziening jan 2027.",
     "sterk": {
      "punten": [
-      "<b>Minder complicaties dan nefrectomie</b>: bij 66-plussers met T1a (4310 patiënten) kreeg 6% binnen 30 dagen een niet-urologische complicatie na ablatie, tegen 29% na partiële en 30% na radicale nefrectomie (Talenfeld et al., Ann Intern Med 2018). In de gepoolde analyse van 17 vergelijkende studies waren complicaties minder vaak dan na minimaal invasieve partiële nefrectomie (OR 0,54; Li et al., J Robot Surg 2024).",
-      "<b>Kortere opname, zonder algehele anesthesie</b>: in de gerandomiseerde haalbaarheidstrial NEST (50 patiënten) was de mediane opname na cryoablatie half zo lang als na robotgeassisteerde partiële nefrectomie (p=0,019; Neves et al., Eur Urol 2023). In een prospectief Deens cohort was de opname na cryoablatie ongeveer 40% korter dan na robotgeassisteerde partiële nefrectomie (CVIR 2025). In een Chinees gematcht cohort gebeurde RFA bij 93,2% onder lokale verdoving, tegen 0% van de robotoperaties (Yang et al., Cancers 2026), en na microwave-ablatie onder alleen sedatie gingen alle 66 patiënten dezelfde dag naar huis (Fisher et al., JVIR 2025). Ook de kwaliteit van leven herstelde in het Deense cohort sneller: na 14 dagen scoorden meerdere schalen gunstiger na cryoablatie, na 90 dagen was er geen verschil meer (Junker et al., Eur Urol Open Sci 2022).",
-      "<b>Nierfunctiebehoud en lagere kosten</b>: kleinere eGFR-daling dan na partiële nefrectomie (7,42 ml/min; Chan et al., Int J Surg 2022) en minder nieuwe chronische nierschade (OR 0,33; Wen et al., Front Oncol 2023). Bij een solitaire nier kreeg 11% acute nierschade na ablatie, tegen 61% na partiële nefrectomie (gematcht, 66 tegen 66; Attawettayanon et al., Ann Surg Oncol 2023). In het Deense cohort was cryoablatie kosteneffectiever dan robotchirurgie bij vrijwel gelijke QALY's, en in het Chinese cohort waren de ziekenhuiskosten na RFA ruim 40% lager (Yang et al., Cancers 2026).",
-      "<b class=\"kant\">Kanttekening</b>: na ablatie is vaker een herbehandeling nodig; 7% kreeg binnen een jaar een tweede ablatie (Talenfeld et al., Ann Intern Med 2018). De kostenwinst geldt niet overal: in een Japans centrum waren de gecorrigeerde kosten van cryoablatie hoger dan van robotchirurgie (Uka et al., Int J Clin Oncol 2025), en in een Australische economische evaluatie van FASTRACK II was stereotactische radiotherapie bij inoperabele patiënten effectiever en goedkoper dan RFA en cryoablatie (Vargas et al., 2025). Een meta-analyse van 27 vergelijkende studies vond geen verschil in (ernstige) complicaties of eGFR-daling ten opzichte van partiële nefrectomie (Yanagisawa et al., Urol Oncol 2022), en bij cT1b was er tegenover beeldgestuurde robotchirurgie geen significant verschil in majeure complicaties of opnameduur (Klein et al., Minerva Urol Nephrol 2023)."
+      "<b>Minder belastend dan partiële nefrectomie</b>: niet-urologische complicaties 6% tegen 29% (Talenfeld et al., Ann Intern Med 2018), opname 1 tegen 2 dagen in de gerandomiseerde NEST-trial (Neves et al., Eur Urol 2023) en RFA bij 93,2% onder lokale verdoving (Yang et al., Cancers 2026).",
+      "<b>Nierfunctie en kosten</b>: bij een solitaire nier acute nierschade 11% tegen 61% (Attawettayanon et al., Ann Surg Oncol 2023). Ziekenhuiskosten in China ruim 40% lager (Yang et al., Cancers 2026); in Denemarken kosteneffectiever bij vrijwel gelijke QALY's (Junker et al., Cardiovasc Intervent Radiol 2025).",
+      "<b class=\"kant\">Kanttekening</b>: vaker herbehandeling (7% binnen een jaar; Talenfeld et al., Ann Intern Med 2018). In Japan hogere gecorrigeerde kosten dan robotchirurgie (Uka et al., Int J Clin Oncol 2025); in Australië SABR effectiever en goedkoper (Vargas et al., 2025)."
      ],
      "bronnen": [
-      {
-       "t": "Neves et al., Eur Urol 2023 (NEST, gerandomiseerd, opname)",
-       "u": "https://doi.org/10.1016/j.eururo.2023.07.012"
-      },
       {
        "t": "Talenfeld et al., Ann Intern Med 2018 (complicaties, herbehandeling)",
        "u": "https://www.acpjournals.org/doi/10.7326/M17-0585"
       },
       {
-       "t": "Li et al., J Robot Surg 2024 (gepoolde analyse, 17 studies)",
-       "u": "https://link.springer.com/article/10.1007/s11701-024-02052-z"
-      },
-      {
-       "t": "Junker et al., CVIR 2025 (opname en kosten, Denemarken)",
-       "u": "https://doi.org/10.1007/s00270-025-04224-2"
+       "t": "Neves et al., Eur Urol 2023 (NEST, gerandomiseerd, opname)",
+       "u": "https://doi.org/10.1016/j.eururo.2023.07.012"
       },
       {
        "t": "Yang et al., Cancers 2026 (lokale verdoving, kosten)",
        "u": "https://doi.org/10.3390/cancers18233827"
       },
       {
-       "t": "Fisher et al., JVIR 2025 (sedatie, dagbehandeling)",
-       "u": "https://doi.org/10.1016/j.jvir.2025.03.024"
+       "t": "Attawettayanon et al., Ann Surg Oncol 2023 (acute nierschade, solitaire nier)",
+       "u": "https://doi.org/10.1245/s10434-023-14646-2"
       },
       {
-       "t": "Chan et al., Int J Surg 2022 (nierfunctie)",
-       "u": "https://pubmed.ncbi.nlm.nih.gov/34958968/"
-      },
-      {
-       "t": "Wen et al., Front Oncol 2023 (chronische nierschade)",
-       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331136/"
+       "t": "Junker et al., CVIR 2025 (opname en kosten, Denemarken)",
+       "u": "https://doi.org/10.1007/s00270-025-04224-2"
       },
       {
        "t": "Uka et al., Int J Clin Oncol 2025 (kosten, Japan)",
@@ -5935,23 +5921,21 @@
       {
        "t": "Vargas et al., Int J Radiat Oncol Biol Phys 2025 (SABR tegen ablatie, kosten)",
        "u": "https://doi.org/10.1016/j.ijrobp.2025.05.089"
-      },
-      {
-       "t": "Junker et al., Eur Urol Open Sci 2022 (kwaliteit van leven, Denemarken)",
-       "u": "https://doi.org/10.1016/j.euros.2022.09.013"
-      },
-      {
-       "t": "Attawettayanon et al., Ann Surg Oncol 2023 (acute nierschade, solitaire nier)",
-       "u": "https://doi.org/10.1245/s10434-023-14646-2"
-      },
-      {
-       "t": "Yanagisawa et al., Urol Oncol 2022 (complicaties en nierfunctie, 27 studies)",
-       "u": "https://doi.org/10.1016/j.urolonc.2022.04.002"
-      },
-      {
-       "t": "Klein et al., Minerva Urol Nephrol 2023 (cT1b, complicaties en opname)",
-       "u": "https://doi.org/10.23736/s2724-6051.23.05274-6"
       }
+     ],
+     "kort": [
+      [
+       "Minder complicaties",
+       "binnen 30 dagen 6% tegen 29% na partiële nefrectomie (Talenfeld et al., Ann Intern Med 2018)"
+      ],
+      [
+       "Kortere opname",
+       "mediaan 1 tegen 2 dagen in de gerandomiseerde NEST-trial"
+      ],
+      [
+       "Nierfunctie gespaard",
+       "acute nierschade 11% tegen 61% bij een solitaire nier"
+      ]
      ]
     },
     "gl_kort": {
@@ -5961,60 +5945,233 @@
      "https://doi.org/10.1111/1754-9485.70148": "Beeldgeleide thermale ablatie (RFA, cryoablatie of microwave) is een primaire behandeling voor de kleine niermassa tot 4 cm (T1a), met kankerspecifieke overleving op lange termijn gelijk aan resectie (niveau A), en de voorkeursbehandeling bij T1a (niveau B); bij T1b te overwegen (niveau B). Biopsie vóór of tijdens de ablatie, geen routinematige embolisatie vooraf (niveau B) en een ablatiemarge van 5 tot 10 mm."
     },
     "vgl_sam": {
-     "ablatie|chirurgie": "Grote gerandomiseerde vergelijkingen met partiële nefrectomie ontbreken; de haalbaarheidstrial NEST (50 gerandomiseerde patiënten, follow-up 6 maanden) toont dat randomiseren mogelijk is, maar heeft geen oncologische eindpunten (Neves et al., Eur Urol 2023). Het EAU-richtlijnpanel beoordeelde alle 26 niet-gerandomiseerde vergelijkende studies (2000 tot 2019) als studies met een hoog of onzeker risico op bias en noemt de oncologische langetermijneffectiviteit tegenover partiële nefrectomie onzeker (Abu-Ghanem et al., Eur Urol Oncol 2020). Meta-analyses van observationele studies tonen een gelijke kankerspecifieke overleving, maar steeds meer lokaal recidief na ablatie: OR 3,81 in de gepoolde analyse van 17 studies (Li et al., J Robot Surg 2024), OR 2,96 bij Wen et al. en ook bij complexe tumoren in Zorzi et al. (2026). Een netwerkmeta-analyse (47 studies, 24.077 patiënten) vond dat per techniek: meer lokaal recidief na cryoablatie (IRR 4,13), RFA (IRR 1,79) en microwave (IRR 2,52), zonder verschil in kankerspecifieke sterfte (Uhlig et al., Eur Radiol 2018). Een oudere meta-analyse (15 studies, 3974 patiënten, literatuur tot 2016) vond wel een hogere kankerspecifieke sterfte na ablatie (HR 3,84) en totale sterfte (HR 2,11), zonder verschil in lokaal recidief (HR 1,32) en met minder complicaties (13% versus 17,6%) (Rivero et al., JVIR 2018). Chan et al. vonden bij T1a een slechtere totale overleving na ablatie (HR 1,64), bij gelijke kankerspecifieke overleving en met ablatiepatiënten die gemiddeld 5,7 jaar ouder waren, wat op selectie wijst. Bij cT1a gaf het Mayo-cohort geen significant verschil in lokaal recidief, metastasen of overlijden aan niercelcarcinoom (Andrews et al., Eur Urol 2019). In het Canadese nationale register (gewogen, 275 percutane ablaties tegen 2001 partiële nefrectomieën) was de 5-jaars recidiefvrije overleving bij cT1a wel lager na ablatie (86,0% versus 95,1%, p=0,003), bij gelijke totale overleving (94,2% versus 95,1%) en een mediane follow-up van 2,0 jaar (Millan et al., J Urol 2022). Voor microwave-ablatie gaf een propensity-gematcht Chinees cohort bij cT1a (185 MWA tegen 1770 laparoscopische partiële nefrectomieën, mediane follow-up 40,6 maanden) geen verschil in lokale tumorprogressie (3,2% versus 0,5%, p=0,10) of kankerspecifieke overleving, maar wel een lagere ziektevrije overleving (82,9% versus 91,4%, p=0,003) en totale overleving (HR 2,4; p=0,049) na MWA, bij patiënten die vóór matching gemiddeld 63,2 tegen 50,9 jaar oud waren (Yu et al., Radiology 2020). Een meta-analyse van 27 studies (13.996 patiënten) vond bij percutane ablatie geen significant verschil in lokaal recidief bij cT1a (RR 0,61; 95% BI 0,32 tot 1,15), wel minder lokaal recidief na partiële nefrectomie bij cT1b (RR 0,45), en geen verschil in complicaties of nierfunctie (Yanagisawa et al., Urol Oncol 2022). Een meta-analyse van alleen percutane cryoablatie (14 studies, 6487 patiënten) vond hetzelfde patroon: geen slechtere lokaal recidiefvrije overleving bij cT1a, wel bij cT1b, en een kortere totale overleving na cryoablatie (Nowak et al., Cancers 2024). Bij cT1b is het beeld minder gunstig: 5-jaars kankerspecifieke overleving 91% na cryoablatie tegen 98% na partiële nefrectomie (Andrews et al.) en in de National Cancer Database een lagere totale overleving na ablatie (59% versus 75%), zonder recidiefgegevens (Tanas et al., CVIR 2026). In SEER was de 5-jaars kankerspecifieke sterfte bij T1b na matching 2,5 keer zo hoog na cryoablatie als na partiële nefrectomie (242 tegen 5521 patiënten, p=0,03), eveneens zonder recidiefgegevens (Pecoraro et al., J Urol 2019). In een gematchte vergelijking uit het Franse UroCCR-register (72 tegen 72) was het lokaal recidief bij cT1b hoger na ablatie dan na beeldgestuurde robotgeassisteerde partiële nefrectomie (15,2% versus 4,2%, p=0,04), zonder significant verschil in complicaties, nierfunctie of opnameduur (Klein et al., Minerva Urol Nephrol 2023). Bij een solitaire nier (gematcht, 66 tegen 66) gaf ablatie minder acute nierschade (11% versus 61%), maar een lagere 5-jaars lokaal recidiefvrije overleving (74% versus 95%, p<0,01) bij gelijke kankerspecifieke overleving (96% versus 98%); 36 van de 66 ablaties waren laparoscopisch (Attawettayanon et al., Ann Surg Oncol 2023). Met alleen percutane cryoablatie vond het Mayo-register bij een solitaire nier geen verschil in lokaal recidief (HR 0,87; 95% BI 0,38 tot 1,98), complicaties of eGFR-daling (54 tegen 64, IPTW; Bhindi et al., Eur Urol 2017).",
-     "ablatie|radiotherapie": "Er is geen gerandomiseerde vergelijking. In de Amerikaanse National Cancer Database (2004 tot 2015, propensity-gematcht, 636 patiënten) was de totale overleving na cryoablatie (HR 0,40) en na RFA of microwave (HR 0,46) beter dan na SBRT; het ging om 174 SBRT-patiënten en alleen om totale overleving, zonder lokale controle (Uhlig et al., JVIR 2020). In een gewogen retrospectieve vergelijking (69 RFA, 54 SABR) was de 3-jaars vrijheid van lokaal recidief 91,6% na RFA versus 98,8% na SABR (p=0,733), bij gelijke ziektevrije overleving en jaarlijkse eGFR-daling; de SABR-patiënten waren ouder, met grotere tumoren (Yoo et al., 2026). Een Australische economische evaluatie van FASTRACK II vond SABR bij inoperabele patiënten effectiever en goedkoper dan RFA en cryoablatie, met de ablatiegegevens uit de literatuur (Vargas et al., 2025). Een meta-analyse over alle ablatieve technieken en SBRT vond voor elke techniek een hoge lokale controle (Huang et al., Lancet Oncol 2025); directe vergelijkingen blijven schaars."
+     "ablatie|chirurgie": "Meta-analyses van observationele studies tonen bij cT1a een gelijke kankerspecifieke overleving en meer lokaal recidief na ablatie (OR 3,81; Li et al., J Robot Surg 2024), met minder complicaties en een kortere opname. Bij cT1b zijn lokaal recidief en sterfte in registers hoger na ablatie (Pecoraro et al., J Urol 2019). Een RCT met oncologische eindpunten ontbreekt.",
+     "ablatie|radiotherapie": "Er is geen gerandomiseerde vergelijking. In de National Cancer Database was de totale overleving beter na ablatie dan na SBRT (Uhlig et al., J Vasc Interv Radiol 2020); in een gewogen cohort was de lokale controle niet verschillend (Yoo et al., Clin Transl Radiat Oncol 2026). Een Australische modelstudie vond SABR effectiever en goedkoper (Vargas et al., 2025)."
     },
     "vgl_res": {
-     "europeanurology.com/article/s0302-2838(19)30340-9/abstract": "cT1a (1422 patiënten): geen significant verschil in lokaal recidief (HR 1,49 voor RFA en 1,88 voor cryoablatie), metastasen of overlijden aan niercelcarcinoom tegenover partiële nefrectomie; <span class=\"irplus\">5-jaars kankerspecifieke overleving 96% na RFA en 100% na cryoablatie tegen 99%</span>. cT1b: 91% na cryoablatie tegen 98% na partiële nefrectomie.",
-     "pubmed.ncbi.nlm.nih.gov/34958968": "T1a: slechtere totale overleving na ablatie (HR 1,64; 95% BI 1,39-1,95), bij gelijke kankerspecifieke en lokaal recidiefvrije overleving; <span class=\"irplus\">minder complicaties (RR 0,72)</span> en een kleinere eGFR-daling (7,42 ml/min). Ablatiepatiënten waren gemiddeld 5,7 jaar ouder.",
-     "acpjournals.org/doi/10.7326/m17-0585": "<span class=\"irplus\">Niet-urologische complicaties binnen 30 dagen 6% tegen 29% (partiële) en 30% (radicale nefrectomie)</span>; 5-jaars kankerspecifieke overleving 95% tegen 98% en 96% tegen 95%. Totale overleving 77% tegen 86% tegenover partiële nefrectomie, mogelijk door selectie; nierinsufficiëntie tussen dag 31 en 365 bij 11% tegen 9% en 18%.",
-     "link.springer.com/article/10.1007/s11701-024-02052-z": "<span class=\"irplus\">Opname 2,13 dagen korter</span>, minder complicaties (OR 0,54) en een ongeveer 110 minuten kortere ingreep; meer lokaal recidief (OR 3,81; p<0,00001). Geen verschil in overleving, ernstige complicaties of eGFR-daling.",
-     "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325": "Prospectief cryoablatiecohort (134 patiënten) tegen gematchte cohorten uit de National Cancer Database: <span class=\"irplus\">ziektespecifieke overleving 94% op 5 en 10 jaar, gelijk aan chirurgie</span>; de betere totale overleving na cryoablatie kan door selectie komen.",
+     "europeanurology.com/article/s0302-2838(19)30340-9/abstract": "cT1a (1422 patiënten): geen significant verschil in lokaal recidief, metastasen of sterfte aan niercelcarcinoom; <span class=\"irplus\">5-jaars kankerspecifieke overleving 96% (RFA) en 100% (cryoablatie) tegen 99%</span>. cT1b: 91% tegen 98%.",
+     "pubmed.ncbi.nlm.nih.gov/34958968": "T1a: lagere totale overleving na ablatie (HR 1,64), gelijke kankerspecifieke en lokaal recidiefvrije overleving; <span class=\"irplus\">minder complicaties (RR 0,72)</span>, kleinere eGFR-daling. Ablatiepatiënten 5,7 jaar ouder.",
+     "acpjournals.org/doi/10.7326/m17-0585": "<span class=\"irplus\">Niet-urologische complicaties binnen 30 dagen 6% tegen 29% (partiële) en 30% (radicale nefrectomie)</span>; 5-jaars kankerspecifieke overleving 95% tegen 98%; totale overleving 77% tegen 86%, mogelijk door selectie.",
+     "link.springer.com/article/10.1007/s11701-024-02052-z": "<span class=\"irplus\">Opname 2,13 dagen korter</span>, minder complicaties (OR 0,54), ingreep ongeveer 110 minuten korter; meer lokaal recidief (OR 3,81; p<0,00001). Geen verschil in overleving, ernstige complicaties of eGFR-daling.",
+     "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325": "Prospectief cryoablatiecohort (134 patiënten) tegen gematchte cohorten uit de National Cancer Database: <span class=\"irplus\">ziektespecifieke overleving 94% na 5 en 10 jaar, gelijk aan chirurgie</span>; selectie speelt mee.",
      "pubmed.ncbi.nlm.nih.gov/39078530": "Tegen robotgeassisteerde partiële nefrectomie: <span class=\"irplus\">opname 2,03 dagen korter</span> en minder complicaties (OR 0,61), maar meer lokaal recidief (OR 3,20; 95% BI 1,91-5,35); geen verschil in overleving of eGFR-daling.",
-     "pmc.ncbi.nlm.nih.gov/articles/pmc10331136": "Kortere opname (2,37 dagen), <span class=\"irplus\">minder nieuwe chronische nierschade (OR 0,33)</span> en minder transfusies (OR 0,17); meer lokaal recidief na ablatie (OR 2,96) maar meer afstandsmetastasen na partiële nefrectomie (OR 2,81); geen verschil in overleving.",
-     "doi.org/10.1007/s11701-026-03442-1": "Meer lokaal recidief na ablatie (logRR 0,97; 95% BI 0,65-1,28), ook bij intermediaire tot hoge complexiteit (logRR 1,09); primair technisch falen bij ongeveer 10,9%. Geen verschil in ernstige complicaties, eGFR, metastasen, kankerspecifieke of totale overleving.",
-     "sciencedirect.com/science/article/abs/pii/s0090429525007460": "<span class=\"irplus\">Opname 0,4 (cryoablatie) en 0,3 dagen (hitte-ablatie) tegen 1,2 dagen</span>; de auteurs concluderen tot een vergelijkbare 10-jaarsoverleving en metastasering, met minder procedurele morbiditeit maar meer herinterventies na ablatie.",
+     "pmc.ncbi.nlm.nih.gov/articles/pmc10331136": "Kortere opname (2,37 dagen), <span class=\"irplus\">minder nieuwe chronische nierschade (OR 0,33)</span>; meer lokaal recidief na ablatie (OR 2,96), meer afstandsmetastasen na partiële nefrectomie (OR 2,81); overleving gelijk.",
+     "doi.org/10.1007/s11701-026-03442-1": "Meer lokaal recidief na ablatie (logRR 0,97), ook bij intermediaire tot hoge complexiteit; primair technisch falen ongeveer 10,9%. Geen verschil in ernstige complicaties, eGFR, metastasen of overleving.",
+     "sciencedirect.com/science/article/abs/pii/s0090429525007460": "10-jaarsoverleving vergelijkbaar (89,2% en 87,8% tegen 89,4%); <span class=\"irplus\">opname 0,4 en 0,3 tegen 1,2 dagen</span>, maar meer herinterventies na cryo- en hitte-ablatie (13,0% en 9,6% tegen 1,3%).",
      "pubmed.ncbi.nlm.nih.gov/35842025": "Complicaties binnen 90 dagen 23% na beide (p=0,98); ernstige complicaties 10% na cryoablatie tegen 3% na partiële nefrectomie (p=0,15); heropname 11% tegen 14% (p=0,48).",
      "link.springer.com/article/10.1007/s00270-026-04482-8": "Cysteuze tumoren: <span class=\"irplus\">opname 1 tegen 3 dagen en minder complicaties (4,5% tegen 19,3%)</span>; ernstige complicaties 2,3% tegen 3,4% (p=0,593); lokaal recidiefvrije overleving 89,7% tegen 94,2% (p=0,289).",
-     "doi.org/10.1007/s00270-026-04712-z": "T1b: 5-jaars totale overleving 59% na ablatie tegen 75% na partiële nefrectomie (HR 0,779; p<0,001); tegen radicale nefrectomie 64% tegen 76%, na correctie niet significant (p=0,073). Gelijke 30- en 90-daagse mortaliteit, opname 1 tegen 3 tot 4 dagen; geen recidiefgegevens.",
-     "doi.org/10.1016/j.jvir.2025.05.032": "Netwerk-meta-analyse, T1a: geen verschil in 5-jaars recidiefvrije overleving tussen open partiële nefrectomie en percutane RFA (p=0,655) of cryoablatie (p=0,369); percutane microwave gaf minder lokaal recidief (p=0,033). T1b: geen verschil in recidiefvrije overleving, lokaal recidief of complicaties.",
+     "doi.org/10.1007/s00270-026-04712-z": "T1b: 5-jaars totale overleving 59% na ablatie tegen 75% na partiële nefrectomie (p<0,001); tegen radicale nefrectomie 64% tegen 76% (p=0,073). Opname 1 tegen 3 tot 4 dagen; geen recidiefgegevens.",
+     "doi.org/10.1016/j.jvir.2025.05.032": "Netwerkmeta-analyse. T1a: geen verschil in 5-jaars recidiefvrije overleving met percutane RFA (p=0,655) of cryoablatie (p=0,369); minder lokaal recidief na microwave (p=0,033). T1b: geen verschil.",
      "doi.org/10.3390/cancers18233827": "Geen verschil in recidiefvrije, lokaal recidiefvrije (p=0,0521) of metastasevrije overleving of nierfunctie; <span class=\"irplus\">93,2% onder lokale verdoving en opname 2 tegen 6 dagen</span>, lagere ziekenhuiskosten; complicaties gelijk (p=0,513).",
      "doi.org/10.1007/s00270-025-04224-2": "Geen verschil in lokaal recidief (HR 0,80; p=0,72), metastasen of ernstige complicaties (5,5% tegen 2,5%; p=0,325); <span class=\"irplus\">opname 1,13 tegen 1,90 dagen</span> en kosteneffectiever bij vrijwel gelijke QALY's.",
      "doi.org/10.1007/s10147-025-02783-5": "Kortere opname en minder ernstige complicaties na cryoablatie, maar na correctie hogere totale kosten en een slechtere opbrengst-kostenbalans dan robotchirurgie; de incrementele kosteneffectiviteit was gunstiger voor cryoablatie.",
-     "doi.org/10.1016/j.ctro.2026.101193": "3-jaars vrijheid van lokaal recidief 91,6% na RFA versus 98,8% na SABR (p=0,733), ziektevrije overleving 79,3% versus 78,5% (p=0,965), jaarlijkse eGFR-daling 1,3 versus 2,1 ml/min/1,73 m2 (p=0,364); de SABR-patiënten waren ouder, met grotere tumoren.",
-     "doi.org/10.1016/j.ijrobp.2025.05.089": "Modelstudie: SABR effectiever en goedkoper dan RFA en cryoablatie (in 10% van de simulaties duurder dan RFA); de kwaliteit van leven daalde eerst na SABR. De ablatiegegevens komen uit de literatuur.",
-     "doi.org/10.1016/j.eururo.2023.07.012": "Gerandomiseerd (50 patiënten, haalbaarheid): 76% van de cryoablatie-arm kreeg werkelijk cryoablatie; complicaties (Clavien-Dindo 1 tot 2) 12% tegen 29% en <span class=\"irplus\">mediane opname 1 tegen 2 dagen (p=0,019)</span>; eGFR-verandering na 6 maanden -5,0 tegen -5,8 ml/min/1,73 m2. Geen oncologische eindpunten.",
-     "doi.org/10.3390/cancers16061175": "Alleen percutane cryoablatie (14 studies, 6487 patiënten): <span class=\"irplus\">minder complicaties, ook ernstige</span>, en gelijke nierfunctie, metastasevrije en kankerspecifieke overleving; slechtere lokaal recidiefvrije overleving bij cT1b maar niet bij cT1a, en een kortere totale overleving na cryoablatie.",
-     "doi.org/10.1097/ju.0000000000004524": "Tumoren groter dan 3 cm, 1:2 gematcht (57 cryoablatie, 113 partiële nefrectomie): 5-jaars ziektevrije overleving 75% versus 94% (p<0,001), lokaal recidief 5,3% versus 1,8% en technisch falen bij 32% van de cryoablaties; <span class=\"irplus\">metastasevrije (100% versus 96%) en kankerspecifieke overleving (100% versus 98%) gelijk</span>.",
-     "doi.org/10.1007/s00270-024-03695-z": "Stadium I, 71 tegen 71 gematcht: <span class=\"irplus\">8-jaars recidiefvrije overleving 97% versus 98% (p=0,67)</span>, metastasevrije overleving 97% versus 98% en totale overleving 98% versus 100% (p=0,44); de microwave-patiënten waren ook na matching ouder (70 tegen 60 jaar).",
+     "doi.org/10.1016/j.ctro.2026.101193": "3-jaars vrijheid van lokaal recidief 91,6% na RFA tegen 98,8% na SABR (p=0,733); ziektevrije overleving en jaarlijkse eGFR-daling gelijk; SABR-patiënten ouder, met grotere tumoren.",
+     "doi.org/10.1016/j.ijrobp.2025.05.089": "Modelstudie: SABR effectiever en goedkoper dan RFA en cryoablatie (in 10% van de simulaties duurder dan RFA); kwaliteit van leven daalde eerst na SABR. Ablatiegegevens uit de literatuur.",
+     "doi.org/10.1016/j.eururo.2023.07.012": "Gerandomiseerd (50 patiënten, haalbaarheid): 76% van de cryoablatie-arm kreeg cryoablatie; complicaties 12% tegen 29%, <span class=\"irplus\">mediane opname 1 tegen 2 dagen (p=0,019)</span>. Geen oncologische eindpunten.",
+     "doi.org/10.3390/cancers16061175": "Alleen percutane cryoablatie (14 studies): <span class=\"irplus\">minder complicaties, ook ernstige</span>, gelijke nierfunctie en kankerspecifieke overleving; slechtere lokaal recidiefvrije overleving bij cT1b, niet bij cT1a; kortere totale overleving.",
+     "doi.org/10.1097/ju.0000000000004524": "Groter dan 3 cm, gematcht (57 tegen 113): 5-jaars ziektevrije overleving 75% tegen 94% (p<0,001), lokaal recidief 5,3% tegen 1,8%, technisch falen 32%; <span class=\"irplus\">kankerspecifieke overleving gelijk</span>.",
+     "doi.org/10.1007/s00270-024-03695-z": "Stadium I, 71 tegen 71 gematcht: <span class=\"irplus\">8-jaars recidiefvrije overleving 97% tegen 98% (p=0,67)</span>, totale overleving 98% tegen 100%; microwave-patiënten ook na matching ouder (70 tegen 60 jaar).",
      "doi.org/10.1016/j.euros.2022.09.013": "Kwaliteit van leven (79 partiële nefrectomie, 86 cryoablatie): <span class=\"irplus\">na 14 dagen meerdere schalen gunstiger na cryoablatie</span>; na 90 dagen geen verschil; de cryoablatiepatiënten waren ouder (69,1 tegen 62,1 jaar).",
      "doi.org/10.23736/s2724-6051.23.05274-6": "cT1b, 72 tegen 72 gematcht tegen beeldgestuurde robotchirurgie: lokaal recidief 15,2% versus 4,2% (p=0,04); geen significant verschil in metastasering, majeure complicaties, eGFR-daling of opnameduur.",
-     "doi.org/10.1245/s10434-023-14646-2": "Solitaire nier, gematcht 66 tegen 66: <span class=\"irplus\">acute nierschade 11% versus 61%</span> en behouden nierfunctie 89% versus 83% (p=0,02); 5-jaars lokaal recidiefvrije overleving 74% versus 95% (p<0,01) en kankerspecifieke overleving 96% versus 98% (p=0,7); 36 van de 66 ablaties waren laparoscopisch.",
+     "doi.org/10.1245/s10434-023-14646-2": "Solitaire nier, 66 tegen 66: <span class=\"irplus\">acute nierschade 11% tegen 61%</span>; 5-jaars lokaal recidiefvrije overleving 74% tegen 95% (p<0,01), kankerspecifieke overleving 96% tegen 98%; ruim de helft laparoscopisch.",
      "doi.org/10.1097/ju.0000000000002798": "cT1a, nationaal register met weging (275 tegen 2001): 5-jaars recidiefvrije overleving 86,0% versus 95,1% (p=0,003); <span class=\"irplus\">totale overleving gelijk (94,2% versus 95,1%, p=0,9)</span>; mediane follow-up 2,0 jaar.",
-     "doi.org/10.1016/j.urolonc.2022.04.002": "27 studies (13.996 patiënten): minder lokaal recidief na partiële nefrectomie bij cT1a (RR 0,43) en cT1b (RR 0,41); <span class=\"irplus\">bij percutane ablatie geen significant verschil bij cT1a (RR 0,61; 95% BI 0,32 tot 1,15)</span>, wel bij cT1b (RR 0,45); geen verschil in complicaties, nierfunctie, metastasering of kankersterfte.",
-     "doi.org/10.1016/j.jvir.2017.08.013": "15 studies (3974 patiënten, tot 2016): hogere kankerspecifieke sterfte na ablatie (HR 3,84) en totale sterfte (HR 2,11); geen verschil in lokaal recidief (HR 1,32; p=0,22); <span class=\"irplus\">minder complicaties (13% versus 17,6%)</span> en kleinere eGFR-daling.",
+     "doi.org/10.1016/j.urolonc.2022.04.002": "27 studies: minder lokaal recidief na partiële nefrectomie (cT1a RR 0,43; cT1b RR 0,41); <span class=\"irplus\">bij percutane ablatie van cT1a geen significant verschil (RR 0,61)</span>; complicaties, nierfunctie en kankersterfte gelijk.",
+     "doi.org/10.1016/j.jvir.2017.08.013": "15 studies (tot 2016): hogere kankerspecifieke (HR 3,84) en totale sterfte (HR 2,11) na ablatie; lokaal recidief niet verschillend (HR 1,32); <span class=\"irplus\">minder complicaties (13% tegen 17,6%)</span>.",
      "doi.org/10.1097/ju.0000000000000460": "T1b, cryoablatie tegen partiële nefrectomie (242 tegen 5521, gematcht): 5-jaars kankerspecifieke sterfte 2,5 keer zo hoog na cryoablatie (p=0,03); sterfte door andere oorzaken gelijk (HR 1,45; p=0,12); geen recidiefgegevens.",
      "doi.org/10.1016/j.canep.2019.02.016": "T1a per grootte, cryoablatie tegen partiële nefrectomie (gematcht): <span class=\"irplus\">≤2 cm gelijke kankerspecifieke sterfte (HR 1,41; p=0,65)</span>; 3 tot 4 cm hogere kankerspecifieke sterfte na cryoablatie (HR 3,76; p=0,002).",
      "doi.org/10.1016/j.jvir.2019.11.009": "Nationale database, gematcht (636 patiënten, 174 SBRT): <span class=\"irplus\">betere totale overleving na cryoablatie (HR 0,40) en RFA/microwave (HR 0,46) dan na SBRT</span>; alleen totale overleving, SBRT uit 2004 tot 2015.",
-     "doi.org/10.1148/radiol.2020190919": "cT1a, MWA tegen laparoscopische partiële nefrectomie (185 tegen 1770, gematcht): <span class=\"irplus\">eGFR-daling 6,2% versus 16,4%</span>, geen verschil in lokale tumorprogressie (3,2% versus 0,5%, p=0,10) of kankerspecifieke overleving; ziektevrije overleving 82,9% versus 91,4% (p=0,003) en slechtere totale overleving (HR 2,4; p=0,049).",
+     "doi.org/10.1148/radiol.2020190919": "cT1a, MWA tegen laparoscopische partiële nefrectomie (185 tegen 1770): <span class=\"irplus\">eGFR-daling 6,2% tegen 16,4%</span>; lokale progressie gelijk (p=0,10); ziektevrije overleving 82,9% tegen 91,4%, totale overleving slechter (HR 2,4).",
      "doi.org/10.1016/j.euo.2020.02.001": "EAU-richtlijnpanel, 26 niet-gerandomiseerde vergelijkende studies (2000 tot 2019): alle met hoog of onzeker risico op bias; ablatie veilig, oncologische langetermijneffectiviteit tegenover partiële nefrectomie onzeker.",
-     "doi.org/10.1016/j.eururo.2017.09.009": "Solitaire nier, percutane cryoablatie tegen partiële nefrectomie (54 tegen 64, IPTW, mediane follow-up 47 maanden): <span class=\"irplus\">geen verschil in lokaal recidief (HR 0,87)</span>, complicaties (28% versus 29%) of eGFR-daling; brede intervallen.",
-     "doi.org/10.1148/radiol.2018172960": "Biopsie-bewezen T1a, ablatie tegen nefrectomie (gematcht, nationale database): <span class=\"irplus\">90-dagensterfte 0% versus 1,4%</span>, opname 1,3 versus 4,3 dagen, heropname 2% versus 3,3% (elk p<0,001); vergelijkbare overleving alleen gerapporteerd boven 65 jaar en in het eerste jaar.",
-     "doi.org/10.1007/s00330-018-5660-3": "Netwerkmeta-analyse, 47 studies (24.077 patiënten): geen verschil in kankerspecifieke sterfte; meer lokaal recidief na cryoablatie (IRR 4,13), RFA (IRR 1,79) en MWA (IRR 2,52) en hogere totale sterfte na cryoablatie en RFA (IRR 2,58); <span class=\"irplus\">kleinste nierfunctiedaling na RFA</span>."
+     "doi.org/10.1016/j.eururo.2017.09.009": "Solitaire nier, percutane cryoablatie (54 tegen 64, gewogen): <span class=\"irplus\">geen verschil in lokaal recidief (HR 0,87)</span>, complicaties (28% tegen 29%) of eGFR-daling; brede intervallen.",
+     "doi.org/10.1148/radiol.2018172960": "Biopsie-bewezen T1a, gematcht: <span class=\"irplus\">90-dagensterfte 0% tegen 1,4%</span>, opname 1,3 tegen 4,3 dagen, heropname 2% tegen 3,3%; gelijke overleving alleen boven 65 jaar en in het eerste jaar.",
+     "doi.org/10.1007/s00330-018-5660-3": "Netwerkmeta-analyse, 47 studies: geen verschil in kankerspecifieke sterfte; meer lokaal recidief na cryoablatie (IRR 4,13), RFA (1,79) en MWA (2,52); hogere totale sterfte (IRR 2,58); <span class=\"irplus\">kleinste nierfunctiedaling na RFA</span>.",
+     "thelancet.com/journals/lanonc/article/piis1470-2045(24)00731-9/abstract": "Meta-analyse over SBRT, RFA, microwave en cryoablatie bij gelokaliseerd niercelcarcinoom: volgens de auteurs bij alle technieken een hoge lokale controle met weinig ernstige toxiciteit."
+    },
+    "naam_kort": "Nierablatie",
+    "res_noot": "Kanttekening bij het bewijs: alle vergelijkingen met partiële nefrectomie en SABR zijn observationeel; ablatiepatiënten zijn ouder en zieker, wat een lagere totale overleving deels kan verklaren. Een gerandomiseerde vergelijking met oncologische eindpunten ontbreekt.",
+    "nl_regel": "<b>In Nederland</b> De <a href=\"https://richtlijnendatabase.nl/richtlijn/niercelcarcinoom/behandeling/behandeling_niertumoren_4cm_bij_niercelcarcinoom.html\" target=\"_blank\" rel=\"noopener\">richtlijn Niercelcarcinoom</a> noemt thermale ablatie als nefronsparende optie naast partiële nefrectomie en active surveillance bij tumoren tot 4 cm.",
+    "lay": 2,
+    "res_groepen": [
+     {
+      "id": "t1a",
+      "titel": "Kleine niertumoren (cT1a, tot 4 cm)",
+      "kort": "cT1a",
+      "regels": [
+       {
+        "m": "Kankerspecifieke overleving na 5 jaar, 66-plussers",
+        "g": "95%",
+        "b": "Tegen 98% na partiële nefrectomie; SEER-Medicare, 4310 patiënten (Talenfeld et al., Ann Intern Med 2018)"
+       },
+       {
+        "m": "Cryoablatie, stadium I: ziektespecifieke overleving na 10 jaar",
+        "g": "94%",
+        "b": "Prospectief, 134 patiënten, mediane tumor 2,8 cm (Morkos et al., Radiology 2020)"
+       },
+       {
+        "m": "Microwave, biopsie-bewezen cT1a: vrij van progressie en metastasen na 2 jaar",
+        "g": "91,5%",
+        "b": "Kankerspecifieke overleving 100%; 206 patiënten, mediane follow-up 27 maanden (Strasser et al., J Vasc Interv Radiol 2026)"
+       },
+       {
+        "m": "Microwave: lokaal recidief",
+        "g": "3,2%",
+        "b": "Technische effectiviteit 96,2%; meta-analyse van 27 studies, 1584 patiënten (Wu et al., J Endourol 2023)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Kankerspecifieke overleving gelijk aan partiële nefrectomie in meta-analyses van observationele studies, met meer lokaal recidief maar <span class=\"irplus\">minder complicaties en een kortere opname</span>.",
+        "o": "Kankerspecifieke overleving gelijk, totale overleving lager na ablatie (HR 1,64) bij patiënten die gemiddeld 5,7 jaar ouder waren (Chan et al., Int J Surg 2022). Een oudere meta-analyse vond een hogere kankerspecifieke sterfte (HR 3,84; Rivero et al., J Vasc Interv Radiol 2018), en bij 3 tot 4 cm was die hoger na cryoablatie (HR 3,76; Liao et al., Cancer Epidemiol 2019).",
+        "l": "Meer lokaal recidief na ablatie: OR 3,81 (Li et al., J Robot Surg 2024) en OR 2,96 (Wen et al., Front Oncol 2023); 5-jaars recidiefvrije overleving 86,0% tegen 95,1% in een gewogen Canadees register (Millan et al., J Urol 2022). Bij percutane ablatie van cT1a geen significant verschil (RR 0,61; Yanagisawa et al., Urol Oncol 2022).",
+        "b": "<span class=\"irplus\">Niet-urologische complicaties 6% tegen 29%</span> (Talenfeld et al., Ann Intern Med 2018); opname 2,13 dagen korter (Li et al., J Robot Surg 2024). Een meta-analyse van 27 studies vond geen verschil in complicaties of nierfunctie (Yanagisawa et al., Urol Oncol 2022).",
+        "n": "Geen RCT met oncologische eindpunten: de gerandomiseerde haalbaarheidstrial NEST (50 patiënten) mat complicaties, opname en nierfunctie (Neves et al., Eur Urol 2023). Het EAU-panel noemt alle vergelijkende studies vatbaar voor bias (Abu-Ghanem et al., Eur Urol Oncol 2020)."
+       },
+       "ablatie|radiotherapie": {
+        "k": "Geen gerandomiseerde vergelijking; in observationele studies geen verschil in lokale controle, en in een Australische modelstudie was SABR effectiever en goedkoper.",
+        "o": "Betere totale overleving na cryoablatie (HR 0,40) en RFA of microwave (HR 0,46) dan na SBRT, bij SBRT uit 2004 tot 2015 (Uhlig et al., J Vasc Interv Radiol 2020).",
+        "l": "Vrij van lokaal recidief na 3 jaar 91,6% na RFA tegen 98,8% na SABR (p=0,733; Yoo et al., Clin Transl Radiat Oncol 2026).",
+        "b": "Jaarlijkse eGFR-daling 1,3 tegen 2,1 ml/min/1,73 m2 (Yoo et al., Clin Transl Radiat Oncol 2026). SABR effectiever en goedkoper dan RFA en cryoablatie, met de ablatiegegevens uit de literatuur (Vargas et al., Int J Radiat Oncol Biol Phys 2025).",
+        "n": "Alleen observationele studies en een modelstudie; de SABR-patiënten waren ouder, met grotere tumoren."
+       }
+      }
+     },
+     {
+      "id": "t1b",
+      "titel": "Grotere tumoren (cT1b, 4 tot 7 cm)",
+      "kort": "cT1b",
+      "regels": [
+       {
+        "m": "Cryoablatie cT1b: vrij van lokaal recidief na 5 jaar",
+        "g": "87%",
+        "b": "27 patiënten met bewezen niercelcarcinoom die niet voor chirurgie in aanmerking kwamen (Abdelsalam et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Microwave T1b: lokaal recidief",
+        "g": "4,2%",
+        "b": "Technische effectiviteit 85,2%; 208 tumoren (Wu et al., J Endourol 2023)"
+       },
+       {
+        "m": "Cryoablatie boven 3 cm: technisch falen",
+        "g": "32%",
+        "b": "57 cryoablaties uit 2006 tot 2016 (Pickersgill et al., J Urol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Minder gunstig dan bij cT1a: meer lokaal recidief en in registers een hogere sterfte na ablatie dan na partiële nefrectomie.",
+        "o": "5-jaars kankerspecifieke sterfte 2,5 keer zo hoog na cryoablatie (Pecoraro et al., J Urol 2019); 5-jaars totale overleving 59% tegen 75%, zonder recidiefgegevens (Tanas et al., Cardiovasc Intervent Radiol 2026). Kankerspecifieke overleving 91% tegen 98% (Andrews et al., Eur Urol 2019).",
+        "l": "Lokaal recidief 15,2% tegen 4,2% tegenover beeldgestuurde robotchirurgie (Klein et al., Minerva Urol Nephrol 2023); boven 3 cm ziektevrije overleving 75% tegen 94% (Pickersgill et al., J Urol 2025).",
+        "b": "Opname 1 tegen 3 tot 4 dagen (Tanas et al., Cardiovasc Intervent Radiol 2026); tegenover robotchirurgie geen significant verschil in complicaties of opname (Klein et al., Minerva Urol Nephrol 2023).",
+        "n": "Registers zonder recidiefgegevens en kleine gematchte cohorten; ablatiepatiënten waren ouder en zieker."
+       }
+      }
+     },
+     {
+      "id": "solitair",
+      "titel": "Solitaire nier",
+      "kort": "Solitaire nier",
+      "regels": [
+       {
+        "m": "Dialysevrije overleving na 5 jaar",
+        "g": "96%",
+        "b": "Gelijk aan partiële nefrectomie; gematcht, 66 tegen 66 (Attawettayanon et al., Ann Surg Oncol 2023)"
+       },
+       {
+        "m": "Cryoablatie: eGFR-daling bij een solitaire nier",
+        "g": "3,27",
+        "b": "ml/min/1,73 m2, niet significant, breed interval; meta-analyse van 38 cohortstudies (Chlorogiannis et al., J Vasc Interv Radiol 2024)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "<span class=\"irplus\">Veel minder acute nierschade</span> dan na partiële nefrectomie, maar in één van twee gematchte studies meer lokaal recidief.",
+        "o": "Kankerspecifieke overleving 96% tegen 98% (Attawettayanon et al., Ann Surg Oncol 2023); kankerspecifieke sterfte niet verschillend (HR 1,13; Bhindi et al., Eur Urol 2017).",
+        "l": "5-jaars lokaal recidiefvrije overleving 74% tegen 95%, met 36 van de 66 ablaties laparoscopisch (Attawettayanon et al., Ann Surg Oncol 2023); met alleen percutane cryoablatie geen verschil (HR 0,87; Bhindi et al., Eur Urol 2017).",
+        "b": "<span class=\"irplus\">Acute nierschade 11% tegen 61%</span> (Attawettayanon et al., Ann Surg Oncol 2023); complicaties na weging 28% tegen 29% (Bhindi et al., Eur Urol 2017).",
+        "n": "Twee retrospectieve gematchte cohorten, één over bijna vijf decennia."
+       }
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Veiligheid en techniek",
+      "kort": "Veiligheid",
+      "regels": [
+       {
+        "m": "Microwave: ernstige complicaties",
+        "g": "1,0%",
+        "b": "Meta-analyse van 27 studies (Wu et al., J Endourol 2023)"
+       },
+       {
+        "m": "Cryoablatie cT1a: lokaal falen",
+        "g": "3,0%",
+        "b": "Van 575 tumoren; alle falen binnen de ablatiezone bij een ijsbolmarge onder 5 mm (Borgbjerg et al., J Vasc Interv Radiol 2026)"
+       },
+       {
+        "m": "Microwave onder sedatie: ontslag dezelfde dag",
+        "g": "66 van 66",
+        "b": "Milde complicaties 2,8% (Fisher et al., J Vasc Interv Radiol 2025)"
+       },
+       {
+        "m": "IRE bij complexe tumoren: primaire effectiviteit",
+        "g": "77,5%",
+        "b": "Lokale controle 95,8%; 71 tumoren, mediane RENAL-score 9 (Wah et al., CVIR Oncology 2026)"
+       }
+      ],
+      "vgl_sam": {}
+     }
+    ],
+    "vgl_pop": {
+     "europeanurology.com/article/s0302-2838(19)30340-9/abstract": "t1a",
+     "pubmed.ncbi.nlm.nih.gov/34958968": "t1a",
+     "acpjournals.org/doi/10.7326/m17-0585": "t1a",
+     "link.springer.com/article/10.1007/s11701-024-02052-z": "t1a",
+     "thelancet.com/journals/lanonc/article/piis1470-2045(24)00731-9/abstract": "t1a",
+     "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325": "t1a",
+     "pubmed.ncbi.nlm.nih.gov/39078530": "t1a",
+     "pmc.ncbi.nlm.nih.gov/articles/pmc10331136": "t1a",
+     "doi.org/10.1007/s11701-026-03442-1": "t1a",
+     "sciencedirect.com/science/article/abs/pii/s0090429525007460": "t1a",
+     "doi.org/10.1007/s00270-024-03695-z": "t1a",
+     "doi.org/10.3390/cancers16061175": "t1a",
+     "doi.org/10.1016/j.eururo.2023.07.012": "t1a",
+     "doi.org/10.1016/j.urolonc.2022.04.002": "t1a",
+     "doi.org/10.1097/ju.0000000000002798": "t1a",
+     "doi.org/10.1016/j.euros.2022.09.013": "t1a",
+     "doi.org/10.1016/j.euo.2020.02.001": "t1a",
+     "doi.org/10.1148/radiol.2020190919": "t1a",
+     "doi.org/10.1016/j.jvir.2019.11.009": "t1a",
+     "doi.org/10.1016/j.canep.2019.02.016": "t1a",
+     "doi.org/10.1016/j.jvir.2017.08.013": "t1a",
+     "doi.org/10.1007/s00330-018-5660-3": "t1a",
+     "doi.org/10.1148/radiol.2018172960": "t1a",
+     "pubmed.ncbi.nlm.nih.gov/35842025": "t1a",
+     "link.springer.com/article/10.1007/s00270-026-04482-8": "t1a",
+     "doi.org/10.1016/j.jvir.2025.05.032": "t1a",
+     "doi.org/10.1016/j.ctro.2026.101193": "t1a",
+     "doi.org/10.3390/cancers18233827": "t1a",
+     "doi.org/10.1007/s00270-025-04224-2": "t1a",
+     "doi.org/10.1007/s10147-025-02783-5": "t1a",
+     "doi.org/10.1016/j.ijrobp.2025.05.089": "t1a",
+     "doi.org/10.1097/ju.0000000000004524": "t1b",
+     "doi.org/10.23736/s2724-6051.23.05274-6": "t1b",
+     "doi.org/10.1007/s00270-026-04712-z": "t1b",
+     "doi.org/10.1097/ju.0000000000000460": "t1b",
+     "doi.org/10.1245/s10434-023-14646-2": "solitair",
+     "doi.org/10.1016/j.eururo.2017.09.009": "solitair"
     }
    },
    "en": {
     "crumb": "Interventional oncology · Kidney",
     "title": "Percutaneous ablation of renal cell carcinoma",
     "proc": "Treatment: cryoablation / RFA / microwave",
-    "grade": "Evidence: Moderate (observational + guideline)",
-    "date": "Reviewed: 19 Dec 2026 · v1.1",
-    "bl": "Percutaneous thermal ablation (cryoablation, RFA or microwave) is a nephron-sparing treatment for small renal tumours (cT1a, ≤4 cm), mainly in elderly or comorbid patients, a solitary kidney or chronic kidney disease. Meta-analyses of comparative, mostly observational studies show cancer-specific survival equal to that after partial nephrectomy (Chan et al., Int J Surg 2022; Wen et al., Front Oncol 2023).\n\nThe trade-off is more local recurrence than after partial nephrectomy, sometimes requiring a second ablation. In cT1b the evidence is thinner and less favourable, and randomised comparisons are lacking.",
+    "grade": "Evidence: meta-analyses of observational comparisons and large adjusted registries; no RCT with oncological endpoints against partial nephrectomy or SABR",
+    "date": "Revised: 19 Dec 2026 · v2.0",
+    "bl": "Percutaneous ablation of renal tumours up to 4 cm (cT1a) spares kidney tissue and in comparative studies gave cancer-specific survival equal to that after partial nephrectomy, with more local recurrence.\n\nThis comes from meta-analyses of mostly observational studies (Chan et al., Int J Surg 2022; Wen et al., Front Oncol 2023). The EAU guideline panel considers these studies prone to bias (Abu-Ghanem et al., Eur Urol Oncol 2020), and a randomised comparison with oncological endpoints is lacking. EAU offers ablation to patients unfit for surgery (weak recommendation). Above 4 cm (cT1b) the evidence is thinner and less favourable.",
     "crit": [
-     "Small renal tumour <b>cT1a (≤4 cm)</b>, with the strongest evidence; exophytic, easily accessible lesions are most suitable.",
-     "Mainly for <b>elderly or comorbid</b> patients, a solitary kidney, bilateral tumours or chronic kidney disease, where nephron-sparing matters.",
-     "<b>Percutaneous biopsy beforehand</b> (not concomitant) for histological diagnosis; this avoids treating benign lesions.",
-     "Assessment in a uro-oncology MDT, with partial nephrectomy, active surveillance and stereotactic radiotherapy as alternatives."
+     "Renal tumour <b>cT1a (≤4 cm)</b>, preferably exophytic and easily accessible (EAU 2026).",
+     "<b>Elderly or comorbid</b> patients, a solitary kidney, bilateral tumours or chronic kidney disease, where nephron-sparing matters (Chan et al., Int J Surg 2022).",
+     "<b>Percutaneous biopsy beforehand</b>, not concomitant, so that benign lesions are not treated (EAU 2026, strong recommendation)."
     ],
     "results": [
      "Stereotactic radiotherapy as single treatment: SABR gave <b>100%</b> freedom from local progression at 36, 60 and 84 months, with no local recurrences or renal cell carcinoma deaths, grade 3 adverse events in <b>10%</b> and no grade 4 or 5 (71 patients, predominantly T1b or larger, median follow-up 62 months; FASTRACK II long-term analysis, Lancet Oncol 2026).",
@@ -6025,9 +6182,9 @@
      "Antibiotic prophylaxis in percutaneous thermal ablation of T1a renal cell carcinoma (895 patients, five centres, IPTW): infections <b>1.8% versus 3.7%</b> without prophylaxis (p<0.05), severe infections <b>0.4% versus 1.1%</b> (not significant), but with prophylaxis longer stay (5.1 versus 3.4 days) and more acute kidney injury (<b>10.1% versus 5.5%</b>). The authors consider routine prophylaxis unnecessary (retrospective; Cai et al., Int J Surg 2025)."
     ],
     "lim": [
-     "For tumours larger than 3 cm (RFA) or 4 cm (cryoablation), recurrence risk rises; ablation is not routinely recommended there. At 3.1 to 4 cm, registry data suggest higher cancer-specific mortality after heat-based ablation than after cryoablation (Sorce et al., J Urol 2022). After cryoablation too, cancer-specific mortality at 3 to 4 cm was higher than after partial nephrectomy (HR 3.76; p=0.002), but not at ≤2 cm (HR 1.41; p=0.65) (Liao et al., Cancer Epidemiol 2019).",
-     "Central, hilar or endophytic tumours carry more risk of complications (collecting system, ureter); for such tumours IRE is a possibility (REWIRED, CVIR Oncology 2026).",
-     "The higher local recurrence rate requires long-term imaging surveillance after ablation (Zorzi et al., J Robot Surg 2026)."
+     "Larger than 3 cm (RFA) or 4 cm (cryoablation): more recurrence. At 3 to 4 cm higher cancer-specific mortality after cryoablation than after partial nephrectomy (HR 3.76; Liao et al., Cancer Epidemiol 2019) and after heat-based ablation than after cryoablation (HR 2.02; Sorce et al., J Urol 2022).",
+     "Central, hilar or endophytic location: more risk of injury to the collecting system or ureter; IRE is then a possibility (REWIRED; Wah et al., CVIR Oncology 2026).",
+     "The higher local recurrence rate requires long-term imaging surveillance (Zorzi et al., J Robot Surg 2026)."
     ],
     "alts": [
      [
@@ -6868,43 +7025,30 @@
     "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027.",
     "sterk": {
      "punten": [
-      "<b>Fewer complications than nephrectomy</b>: in patients aged 66 and over with T1a (4310 patients), 6% had a non-urologic complication within 30 days after ablation, versus 29% after partial and 30% after radical nephrectomy (Talenfeld et al., Ann Intern Med 2018). In the pooled analysis of 17 comparative studies, complications were less frequent than after minimally invasive partial nephrectomy (OR 0.54; Li et al., J Robot Surg 2024).",
-      "<b>Shorter stay, without general anaesthesia</b>: in the randomised NEST feasibility trial (50 patients), median hospital stay after cryoablation was half that after robot-assisted partial nephrectomy (p=0.019; Neves et al., Eur Urol 2023). In a prospective Danish cohort, hospital stay after cryoablation was about 40% shorter than after robot-assisted partial nephrectomy (CVIR 2025). In a Chinese matched cohort, RFA was performed under local anaesthesia in 93.2%, versus 0% of robotic operations (Yang et al., Cancers 2026), and after microwave ablation under sedation alone all 66 patients went home the same day (Fisher et al., JVIR 2025). Quality of life also recovered faster in the Danish cohort: at 14 days several scales favoured cryoablation, at 90 days there was no longer a difference (Junker et al., Eur Urol Open Sci 2022).",
-      "<b>Kidney function preserved and lower costs</b>: smaller eGFR decline than after partial nephrectomy (7.42 mL/min; Chan et al., Int J Surg 2022) and less new-onset chronic kidney disease (OR 0.33; Wen et al., Front Oncol 2023). In a solitary kidney, 11% had acute kidney injury after ablation, versus 61% after partial nephrectomy (matched, 66 versus 66; Attawettayanon et al., Ann Surg Oncol 2023). In the Danish cohort cryoablation was more cost-effective than robotic surgery at nearly identical QALYs, and in the Chinese cohort hospital costs after RFA were over 40% lower (Yang et al., Cancers 2026).",
-      "<b class=\"kant\">Caveat</b>: retreatment is needed more often after ablation; 7% had a second ablation within one year (Talenfeld et al., Ann Intern Med 2018). The cost advantage does not hold everywhere: at a Japanese centre adjusted costs of cryoablation were higher than of robotic surgery (Uka et al., Int J Clin Oncol 2025), and in an Australian economic evaluation of FASTRACK II stereotactic radiotherapy was more effective and less costly than RFA and cryoablation in inoperable patients (Vargas et al., 2025). A meta-analysis of 27 comparative studies found no difference in (severe) complications or eGFR decline compared with partial nephrectomy (Yanagisawa et al., Urol Oncol 2022), and in cT1b there was no significant difference in major complications or length of stay against image-guided robotic surgery (Klein et al., Minerva Urol Nephrol 2023)."
+      "<b>Less burdensome than partial nephrectomy</b>: non-urologic complications 6% versus 29% (Talenfeld et al., Ann Intern Med 2018), stay 1 versus 2 days in the randomised NEST trial (Neves et al., Eur Urol 2023) and RFA under local anaesthesia in 93.2% (Yang et al., Cancers 2026).",
+      "<b>Kidney function and costs</b>: in a solitary kidney acute kidney injury 11% versus 61% (Attawettayanon et al., Ann Surg Oncol 2023). Hospital costs in China over 40% lower (Yang et al., Cancers 2026); in Denmark more cost-effective at nearly identical QALYs (Junker et al., Cardiovasc Intervent Radiol 2025).",
+      "<b class=\"kant\">Caveat</b>: retreatment more often (7% within one year; Talenfeld et al., Ann Intern Med 2018). In Japan higher adjusted costs than robotic surgery (Uka et al., Int J Clin Oncol 2025); in Australia SABR more effective and cheaper (Vargas et al., 2025)."
      ],
      "bronnen": [
-      {
-       "t": "Neves et al., Eur Urol 2023 (NEST, randomised, hospital stay)",
-       "u": "https://doi.org/10.1016/j.eururo.2023.07.012"
-      },
       {
        "t": "Talenfeld et al., Ann Intern Med 2018 (complications, retreatment)",
        "u": "https://www.acpjournals.org/doi/10.7326/M17-0585"
       },
       {
-       "t": "Li et al., J Robot Surg 2024 (pooled analysis, 17 studies)",
-       "u": "https://link.springer.com/article/10.1007/s11701-024-02052-z"
-      },
-      {
-       "t": "Junker et al., CVIR 2025 (stay and costs, Denmark)",
-       "u": "https://doi.org/10.1007/s00270-025-04224-2"
+       "t": "Neves et al., Eur Urol 2023 (NEST, randomised, hospital stay)",
+       "u": "https://doi.org/10.1016/j.eururo.2023.07.012"
       },
       {
        "t": "Yang et al., Cancers 2026 (local anaesthesia, costs)",
        "u": "https://doi.org/10.3390/cancers18233827"
       },
       {
-       "t": "Fisher et al., JVIR 2025 (sedation, same-day discharge)",
-       "u": "https://doi.org/10.1016/j.jvir.2025.03.024"
+       "t": "Attawettayanon et al., Ann Surg Oncol 2023 (acute kidney injury, solitary kidney)",
+       "u": "https://doi.org/10.1245/s10434-023-14646-2"
       },
       {
-       "t": "Chan et al., Int J Surg 2022 (kidney function)",
-       "u": "https://pubmed.ncbi.nlm.nih.gov/34958968/"
-      },
-      {
-       "t": "Wen et al., Front Oncol 2023 (chronic kidney disease)",
-       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331136/"
+       "t": "Junker et al., CVIR 2025 (stay and costs, Denmark)",
+       "u": "https://doi.org/10.1007/s00270-025-04224-2"
       },
       {
        "t": "Uka et al., Int J Clin Oncol 2025 (costs, Japan)",
@@ -6913,23 +7057,21 @@
       {
        "t": "Vargas et al., Int J Radiat Oncol Biol Phys 2025 (SABR versus ablation, costs)",
        "u": "https://doi.org/10.1016/j.ijrobp.2025.05.089"
-      },
-      {
-       "t": "Junker et al., Eur Urol Open Sci 2022 (quality of life, Denmark)",
-       "u": "https://doi.org/10.1016/j.euros.2022.09.013"
-      },
-      {
-       "t": "Attawettayanon et al., Ann Surg Oncol 2023 (acute kidney injury, solitary kidney)",
-       "u": "https://doi.org/10.1245/s10434-023-14646-2"
-      },
-      {
-       "t": "Yanagisawa et al., Urol Oncol 2022 (complications and renal function, 27 studies)",
-       "u": "https://doi.org/10.1016/j.urolonc.2022.04.002"
-      },
-      {
-       "t": "Klein et al., Minerva Urol Nephrol 2023 (cT1b, complications and stay)",
-       "u": "https://doi.org/10.23736/s2724-6051.23.05274-6"
       }
+     ],
+     "kort": [
+      [
+       "Fewer complications",
+       "within 30 days 6% versus 29% after partial nephrectomy (Talenfeld et al., Ann Intern Med 2018)"
+      ],
+      [
+       "Shorter stay",
+       "median 1 versus 2 days in the randomised NEST trial"
+      ],
+      [
+       "Kidney function spared",
+       "acute kidney injury 11% versus 61% in a solitary kidney"
+      ]
      ]
     },
     "gl_kort": {
@@ -6939,46 +7081,220 @@
      "https://doi.org/10.1111/1754-9485.70148": "Image-guided thermal ablation (RFA, cryoablation or microwave) is a primary treatment for the small renal mass up to 4 cm (T1a), with long-term cancer-specific survival equal to resection (level A), and the preferred treatment for T1a (level B); it may be considered for T1b (level B). Biopsy before or during ablation, no routine prior embolisation (level B) and an ablation margin of 5 to 10 mm."
     },
     "vgl_sam": {
-     "ablatie|chirurgie": "Large randomised comparisons with partial nephrectomy are lacking; the NEST feasibility trial (50 randomised patients, 6 months of follow-up) shows that randomisation is possible but has no oncological endpoints (Neves et al., Eur Urol 2023). The EAU guideline panel rated all 26 non-randomised comparative studies (2000 to 2019) as being at high or uncertain risk of bias and considers the long-term oncological effectiveness compared with partial nephrectomy uncertain (Abu-Ghanem et al., Eur Urol Oncol 2020). Meta-analyses of observational studies show equal cancer-specific survival but consistently more local recurrence after ablation: OR 3.81 in the pooled analysis of 17 studies (Li et al., J Robot Surg 2024), OR 2.96 in Wen et al. and also in complex tumours in Zorzi et al. (2026). A network meta-analysis (47 studies, 24,077 patients) found this for each technique: more local recurrence after cryoablation (IRR 4.13), RFA (IRR 1.79) and microwave (IRR 2.52), with no difference in cancer-specific mortality (Uhlig et al., Eur Radiol 2018). An older meta-analysis (15 studies, 3974 patients, literature to 2016) did find higher cancer-specific mortality after ablation (HR 3.84) and all-cause mortality (HR 2.11), with no difference in local recurrence (HR 1.32) and fewer complications (13% versus 17.6%) (Rivero et al., JVIR 2018). Chan et al. found worse overall survival after ablation in T1a (HR 1.64), with equal cancer-specific survival and ablation patients on average 5.7 years older, pointing to selection. In cT1a the Mayo cohort showed no significant difference in local recurrence, metastases or death from renal cell carcinoma (Andrews et al., Eur Urol 2019). In the Canadian national registry (weighted, 275 percutaneous ablations versus 2001 partial nephrectomies), 5-year recurrence-free survival in cT1a was lower after ablation (86.0% versus 95.1%, p=0.003), with equal overall survival (94.2% versus 95.1%) and a median follow-up of 2.0 years (Millan et al., J Urol 2022). For microwave ablation, a propensity-matched Chinese cohort in cT1a (185 MWA versus 1770 laparoscopic partial nephrectomies, median follow-up 40.6 months) showed no difference in local tumour progression (3.2% versus 0.5%, p=0.10) or cancer-specific survival, but lower disease-free survival (82.9% versus 91.4%, p=0.003) and overall survival (HR 2.4; p=0.049) after MWA, in patients whose mean age before matching was 63.2 versus 50.9 years (Yu et al., Radiology 2020). A meta-analysis of 27 studies (13,996 patients) found no significant difference in local recurrence for percutaneous ablation in cT1a (RR 0.61; 95% CI 0.32 to 1.15), but less local recurrence after partial nephrectomy in cT1b (RR 0.45), and no difference in complications or renal function (Yanagisawa et al., Urol Oncol 2022). A meta-analysis restricted to percutaneous cryoablation (14 studies, 6487 patients) found the same pattern: no worse local recurrence-free survival in cT1a, but worse in cT1b, and shorter overall survival after cryoablation (Nowak et al., Cancers 2024). In cT1b the picture is less favourable: 5-year cancer-specific survival 91% after cryoablation versus 98% after partial nephrectomy (Andrews et al.) and, in the National Cancer Database, lower overall survival after ablation (59% versus 75%), without recurrence data (Tanas et al., CVIR 2026). In SEER, 5-year cancer-specific mortality in T1b after matching was 2.5-fold higher after cryoablation than after partial nephrectomy (242 versus 5521 patients, p=0.03), likewise without recurrence data (Pecoraro et al., J Urol 2019). In a matched comparison from the French UroCCR registry (72 versus 72), local recurrence in cT1b was higher after ablation than after image-guided robot-assisted partial nephrectomy (15.2% versus 4.2%, p=0.04), without a significant difference in complications, renal function or length of stay (Klein et al., Minerva Urol Nephrol 2023). In a solitary kidney (matched, 66 versus 66) ablation gave less acute kidney injury (11% versus 61%), but lower 5-year local recurrence-free survival (74% versus 95%, p<0.01) with equal cancer-specific survival (96% versus 98%); 36 of the 66 ablations were laparoscopic (Attawettayanon et al., Ann Surg Oncol 2023). With percutaneous cryoablation only, the Mayo registry found no difference in local recurrence (HR 0.87; 95% CI 0.38 to 1.98), complications or eGFR decline in a solitary kidney (54 versus 64, IPTW; Bhindi et al., Eur Urol 2017).",
-     "ablatie|radiotherapie": "There is no randomised comparison. In the US National Cancer Database (2004 to 2015, propensity-matched, 636 patients), overall survival after cryoablation (HR 0.40) and after RFA or microwave (HR 0.46) was better than after SBRT; this concerned 174 SBRT patients and overall survival only, without local control (Uhlig et al., JVIR 2020). In a weighted retrospective comparison (69 RFA, 54 SABR), 3-year freedom from local recurrence was 91.6% after RFA versus 98.8% after SABR (p=0.733), with equal disease-free survival and annual eGFR decline; SABR patients were older, with larger tumours (Yoo et al., 2026). An Australian economic evaluation of FASTRACK II found SABR more effective and less costly than RFA and cryoablation in inoperable patients, with ablation data taken from the literature (Vargas et al., 2025). A meta-analysis across all ablative techniques and SBRT found high local control for each technique (Huang et al., Lancet Oncol 2025); direct comparisons remain scarce."
+     "ablatie|chirurgie": "Meta-analyses of observational studies show equal cancer-specific survival in cT1a and more local recurrence after ablation (OR 3.81; Li et al., J Robot Surg 2024), with fewer complications and a shorter stay. In cT1b, registries show higher local recurrence and mortality after ablation (Pecoraro et al., J Urol 2019). An RCT with oncological endpoints is lacking.",
+     "ablatie|radiotherapie": "There is no randomised comparison. In the National Cancer Database overall survival was better after ablation than after SBRT (Uhlig et al., J Vasc Interv Radiol 2020); in a weighted cohort local control did not differ (Yoo et al., Clin Transl Radiat Oncol 2026). An Australian model study found SABR more effective and less costly (Vargas et al., 2025)."
     },
     "vgl_res": {
-     "europeanurology.com/article/s0302-2838(19)30340-9/abstract": "cT1a (1422 patients): no significant difference in local recurrence (HR 1.49 for RFA and 1.88 for cryoablation), metastases or death from renal cell carcinoma versus partial nephrectomy; <span class=\"irplus\">5-year cancer-specific survival 96% after RFA and 100% after cryoablation versus 99%</span>. cT1b: 91% after cryoablation versus 98% after partial nephrectomy.",
-     "pubmed.ncbi.nlm.nih.gov/34958968": "T1a: worse overall survival after ablation (HR 1.64; 95% CI 1.39-1.95), with equal cancer-specific and local recurrence-free survival; <span class=\"irplus\">fewer complications (RR 0.72)</span> and a smaller eGFR decline (7.42 mL/min). Ablation patients were on average 5.7 years older.",
-     "acpjournals.org/doi/10.7326/m17-0585": "<span class=\"irplus\">Non-urologic complications within 30 days 6% versus 29% (partial) and 30% (radical nephrectomy)</span>; 5-year cancer-specific survival 95% versus 98% and 96% versus 95%. Overall survival 77% versus 86% against partial nephrectomy, possibly due to selection; renal insufficiency between day 31 and 365 in 11% versus 9% and 18%.",
-     "link.springer.com/article/10.1007/s11701-024-02052-z": "<span class=\"irplus\">Hospital stay 2.13 days shorter</span>, fewer complications (OR 0.54) and an about 110 minutes shorter procedure; more local recurrence (OR 3.81; p<0.00001). No difference in survival, major complications or eGFR decline.",
-     "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325": "Prospective cryoablation cohort (134 patients) versus matched National Cancer Database cohorts: <span class=\"irplus\">disease-specific survival 94% at 5 and 10 years, similar to surgery</span>; the better overall survival after cryoablation may reflect selection.",
+     "europeanurology.com/article/s0302-2838(19)30340-9/abstract": "cT1a (1422 patients): no significant difference in local recurrence, metastases or renal cancer death; <span class=\"irplus\">5-year cancer-specific survival 96% (RFA) and 100% (cryoablation) versus 99%</span>. cT1b: 91% versus 98%.",
+     "pubmed.ncbi.nlm.nih.gov/34958968": "T1a: lower overall survival after ablation (HR 1.64), equal cancer-specific and local recurrence-free survival; <span class=\"irplus\">fewer complications (RR 0.72)</span>, smaller eGFR decline. Ablation patients 5.7 years older.",
+     "acpjournals.org/doi/10.7326/m17-0585": "<span class=\"irplus\">Non-urologic complications within 30 days 6% versus 29% (partial) and 30% (radical nephrectomy)</span>; 5-year cancer-specific survival 95% versus 98%; overall survival 77% versus 86%, possibly through selection.",
+     "link.springer.com/article/10.1007/s11701-024-02052-z": "<span class=\"irplus\">Hospital stay 2.13 days shorter</span>, fewer complications (OR 0.54), procedure about 110 minutes shorter; more local recurrence (OR 3.81; p<0.00001). No difference in survival, major complications or eGFR decline.",
+     "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325": "Prospective cryoablation cohort (134 patients) versus matched National Cancer Database cohorts: <span class=\"irplus\">disease-specific survival 94% at 5 and 10 years, similar to surgery</span>; selection plays a role.",
      "pubmed.ncbi.nlm.nih.gov/39078530": "Versus robot-assisted partial nephrectomy: <span class=\"irplus\">hospital stay 2.03 days shorter</span> and fewer complications (OR 0.61), but more local recurrence (OR 3.20; 95% CI 1.91-5.35); no difference in survival or eGFR decline.",
-     "pmc.ncbi.nlm.nih.gov/articles/pmc10331136": "Shorter stay (2.37 days), <span class=\"irplus\">less new-onset chronic kidney disease (OR 0.33)</span> and fewer transfusions (OR 0.17); more local recurrence after ablation (OR 2.96) but more distant metastases after partial nephrectomy (OR 2.81); no difference in survival.",
-     "doi.org/10.1007/s11701-026-03442-1": "More local recurrence after ablation (logRR 0.97; 95% CI 0.65-1.28), also in intermediate to high complexity (logRR 1.09); primary technical failure in about 10.9%. No difference in major complications, eGFR, metastases, cancer-specific or overall survival.",
-     "sciencedirect.com/science/article/abs/pii/s0090429525007460": "<span class=\"irplus\">Hospital stay 0.4 (cryoablation) and 0.3 days (heat-based ablation) versus 1.2 days</span>; the authors conclude comparable 10-year survival and metastasis rates, with lower procedural morbidity but more reinterventions after ablation.",
+     "pmc.ncbi.nlm.nih.gov/articles/pmc10331136": "Shorter stay (2.37 days), <span class=\"irplus\">less new-onset chronic kidney disease (OR 0.33)</span>; more local recurrence after ablation (OR 2.96), more distant metastases after partial nephrectomy (OR 2.81); equal survival.",
+     "doi.org/10.1007/s11701-026-03442-1": "More local recurrence after ablation (logRR 0.97), also at intermediate to high complexity; primary technical failure about 10.9%. No difference in major complications, eGFR, metastases or survival.",
+     "sciencedirect.com/science/article/abs/pii/s0090429525007460": "10-year survival comparable (89.2% and 87.8% versus 89.4%); <span class=\"irplus\">stay 0.4 and 0.3 versus 1.2 days</span>, but more reinterventions after cryo- and heat-based ablation (13.0% and 9.6% versus 1.3%).",
      "pubmed.ncbi.nlm.nih.gov/35842025": "Complications within 90 days 23% after both (p=0.98); major complications 10% after cryoablation versus 3% after partial nephrectomy (p=0.15); readmission 11% versus 14% (p=0.48).",
      "link.springer.com/article/10.1007/s00270-026-04482-8": "Cystic tumours: <span class=\"irplus\">stay 1 versus 3 days and fewer complications (4.5% versus 19.3%)</span>; major complications 2.3% versus 3.4% (p=0.593); local recurrence-free survival 89.7% versus 94.2% (p=0.289).",
-     "doi.org/10.1007/s00270-026-04712-z": "T1b: 5-year overall survival 59% after ablation versus 75% after partial nephrectomy (HR 0.779; p<0.001); versus radical nephrectomy 64% versus 76%, not significant after adjustment (p=0.073). Similar 30- and 90-day mortality, stay 1 versus 3 to 4 days; no recurrence data.",
-     "doi.org/10.1016/j.jvir.2025.05.032": "Network meta-analysis, T1a: no difference in 5-year recurrence-free survival between open partial nephrectomy and percutaneous RFA (p=0.655) or cryoablation (p=0.369); percutaneous microwave gave less local recurrence (p=0.033). T1b: no difference in recurrence-free survival, local recurrence or complications.",
+     "doi.org/10.1007/s00270-026-04712-z": "T1b: 5-year overall survival 59% after ablation versus 75% after partial nephrectomy (p<0.001); versus radical nephrectomy 64% versus 76% (p=0.073). Stay 1 versus 3 to 4 days; no recurrence data.",
+     "doi.org/10.1016/j.jvir.2025.05.032": "Network meta-analysis. T1a: no difference in 5-year recurrence-free survival with percutaneous RFA (p=0.655) or cryoablation (p=0.369); less local recurrence after microwave (p=0.033). T1b: no difference.",
      "doi.org/10.3390/cancers18233827": "No difference in recurrence-free, local recurrence-free (p=0.0521) or metastasis-free survival or kidney function; <span class=\"irplus\">93.2% under local anaesthesia and stay 2 versus 6 days</span>, lower hospital costs; complications similar (p=0.513).",
      "doi.org/10.1007/s00270-025-04224-2": "No difference in local recurrence (HR 0.80; p=0.72), metastases or major complications (5.5% versus 2.5%; p=0.325); <span class=\"irplus\">stay 1.13 versus 1.90 days</span> and more cost-effective at nearly identical QALYs.",
      "doi.org/10.1007/s10147-025-02783-5": "Shorter stay and fewer major complications after cryoablation, but after adjustment higher total costs and a worse income-expenditure balance than robotic surgery; the incremental cost-effectiveness ratio favoured cryoablation.",
-     "doi.org/10.1016/j.ctro.2026.101193": "3-year freedom from local recurrence 91.6% after RFA versus 98.8% after SABR (p=0.733), disease-free survival 79.3% versus 78.5% (p=0.965), annual eGFR decline 1.3 versus 2.1 mL/min/1.73 m2 (p=0.364); SABR patients were older, with larger tumours.",
-     "doi.org/10.1016/j.ijrobp.2025.05.089": "Model study: SABR more effective and less costly than RFA and cryoablation (more costly than RFA in 10% of iterations); quality of life initially declined after SABR. Ablation data come from the literature.",
-     "doi.org/10.1016/j.eururo.2023.07.012": "Randomised (50 patients, feasibility): 76% of the cryoablation arm actually received cryoablation; complications (Clavien-Dindo 1 to 2) 12% versus 29% and <span class=\"irplus\">median stay 1 versus 2 days (p=0.019)</span>; change in eGFR at 6 months -5.0 versus -5.8 ml/min/1.73 m2. No oncological endpoints.",
-     "doi.org/10.3390/cancers16061175": "Percutaneous cryoablation only (14 studies, 6487 patients): <span class=\"irplus\">fewer complications, including major ones</span>, and equal renal function, metastasis-free and cancer-specific survival; worse local recurrence-free survival in cT1b but not in cT1a, and shorter overall survival after cryoablation.",
-     "doi.org/10.1097/ju.0000000000004524": "Tumours larger than 3 cm, 1:2 matched (57 cryoablation, 113 partial nephrectomy): 5-year disease-free survival 75% versus 94% (p<0.001), local recurrence 5.3% versus 1.8% and technical failure in 32% of cryoablations; <span class=\"irplus\">equal metastasis-free (100% versus 96%) and cancer-specific survival (100% versus 98%)</span>.",
-     "doi.org/10.1007/s00270-024-03695-z": "Stage I, 71 versus 71 matched: <span class=\"irplus\">8-year recurrence-free survival 97% versus 98% (p=0.67)</span>, metastasis-free survival 97% versus 98% and overall survival 98% versus 100% (p=0.44); microwave patients remained older after matching (70 versus 60 years).",
+     "doi.org/10.1016/j.ctro.2026.101193": "3-year freedom from local recurrence 91.6% after RFA versus 98.8% after SABR (p=0.733); equal disease-free survival and annual eGFR decline; SABR patients older, with larger tumours.",
+     "doi.org/10.1016/j.ijrobp.2025.05.089": "Model study: SABR more effective and cheaper than RFA and cryoablation (costlier than RFA in 10% of simulations); quality of life fell initially after SABR. Ablation data from literature.",
+     "doi.org/10.1016/j.eururo.2023.07.012": "Randomised (50 patients, feasibility): 76% of the cryoablation arm received cryoablation; complications 12% versus 29%, <span class=\"irplus\">median stay 1 versus 2 days (p=0.019)</span>. No oncological endpoints.",
+     "doi.org/10.3390/cancers16061175": "Percutaneous cryoablation only (14 studies): <span class=\"irplus\">fewer complications, including major ones</span>, equal renal function and cancer-specific survival; worse local recurrence-free survival in cT1b, not cT1a; shorter overall survival.",
+     "doi.org/10.1097/ju.0000000000004524": "Larger than 3 cm, matched (57 versus 113): 5-year disease-free survival 75% versus 94% (p<0.001), local recurrence 5.3% versus 1.8%, technical failure 32%; <span class=\"irplus\">equal cancer-specific survival</span>.",
+     "doi.org/10.1007/s00270-024-03695-z": "Stage I, 71 versus 71 matched: <span class=\"irplus\">8-year recurrence-free survival 97% versus 98% (p=0.67)</span>, overall survival 98% versus 100%; microwave patients older even after matching (70 versus 60 years).",
      "doi.org/10.1016/j.euros.2022.09.013": "Quality of life (79 partial nephrectomy, 86 cryoablation): <span class=\"irplus\">at 14 days several scales favoured cryoablation</span>; no difference at 90 days; cryoablation patients were older (69.1 versus 62.1 years).",
      "doi.org/10.23736/s2724-6051.23.05274-6": "cT1b, 72 versus 72 matched against image-guided robotic surgery: local recurrence 15.2% versus 4.2% (p=0.04); no significant difference in metastatic progression, major complications, eGFR decline or length of stay.",
-     "doi.org/10.1245/s10434-023-14646-2": "Solitary kidney, matched 66 versus 66: <span class=\"irplus\">acute kidney injury 11% versus 61%</span> and preserved renal function 89% versus 83% (p=0.02); 5-year local recurrence-free survival 74% versus 95% (p<0.01) and cancer-specific survival 96% versus 98% (p=0.7); 36 of the 66 ablations were laparoscopic.",
+     "doi.org/10.1245/s10434-023-14646-2": "Solitary kidney, 66 versus 66: <span class=\"irplus\">acute kidney injury 11% versus 61%</span>; 5-year local recurrence-free survival 74% versus 95% (p<0.01), cancer-specific survival 96% versus 98%; over half laparoscopic.",
      "doi.org/10.1097/ju.0000000000002798": "cT1a, national registry with weighting (275 versus 2001): 5-year recurrence-free survival 86.0% versus 95.1% (p=0.003); <span class=\"irplus\">equal overall survival (94.2% versus 95.1%, p=0.9)</span>; median follow-up 2.0 years.",
-     "doi.org/10.1016/j.urolonc.2022.04.002": "27 studies (13,996 patients): less local recurrence after partial nephrectomy in cT1a (RR 0.43) and cT1b (RR 0.41); <span class=\"irplus\">for percutaneous ablation no significant difference in cT1a (RR 0.61; 95% CI 0.32 to 1.15)</span>, but a difference in cT1b (RR 0.45); no difference in complications, renal function, metastasis or cancer mortality.",
-     "doi.org/10.1016/j.jvir.2017.08.013": "15 studies (3974 patients, to 2016): higher cancer-specific mortality after ablation (HR 3.84) and all-cause mortality (HR 2.11); no difference in local recurrence (HR 1.32; p=0.22); <span class=\"irplus\">fewer complications (13% versus 17.6%)</span> and smaller eGFR decline.",
+     "doi.org/10.1016/j.urolonc.2022.04.002": "27 studies: less local recurrence after partial nephrectomy (cT1a RR 0.43; cT1b RR 0.41); <span class=\"irplus\">percutaneous ablation in cT1a not significantly different (RR 0.61)</span>; equal complications, renal function, cancer mortality.",
+     "doi.org/10.1016/j.jvir.2017.08.013": "15 studies (to 2016): higher cancer-specific (HR 3.84) and all-cause mortality (HR 2.11) after ablation; local recurrence not different (HR 1.32); <span class=\"irplus\">fewer complications (13% versus 17.6%)</span>.",
      "doi.org/10.1097/ju.0000000000000460": "T1b, cryoablation versus partial nephrectomy (242 versus 5521, matched): 5-year cancer-specific mortality 2.5-fold higher after cryoablation (p=0.03); other-cause mortality similar (HR 1.45; p=0.12); no recurrence data.",
      "doi.org/10.1016/j.canep.2019.02.016": "T1a by size, cryoablation versus partial nephrectomy (matched): <span class=\"irplus\">≤2 cm equal cancer-specific mortality (HR 1.41; p=0.65)</span>; 3 to 4 cm higher cancer-specific mortality after cryoablation (HR 3.76; p=0.002).",
      "doi.org/10.1016/j.jvir.2019.11.009": "National database, matched (636 patients, 174 SBRT): <span class=\"irplus\">better overall survival after cryoablation (HR 0.40) and RFA/microwave (HR 0.46) than after SBRT</span>; overall survival only, SBRT from 2004 to 2015.",
-     "doi.org/10.1148/radiol.2020190919": "cT1a, MWA versus laparoscopic partial nephrectomy (185 versus 1770, matched): <span class=\"irplus\">eGFR decline 6.2% versus 16.4%</span>, no difference in local tumour progression (3.2% versus 0.5%, p=0.10) or cancer-specific survival; disease-free survival 82.9% versus 91.4% (p=0.003) and worse overall survival (HR 2.4; p=0.049).",
+     "doi.org/10.1148/radiol.2020190919": "cT1a, MWA versus laparoscopic partial nephrectomy (185 versus 1770): <span class=\"irplus\">eGFR decline 6.2% versus 16.4%</span>; local progression equal (p=0.10); disease-free survival 82.9% versus 91.4%, worse overall survival (HR 2.4).",
      "doi.org/10.1016/j.euo.2020.02.001": "EAU guideline panel, 26 non-randomised comparative studies (2000 to 2019): all at high or uncertain risk of bias; ablation safe, long-term oncological effectiveness versus partial nephrectomy uncertain.",
-     "doi.org/10.1016/j.eururo.2017.09.009": "Solitary kidney, percutaneous cryoablation versus partial nephrectomy (54 versus 64, IPTW, median follow-up 47 months): <span class=\"irplus\">no difference in local recurrence (HR 0.87)</span>, complications (28% versus 29%) or eGFR decline; wide intervals.",
-     "doi.org/10.1148/radiol.2018172960": "Biopsy-proven T1a, ablation versus nephrectomy (matched, national database): <span class=\"irplus\">90-day mortality 0% versus 1.4%</span>, stay 1.3 versus 4.3 days, readmission 2% versus 3.3% (each p<0.001); comparable survival reported only above 65 years and in the first year.",
-     "doi.org/10.1007/s00330-018-5660-3": "Network meta-analysis, 47 studies (24,077 patients): no difference in cancer-specific mortality; more local recurrence after cryoablation (IRR 4.13), RFA (IRR 1.79) and MWA (IRR 2.52) and higher all-cause mortality after cryoablation and RFA (IRR 2.58); <span class=\"irplus\">smallest renal function decline after RFA</span>."
+     "doi.org/10.1016/j.eururo.2017.09.009": "Solitary kidney, percutaneous cryoablation (54 versus 64, weighted): <span class=\"irplus\">no difference in local recurrence (HR 0.87)</span>, complications (28% versus 29%) or eGFR decline; wide intervals.",
+     "doi.org/10.1148/radiol.2018172960": "Biopsy-proven T1a, matched: <span class=\"irplus\">90-day mortality 0% versus 1.4%</span>, stay 1.3 versus 4.3 days, readmission 2% versus 3.3%; comparable survival only above 65 years and in the first year.",
+     "doi.org/10.1007/s00330-018-5660-3": "47-study network meta-analysis: equal cancer-specific mortality; more local recurrence after cryoablation (IRR 4.13), RFA (1.79) and MWA (2.52); higher all-cause mortality (IRR 2.58); <span class=\"irplus\">smallest renal function decline after RFA</span>.",
+     "thelancet.com/journals/lanonc/article/piis1470-2045(24)00731-9/abstract": "Meta-analysis of SBRT, RFA, microwave and cryoablation in localised renal cell carcinoma: according to the authors, high local control with little severe toxicity for all techniques."
+    },
+    "naam_kort": "Renal ablation",
+    "res_noot": "Caveat on the evidence: all comparisons with partial nephrectomy and SABR are observational; ablation patients are older and frailer, which may partly explain lower overall survival. A randomised comparison with oncological endpoints is lacking.",
+    "nl_regel": "<b>In the Netherlands</b> The Dutch <a href=\"https://richtlijnendatabase.nl/richtlijn/niercelcarcinoom/behandeling/behandeling_niertumoren_4cm_bij_niercelcarcinoom.html\" target=\"_blank\" rel=\"noopener\">renal cell carcinoma guideline</a> lists thermal ablation as a nephron-sparing option alongside partial nephrectomy and active surveillance for tumours up to 4 cm.",
+    "lay": 2,
+    "res_groepen": [
+     {
+      "id": "t1a",
+      "titel": "Small renal tumours (cT1a, up to 4 cm)",
+      "kort": "cT1a",
+      "regels": [
+       {
+        "m": "Cancer-specific survival at 5 years, aged 66 and over",
+        "g": "95%",
+        "b": "Versus 98% after partial nephrectomy; SEER-Medicare, 4310 patients (Talenfeld et al., Ann Intern Med 2018)"
+       },
+       {
+        "m": "Cryoablation, stage I: disease-specific survival at 10 years",
+        "g": "94%",
+        "b": "Prospective, 134 patients, median tumour 2.8 cm (Morkos et al., Radiology 2020)"
+       },
+       {
+        "m": "Microwave, biopsy-proven cT1a: free from progression and metastasis at 2 years",
+        "g": "91.5%",
+        "b": "Cancer-specific survival 100%; 206 patients, median follow-up 27 months (Strasser et al., J Vasc Interv Radiol 2026)"
+       },
+       {
+        "m": "Microwave: local recurrence",
+        "g": "3.2%",
+        "b": "Technical efficacy 96.2%; meta-analysis of 27 studies, 1584 patients (Wu et al., J Endourol 2023)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Cancer-specific survival equal to partial nephrectomy in meta-analyses of observational studies, with more local recurrence but <span class=\"irplus\">fewer complications and a shorter stay</span>.",
+        "o": "Equal cancer-specific survival, lower overall survival after ablation (HR 1.64) in patients who were on average 5.7 years older (Chan et al., Int J Surg 2022). An older meta-analysis found higher cancer-specific mortality (HR 3.84; Rivero et al., J Vasc Interv Radiol 2018), and at 3 to 4 cm it was higher after cryoablation (HR 3.76; Liao et al., Cancer Epidemiol 2019).",
+        "l": "More local recurrence after ablation: OR 3.81 (Li et al., J Robot Surg 2024) and OR 2.96 (Wen et al., Front Oncol 2023); 5-year recurrence-free survival 86.0% versus 95.1% in a weighted Canadian registry (Millan et al., J Urol 2022). For percutaneous ablation of cT1a no significant difference (RR 0.61; Yanagisawa et al., Urol Oncol 2022).",
+        "b": "<span class=\"irplus\">Non-urologic complications 6% versus 29%</span> (Talenfeld et al., Ann Intern Med 2018); stay 2.13 days shorter (Li et al., J Robot Surg 2024). A meta-analysis of 27 studies found no difference in complications or renal function (Yanagisawa et al., Urol Oncol 2022).",
+        "n": "No RCT with oncological endpoints: the randomised NEST feasibility trial (50 patients) measured complications, stay and renal function (Neves et al., Eur Urol 2023). The EAU panel considers all comparative studies prone to bias (Abu-Ghanem et al., Eur Urol Oncol 2020)."
+       },
+       "ablatie|radiotherapie": {
+        "k": "No randomised comparison; observational studies show no difference in local control, and in an Australian model study SABR was more effective and less costly.",
+        "o": "Better overall survival after cryoablation (HR 0.40) and RFA or microwave (HR 0.46) than after SBRT, with SBRT from 2004 to 2015 (Uhlig et al., J Vasc Interv Radiol 2020).",
+        "l": "Freedom from local recurrence at 3 years 91.6% after RFA versus 98.8% after SABR (p=0.733; Yoo et al., Clin Transl Radiat Oncol 2026).",
+        "b": "Annual eGFR decline 1.3 versus 2.1 mL/min/1.73 m2 (Yoo et al., Clin Transl Radiat Oncol 2026). SABR more effective and less costly than RFA and cryoablation, with ablation data taken from the literature (Vargas et al., Int J Radiat Oncol Biol Phys 2025).",
+        "n": "Observational studies and a model study only; SABR patients were older, with larger tumours."
+       }
+      }
+     },
+     {
+      "id": "t1b",
+      "titel": "Larger tumours (cT1b, 4 to 7 cm)",
+      "kort": "cT1b",
+      "regels": [
+       {
+        "m": "Cryoablation cT1b: free from local recurrence at 5 years",
+        "g": "87%",
+        "b": "27 patients with proven renal cell carcinoma who were not surgical candidates (Abdelsalam et al., Cardiovasc Intervent Radiol 2026)"
+       },
+       {
+        "m": "Microwave T1b: local recurrence",
+        "g": "4.2%",
+        "b": "Technical efficacy 85.2%; 208 tumours (Wu et al., J Endourol 2023)"
+       },
+       {
+        "m": "Cryoablation above 3 cm: technical failure",
+        "g": "32%",
+        "b": "57 cryoablations from 2006 to 2016 (Pickersgill et al., J Urol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Less favourable than in cT1a: more local recurrence and, in registries, higher mortality after ablation than after partial nephrectomy.",
+        "o": "5-year cancer-specific mortality 2.5-fold higher after cryoablation (Pecoraro et al., J Urol 2019); 5-year overall survival 59% versus 75%, without recurrence data (Tanas et al., Cardiovasc Intervent Radiol 2026). Cancer-specific survival 91% versus 98% (Andrews et al., Eur Urol 2019).",
+        "l": "Local recurrence 15.2% versus 4.2% against image-guided robotic surgery (Klein et al., Minerva Urol Nephrol 2023); above 3 cm disease-free survival 75% versus 94% (Pickersgill et al., J Urol 2025).",
+        "b": "Stay 1 versus 3 to 4 days (Tanas et al., Cardiovasc Intervent Radiol 2026); against robotic surgery no significant difference in complications or stay (Klein et al., Minerva Urol Nephrol 2023).",
+        "n": "Registries without recurrence data and small matched cohorts; ablation patients were older and frailer."
+       }
+      }
+     },
+     {
+      "id": "solitair",
+      "titel": "Solitary kidney",
+      "kort": "Solitary kidney",
+      "regels": [
+       {
+        "m": "Dialysis-free survival at 5 years",
+        "g": "96%",
+        "b": "Equal to partial nephrectomy; matched, 66 versus 66 (Attawettayanon et al., Ann Surg Oncol 2023)"
+       },
+       {
+        "m": "Cryoablation: eGFR decline in a solitary kidney",
+        "g": "3.27",
+        "b": "mL/min/1.73 m2, not significant, wide interval; meta-analysis of 38 cohort studies (Chlorogiannis et al., J Vasc Interv Radiol 2024)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "<span class=\"irplus\">Much less acute kidney injury</span> than after partial nephrectomy, but more local recurrence in one of two matched studies.",
+        "o": "Cancer-specific survival 96% versus 98% (Attawettayanon et al., Ann Surg Oncol 2023); cancer-specific mortality not different (HR 1.13; Bhindi et al., Eur Urol 2017).",
+        "l": "5-year local recurrence-free survival 74% versus 95%, with 36 of the 66 ablations laparoscopic (Attawettayanon et al., Ann Surg Oncol 2023); with percutaneous cryoablation only, no difference (HR 0.87; Bhindi et al., Eur Urol 2017).",
+        "b": "<span class=\"irplus\">Acute kidney injury 11% versus 61%</span> (Attawettayanon et al., Ann Surg Oncol 2023); complications after weighting 28% versus 29% (Bhindi et al., Eur Urol 2017).",
+        "n": "Two retrospective matched cohorts, one spanning almost five decades."
+       }
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Safety and technique",
+      "kort": "Safety",
+      "regels": [
+       {
+        "m": "Microwave: major complications",
+        "g": "1.0%",
+        "b": "Meta-analysis of 27 studies (Wu et al., J Endourol 2023)"
+       },
+       {
+        "m": "Cryoablation cT1a: local failure",
+        "g": "3.0%",
+        "b": "Of 575 tumours; all in-zone failures with an iceball margin below 5 mm (Borgbjerg et al., J Vasc Interv Radiol 2026)"
+       },
+       {
+        "m": "Microwave under sedation: same-day discharge",
+        "g": "66 of 66",
+        "b": "Mild complications 2.8% (Fisher et al., J Vasc Interv Radiol 2025)"
+       },
+       {
+        "m": "IRE in complex tumours: primary efficacy",
+        "g": "77.5%",
+        "b": "Local control 95.8%; 71 tumours, median RENAL score 9 (Wah et al., CVIR Oncology 2026)"
+       }
+      ],
+      "vgl_sam": {}
+     }
+    ],
+    "vgl_pop": {
+     "europeanurology.com/article/s0302-2838(19)30340-9/abstract": "t1a",
+     "pubmed.ncbi.nlm.nih.gov/34958968": "t1a",
+     "acpjournals.org/doi/10.7326/m17-0585": "t1a",
+     "link.springer.com/article/10.1007/s11701-024-02052-z": "t1a",
+     "thelancet.com/journals/lanonc/article/piis1470-2045(24)00731-9/abstract": "t1a",
+     "pubs.rsna.org/doi/abs/10.1148/radiol.2020192325": "t1a",
+     "pubmed.ncbi.nlm.nih.gov/39078530": "t1a",
+     "pmc.ncbi.nlm.nih.gov/articles/pmc10331136": "t1a",
+     "doi.org/10.1007/s11701-026-03442-1": "t1a",
+     "sciencedirect.com/science/article/abs/pii/s0090429525007460": "t1a",
+     "doi.org/10.1007/s00270-024-03695-z": "t1a",
+     "doi.org/10.3390/cancers16061175": "t1a",
+     "doi.org/10.1016/j.eururo.2023.07.012": "t1a",
+     "doi.org/10.1016/j.urolonc.2022.04.002": "t1a",
+     "doi.org/10.1097/ju.0000000000002798": "t1a",
+     "doi.org/10.1016/j.euros.2022.09.013": "t1a",
+     "doi.org/10.1016/j.euo.2020.02.001": "t1a",
+     "doi.org/10.1148/radiol.2020190919": "t1a",
+     "doi.org/10.1016/j.jvir.2019.11.009": "t1a",
+     "doi.org/10.1016/j.canep.2019.02.016": "t1a",
+     "doi.org/10.1016/j.jvir.2017.08.013": "t1a",
+     "doi.org/10.1007/s00330-018-5660-3": "t1a",
+     "doi.org/10.1148/radiol.2018172960": "t1a",
+     "pubmed.ncbi.nlm.nih.gov/35842025": "t1a",
+     "link.springer.com/article/10.1007/s00270-026-04482-8": "t1a",
+     "doi.org/10.1016/j.jvir.2025.05.032": "t1a",
+     "doi.org/10.1016/j.ctro.2026.101193": "t1a",
+     "doi.org/10.3390/cancers18233827": "t1a",
+     "doi.org/10.1007/s00270-025-04224-2": "t1a",
+     "doi.org/10.1007/s10147-025-02783-5": "t1a",
+     "doi.org/10.1016/j.ijrobp.2025.05.089": "t1a",
+     "doi.org/10.1097/ju.0000000000004524": "t1b",
+     "doi.org/10.23736/s2724-6051.23.05274-6": "t1b",
+     "doi.org/10.1007/s00270-026-04712-z": "t1b",
+     "doi.org/10.1097/ju.0000000000000460": "t1b",
+     "doi.org/10.1245/s10434-023-14646-2": "solitair",
+     "doi.org/10.1016/j.eururo.2017.09.009": "solitair"
     }
    }
   },
