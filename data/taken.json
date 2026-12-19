@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1124,
+  "totaal": 1123,
   "per_prioriteit": {
    "1": 72,
    "2": 799,
-   "3": 253
+   "3": 252
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 92,
    "nl_en_verschil": 15,
    "belasting_invullen": 40,
-   "bron_koppelen": 107,
+   "bron_koppelen": 106,
    "getal_toevoegen": 28,
    "verouderd": 4
   }
@@ -27,8 +27,8 @@
    "wat": "Efficacy and Safety of Selective Internal Radiation Therapy (SIRT) for Liver Metastases in Breast Cancer: An Umbrella Review (Cancers): citeert 3 publicaties van de site, gerandomiseerd of meta-analyse.",
    "doi": "10.3390/cancers18050756",
    "raakt": [
-    "Intra-Arterial Therapies for Liver Metastatic Breast Cancer: A Systema",
     "Hepatectomy, RFA, and Other Liver Directed Therapies for Treatment of ",
+    "Intra-Arterial Therapies for Liver Metastatic Breast Cancer: A Systema",
     "Yttrium-90 radioembolization for unresectable hepatic metastases of br"
    ],
    "lijkt_op": null
@@ -1134,7 +1134,7 @@
    "soort": "getal_herleiden",
    "kaart": "bc-lever",
    "wat": "Resultaatregel: ['7'] staat niet in het abstract van 'Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with l'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
+   "veld": "results[5]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/",
    "uitkomst": "6ccdfac25f"
   },
@@ -1952,8 +1952,8 @@
    "wat": "Thermal Ablation of Breast Cancer Liver Metastases Is Associated with Durable Local Control and Chemotherapy-Free Intervals in Selected Patients (Cancers): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
    "doi": "10.3390/cancers18121997",
    "raakt": [
-    "Stereotactic Radiofrequency Ablation of Breast Cancer Liver Metastases",
-    "Hepatectomy, RFA, and Other Liver Directed Therapies for Treatment of "
+    "Hepatectomy, RFA, and Other Liver Directed Therapies for Treatment of ",
+    "Stereotactic Radiofrequency Ablation of Breast Cancer Liver Metastases"
    ],
    "lijkt_op": {
     "publicatie": "mdpi.com/2072-6694/18/12/1997",
@@ -1969,8 +1969,8 @@
    "doi": "10.3389/fonc.2026.1804977",
    "raakt": [
     "Transarterial chemoembolization (TACE) with mitomycin C and gemcitabin",
-    "Intra-Arterial Therapies for Liver Metastatic Breast Cancer: A Systema",
-    "Hepatectomy, RFA, and Other Liver Directed Therapies for Treatment of "
+    "Hepatectomy, RFA, and Other Liver Directed Therapies for Treatment of ",
+    "Intra-Arterial Therapies for Liver Metastatic Breast Cancer: A Systema"
    ],
    "lijkt_op": null
   },
@@ -10903,20 +10903,12 @@
    "veld": "results[0]"
   },
   {
-   "id": "65972ef631",
+   "id": "a21a13b1bf",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "bc-lever",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De enige directe vergelijking tussen chemo-embolisatie en radio-embolisatie bij deze ziekte (17 tegen 30 patiënten) gaf een mediane overleving van 4,6 maanden n",
-   "veld": "results[6]"
-  },
-  {
-   "id": "1e62d1ba40",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "bc-lever",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Systematische review over alle modaliteiten (Washington et al., Front Oncol 2021), met de expliciete vaststelling dat er geen gerandomiseerde studies werden gev",
-   "veld": "results[8]"
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een kleine directe vergelijking tussen chemo-embolisatie en radio-embolisatie bij deze ziekte (17 tegen 30 patiënten) gaf een mediane overleving van 4,6 maanden",
+   "veld": "results[7]"
   },
   {
    "id": "6677931add",
@@ -10924,7 +10916,7 @@
    "soort": "bron_koppelen",
    "kaart": "bc-lever",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De maatstaf is verschoven: in DESTINY-Breast09 (1157 patiënten) haalde eerstelijns systemische therapie bij HER2-positieve ziekte een mediane progressievrije ov",
-   "veld": "results[9]"
+   "veld": "results[10]"
   },
   {
    "id": "59bef845c3",
