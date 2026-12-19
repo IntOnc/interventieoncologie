@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1123,
+  "totaal": 1120,
   "per_prioriteit": {
    "1": 72,
-   "2": 803,
-   "3": 248
+   "2": 801,
+   "3": 247
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 93,
-   "nl_en_verschil": 17,
+   "nl_en_verschil": 15,
    "belasting_invullen": 40,
    "bron_koppelen": 106,
-   "getal_toevoegen": 25,
+   "getal_toevoegen": 24,
    "verouderd": 4
   }
  },
@@ -10571,22 +10571,6 @@
    "veld": "latest[20]"
   },
   {
-   "id": "ff4615cc49",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tare",
-   "wat": "core[8]: getallen verschillen tussen NL [] en EN ['3'].",
-   "veld": "core[8]"
-  },
-  {
-   "id": "81f6c2b47b",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tare",
-   "wat": "latest[16]: getallen verschillen tussen NL ['1', '2'] en EN [].",
-   "veld": "latest[16]"
-  },
-  {
    "id": "c4c78cb3e7",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -12529,14 +12513,6 @@
    "soort": "getal_toevoegen",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder getal: Vergelijkbare uitkomsten met percutane ablatie versus partiële hepatectomie bij kleine HCC (Chen et al., Ann Surg 2006).",
-   "veld": "results[8]"
-  },
-  {
-   "id": "bf4d1f6497",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "hcc-tare",
-   "wat": "Resultaatregel zonder getal: Doorgaans goed verdragen, met minder post-embolisatiesyndroom dan TACE.",
    "veld": "results[8]"
   },
   {

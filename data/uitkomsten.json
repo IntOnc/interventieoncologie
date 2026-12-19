@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 145,
+  "geen_abstract": 144,
   "bron_onbekend": 106,
-  "zonder_getal": 25,
+  "zonder_getal": 24,
   "niet_herleid": 20,
   "geverifieerd": 47
  },
@@ -1477,11 +1477,11 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "e44c61bd19",
+   "id": "db7a013a98",
    "kaart": "hcc-tare",
    "regel": 0,
-   "tekst_nl": "Radiation segmentectomy bij solitaire HCC: objectieve respons 88% en 3-jaars overleving 87% (LEGACY; Salem et al., Hepatology 2021).",
-   "tekst_en": "Radiation segmentectomy for solitary HCC: objective response 88% and 3-year survival 87% (LEGACY; Salem et al., Hepatology 2021).",
+   "tekst_nl": "Radiation segmentectomy bij solitaire HCC tot 8 cm (mediaan 2,7 cm): objectieve respons 88% en 3-jaars overleving 87% (LEGACY, retrospectief, 162 patiënten; Salem et al., Hepatology 2021).",
+   "tekst_en": "Radiation segmentectomy for solitary HCC up to 8 cm (median 2.7 cm): objective response 88% and 3-year survival 87% (LEGACY, retrospective, 162 patients; Salem et al., Hepatology 2021).",
    "soort": "overleving",
    "tijdstip": [
     "3-jaars"
@@ -1491,6 +1491,8 @@
     "87"
    ],
    "getallen": [
+    "8",
+    "2.7",
     "88",
     "3",
     "87"
@@ -1507,11 +1509,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "5880fa5bbe",
+   "id": "696c2e8c6e",
    "kaart": "hcc-tare",
    "regel": 1,
-   "tekst_nl": "Gepersonaliseerde dosimetrie verhoogt de respons tot ongeveer 71% versus 36% bij standaarddosering (DOSISPHERE-01; Garin et al., Lancet Gastroenterol Hepatol 2021).",
-   "tekst_en": "Personalised dosimetry raises response to about 71% versus 36% with standard dosing (DOSISPHERE-01; Garin et al., Lancet Gastroenterol Hepatol 2021).",
+   "tekst_nl": "Gepersonaliseerde dosimetrie (205 Gy of meer op de indexlaesie) gaf in de gerandomiseerde fase 2-trial DOSISPHERE-01 een objectieve respons van 71% versus 36% bij standaarddosering (28 tegen 28 behandelde patiënten met een tumor van 7 cm of groter; Garin et al., Lancet Gastroenterol Hepatol 2021).",
+   "tekst_en": "Personalised dosimetry (205 Gy or more to the index lesion) gave an objective response of 71% versus 36% with standard dosing in the randomised phase 2 DOSISPHERE-01 trial (28 versus 28 treated patients with a tumour of 7 cm or larger; Garin et al., Lancet Gastroenterol Hepatol 2021).",
    "soort": "respons",
    "tijdstip": [],
    "kerngetallen": [
@@ -1519,6 +1521,8 @@
     "36"
    ],
    "getallen": [
+    "205",
+    "2",
     "71",
     "36"
    ],
@@ -1558,32 +1562,38 @@
    "status": "geverifieerd"
   },
   {
-   "id": "9e1d3ccd80",
+   "id": "71a63274ef",
    "kaart": "hcc-tare",
    "regel": 3,
-   "tekst_nl": "Bij BCLC A/B: mediane overleving 30,2 versus 15,6 maanden voor TARE versus DEB-TACE (TRACE; Dhondt et al., Radiology 2022). Een meta-analyse van 25 overwegend observationele studies (8146 patienten) vond geen verschil in totale overleving tussen TARE en TACE (HR 0,99; Gogna et al., Cancers 2026).",
-   "tekst_en": "For BCLC A/B: median survival 30.2 versus 15.6 months for TARE versus DEB-TACE (TRACE; Dhondt et al., Radiology 2022). A meta-analysis of 25 mostly observational studies (8146 patients) found no difference in overall survival between TARE and TACE (HR 0.99; Gogna et al., Cancers 2026).",
+   "tekst_nl": "In het prospectieve Franse PROACTIF-cohort (989 patiënten, 57,9% BCLC C) was de mediane totale overleving 21,8 maanden, met 16,8 maanden bij een dosis op de indexlaesie onder 200 Gy tegen 26,0 maanden bij 200 Gy of meer (p<0,001); 10,7% werd daarna curatief geopereerd (Guiu et al., EClinicalMedicine 2026).",
+   "tekst_en": "In the prospective French PROACTIF cohort (989 patients, 57.9% BCLC C), median overall survival was 21.8 months, with 16.8 months at an index lesion dose below 200 Gy versus 26.0 months at 200 Gy or more (p<0.001); 10.7% subsequently underwent curative-intent surgery (Guiu et al., EClinicalMedicine 2026).",
    "soort": "overleving",
    "tijdstip": [
-    "15,6 maanden"
+    "21,8 maanden",
+    "16,8 maanden",
+    "26,0 maanden"
    ],
    "kerngetallen": [
-    "30.2",
-    "15.6"
+    "21.8"
    ],
    "getallen": [
-    "30.2",
-    "15.6",
-    "25",
-    "8146"
+    "989",
+    "57.9",
+    "21.8",
+    "16.8",
+    "200",
+    "26",
+    "200",
+    "0001",
+    "10.7"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3390/cancers18121985",
-    "url": "https://doi.org/10.3390/cancers18121985",
-    "titel": "Transarterial Chemoembolization Versus Transarterial Radioembolization in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis of Real-World and Clinical Trial Evidence",
+    "sleutel": "doi.org/10.1016/j.eclinm.2026.103884",
+    "url": "https://doi.org/10.1016/j.eclinm.2026.103884",
+    "titel": "Effectiveness and safety of selective internal radiation therapy using yttrium-90 glass microspheres for hepatocellular carcinoma: real-world results from the multi-center prospective PROACTIF cohort of 989 patients",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": 8146
+    "opzet": "prosp",
+    "n": 989
    },
    "status": "geen_abstract"
   },
@@ -1618,34 +1628,9 @@
    "status": "geen_abstract"
   },
   {
-   "id": "c27da2c685",
-   "kaart": "hcc-tare",
-   "regel": 5,
-   "tekst_nl": "Bij segmentele of lobaire portaveneuze tumortrombose (Vp1 tot 3) wees een multicentrische retrospectieve studie met weging en matching op langere overleving met TARE dan met atezolizumab plus bevacizumab (HR 0,36), zonder significant verschil bij Vp4 en met vergelijkbare progressievrije overleving (Park et al., Diagn Interv Imaging 2025).",
-   "tekst_en": "In segmental or lobar portal vein tumour thrombosis (Vp1 to 3), a multicentre retrospective study with weighting and matching suggested longer survival with TARE than with atezolizumab plus bevacizumab (HR 0.36), with no significant difference in Vp4 and similar progression-free survival (Park et al., Diagn Interv Imaging 2025).",
-   "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [
-    "0.36"
-   ],
-   "getallen": [
-    "3",
-    "0.36"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.diii.2025.09.002",
-    "url": "https://doi.org/10.1016/j.diii.2025.09.002",
-    "titel": "Transarterial radioembolization versus atezolizumab-bevacizumab for the treatment of hepatocellular carcinoma with portal vein tumor thrombosis",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 213
-   },
-   "status": "geen_abstract"
-  },
-  {
    "id": "ce77ffa3eb",
    "kaart": "hcc-tare",
-   "regel": 6,
+   "regel": 5,
    "tekst_nl": "Combinatie met immuuncheckpointremmers: in een enkelarmige meta-analyse van 7 studies (184 patienten) gepoolde objectieve respons 58,08% en mediane totale overleving 20,43 maanden, met graad 3 tot 4 bijwerkingen bij 16,17%; zonder vergelijkingsarm (Mariussi et al., Dig Dis Sci 2025).",
    "tekst_en": "Combination with immune checkpoint inhibitors: in a single-arm meta-analysis of 7 studies (184 patients) pooled objective response 58.08% and median overall survival 20.43 months, with grade 3 to 4 adverse events in 16.17%; without a comparison arm (Mariussi et al., Dig Dis Sci 2025).",
    "soort": "veiligheid",
@@ -1677,7 +1662,7 @@
   {
    "id": "f8be0767a3",
    "kaart": "hcc-tare",
-   "regel": 7,
+   "regel": 6,
    "tekst_nl": "Toevoeging van microbubbel-radiosensitisatie (UTMD) aan TARE gaf in een gerandomiseerde fase 2-studie (n=98) meer complete of partiele respons (96% versus 66%, p=0,01) en langere overleving (HR 0,51; p=0,03), zonder verschil in veiligheid (Wessner et al., Radiology 2025).",
    "tekst_en": "Adding microbubble radiosensitisation (UTMD) to TARE gave more complete or partial responses in a randomised phase 2 trial (n=98) (96% versus 66%, p=0.01) and longer survival (HR 0.51; p=0.03), with no difference in safety (Wessner et al., Radiology 2025).",
    "soort": "overleving",
@@ -1704,18 +1689,6 @@
     "n": 98
    },
    "status": "geen_abstract"
-  },
-  {
-   "id": "681120b673",
-   "kaart": "hcc-tare",
-   "regel": 8,
-   "tekst_nl": "Doorgaans goed verdragen, met minder post-embolisatiesyndroom dan TACE.",
-   "tekst_en": "Generally well tolerated, with less post-embolisation syndrome than TACE.",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
   },
   {
    "id": "a6e5325f61",
