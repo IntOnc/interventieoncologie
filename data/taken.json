@@ -1,19 +1,19 @@
 {
- "bijgewerkt": "2026-12-18",
+ "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1134,
+  "totaal": 1135,
   "per_prioriteit": {
    "1": 72,
    "2": 800,
-   "3": 262
+   "3": 263
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 91,
    "nl_en_verschil": 17,
    "belasting_invullen": 40,
-   "bron_koppelen": 105,
+   "bron_koppelen": 106,
    "getal_toevoegen": 33,
    "verouderd": 10
   }
@@ -11355,6 +11355,14 @@
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%",
    "veld": "results[11]"
+  },
+  {
+   "id": "de40452f7b",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Leverabces na TACE (meta-analyse van 32 overwegend observationele studies, 254.408 patiënten met HCC of levermetastasen): gepoolde incidentie 0,54%, gedaald van",
+   "veld": "results[4]"
   },
   {
    "id": "ca1ab45745",

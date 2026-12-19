@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18",
+ "bijgewerkt": "2026-12-19",
  "uitleg": "Geleerd uit pipeline/gezien.json. De ophaalronde weegt tijdschriften met minstens 15 besluiten: nooit opgenomen telt zwaar af, vaak opgenomen telt op. schrap_kandidaten: bladen die de verkenningsronde kan voorstellen om te schrappen.",
  "tijdschrift": {
   "2072-6694": {
@@ -29,8 +29,8 @@
   "2168-8184": {
    "naam": "Cureus",
    "opgenomen": 1,
-   "beoordeeld": 13,
-   "aandeel": 0.08
+   "beoordeeld": 14,
+   "aandeel": 0.07
   },
   "1051-0443": {
    "naam": "Journal of Vascular and Interventional Radiology",
@@ -86,6 +86,12 @@
    "beoordeeld": 5,
    "aandeel": 0.2
   },
+  "1998-4138": {
+   "naam": "J Cancer Res Ther",
+   "opgenomen": 0,
+   "beoordeeld": 5,
+   "aandeel": 0.0
+  },
   "1863-2491": {
    "naam": "J Robot Surg",
    "opgenomen": 1,
@@ -115,12 +121,6 @@
    "opgenomen": 4,
    "beoordeeld": 4,
    "aandeel": 1.0
-  },
-  "1998-4138": {
-   "naam": "J Cancer Res Ther",
-   "opgenomen": 0,
-   "beoordeeld": 4,
-   "aandeel": 0.0
   },
   "1718-7729": {
    "naam": "Curr Oncol",
@@ -415,6 +415,12 @@
    "opgenomen": 1,
    "beoordeeld": 2,
    "aandeel": 0.5
+  },
+  "1471-2482": {
+   "naam": "BMC Surg",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
   },
   "3059-2003": {
    "naam": "CVIR Oncology",
@@ -892,12 +898,6 @@
   },
   "2397-9070": {
    "naam": "JGH Open",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "1471-2482": {
-   "naam": "BMC Surg",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -1537,12 +1537,24 @@
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
+  },
+  "1534-3081": {
+   "naam": "Curr Pain Headache Rep",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1432-1750": {
+   "naam": "Lung",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
   }
  },
  "groep": {
   "pubmed": {
    "opgenomen": 45,
-   "beoordeeld": 349,
+   "beoordeeld": 354,
    "aandeel": 0.13
   },
   "groep_b": {
@@ -1569,7 +1581,7 @@
  "route": {
   "pubmed": {
    "opgenomen": 76,
-   "beoordeeld": 477,
+   "beoordeeld": 482,
    "aandeel": 0.16
   },
   "tijdschrift": {
@@ -1585,13 +1597,13 @@
  },
  "afwijsredenen": {
   "zwak bewijs: retrospectief single-center": 8,
+  "geen kaart: preoperatieve embolisatie va": 6,
   "geen kaart: bronchiale arteriele chemo-e": 6,
   "narratieve review": 4,
   "geen getallen: congresabstract zonder ab": 4,
   "zwak bewijs: single-center retrospectief": 4,
   "narratieve review (screening foutief als": 4,
   "biomarker": 3,
-  "geen kaart: preoperatieve embolisatie va": 3,
   "geen kaart: focale ire bij prostaatcarci": 3,
   "bibliometrische analyse, geen klinische ": 3,
   "benigne": 2,

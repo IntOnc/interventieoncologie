@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18",
+ "bijgewerkt": "2026-12-19",
  "uitleg": "publicaties: per publicatie de kaarten, welke site-publicaties zij citeert en door welke zij geciteerd wordt, en welke resultaatregels (data/uitkomsten.json) erop steunen. gewicht = hoe dragend een publicatie is voor de site. richtlijnen: op welke site-publicaties een richtlijn steunt. trials: kaarten en publicaties per NCT.",
  "publicaties": {
   "doi.org/10.1016/s1470-2045(24)00660-0": {
@@ -3226,6 +3226,21 @@
    "regels": [],
    "gewicht": 0
   },
+  "doi.org/10.21037/qims-24-1166": {
+   "titel": "Evolution of transarterial chemoembolization-related liver abscess over time: a systematic review and meta-analysis",
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.21037/qims-24-1166",
+   "openalex": null,
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "clinicaltrials.gov/study/nct04803994": {
    "titel": "ABC-HCC: Atezolizumab Plus Bevacizumab Versus Transarterial Chemoembolization in Intermediate-Stage Hepatocellular Carcinoma",
    "kaarten": [
@@ -6210,6 +6225,21 @@
     "guides"
    ],
    "doi": "10.1007/s00270-020-02432-6",
+   "openalex": null,
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1053/j.semtcvs.2024.10.004": {
+   "titel": "Treatment Selection for the High-Risk Patient with Stage I Non-Small Cell Lung Cancer: Sublobar Resection, Stereotactic Ablative Radiotherapy or Image-Guided Thermal Ablation?",
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "lijsten": [
+    "guides"
+   ],
+   "doi": "10.1053/j.semtcvs.2024.10.004",
    "openalex": null,
    "citeert": [],
    "geciteerd_door": [],
