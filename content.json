@@ -11749,7 +11749,7 @@
     ],
     "lim": [
      "Boven 3 cm en bij multifocaliteit nemen lokaal recidief en mortaliteit toe.",
-     "iCCA groeit vaak infiltratief, wat een adequate ablatiemarge lastig maakt.",
+     "iCCA groeit vaak infiltratief, wat een adequate ablatiemarge lastig maakt; in een gematcht cohort verklaarde de marge 34,5% van het verschil in ziektevrije overleving met resectie, en bij een marge van ten minste 5 mm verdween dat verschil (Pang et al., EClinicalMedicine 2024).",
      "De evidence is observationeel (cohorten en meta-analyses), zonder gerandomiseerde vergelijking met resectie.",
      "Perihilaire ligging en nabijheid van galwegen verhogen het risico.",
      "Ablatie behandelt de lokale laesie; systemische therapie blijft vaak nodig."
@@ -11877,6 +11877,21 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Microwave ablation versus liver resection for primary intrahepatic cholangiocarcinoma within Milan criteria: a long-term multicenter cohort study",
+      "EClinicalMedicine · 2024",
+      "https://doi.org/10.1016/j.eclinm.2023.102336",
+      "<b>Opzet:</b> multicentrisch cohort uit tien tertiaire ziekenhuizen (2009 tot 2022) bij primair intrahepatisch cholangiocarcinoom binnen de Milaan-criteria: 221 patiënten kregen microgolfablatie (MWA) en 723 leverresectie, vergeleken na propensity score matching (203 tegen 588), met een mediane follow-up van 4,7 jaar. <b>Resultaten:</b> de totale overleving was gelijk, met een 5-jaarsoverleving van 44,8% na MWA tegen 40,4% na resectie (HR 0,96; 95% BI 0,71-1,29). De 5-jaars ziektevrije overleving na MWA steeg van 17,1% (2009 tot 2016) naar 37,3% (2017 tot 2022), vergelijkbaar met 40,8% na resectie (p=0,129), terwijl het aandeel ablatiemarges van ten minste 5 mm steeg van 25% naar 61%. De marge verklaarde 34,5% van het verschil in ziektevrije overleving; bij marges van ten minste 5 mm aan beide kanten was die gelijk (HR 0,83; 95% BI 0,52-1,32). <b>Kanttekening:</b> niet gerandomiseerd en uit expertcentra, dus restselectie is niet uit te sluiten; de gelijke ziektevrije overleving geldt alleen voor het recente tijdvak en bij een marge van ten minste 5 mm. Zelfde tien-ziekenhuizencohort als Pang et al. (Radiology 2026), daar bij recidief.",
+      202401,
+      "Pang et al.",
+      {
+       "d": "retro",
+       "n": 944,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "latest": [
@@ -11920,6 +11935,20 @@
        "cmp": 1,
        "t": "A"
       }
+     ],
+     [
+      "Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable intrahepatic cholangiocarcinoma: a propensity score matching analysis",
+      "Expert Review of Gastroenterology & Hepatology · 2021",
+      "https://doi.org/10.1080/17474124.2022.2021067",
+      "<b>Opzet:</b> retrospectieve studie bij 189 patiënten met niet-resectabel intrahepatisch cholangiocarcinoom: 55 kregen thermale ablatie plus chemotherapie en 134 chemotherapie alleen als eerste behandeling, vergeleken na 1:1 propensity score matching. <b>Resultaten:</b> de mediane overleving was 16,3 tegen 6,1 maanden en na matching 15,2 tegen 8,0 maanden (p=0,009); de behandeling was in multivariabele analyse een onafhankelijke factor voor overleving. <b>Kanttekening:</b> wie voor ablatie in aanmerking kwam had vermoedelijk minder tumorlast, en matching corrigeert alleen voor gemeten factoren; het aantal gematchte paren en de chemotherapieschema's staan niet in het abstract. Het verschil kan dus deels selectie zijn.",
+      202112,
+      "Yan et al.",
+      {
+       "d": "retro",
+       "n": 189,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -11938,7 +11967,10 @@
       190001
      ]
     ],
-    "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. De auteurs verklaren geen belangenconflicten. Volgende herziening jan 2027."
+    "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. De auteurs verklaren geen belangenconflicten. Volgende herziening jan 2027.",
+    "vgl_sam": {
+     "ablatie|chirurgie": "Gerandomiseerde vergelijkingen ontbreken; de gecorrigeerde cohorten geven een tegenstrijdig beeld. In het grootste gematchte cohort (944 patiënten, tien ziekenhuizen, binnen de Milaan-criteria) was de <span class=\"irplus\">5-jaarsoverleving na microgolfablatie gelijk aan die na resectie (44,8% tegen 40,4%; HR 0,96)</span>, en de ziektevrije overleving bij een ablatiemarge van ten minste 5 mm (Pang et al., EClinicalMedicine 2024). Bij recidief na resectie was de overleving na microgolfablatie vergelijkbaar met herhaalde resectie (HR 0,89), met <span class=\"irplus\">minder complicaties boven Clavien-Dindo graad II (5,5% tegen 31,3%) en een kortere opname</span> (Pang et al., Radiology 2026). Daartegenover gaf resectie in de Amerikaanse SEER-database, na weging, een betere 5-jaarsoverleving dan RFA (61,5% tegen 23,9%) (Xiang et al., Front Oncol 2020). In de NCDB bij tumoren kleiner dan 3 cm was het verschil in mediane overleving niet significant (50,5 tegen 39,5 maanden; p=0,14) (Masoud et al., Ann Surg Oncol 2023). Registers missen marge en techniek; in beide richtingen kan selectie meespelen."
+    }
    },
    "en": {
     "crumb": "Interventional oncology · Liver · CCA",
@@ -11962,7 +11994,7 @@
     ],
     "lim": [
      "Above 3 cm and with multifocality, local recurrence and mortality rise.",
-     "iCCA often grows infiltratively, making an adequate ablation margin difficult.",
+     "iCCA often grows infiltratively, making an adequate ablation margin difficult; in a matched cohort the margin explained 34.5% of the difference in disease-free survival with resection, and with a margin of at least 5 mm that difference disappeared (Pang et al., EClinicalMedicine 2024).",
      "The evidence is observational (cohorts and meta-analyses), without a randomised comparison with resection.",
      "Perihilar location and proximity to bile ducts raise the risk.",
      "Ablation treats the local lesion; systemic therapy often remains necessary."
@@ -12090,6 +12122,21 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Microwave ablation versus liver resection for primary intrahepatic cholangiocarcinoma within Milan criteria: a long-term multicenter cohort study",
+      "EClinicalMedicine · 2024",
+      "https://doi.org/10.1016/j.eclinm.2023.102336",
+      "<b>Design:</b> multicentre cohort from ten tertiary hospitals (2009 to 2022) of primary intrahepatic cholangiocarcinoma within the Milan criteria: 221 patients underwent microwave ablation (MWA) and 723 liver resection, compared after propensity score matching (203 versus 588), with a median follow-up of 4.7 years. <b>Results:</b> overall survival was equal, with 5-year survival of 44.8% after MWA versus 40.4% after resection (HR 0.96; 95% CI 0.71-1.29). Five-year disease-free survival after MWA rose from 17.1% (2009 to 2016) to 37.3% (2017 to 2022), comparable to 40.8% after resection (p=0.129), while the share of ablation margins of at least 5 mm rose from 25% to 61%. The margin explained 34.5% of the difference in disease-free survival; with margins of at least 5 mm on both sides it was equal (HR 0.83; 95% CI 0.52-1.32). <b>Caveat:</b> not randomised and from expert centres, so residual selection cannot be excluded; equal disease-free survival applies only to the recent period and with a margin of at least 5 mm. Same ten-hospital cohort as Pang et al. (Radiology 2026), there in recurrence.",
+      202401,
+      "Pang et al.",
+      {
+       "d": "retro",
+       "n": 944,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "latest": [
@@ -12133,6 +12180,20 @@
        "cmp": 1,
        "t": "A"
       }
+     ],
+     [
+      "Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable intrahepatic cholangiocarcinoma: a propensity score matching analysis",
+      "Expert Review of Gastroenterology & Hepatology · 2021",
+      "https://doi.org/10.1080/17474124.2022.2021067",
+      "<b>Design:</b> retrospective study of 189 patients with unresectable intrahepatic cholangiocarcinoma: 55 received thermal ablation plus chemotherapy and 134 chemotherapy alone as initial treatment, compared after 1:1 propensity score matching. <b>Results:</b> median overall survival was 16.3 versus 6.1 months and after matching 15.2 versus 8.0 months (p=0.009); treatment was an independent factor for survival in multivariable analysis. <b>Caveat:</b> patients eligible for ablation probably had less tumour burden, and matching adjusts only for measured factors; the number of matched pairs and the chemotherapy regimens are not given in the abstract. Part of the difference may therefore be selection.",
+      202112,
+      "Yan et al.",
+      {
+       "d": "retro",
+       "n": 189,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -12151,7 +12212,10 @@
       190001
      ]
     ],
-    "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027."
+    "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027.",
+    "vgl_sam": {
+     "ablatie|chirurgie": "Randomised comparisons are lacking; the adjusted cohorts give a conflicting picture. In the largest matched cohort (944 patients, ten hospitals, within the Milan criteria) <span class=\"irplus\">5-year survival after microwave ablation equalled that after resection (44.8% versus 40.4%; HR 0.96)</span>, as did disease-free survival with an ablation margin of at least 5 mm (Pang et al., EClinicalMedicine 2024). For recurrence after resection, survival after microwave ablation was comparable to repeat resection (HR 0.89), with <span class=\"irplus\">fewer complications above Clavien-Dindo grade II (5.5% versus 31.3%) and a shorter hospital stay</span> (Pang et al., Radiology 2026). In contrast, in the US SEER database resection gave better 5-year survival than RFA after weighting (61.5% versus 23.9%) (Xiang et al., Front Oncol 2020). In the NCDB, for tumours smaller than 3 cm, the difference in median survival was not significant (50.5 versus 39.5 months; p=0.14) (Masoud et al., Ann Surg Oncol 2023). Registries lack margin and technique data; selection may play a role in both directions."
+    }
    }
   },
   "cca-arterieel": {
