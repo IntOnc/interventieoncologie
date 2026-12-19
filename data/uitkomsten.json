@@ -3,9 +3,9 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 56,
-  "bron_onbekend": 84,
+  "bron_onbekend": 74,
   "zonder_getal": 15,
-  "geverifieerd": 108,
+  "geverifieerd": 102,
   "niet_herleid": 48
  },
  "records": [
@@ -4802,515 +4802,108 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "eac84f91fe",
+   "id": "25ce64cb9e",
    "kaart": "thyroid-ablatie",
    "regel": 0,
-   "tekst_nl": "Cohort van 1613 patiënten met 1834 T1N0M0-tumoren, gemiddelde follow-up 58,5 maanden: complete verdwijning bij 85,3%, lokale progressie bij 4,3% (recidief 2,6%, persistentie 1,7%), complicaties bij 2,0% waarvan 0,4% majeur; ziektevrije overleving 98,0%, 96,7%, 96,0% en 95,7% op 1, 3, 5 en 8 jaar (JAMA Surgery 2024).",
-   "tekst_en": "Cohort of 1613 patients with 1834 T1N0M0 tumours, mean follow-up 58.5 months: complete disappearance in 85.3%, local progression in 4.3% (recurrence 2.6%, persistence 1.7%), complications in 2.0% of which 0.4% major; disease-free survival 98.0%, 96.7%, 96.0% and 95.7% at 1, 3, 5 and 8 years (JAMA Surgery 2024).",
-   "soort": "veiligheid",
+   "tekst_nl": "Lokale controle: ziektevrije overleving 95,7% na 8 jaar in een RFA-cohort van 1613 patiënten (JAMA Surg 2024) en 93,9% na 10 jaar bij 179 patiënten (JAMA Otolaryngol Head Neck Surg 2024); lokaal recidief na 5 jaar 2% (Li et al., Acad Radiol 2025).",
+   "tekst_en": "Local control: disease-free survival 95.7% at 8 years in an RFA cohort of 1613 patients (JAMA Surg 2024) and 93.9% at 10 years in 179 patients (JAMA Otolaryngol Head Neck Surg 2024); local recurrence at 5 years 2% (Li et al., Acad Radiol 2025).",
+   "soort": "lokale_controle",
    "tijdstip": [
-    "58,5 maanden",
-    "8 jaar"
+    "8 jaar",
+    "10 jaar",
+    "5 jaar"
    ],
-   "kerngetallen": [
-    "85.3",
-    "4.3",
-    "2"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "1613",
-    "1834",
-    "58.5",
-    "85.3",
-    "4.3",
-    "2.6",
-    "1.7",
-    "2",
-    "0.4",
-    "98",
-    "96.7",
-    "96",
     "95.7",
-    "1",
-    "3",
+    "8",
+    "1613",
+    "93.9",
+    "10",
+    "179",
     "5",
-    "8"
+    "2"
    ],
    "status": "bron_onbekend"
   },
   {
-   "id": "cd0896f556",
+   "id": "68bd3fce6a",
    "kaart": "thyroid-ablatie",
    "regel": 1,
-   "tekst_nl": "Risicofactoren in dat cohort: subcapsulaire ligging binnen 2 mm van kapsel of trachea (HR 3,36; 95% BI 2,02-5,59; p&lt;0,001) en multifocaliteit (HR 2,27; 95% BI 1,30-3,96; p=0,004).",
-   "tekst_en": "Risk factors in that cohort: subcapsular location within 2 mm of capsule or trachea (HR 3.36; 95% CI 2.02-5.59; p&lt;0.001) and multifocality (HR 2.27; 95% CI 1.30-3.96; p=0.004).",
+   "tekst_nl": "T1a tegen T1b: complete verdwijning 99,4% tegen 71,4% (JAMA Otolaryngol Head Neck Surg 2024); in een meta-analyse van 9787 tumoren 89,2% tegen 58,8% (Korean J Radiol 2026).",
+   "tekst_en": "T1a versus T1b: complete disappearance 99.4% versus 71.4% (JAMA Otolaryngol Head Neck Surg 2024); in a meta-analysis of 9787 tumours 89.2% versus 58.8% (Korean J Radiol 2026).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "99.4",
+    "71.4",
+    "9787",
+    "89.2",
+    "58.8"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "6e41ecf01e",
+   "kaart": "thyroid-ablatie",
+   "regel": 2,
+   "tekst_nl": "Kandidaten voor active surveillance: cumulatieve progressie 3,1% na mediaan 30 maanden bij 100 patiënten, prospectief en zonder controlegroep (Thyroid 2024).",
+   "tekst_en": "Candidates for active surveillance: cumulative progression 3.1% after a median of 30 months in 100 patients, prospective and without a control group (Thyroid 2024).",
+   "soort": "overig",
+   "tijdstip": [
+    "30 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "3.1",
+    "30",
+    "100"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "da8adf00fa",
+   "kaart": "thyroid-ablatie",
+   "regel": 3,
+   "tekst_nl": "Risicofactoren: subcapsulaire ligging binnen 2 mm (HR 3,36) en multifocaliteit (HR 2,27) (JAMA Surg 2024); in een multicentrisch microcarcinoomcohort was subcapsulaire ligging geen risicofactor (HR 1,3; Jing et al., Int J Hyperthermia 2026).",
+   "tekst_en": "Risk factors: subcapsular location within 2 mm (HR 3.36) and multifocality (HR 2.27) (JAMA Surg 2024); in a multicentre microcarcinoma cohort subcapsular location was not a risk factor (HR 1.3; Jing et al., Int J Hyperthermia 2026).",
    "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
     "2",
     "3.36",
-    "95",
-    "2.02",
-    "5.59",
-    "0001",
-    "2.27",
-    "95",
-    "1.3",
-    "3.96",
-    "0004"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "092a318ac0",
-   "kaart": "thyroid-ablatie",
-   "regel": 2,
-   "tekst_nl": "Bij subcapsulaire microcarcinomen spreken twee retrospectieve multicentrische cohorten dat risico tegen: subcapsulaire ligging was geen onafhankelijke risicofactor (HR 1,3; 95% BI 0,5 tot 3,5; p=0,59; 209 subcapsulaire tegen 288 intraparenchymale tumoren) (Int J Hyperthermia 2026). Tegenover lobectomie (519 gematchte paren, mediane follow-up 60,1 maanden) was de progressie 4,0% tegen 2,7% en de 5-jaars progressievrije overleving 95,8% tegen 97,2% (niet significant), met minder complicaties na ablatie (0,4% tegen 2,1%; p=0,01) (Endocr Pract 2026).",
-   "tekst_en": "In subcapsular microcarcinoma, two retrospective multicentre cohorts contradict that risk: subcapsular location was not an independent risk factor (HR 1.3; 95% CI 0.5 to 3.5; p=0.59; 209 subcapsular versus 288 intraparenchymal tumours) (Int J Hyperthermia 2026). Against lobectomy (519 matched pairs, median follow-up 60.1 months), progression was 4.0% versus 2.7% and 5-year progression-free survival 95.8% versus 97.2% (not significant), with fewer complications after ablation (0.4% versus 2.1%; p=0.01) (Endocr Pract 2026).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "60,1 maanden",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "0.4",
-    "2.1"
-   ],
-   "getallen": [
-    "1.3",
-    "95",
-    "0.5",
-    "3.5",
-    "0.59",
-    "209",
-    "288",
-    "519",
-    "60.1",
-    "4",
-    "2.7",
-    "5",
-    "95.8",
-    "97.2",
-    "0.4",
-    "2.1",
-    "0.01"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "63151eb6ea",
-   "kaart": "thyroid-ablatie",
-   "regel": 3,
-   "tekst_nl": "Tegenover lobectomie bij solitair microcarcinoom met de langste follow-up (retrospectief, vier centra, 1021 patiënten, propensity-gematcht, mediaan 96,5 maanden): ziekteprogressie 4,7% tegen 3,4% (p=0,307) en ziektevrije overleving 95,5% tegen 97,1% (p=0,246), niet significant verschillend, met minder complicaties na ablatie (0,7% tegen 5,2%; p&lt;0,001) en een mediane opname van 0 tegen 4,0 dagen (Yan et al., Int J Surg 2024).",
-   "tekst_en": "Against lobectomy in solitary microcarcinoma with the longest follow-up (retrospective, four centres, 1021 patients, propensity-matched, median 96.5 months): disease progression 4.7% versus 3.4% (p=0.307) and disease-free survival 95.5% versus 97.1% (p=0.246), not significantly different, with fewer complications after ablation (0.7% versus 5.2%; p&lt;0.001) and a median hospital stay of 0 versus 4.0 days (Yan et al., Int J Surg 2024).",
-   "soort": "opname",
-   "tijdstip": [
-    "96,5 maanden",
-    "4,0 dagen"
-   ],
-   "kerngetallen": [
-    "4.7",
-    "3.4",
-    "0.7",
-    "5.2"
-   ],
-   "getallen": [
-    "1021",
-    "96.5",
-    "4.7",
-    "3.4",
-    "0307",
-    "95.5",
-    "97.1",
-    "0246",
-    "0.7",
-    "5.2",
-    "0001",
-    "0",
-    "4"
+    "2.27"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1001/jamaoto.2024.3229",
-    "url": "https://doi.org/10.1001/jamaoto.2024.3229",
-    "titel": "Thermal Ablation for Papillary Thyroid Carcinoma",
+    "sleutel": "link.springer.com/article/10.1007/s00330-024-11326-x",
+    "url": "https://link.springer.com/article/10.1007/s00330-024-11326-x",
+    "titel": "Multicenter study of thermal ablation versus partial thyroidectomy for paratracheal papillary thyroid microcarcinoma",
     "lijst": "core",
-    "opzet": null,
-    "n": null
+    "opzet": "retro",
+    "n": 236
    },
    "niet_in_abstract": [
-    "0.7",
-    "3.4",
-    "4.7",
-    "5.2"
+    "2.27",
+    "3.36"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "a3d13e52b7",
+   "id": "8d106195ba",
    "kaart": "thyroid-ablatie",
    "regel": 4,
-   "tekst_nl": "Tienjaarsdata (179 patiënten, gemiddelde follow-up 120,8 maanden): progressie bij 6,1%, ziektevrije overleving 93,9%, technisch succes 100% en tumorverdwijning 97,2%; verdwijning 99,4% bij T1a tegen 71,4% bij T1b; tijdelijke hoarseness bij 0,6% (JAMA Otolaryngol Head Neck Surg 2024).",
-   "tekst_en": "Ten-year data (179 patients, mean follow-up 120.8 months): progression in 6.1%, disease-free survival 93.9%, technical success 100% and tumour disappearance 97.2%; disappearance 99.4% in T1a versus 71.4% in T1b; transient hoarseness in 0.6% (JAMA Otolaryngol Head Neck Surg 2024).",
-   "soort": "overleving",
-   "tijdstip": [
-    "120,8 maanden"
-   ],
-   "kerngetallen": [
-    "6.1",
-    "93.9",
-    "99.4",
-    "71.4"
-   ],
-   "getallen": [
-    "179",
-    "120.8",
-    "6.1",
-    "93.9",
-    "100",
-    "97.2",
-    "99.4",
-    "71.4",
-    "0.6"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "5aa756a5e8",
-   "kaart": "thyroid-ablatie",
-   "regel": 5,
-   "tekst_nl": "Prospectieve studie bij patiënten die active surveillance verkozen boven chirurgie (100 RFA-patiënten van 60 jaar of jonger met unifocaal microcarcinoom, mediane follow-up 30 maanden): verdwijning 95,9%, cumulatieve progressie 3,1% (95% BI 0,6 tot 9,0), geen majeure complicaties, en betere psychologische (p=0,002) en sociale (p=0,005) kwaliteit van leven; zonder controlegroep (Lee et al., Thyroid 2024).",
-   "tekst_en": "Prospective trial in patients who favoured active surveillance over surgery (100 RFA patients aged 60 years or younger with unifocal microcarcinoma, median follow-up 30 months): disappearance 95.9%, cumulative progression 3.1% (95% CI 0.6 to 9.0), no major complications, and better psychological (p=0.002) and social (p=0.005) quality of life; without a control group (Lee et al., Thyroid 2024).",
+   "tekst_nl": "Recidief in de hals: verdwijning van de klier 87,6% na microwave tot 58,4% na ethanol, indirect vergeleken (Toraih et al., Surg Oncol 2024); majeure complicaties 4,0%, bij centrale klieren 12,0% (Zhang et al., Front Endocrinol 2022).",
+   "tekst_en": "Recurrence in the neck: node disappearance 87.6% after microwave to 58.4% after ethanol, compared indirectly (Toraih et al., Surg Oncol 2024); major complications 4.0%, 12.0% for central nodes (Zhang et al., Front Endocrinol 2022).",
    "soort": "veiligheid",
-   "tijdstip": [
-    "60 jaar",
-    "30 maanden"
-   ],
-   "kerngetallen": [
-    "95.9",
-    "3.1"
-   ],
-   "getallen": [
-    "100",
-    "60",
-    "30",
-    "95.9",
-    "3.1",
-    "95",
-    "0.6",
-    "9",
-    "0002",
-    "0005"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1089/thy.2024.0098",
-    "url": "https://doi.org/10.1089/thy.2024.0098",
-    "titel": "A Prospective Clinical Trial of Radiofrequency Ablation in Patients with Low-Risk Unifocal Papillary Thyroid Microcarcinoma Favoring Active Surveillance Over Surgery",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 100
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "583758ff58",
-   "kaart": "thyroid-ablatie",
-   "regel": 6,
-   "tekst_nl": "Prospectief multicentrisch onderzoek met microwave (461 deelnemers) toonde geen verschil in uitkomst tussen tumoren met en zonder echografische kapselinvasie: complete verdwijning 39% in beide groepen, progressie 2% tegen 1%, complicaties 1% tegen 3%, en alle complicaties herstelden binnen 3 maanden (Radiology 2023).",
-   "tekst_en": "A prospective multicentre microwave study (461 participants) showed no difference in outcome between tumours with and without ultrasound-detected capsule invasion: complete disappearance 39% in both groups, progression 2% versus 1%, complications 1% versus 3%, and all complications resolved within 3 months (Radiology 2023).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "3 maanden"
-   ],
+   "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "461",
-    "39",
-    "2",
-    "1",
-    "1",
-    "3",
-    "3"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "15ccf6acde",
-   "kaart": "thyroid-ablatie",
-   "regel": 7,
-   "tekst_nl": "RFA tegen microwave-ablatie bij solitair T1N0M0-carcinoom (retrospectief, 1111 patiënten, propensity-gematcht, gemiddeld 41,7 maanden): progressie 3,3% versus 3,7% (p=0,793), recidiefvrije overleving 96,7% versus 96,3% (p=0,821) en complicaties 1,4% versus 1,9% (p=1,000), ook bij T1a en T1b afzonderlijk zonder verschil (Yan et al., Eur Radiol 2025).",
-   "tekst_en": "RFA versus microwave ablation in solitary T1N0M0 carcinoma (retrospective, 1111 patients, propensity-matched, mean 41.7 months): progression 3.3% versus 3.7% (p=0.793), recurrence-free survival 96.7% versus 96.3% (p=0.821) and complications 1.4% versus 1.9% (p=1.000), with no difference in T1a and T1b separately (Yan et al., Eur Radiol 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "41,7 maanden"
-   ],
-   "kerngetallen": [
-    "3.3",
-    "3.7"
-   ],
-   "getallen": [
-    "1111",
-    "41.7",
-    "3.3",
-    "3.7",
-    "0793",
-    "96.7",
-    "96.3",
-    "0821",
-    "1.4",
-    "1.9",
-    "1000"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1001/jamaoto.2024.3229",
-    "url": "https://doi.org/10.1001/jamaoto.2024.3229",
-    "titel": "Thermal Ablation for Papillary Thyroid Carcinoma",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
-   },
-   "niet_in_abstract": [
-    "3.7"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "fa71482839",
-   "kaart": "thyroid-ablatie",
-   "regel": 8,
-   "tekst_nl": "Prospectief multicentrisch cohort (12 ziekenhuizen) bij solitair cT1aN0M0-carcinoom, microwave-ablatie tegen lobectomie na multidisciplinaire toewijzing (444 tegen 439 patiënten, gemiddelde follow-up 42 maanden): progressie 2,48% tegen 1,14%, totale complicaties vergelijkbaar (p=0,08), kortere opname, lagere kosten en minder littekenzorgen na ablatie (p&lt;0,01). Het abstract is niet eenduidig over de non-inferioriteitstoets (Mayo Clin Proc Innov Qual Outcomes 2026).",
-   "tekst_en": "Prospective multicentre cohort (12 hospitals) in solitary cT1aN0M0 carcinoma, microwave ablation versus lobectomy after multidisciplinary assignment (444 versus 439 patients, mean follow-up 42 months): progression 2.48% versus 1.14%, overall complications similar (p=0.08), shorter hospital stay, lower cost and fewer scar-related concerns after ablation (p&lt;0.01). The abstract is ambiguous about the non-inferiority test (Mayo Clin Proc Innov Qual Outcomes 2026).",
-   "soort": "opname",
-   "tijdstip": [
-    "42 maanden"
-   ],
-   "kerngetallen": [
-    "2.48",
-    "1.14"
-   ],
-   "getallen": [
-    "12",
-    "444",
-    "439",
-    "42",
-    "2.48",
-    "1.14",
-    "0.08",
-    "0.01"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "7dc8d0a5ae",
-   "kaart": "thyroid-ablatie",
-   "regel": 9,
-   "tekst_nl": "Tegenover partiële thyreoïdectomie bij paratracheale microcarcinomen (183 gematchte paren): progressie 3,3% tegen 2,2% (p=0,79), 5-jaars progressievrije overleving 97,0% tegen 97,4% (p=0,75), complicaties 1,1% tegen 3,3% (p=0,28, niet significant), opnameduur 0 tegen 6,0 dagen en kosten 1748 tegen 2898 dollar (Eur Radiol 2025).",
-   "tekst_en": "Against partial thyroidectomy in paratracheal microcarcinoma (183 matched pairs): progression 3.3% versus 2.2% (p=0.79), 5-year progression-free survival 97.0% versus 97.4% (p=0.75), complications 1.1% versus 3.3% (p=0.28, not significant), hospital stay 0 versus 6.0 days and cost 1748 versus 2898 US dollars (Eur Radiol 2025).",
-   "soort": "opname",
-   "tijdstip": [
-    "5-jaars",
-    "6,0 dagen"
-   ],
-   "kerngetallen": [
-    "3.3",
-    "2.2",
-    "0",
-    "6"
-   ],
-   "getallen": [
-    "183",
-    "3.3",
-    "2.2",
-    "0.79",
-    "5",
-    "97",
-    "97.4",
-    "0.75",
-    "1.1",
-    "3.3",
-    "0.28",
-    "0",
-    "6",
-    "1748",
-    "2898"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "d51e517fc3",
-   "kaart": "thyroid-ablatie",
-   "regel": 10,
-   "tekst_nl": "Buiten de indicatie, bij T2N0M0, tegenover chirurgie (retrospectief, 63 tegen 126 gematchte patiënten, mediaan 35 en 46 maanden): progressie 11,1% versus 7,9% (p=0,59), progressievrije overleving 86,4% versus 89,6% (p=0,37) en heesheid 12,7% versus 8,7% (p=0,444), numeriek ongunstiger na ablatie maar te klein om een verschil uit te sluiten (Liu et al., Oncologist 2025).",
-   "tekst_en": "Outside the indication, in T2N0M0, against surgery (retrospective, 63 versus 126 matched patients, median 35 and 46 months): progression 11.1% versus 7.9% (p=0.59), progression-free survival 86.4% versus 89.6% (p=0.37) and hoarseness 12.7% versus 8.7% (p=0.444), numerically worse after ablation but too small to exclude a difference (Liu et al., Oncologist 2025).",
-   "soort": "overleving",
-   "tijdstip": [
-    "46 maanden"
-   ],
-   "kerngetallen": [
-    "11.1",
-    "7.9"
-   ],
-   "getallen": [
-    "63",
-    "126",
-    "35",
-    "46",
-    "11.1",
-    "7.9",
-    "0.59",
-    "86.4",
-    "89.6",
-    "0.37",
-    "12.7",
-    "8.7",
-    "0444"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1093/oncolo/oyaf170",
-    "url": "https://doi.org/10.1093/oncolo/oyaf170",
-    "titel": "Thermal ablation vs surgical resection for ultrasound-detected T2N0M0 papillary thyroid carcinoma",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 252
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "758193aa5a",
-   "kaart": "thyroid-ablatie",
-   "regel": 11,
-   "tekst_nl": "Bij multifocaal T1N0M0-carcinoom, buiten de gangbare indicatie, tegenover chirurgische resectie (retrospectief, 10 centra, 229 tegen 453 gematchte patiënten, mediaan 20 en 26 maanden): 5-jaars progressievrije overleving 77,2% tegen 83,1% (p=0,36), numeriek ongunstiger na ablatie en bij korte follow-up; permanente heesheid (2,2%) en hypoparathyreoïdie (4,0%) alleen na resectie (Zhao et al., Radiology 2024).",
-   "tekst_en": "In multifocal T1N0M0 carcinoma, outside the usual indication, against surgical resection (retrospective, 10 centres, 229 versus 453 matched patients, median 20 and 26 months): 5-year progression-free survival 77.2% versus 83.1% (p=0.36), numerically less favourable after ablation and with short follow-up; permanent hoarseness (2.2%) and hypoparathyroidism (4.0%) only after resection (Zhao et al., Radiology 2024).",
-   "soort": "overleving",
-   "tijdstip": [
-    "26 maanden",
-    "5-jaars"
-   ],
-   "kerngetallen": [
-    "77.2",
-    "83.1"
-   ],
-   "getallen": [
-    "10",
-    "229",
-    "453",
-    "20",
-    "26",
-    "5",
-    "77.2",
-    "83.1",
-    "0.36",
-    "2.2",
-    "4"
-   ],
-   "bron": {
-    "sleutel": "pubs.rsna.org/doi/10.1148/radiol.230459",
-    "url": "https://pubs.rsna.org/doi/10.1148/radiol.230459",
-    "titel": "Microwave Ablation versus Surgical Resection for US-detected Multifocal T1N0M0 Papillary Thyroid Carcinoma: A 10-Center Study",
-    "lijst": "latest",
-    "opzet": "retro",
-    "n": 775
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "37c69b349b",
-   "kaart": "thyroid-ablatie",
-   "regel": 12,
-   "tekst_nl": "Tegenover heroperatie bij recidief kliermetastasen naast de zenuw (71 gematchte paren): permanente nervus-recurrensuitval 2,8% tegen 7,0%, totale zenuwgerelateerde complicaties 9,9% tegen 28,2% (p=0,009), totale complicaties 11,3% tegen 45,1% (p&lt;0,001), permanente hypoparathyreoïdie 0% tegen 4,2%, lokaal recidief 5,6% tegen 7,0% (p=1,000) en opnameduur 1,07 tegen 10,24 dagen (Front Endocrinol 2026).",
-   "tekst_en": "Against reoperation for nerve-adjacent recurrent nodal disease (71 matched pairs): permanent recurrent laryngeal nerve injury 2.8% versus 7.0%, overall nerve-related complications 9.9% versus 28.2% (p=0.009), overall complications 11.3% versus 45.1% (p&lt;0.001), permanent hypoparathyroidism 0% versus 4.2%, local recurrence 5.6% versus 7.0% (p=1.000) and hospital stay 1.07 versus 10.24 days (Front Endocrinol 2026).",
-   "soort": "opname",
-   "tijdstip": [
-    "10,24 dagen"
-   ],
-   "kerngetallen": [
-    "2.8",
-    "7",
-    "9.9",
-    "28.2",
-    "11.3",
-    "45.1"
-   ],
-   "getallen": [
-    "71",
-    "2.8",
-    "7",
-    "9.9",
-    "28.2",
-    "0009",
-    "11.3",
-    "45.1",
-    "0001",
-    "0",
-    "4.2",
-    "5.6",
-    "7",
-    "1000",
-    "1.07",
-    "10.24"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "89cbf050a3",
-   "kaart": "thyroid-ablatie",
-   "regel": 13,
-   "tekst_nl": "Per techniek bij recidief kliermetastasen (meta-analyse van 25 studies, 1061 klieren, indirecte vergelijking): verdwijning 87,6% na microwave-ablatie, 72,1% na RFA, 62,5% na laser en 58,4% na ethanol; geen majeure complicaties, maar de totale complicatiekans verschilde per techniek (1,1% tot 10,6%; p=0,003) (Toraih et al., Surg Oncol 2024).",
-   "tekst_en": "By modality in recurrent nodal metastases (meta-analysis of 25 studies, 1061 nodes, indirect comparison): disappearance 87.6% after microwave ablation, 72.1% after RFA, 62.5% after laser and 58.4% after ethanol; no major complications, but overall complication rates varied by modality (1.1% to 10.6%; p=0.003) (Toraih et al., Surg Oncol 2024).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "87.6"
-   ],
-   "getallen": [
-    "25",
-    "1061",
     "87.6",
-    "72.1",
-    "62.5",
     "58.4",
-    "1.1",
-    "10.6",
-    "0003"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.suronc.2024.102180",
-    "url": "https://doi.org/10.1016/j.suronc.2024.102180",
-    "titel": "Comparative efficacy, safety, and oncological outcomes of percutaneous thermal and chemical ablation modalities for recurrent metastatic cervical lymphadenopathy from thyroid cancer",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": null
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "109c131fcd",
-   "kaart": "thyroid-ablatie",
-   "regel": 14,
-   "tekst_nl": "Een andere meta-analyse bij recidief kliermetastasen (18 studies, 321 patiënten, 498 klieren) vond wel majeure complicaties, bij 4,0% (95% BI 2,0 tot 6,0%), en bij klieren in het centrale compartiment bij 12,0% (95% BI 6,0 tot 18,0%; 131 klieren) (Zhang et al., Front Endocrinol 2022).",
-   "tekst_en": "Another meta-analysis of recurrent nodal metastases (18 studies, 321 patients, 498 nodes) did find major complications, in 4.0% (95% CI 2.0 to 6.0%), and in nodes in the central compartment in 12.0% (95% CI 6.0 to 18.0%; 131 nodes) (Zhang et al., Front Endocrinol 2022).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "12"
-   ],
-   "getallen": [
-    "18",
-    "321",
-    "498",
     "4",
-    "95",
-    "2",
-    "6",
-    "12",
-    "95",
-    "6",
-    "18",
-    "131"
+    "12"
    ],
    "bron": {
     "sleutel": "doi.org/10.3389/fendo.2022.907195",
@@ -5320,205 +4913,36 @@
     "opzet": "meta",
     "n": 321
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "58.4",
+    "87.6"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "531590c0af",
+   "id": "37e10dbfbc",
    "kaart": "thyroid-ablatie",
-   "regel": 15,
-   "tekst_nl": "Vijfjaars-meta-analyse van laag-risico microcarcinomen (3 studies, 207 patiënten, 219 tumoren, gemiddeld 67,8 maanden): geen enkel lokaal recidief, geen kliermetastasen, geen afstandsmetastasen en geen uitgestelde chirurgie; gepoolde majeure complicatiekans 1,2% (Cho et al., Eur Radiol 2021).",
-   "tekst_en": "Five-year meta-analysis of low-risk microcarcinoma (3 studies, 207 patients, 219 tumours, mean 67.8 months): no local recurrence, no nodal metastases, no distant metastases and no delayed surgery; pooled major complication rate 1.2% (Cho et al., Eur Radiol 2021).",
+   "regel": 5,
+   "tekst_nl": "Veiligheid: complicaties 2,0%, majeur 0,4% (JAMA Surg 2024); gepoold majeur 0,7% (Choi et al., Thyroid 2020).",
+   "tekst_en": "Safety: complications 2.0%, major 0.4% (JAMA Surg 2024); pooled major 0.7% (Choi et al., Thyroid 2020).",
    "soort": "veiligheid",
-   "tijdstip": [
-    "67,8 maanden"
-   ],
-   "kerngetallen": [
-    "1.2"
-   ],
+   "tijdstip": [],
+   "kerngetallen": [],
    "getallen": [
-    "3",
-    "207",
-    "219",
-    "67.8",
-    "1.2"
+    "2",
+    "0.4",
+    "0.7"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00330-021-07808-x",
-    "url": "https://link.springer.com/article/10.1007/s00330-021-07808-x",
-    "titel": "Five-year follow-up results of thermal ablation for low-risk papillary thyroid microcarcinomas: systematic review and meta-analysis",
+    "sleutel": "doi.org/10.1089/thy.2019.0707",
+    "url": "https://doi.org/10.1089/thy.2019.0707",
+    "titel": "Efficacy and Safety of Thermal Ablation Techniques for the Treatment of Primary Papillary Thyroid Microcarcinoma: A Systematic Review and Meta-Analysis",
     "lijst": "core",
     "opzet": "meta",
-    "n": 207
+    "n": 715
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
-  },
-  {
-   "id": "9af1dbc8b2",
-   "kaart": "thyroid-ablatie",
-   "regel": 16,
-   "tekst_nl": "Een grotere vijfjaars-meta-analyse (6 studies, 2229 patiënten, gemiddeld 66 maanden) vond wel lokaal recidief, bij 2% (95% BI 1 tot 3), zonder kliermetastasen of nieuwe tumoren (0,0%), en complicaties bij 6% (95% BI 1 tot 14) (Li et al., Acad Radiol 2025).",
-   "tekst_en": "A larger five-year meta-analysis (6 studies, 2229 patients, mean 66 months) did find local recurrence, in 2% (95% CI 1 to 3), without lymph node metastases or new cancers (0.0%), and complications in 6% (95% CI 1 to 14) (Li et al., Acad Radiol 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "66 maanden"
-   ],
-   "kerngetallen": [
-    "2"
-   ],
-   "getallen": [
-    "6",
-    "2229",
-    "66",
-    "2",
-    "95",
-    "1",
-    "3",
-    "0",
-    "6",
-    "95",
-    "1",
-    "14"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "0851b28681",
-   "kaart": "thyroid-ablatie",
-   "regel": 17,
-   "tekst_nl": "Het consensus rapporteert een gepoolde tumorprogressie van 1,61% over 60 studies en een gemiddelde majeure complicatiekans van 2,18% over 7965 procedures.",
-   "tekst_en": "The consensus reports pooled tumour progression of 1.61% across 60 studies and an average major complication rate of 2.18% across 7965 procedures.",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "1.61",
-    "2.18"
-   ],
-   "getallen": [
-    "1.61",
-    "60",
-    "2.18",
-    "7965"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "55bec20b0b",
-   "kaart": "thyroid-ablatie",
-   "regel": 18,
-   "tekst_nl": "Meta-analyse van 35 studies met 9787 RFA-behandelde tumoren: complete verdwijning 87,2%, ziekteprogressie 1,3% en majeure complicaties 0,02%; bij T1b verdween de tumor minder vaak dan bij T1a (58,8% tegen 89,2%; p&lt;0,001), bij vergelijkbare progressie (p=0,234). De heterogeniteit was groot (I² 97,9% voor complete verdwijning) (Korean J Radiol 2026).",
-   "tekst_en": "Meta-analysis of 35 studies with 9787 RFA-treated tumours: complete disappearance 87.2%, disease progression 1.3% and major complications 0.02%; in T1b the tumour disappeared less often than in T1a (58.8% versus 89.2%; p&lt;0.001), with comparable progression (p=0.234). Heterogeneity was high (I² 97.9% for complete disappearance) (Korean J Radiol 2026).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "87.2",
-    "58.8",
-    "89.2"
-   ],
-   "getallen": [
-    "35",
-    "9787",
-    "87.2",
-    "1.3",
-    "0.02",
-    "58.8",
-    "89.2",
-    "0001",
-    "0234",
-    "97.9"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "9d77610fce",
-   "kaart": "thyroid-ablatie",
-   "regel": 19,
-   "tekst_nl": "Meta-analyse tegenover chirurgie: bij tumoren kleiner dan 1 cm (15 studies, 5583 patiënten) geen verschil in lokaal recidief (OR 1,41; 95% BI 0,87 tot 2,29) en minder complicaties na ablatie (OR 0,26) (Gatta et al., Endocrine 2026). Dit berust op observationele studies.",
-   "tekst_en": "Meta-analysis versus surgery: in tumours smaller than 1 cm (15 studies, 5583 patients) no difference in local recurrence (OR 1.41; 95% CI 0.87 to 2.29) and fewer complications after ablation (OR 0.26) (Gatta et al., Endocrine 2026). This rests on observational studies.",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "0.26"
-   ],
-   "getallen": [
-    "1",
-    "15",
-    "5583",
-    "1.41",
-    "95",
-    "0.87",
-    "2.29",
-    "0.26"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1007/s12020-025-04519-x",
-    "url": "https://doi.org/10.1007/s12020-025-04519-x",
-    "titel": "Radiofrequency and microwave versus surgery for the treatment of Less-than-1-cm papillary thyroid carcinoma: a systematic review and Meta-Analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 5583
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "b045a3475d",
-   "kaart": "thyroid-ablatie",
-   "regel": 20,
-   "tekst_nl": "Umbrella review van 8 meta-analyses (7025 patiënten, mediane follow-up 25 maanden): minder complicaties na ablatie (OR 0,43; 95% BI 0,23 tot 0,80) en geen significant verschil in recidief (OR 1,17; 95% BI 0,67 tot 2,02), bij matige tot lage bewijskwaliteit (Int J Surg 2025). Een meta-analyse van patiëntgerapporteerde uitkomsten (13 studies, 5793 patiënten, waarvan 242 met ablatie) vond na 3 tot 6 maanden een betere kwaliteit van leven na ablatie dan na chirurgie, maar dat verschil nam af tot 12 maanden (lage zekerheid) (JAMA Otolaryngol Head Neck Surg 2026).",
-   "tekst_en": "Umbrella review of 8 meta-analyses (7025 patients, median follow-up 25 months): fewer complications after ablation (OR 0.43; 95% CI 0.23 to 0.80) and no significant difference in recurrence (OR 1.17; 95% CI 0.67 to 2.02), with moderate to low evidence quality (Int J Surg 2025). A meta-analysis of patient-reported outcomes (13 studies, 5793 patients, 242 of them with ablation) found better quality of life after ablation than after surgery at 3 to 6 months, but the difference diminished by 12 months (low certainty) (JAMA Otolaryngol Head Neck Surg 2026).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "25 maanden",
-    "6 maanden",
-    "12 maanden"
-   ],
-   "kerngetallen": [
-    "0.43"
-   ],
-   "getallen": [
-    "8",
-    "7025",
-    "25",
-    "0.43",
-    "95",
-    "0.23",
-    "0.8",
-    "1.17",
-    "95",
-    "0.67",
-    "2.02",
-    "13",
-    "5793",
-    "242",
-    "3",
-    "6",
-    "12"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "3862cce7fd",
-   "kaart": "thyroid-ablatie",
-   "regel": 21,
-   "tekst_nl": "Een Canadese health technology assessment (Ontario Health 2026; 4 systematische reviews en 1 RCT, GRADE laag tot zeer laag) vond RFA bij klein laag-risico papillair carcinoom in een kostenmodel effectiever en goedkoper dan chirurgie en kosteneffectief tegenover active surveillance (ICER 1574 dollar per gewonnen QALY), met een geschatte besparing van 4,03 miljoen dollar over 5 jaar bij publieke financiering in Ontario.",
-   "tekst_en": "A Canadian health technology assessment (Ontario Health 2026; 4 systematic reviews and 1 RCT, GRADE low to very low) found RFA for small low-risk papillary carcinoma in a cost model more effective and less costly than surgery and cost-effective compared with active surveillance (ICER 1574 dollars per QALY gained), with estimated savings of 4.03 million dollars over 5 years if publicly funded in Ontario.",
-   "soort": "overig",
-   "tijdstip": [
-    "5 jaar"
-   ],
-   "kerngetallen": [
-    "1574"
-   ],
-   "getallen": [
-    "4",
-    "1",
-    "1574",
-    "4.03",
-    "5"
-   ],
-   "status": "bron_onbekend"
   },
   {
    "id": "2d5e31c80a",
