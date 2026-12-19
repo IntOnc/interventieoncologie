@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1894,
+  "paren": 1892,
   "nl_en_verschil": 19,
   "publicaties": 996,
-  "getallen_samenvatting": 6637,
+  "getallen_samenvatting": 6645,
   "niet_herleid_samenvatting": 651,
   "zonder_abstract": 388,
-  "regels": 224,
+  "regels": 223,
   "regels_geen_abstract": 46,
   "regels_bron_onbekend": 22,
-  "regels_geverifieerd": 73,
-  "regels_niet_herleid": 74,
+  "regels_geverifieerd": 70,
+  "regels_niet_herleid": 76,
   "regels_zonder_getal": 9
  },
  "bevindingen": [
@@ -1363,6 +1363,31 @@
     "2.3"
    ],
    "van": 21
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "ire-pancreas",
+   "veld": "results[0]",
+   "id": "010a0bca2e",
+   "bron": "Survival After Irreversible Electroporation in Unresectable Locally Advanced Pancreatic Ca",
+   "url": "https://doi.org/10.1016/j.jss.2026.08.030",
+   "niet_in_abstract": [
+    "10"
+   ],
+   "tekst": "Overleving: mediaan 10 maanden vanaf IRE en 17 maanden vanaf diagnose (PANFIRE-2; Ruarus et al., Radiology 2019); gepoold 16,3 maanden over 31 overwegend eenarmige studies (Hajibandeh et al., J Surg R"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "ire-pancreas",
+   "veld": "results[3]",
+   "id": "cf0c2afcbd",
+   "bron": "Complications of Percutaneous Irreversible Electroporation for Pancreatic Cancer: A System",
+   "url": "https://doi.org/10.1055/s-0045-1801889",
+   "niet_in_abstract": [
+    "29",
+    "50"
+   ],
+   "tekst": "Complicaties: bij 29 van 50 patiënten (58%), 21 majeure, 1 overlijden waarschijnlijk door IRE (PANFIRE-2); sterfte door percutane IRE 4 van 584 (0,68%) in een systematische review (Bhatia et al., J Cl"
   },
   {
    "soort": "nl_en_getal",

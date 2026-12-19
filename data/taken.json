@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 678,
+  "totaal": 680,
   "per_prioriteit": {
    "1": 1,
-   "2": 485,
+   "2": 487,
    "3": 192
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 190,
+   "getal_herleiden": 192,
    "nieuwe_publicatie": 411,
    "belasting_invullen": 41,
    "bron_koppelen": 22,
@@ -507,6 +507,26 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1001/jamanetworkopen.2026.27493",
    "uitkomst": "45baca437a"
+  },
+  {
+   "id": "5bdbdd8f5c",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "ire-pancreas",
+   "wat": "Resultaatregel: ['10'] staat niet in het abstract van 'Survival After Irreversible Electroporation in Unresectable Locally Advanced Pancreatic Ca'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://doi.org/10.1016/j.jss.2026.08.030",
+   "uitkomst": "010a0bca2e"
+  },
+  {
+   "id": "aedbb87cf7",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "ire-pancreas",
+   "wat": "Resultaatregel: ['29', '50'] staat niet in het abstract van 'Complications of Percutaneous Irreversible Electroporation for Pancreatic Cancer: A System'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1055/s-0045-1801889",
+   "uitkomst": "cf0c2afcbd"
   },
   {
    "id": "351b2121fe",
@@ -1398,9 +1418,9 @@
    "raakt": [
     "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
     "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom"
+    "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
+    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa"
    ],
    "lijkt_op": null
   },
@@ -4596,9 +4616,9 @@
    "wat": "Novel Combination of Irreversible Electroporation and Allogenic Chimeric Antigen Receptor T-Cell Therapy Synergizes Therapeutic Outcomes in a Preclinical Human Pancreatic Cancer Mouse Model. (Research (Wash D C)): citeert 5 publicaties van de site.",
    "doi": "10.34133/research.1105",
    "raakt": [
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
     "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
     "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
+    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
     "Comparison of Survival Between Irreversible Electroporation Followed b",
     "Optimizing Patient Selection for Irreversible Electroporation of Local"
    ],
@@ -4612,9 +4632,9 @@
    "wat": "Locoregional and Injectable Interventional Therapies for Locally Advanced Pancreatic Cancer: A Narrative Review with Perspectives on Oligometastatic Disease (Journal of Clinical Interventional Radiology ISVIR): citeert 3 publicaties van de site.",
    "doi": "10.1055/s-0046-1824533",
    "raakt": [
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
     "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev"
+    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
+    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
    ],
    "lijkt_op": null
   },
@@ -4636,9 +4656,9 @@
    "wat": "Prospective Evaluation of Irreversible Electroporation With Clustered Electrodes as a Novel Palliative Approach for Locally Advanced Pancreatic Cancer. (Korean J Radiol): citeert 3 publicaties van de site.",
    "doi": "10.3348/kjr.2025.1394",
    "raakt": [
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
     "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev"
+    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
+    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
    ],
    "lijkt_op": null
   },
@@ -4741,10 +4761,10 @@
    "wat": "Case Report: Late repeat pancreatic irreversible electroporation in the long-term multidisciplinary management of unresectable pancreatic ductal adenocarcinoma (Frontiers in Oncology): citeert 4 publicaties van de site.",
    "doi": "10.3389/fonc.2026.1944908",
    "raakt": [
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
     "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
     "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
-    "Single-Institution Experience with Irreversible Electroporation for T4"
+    "Single-Institution Experience with Irreversible Electroporation for T4",
+    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
    ],
    "lijkt_op": null
   },

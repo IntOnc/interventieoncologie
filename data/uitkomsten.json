@@ -4,8 +4,8 @@
  "samenvatting": {
   "geen_abstract": 46,
   "bron_onbekend": 22,
-  "geverifieerd": 73,
-  "niet_herleid": 74,
+  "geverifieerd": 70,
+  "niet_herleid": 76,
   "zonder_getal": 9
  },
  "records": [
@@ -2581,122 +2581,148 @@
    "status": "geverifieerd"
   },
   {
-   "id": "78857cf7e8",
+   "id": "010a0bca2e",
    "kaart": "ire-pancreas",
    "regel": 0,
-   "tekst_nl": "Mediane overleving 17 maanden vanaf diagnose en 10 maanden vanaf IRE bij LAPC (PANFIRE-2; Ruarus et al., Radiology 2019).",
-   "tekst_en": "Median survival 17 months from diagnosis and 10 months from IRE in LAPC (PANFIRE-2; Ruarus et al., Radiology 2019).",
+   "tekst_nl": "Overleving: mediaan 10 maanden vanaf IRE en 17 maanden vanaf diagnose (PANFIRE-2; Ruarus et al., Radiology 2019); gepoold 16,3 maanden over 31 overwegend eenarmige studies (Hajibandeh et al., J Surg Res 2026).",
+   "tekst_en": "Survival: median 10 months from IRE and 17 months from diagnosis (PANFIRE-2; Ruarus et al., Radiology 2019); pooled 16.3 months across 31 mostly single-arm studies (Hajibandeh et al., J Surg Res 2026).",
    "soort": "overleving",
    "tijdstip": [
+    "10 maanden",
     "17 maanden",
-    "10 maanden"
+    "16,3 maanden"
    ],
    "kerngetallen": [
-    "17",
     "10"
    ],
    "getallen": [
+    "10",
     "17",
-    "10"
+    "16.3",
+    "31"
    ],
    "bron": {
-    "sleutel": "pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
-    "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
-    "titel": "Percutaneous Irreversible Electroporation in Locally Advanced and Recurrent Pancreatic Cancer (PANFIRE-2): A Multicenter, Prospective, Single-Arm, Phase II Study",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 50
+    "sleutel": "doi.org/10.1016/j.jss.2026.08.030",
+    "url": "https://doi.org/10.1016/j.jss.2026.08.030",
+    "titel": "Survival After Irreversible Electroporation in Unresectable Locally Advanced Pancreatic Cancer: A Meta-Analysis",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 1296
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "10"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "8ac667f860",
+   "id": "3a05ccd893",
    "kaart": "ire-pancreas",
    "regel": 1,
-   "tekst_nl": "Lokale tumorprogressie bij 46% (PANFIRE-2; Ruarus et al., Radiology 2019).",
-   "tekst_en": "Local tumour progression in 46% (PANFIRE-2; Ruarus et al., Radiology 2019).",
+   "tekst_nl": "Lokale controle: lokale progressie bij 46% na percutane IRE (PANFIRE-2; Ruarus et al., Radiology 2019); 6% in een register van open IRE, alleen bij geslaagde ablatie (Holland et al., HPB 2019).",
+   "tekst_en": "Local control: local progression in 46% after percutaneous IRE (PANFIRE-2; Ruarus et al., Radiology 2019); 6% in a registry of open IRE, successful ablations only (Holland et al., HPB 2019).",
    "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [
     "46"
    ],
    "getallen": [
-    "46"
+    "46",
+    "6"
    ],
    "bron": {
-    "sleutel": "pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
-    "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
-    "titel": "Percutaneous Irreversible Electroporation in Locally Advanced and Recurrent Pancreatic Cancer (PANFIRE-2): A Multicenter, Prospective, Single-Arm, Phase II Study",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1016/j.hpb.2018.12.004",
+    "url": "https://doi.org/10.1016/j.hpb.2018.12.004",
+    "titel": "A prospective, multi-institution assessment of irreversible electroporation for treatment of locally advanced pancreatic adenocarcinoma: initial outcomes from the AHPBA pancreatic registry",
+    "lijst": "latest",
     "opzet": "prosp",
-    "n": 50
+    "n": 152
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "535282736c",
+   "kaart": "ire-pancreas",
+   "regel": 2,
+   "tekst_nl": "Recidief en salvage: na een lokaal recidief na resectie mediaan 9 maanden vanaf IRE (10 patiënten; PANFIRE-2); na progressie op chemotherapie 11,4 maanden (30 patiënten; Azevedo et al., J Vasc Interv Radiol 2026).",
+   "tekst_en": "Recurrence and salvage: after local recurrence following resection a median of 9 months from IRE (10 patients; PANFIRE-2); after progression on chemotherapy 11.4 months (30 patients; Azevedo et al., J Vasc Interv Radiol 2026).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "9 maanden",
+    "11,4 maanden"
+   ],
+   "kerngetallen": [
+    "9"
+   ],
+   "getallen": [
+    "9",
+    "10",
+    "11.4"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/42425450",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42425450/",
+    "titel": "Outcomes of Irreversible Electroporation for Treatment of Refractory Locally Advanced Pancreatic Cancer",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 30
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
   },
   {
-   "id": "00ddaa5b42",
+   "id": "cf0c2afcbd",
    "kaart": "ire-pancreas",
-   "regel": 2,
-   "tekst_nl": "Aanzienlijke morbiditeit: 35 complicaties, waarvan 21 majeur, bij 29 van de 50 patiënten (58%); 2 patiënten overleden binnen 90 dagen, van wie 1 waarschijnlijk door IRE (PANFIRE-2; Ruarus et al., Radiology 2019).",
-   "tekst_en": "Substantial morbidity: 35 complications, 21 of them major, in 29 of 50 patients (58%); 2 patients died within 90 days, 1 of them probably due to IRE (PANFIRE-2; Ruarus et al., Radiology 2019).",
+   "regel": 3,
+   "tekst_nl": "Complicaties: bij 29 van 50 patiënten (58%), 21 majeure, 1 overlijden waarschijnlijk door IRE (PANFIRE-2); sterfte door percutane IRE 4 van 584 (0,68%) in een systematische review (Bhatia et al., J Clin Interv Radiol ISVIR 2025).",
+   "tekst_en": "Complications: in 29 of 50 patients (58%), 21 major, 1 death probably due to IRE (PANFIRE-2); mortality from percutaneous IRE 4 of 584 (0.68%) in a systematic review (Bhatia et al., J Clin Interv Radiol ISVIR 2025).",
    "soort": "veiligheid",
-   "tijdstip": [
-    "90 dagen"
-   ],
+   "tijdstip": [],
    "kerngetallen": [
     "29",
     "50"
    ],
    "getallen": [
-    "35",
-    "21",
     "29",
     "50",
     "58",
-    "2",
-    "90",
-    "1"
-   ],
-   "bron": {
-    "sleutel": "pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
-    "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.2019191109",
-    "titel": "Percutaneous Irreversible Electroporation in Locally Advanced and Recurrent Pancreatic Cancer (PANFIRE-2): A Multicenter, Prospective, Single-Arm, Phase II Study",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 50
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "3ef9d2b77b",
-   "kaart": "ire-pancreas",
-   "regel": 3,
-   "tekst_nl": "In een prospectief multi-institutioneel register (201 patiënten) bijwerkingen bij 25% en 90-dagenmortaliteit 2,4%; meer ernstige bijwerkingen na hooggedoseerde neoadjuvante radiotherapie (HR 2,4), bij elektroden rond AMS, VMS en v. portae (HR 1,9) en bij een galwegstent langer dan 6 maanden (HR 1,7) (Stephens et al., Surgery 2023). Een systematische review van percutane IRE telde 4 IRE-gerelateerde sterfgevallen op 584 (0,68%) (J Clin Interv Radiol ISVIR 2025).",
-   "tekst_en": "In a prospective multi-institutional registry (201 patients) adverse events in 25% and 90-day mortality 2.4%; severe adverse events were more frequent after high-dose neoadjuvant radiotherapy (HR 2.4), with electrodes bracketing the SMA, SMV and portal vein (HR 1.9) and with a biliary stent for more than 6 months (HR 1.7) (Stephens et al., Surgery 2023). A systematic review of percutaneous IRE counted 4 IRE-related deaths in 584 (0.68%) (J Clin Interv Radiol ISVIR 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "90-dagen",
-    "6 maanden"
-   ],
-   "kerngetallen": [
-    "25",
-    "2.4"
-   ],
-   "getallen": [
-    "201",
-    "25",
-    "90",
-    "2.4",
-    "2.4",
-    "1.9",
-    "6",
-    "1.7",
+    "21",
+    "1",
     "4",
     "584",
     "0.68"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1055/s-0045-1801889",
+    "url": "https://doi.org/10.1055/s-0045-1801889",
+    "titel": "Complications of Percutaneous Irreversible Electroporation for Pancreatic Cancer: A Systematic Review",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 584
+   },
+   "niet_in_abstract": [
+    "29",
+    "50"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "65a2976c55",
+   "kaart": "ire-pancreas",
+   "regel": 4,
+   "tekst_nl": "Risicofactoren: meer ernstige bijwerkingen na hooggedoseerde neoadjuvante radiotherapie (HR 2,4), bij elektroden rond AMS, VMS en v. portae (HR 1,9) en bij een galwegstent langer dan 6 maanden (HR 1,7) (Stephens et al., Surgery 2023).",
+   "tekst_en": "Risk factors: more severe adverse events after high-dose neoadjuvant radiotherapy (HR 2.4), with electrodes bracketing the SMA, SMV and portal vein (HR 1.9) and with a biliary stent for more than 6 months (HR 1.7) (Stephens et al., Surgery 2023).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "6 maanden"
+   ],
+   "kerngetallen": [
+    "2.4"
+   ],
+   "getallen": [
+    "2.4",
+    "1.9",
+    "6",
+    "1.7"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.surg.2023.08.042",
@@ -2710,88 +2736,17 @@
    "status": "geverifieerd"
   },
   {
-   "id": "406ced2c00",
-   "kaart": "ire-pancreas",
-   "regel": 4,
-   "tekst_nl": "Winst bovenop chemotherapie is in cohortstudies wisselend. In een propensity-gematchte vergelijking (54 patiënten met IRE, 85 met chemotherapie en radiotherapie) was de mediane overleving 20 tegen 13 maanden (p=0,03) (Martin et al., Ann Surg Oncol 2012). In het prospectieve Nederlandse IMPALA-cohort (132 patiënten) was dat na inductiechemotherapie 16 maanden na IRE tegen 15 maanden zonder resectie of IRE (Vogel et al., Ann Surg Oncol 2017).",
-   "tekst_en": "Benefit on top of chemotherapy is inconsistent in cohort studies. In a propensity matched comparison (54 patients with IRE, 85 with chemotherapy and radiotherapy) median survival was 20 versus 13 months (p=0.03) (Martin et al., Ann Surg Oncol 2012). In the prospective Dutch IMPALA cohort (132 patients) it was 16 months after IRE versus 15 months without resection or IRE after induction chemotherapy (Vogel et al., Ann Surg Oncol 2017).",
-   "soort": "overleving",
-   "tijdstip": [
-    "13 maanden",
-    "16 maanden",
-    "15 maanden"
-   ],
-   "kerngetallen": [
-    "20",
-    "13",
-    "16",
-    "15"
-   ],
-   "getallen": [
-    "54",
-    "85",
-    "20",
-    "13",
-    "0.03",
-    "132",
-    "16",
-    "15"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1245/s10434-017-5900-9",
-    "url": "https://doi.org/10.1245/s10434-017-5900-9",
-    "titel": "Induction Chemotherapy Followed by Resection or Irreversible Electroporation in Locally Advanced Pancreatic Cancer (IMPALA): A Prospective Cohort Study",
-    "lijst": "core",
-    "opzet": "prosp",
-    "n": 132
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "ea02f7cb37",
+   "id": "9a14d8bfd2",
    "kaart": "ire-pancreas",
    "regel": 5,
-   "tekst_nl": "Daartegenover vond een meta-analyse van niet-vergelijkende series (1420 patiënten met en 1348 zonder IRE) een 12-maandsoverleving van 84% tegen 80% en een 24-maandsoverleving van 28% tegen 12%; de auteurs concluderen tot een vergelijkbare overleving (Sugumar et al., HPB 2021).",
-   "tekst_en": "By contrast, a meta-analysis of non-comparative series (1420 patients with and 1348 without IRE) found 12-month survival of 84% versus 80% and 24-month survival of 28% versus 12%; the authors conclude that survival is similar (Sugumar et al., HPB 2021).",
-   "soort": "overleving",
-   "tijdstip": [
-    "12-maands",
-    "24-maands"
-   ],
-   "kerngetallen": [],
-   "getallen": [
-    "1420",
-    "1348",
-    "12",
-    "84",
-    "80",
-    "24",
-    "28",
-    "12"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.hpb.2021.12.014",
-    "url": "https://doi.org/10.1016/j.hpb.2021.12.014",
-    "titel": "Multimodal therapy with or without irreversible electroporation for unresectable locally advanced pancreatic adenocarcinoma: a systematic review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 2768
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "b0c9ead5c0",
-   "kaart": "ire-pancreas",
-   "regel": 6,
-   "tekst_nl": "Kwaliteit van leven: in een prospectief cohort (41 patiënten) verslechterden algemene gezondheid, fysiek functioneren en pijninterferentie op korte en middellange termijn (p<0,05), zonder positief langetermijneffect (Flak et al., Pancreatology 2021).",
-   "tekst_en": "Quality of life: in a prospective cohort (41 patients) global health status, physical functioning and pain interference worsened in the short and medium term (p<0.05), without a positive long-term effect (Flak et al., Pancreatology 2021).",
+   "tekst_nl": "Kwaliteit van leven: algemene gezondheid, fysiek functioneren en pijninterferentie verslechterden op korte en middellange termijn (p<0,05), zonder positief langetermijneffect; 41 patiënten (Flak et al., Pancreatology 2021).",
+   "tekst_en": "Quality of life: global health status, physical functioning and pain interference worsened in the short and medium term (p<0.05), without a positive long-term effect; 41 patients (Flak et al., Pancreatology 2021).",
    "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "41",
-    "0.05"
+    "0.05",
+    "41"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.pan.2021.04.011",
