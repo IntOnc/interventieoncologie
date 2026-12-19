@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 750,
+  "totaal": 749,
   "per_prioriteit": {
    "1": 1,
    "2": 478,
-   "3": 271
+   "3": 270
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
@@ -14,7 +14,7 @@
    "nl_en_verschil": 20,
    "belasting_invullen": 41,
    "bron_koppelen": 91,
-   "getal_toevoegen": 17,
+   "getal_toevoegen": 16,
    "verouderd": 4
   }
  },
@@ -486,14 +486,14 @@
    "uitkomst": "aebe07a645"
   },
   {
-   "id": "33e36dad4c",
+   "id": "5a6bad5b28",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "vertebroplastiek",
-   "wat": "Resultaatregel: ['2.7', '3.2', '67'] staat niet in het abstract van 'Comparative Effectiveness of Kyphoplasty and Radiation with or Without Radiofrequency Abla'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.3390/healthcare13233101",
-   "uitkomst": "79c32cf5e1"
+   "wat": "Resultaatregel: ['17.73', '2.96', '34.73', '3426', '66.02', '7.05', '7.48', '74.68'] staat niet in het abstract van 'Percutaneous balloon kyphoplasty of malignant lesions of the spine: a prospective consecut'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://link.springer.com/article/10.1007/s00586-014-3751-7",
+   "uitkomst": "a258b73bab"
   },
   {
    "id": "aa1ff2ea1b",
@@ -8069,14 +8069,6 @@
    "kaart": "net-embolisatie",
    "wat": "Resultaatregel zonder getal: Lever-progressievrije overleving gelijk voor bland embolisatie (TAE) en chemo-embolisatie (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0,2).",
    "veld": "results[0]"
-  },
-  {
-   "id": "afbcf5838a",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "vertebroplastiek",
-   "wat": "Resultaatregel zonder getal: Gecombineerde RFA en cementaugmentatie: significante en aanhoudende pijnvermindering bij spinale metastasen (meta-analyse, N Am Spine Soc J ",
-   "veld": "results[2]"
   },
   {
    "id": "002f67e9ef",

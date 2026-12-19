@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 45,
+  "geen_abstract": 44,
   "bron_onbekend": 91,
-  "zonder_getal": 17,
+  "zonder_getal": 16,
   "geverifieerd": 121,
   "niet_herleid": 47
  },
@@ -399,110 +399,86 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "25d199ed2d",
+   "id": "a258b73bab",
    "kaart": "vertebroplastiek",
    "regel": 0,
-   "tekst_nl": "Pijnscore (0-10) daalde 3,8 punten op dag 7 na ballonkyfoplastiek versus 0,3 punten bij niet-chirurgische behandeling (CAFE; Berenson et al., Lancet Oncol 2011, p<0,0001).",
-   "tekst_en": "Pain score (0-10) fell 3.8 points at day 7 after balloon kyphoplasty versus 0.3 points with non-surgical management (CAFE; Berenson et al., Lancet Oncol 2011, p<0.0001).",
-   "soort": "pijn",
-   "tijdstip": [],
-   "kerngetallen": [
-    "3.8",
-    "7"
-   ],
-   "getallen": [
-    "0",
-    "10",
-    "3.8",
-    "7",
-    "0.3"
-   ],
-   "bron": {
-    "sleutel": "thelancet.com/journals/lanonc/article/piis1470-2045(11)70008-0/abstract",
-    "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(11)70008-0/abstract",
-    "titel": "Balloon kyphoplasty versus non-surgical fracture management for treatment of painful vertebral body compression fractures in patients with cancer: a multicentre, randomised controlled trial (CAFE)",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 134
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "a478df8b0a",
-   "kaart": "vertebroplastiek",
-   "regel": 1,
-   "tekst_nl": "Rugfunctie (Roland-Morris) 8,5 punten beter op 1 maand versus niet-chirurgische behandeling, met verbeterde mobiliteit en kwaliteit van leven (CAFE; Berenson et al., Lancet Oncol 2011).",
-   "tekst_en": "Back function (Roland-Morris) 8.5 points better at 1 month versus non-surgical management, with improved mobility and quality of life (CAFE; Berenson et al., Lancet Oncol 2011).",
-   "soort": "pijn",
-   "tijdstip": [
-    "1 maand"
-   ],
-   "kerngetallen": [
-    "8.5"
-   ],
-   "getallen": [
-    "8.5",
-    "1"
-   ],
-   "bron": {
-    "sleutel": "thelancet.com/journals/lanonc/article/piis1470-2045(11)70008-0/abstract",
-    "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(11)70008-0/abstract",
-    "titel": "Balloon kyphoplasty versus non-surgical fracture management for treatment of painful vertebral body compression fractures in patients with cancer: a multicentre, randomised controlled trial (CAFE)",
-    "lijst": "core",
-    "opzet": "rct",
-    "n": 134
-   },
-   "status": "geen_abstract"
-  },
-  {
-   "id": "234b7603ed",
-   "kaart": "vertebroplastiek",
-   "regel": 2,
-   "tekst_nl": "Gecombineerde RFA en cementaugmentatie: significante en aanhoudende pijnvermindering bij spinale metastasen (meta-analyse, N Am Spine Soc J 2024).",
-   "tekst_en": "Combined RFA and cement augmentation: significant and durable pain relief in spinal metastases (meta-analysis, N Am Spine Soc J 2024).",
+   "tekst_nl": "Pijn en functie: in een systematische review (3426 patiënten, overwegend niet-gerandomiseerd) daalde de pijnscore bij de eerste controle van 7,48 naar 3,00 na vertebroplastiek en van 7,05 naar 2,96 na kyfoplastiek; de ODI verbeterde van 74,68 naar 17,73 en van 66,02 naar 34,73 (Sorensen et al., Spine J 2019). In een prospectieve serie (115 patiënten) daalde de VAS mediaan 4 punten (Markmiller et al., 2015).",
+   "tekst_en": "Pain and function: in a systematic review (3426 patients, mostly non-randomised) the pain score at first follow-up fell from 7.48 to 3.00 after vertebroplasty and from 7.05 to 2.96 after kyphoplasty; ODI improved from 74.68 to 17.73 and from 66.02 to 34.73 (Sorensen et al., Spine J 2019). In a prospective series (115 patients) VAS fell by a median of 4 points (Markmiller et al., 2015).",
    "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
-  },
-  {
-   "id": "79c32cf5e1",
-   "kaart": "vertebroplastiek",
-   "regel": 3,
-   "tekst_nl": "Meerwaarde van ablatie bovenop cement is bescheiden: in een gerandomiseerde pilotstudie (67 patiënten) was de VAS-pijnscore na microgolfablatie plus vertebroplastiek op 6 maanden 2,7 tegen 3,2 (Hu et al., 2022). In een gematchte databasestudie bij longkanker (703 patiënten) gaf RFA bovenop kyfoplastiek en radiotherapie geen verschil in sterfte, recidief of opioïdgebruik (Shaik et al., Healthcare 2025).",
-   "tekst_en": "The added value of ablation on top of cement is modest: in a randomised pilot study (67 patients) the VAS pain score after microwave ablation plus vertebroplasty was 2.7 versus 3.2 at 6 months (Hu et al., 2022). In a matched database study in lung cancer (703 patients) RFA on top of kyphoplasty and radiotherapy made no difference in mortality, recurrence or opioid use (Shaik et al., Healthcare 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "6 maanden"
-   ],
-   "kerngetallen": [],
    "getallen": [
-    "67",
-    "6",
-    "2.7",
-    "3.2",
-    "703"
+    "3426",
+    "7.48",
+    "3",
+    "7.05",
+    "2.96",
+    "74.68",
+    "17.73",
+    "66.02",
+    "34.73",
+    "115",
+    "4"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3390/healthcare13233101",
-    "url": "https://doi.org/10.3390/healthcare13233101",
-    "titel": "Comparative Effectiveness of Kyphoplasty and Radiation with or Without Radiofrequency Ablation in Spinal Metastases from Lung Cancer.",
+    "sleutel": "link.springer.com/article/10.1007/s00586-014-3751-7",
+    "url": "https://link.springer.com/article/10.1007/s00586-014-3751-7",
+    "titel": "Percutaneous balloon kyphoplasty of malignant lesions of the spine: a prospective consecutive study in 115 patients",
     "lijst": "latest",
-    "opzet": "retro",
-    "n": 703
+    "opzet": "prosp",
+    "n": 115
    },
    "niet_in_abstract": [
-    "2.7",
-    "3.2",
-    "67"
+    "17.73",
+    "2.96",
+    "34.73",
+    "3426",
+    "66.02",
+    "7.05",
+    "7.48",
+    "74.68"
    ],
    "status": "niet_herleid"
   },
   {
+   "id": "fcad7e30df",
+   "kaart": "vertebroplastiek",
+   "regel": 1,
+   "tekst_nl": "Combinatie met ablatie: in een meta-analyse van 25 niet-vergelijkende studies (947 patiënten) daalde de pijnscore na RFA plus cement op korte termijn gemiddeld 4,82 punten (95% BI 4,48 tot 5,16), met lokale tumorprogressie van 5% na 1 tot 6 maanden en 1% complicaties (Chen et al., NASS Journal 2024). Of ablatie meer doet dan cement alleen staat onder Per vergelijking.",
+   "tekst_en": "Combination with ablation: in a meta-analysis of 25 non-comparative studies (947 patients) the pain score after RFA plus cement fell by a mean of 4.82 points (95% CI 4.48 to 5.16) in the short term, with local tumour progression of 5% at 1 to 6 months and 1% complications (Chen et al., NASS Journal 2024). Whether ablation does more than cement alone is shown under By comparison.",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "6 maanden"
+   ],
+   "kerngetallen": [
+    "4.82"
+   ],
+   "getallen": [
+    "25",
+    "947",
+    "4.82",
+    "95",
+    "4.48",
+    "5.16",
+    "5",
+    "1",
+    "6",
+    "1"
+   ],
+   "bron": {
+    "sleutel": "nassopenaccess.org/article/s2666-5484(24)00010-6/fulltext",
+    "url": "https://www.nassopenaccess.org/article/S2666-5484(24)00010-6/fulltext",
+    "titel": "Combination radiofrequency ablation and vertebral cement augmentation for spinal metastatic tumors: A systematic review and meta-analysis of safety and treatment outcomes",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 947
+   },
+   "status": "geen_abstract"
+  },
+  {
    "id": "c60327e6c3",
    "kaart": "vertebroplastiek",
-   "regel": 4,
+   "regel": 2,
    "tekst_nl": "Volgorde met radiotherapie: in een retrospectieve serie (180 patiënten) was het locoregionaal recidief lager als de bestraling vóór de cementaugmentatie viel (sHR 0,30; na propensity-score-matching 0,41); selectie kan meespelen (Jomy et al., J Neurosurg Spine 2026).",
    "tekst_en": "Sequence with radiotherapy: in a retrospective series (180 patients) locoregional recurrence was lower when radiotherapy preceded cement augmentation (sHR 0.30; after propensity score matching 0.41); selection may play a role (Jomy et al., J Neurosurg Spine 2026).",
    "soort": "lokale_controle",
@@ -525,20 +501,24 @@
    "status": "geverifieerd"
   },
   {
-   "id": "7522c599ba",
+   "id": "9b0c2944b9",
    "kaart": "vertebroplastiek",
-   "regel": 5,
-   "tekst_nl": "Complicaties in een systematische review van 76 studies (3234 patiënten): gewogen 25,5% in totaal maar 3,41% symptomatisch; cementlekkage 20,7% (meestal asymptomatisch) en longcementembolie 1,08% (Correia et al., J Bone Oncol 2026).",
-   "tekst_en": "Complications in a systematic review of 76 studies (3234 patients): weighted 25.5% overall but 3.41% symptomatic; cement leakage 20.7% (mostly asymptomatic) and pulmonary cement embolism 1.08% (Correia et al., J Bone Oncol 2026).",
+   "regel": 3,
+   "tekst_nl": "Veiligheid: in een systematische review van 76 studies (3234 patiënten) gewogen 25,5% complicaties maar 3,41% symptomatisch; cementlekkage 20,7% (meestal asymptomatisch, vaker gevonden bij CT-controle: 28,6% versus 11,9%) en longcementembolie 1,08% (Correia et al., J Bone Oncol 2026).",
+   "tekst_en": "Safety: in a systematic review of 76 studies (3234 patients) weighted 25.5% complications but 3.41% symptomatic; cement leakage 20.7% (mostly asymptomatic, found more often with CT follow-up: 28.6% versus 11.9%) and pulmonary cement embolism 1.08% (Correia et al., J Bone Oncol 2026).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [],
+   "kerngetallen": [
+    "3.41"
+   ],
    "getallen": [
     "76",
     "3234",
     "25.5",
     "3.41",
     "20.7",
+    "28.6",
+    "11.9",
     "1.08"
    ],
    "bron": {

@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1923,
+  "paren": 1919,
   "nl_en_verschil": 20,
   "publicaties": 797,
-  "getallen_samenvatting": 6603,
+  "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 189,
-  "regels": 321,
-  "regels_geen_abstract": 45,
+  "regels": 319,
+  "regels_geen_abstract": 44,
   "regels_bron_onbekend": 91,
-  "regels_zonder_getal": 17,
+  "regels_zonder_getal": 16,
   "regels_geverifieerd": 121,
   "regels_niet_herleid": 47
  },
@@ -252,16 +252,21 @@
   {
    "soort": "regel_getal",
    "kaart": "vertebroplastiek",
-   "veld": "results[3]",
-   "id": "79c32cf5e1",
-   "bron": "Comparative Effectiveness of Kyphoplasty and Radiation with or Without Radiofrequency Abla",
-   "url": "https://doi.org/10.3390/healthcare13233101",
+   "veld": "results[0]",
+   "id": "a258b73bab",
+   "bron": "Percutaneous balloon kyphoplasty of malignant lesions of the spine: a prospective consecut",
+   "url": "https://link.springer.com/article/10.1007/s00586-014-3751-7",
    "niet_in_abstract": [
-    "2.7",
-    "3.2",
-    "67"
+    "17.73",
+    "2.96",
+    "34.73",
+    "3426",
+    "66.02",
+    "7.05",
+    "7.48",
+    "74.68"
    ],
-   "tekst": "Meerwaarde van ablatie bovenop cement is bescheiden: in een gerandomiseerde pilotstudie (67 patiënten) was de VAS-pijnscore na microgolfablatie plus vertebroplastiek op 6 maanden 2,7 tegen 3,2 (Hu et "
+   "tekst": "Pijn en functie: in een systematische review (3426 patiënten, overwegend niet-gerandomiseerd) daalde de pijnscore bij de eerste controle van 7,48 naar 3,00 na vertebroplastiek en van 7,05 naar 2,96 na"
   },
   {
    "soort": "nl_en_getal",
