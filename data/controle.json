@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1931,
+  "paren": 1921,
   "nl_en_verschil": 19,
   "publicaties": 931,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 323,
-  "regels": 268,
-  "regels_geen_abstract": 53,
-  "regels_bron_onbekend": 57,
-  "regels_zonder_getal": 15,
-  "regels_geverifieerd": 87,
-  "regels_niet_herleid": 56
+  "regels": 263,
+  "regels_geen_abstract": 51,
+  "regels_bron_onbekend": 56,
+  "regels_geverifieerd": 86,
+  "regels_niet_herleid": 56,
+  "regels_zonder_getal": 14
  },
  "bevindingen": [
   {
@@ -202,21 +202,14 @@
   {
    "soort": "regel_getal",
    "kaart": "net-embolisatie",
-   "veld": "results[6]",
-   "id": "eea0032991",
+   "veld": "results[1]",
+   "id": "e3e54ed742",
    "bron": "Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver Metastases: Internat",
    "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
    "niet_in_abstract": [
-    "43"
+    "33"
    ],
-   "tekst": "Holmium-166-radio-embolisatie na PRRT bij drie of meer levermetastasen (HEPAR PLuS, eenarmige fase 2, 31 patiënten): objectieve respons in het behandelde levervolume 43% (95% BI 26 tot 63), met een fa"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "net-embolisatie",
-   "veld": "results[8]",
-   "id": "7ac3333358",
-   "tekst": "TAE tegen chirurgische debulking, retrospectief met IPTW (78 patiënten, een centrum): mediane progressievrije overleving 9 versus 13 maanden (p=0,003) in het vo"
+   "tekst": "Radio-embolisatie: mediane totale overleving 33 maanden in het prospectieve RESiN-register (170 patiënten; BMC Cancer 2022); objectieve respons volgens mRECIST 43% in een internationale multicenterstu"
   },
   {
    "soort": "samenvatting_getal",
