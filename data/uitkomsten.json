@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 47,
+  "geen_abstract": 48,
   "bron_onbekend": 89,
   "zonder_getal": 16,
-  "geverifieerd": 120,
+  "geverifieerd": 119,
   "niet_herleid": 47
  },
  "records": [
@@ -1678,36 +1678,41 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "db7a013a98",
+   "id": "1ddca6a3f3",
    "kaart": "hcc-tare",
    "regel": 0,
-   "tekst_nl": "Radiation segmentectomy bij solitaire HCC tot 8 cm (mediaan 2,7 cm): objectieve respons 88% en 3-jaars overleving 87% (LEGACY, retrospectief, 162 patiënten; Salem et al., Hepatology 2021).",
-   "tekst_en": "Radiation segmentectomy for solitary HCC up to 8 cm (median 2.7 cm): objective response 88% and 3-year survival 87% (LEGACY, retrospective, 162 patients; Salem et al., Hepatology 2021).",
+   "tekst_nl": "Radiation segmentectomy bij solitaire HCC tot 8 cm (mediaan 2,7 cm): objectieve respons 88% en 3-jaars overleving 87% (LEGACY, retrospectief, 162 patiënten; Salem et al., Hepatology 2021). In de prospectieve RASER-studie (29 patiënten met een tumor tot 3 cm, ongunstig gelegen voor ablatie) was de initiële complete respons 83%, blijvend bij 90% (Kim et al., Lancet Gastroenterol Hepatol 2022).",
+   "tekst_en": "Radiation segmentectomy for solitary HCC up to 8 cm (median 2.7 cm): objective response 88% and 3-year survival 87% (LEGACY, retrospective, 162 patients; Salem et al., Hepatology 2021). In the prospective RASER study (29 patients with a tumour up to 3 cm, unfavourably located for ablation), initial complete response was 83%, sustained in 90% (Kim et al., Lancet Gastroenterol Hepatol 2022).",
    "soort": "overleving",
    "tijdstip": [
     "3-jaars"
    ],
    "kerngetallen": [
     "88",
-    "87"
+    "87",
+    "83"
    ],
    "getallen": [
     "8",
     "2.7",
     "88",
     "3",
-    "87"
+    "87",
+    "162",
+    "29",
+    "3",
+    "83",
+    "90"
    ],
    "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/33739462",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/33739462/",
-    "titel": "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectable HCC: The LEGACY Study",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
+    "sleutel": "doi.org/10.1016/s2468-1253(22)00091-7",
+    "url": "https://doi.org/10.1016/S2468-1253(22)00091-7",
+    "titel": "Radiation segmentectomy for curative intent of unresectable very early to early stage hepatocellular carcinoma (RASER): a single-centre, single-arm study",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 29
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "696c2e8c6e",
