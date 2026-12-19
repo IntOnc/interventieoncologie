@@ -3,6 +3,74 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "sarcoom-lokaal",
+   "kort": "Sarcoom lokaal",
+   "type": "tekst",
+   "wat": "Lokale behandeling van sarcoommetastasen en -recidieven",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Effect on survival of local ablative treatment of metastases from sarcomas: a study of the French sarcoma group",
+     "bron": "https://doi.org/10.1016/j.clon.2014.09.010"
+    },
+    {
+     "wat": "Monitoring Sarcoma Response to Immune Checkpoint Inhibition and Local Cryotherapy with Circulating Tumor DNA Analysis",
+     "bron": "https://doi.org/10.1158/1078-0432.ccr-23-0250"
+    },
+    {
+     "wat": "A Phase II Study of Tumor Ablation in Patients with Metastatic Sarcoma Stable on Chemotherapy",
+     "bron": "https://doi.org/10.1634/theoncologist.2017-0536"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Vrijwel alleen retrospectieve single-centerseries met heterogene histologie; geen gerandomiseerde vergelijking met metastasectomie of SBRT. • De overleving in deze series (mediaan tot 5,4 jaar na de eerste metastase) weerspiegelt sterke selectie (klein volume, lang ziektevrij interval); ze bewijst niet dat lokale behandeling de overleving verlengt. • Lokale controle daalt duidelijk bij laesies groter dan 1 tot 2 cm. • Na lokale behandeling ontstaan vaak nieuwe metastasen elders (na stereotactische radiotherapie was na 2 jaar slechts 19,4% progressievrij op afstand); herhaalde behandeling of systemische therapie blijft nodig. • Bij longablatie is pneumothorax met drain een veelvoorkomende complicatie (tot ongeveer een kwart van de sessies).",
+      "en": "Almost only retrospective single-centre series with heterogeneous histology; no randomised comparison with metastasectomy or SBRT. • Survival in these series (median up to 5.4 years after first metastasis) reflects strong selection (low volume, long disease-free interval); it does not prove that local treatment prolongs survival. • Local control drops clearly for lesions larger than 1 to 2 cm. • New metastases elsewhere are common after local treatment (after stereotactic radiotherapy only 19.4% were free of distant progression at 2 years); repeat treatment or systemic therapy remains necessary. • In lung ablation, pneumothorax requiring a drain is a common complication (up to about a quarter of sessions)."
+     },
+     "nieuw": {
+      "nl": "Vrijwel alleen retrospectieve single-centerseries met heterogene histologie; geen gerandomiseerde vergelijking met metastasectomie of SBRT. Een prospectieve fase II-studie naar ablatie na stabiele ziekte op chemotherapie stopte na 8 patienten wegens trage inclusie (Hirbe et al., Oncologist 2018). • De overleving in deze series (mediaan tot 5,4 jaar na de eerste metastase) weerspiegelt sterke selectie (klein volume, lang ziektevrij interval); ze bewijst niet dat lokale behandeling de overleving verlengt. Ook een multicentrische analyse met propensity scores (281 patienten met 1 tot 5 metastasen; HR 0,47 voor overleving na lokale behandeling, vooral chirurgie) kan die selectie niet uitsluiten (Falk et al., Clin Oncol 2015). • Lokale controle daalt duidelijk bij laesies groter dan 1 tot 2 cm. • Na lokale behandeling ontstaan vaak nieuwe metastasen elders (na stereotactische radiotherapie was na 2 jaar slechts 19,4% progressievrij op afstand); herhaalde behandeling of systemische therapie blijft nodig. • Cryoablatie toegevoegd aan ipilimumab en nivolumab verhoogde de respons niet: objectieve respons 4% volgens RECIST en 11% volgens irRECIST bij 27 evalueerbare patienten met gevorderd weke-delensarcoom (Bui et al., Clin Cancer Res 2023). • Bij longablatie is pneumothorax met drain een veelvoorkomende complicatie (tot ongeveer een kwart van de sessies).",
+      "en": "Almost only retrospective single-centre series with heterogeneous histology; no randomised comparison with metastasectomy or SBRT. A prospective phase II trial of ablation after stable disease on chemotherapy closed after 8 patients because of slow accrual (Hirbe et al., Oncologist 2018). • Survival in these series (median up to 5.4 years after first metastasis) reflects strong selection (low volume, long disease-free interval); it does not prove that local treatment prolongs survival. Even a multicentre propensity score analysis (281 patients with 1 to 5 metastases; HR 0.47 for survival after local treatment, mostly surgery) cannot exclude that selection (Falk et al., Clin Oncol 2015). • Local control drops clearly for lesions larger than 1 to 2 cm. • New metastases elsewhere are common after local treatment (after stereotactic radiotherapy only 19.4% were free of distant progression at 2 years); repeat treatment or systemic therapy remains necessary. • Adding cryoablation to ipilimumab and nivolumab did not increase response: objective response 4% by RECIST and 11% by irRECIST in 27 evaluable patients with advanced soft tissue sarcoma (Bui et al., Clin Cancer Res 2023). • In lung ablation, pneumothorax requiring a drain is a common complication (up to about a quarter of sessions)."
+     }
+    }
+   ],
+   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "sarcoom-lokaal",
+   "kort": "Sarcoom lokaal",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "A Phase II Study of Tumor Ablation in Patients with Metastatic Sarcoma Stable on Chemotherapy",
+   "bron": "https://doi.org/10.1634/theoncologist.2017-0536",
+   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "sarcoom-lokaal",
+   "kort": "Sarcoom lokaal",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Monitoring Sarcoma Response to Immune Checkpoint Inhibition and Local Cryotherapy with Circulating Tumor DNA Analysis",
+   "bron": "https://doi.org/10.1158/1078-0432.ccr-23-0250",
+   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "sarcoom-lokaal",
+   "kort": "Sarcoom lokaal",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Effect on survival of local ablative treatment of metastases from sarcomas: a study of the French sarcoma group",
+   "bron": "https://doi.org/10.1016/j.clon.2014.09.010",
+   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "leverperfusie",
    "kort": "Leverperfusie",
    "type": "tekst",
@@ -7441,46 +7509,6 @@
    "lijst": "core",
    "wat": "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinoma Patients With Irreversible Electroporation: Safety and Efficacy",
    "bron": "https://doi.org/10.1097/SLA.0000000000001441",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "adrenal-ablatie",
-   "kort": "Ablatie bijnier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Survival benefits of computed tomography-guided thermal ablation for adrenal metastases from hepatocellular carcinoma",
-   "bron": "https://doi.org/10.1080/02656736.2019.1663279",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "adrenal-ablatie",
-   "kort": "Ablatie bijnier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Treatment outcomes of percutaneous radiofrequency ablation versus adrenalectomy for adrenal metastases: a retrospective comparative study",
-   "bron": "https://doi.org/10.1007/s40618-020-01212-w",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "adrenal-ablatie",
-   "kort": "Ablatie bijnier",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Comparison between surgery and thermal ablation for adrenal metastases: a retrospective study",
-   "bron": "https://doi.org/10.1080/02656736.2021.1993356",
-   "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "adrenal-ablatie",
-   "kort": "Ablatie bijnier",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Local Control and Survival after Image-Guided Percutaneous Ablation of Adrenal Metastases",
-   "bron": "https://doi.org/10.1016/j.jvir.2017.07.026",
    "reden": "Inhaalslag golf 3: 22 geverifieerde publicaties toegevoegd aan zes ablatie- en embolisatiekaarten"
   }
  ]
