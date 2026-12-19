@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 46,
-  "bron_onbekend": 22,
-  "geverifieerd": 69,
+  "geen_abstract": 47,
+  "bron_onbekend": 21,
+  "geverifieerd": 71,
   "niet_herleid": 76,
-  "zonder_getal": 9
+  "zonder_getal": 7
  },
  "records": [
   {
@@ -2231,41 +2231,117 @@
    "status": "geverifieerd"
   },
   {
-   "id": "5bcdd14be7",
+   "id": "cfdd226a8c",
    "kaart": "adrenal-ablatie",
    "regel": 0,
-   "tekst_nl": "Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024).",
-   "tekst_en": "High technical efficacy (around 90%) with limited local progression; for cryoablation technical success 91.7% and local recurrence 16.7% (dir 2024).",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
-    "90",
-    "91.7",
-    "16.7"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "f70ded6ff1",
-   "kaart": "adrenal-ablatie",
-   "regel": 1,
-   "tekst_nl": "Cryoablatie: lokaal recidief 10,0% bij gemiddeld 3,2 cm en 1,8 jaar follow-up, alle recidieven boven 3 cm (21,0%) (Aoun et al., Abdom Radiol 2021); lokale controle 92% (11 van 12) (Welch et al., Radiology 2011).",
-   "tekst_en": "Cryoablation: local recurrence 10.0% at a mean 3.2 cm and 1.8 years of follow-up, all recurrences above 3 cm (21.0%) (Aoun et al., Abdom Radiol 2021); local control 92% (11 of 12) (Welch et al., Radiology 2011).",
+   "tekst_nl": "Lokale controle: na 1 jaar 80% (95% BI 76 tot 83%), gepoold uit 37 studies (Pan et al., J Vasc Interv Radiol 2020); bij metastasen kleiner dan 5 cm lokale progressievrije overleving na 5 jaar 55% (Frenk et al., J Vasc Interv Radiol 2018).",
+   "tekst_en": "Local control: at 1 year 80% (95% CI 76 to 83%), pooled from 37 studies (Pan et al., J Vasc Interv Radiol 2020); for metastases smaller than 5 cm, 5-year local progression-free survival 55% (Frenk et al., J Vasc Interv Radiol 2018).",
    "soort": "lokale_controle",
    "tijdstip": [
-    "1,8 jaar"
+    "1 jaar",
+    "5 jaar"
    ],
-   "kerngetallen": [],
+   "kerngetallen": [
+    "80",
+    "55"
+   ],
    "getallen": [
-    "10",
-    "3.2",
-    "1.8",
-    "3",
+    "1",
+    "80",
+    "95",
+    "76",
+    "83",
+    "37",
+    "5",
+    "5",
+    "55"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.jvir.2017.07.026",
+    "url": "https://doi.org/10.1016/j.jvir.2017.07.026",
+    "titel": "Local Control and Survival after Image-Guided Percutaneous Ablation of Adrenal Metastases",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 38
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
+  },
+  {
+   "id": "ac3773e8d0",
+   "kaart": "adrenal-ablatie",
+   "regel": 1,
+   "tekst_nl": "Tumorgrootte: na cryoablatie lokaal recidief bij 0 van 21 tumoren tot 3 cm tegen 4 van 19 daarboven (p=0,027; Aoun et al., Abdom Radiol 2021); bij RFA primair technisch succes onder 80% vanaf een gemiddelde diameter van 4 cm (Int J Hyperthermia 2023).",
+   "tekst_en": "Tumour size: after cryoablation local recurrence in 0 of 21 tumours up to 3 cm versus 4 of 19 above (p=0.027; Aoun et al., Abdom Radiol 2021); with RFA primary technical success below 80% from a mean diameter of 4 cm (Int J Hyperthermia 2023).",
+   "soort": "lokale_controle",
+   "tijdstip": [],
+   "kerngetallen": [
+    "0",
+    "21"
+   ],
+   "getallen": [
+    "0",
     "21",
-    "92",
-    "11",
-    "12"
+    "3",
+    "4",
+    "19",
+    "0027",
+    "80",
+    "4"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00261-020-02848-1",
+    "url": "https://doi.org/10.1007/s00261-020-02848-1",
+    "titel": "Percutaneous cryoablation of adrenal metastases: technical feasibility and safety",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 34
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
+  },
+  {
+   "id": "45afc2f0fa",
+   "kaart": "adrenal-ablatie",
+   "regel": 2,
+   "tekst_nl": "Irresectabele metastasen: tumorcontrole bij 27 van 35 patiënten na RFA, na herhaalde RFA bij 2 (Hasegawa et al., Radiology 2015).",
+   "tekst_en": "Unresectable metastases: tumour control in 27 of 35 patients after RFA, after repeat RFA in 2 (Hasegawa et al., Radiology 2015).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "27",
+    "35"
+   ],
+   "getallen": [
+    "27",
+    "35",
+    "2"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.2015142029",
+    "url": "https://doi.org/10.1148/radiol.2015142029",
+    "titel": "Unresectable Adrenal Metastases: Clinical Outcomes of Radiofrequency Ablation",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 35
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
+  },
+  {
+   "id": "8914ee0872",
+   "kaart": "adrenal-ablatie",
+   "regel": 3,
+   "tekst_nl": "Hypertensieve crisis: in 43% van de sessies (Fintelmann et al., J Vasc Interv Radiol 2016), gepoold 21,9% (Pan et al., J Vasc Interv Radiol 2020); minder bloeddrukstijging na alfablokkade vooraf (p=0,034; Welch et al., Radiology 2011).",
+   "tekst_en": "Hypertensive crisis: in 43% of sessions (Fintelmann et al., J Vasc Interv Radiol 2016), pooled 21.9% (Pan et al., J Vasc Interv Radiol 2020); smaller blood-pressure rise after alpha blockade beforehand (p=0.034; Welch et al., Radiology 2011).",
+   "soort": "pijn",
+   "tijdstip": [],
+   "kerngetallen": [
+    "43"
+   ],
+   "getallen": [
+    "43",
+    "21.9"
    ],
    "bron": {
     "sleutel": "doi.org/10.1148/radiol.10100631",
@@ -2276,116 +2352,65 @@
     "n": 12
    },
    "niet_in_abstract": [
-    "1.8",
-    "10",
-    "21",
-    "3.2"
+    "43"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "6b9541683a",
-   "kaart": "adrenal-ablatie",
-   "regel": 2,
-   "tekst_nl": "Meta-analyse van 37 studies (959 patiënten): lokale controle na 1 jaar 80% (95% BI 76 tot 83%) en 1-jaarsoverleving 77%, met ernstige complicaties (CTCAE graad 3 of hoger) bij 16,1% (JVIR 2020). Bij RFA (11 studies, 351 patiënten) was het primaire technische succes 84% en het lokaal recidief 7%; bij een gemiddelde diameter van 4 cm of meer lag het primaire technische succes onder 80% (Liu et al., Int J Hyperthermia 2023).",
-   "tekst_en": "Meta-analysis of 37 studies (959 patients): 1-year local control 80% (95% CI 76 to 83%) and 1-year overall survival 77%, with severe adverse events (CTCAE grade 3 or higher) in 16.1% (JVIR 2020). For RFA (11 studies, 351 patients) primary technical success was 84% and local recurrence 7%; with a mean diameter of 4 cm or more, primary technical success was below 80% (Liu et al., Int J Hyperthermia 2023).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "1 jaar",
-    "1-jaars"
-   ],
-   "kerngetallen": [
-    "80",
-    "77",
-    "16.1",
-    "84",
-    "7"
-   ],
-   "getallen": [
-    "37",
-    "959",
-    "1",
-    "80",
-    "95",
-    "76",
-    "83",
-    "1",
-    "77",
-    "3",
-    "16.1",
-    "11",
-    "351",
-    "84",
-    "7",
-    "4",
-    "80"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1080/02656736.2023.2185575",
-    "url": "https://doi.org/10.1080/02656736.2023.2185575",
-    "titel": "Image-guided radiofrequency ablation for adrenal metastatic tumors: a systematic review and meta-analysis",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": 351
-   },
-   "niet_in_abstract": [
-    "16.1",
-    "77"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "6ff1614735",
-   "kaart": "adrenal-ablatie",
-   "regel": 3,
-   "tekst_nl": "Intraprocedurele hypertensieve events komen voor en zijn te beheersen met alfa-blokkade en drukmonitoring (catecholamine-surge; JVIR 2016).",
-   "tekst_en": "Intraprocedural hypertensive events occur and are manageable with alpha-blockade and pressure monitoring (catecholamine surge; JVIR 2016).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
-  },
-  {
-   "id": "6a5bdf019d",
+   "id": "b8025ce82a",
    "kaart": "adrenal-ablatie",
    "regel": 4,
-   "tekst_nl": "Onder 5 cm even goede lokale controle als chirurgie en radiotherapie (p=0,23), met de laagste complicatiekans en kosten van de drie behandelingen (p<0,001). Bij grotere laesies bleven chirurgie en radiotherapie superieur voor lokale progressievrije overleving (p=0,021) en chirurgie voor totale overleving (p=0,004) (Xie et al., 496 patiënten, Eur Radiol 2026).",
-   "tekst_en": "Below 5 cm, local control equals surgery and radiotherapy (p=0.23), with the lowest complication rate and cost of the three treatments (p<0.001). For larger lesions, surgery and radiotherapy remained superior for local progression-free survival (p=0.021) and surgery for overall survival (p=0.004) (Xie et al., 496 patients, Eur Radiol 2026).",
+   "tekst_nl": "Veiligheid: ernstige bijwerkingen (CTCAE graad 3 of hoger) bij 16,1% (Pan et al., J Vasc Interv Radiol 2020); na cryoablatie majeure complicaties bij 5,0% (Aoun et al., Abdom Radiol 2021).",
+   "tekst_en": "Safety: severe adverse events (CTCAE grade 3 or higher) in 16.1% (Pan et al., J Vasc Interv Radiol 2020); after cryoablation major complications in 5.0% (Aoun et al., Abdom Radiol 2021).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
-    "5"
+    "16.1"
    ],
    "getallen": [
-    "5",
-    "0.23",
-    "0001",
-    "0021",
-    "0004"
+    "3",
+    "16.1",
+    "5"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00330-026-12380-3",
-    "url": "https://link.springer.com/article/10.1007/s00330-026-12380-3",
-    "titel": "Comparative effectiveness of thermal ablation, radiotherapy, and surgery for adrenal metastases: a multi-institutional cohort study",
-    "lijst": "latest",
-    "opzet": null,
-    "n": null
+    "sleutel": "doi.org/10.1007/s00261-020-02848-1",
+    "url": "https://doi.org/10.1007/s00261-020-02848-1",
+    "titel": "Percutaneous cryoablation of adrenal metastases: technical feasibility and safety",
+    "lijst": "core",
+    "opzet": "retro",
+    "n": 34
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "16.1"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "fd279f3cf8",
+   "id": "7cb9c2b32c",
    "kaart": "adrenal-ablatie",
    "regel": 5,
-   "tekst_nl": "Bijniersparend, met behoud van functie bij unilaterale behandeling.",
-   "tekst_en": "Adrenal-sparing, preserving function with unilateral treatment.",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "tekst_nl": "Overleving: na 1 jaar 77%, gepoold (Pan et al., J Vasc Interv Radiol 2020); dit weerspiegelt vooral de selectie van patiënten.",
+   "tekst_en": "Survival: at 1 year 77%, pooled (Pan et al., J Vasc Interv Radiol 2020); this mainly reflects patient selection.",
+   "soort": "overleving",
+   "tijdstip": [
+    "1 jaar"
+   ],
+   "kerngetallen": [
+    "77"
+   ],
+   "getallen": [
+    "1",
+    "77"
+   ],
+   "bron": {
+    "sleutel": "jvir.org/article/s1051-0443(20)31035-6/abstract",
+    "url": "https://www.jvir.org/article/S1051-0443(20)31035-6/abstract",
+    "titel": "Image-Guided Percutaneous Ablation of Adrenal Metastases: A Meta-Analysis of Efficacy and Safety",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 959
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "f3d77c0ab7",

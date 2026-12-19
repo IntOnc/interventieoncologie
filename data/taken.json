@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 682,
+  "totaal": 679,
   "per_prioriteit": {
    "1": 1,
    "2": 489,
-   "3": 192
+   "3": 189
   },
   "per_soort": {
    "trial_resultaat": 1,
@@ -14,8 +14,8 @@
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
-   "bron_koppelen": 22,
-   "getal_toevoegen": 9,
+   "bron_koppelen": 21,
+   "getal_toevoegen": 7,
    "verouderd": 4
   }
  },
@@ -30,24 +30,24 @@
    "doi": "10.1080/02656736.2024.2389288"
   },
   {
-   "id": "ad52c53364",
+   "id": "c21fd4b877",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "adrenal-ablatie",
-   "wat": "Resultaatregel: ['1.8', '10', '21', '3.2'] staat niet in het abstract van 'Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Su'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
+   "wat": "Resultaatregel: ['43'] staat niet in het abstract van 'Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Su'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
    "url": "https://doi.org/10.1148/radiol.10100631",
-   "uitkomst": "f70ded6ff1"
+   "uitkomst": "8914ee0872"
   },
   {
-   "id": "41e86953f3",
+   "id": "c0b59a933a",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "adrenal-ablatie",
-   "wat": "Resultaatregel: ['16.1', '77'] staat niet in het abstract van 'Image-guided radiofrequency ablation for adrenal metastatic tumors: a systematic review an'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1080/02656736.2023.2185575",
-   "uitkomst": "6b9541683a"
+   "wat": "Resultaatregel: ['16.1'] staat niet in het abstract van 'Percutaneous cryoablation of adrenal metastases: technical feasibility and safety'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1007/s00261-020-02848-1",
+   "uitkomst": "b8025ce82a"
   },
   {
    "id": "00977ec87c",
@@ -6333,14 +6333,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "fa011cef58",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "adrenal-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024).",
-   "veld": "results[0]"
-  },
-  {
    "id": "60af251de5",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -7551,22 +7543,6 @@
    "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases originating from non-': ['0.32', '441'] (van 7) niet in het abstract.",
    "veld": "latest[2]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35263662/"
-  },
-  {
-   "id": "96a007ff66",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "adrenal-ablatie",
-   "wat": "Resultaatregel zonder getal: Intraprocedurele hypertensieve events komen voor en zijn te beheersen met alfa-blokkade en drukmonitoring (catecholamine-surge; JVIR 2016).",
-   "veld": "results[3]"
-  },
-  {
-   "id": "839d1461b7",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "adrenal-ablatie",
-   "wat": "Resultaatregel zonder getal: Bijniersparend, met behoud van functie bij unilaterale behandeling.",
-   "veld": "results[5]"
   },
   {
    "id": "a81ac26ed9",

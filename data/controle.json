@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1914,
+  "paren": 1909,
   "nl_en_verschil": 21,
   "publicaties": 1019,
   "getallen_samenvatting": 6645,
   "niet_herleid_samenvatting": 651,
   "zonder_abstract": 411,
   "regels": 222,
-  "regels_geen_abstract": 46,
-  "regels_bron_onbekend": 22,
-  "regels_geverifieerd": 69,
+  "regels_geen_abstract": 47,
+  "regels_bron_onbekend": 21,
+  "regels_geverifieerd": 71,
   "regels_niet_herleid": 76,
-  "regels_zonder_getal": 9
+  "regels_zonder_getal": 7
  },
  "bevindingen": [
   {
@@ -1208,39 +1208,28 @@
    "tekst": "Gecorrigeerde vergelijkingen (propensity score) zijn niet eenduidig. Bij hypervasculaire histologie (46 tegen 46 patienten, tumoren kleiner dan 9 cm³) embolisatie tegen geen embolisatie: bloedverlies "
   },
   {
-   "soort": "regel_zonder_bron",
-   "kaart": "adrenal-ablatie",
-   "veld": "results[0]",
-   "id": "5bcdd14be7",
-   "tekst": "Hoge technische effectiviteit (rond 90%) met beperkte lokale progressie; bij cryoablatie technisch succes 91,7% en lokaal recidief 16,7% (dir 2024)."
-  },
-  {
    "soort": "regel_getal",
    "kaart": "adrenal-ablatie",
-   "veld": "results[1]",
-   "id": "f70ded6ff1",
+   "veld": "results[3]",
+   "id": "8914ee0872",
    "bron": "Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Su",
    "url": "https://doi.org/10.1148/radiol.10100631",
    "niet_in_abstract": [
-    "1.8",
-    "10",
-    "21",
-    "3.2"
+    "43"
    ],
-   "tekst": "Cryoablatie: lokaal recidief 10,0% bij gemiddeld 3,2 cm en 1,8 jaar follow-up, alle recidieven boven 3 cm (21,0%) (Aoun et al., Abdom Radiol 2021); lokale controle 92% (11 van 12) (Welch et al., Radio"
+   "tekst": "Hypertensieve crisis: in 43% van de sessies (Fintelmann et al., J Vasc Interv Radiol 2016), gepoold 21,9% (Pan et al., J Vasc Interv Radiol 2020); minder bloeddrukstijging na alfablokkade vooraf (p=0,"
   },
   {
    "soort": "regel_getal",
    "kaart": "adrenal-ablatie",
-   "veld": "results[2]",
-   "id": "6b9541683a",
-   "bron": "Image-guided radiofrequency ablation for adrenal metastatic tumors: a systematic review an",
-   "url": "https://doi.org/10.1080/02656736.2023.2185575",
+   "veld": "results[4]",
+   "id": "b8025ce82a",
+   "bron": "Percutaneous cryoablation of adrenal metastases: technical feasibility and safety",
+   "url": "https://doi.org/10.1007/s00261-020-02848-1",
    "niet_in_abstract": [
-    "16.1",
-    "77"
+    "16.1"
    ],
-   "tekst": "Meta-analyse van 37 studies (959 patiënten): lokale controle na 1 jaar 80% (95% BI 76 tot 83%) en 1-jaarsoverleving 77%, met ernstige complicaties (CTCAE graad 3 of hoger) bij 16,1% (JVIR 2020). Bij R"
+   "tekst": "Veiligheid: ernstige bijwerkingen (CTCAE graad 3 of hoger) bij 16,1% (Pan et al., J Vasc Interv Radiol 2020); na cryoablatie majeure complicaties bij 5,0% (Aoun et al., Abdom Radiol 2021)."
   },
   {
    "soort": "samenvatting_getal",
