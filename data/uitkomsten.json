@@ -2,7 +2,7 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 105,
+  "bron_onbekend": 106,
   "zonder_getal": 29,
   "geen_abstract": 109,
   "niet_herleid": 19,
@@ -3234,6 +3234,27 @@
     "384",
     "0.62",
     "0.6"
+   ],
+   "status": "bron_onbekend"
+  },
+  {
+   "id": "10ec7be38e",
+   "kaart": "long-ablatie",
+   "regel": 11,
+   "tekst_nl": "Longmetastasen, drie lokale behandelingen naast elkaar (retrospectief, één centrum, 511 patiënten, propensity-gewogen, mediane follow-up 22 maanden): geen verschil in overleving tussen percutane ablatie, sublobaire resectie en SBRT; ablatie gaf geen hoger risico op lokale progressie dan resectie, SBRT wel een lager risico (HR 0,26; p=0,023); ernstige toxiciteit 2,1 tot 2,6% in alle groepen (Chest 2024).",
+   "tekst_en": "Lung metastases, three local treatments side by side (retrospective, single centre, 511 patients, propensity weighted, median follow-up 22 months): no difference in overall survival between percutaneous ablation, sublobar resection and SBRT; ablation carried no higher risk of local progression than resection, whereas SBRT carried a lower risk (HR 0.26; p=0.023); severe toxicity 2.1 to 2.6% in all groups (Chest 2024).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "22 maanden"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "511",
+    "22",
+    "0.26",
+    "0023",
+    "2.1",
+    "2.6"
    ],
    "status": "bron_onbekend"
   },

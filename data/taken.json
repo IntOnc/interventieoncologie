@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1127,
+  "totaal": 1128,
   "per_prioriteit": {
    "1": 72,
    "2": 800,
-   "3": 255
+   "3": 256
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 93,
    "nl_en_verschil": 15,
    "belasting_invullen": 40,
-   "bron_koppelen": 105,
+   "bron_koppelen": 106,
    "getal_toevoegen": 29,
    "verouderd": 7
   }
@@ -11415,6 +11415,14 @@
    "kaart": "long-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PF",
    "veld": "results[10]"
+  },
+  {
+   "id": "9eafca1f03",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "long-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longmetastasen, drie lokale behandelingen naast elkaar (retrospectief, één centrum, 511 patiënten, propensity-gewogen, mediane follow-up 22 maanden): geen versc",
+   "veld": "results[11]"
   },
   {
    "id": "be84cb8e65",
