@@ -4,9 +4,9 @@
  "samenvatting": {
   "bron_onbekend": 104,
   "zonder_getal": 28,
-  "geen_abstract": 110,
+  "geen_abstract": 111,
   "niet_herleid": 19,
-  "geverifieerd": 47
+  "geverifieerd": 46
  },
  "records": [
   {
@@ -1033,27 +1033,40 @@
    "status": "geen_abstract"
   },
   {
-   "id": "8664a6805c",
+   "id": "08774b21ab",
    "kaart": "desmoid-cryo",
    "regel": 3,
-   "tekst_nl": "Gunstig veiligheidsprofiel: majeure complicaties ongeveer 4%, met zenuwletsel als belangrijkste (Vora et al., PLOS One 2021).",
-   "tekst_en": "Favourable safety profile: major complications about 4%, with nerve injury the most common (Vora et al., PLOS One 2021).",
+   "tekst_nl": "Majeure complicaties gepoold ongeveer 4%, met zenuwletsel als belangrijkste (Vora et al., PLOS One 2021). Per patiënt gerekend ligt het hoger: graad 3 tot 4-toxiciteit bij 22% in de prospectieve CRYODESMO-O1-studie (50 patiënten, mediane tumordiameter 89 mm), en majeure complicaties bij 13,3 tot 30% van de patiënten tegen 2,4 tot 6,7% van de sessies in een systematische review van 5 studies met 146 patiënten (Cazzato et al., CVIR 2022).",
+   "tekst_en": "Pooled major complications about 4%, with nerve injury the most common (Vora et al., PLOS One 2021). Per patient the rate is higher: grade 3 to 4 toxicity in 22% in the prospective CRYODESMO-O1 study (50 patients, median tumour diameter 89 mm), and major complications in 13.3 to 30% of patients versus 2.4 to 6.7% of sessions in a systematic review of 5 studies with 146 patients (Cazzato et al., CVIR 2022).",
    "soort": "veiligheid",
    "tijdstip": [],
-   "kerngetallen": [],
+   "kerngetallen": [
+    "4",
+    "22"
+   ],
    "getallen": [
-    "4"
+    "4",
+    "3",
+    "4",
+    "22",
+    "50",
+    "89",
+    "13.3",
+    "30",
+    "2.4",
+    "6.7",
+    "5",
+    "146"
    ],
    "bron": {
-    "sleutel": "journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657",
-    "titel": "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1007/s00270-022-03091-5",
+    "url": "https://doi.org/10.1007/s00270-022-03091-5",
+    "titel": "Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation",
+    "lijst": "latest",
     "opzet": "meta",
-    "n": 234
+    "n": 146
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "e7792841f0",
