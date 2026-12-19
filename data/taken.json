@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1126,
+  "totaal": 1127,
   "per_prioriteit": {
    "1": 72,
-   "2": 799,
+   "2": 800,
    "3": 255
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
-   "getal_herleiden": 92,
+   "getal_herleiden": 93,
    "nl_en_verschil": 15,
    "belasting_invullen": 40,
-   "bron_koppelen": 104,
-   "getal_toevoegen": 30,
+   "bron_koppelen": 105,
+   "getal_toevoegen": 29,
    "verouderd": 7
   }
  },
@@ -902,8 +902,8 @@
    "raakt": [
     "Personalised versus standard dosimetry approach of selective internal ",
     "The Efficacy of Hepatic 90Y Resin Radioembolization for Metastatic Neu",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
     "Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver ",
+    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
     "Long-term outcomes following 90Y Radioembolization of neuroendocrine l"
    ],
    "lijkt_op": null
@@ -1227,6 +1227,16 @@
    "veld": "results[4]",
    "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
    "uitkomst": "c2c2d8dc02"
+  },
+  {
+   "id": "9e8409c426",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "net-embolisatie",
+   "wat": "Resultaatregel: ['43'] staat niet in het abstract van 'Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver Metastases: Internat'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[6]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
+   "uitkomst": "eea0032991"
   },
   {
    "id": "941bfb7e9a",
@@ -11455,6 +11465,14 @@
    "veld": "results[2]"
   },
   {
+   "id": "da69d3b929",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "net-embolisatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: TAE tegen chirurgische debulking, retrospectief met IPTW (78 patiënten, een centrum): mediane progressievrije overleving 9 versus 13 maanden (p=0,003) in het vo",
+   "veld": "results[8]"
+  },
+  {
    "id": "8dfd5fad4a",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -12559,14 +12577,6 @@
    "kaart": "net-embolisatie",
    "wat": "Resultaatregel zonder getal: Lever-progressievrije overleving gelijk voor bland embolisatie (TAE) en chemo-embolisatie (cTACE) (RETNET; Soulen et al., JVIR 2025, p=0,2).",
    "veld": "results[0]"
-  },
-  {
-   "id": "004baa7d20",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "net-embolisatie",
-   "wat": "Resultaatregel zonder getal: Hoge symptomatische respons bij functionele NET (carcinoïdsyndroom).",
-   "veld": "results[3]"
   },
   {
    "id": "afbcf5838a",

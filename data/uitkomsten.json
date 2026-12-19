@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "bron_onbekend": 104,
-  "zonder_getal": 30,
-  "geen_abstract": 105,
-  "geverifieerd": 47,
-  "niet_herleid": 18
+  "bron_onbekend": 105,
+  "zonder_getal": 29,
+  "geen_abstract": 109,
+  "niet_herleid": 19,
+  "geverifieerd": 47
  },
  "records": [
   {
@@ -111,9 +111,112 @@
    "status": "geen_abstract"
   },
   {
-   "id": "979a688f4d",
+   "id": "e3e13561d1",
    "kaart": "net-embolisatie",
    "regel": 2,
+   "tekst_nl": "Chemo-embolisatie met streptozotocine (TACE-STZ) tegen TAE, cohort met propensity-correctie (116 patiënten): objectieve respons 43% versus 22% (p=0,045); langere progressievrije overleving alleen bij pancreas-NET (12,9 versus 6,4 maanden, p=0,026), niet bij dunnedarm-NET (p=0,47) (Védie et al., Endocr Relat Cancer 2025).",
+   "tekst_en": "Chemoembolisation with streptozotocin (TACE-STZ) versus TAE, propensity-adjusted cohort (116 patients): objective response 43% versus 22% (p=0.045); longer progression-free survival only in pancreatic NET (12.9 versus 6.4 months, p=0.026), not in small intestine NET (p=0.47) (Védie et al., Endocr Relat Cancer 2025).",
+   "soort": "overleving",
+   "tijdstip": [
+    "6,4 maanden"
+   ],
+   "kerngetallen": [
+    "43",
+    "22"
+   ],
+   "getallen": [
+    "116",
+    "43",
+    "22",
+    "0045",
+    "12.9",
+    "6.4",
+    "0026",
+    "0.47"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1530/erc-25-0298",
+    "url": "https://doi.org/10.1530/erc-25-0298",
+    "titel": "Chemoembolization using streptozotocin versus embolization in metastatic NETs",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 116
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "388e1832fd",
+   "kaart": "net-embolisatie",
+   "regel": 3,
+   "tekst_nl": "TACE tegen radio-embolisatie, meta-analyse van 6 cohortstudies (643 patiënten): betere totale overleving na TACE (OR 1,92; 95% BI 1,14 tot 3,22; p=0,014), zonder verschil in lever-progressievrije overleving (p=0,96) of majeure complicaties (6,9% versus 8,5%, p=0,71); er zijn geen gerandomiseerde vergelijkingen (Ngo et al., Ann Surg Oncol 2021).",
+   "tekst_en": "TACE versus radioembolisation, meta-analysis of 6 cohort studies (643 patients): better overall survival after TACE (OR 1.92; 95% CI 1.14 to 3.22; p=0.014), with no difference in hepatic progression-free survival (p=0.96) or major complications (6.9% versus 8.5%, p=0.71); there are no randomised comparisons (Ngo et al., Ann Surg Oncol 2021).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "1.92"
+   ],
+   "getallen": [
+    "6",
+    "643",
+    "1.92",
+    "95",
+    "1.14",
+    "3.22",
+    "0014",
+    "0.96",
+    "6.9",
+    "8.5",
+    "0.71"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1245/s10434-020-09469-4",
+    "url": "https://doi.org/10.1245/s10434-020-09469-4",
+    "titel": "Chemoembolization Versus Radioembolization for Neuroendocrine Liver Metastases: A Meta-analysis Comparing Clinical Outcomes",
+    "lijst": "latest",
+    "opzet": "meta",
+    "n": 643
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "6727b95113",
+   "kaart": "net-embolisatie",
+   "regel": 4,
+   "tekst_nl": "Radio-embolisatie tegen TAE bij dunnedarm-NET, gerandomiseerde pilot (11 patiënten): partiële respons na 3 maanden bij geen van de 6 versus alle 5 patiënten (p=0,0022), na 6 maanden 33% versus 80% (niet significant); te klein voor conclusies (Elf et al., World J Surg 2018).",
+   "tekst_en": "Radioembolisation versus TAE in small intestinal NET, randomised pilot (11 patients): partial response at 3 months in none of 6 versus all 5 patients (p=0.0022), at 6 months 33% versus 80% (not significant); too small for conclusions (Elf et al., World J Surg 2018).",
+   "soort": "respons",
+   "tijdstip": [
+    "3 maanden",
+    "6 maanden"
+   ],
+   "kerngetallen": [
+    "33",
+    "80"
+   ],
+   "getallen": [
+    "11",
+    "3",
+    "6",
+    "5",
+    "0.0022",
+    "6",
+    "33",
+    "80"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00268-017-4324-9",
+    "url": "https://doi.org/10.1007/s00268-017-4324-9",
+    "titel": "Radioembolization Versus Bland Embolization for Hepatic Metastases from Small Intestinal Neuroendocrine Tumors: Short-Term Results of a Randomized Clinical Trial",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 11
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "979a688f4d",
+   "kaart": "net-embolisatie",
+   "regel": 5,
    "tekst_nl": "Radio-embolisatie (Y-90, hars), meta-analyse van 12 studies (435 procedures): objectieve respons 50% (95% BI 38 tot 62), ziektecontrole 86% (95% BI 78 tot 92), mediane totale overleving 28,5 maanden (Devcic et al., J Nucl Med 2014).",
    "tekst_en": "Radioembolization (Y-90, resin), meta-analysis of 12 studies (435 procedures): objective response 50% (95% CI 38 to 62), disease control 86% (95% CI 78 to 92), median overall survival 28.5 months (Devcic et al., J Nucl Med 2014).",
    "soort": "overleving",
@@ -148,16 +251,92 @@
    "status": "geen_abstract"
   },
   {
-   "id": "8e73284845",
+   "id": "eea0032991",
    "kaart": "net-embolisatie",
-   "regel": 3,
-   "tekst_nl": "Hoge symptomatische respons bij functionele NET (carcinoïdsyndroom).",
-   "tekst_en": "High symptomatic response in functional NET (carcinoid syndrome).",
+   "regel": 6,
+   "tekst_nl": "Holmium-166-radio-embolisatie na PRRT bij drie of meer levermetastasen (HEPAR PLuS, eenarmige fase 2, 31 patiënten): objectieve respons in het behandelde levervolume 43% (95% BI 26 tot 63), met een fatale radio-embolisatie-geïnduceerde leverziekte (Braat et al., Lancet Oncol 2020).",
+   "tekst_en": "Holmium-166 radioembolisation after PRRT in three or more liver metastases (HEPAR PLuS, single-arm phase 2, 31 patients): objective response in the treated liver volume 43% (95% CI 26 to 63), with one fatal radioembolisation-induced liver disease (Braat et al., Lancet Oncol 2020).",
    "soort": "respons",
    "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "kerngetallen": [
+    "43"
+   ],
+   "getallen": [
+    "166",
+    "2",
+    "31",
+    "43",
+    "95",
+    "26",
+    "63"
+   ],
+   "bron": {
+    "sleutel": "pubmed.ncbi.nlm.nih.gov/30603975",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
+    "titel": "Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver Metastases: International Multicenter Study on Efficacy and Toxicity",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 244
+   },
+   "niet_in_abstract": [
+    "43"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "a2b111a88d",
+   "kaart": "net-embolisatie",
+   "regel": 7,
+   "tekst_nl": "Symptomatische respons bij 55,2% en partiële respons bij 36,6% in een systematische review van 101 studies (5545 patiënten, 16 prospectief), met een mediane progressievrije overleving van 18,4 maanden en zonder significant verschil tussen de vormen van embolisatie (Kanabar et al., Neuroendocrinology 2020).",
+   "tekst_en": "Symptomatic response in 55.2% and partial response in 36.6% in a systematic review of 101 studies (5545 patients, 16 prospective), with a median progression-free survival of 18.4 months and no significant difference between types of embolisation (Kanabar et al., Neuroendocrinology 2020).",
+   "soort": "overleving",
+   "tijdstip": [
+    "18,4 maanden"
+   ],
+   "kerngetallen": [
+    "55.2"
+   ],
+   "getallen": [
+    "55.2",
+    "36.6",
+    "101",
+    "5545",
+    "16",
+    "18.4"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1159/000507194",
+    "url": "https://doi.org/10.1159/000507194",
+    "titel": "Liver Embolisation for Patients with Neuroendocrine Neoplasms: Systematic Review",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 5545
+   },
+   "status": "geen_abstract"
+  },
+  {
+   "id": "7ac3333358",
+   "kaart": "net-embolisatie",
+   "regel": 8,
+   "tekst_nl": "TAE tegen chirurgische debulking, retrospectief met IPTW (78 patiënten, een centrum): mediane progressievrije overleving 9 versus 13 maanden (p=0,003) in het voordeel van chirurgie eerst; de TAE-groep had vaker Ki-67 >20% en een grotere tumorlast (Lu et al., Surgery 2026).",
+   "tekst_en": "TAE versus surgical debulking, retrospective with IPTW (78 patients, single centre): median progression-free survival 9 versus 13 months (p=0.003) in favour of surgery first; the TAE group more often had Ki-67 >20% and a greater tumour burden (Lu et al., Surgery 2026).",
+   "soort": "overleving",
+   "tijdstip": [
+    "13 maanden"
+   ],
+   "kerngetallen": [
+    "9",
+    "13"
+   ],
+   "getallen": [
+    "78",
+    "9",
+    "13",
+    "0003",
+    "67",
+    "20"
+   ],
+   "status": "bron_onbekend"
   },
   {
    "id": "25d199ed2d",

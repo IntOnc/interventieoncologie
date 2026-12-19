@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1697,
+  "paren": 1708,
   "nl_en_verschil": 16,
-  "publicaties": 604,
+  "publicaties": 610,
   "getallen_samenvatting": 3024,
   "niet_herleid_samenvatting": 446,
-  "zonder_abstract": 289,
-  "regels": 304,
-  "regels_bron_onbekend": 104,
-  "regels_zonder_getal": 30,
-  "regels_geen_abstract": 105,
-  "regels_geverifieerd": 47,
-  "regels_niet_herleid": 18
+  "zonder_abstract": 295,
+  "regels": 309,
+  "regels_bron_onbekend": 105,
+  "regels_zonder_getal": 29,
+  "regels_geen_abstract": 109,
+  "regels_niet_herleid": 19,
+  "regels_geverifieerd": 47
  },
  "bevindingen": [
   {
@@ -156,6 +156,25 @@
     "29.3"
    ],
    "van": 10
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "net-embolisatie",
+   "veld": "results[6]",
+   "id": "eea0032991",
+   "bron": "Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver Metastases: Internat",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
+   "niet_in_abstract": [
+    "43"
+   ],
+   "tekst": "Holmium-166-radio-embolisatie na PRRT bij drie of meer levermetastasen (HEPAR PLuS, eenarmige fase 2, 31 patiënten): objectieve respons in het behandelde levervolume 43% (95% BI 26 tot 63), met een fa"
+  },
+  {
+   "soort": "regel_zonder_bron",
+   "kaart": "net-embolisatie",
+   "veld": "results[8]",
+   "id": "7ac3333358",
+   "tekst": "TAE tegen chirurgische debulking, retrospectief met IPTW (78 patiënten, een centrum): mediane progressievrije overleving 9 versus 13 maanden (p=0,003) in het vo"
   },
   {
    "soort": "samenvatting_getal",
