@@ -326,8 +326,9 @@
    "id": "prostaat-ablatie",
    "status": "af",
    "voordelen": true,
-   "notities": "nieuw opgezet volgens paginamodel; vgl_res nog per studie uitschrijven bij volgende ronde",
-   "opzet2": false
+   "notities": "Opzet 2 (19 december): lay 2 met drie resultaatgroepen (primair, recidief na radiotherapie, veiligheid en techniek) en een vgl_sam-object voor elke vergelijking: focale therapie tegen prostatectomie (meta-analyse Hinojosa-Gonzalez en drie gematchte cohorten: cryoablatie en laserablatie in SEER, IRE tegen robotprostatectomie), salvage focale therapie tegen salvage prostatectomie (JAMA Oncol 2026) en cryoablatie tegen laserablatie (SEER). Paren vastgelegd in vergelijkingen-correcties.json (JAMA Oncol werd als cryo tegen radiotherapie herkend, Clin Genitourin Cancer 2025 als combinatie). Ongunstig zichtbaar: lagere kankerspecifieke overleving na cryoablatie (Front Oncol 2020), hogere totale mortaliteit na laserablatie, vaker salvage (HR 2,05) en herbehandeling 33%. Abstracts van de vier studies uit 2026 staan niet in de repo; getallen nagelezen op PubMed (meta-analyse, HEAT/ICE, laserregister) en het Weill Cornell-record (JAMA Oncol); jamanetwork.com niet bereikbaar. Eerste auteurs aangevuld uit data/auteurs.json (Guo, Zheng, Collettini, Scheltema). Geen nl_regel: geen Nederlandse richtlijn of vergoeding op de pagina. Niet te onderbouwen voor Kracht van IR: opnameduur, kosten, verdoving en herstel tegenover prostatectomie of radiotherapie (geen vergelijkende getallen in de repo). vgl_res nog per studie uitschrijven. Verwijzing \"Light et al.\" linkt naar JAMA Oncol; HEAT/ICE daarom als \"HEAT en ICE, Eur Urol 2026\".",
+   "opzet2": true,
+   "datum": "2026-12-19"
   }
  ]
 }

@@ -38989,15 +38989,13 @@
     "crumb": "Interventieoncologie · Prostaat",
     "title": "Percutane focale ablatie van prostaatcarcinoom",
     "proc": "Behandeling: transperineale focale ablatie met naalden (cryoablatie, irreversibele elektroporatie, laserablatie)",
-    "grade": "Bewijs: Beperkt (observationele studies en registers; RCT's lopen)",
+    "grade": "Bewijs: een meta-analyse van observationele studies, gematchte cohorten en prospectieve registers; geen gepubliceerde RCT (ENFORCE focal en PART lopen)",
     "date": "Herzien: 19 dec 2026 · v1.0",
-    "bl": "Bij focale ablatie wordt alleen de tumor in de prostaat behandeld, met behoud van de rest van de klier. Percutaan gebeurt dat met naalden via het perineum: cryoablatie (bevriezen), irreversibele elektroporatie (IRE, elektrische pulsen zonder warmte) of laserablatie. De doelgroep is geselecteerd, op MRI zichtbaar intermediair-risico prostaatcarcinoom en een lokaal recidief na radiotherapie.\n\nIn een meta-analyse van 8399 patiënten (focale therapie met verschillende technieken) was na 12 maanden de continentie en erectiele functie beter dan na prostatectomie, maar was vaker een salvagebehandeling nodig. Gerandomiseerd bewijs ontbreekt nog; de EAU-richtlijn beperkt focale ablatie bij intermediair risico tot klinische studies en registers. In Nederland loopt de RCT ENFORCE focal.",
+    "bl": "Percutane focale ablatie behandelt alleen de tumor in de prostaat en spaart continentie en erectie beter dan prostatectomie, maar vaker is een tweede behandeling nodig.\n\nIn een meta-analyse van 11 observationele studies (8399 patiënten, verschillende focale technieken) waren continentie en erectiele functie na 12 maanden beter dan na prostatectomie (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Wel was vaker een salvagebehandeling nodig. Bij een recidief na radiotherapie verschilde de kankerspecifieke overleving niet significant van salvage prostatectomie (Light et al., JAMA Oncol 2026). De doelgroep is op MRI zichtbaar intermediair-risico prostaatcarcinoom en een lokaal recidief na radiotherapie. Gerandomiseerd bewijs ontbreekt nog; de EAU beperkt focale ablatie bij intermediair risico tot studies en registers.",
     "crit": [
-     "<b>Intermediair risico</b> met een op MRI zichtbare, met biopsie bevestigde index-laesie; volgens de EAU alleen binnen klinische studies of registers.",
-     "Geen focale therapie bij <b>hoog risico</b> (EAU, sterke aanbeveling); bij laag risico is active surveillance de standaard.",
-     "<b>Lokaal recidief na radiotherapie</b>, biopsiebewezen en zonder metastasen.",
-     "Bereid tot intensieve follow-up met PSA, MRI en controlebiopten, en tot een eventuele tweede sessie.",
-     "Bespreking in een uro-oncologisch MDO; de techniek hangt af van ligging en grootte van de laesie."
+     "<b>Intermediair risico</b> met een op MRI zichtbare, met biopsie bevestigde index-laesie, alleen binnen klinische studies of registers (EAU 2025).",
+     "<b>Lokaal recidief na radiotherapie</b>, biopsiebewezen en zonder metastasen (Light et al., JAMA Oncol 2026).",
+     "Bereid tot follow-up met PSA, MRI en controlebiopten en tot een eventuele tweede sessie; een positieve MRI na behandeling voorspelde een recidief (de Bie et al., Radiology 2026)."
     ],
     "results": [
      "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (<b>OR 3,45</b>) en erectiele functie (<b>OR 6,43</b>), maar vaker salvagebehandeling (HR 2,05; p=0,002), zonder verschil in totale overleving (Int Urol Nephrol 2026). Cryoablatie gaf in SEER (gematcht, 1942 tegen 5826 patiënten, focaal of hele klier niet vermeld) een lagere kankerspecifieke overleving dan prostatectomie (HR 2,07; 10-jaars 98,1% tegen 99,2%; Front Oncol 2020). Laserablatie gaf in SEER (gematcht, 321 paren) geen verschil in kankerspecifieke mortaliteit (HR 0,82; p=0,79), maar een hogere totale mortaliteit (HR 2,35; p=0,0016), wat bij gelijke kankerspecifieke sterfte door selectie kan komen (Clin Genitourin Cancer 2019).",
@@ -39008,10 +39006,9 @@
      "Cryoablatie tegen laserablatie (SEER, 712 per groep): geen verschil in kankerspecifieke of totale overleving (Clin Genitourin Cancer 2025)."
     ],
     "lim": [
-     "Geen gepubliceerde RCT tegen radicale behandeling; alle vergelijkingen zijn observationeel en gevoelig voor selectie.",
-     "Een deel van het bewijs (meta-analyse, HEAT- en ICE-registers, salvagecohort) gaat over focale therapie in het algemeen, waaronder HIFU; studies naar alleen percutane technieken zijn kleiner en korter.",
-     "Een op de drie patiënten krijgt binnen 10 jaar een lokale herbehandeling (HEAT en ICE).",
-     "Multifocale ziekte kan buiten het behandelde gebied terugkomen; follow-up met MRI en biopsie is nodig."
+     "<b>Hoog risico</b>: geen focale therapie (EAU 2025, sterke aanbeveling); bij laag risico is active surveillance de standaard.",
+     "<b>Multifocale ziekte</b>: recidief buiten het behandelde gebied bij 0 tot 33% na focale IRE (Cheng et al., Transl Androl Urol 2025).",
+     "<b>Tweede behandeling vermijden</b>: binnen 10 jaar kreeg een op de drie een lokale herbehandeling (HEAT en ICE, Eur Urol 2026)."
     ],
     "alts": [
      [
@@ -39127,7 +39124,7 @@
       "https://doi.org/10.3389/fonc.2020.01489",
       "<b>Opzet:</b> SEER-populatiecohort (2004 tot 2015) van cryoablatie tegen radicale prostatectomie bij laag- en intermediair-risico gelokaliseerd prostaatcarcinoom, met 1:3 propensity score matching (1942 cryoablatie, 5826 prostatectomie) en als controle een gewogen analyse (SMRW); mediane follow-up 85 en 72 maanden. <b>Resultaten:</b> na cryoablatie een lagere kankerspecifieke overleving (HR 2,07; p=0,007) en totale overleving (HR 2,09; p<0,001), bevestigd in het gewogen model (HR 2,66 en 2,29; beide p<0,001). 10-jaars kankerspecifieke overleving 98,1% tegen 99,2% en totale overleving 61,3% tegen 79,9%. <b>Kanttekening:</b> registerdata zonder PSA-, biopsie- of functie-uitkomsten, en het abstract onderscheidt focale cryoablatie niet van behandeling van de hele klier. Het grote verschil in totale overleving kan wijzen op selectie van oudere of minder fitte patienten voor cryoablatie; ook het kleine absolute verschil in kankerspecifieke overleving valt wel uit in het nadeel van cryoablatie.",
       202001,
-      null,
+      "Guo et al.",
       {
        "d": "retro",
        "n": 7768,
@@ -39142,7 +39139,7 @@
       "https://doi.org/10.1016/j.clgc.2019.08.008",
       "<b>Opzet:</b> SEER-populatiecohort (2004 tot 2015) van focale laserablatie (442) tegen radicale prostatectomie (12433), met propensity score matching (321 paren) en SMR-weging; gemiddelde follow-up 60 tot 62 maanden. <b>Resultaten:</b> na matching geen verschil in kankerspecifieke mortaliteit (HR 0,82; 95% BI 0,18 tot 3,67; p=0,79), wel een hogere totale mortaliteit na laserablatie (HR 2,35; 95% BI 1,38 tot 3,98; p=0,0016). <b>Conclusie:</b> registergegevens zonder PSA-, biopsie- of functie-uitkomsten; een hogere totale sterfte bij gelijke kankerspecifieke sterfte kan door resterende selectie (leeftijd, comorbiditeit) komen.",
       201901,
-      null,
+      "Zheng et al.",
       {
        "d": "retro",
        "n": 12875,
@@ -39157,7 +39154,7 @@
       "https://doi.org/10.1148/radiol.2019181987",
       "<b>Opzet:</b> prospectieve eencentrische studie (2014 tot 2017) van focale IRE onder MRI-echofusie bij 30 mannen met laag- tot intermediair-risico prostaatcarcinoom (PSA ≤15 ng/ml, Gleason ≤3+4, laesie ≤20 mm, gemiddeld 13,5 mm). <b>Resultaten:</b> één graad III-complicatie (urethrastrictuur); erectie voldoende voor penetratie 83,3% vooraf en 79,3% na 12 maanden, pad-vrije continentie 90% en 86,2% (beide p>0,99); PSA mediaan van 8,65 naar 2,35 ng/ml (p<0,001); in-field falen bij 17,9% (5 van 28) op MRI en gerichte biopten na 6 maanden. <b>Conclusie:</b> weinig urogenitale toxiciteit, maar klein, eenarmig en met korte follow-up (mediaan 20 maanden).",
       201901,
-      null,
+      "Collettini et al.",
       {
        "d": "prosp",
        "n": 30,
@@ -39172,7 +39169,7 @@
       "https://doi.org/10.1007/s00345-018-2281-z",
       "<b>Opzet:</b> gepaarde vergelijking met propensity score matching van unifocale focale IRE tegen zenuwsparende robotgeassisteerde radicale prostatectomie bij T1c tot cT2b significant prostaatcarcinoom (hoogvolume ISUP 1 of ISUP 2 of 3), 50 tegen 50 patiënten; patiëntgerapporteerde uitkomsten (EPIC, AUA-symptoomscore, SF-12) prospectief verzameld. <b>Resultaten:</b> na IRE vaker pad-vrije continentie, met een absoluut verschil van 44, 21, 13 en 14% na 1,5, 3, 6 en 12 maanden, en vaker erecties voldoende voor gemeenschap (verschil 32, 46, 27 en 22%); de EPIC-somscores verschilden niet. Vroeg oncologisch falen kwam vaker voor na IRE; het abstract geeft daarvoor geen percentage. <b>Kanttekening:</b> niet gerandomiseerd, follow-up 12 maanden, en oncologisch falen is per arm anders gedefinieerd (biochemisch recidief na prostatectomie, positieve controlebiopten na IRE), zodat de oncologische vergelijking moeilijk te interpreteren is.",
       201801,
-      null,
+      "Scheltema et al.",
       {
        "d": "prosp",
        "n": 100,
@@ -39202,35 +39199,141 @@
     },
     "sterk": {
      "punten": [
-      "<b>Behoud van continentie en erectiele functie</b>: na 12 maanden betere continentie (OR 3,45) en erectiele functie (OR 6,43) dan na prostatectomie, in een meta-analyse van 8399 patiënten (Int Urol Nephrol 2026).",
-      "<b>Minder complicaties bij een recidief na radiotherapie</b>: salvage focale therapie gaf veel minder complicaties dan salvage prostatectomie (aangepaste OR 24,2 voor complicaties na prostatectomie), bij een niet significant verschillende kankerspecifieke overleving (JAMA Oncol 2026).",
-      "<b class=\"kant\">Kanttekening</b>: na focale therapie is vaker een salvagebehandeling nodig (HR 2,05) en een op de drie patiënten krijgt binnen 10 jaar een lokale herbehandeling."
+      "<b>Behoud van continentie en erectiele functie</b>: na 12 maanden betere continentie (OR 3,45) en erectiele functie (OR 6,43) dan na prostatectomie, in een meta-analyse van 8399 patiënten (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026).",
+      "<b>Minder complicaties bij een recidief na radiotherapie</b>: salvage focale therapie gaf veel minder complicaties dan salvage prostatectomie (aangepaste OR 24,2 voor complicaties na prostatectomie), bij een niet significant verschillende kankerspecifieke overleving (Light et al., JAMA Oncol 2026).",
+      "<b class=\"kant\">Kanttekening</b>: na focale therapie is vaker een salvagebehandeling nodig dan na prostatectomie (HR 2,05; Hinojosa-Gonzalez et al., Int Urol Nephrol 2026)."
      ],
      "bronnen": [
       {
-       "t": "Int Urol Nephrol 2026 (meta-analyse)",
+       "t": "Hinojosa-Gonzalez et al., Int Urol Nephrol 2026 (meta-analyse)",
        "u": "https://doi.org/10.1007/s11255-026-05466-w"
       },
       {
-       "t": "JAMA Oncol 2026 (salvage)",
+       "t": "Light et al., JAMA Oncol 2026 (salvage)",
        "u": "https://doi.org/10.1001/jamaoncol.2025.6448"
       }
+     ],
+     "kort": [
+      [
+       "Continentie en erectie",
+       "beter behouden dan na prostatectomie (OR 3,45 en 6,43)"
+      ],
+      [
+       "Minder complicaties als salvage",
+       "aangepaste OR 24,2 voor complicaties na salvage prostatectomie"
+      ]
      ]
+    },
+    "lay": 2,
+    "naam_kort": "Focale ablatie",
+    "res_groepen": [
+     {
+      "id": "primair",
+      "titel": "Primair gelokaliseerd prostaatcarcinoom",
+      "kort": "Primair",
+      "regels": [
+       {
+        "m": "Kankerspecifieke sterfte na 10 jaar",
+        "g": "0,13%",
+        "b": "3477 patiënten, vooral HIFU (580 cryotherapie); metastasen 3,3%, lokale herbehandeling 33% (HEAT en ICE, Eur Urol 2026)"
+       },
+       {
+        "m": "Laserablatie: klinisch significant in-field recidief na 12 maanden",
+        "g": "17%",
+        "b": "195 mannen, vier centra; elk in-field recidief 24% (de Bie et al., Radiology 2026)"
+       },
+       {
+        "m": "IRE: in-field recidief",
+        "g": "0 tot 33%",
+        "b": "29 studies, zonder pooling (Cheng et al., Transl Androl Urol 2025); prospectief 5 van 28 (17,9%) na 6 maanden (Collettini et al., Radiology 2019)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Na 12 maanden <span class=\"irplus\">betere continentie en erectie</span> dan na prostatectomie, maar vaker een salvagebehandeling; alleen observationele studies.",
+        "o": "Totale overleving niet verschillend (HR 1,71; p=0,20; Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Lagere kankerspecifieke overleving na cryoablatie in SEER: 10-jaars 98,1% tegen 99,2% (HR 2,07; Front Oncol 2020). Na laserablatie kankerspecifieke mortaliteit gelijk (HR 0,82), totale mortaliteit hoger (HR 2,35), mogelijk door selectie (Zheng et al., Clin Genitourin Cancer 2019).",
+        "f": "Continentie OR 3,45 en erectiele functie OR 6,43 na 12 maanden (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Na IRE na 12 maanden 14% vaker pad-vrije continentie en 22% vaker erecties voldoende voor gemeenschap dan na zenuwsparende robotprostatectomie (Scheltema et al., World J Urol 2018).",
+        "h": "Vaker salvagebehandeling (HR 2,05) en falen (HR 2,68) na focale therapie (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Vroeg oncologisch falen vaker na IRE, per arm anders gedefinieerd (Scheltema et al., World J Urol 2018).",
+        "n": "Een meta-analyse van 11 observationele studies en gematchte registercohorten; het verschil in kankercontrole werd kleiner in gematchte studies."
+       }
+      }
+     },
+     {
+      "id": "salvage",
+      "titel": "Lokaal recidief na radiotherapie",
+      "kort": "Recidief na radiotherapie",
+      "regels": [
+       {
+        "m": "Salvage-IRE: in-field recidief",
+        "g": "0 tot 10%",
+        "b": "Herbehandeling 0 tot 24% (Cheng et al., Transl Androl Urol 2025)"
+       },
+       {
+        "m": "Salvage-IRE: daling pad-vrije continentie",
+        "g": "4 tot 33%",
+        "b": "Drie studies; potentie daalde met 14 tot 22% in vier studies (Cheng et al., Transl Androl Urol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Kankerspecifieke overleving niet significant verschillend van salvage prostatectomie, met <span class=\"irplus\">veel minder complicaties</span>.",
+        "o": "10-jaars kankerspecifieke overleving 92% tegen 99% (p=0,15); totale overleving niet verschillend (p=0,72) (Light et al., JAMA Oncol 2026).",
+        "b": "<span class=\"irplus\">Minder complicaties</span>: na salvage prostatectomie meer complicaties (aangepaste OR 24,20) en meer majeure complicaties (aangepaste OR 9,31; beide p<0,001) (Light et al., JAMA Oncol 2026).",
+        "n": "Dit berust op één studie: een gematcht cohort van HIFU of cryotherapie, met de chirurgische arm uit een ander, retrospectief register."
+       }
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Veiligheid en techniek",
+      "kort": "Veiligheid",
+      "regels": [
+       {
+        "m": "Focale IRE: Clavien-Dindo III",
+        "g": "1 tot 19%",
+        "b": "Zes studies; twee rectourethrale fistels (Cheng et al., Transl Androl Urol 2025)"
+       },
+       {
+        "m": "IRE: pad-vrije continentie na 12 maanden",
+        "g": "86,2%",
+        "b": "90% vooraf; erectie 79,3% tegen 83,3% vooraf; 30 mannen, prospectief (Collettini et al., Radiology 2019)"
+       },
+       {
+        "m": "Positieve MRI na laserablatie voorspelt recidief",
+        "g": "83% / 89%",
+        "b": "Sensitiviteit en specificiteit (de Bie et al., Radiology 2026)"
+       }
+      ],
+      "vgl_sam": {
+       "cryo|laser": {
+        "k": "Geen verschil in overleving tussen cryoablatie en laserablatie.",
+        "o": "Kankerspecifieke overleving HR 1,58 (p=0,083) en totale overleving HR 1,09 (p=0,481), 712 patiënten per groep in SEER (Guo et al., Clin Genitourin Cancer 2025).",
+        "n": "Dit berust op één studie: registergegevens zonder biopsie- of functie-uitkomsten."
+       }
+      }
+     }
+    ],
+    "res_noot": "Er is geen gepubliceerde RCT tegen radicale behandeling; alle vergelijkingen zijn observationeel en gevoelig voor selectie. Een deel van het bewijs gaat over focale therapie in het algemeen, vooral HIFU; studies naar alleen percutane technieken zijn kleiner en korter.",
+    "vgl_pop": {
+     "doi.org/10.1007/s11255-026-05466-w": "primair",
+     "doi.org/10.3389/fonc.2020.01489": "primair",
+     "doi.org/10.1016/j.clgc.2019.08.008": "primair",
+     "doi.org/10.1007/s00345-018-2281-z": "primair",
+     "doi.org/10.1001/jamaoncol.2025.6448": "salvage",
+     "doi.org/10.1016/j.clgc.2025.102490": "alg"
     }
    },
    "en": {
     "crumb": "Interventional oncology · Prostate",
     "title": "Percutaneous focal ablation of prostate cancer",
     "proc": "Treatment: transperineal needle-based focal ablation (cryoablation, irreversible electroporation, laser ablation)",
-    "grade": "Evidence: Limited (observational studies and registries; RCTs ongoing)",
+    "grade": "Evidence: one meta-analysis of observational studies, matched cohorts and prospective registries; no published RCT (ENFORCE focal and PART ongoing)",
     "date": "Reviewed: 19 Dec 2026 · v1.0",
-    "bl": "Focal ablation treats only the tumour within the prostate, preserving the rest of the gland. Percutaneously this is done with needles through the perineum: cryoablation (freezing), irreversible electroporation (IRE, electrical pulses without heat) or laser ablation. The target group is selected, MRI-visible intermediate-risk prostate cancer and local recurrence after radiotherapy.\n\nIn a meta-analysis of 8,399 patients (focal therapy with various techniques), continence and erectile function at 12 months were better than after prostatectomy, but salvage treatment was needed more often. Randomised evidence is still lacking; the EAU guideline restricts focal ablation in intermediate risk to clinical trials and registries. The ENFORCE focal RCT is running in the Netherlands.",
+    "bl": "Percutaneous focal ablation treats only the tumour within the prostate and preserves continence and erection better than prostatectomy, but a second treatment is needed more often.\n\nIn a meta-analysis of 11 observational studies (8,399 patients, various focal techniques), continence and erectile function at 12 months were better than after prostatectomy (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Salvage treatment was, however, needed more often. For recurrence after radiotherapy, cancer-specific survival did not differ significantly from salvage prostatectomy (Light et al., JAMA Oncol 2026). The target group is MRI-visible intermediate-risk prostate cancer and local recurrence after radiotherapy. Randomised evidence is still lacking; the EAU restricts focal ablation in intermediate risk to trials and registries.",
     "crit": [
-     "<b>Intermediate risk</b> with an MRI-visible, biopsy-confirmed index lesion; per the EAU only within clinical trials or registries.",
-     "No focal therapy in <b>high risk</b> (EAU, strong recommendation); in low risk active surveillance is standard.",
-     "<b>Local recurrence after radiotherapy</b>, biopsy-proven and without metastases.",
-     "Willing to undergo intensive follow-up with PSA, MRI and control biopsies, and a possible second session.",
-     "Discussion in a uro-oncology MDT; the technique depends on lesion location and size."
+     "<b>Intermediate risk</b> with an MRI-visible, biopsy-confirmed index lesion, only within clinical trials or registries (EAU 2025).",
+     "<b>Local recurrence after radiotherapy</b>, biopsy-proven and without metastases (Light et al., JAMA Oncol 2026).",
+     "Willing to undergo follow-up with PSA, MRI and control biopsies and a possible second session; a positive MRI after treatment predicted recurrence (de Bie et al., Radiology 2026)."
     ],
     "results": [
      "Versus prostatectomy (meta-analysis, 11 observational studies, 8,399 patients, various focal techniques): better continence (<b>OR 3.45</b>) and erectile function (<b>OR 6.43</b>) at 12 months, but more salvage treatment (HR 2.05; p=0.002), with no difference in overall survival (Int Urol Nephrol 2026). In SEER (matched, 1,942 versus 5,826 patients, focal or whole-gland not stated) cryoablation gave lower cancer-specific survival than prostatectomy (HR 2.07; 10-year 98.1% versus 99.2%; Front Oncol 2020). In SEER (matched, 321 pairs) laser ablation gave no difference in cancer-specific mortality (HR 0.82; p=0.79), but higher all-cause mortality (HR 2.35; p=0.0016), which with equal cancer-specific mortality may reflect selection (Clin Genitourin Cancer 2019).",
@@ -39241,10 +39344,9 @@
      "Cryoablation versus laser ablation (SEER, 712 per group): no difference in cancer-specific or overall survival (Clin Genitourin Cancer 2025)."
     ],
     "lim": [
-     "No published RCT against radical treatment; all comparisons are observational and prone to selection.",
-     "Part of the evidence (meta-analysis, HEAT and ICE registries, salvage cohort) concerns focal therapy in general, including HIFU; studies of percutaneous techniques alone are smaller and shorter.",
-     "One in three patients receives local retreatment within 10 years (HEAT and ICE).",
-     "Multifocal disease can recur outside the treated area; follow-up with MRI and biopsy is needed."
+     "<b>High risk</b>: no focal therapy (EAU 2025, strong recommendation); in low risk active surveillance is standard.",
+     "<b>Multifocal disease</b>: recurrence outside the treated area in 0 to 33% after focal IRE (Cheng et al., Transl Androl Urol 2025).",
+     "<b>Avoiding a second treatment</b>: within 10 years one in three received local retreatment (HEAT and ICE, Eur Urol 2026)."
     ],
     "alts": [
      [
@@ -39360,7 +39462,7 @@
       "https://doi.org/10.3389/fonc.2020.01489",
       "<b>Design:</b> SEER population cohort (2004 to 2015) of cryoablation versus radical prostatectomy in low- and intermediate-risk localised prostate cancer, with 1:3 propensity score matching (1,942 cryoablation, 5,826 prostatectomy) and a weighted analysis (SMRW) as a check; median follow-up 85 and 72 months. <b>Results:</b> lower cancer-specific survival (HR 2.07; p=0.007) and overall survival (HR 2.09; p<0.001) after cryoablation, confirmed in the weighted model (HR 2.66 and 2.29; both p<0.001). 10-year cancer-specific survival 98.1% versus 99.2% and overall survival 61.3% versus 79.9%. <b>Caveat:</b> registry data without PSA, biopsy or functional outcomes, and the abstract does not separate focal cryoablation from whole-gland treatment. The large difference in overall survival may reflect selection of older or less fit patients for cryoablation; the small absolute difference in cancer-specific survival nevertheless also favours prostatectomy.",
       202001,
-      null,
+      "Guo et al.",
       {
        "d": "retro",
        "n": 7768,
@@ -39375,7 +39477,7 @@
       "https://doi.org/10.1016/j.clgc.2019.08.008",
       "<b>Design:</b> SEER population cohort (2004 to 2015) of focal laser ablation (442) versus radical prostatectomy (12,433), with propensity score matching (321 pairs) and SMR weighting; mean follow-up 60 to 62 months. <b>Results:</b> after matching no difference in cancer-specific mortality (HR 0.82; 95% CI 0.18 to 3.67; p=0.79), but higher all-cause mortality after laser ablation (HR 2.35; 95% CI 1.38 to 3.98; p=0.0016). <b>Conclusion:</b> registry data without PSA, biopsy or functional outcomes; higher all-cause mortality with equal cancer-specific mortality may reflect residual selection (age, comorbidity).",
       201901,
-      null,
+      "Zheng et al.",
       {
        "d": "retro",
        "n": 12875,
@@ -39390,7 +39492,7 @@
       "https://doi.org/10.1148/radiol.2019181987",
       "<b>Design:</b> prospective single-centre study (2014 to 2017) of focal IRE under MRI-US fusion in 30 men with low- to intermediate-risk prostate cancer (PSA ≤15 ng/ml, Gleason ≤3+4, lesion ≤20 mm, mean 13.5 mm). <b>Results:</b> one grade III complication (urethral stricture); erection sufficient for penetration 83.3% at baseline and 79.3% at 12 months, pad-free continence 90% and 86.2% (both p>0.99); median PSA from 8.65 to 2.35 ng/ml (p<0.001); in-field failure in 17.9% (5 of 28) on MRI and targeted biopsy at 6 months. <b>Conclusion:</b> low urogenital toxicity, but small, single-arm and with short follow-up (median 20 months).",
       201901,
-      null,
+      "Collettini et al.",
       {
        "d": "prosp",
        "n": 30,
@@ -39405,7 +39507,7 @@
       "https://doi.org/10.1007/s00345-018-2281-z",
       "<b>Design:</b> pair-matched comparison with propensity score matching of unifocal focal IRE versus nerve-sparing robot-assisted radical prostatectomy in T1c to cT2b significant prostate cancer (high-volume ISUP 1 or ISUP 2 or 3), 50 versus 50 patients; patient-reported outcomes (EPIC, AUA symptom score, SF-12) collected prospectively. <b>Results:</b> pad-free continence was better preserved after IRE, with absolute differences of 44, 21, 13 and 14% at 1.5, 3, 6 and 12 months, as were erections sufficient for intercourse (differences 32, 46, 27 and 22%); EPIC summary scores did not differ. Early oncological failure was more frequent after IRE; the abstract gives no percentage. <b>Caveat:</b> not randomised, 12 months of follow-up, and oncological failure was defined differently per arm (biochemical recurrence after prostatectomy, positive follow-up biopsies after IRE), so the oncological comparison is hard to interpret.",
       201801,
-      null,
+      "Scheltema et al.",
       {
        "d": "prosp",
        "n": 100,
@@ -39435,20 +39537,128 @@
     },
     "sterk": {
      "punten": [
-      "<b>Preserved continence and erectile function</b>: better continence (OR 3.45) and erectile function (OR 6.43) at 12 months than after prostatectomy, in a meta-analysis of 8,399 patients (Int Urol Nephrol 2026).",
-      "<b>Fewer complications for recurrence after radiotherapy</b>: salvage focal therapy caused far fewer complications than salvage prostatectomy (adjusted OR 24.2 for complications after prostatectomy), with no significant difference in cancer-specific survival (JAMA Oncol 2026).",
-      "<b class=\"kant\">Caveat</b>: salvage treatment is needed more often after focal therapy (HR 2.05) and one in three patients receives local retreatment within 10 years."
+      "<b>Preserved continence and erectile function</b>: better continence (OR 3.45) and erectile function (OR 6.43) at 12 months than after prostatectomy, in a meta-analysis of 8,399 patients (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026).",
+      "<b>Fewer complications for recurrence after radiotherapy</b>: salvage focal therapy caused far fewer complications than salvage prostatectomy (adjusted OR 24.2 for complications after prostatectomy), with no significant difference in cancer-specific survival (Light et al., JAMA Oncol 2026).",
+      "<b class=\"kant\">Caveat</b>: salvage treatment is needed more often after focal therapy than after prostatectomy (HR 2.05; Hinojosa-Gonzalez et al., Int Urol Nephrol 2026)."
      ],
      "bronnen": [
       {
-       "t": "Int Urol Nephrol 2026 (meta-analysis)",
+       "t": "Hinojosa-Gonzalez et al., Int Urol Nephrol 2026 (meta-analysis)",
        "u": "https://doi.org/10.1007/s11255-026-05466-w"
       },
       {
-       "t": "JAMA Oncol 2026 (salvage)",
+       "t": "Light et al., JAMA Oncol 2026 (salvage)",
        "u": "https://doi.org/10.1001/jamaoncol.2025.6448"
       }
+     ],
+     "kort": [
+      [
+       "Continence and erection",
+       "better preserved than after prostatectomy (OR 3.45 and 6.43)"
+      ],
+      [
+       "Fewer complications as salvage",
+       "adjusted OR 24.2 for complications after salvage prostatectomy"
+      ]
      ]
+    },
+    "lay": 2,
+    "naam_kort": "Focal ablation",
+    "res_groepen": [
+     {
+      "id": "primair",
+      "titel": "Primary localised prostate cancer",
+      "kort": "Primary",
+      "regels": [
+       {
+        "m": "Cancer-specific mortality at 10 years",
+        "g": "0.13%",
+        "b": "3,477 patients, mostly HIFU (580 cryotherapy); metastases 3.3%, local retreatment 33% (HEAT and ICE, Eur Urol 2026)"
+       },
+       {
+        "m": "Laser ablation: clinically significant in-field recurrence at 12 months",
+        "g": "17%",
+        "b": "195 men, four centres; any in-field recurrence 24% (de Bie et al., Radiology 2026)"
+       },
+       {
+        "m": "IRE: in-field recurrence",
+        "g": "0 to 33%",
+        "b": "29 studies, no pooling (Cheng et al., Transl Androl Urol 2025); prospective 5 of 28 (17.9%) at 6 months (Collettini et al., Radiology 2019)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "At 12 months <span class=\"irplus\">better continence and erection</span> than after prostatectomy, but more salvage treatment; observational studies only.",
+        "o": "Overall survival not different (HR 1.71; p=0.20; Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Lower cancer-specific survival after cryoablation in SEER: 10-year 98.1% versus 99.2% (HR 2.07; Front Oncol 2020). After laser ablation equal cancer-specific mortality (HR 0.82), higher all-cause mortality (HR 2.35), possibly due to selection (Zheng et al., Clin Genitourin Cancer 2019).",
+        "f": "Continence OR 3.45 and erectile function OR 6.43 at 12 months (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). After IRE at 12 months 14% more pad-free continence and 22% more erections sufficient for intercourse than after nerve-sparing robot-assisted prostatectomy (Scheltema et al., World J Urol 2018).",
+        "h": "More salvage treatment (HR 2.05) and failure (HR 2.68) after focal therapy (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Early oncological failure more frequent after IRE, defined differently per arm (Scheltema et al., World J Urol 2018).",
+        "n": "One meta-analysis of 11 observational studies and matched registry cohorts; the difference in cancer control narrowed in matched studies."
+       }
+      }
+     },
+     {
+      "id": "salvage",
+      "titel": "Local recurrence after radiotherapy",
+      "kort": "Recurrence after radiotherapy",
+      "regels": [
+       {
+        "m": "Salvage IRE: in-field recurrence",
+        "g": "0 to 10%",
+        "b": "Retreatment 0 to 24% (Cheng et al., Transl Androl Urol 2025)"
+       },
+       {
+        "m": "Salvage IRE: decline in pad-free continence",
+        "g": "4 to 33%",
+        "b": "Three studies; potency declined by 14 to 22% in four studies (Cheng et al., Transl Androl Urol 2025)"
+       }
+      ],
+      "vgl_sam": {
+       "ablatie|chirurgie": {
+        "k": "Cancer-specific survival not significantly different from salvage prostatectomy, with <span class=\"irplus\">far fewer complications</span>.",
+        "o": "10-year cancer-specific survival 92% versus 99% (p=0.15); overall survival not different (p=0.72) (Light et al., JAMA Oncol 2026).",
+        "b": "<span class=\"irplus\">Fewer complications</span>: after salvage prostatectomy more complications (adjusted OR 24.20) and more major complications (adjusted OR 9.31; both p<0.001) (Light et al., JAMA Oncol 2026).",
+        "n": "This rests on a single study: a matched cohort of HIFU or cryotherapy, with the surgical arm from a different, retrospective registry."
+       }
+      }
+     },
+     {
+      "id": "alg",
+      "titel": "Safety and technique",
+      "kort": "Safety",
+      "regels": [
+       {
+        "m": "Focal IRE: Clavien-Dindo III",
+        "g": "1 to 19%",
+        "b": "Six studies; two rectourethral fistulas (Cheng et al., Transl Androl Urol 2025)"
+       },
+       {
+        "m": "IRE: pad-free continence at 12 months",
+        "g": "86.2%",
+        "b": "90% at baseline; erection 79.3% versus 83.3% at baseline; 30 men, prospective (Collettini et al., Radiology 2019)"
+       },
+       {
+        "m": "Positive MRI after laser ablation predicts recurrence",
+        "g": "83% / 89%",
+        "b": "Sensitivity and specificity (de Bie et al., Radiology 2026)"
+       }
+      ],
+      "vgl_sam": {
+       "cryo|laser": {
+        "k": "No difference in survival between cryoablation and laser ablation.",
+        "o": "Cancer-specific survival HR 1.58 (p=0.083) and overall survival HR 1.09 (p=0.481), 712 patients per group in SEER (Guo et al., Clin Genitourin Cancer 2025).",
+        "n": "This rests on a single study: registry data without biopsy or functional outcomes."
+       }
+      }
+     }
+    ],
+    "res_noot": "There is no published RCT against radical treatment; all comparisons are observational and prone to selection. Part of the evidence concerns focal therapy in general, mostly HIFU; studies of percutaneous techniques alone are smaller and shorter.",
+    "vgl_pop": {
+     "doi.org/10.1007/s11255-026-05466-w": "primair",
+     "doi.org/10.3389/fonc.2020.01489": "primair",
+     "doi.org/10.1016/j.clgc.2019.08.008": "primair",
+     "doi.org/10.1007/s00345-018-2281-z": "primair",
+     "doi.org/10.1001/jamaoncol.2025.6448": "salvage",
+     "doi.org/10.1016/j.clgc.2025.102490": "alg"
     }
    }
   }
@@ -39913,12 +40123,12 @@
   "prostaat-ablatie": {
    "nl": {
     "g": "De EAU-richtlijn beperkt focale ablatie bij intermediair risico tot klinische studies of registers en raadt focale therapie bij hoog risico af (beide sterk).",
-    "l": "MRI-zichtbare, biopsiebewezen index-laesie bij intermediair risico, of een biopsiebewezen lokaal recidief na radiotherapie zonder metastasen.",
+    "l": "",
     "v": "Tegen prostatectomie: betere continentie (OR 3,45) en erectiele functie (OR 6,43) na 12 maanden, maar vaker salvage (HR 2,05; p=0,002) in een meta-analyse van observationele studies. Als salvage: 10-jaars kankerspecifieke overleving 92% versus 99% (p=0,15) met veel minder complicaties."
    },
    "en": {
     "g": "The EAU guideline restricts focal ablation in intermediate risk to clinical trials or registries and advises against focal therapy in high risk (both strong).",
-    "l": "MRI-visible, biopsy-proven index lesion in intermediate risk, or biopsy-proven local recurrence after radiotherapy without metastases.",
+    "l": "",
     "v": "Versus prostatectomy: better continence (OR 3.45) and erectile function (OR 6.43) at 12 months, but more salvage (HR 2.05; p=0.002) in a meta-analysis of observational studies. As salvage: 10-year cancer-specific survival 92% versus 99% (p=0.15) with far fewer complications."
    }
   }
