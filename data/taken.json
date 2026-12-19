@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 767,
+  "totaal": 763,
   "per_prioriteit": {
    "1": 1,
-   "2": 477,
-   "3": 289
+   "2": 476,
+   "3": 286
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 166,
+   "getal_herleiden": 165,
    "nl_en_verschil": 18,
    "belasting_invullen": 41,
    "bron_koppelen": 104,
-   "getal_toevoegen": 22,
+   "getal_toevoegen": 19,
    "verouderd": 4
   }
  },
@@ -174,16 +174,6 @@
    "veld": "results[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34347159/",
    "uitkomst": "3387a19dc3"
-  },
-  {
-   "id": "edc3471a6e",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Resultaatregel: ['0.84'] staat niet in het abstract van 'The Impact of Radiofrequency Ablation on Survival Outcomes and Stent Patency in Patients w'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.3390/cancers16071372",
-   "uitkomst": "adbbe8f84c"
   },
   {
    "id": "bb9a428ff7",
@@ -8110,30 +8100,6 @@
    "soort": "getal_toevoegen",
    "kaart": "cca-arterieel",
    "wat": "Resultaatregel zonder getal: Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023).",
-   "veld": "results[3]"
-  },
-  {
-   "id": "4a5b7772fc",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-biliair",
-   "wat": "Resultaatregel zonder getal: In een gerandomiseerde studie verlengde endoscopische RFA de overleving bij niet-resectabel extrahepatisch CCA (Yang et al., Endoscopy 2018)",
-   "veld": "results[1]"
-  },
-  {
-   "id": "0c5d9726f8",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-biliair",
-   "wat": "Resultaatregel zonder getal: Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst in oudere series.",
-   "veld": "results[2]"
-  },
-  {
-   "id": "c7185d92da",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-biliair",
-   "wat": "Resultaatregel zonder getal: Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk.",
    "veld": "results[3]"
   },
   {

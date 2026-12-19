@@ -4,9 +4,9 @@
  "samenvatting": {
   "geverifieerd": 122,
   "bron_onbekend": 104,
-  "niet_herleid": 48,
-  "zonder_getal": 22,
-  "geen_abstract": 37
+  "niet_herleid": 47,
+  "zonder_getal": 19,
+  "geen_abstract": 41
  },
  "records": [
   {
@@ -2373,12 +2373,12 @@
    "status": "geen_abstract"
   },
   {
-   "id": "adbbe8f84c",
+   "id": "78a117d0c7",
    "kaart": "cca-biliair",
    "regel": 0,
-   "tekst_nl": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ramai et al., Endoscopy 2024). In een meta-analyse van vijf RCT's bij cholangiocarcinoom (370 patiënten) was juist de doorgankelijkheid beter (HR 0,64; p=0,01) en verschilde de overleving niet significant (HR 0,62; p=0,09) (Balducci et al., Cancers 2024).",
-   "tekst_en": "Endobiliary RFA plus stent versus stent alone (meta-analysis of nine RCTs, 750 patients): better survival at 6 months (RR 0.84; p=0.01), equal stent patency at 3 months (RR 1.01) (Ramai et al., Endoscopy 2024). In a meta-analysis of five RCTs in cholangiocarcinoma (370 patients) patency was better (HR 0.64; p=0.01) while survival did not differ significantly (HR 0.62; p=0.09) (Balducci et al., Cancers 2024).",
-   "soort": "overleving",
+   "tekst_nl": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ramai et al., Endoscopy 2024). In een meta-analyse van vijf RCT's bij cholangiocarcinoom (370 patiënten) was juist de doorgankelijkheid beter (HR 0,64; p=0,01) en verschilde de overleving niet significant (HR 0,62; p=0,09) (Balducci et al., Cancers 2024). Een Britse HTA-analyse (4 gepoolde studies, 336 patiënten) vond een HR voor mortaliteit van 0,34 en achtte primaire endoscopische RFA waarschijnlijk kosteneffectief (£14.392 per QALY, drempel £20.000), maar dateert van voor de negatieve RCT's (Beyer et al., Health Technol Assess 2023).",
+   "tekst_en": "Endobiliary RFA plus stent versus stent alone (meta-analysis of nine RCTs, 750 patients): better survival at 6 months (RR 0.84; p=0.01), equal stent patency at 3 months (RR 1.01) (Ramai et al., Endoscopy 2024). In a meta-analysis of five RCTs in cholangiocarcinoma (370 patients) patency was better (HR 0.64; p=0.01) while survival did not differ significantly (HR 0.62; p=0.09) (Balducci et al., Cancers 2024). A UK HTA analysis (4 pooled studies, 336 patients) found an HR for mortality of 0.34 and judged primary endoscopic RFA likely cost-effective (£14,392 per QALY, threshold £20,000), but predates the negative RCTs (Beyer et al., Health Technol Assess 2023).",
+   "soort": "veiligheid",
    "tijdstip": [
     "6 maanden",
     "3 maanden"
@@ -2398,56 +2398,123 @@
     "0.64",
     "0.01",
     "0.62",
-    "0.09"
+    "0.09",
+    "4",
+    "336",
+    "0.34",
+    "14392",
+    "20000"
    ],
    "bron": {
-    "sleutel": "doi.org/10.3390/cancers16071372",
-    "url": "https://doi.org/10.3390/cancers16071372",
-    "titel": "The Impact of Radiofrequency Ablation on Survival Outcomes and Stent Patency in Patients with Unresectable Cholangiocarcinoma: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "sleutel": "doi.org/10.3310/yymn9802",
+    "url": "https://doi.org/10.3310/yymn9802",
+    "titel": "Clinical and cost effectiveness of endoscopic bipolar radiofrequency ablation for the treatment of malignant biliary obstruction: a systematic review",
     "lijst": "core",
-    "opzet": "meta_rct",
-    "n": 370
+    "opzet": "meta",
+    "n": 1742
    },
-   "niet_in_abstract": [
-    "0.84"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
-   "id": "7fbfa2b07d",
+   "id": "bf68c979bb",
    "kaart": "cca-biliair",
    "regel": 1,
-   "tekst_nl": "In een gerandomiseerde studie verlengde endoscopische RFA de overleving bij niet-resectabel extrahepatisch CCA (Yang et al., Endoscopy 2018).",
-   "tekst_en": "In a randomised study, endoscopic RFA prolonged survival in unresectable extrahepatic CCA (Yang et al., Endoscopy 2018).",
+   "tekst_nl": "Afzonderlijke RCT's wisselen: endoscopische RFA verlengde de gemiddelde overleving bij niet-resectabel extrahepatisch CCA (13,2 versus 8,3 maanden; Yang et al., Endoscopy 2018), maar in een multicentrische RCT met ongecoverde metalen stents (86 patiënten) gaf RFA geen langere doorgankelijkheid (na 6 maanden 33,3% versus 52,4%; p=0,6) of overleving (HR 0,72; p=0,389) (Albers et al., Gastrointest Endosc 2022).",
+   "tekst_en": "Individual RCTs differ: endoscopic RFA prolonged mean survival in unresectable extrahepatic CCA (13.2 versus 8.3 months; Yang et al., Endoscopy 2018), but in a multicentre RCT with uncovered metal stents (86 patients) RFA gave no longer patency (at 6 months 33.3% versus 52.4%; p=0.6) or survival (HR 0.72; p=0.389) (Albers et al., Gastrointest Endosc 2022).",
    "soort": "overleving",
-   "tijdstip": [],
+   "tijdstip": [
+    "8,3 maanden",
+    "6 maanden"
+   ],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "13.2",
+    "8.3",
+    "86",
+    "6",
+    "33.3",
+    "52.4",
+    "0.6",
+    "0.72",
+    "0389"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.gie.2022.05.022",
+    "url": "https://doi.org/10.1016/j.gie.2022.05.022",
+    "titel": "Impact of endobiliary radiofrequency ablation on biliary drainage in patients with malignant biliary strictures treated with uncovered self-expandable metal stents: a randomized controlled multicenter trial",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 86
+   },
+   "status": "geen_abstract"
   },
   {
-   "id": "9e5580f0de",
+   "id": "e955081c4d",
    "kaart": "cca-biliair",
    "regel": 2,
-   "tekst_nl": "Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst in oudere series.",
-   "tekst_en": "Percutaneous intraductal RFA improves stent patency, with a less consistent survival benefit in older series.",
-   "soort": "overleving",
-   "tijdstip": [],
+   "tekst_nl": "Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst. Een retrospectieve propensity-gematchte studie (163 patiënten, 54 paren) wijst op een langere primaire doorgankelijkheid (8,5 versus 5,1 maanden; p<0,001) en overleving (8,0 versus 4,0 maanden; p=0,007) bij vergelijkbare complicaties (Cui et al., BMC Gastroenterol 2024); een kleinere gematchte serie (36 patiënten) vond geen overlevingsverschil (6,1 versus 5,8 maanden; p=0,45) (Medicine 2016).",
+   "tekst_en": "Percutaneous intraductal RFA improves stent patency, with a less consistent survival benefit. A retrospective propensity-matched study (163 patients, 54 pairs) points to longer primary patency (8.5 versus 5.1 months; p<0.001) and survival (8.0 versus 4.0 months; p=0.007) with comparable complications (Cui et al., BMC Gastroenterol 2024); a smaller matched series (36 patients) found no survival difference (6.1 versus 5.8 months; p=0.45) (Medicine 2016).",
+   "soort": "veiligheid",
+   "tijdstip": [
+    "5,1 maanden",
+    "4,0 maanden",
+    "5,8 maanden"
+   ],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "163",
+    "54",
+    "8.5",
+    "5.1",
+    "0001",
+    "8",
+    "4",
+    "0007",
+    "36",
+    "6.1",
+    "5.8",
+    "0.45"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1186/s12876-024-03357-x",
+    "url": "https://doi.org/10.1186/s12876-024-03357-x",
+    "titel": "Percutaneous endobiliary radiofrequency ablation and stent placement for unresectable malignant biliary obstruction: a propensity score matching retrospective study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 163
+   },
+   "status": "geen_abstract"
   },
   {
-   "id": "3b242f1b7b",
+   "id": "3bc9bc6d5d",
    "kaart": "cca-biliair",
    "regel": 3,
-   "tekst_nl": "Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk.",
-   "tekst_en": "Biliary drainage relieves jaundice and cholangitis and enables systemic therapy.",
+   "tekst_nl": "Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk. Percutane tegen endoscopische drainage: in een meta-analyse van zes RCT's (407 patiënten) slaagde PTCD technisch vaker (OR voor ERCP 0,31; p=0,001), met minder pancreatitis (OR voor ERCP 5,29; p=0,005) en zonder verschil in klinische effectiviteit (Bian et al., Front Oncol 2023). Bij palliatief perihilair CCA wijst een meta-analyse van 17 overwegend niet-gerandomiseerde studies (2284 patiënten) op een hogere klinische slaagkans en minder cholangitis na PTBD (Moll et al., Clinics 2023); bij resectabel perihilair CCA werd de RCT DRAINAGE gestopt wegens hogere mortaliteit na percutane drainage (41% versus 11%; p=0,03).",
+   "tekst_en": "Biliary drainage relieves jaundice and cholangitis and enables systemic therapy. Percutaneous versus endoscopic drainage: in a meta-analysis of six RCTs (407 patients) PTCD was technically successful more often (OR for ERCP 0.31; p=0.001), with less pancreatitis (OR for ERCP 5.29; p=0.005) and no difference in clinical efficacy (Bian et al., Front Oncol 2023). In palliative perihilar CCA a meta-analysis of 17 mostly non-randomised studies (2284 patients) points to higher clinical success and less cholangitis after PTBD (Moll et al., Clinics 2023); in resectable perihilar CCA the DRAINAGE RCT was stopped for higher mortality after percutaneous drainage (41% versus 11%; p=0.03).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "407",
+    "0.31",
+    "0001",
+    "5.29",
+    "0005",
+    "17",
+    "2284",
+    "41",
+    "11",
+    "0.03"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.clinsp.2022.100163",
+    "url": "https://doi.org/10.1016/j.clinsp.2022.100163",
+    "titel": "Endoscopic Biliary Darinage (EBD) versus Percutaneous Transhepatic Biliary Drainage (PTBD) for biliary drainage in patients with Perihilar Cholangiocarcinoma (PCCA): A systematic review and meta-analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 2284
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "9123b39c41",
