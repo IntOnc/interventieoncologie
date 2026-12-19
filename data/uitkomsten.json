@@ -1612,8 +1612,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31670746/",
     "titel": "Radioembolization Plus Chemotherapy for First-line Treatment of Locally Advanced Intrahepatic Cholangiocarcinoma (MISPHEC): A Phase 2 Clinical Trial",
     "lijst": "core",
-    "opzet": null,
-    "n": null
+    "opzet": "prosp",
+    "n": 41
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
@@ -1743,13 +1743,15 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b74ff6d228",
+   "id": "4830986ac2",
    "kaart": "cca-arterieel",
    "regel": 5,
-   "tekst_nl": "Adjuvante TACE na resectie: een meta-analyse vond een HR voor totale overleving van 0,56 (95%-BI 0,31 tot 0,82; 309 patienten met TACE) (Ke et al., PLoS One 2020), maar in een gewogen cohort van 356 patienten met HBV-geassocieerd iCCA gaf adjuvante TACE geen langere overleving (p=0,629) en een hoger recidiefrisico (HR 1,53; p=0,0071) (J Hepatocell Carcinoma 2025). Het bewijs is observationeel en tegenstrijdig.",
-   "tekst_en": "Adjuvant TACE after resection: a meta-analysis found an HR for overall survival of 0.56 (95% CI 0.31 to 0.82; 309 patients with TACE) (Ke et al., PLoS One 2020), but in a weighted cohort of 356 patients with HBV associated iCCA adjuvant TACE gave no longer survival (p=0.629) and a higher recurrence risk (HR 1.53; p=0.0071) (J Hepatocell Carcinoma 2025). The evidence is observational and conflicting.",
+   "tekst_nl": "Adjuvante TACE na resectie: een meta-analyse vond een HR voor totale overleving van 0,56 (95%-BI 0,31 tot 0,82; 309 patienten met TACE) (Ke et al., PLoS One 2020), maar in een gewogen cohort van 356 patienten met HBV-geassocieerd iCCA gaf adjuvante TACE geen langere overleving (p=0,629) en een hoger recidiefrisico (HR 1,53; p=0,0071) (J Hepatocell Carcinoma 2025); in een gematcht cohort van 244 patienten was de 5-jaarsoverleving gelijk (38,4% tegen 36,0%) (Li et al., Oncologist 2015). Het bewijs is observationeel en tegenstrijdig.",
+   "tekst_en": "Adjuvant TACE after resection: a meta-analysis found an HR for overall survival of 0.56 (95% CI 0.31 to 0.82; 309 patients with TACE) (Ke et al., PLoS One 2020), but in a weighted cohort of 356 patients with HBV associated iCCA adjuvant TACE gave no longer survival (p=0.629) and a higher recurrence risk (HR 1.53; p=0.0071) (J Hepatocell Carcinoma 2025); in a matched cohort of 244 patients 5-year survival was similar (38.4% vs 36.0%) (Li et al., Oncologist 2015). The evidence is observational and conflicting.",
    "soort": "lokale_controle",
-   "tijdstip": [],
+   "tijdstip": [
+    "5-jaars"
+   ],
    "kerngetallen": [
     "0.56"
    ],
@@ -1762,7 +1764,11 @@
     "356",
     "0629",
     "1.53",
-    "0.0071"
+    "0.0071",
+    "244",
+    "5",
+    "38.4",
+    "36"
    ],
    "bron": {
     "sleutel": "frontiersin.org/journals/gastroenterology/articles/10.3389/fgstr.2023.1270264/full",
