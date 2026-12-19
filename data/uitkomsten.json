@@ -3,10 +3,10 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 53,
-  "bron_onbekend": 42,
-  "geverifieerd": 76,
-  "niet_herleid": 61,
-  "zonder_getal": 13
+  "bron_onbekend": 41,
+  "geverifieerd": 75,
+  "niet_herleid": 65,
+  "zonder_getal": 11
  },
  "records": [
   {
@@ -2238,82 +2238,151 @@
    "status": "niet_herleid"
   },
   {
-   "id": "a91e843962",
+   "id": "e6eb0bbe21",
    "kaart": "wervel-ablatie",
    "regel": 0,
-   "tekst_nl": "Gecombineerde RFA en cementaugmentatie: significante, aanhoudende pijnvermindering met een gunstig veiligheidsprofiel (meta-analyse, N Am Spine Soc J 2024).",
-   "tekst_en": "Combined RFA and cement augmentation: significant, durable pain relief with a favourable safety profile (meta-analysis, N Am Spine Soc J 2024).",
-   "soort": "pijn",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
-  },
-  {
-   "id": "ad25bcce8f",
-   "kaart": "wervel-ablatie",
-   "regel": 1,
-   "tekst_nl": "RFA met augmentatie geeft een hoge lokale controle in prospectieve series (AJNR 2018).",
-   "tekst_en": "RFA with augmentation gives high local control in prospective series (AJNR 2018).",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
-  },
-  {
-   "id": "6b351bec94",
-   "kaart": "wervel-ablatie",
-   "regel": 2,
-   "tekst_nl": "Cryoablatie bij botmetastasen: ergste pijnscore gemiddeld 2,6 punten lager op 8 weken (MOTION; Jennings et al., Radiol Imaging Cancer 2021).",
-   "tekst_en": "Cryoablation in bone metastases: worst-pain score on average 2.6 points lower at 8 weeks (MOTION; Jennings et al., Radiol Imaging Cancer 2021).",
+   "tekst_nl": "Pijn na RFA met cement: pijnscore gemiddeld 4,82 punten lager na 1 tot 6 maanden (meta-analyse, 25 studies, 947 patiënten; Chen et al., N Am Spine Soc J 2024); prospectief multicentrisch van 5,9 naar 2,1 (50 patiënten; Bagla et al., Cardiovasc Intervent Radiol 2016).",
+   "tekst_en": "Pain after RFA with cement: pain score a mean 4.82 points lower at 1 to 6 months (meta-analysis, 25 studies, 947 patients; Chen et al., N Am Spine Soc J 2024); prospective multicentre from 5.9 to 2.1 (50 patients; Bagla et al., Cardiovasc Intervent Radiol 2016).",
    "soort": "pijn",
    "tijdstip": [
-    "8 weken"
+    "6 maanden"
    ],
    "kerngetallen": [
-    "2.6"
+    "4.82"
    ],
    "getallen": [
-    "2.6",
-    "8"
+    "4.82",
+    "1",
+    "6",
+    "25",
+    "947",
+    "5.9",
+    "2.1"
    ],
    "bron": {
-    "sleutel": "pubs.rsna.org/doi/abs/10.1148/rycan.2021200101",
-    "url": "https://pubs.rsna.org/doi/abs/10.1148/rycan.2021200101",
-    "titel": "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Multicenter Study",
+    "sleutel": "link.springer.com/article/10.1007/s00270-016-1400-8",
+    "url": "https://link.springer.com/article/10.1007/s00270-016-1400-8",
+    "titel": "Multicenter Prospective Clinical Series Evaluating Radiofrequency Ablation in the Treatment of Painful Spine Metastases",
     "lijst": "core",
     "opzet": "prosp",
-    "n": 66
+    "n": 50
+   },
+   "niet_in_abstract": [
+    "4.82"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "532a4974ec",
+   "kaart": "wervel-ablatie",
+   "regel": 1,
+   "tekst_nl": "Pijn na cryoablatie: 5,03 punten lager na 1 maand (8 overwegend retrospectieve studies, 148 patiënten; Sagoo et al., J Clin Neurosci 2021); van 6,8 naar 4,1 binnen 24 uur (Cazzato et al., Eur Radiol 2022).",
+   "tekst_en": "Pain after cryoablation: 5.03 points lower at 1 month (8 mostly retrospective studies, 148 patients; Sagoo et al., J Clin Neurosci 2021); from 6.8 to 4.1 within 24 hours (Cazzato et al., Eur Radiol 2022).",
+   "soort": "pijn",
+   "tijdstip": [
+    "1 maand"
+   ],
+   "kerngetallen": [
+    "5.03"
+   ],
+   "getallen": [
+    "5.03",
+    "1",
+    "8",
+    "148",
+    "6.8",
+    "4.1",
+    "24"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s00330-021-08477-6",
+    "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
+    "titel": "Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in two academic centers",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 74
+   },
+   "niet_in_abstract": [
+    "5.03"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "9daf1e29b9",
+   "kaart": "wervel-ablatie",
+   "regel": 2,
+   "tekst_nl": "Recidief na radiotherapie: na microwave met cement pijnscore van 6,3 naar 1,7 na 1 maand (82 patiënten, retrospectief; Wang et al., BMC Musculoskelet Disord 2022).",
+   "tekst_en": "Recurrence after radiotherapy: after microwave with cement the pain score fell from 6.3 to 1.7 at 1 month (82 patients, retrospective; Wang et al., BMC Musculoskelet Disord 2022).",
+   "soort": "lokale_controle",
+   "tijdstip": [
+    "1 maand"
+   ],
+   "kerngetallen": [],
+   "getallen": [
+    "6.3",
+    "1.7",
+    "1"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1186/s12891-022-05999-y",
+    "url": "https://link.springer.com/article/10.1186/s12891-022-05999-y",
+    "titel": "Microwave ablation combined with cementoplasty under real-time temperature monitoring in the treatment of 82 patients with recurrent spinal metastases after radiotherapy",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 82
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
   },
   {
-   "id": "aa9af9bfc9",
+   "id": "becf6ab6f5",
    "kaart": "wervel-ablatie",
    "regel": 3,
-   "tekst_nl": "Cryoablatie van wervelmetastasen (systematische review, 8 overwegend retrospectieve studies, 148 patienten): pijnscore 5,03 punten lager na 1 maand (95%-BI 4,24 tot 5,82), complicaties graad III tot V bij 2,0%; lokale controle wisselend, 60% tot 100% (Sagoo et al., J Clin Neurosci 2021).",
-   "tekst_en": "Cryoablation of spinal metastases (systematic review, 8 mostly retrospective studies, 148 patients): pain score 5.03 points lower at 1 month (95% CI 4.24 to 5.82), grade III to V complications in 2.0%; local tumour control variable, 60% to 100% (Sagoo et al., J Clin Neurosci 2021).",
-   "soort": "veiligheid",
+   "tekst_nl": "Lokale controle: lokale tumorprogressie 5% na 1 tot 6 maanden en 22% na 6 tot 12 maanden na RFA met cement (Chen et al., N Am Spine Soc J 2024); 82,1% lokale controle na curatief bedoelde cryoablatie (23 van 28; Cazzato et al., Eur Radiol 2022).",
+   "tekst_en": "Local control: local tumour progression 5% at 1 to 6 months and 22% at 6 to 12 months after RFA with cement (Chen et al., N Am Spine Soc J 2024); 82.1% local control after curative-intent cryoablation (23 of 28; Cazzato et al., Eur Radiol 2022).",
+   "soort": "lokale_controle",
    "tijdstip": [
-    "1 maand"
+    "6 maanden",
+    "12 maanden"
    ],
-   "kerngetallen": [
-    "5.03",
-    "2"
-   ],
+   "kerngetallen": [],
    "getallen": [
-    "8",
-    "148",
-    "5.03",
+    "5",
     "1",
-    "95",
-    "4.24",
-    "5.82",
+    "6",
+    "22",
+    "6",
+    "12",
+    "82.1"
+   ],
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s00330-021-08477-6",
+    "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
+    "titel": "Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in two academic centers",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 74
+   },
+   "niet_in_abstract": [
+    "12",
+    "22"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "fc5ed38f7a",
+   "kaart": "wervel-ablatie",
+   "regel": 4,
+   "tekst_nl": "Veiligheid: complicaties 1% na RFA met cement (Chen et al., N Am Spine Soc J 2024) en graad III tot V 2,0% na cryoablatie (Sagoo et al., J Clin Neurosci 2021); asymptomatische cementlekkage bij 27,8% tot 30% van de laesies na microwave met cement.",
+   "tekst_en": "Safety: complications 1% after RFA with cement (Chen et al., N Am Spine Soc J 2024) and grade III to V 2.0% after cryoablation (Sagoo et al., J Clin Neurosci 2021); asymptomatic cement leakage in 27.8% to 30% of lesions after microwave with cement.",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [],
+   "getallen": [
+    "1",
     "2",
-    "60",
-    "100"
+    "27.8",
+    "30"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.jocn.2021.11.008",
@@ -2323,25 +2392,11 @@
     "opzet": "meta",
     "n": 148
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "fdf5b58632",
-   "kaart": "wervel-ablatie",
-   "regel": 4,
-   "tekst_nl": "Snelle pijnrespons, vaak binnen 1 tot 4 weken.",
-   "tekst_en": "Rapid pain response, often within 1 to 4 weeks.",
-   "soort": "respons",
-   "tijdstip": [
-    "4 weken"
+   "niet_in_abstract": [
+    "27.8",
+    "30"
    ],
-   "kerngetallen": [],
-   "getallen": [
-    "1",
-    "4"
-   ],
-   "status": "bron_onbekend"
+   "status": "niet_herleid"
   },
   {
    "id": "cdc71982de",

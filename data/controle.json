@@ -2,7 +2,7 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1914,
+  "paren": 1910,
   "nl_en_verschil": 19,
   "publicaties": 956,
   "getallen_samenvatting": 6607,
@@ -10,10 +10,10 @@
   "zonder_abstract": 348,
   "regels": 245,
   "regels_geen_abstract": 53,
-  "regels_bron_onbekend": 42,
-  "regels_geverifieerd": 76,
-  "regels_niet_herleid": 61,
-  "regels_zonder_getal": 13
+  "regels_bron_onbekend": 41,
+  "regels_geverifieerd": 75,
+  "regels_niet_herleid": 65,
+  "regels_zonder_getal": 11
  },
  "bevindingen": [
   {
@@ -1020,11 +1020,54 @@
    "van": 9
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
+   "kaart": "wervel-ablatie",
+   "veld": "results[0]",
+   "id": "e6eb0bbe21",
+   "bron": "Multicenter Prospective Clinical Series Evaluating Radiofrequency Ablation in the Treatmen",
+   "url": "https://link.springer.com/article/10.1007/s00270-016-1400-8",
+   "niet_in_abstract": [
+    "4.82"
+   ],
+   "tekst": "Pijn na RFA met cement: pijnscore gemiddeld 4,82 punten lager na 1 tot 6 maanden (meta-analyse, 25 studies, 947 patiënten; Chen et al., N Am Spine Soc J 2024); prospectief multicentrisch van 5,9 naar "
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "wervel-ablatie",
+   "veld": "results[1]",
+   "id": "532a4974ec",
+   "bron": "Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in tw",
+   "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
+   "niet_in_abstract": [
+    "5.03"
+   ],
+   "tekst": "Pijn na cryoablatie: 5,03 punten lager na 1 maand (8 overwegend retrospectieve studies, 148 patiënten; Sagoo et al., J Clin Neurosci 2021); van 6,8 naar 4,1 binnen 24 uur (Cazzato et al., Eur Radiol 2"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "wervel-ablatie",
+   "veld": "results[3]",
+   "id": "becf6ab6f5",
+   "bron": "Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in tw",
+   "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
+   "niet_in_abstract": [
+    "12",
+    "22"
+   ],
+   "tekst": "Lokale controle: lokale tumorprogressie 5% na 1 tot 6 maanden en 22% na 6 tot 12 maanden na RFA met cement (Chen et al., N Am Spine Soc J 2024); 82,1% lokale controle na curatief bedoelde cryoablatie "
+  },
+  {
+   "soort": "regel_getal",
    "kaart": "wervel-ablatie",
    "veld": "results[4]",
-   "id": "fdf5b58632",
-   "tekst": "Snelle pijnrespons, vaak binnen 1 tot 4 weken."
+   "id": "fc5ed38f7a",
+   "bron": "Percutaneous image-guided cryoablation of spinal metastases: A systematic review",
+   "url": "https://doi.org/10.1016/j.jocn.2021.11.008",
+   "niet_in_abstract": [
+    "27.8",
+    "30"
+   ],
+   "tekst": "Veiligheid: complicaties 1% na RFA met cement (Chen et al., N Am Spine Soc J 2024) en graad III tot V 2,0% na cryoablatie (Sagoo et al., J Clin Neurosci 2021); asymptomatische cementlekkage bij 27,8% "
   },
   {
    "soort": "nl_en_getal",

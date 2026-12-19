@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 708,
+  "totaal": 709,
   "per_prioriteit": {
    "1": 1,
-   "2": 491,
-   "3": 216
+   "2": 495,
+   "3": 213
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 177,
+   "getal_herleiden": 181,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 42,
-   "getal_toevoegen": 13,
+   "bron_koppelen": 41,
+   "getal_toevoegen": 11,
    "verouderd": 4
   }
  },
@@ -636,6 +636,46 @@
    "uitkomst": "a258b73bab"
   },
   {
+   "id": "ed9525379b",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel: ['4.82'] staat niet in het abstract van 'Multicenter Prospective Clinical Series Evaluating Radiofrequency Ablation in the Treatmen'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://link.springer.com/article/10.1007/s00270-016-1400-8",
+   "uitkomst": "e6eb0bbe21"
+  },
+  {
+   "id": "55af53954f",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel: ['5.03'] staat niet in het abstract van 'Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in tw'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
+   "uitkomst": "532a4974ec"
+  },
+  {
+   "id": "3e372653ca",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel: ['12', '22'] staat niet in het abstract van 'Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in tw'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
+   "uitkomst": "becf6ab6f5"
+  },
+  {
+   "id": "dc3de935c7",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-ablatie",
+   "wat": "Resultaatregel: ['27.8', '30'] staat niet in het abstract van 'Percutaneous image-guided cryoablation of spinal metastases: A systematic review'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1016/j.jocn.2021.11.008",
+   "uitkomst": "fc5ed38f7a"
+  },
+  {
    "id": "aa1ff2ea1b",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -1160,8 +1200,8 @@
    "raakt": [
     "Percutaneous image-guided cryoablation of painful metastases involving",
     "Safety and Efficacy of Percutaneous Cryoablation for Recurrent or Meta",
-    "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Mul",
-    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y"
+    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y",
+    "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Mul"
    ],
    "lijkt_op": null
   },
@@ -1177,7 +1217,7 @@
     "Percutaneous radiofrequency ablation of painful osseous metastases: a ",
     "Percutaneous image-guided radiofrequency ablation of painful metastase",
     "Safety and Efficacy of Percutaneous Cryoablation for Recurrent or Meta",
-    "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Mul"
+    "Microwave ablation combined with cementoplasty under real-time tempera"
    ],
    "lijkt_op": null
   },
@@ -1233,10 +1273,10 @@
    "doi": "10.1016/j.neuchi.2026.101884",
    "raakt": [
     "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
+    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y",
     "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic",
     "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
-    "Percutaneous CT-Guided Microwave Ablation Combined with Vertebral Augm",
-    "Radiofrequency Ablation Provides Rapid and Durable Pain Relief for the"
+    "Percutaneous CT-Guided Microwave Ablation Combined with Vertebral Augm"
    ],
    "lijkt_op": null
   },
@@ -2202,8 +2242,8 @@
    "raakt": [
     "Percutaneous image-guided cryoablation of painful metastases involving",
     "Safety and Efficacy of Percutaneous Cryoablation for Recurrent or Meta",
-    "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Mul",
-    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y"
+    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y",
+    "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Mul"
    ],
    "lijkt_op": null
   },
@@ -5507,8 +5547,8 @@
    "doi": "10.1016/j.rcl.2026.06.001",
    "raakt": [
     "Percutaneous image-guided cryoablation of painful metastases involving",
-    "Efficacy and Safety of Percutaneous Microwave Ablation and Cementoplas",
-    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y"
+    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y",
+    "Efficacy and Safety of Percutaneous Microwave Ablation and Cementoplas"
    ],
    "lijkt_op": null
   },
@@ -6653,14 +6693,6 @@
    "veld": "results[11]"
   },
   {
-   "id": "327133eef9",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Snelle pijnrespons, vaak binnen 1 tot 4 weken.",
-   "veld": "results[4]"
-  },
-  {
    "id": "227e6b290c",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -7767,22 +7799,6 @@
    "kaart": "lymfocele",
    "wat": "Resultaatregel zonder getal: Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
    "veld": "results[4]"
-  },
-  {
-   "id": "002f67e9ef",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel zonder getal: Gecombineerde RFA en cementaugmentatie: significante, aanhoudende pijnvermindering met een gunstig veiligheidsprofiel (meta-analyse, N Am Sp",
-   "veld": "results[0]"
-  },
-  {
-   "id": "8c8358104d",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel zonder getal: RFA met augmentatie geeft een hoge lokale controle in prospectieve series (AJNR 2018).",
-   "veld": "results[1]"
   },
   {
    "id": "37ff8148ae",
