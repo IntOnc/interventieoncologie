@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1926,
+  "paren": 1914,
   "nl_en_verschil": 19,
   "publicaties": 956,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
   "zonder_abstract": 348,
-  "regels": 251,
-  "regels_geen_abstract": 52,
-  "regels_bron_onbekend": 50,
+  "regels": 245,
+  "regels_geen_abstract": 53,
+  "regels_bron_onbekend": 42,
   "regels_geverifieerd": 76,
-  "regels_niet_herleid": 60,
+  "regels_niet_herleid": 61,
   "regels_zonder_getal": 13
  },
  "bevindingen": [
@@ -2658,65 +2658,22 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "gastrostomie",
-   "veld": "results[0]",
-   "id": "5c608e7f28",
-   "tekst": "De klassieke drieweg-vergelijking (5752 patiënten) gaf een succesvolle plaatsing bij 99,2% radiologisch tegen 95,7% endoscopisch (p&lt;0,001), majeure complicat"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
    "veld": "results[1]",
-   "id": "f278e2b90f",
-   "tekst": "Meta-analyse van de 30-daagse mortaliteit (15 studies, 2183 patiënten): 5,5% na endoscopische en 10,5% na radiologische plaatsing, met een odds ratio van 0,60 ("
+   "id": "fc7b04d8a0",
+   "tekst": "Stomametastasen bij tumoren van de bovenste lucht- en voedselweg: gepoold 0,5% (95% BI 0,4-0,7) over 121 studies, 0,29% na de push- tegen 0,56% na de pull-techn"
   },
   {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
-   "veld": "results[2]",
-   "id": "f0378efcb7",
-   "tekst": "De hoofd-hals-specifieke meta-analyse spreekt dat tegen: over 1281 endoscopische en 1098 radiologische plaatsingen was de sterfte 2,2% tegen 1,8%, waren majeure"
-  },
-  {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "gastrostomie",
    "veld": "results[3]",
-   "id": "69287415a0",
-   "tekst": "Een gerandomiseerde vergelijking bij volwassenen in een gemengde populatie (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minut"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
-   "veld": "results[6]",
-   "id": "a9d073ee09",
-   "tekst": "Stomametastasen, de zorg die specifiek bij hoofd-halskanker speelt: gepoolde incidentie 0,5% (95% BI 0,4-0,7) over 121 studies, met 0,56% na de pull-techniek te"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
-   "veld": "results[8]",
-   "id": "8a11143e56",
-   "tekst": "Ontlastende gastrostomie bij maligne darmobstructie: technisch succes bij eerste poging 91% over 25 studies en 1194 patiënten, dalend naar 72 tot 81% in cohorte"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
-   "veld": "results[9]",
-   "id": "b39060364e",
-   "tekst": "Symptoomverlichting is de sterkste uitkomst: verlichting van misselijkheid en braken bij 77 tot 92%, consistent over de radiologische, endoscopische en transoes"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
-   "veld": "results[10]",
-   "id": "f7357571b2",
-   "tekst": "Hervatten van orale intake: in dezelfde serie kon 91,1% weer iets per os, maar de gradiënt is belangrijk voor de voorlichting: vrijwel iedereen komt terug op he"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "gastrostomie",
-   "veld": "results[11]",
-   "id": "b09ca8aff3",
-   "tekst": "Complicaties van ontlastende gastrostomie lopen uiteen van 13,7% tot 44,3%, met peristomale infectie 3,2 tot 14,1%, lekkage 1,4 tot 8,5%, dislocatie 2,7 tot 13,"
+   "id": "db80be147a",
+   "bron": "Palliative Venting Gastrostomy in Patients with Malignant Bowel Obstruction and Ascites",
+   "url": "https://link.springer.com/article/10.1245/s10434-012-2643-5",
+   "niet_in_abstract": [
+    "68",
+    "69"
+   ],
+   "tekst": "Ascites: primair technisch succes 72% en secundair 77,4%, complicaties 13,9% (majeur 9,7%) en mediane overleving 28,5 dagen (Shaw et al., Ann Surg Oncol 2013); na drainage van volumineuze ascites func"
   },
   {
    "soort": "regel_zonder_bron",

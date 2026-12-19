@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 715,
+  "totaal": 708,
   "per_prioriteit": {
    "1": 1,
-   "2": 490,
-   "3": 224
+   "2": 491,
+   "3": 216
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 176,
+   "getal_herleiden": 177,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 50,
+   "bron_koppelen": 42,
    "getal_toevoegen": 13,
    "verouderd": 4
   }
@@ -384,6 +384,16 @@
    "veld": "results[1]",
    "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
    "uitkomst": "727a97b4ed"
+  },
+  {
+   "id": "644b114eef",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "gastrostomie",
+   "wat": "Resultaatregel: ['68', '69'] staat niet in het abstract van 'Palliative Venting Gastrostomy in Patients with Malignant Bowel Obstruction and Ascites'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://link.springer.com/article/10.1245/s10434-012-2643-5",
+   "uitkomst": "db80be147a"
   },
   {
    "id": "5739d676c4",
@@ -6387,76 +6397,12 @@
    "veld": "results[6]"
   },
   {
-   "id": "6f52f55abe",
+   "id": "7c904b25bd",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De klassieke drieweg-vergelijking (5752 patiënten) gaf een succesvolle plaatsing bij 99,2% radiologisch tegen 95,7% endoscopisch (p&lt;0,001), majeure complicat",
-   "veld": "results[0]"
-  },
-  {
-   "id": "0ec809b47a",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Meta-analyse van de 30-daagse mortaliteit (15 studies, 2183 patiënten): 5,5% na endoscopische en 10,5% na radiologische plaatsing, met een odds ratio van 0,60 (",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Stomametastasen bij tumoren van de bovenste lucht- en voedselweg: gepoold 0,5% (95% BI 0,4-0,7) over 121 studies, 0,29% na de push- tegen 0,56% na de pull-techn",
    "veld": "results[1]"
-  },
-  {
-   "id": "d4529b1809",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De hoofd-hals-specifieke meta-analyse spreekt dat tegen: over 1281 endoscopische en 1098 radiologische plaatsingen was de sterfte 2,2% tegen 1,8%, waren majeure",
-   "veld": "results[2]"
-  },
-  {
-   "id": "aa7a945a36",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Een gerandomiseerde vergelijking bij volwassenen in een gemengde populatie (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minut",
-   "veld": "results[3]"
-  },
-  {
-   "id": "66d50774fc",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Stomametastasen, de zorg die specifiek bij hoofd-halskanker speelt: gepoolde incidentie 0,5% (95% BI 0,4-0,7) over 121 studies, met 0,56% na de pull-techniek te",
-   "veld": "results[6]"
-  },
-  {
-   "id": "ff13e92486",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Ontlastende gastrostomie bij maligne darmobstructie: technisch succes bij eerste poging 91% over 25 studies en 1194 patiënten, dalend naar 72 tot 81% in cohorte",
-   "veld": "results[8]"
-  },
-  {
-   "id": "c8451ac422",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Symptoomverlichting is de sterkste uitkomst: verlichting van misselijkheid en braken bij 77 tot 92%, consistent over de radiologische, endoscopische en transoes",
-   "veld": "results[9]"
-  },
-  {
-   "id": "d074e40eec",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Hervatten van orale intake: in dezelfde serie kon 91,1% weer iets per os, maar de gradiënt is belangrijk voor de voorlichting: vrijwel iedereen komt terug op he",
-   "veld": "results[10]"
-  },
-  {
-   "id": "aacf9f63c8",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties van ontlastende gastrostomie lopen uiteen van 13,7% tot 44,3%, met peristomale infectie 3,2 tot 14,1%, lekkage 1,4 tot 8,5%, dislocatie 2,7 tot 13,",
-   "veld": "results[11]"
   },
   {
    "id": "3433741134",
