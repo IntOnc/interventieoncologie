@@ -42964,6 +42964,20 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Prospective randomised trial of endobronchial ultrasound-guide sheath versus computed tomography-guided percutaneous core biopsies for peripheral lung lesions",
+      "Internal Medicine Journal · 2012",
+      "https://doi.org/10.1111/j.1445-5994.2011.02707.x",
+      "<b>Opzet:</b> gerandomiseerde trial bij perifere longlaesies groter dan 1 cm: endobronchiale echo met geleidehuls (EBUS-GS) tegenover CT-geleide percutane core-biopsie; 64 deelnemers, 57 voltooiden de studie (gemiddelde laesiegrootte 29 mm). <b>Resultaten:</b> diagnostische sensitiviteit 78% na CT-geleide biopsie tegen 67% na EBUS-GS (niet significant); voor maligniteit 23 van 26 (88%) tegen 17 van 23 (74%), niet significant. Bij laesies kleiner dan 2 cm was CT-geleide biopsie vaker diagnostisch (80% tegen 50%; p=0,05). Pneumothorax 10 tegen 3 keer (p=0,02), thoraxdrain 3 tegen 2 keer, onverwachte opname 9 tegen 3 keer; drie patiënten hadden matige tot ernstige pijn na CT-geleide biopsie. <b>Kanttekening:</b> kleine trial; patiënten met ernstig COPD en laesies tegen de viscerale pleura of de hilus waren uitgesloten, dus de uitkomsten gelden niet voor die groepen.",
+      201201,
+      null,
+      {
+       "d": "rct",
+       "n": 64,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -43020,7 +43034,7 @@
     },
     "vgl_sam": {
      "biopsie|chirurgie": "Geen gerandomiseerde vergelijking. Chirurgische biopsie is vaker diagnostisch (OR 0,39 voor core-biopsie bij sarcomen, Kubo et al., Medicine 2018; bij kinderen 90,8% tegen 98,8%), maar core-biopsie gaf ruim zeven keer minder complicaties (2,9% tegen 21,4%; Teke et al., J Pediatr Surg 2024). Bij bottumoren bij kinderen was de opbrengst gelijk (Ceraulo et al., Pediatr Radiol 2016).",
-     "biopsie|endoscopisch": "Een meta-analyse bij pancreaslaesies vond percutaan een hogere gepoolde sensitiviteit dan via EUS (89,6% tegen 80,6%) bij gelijke specificiteit; percutaan werden vaker grotere tumoren gebiopteerd (Paramythiotis et al., J Clin Med 2024). Dit berust op één studie."
+     "biopsie|endoscopisch": "Een meta-analyse bij pancreaslaesies vond percutaan een hogere gepoolde sensitiviteit dan via EUS (89,6% tegen 80,6%) bij gelijke specificiteit; percutaan werden vaker grotere tumoren gebiopteerd (Paramythiotis et al., J Clin Med 2024). Bij perifere longlaesies was CT-geleide biopsie in een kleine RCT vaker diagnostisch dan EBUS met geleidehuls bij laesies kleiner dan 2 cm (80% tegen 50%), met meer pneumothorax (Intern Med J 2012)."
     },
     "vgl_res": {
      "doi.org/10.1016/j.jpedsurg.2024.161893": "Chirurgische biopsie vaker diagnostisch (98,8% tegen 90,8%; p&lt;0,001); <span class=\"irplus\">complicaties 2,9% na core-biopsie tegen 21,4% na chirurgische biopsie</span> (p&lt;0,001), bloeding 2,3% tegen 22,1%.",
@@ -43028,7 +43042,8 @@
      "doi.org/10.1200/jco.2004.06.154": "Bij kanker <span class=\"irplus\">lagere totale kosten via kernbiopsie</span> (mastectomie 1849 tegen 2775 USD, lumpectomie 1365 tegen 2112 USD); groepen verschilden in type afwijking en verdenking.",
      "doi.org/10.3346/jkms.2020.35.e261": "Na matching (58 paren) langere opname (12,9 tegen 7,3 dagen; p&lt;0,001) en hogere totale kosten (14.403 tegen 12.669 USD; p=0,006), vooral door een aparte opname.",
      "doi.org/10.3390/jcm13113108": "<span class=\"irplus\">Gepoolde sensitiviteit percutaan 89,6% tegen 80,6% via EUS</span>, specificiteit 94,9% tegen 95,5%; mogelijk mede door selectie van grotere tumoren voor de percutane route.",
-     "doi.org/10.1097/md.0000000000011567": "Accuratesse van core-biopsie gepoold 84% (95% BI 81 tot 87%); in direct vergelijkende studies lager dan van chirurgische biopsie (OR 0,39; 95% BI 0,20 tot 0,76)."
+     "doi.org/10.1097/md.0000000000011567": "Accuratesse van core-biopsie gepoold 84% (95% BI 81 tot 87%); in direct vergelijkende studies lager dan van chirurgische biopsie (OR 0,39; 95% BI 0,20 tot 0,76).",
+     "doi.org/10.1111/j.1445-5994.2011.02707.x": "Diagnostische sensitiviteit 78% na CT-geleide biopsie tegen 67% na EBUS-GS (niet significant); <span class=\"irplus\">bij laesies kleiner dan 2 cm 80% tegen 50%</span> (p=0,05); pneumothorax 10 tegen 3 (p=0,02)."
     },
     "gl_kort": {
      "https://ssvir.ch/app/uploads/2018/09/Percutaneous-Needle-Biopsy.pdf": "Praktijkstandaard voor percutane naaldbiopsie: technisch succes 70 tot 96%, met 70 tot 75% als drempel. De coaxiale techniek maakt meerdere monsters via één punctie mogelijk zonder hogere complicatiekans. Zaaiing is bij colorectale levermetastasen in operabele patiënten niet verwaarloosbaar (16 tot 19%); bij potentieel resectabele patiënten vraagt CIRSE een individuele afweging.",
@@ -43096,6 +43111,10 @@
         "k": "Vraagt de naaldbiopsie een aparte opname, dan waren opname en kosten hoger dan bij chirurgische biopsie in dezelfde sessie als de resectie.",
         "b": "Opname ruim 70% langer (12,9 tegen 7,3 dagen) en totale kosten ruim een tiende hoger, vooral door de aparte opname (Na et al., J Korean Med Sci 2020).",
         "n": "Eén gecorrigeerd cohort (propensity score, 58 paren) uit één Koreaans centrum. Dit berust op één studie."
+       },
+       "biopsie|endoscopisch": {
+        "k": "Bij perifere longlaesies <span class=\"irplus\">vaker diagnostisch bij laesies kleiner dan 2 cm</span> dan EBUS met geleidehuls (80% tegen 50%; p=0,05), maar met meer pneumothorax (10 tegen 3; p=0,02).",
+        "n": "Eén kleine gerandomiseerde trial (64 deelnemers, 57 geëvalueerd); ernstig COPD en laesies tegen pleura of hilus uitgesloten (Intern Med J 2012). Dit berust op één studie."
        }
       }
      },
@@ -43221,9 +43240,10 @@
      "doi.org/10.1097/md.0000000000011567": "msk",
      "doi.org/10.1007/s00247-016-3735-3": "msk",
      "doi.org/10.1016/j.jpedsurg.2024.161893": "alg",
-     "doi.org/10.1200/jco.2004.06.154": "alg"
+     "doi.org/10.1200/jco.2004.06.154": "alg",
+     "doi.org/10.1111/j.1445-5994.2011.02707.x": "long"
     },
-    "res_noot": "Het bewijs komt uit grote series, registers en meta-analyses van niet-gerandomiseerde studies; de RCT's vergelijken alleen vormen van geleiding of naaldtype, niet naald- met chirurgische biopsie. Studies naar recidief na longbiopsie zijn observationeel en niet eenduidig (Hong et al., Thorax 2021; Ahn et al., Radiology 2025)."
+    "res_noot": "Het bewijs komt uit grote series, registers en meta-analyses van niet-gerandomiseerde studies; de RCT's vergelijken vormen van geleiding, naaldtype of percutane tegen endoscopische bemonstering (Intern Med J 2012), niet naald- met chirurgische biopsie. Studies naar recidief na longbiopsie zijn observationeel en niet eenduidig (Hong et al., Thorax 2021; Ahn et al., Radiology 2025)."
    },
    "en": {
     "crumb": "Interventional oncology · Diagnosis",
@@ -43848,6 +43868,20 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Prospective randomised trial of endobronchial ultrasound-guide sheath versus computed tomography-guided percutaneous core biopsies for peripheral lung lesions",
+      "Internal Medicine Journal · 2012",
+      "https://doi.org/10.1111/j.1445-5994.2011.02707.x",
+      "<b>Design:</b> randomised trial in peripheral lung lesions larger than 1 cm: endobronchial ultrasound with guide sheath (EBUS-GS) versus CT-guided percutaneous core biopsy; 64 participants, 57 completed the study (mean lesion size 29 mm). <b>Results:</b> diagnostic sensitivity 78% after CT-guided biopsy versus 67% after EBUS-GS (not significant); for malignancy 23 of 26 (88%) versus 17 of 23 (74%), not significant. In lesions smaller than 2 cm CT-guided biopsy was more often diagnostic (80% versus 50%; p=0.05). Pneumothorax 10 versus 3 times (p=0.02), chest drain 3 versus 2 times, unexpected admission 9 versus 3 times; three patients had moderate to severe pain after CT-guided biopsy. <b>Caveat:</b> small trial; patients with severe COPD and lesions touching the visceral pleura or hilum were excluded, so the results do not apply to those groups.",
+      201201,
+      null,
+      {
+       "d": "rct",
+       "n": 64,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -43904,7 +43938,7 @@
     },
     "vgl_sam": {
      "biopsie|chirurgie": "No randomised comparison. Surgical biopsy is more often diagnostic (OR 0.39 for core biopsy in sarcomas, Kubo et al., Medicine 2018; in children 90.8% versus 98.8%), but core biopsy gave more than seven times fewer complications (2.9% versus 21.4%; Teke et al., J Pediatr Surg 2024). In bone tumours in children yield was similar (Ceraulo et al., Pediatr Radiol 2016).",
-     "biopsie|endoscopisch": "A meta-analysis of pancreatic lesions found higher pooled sensitivity percutaneously than via EUS (89.6% versus 80.6%) with similar specificity; larger tumours were more often biopsied percutaneously (Paramythiotis et al., J Clin Med 2024). This rests on a single study."
+     "biopsie|endoscopisch": "A meta-analysis of pancreatic lesions found higher pooled sensitivity percutaneously than via EUS (89.6% versus 80.6%) with similar specificity; larger tumours were more often biopsied percutaneously (Paramythiotis et al., J Clin Med 2024). In peripheral lung lesions a small RCT found CT-guided biopsy more often diagnostic than EBUS with guide sheath in lesions smaller than 2 cm (80% versus 50%), with more pneumothorax (Intern Med J 2012)."
     },
     "vgl_res": {
      "doi.org/10.1016/j.jpedsurg.2024.161893": "Surgical biopsy more often diagnostic (98.8% versus 90.8%; p&lt;0.001); <span class=\"irplus\">complications 2.9% after core biopsy versus 21.4% after surgical biopsy</span> (p&lt;0.001), bleeding 2.3% versus 22.1%.",
@@ -43912,7 +43946,8 @@
      "doi.org/10.1200/jco.2004.06.154": "For cancers <span class=\"irplus\">lower total costs via core biopsy</span> (mastectomy 1849 versus 2775 USD, lumpectomy 1365 versus 2112 USD); groups differed in lesion type and suspicion.",
      "doi.org/10.3346/jkms.2020.35.e261": "After matching (58 pairs) longer stay (12.9 versus 7.3 days; p&lt;0.001) and higher total costs (14,403 versus 12,669 USD; p=0.006), mainly due to a separate admission.",
      "doi.org/10.3390/jcm13113108": "<span class=\"irplus\">Pooled sensitivity 89.6% percutaneous versus 80.6% via EUS</span>, specificity 94.9% versus 95.5%; possibly partly owing to selection of larger tumours for the percutaneous route.",
-     "doi.org/10.1097/md.0000000000011567": "Pooled accuracy of core biopsy 84% (95% CI 81 to 87%); in directly comparative studies lower than surgical biopsy (OR 0.39; 95% CI 0.20 to 0.76)."
+     "doi.org/10.1097/md.0000000000011567": "Pooled accuracy of core biopsy 84% (95% CI 81 to 87%); in directly comparative studies lower than surgical biopsy (OR 0.39; 95% CI 0.20 to 0.76).",
+     "doi.org/10.1111/j.1445-5994.2011.02707.x": "Diagnostic sensitivity 78% after CT-guided biopsy versus 67% after EBUS-GS (not significant); <span class=\"irplus\">in lesions smaller than 2 cm 80% versus 50%</span> (p=0.05); pneumothorax 10 versus 3 (p=0.02)."
     },
     "gl_kort": {
      "https://ssvir.ch/app/uploads/2018/09/Percutaneous-Needle-Biopsy.pdf": "Practice standard for percutaneous needle biopsy: technical success 70 to 96%, with 70 to 75% as the threshold. The coaxial technique allows multiple samples through one puncture without a higher complication rate. Seeding is not negligible in colorectal liver metastases in operable patients (16 to 19%); in potentially resectable patients CIRSE asks for an individual assessment.",
@@ -43980,6 +44015,10 @@
         "k": "Where the needle biopsy requires a separate admission, hospital stay and costs were higher than with surgical biopsy in the same session as the resection.",
         "b": "Stay more than 70% longer (12.9 versus 7.3 days) and total costs more than a tenth higher, mainly owing to the separate admission (Na et al., J Korean Med Sci 2020).",
         "n": "One adjusted cohort (propensity score, 58 pairs) from a single Korean centre. This rests on a single study."
+       },
+       "biopsie|endoscopisch": {
+        "k": "In peripheral lung lesions <span class=\"irplus\">more often diagnostic in lesions smaller than 2 cm</span> than EBUS with guide sheath (80% versus 50%; p=0.05), but with more pneumothorax (10 versus 3; p=0.02).",
+        "n": "One small randomised trial (64 participants, 57 evaluated); severe COPD and lesions touching pleura or hilum excluded (Intern Med J 2012). This rests on a single study."
        }
       }
      },
@@ -44105,9 +44144,10 @@
      "doi.org/10.1097/md.0000000000011567": "msk",
      "doi.org/10.1007/s00247-016-3735-3": "msk",
      "doi.org/10.1016/j.jpedsurg.2024.161893": "alg",
-     "doi.org/10.1200/jco.2004.06.154": "alg"
+     "doi.org/10.1200/jco.2004.06.154": "alg",
+     "doi.org/10.1111/j.1445-5994.2011.02707.x": "long"
     },
-    "res_noot": "The evidence comes from large series, registries and meta-analyses of non-randomised studies; the RCTs only compare forms of guidance or needle type, not needle with surgical biopsy. Studies of recurrence after lung biopsy are observational and inconsistent (Hong et al., Thorax 2021; Ahn et al., Radiology 2025)."
+    "res_noot": "The evidence comes from large series, registries and meta-analyses of non-randomised studies; the RCTs compare forms of guidance, needle type or percutaneous versus endoscopic sampling (Intern Med J 2012), not needle with surgical biopsy. Studies of recurrence after lung biopsy are observational and inconsistent (Hong et al., Thorax 2021; Ahn et al., Radiology 2025)."
    }
   },
   "gastrostomie": {
@@ -51221,7 +51261,8 @@
   "Journal of Cutaneous Medicine and Surgery": "J Cutan Med Surg",
   "Pain Reports": "Pain Rep",
   "BJS Open": "BJS Open",
-  "Radiologia Brasileira": "Radiol Bras"
+  "Radiologia Brasileira": "Radiol Bras",
+  "Internal Medicine Journal": "Intern Med J"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
