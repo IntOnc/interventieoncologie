@@ -863,11 +863,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "f2c6ffd4cb",
+   "id": "b67cb5678e",
    "kaart": "hcc-ablatie",
    "regel": 4,
-   "tekst_nl": "Na downstaging met TACE naar BCLC A: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022).",
-   "tekst_en": "After downstaging with TACE to BCLC A: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022).",
+   "tekst_nl": "Na downstaging met TACE naar BCLC A: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022); na RFA, bij downstaging tot binnen Milaan, 66% versus 69% (p=0,74; Shi et al., Radiology 2019).",
+   "tekst_en": "After downstaging with TACE to BCLC A: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022); after RFA, with downstaging to within Milan, 66% versus 69% (p=0.74; Shi et al., Radiology 2019).",
    "soort": "overleving",
    "tijdstip": [
     "5-jaars"
@@ -878,15 +878,18 @@
    "getallen": [
     "5",
     "58.1",
-    "61.6"
+    "61.6",
+    "0162",
+    "66",
+    "69"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2022.12.466",
-    "url": "https://doi.org/10.1016/j.jvir.2022.12.466",
-    "titel": "Long-term Outcomes of Patients with Hepatocellular Carcinoma Who Underwent Microwave Ablation after Downstaging with Transarterial Chemoembolization to Barcelona Clinic Liver Cancer Stage A",
+    "sleutel": "doi.org/10.1148/radiol.2019181991",
+    "url": "https://doi.org/10.1148/radiol.2019181991",
+    "titel": "Radiofrequency Ablation Following Downstaging of Hepatocellular Carcinoma by Using Transarterial Chemoembolization: Long-term Outcomes",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 172
+    "n": 429
    },
    "status": "geen_abstract"
   },
