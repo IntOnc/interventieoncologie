@@ -272,6 +272,18 @@ samenvatting de een of twee die de uitkomst het meest kleuren.
   besluit `uitgesteld` en de reden.
 
 
+## Resultaten: overzicht, geen oerwoud
+`results` ("Wat levert het op") geeft per pagina **hooguit zes regels, één per thema**: bijvoorbeeld lokale controle,
+overleving, een specifieke groep (inoperabel, oud, metastasen), veiligheid, en wat de uitkomst bepaalt. Elke regel
+begint met het thema in vet en bundelt de sterkste één of twee bronnen; noem een bereik als studies verschillen.
+- Studies die twee behandelingen vergelijken horen **niet** in `results`, maar in "Per vergelijking":
+  een samenvatting per paar in `vgl_sam` en één korte regel per studie in `vgl_res` (sleutel: de genormaliseerde URL).
+  Klopt het automatisch herkende paar niet, leg het dan vast in `pipeline/vergelijkingen-correcties.json`.
+- Alle overige getallen staan al in de samenvatting van de literatuurrij; herhaal ze niet in `results`.
+- Voeg je een nieuwe studie toe: pas eerst de bestaande themaregel aan (of de vergelijking) in plaats van een regel
+  toe te voegen. Komt `results` boven de zes regels, voeg dan samen.
+- Hulpscripts van een ronde horen niet in het repo (schrijf ze in /tmp), behalve als ze blijvend nodig zijn.
+
 ## Toon: uit eigen kracht
 Schrijf over IR als volwaardige behandeling met eigen resultaten, niet als underdog of noodoplossing. Begin met wat
 de behandeling bereikt en voor wie, niet met "minder bekend", "denk ook aan" of "een alternatief voor". Vergelijk

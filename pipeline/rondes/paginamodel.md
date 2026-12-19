@@ -48,6 +48,8 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    "<b class=\"kant\">Kanttekening</b>" (grijs) erbij. Leg in `notities` vast welke punten je zocht en niet kon onderbouwen. Pagina's die
    al af zijn maar nog geen voordelencheck hebben (`voordelen` false in paginamodel.json), krijgen deze stap
    alsnog in een eigen run, vóór de volgende open pagina.
+3d. **Resultaten ordenen.** Breng `results` terug tot hooguit zes themaregels en verplaats vergelijkende
+   studies naar `vgl_sam` en `vgl_res` (redactiegids "Resultaten: overzicht, geen oerwoud").
 4. **Ontdubbelen.** Loop de pagina van boven naar beneden volgens de tabel in de redactiegids:
    - `bl`: eerste alinea één of twee zinnen (plaats, drempel, sterkste bewijs bij naam); wat dieper gaat mag in
      een tweede alinea, maar geen getal dat elders staat.
