@@ -6,7 +6,7 @@
 de datum van vandaag in dat bestand: `{"<id>": "JJJJ-MM-DD"}`.
 
 **Tijdelijk: inhaalslag paginamodel.** Staat in `pipeline/paginamodel.json` `"klaar": false`, voer dan in plaats van
-deze ronde `pipeline/rondes/paginamodel.md` uit (één pagina per run). Een pagina die de inhaalslag herzag, telt als
+deze ronde `pipeline/rondes/paginamodel.md` uit (zes pagina's per run, elk door een eigen werker). Een pagina die de inhaalslag herzag, telt als
 nagelopen: zet die datum ook in `nagelopen.json`. Pas als `klaar` true is, geldt de ronde hieronder.
 
 Lees eerst `gemeenschappelijk.md`.
