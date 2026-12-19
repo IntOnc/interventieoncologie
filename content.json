@@ -2994,7 +2994,9 @@
      "Pijnscore (0-10) daalde <b>3,8 punten op dag 7</b> na ballonkyfoplastiek versus 0,3 punten bij niet-chirurgische behandeling (CAFE; Berenson et al., Lancet Oncol 2011, p<0,0001).",
      "Rugfunctie (Roland-Morris) <b>8,5 punten beter</b> op 1 maand versus niet-chirurgische behandeling, met verbeterde mobiliteit en kwaliteit van leven (CAFE; Berenson et al., Lancet Oncol 2011).",
      "Gecombineerde RFA en cementaugmentatie: significante en aanhoudende pijnvermindering bij spinale metastasen (meta-analyse, N Am Spine Soc J 2024).",
-     "Gunstig veiligheidsprofiel; cementlekkage komt voor maar is meestal asymptomatisch."
+     "Meerwaarde van ablatie bovenop cement is bescheiden: in een gerandomiseerde pilotstudie (67 patiënten) was de VAS-pijnscore na microgolfablatie plus vertebroplastiek op 6 maanden 2,7 tegen 3,2 (Hu et al., 2022). In een gematchte databasestudie bij longkanker (703 patiënten) gaf RFA bovenop kyfoplastiek en radiotherapie geen verschil in sterfte, recidief of opioïdgebruik (Shaik et al., Healthcare 2025).",
+     "Volgorde met radiotherapie: in een retrospectieve serie (180 patiënten) was het locoregionaal recidief lager als de bestraling vóór de cementaugmentatie viel (sHR 0,30; na propensity-score-matching 0,41); selectie kan meespelen (Jomy et al., J Neurosurg Spine 2026).",
+     "Complicaties in een systematische review van 76 studies (3234 patiënten): gewogen 25,5% in totaal maar 3,41% symptomatisch; cementlekkage 20,7% (meestal asymptomatisch) en longcementembolie 1,08% (Correia et al., J Bone Oncol 2026)."
     ],
     "lim": [
      "Bij epidurale uitbreiding of destructie van de achterste wand neemt het risico op cementlekkage toe; strenge selectie en beeldsturing zijn nodig.",
@@ -3054,6 +3056,14 @@
       "https://richtlijnendatabase.nl/richtlijn/wervelmetastasen/overview_-_spinal_metastases.html",
       "<b>Bron:</b> de volledig herziene Nederlandse richtlijn Wervelmetastasen (Richtlijnendatabase, publicatie 05-06-2026). <b>Standpunt:</b> beschrijft diagnostiek en behandeling van (pijnlijke) wervelmetastasen via het NOMS-kader met radiotherapie, chirurgie en systemische therapie. <b>Betekenis:</b> nationale referentie; percutane cementaugmentatie komt hierin beperkt aan bod, een aandachtspunt voor de plaatsbepaling van vertebroplastiek in de Nederlandse zorg.",
       202606
+     ],
+     [
+      "Appropriate use criteria for neoplastic compression fractures.",
+      "The Spine Journal · 2025",
+      "https://doi.org/10.1016/j.spinee.2024.12.028",
+      "<b>Bron:</b> Appropriate Use Criteria van de North American Spine Society voor neoplastische wervelfracturen, opgesteld met de RAND-methode (gemodificeerde Delphi) door een multidisciplinaire beoordelingsgroep over 432 klinische scenario's. <b>Standpunt:</b> cementaugmentatie werd vooral passend geoordeeld bij stabiele fracturen met minder dan 80% hoogteverlies, een intacte achterwand, zonder stenose of neurologische uitval en met hogere pijnscores (88% kans op het oordeel passend); in de overige scenario's was het oordeel in 68% onzeker. Ablatie werd nooit met overeenstemming passend geoordeeld en in ongeveer de helft van de scenario's onzeker. <b>Betekenis:</b> de meest concrete selectiehulp voor cementaugmentatie bij wervelmetastasen; consensus op basis van een systematische review, geen richtlijn met bewijsgradering.",
+      202501,
+      "Cho et al."
      ]
     ],
     "core": [
@@ -3138,7 +3148,7 @@
       201909,
       "Sayed et al.",
       {
-       "d": "meta",
+       "d": "prosp",
        "mc": 0,
        "t": "C",
        "n": 30
@@ -3263,6 +3273,66 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Complications of vertebral augmentation in metastatic spinal fractures: a systematic review of multiple study designs.",
+      "Journal of Bone Oncology · 2026",
+      "https://doi.org/10.1016/j.jbo.2026.100802",
+      "<b>Opzet:</b> systematische review van 76 studies van uiteenlopende opzet (gerandomiseerde trials, observationele studies, series en casuïstiek) met 3234 patiënten en ten minste 5737 wervelniveaus behandeld met vertebroplastiek of kyfoplastiek bij metastatische thoracolumbale fracturen; door de heterogeniteit alleen beschrijvend samengevat. <b>Resultaten:</b> de gewogen complicatiekans was 25,5% en die van symptomatische complicaties 3,41%; cementlekkage was de meest gemelde complicatie (20,7%, meestal asymptomatisch), gevolgd door pijn na de procedure (1,77%), longcementembolie (1,08%) en een fractuur van een aangrenzend niveau (0,79%). Studies met CT-controle vonden vaker lekkage dan studies zonder (28,6% tegen 11,9%, p=0,004). <b>Betekenis:</b> de breedste kwantificering van de veiligheid; het verschil tussen CT en doorlichting laat zien dat lekkagecijfers vooral afhangen van hoe goed er gezocht wordt, en de zeldzame ernstige complicaties komen uit casuïstiek zonder noemer.",
+      202601,
+      "Correia et al.",
+      {
+       "d": "meta",
+       "n": 3234,
+       "mc": 1,
+       "cmp": 0,
+       "t": "C"
+      }
+     ],
+     [
+      "Does timing matter? A single-institution analysis of vertebral augmentation before or after radiotherapy in the treatment of painful spine metastases.",
+      "Journal of Neurosurgery: Spine · 2026",
+      "https://doi.org/10.3171/2025.8.spine25764",
+      "<b>Opzet:</b> retrospectieve single-centerstudie (University Health Network, Toronto, 2009 tot 2023) bij 180 patiënten met pijnlijke wervelmetastasen die binnen 3 maanden cementaugmentatie en radiotherapie kregen: 135 met bestraling vóór en 45 met bestraling na de augmentatie; analyse met competing-risk-regressie en propensity-score-matching. <b>Resultaten:</b> 40 patiënten (22%) kregen een locoregionaal recidief, mediaan 2,4 maanden na de bestraling; bestraling vóór de augmentatie ging samen met minder recidief (sHR 0,30; 95%-BI 0,16 tot 0,56), ook na matching (sHR 0,41; 95%-BI 0,19 tot 0,88). <b>Betekenis:</b> eerste aanwijzing dat de volgorde van bestraling en cement ertoe doet; niet-gerandomiseerd en met een kleine groep bestraling achteraf, dus selectie (bijvoorbeeld eerst cement bij een pijnlijke instabiele fractuur) kan het verschil deels verklaren.",
+      202601,
+      "Jomy et al.",
+      {
+       "d": "retro",
+       "n": 180,
+       "mc": 0,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Comparative Effectiveness of Kyphoplasty and Radiation with or Without Radiofrequency Ablation in Spinal Metastases from Lung Cancer.",
+      "Healthcare · 2025",
+      "https://doi.org/10.3390/healthcare13233101",
+      "<b>Opzet:</b> retrospectieve cohortstudie in de TriNetX-database (2012 tot 2024) bij 703 patiënten met wervelmetastasen van longkanker: kyfoplastiek met radiotherapie tegenover kyfoplastiek met radiotherapie en RFA, met propensity-score-matching; uitkomsten afgeleid uit diagnose- en voorschriftcodes. <b>Resultaten:</b> na matching geen verschil in sterfte na 1 jaar (RR 1,021; 95%-BI 0,83 tot 1,256), tumorrecidief (RR 0,989; 95%-BI 0,789 tot 1,238), neurologische complicaties (RR 1,052; 95%-BI 0,563 tot 1,967) of opioïdgebruik als maat voor pijn (RR 0,986; 95%-BI 0,76 tot 1,28). <b>Betekenis:</b> vergelijkende aanwijzing dat RFA bovenop kyfoplastiek en radiotherapie weinig toevoegt; registratiedata zonder beeldvorming of pijnscores meten lokaal recidief en pijn slechts grof.",
+      202512,
+      "Shaik et al.",
+      {
+       "d": "retro",
+       "n": 703,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Pain Relief and Safety of Microwave Ablation Combined with Percutaneous Vertebroplasty for Vertebral Metastasis: A Pilot Study.",
+      "Journal of Neurological Surgery Part A: Central European Neurosurgery · 2022",
+      "https://doi.org/10.1055/s-0042-1758121",
+      "<b>Opzet:</b> gerandomiseerde single-center pilotstudie (2018 tot 2019) bij 67 patiënten met wervelmetastasen: vertebroplastiek alleen (n=35) tegenover microgolfablatie (MWA) plus vertebroplastiek (n=32). <b>Resultaten:</b> geen verschil in cementvolume, lekkage of doorlichtingstijd; de VAS-pijnscore was na de combinatie lager op 6 maanden (2,7 tegen 3,2) en 12 maanden (3,5 tegen 4,0; beide p<0,01), bij hogere behandelkosten (26.418 tegen 15.606 yuan). <b>Betekenis:</b> kleine gerandomiseerde vergelijking; een verschil van een halve punt op de VAS is statistisch significant maar klinisch bescheiden, tegen bijna 70% hogere kosten.",
+      202212,
+      "Hu et al.",
+      {
+       "d": "rct",
+       "n": 67,
+       "mc": 0,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -3281,7 +3351,10 @@
       190001
      ]
     ],
-    "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. De auteurs verklaren geen belangenconflicten. Volgende herziening jan 2027."
+    "editorial": "Auteur: n.t.b. · Reviewer: n.t.b. · Geen industrie-financiering. De auteurs verklaren geen belangenconflicten. Volgende herziening jan 2027.",
+    "gl_kort": {
+     "https://doi.org/10.1016/j.spinee.2024.12.028": "Cementaugmentatie wordt vooral passend geacht bij een stabiele fractuur met minder dan 80% hoogteverlies, een intacte achterwand, zonder stenose of neurologische uitval en met hogere pijnscores; in andere scenario's is het oordeel meestal onzeker. Ablatie werd nooit met overeenstemming passend geoordeeld."
+    }
    },
    "en": {
     "crumb": "Interventional oncology · Spine",
@@ -3301,7 +3374,9 @@
      "Pain score (0-10) fell <b>3.8 points at day 7</b> after balloon kyphoplasty versus 0.3 points with non-surgical management (CAFE; Berenson et al., Lancet Oncol 2011, p<0.0001).",
      "Back function (Roland-Morris) <b>8.5 points better</b> at 1 month versus non-surgical management, with improved mobility and quality of life (CAFE; Berenson et al., Lancet Oncol 2011).",
      "Combined RFA and cement augmentation: significant and durable pain relief in spinal metastases (meta-analysis, N Am Spine Soc J 2024).",
-     "Favourable safety profile; cement leakage occurs but is usually asymptomatic."
+     "The added value of ablation on top of cement is modest: in a randomised pilot study (67 patients) the VAS pain score after microwave ablation plus vertebroplasty was 2.7 versus 3.2 at 6 months (Hu et al., 2022). In a matched database study in lung cancer (703 patients) RFA on top of kyphoplasty and radiotherapy made no difference in mortality, recurrence or opioid use (Shaik et al., Healthcare 2025).",
+     "Sequence with radiotherapy: in a retrospective series (180 patients) locoregional recurrence was lower when radiotherapy preceded cement augmentation (sHR 0.30; after propensity score matching 0.41); selection may play a role (Jomy et al., J Neurosurg Spine 2026).",
+     "Complications in a systematic review of 76 studies (3234 patients): weighted 25.5% overall but 3.41% symptomatic; cement leakage 20.7% (mostly asymptomatic) and pulmonary cement embolism 1.08% (Correia et al., J Bone Oncol 2026)."
     ],
     "lim": [
      "With epidural extension or posterior-wall destruction, cement-leak risk rises; strict selection and image guidance are needed.",
@@ -3361,6 +3436,14 @@
       "https://richtlijnendatabase.nl/richtlijn/wervelmetastasen/overview_-_spinal_metastases.html",
       "<b>Bron:</b> de volledig herziene Nederlandse richtlijn Wervelmetastasen (Richtlijnendatabase, publicatie 05-06-2026). <b>Standpunt:</b> beschrijft diagnostiek en behandeling van (pijnlijke) wervelmetastasen via het NOMS-kader met radiotherapie, chirurgie en systemische therapie. <b>Betekenis:</b> nationale referentie; percutane cementaugmentatie komt hierin beperkt aan bod, een aandachtspunt voor de plaatsbepaling van vertebroplastiek in de Nederlandse zorg.",
       202606
+     ],
+     [
+      "Appropriate use criteria for neoplastic compression fractures.",
+      "The Spine Journal · 2025",
+      "https://doi.org/10.1016/j.spinee.2024.12.028",
+      "<b>Source:</b> North American Spine Society Appropriate Use Criteria for neoplastic vertebral fractures, developed with the RAND method (modified Delphi) by a multidisciplinary rating panel across 432 clinical scenarios. <b>Position:</b> cement augmentation was mainly rated appropriate for stable fractures with less than 80% height loss, an intact posterior wall, no stenosis or neurological deficit and higher pain scores (88% probability of an appropriate rating); in the remaining scenarios it was rated uncertain 68% of the time. Ablation was never rated appropriate with agreement and was uncertain in about half of the scenarios. <b>Significance:</b> the most concrete selection aid for cement augmentation in spinal metastases; consensus based on a systematic review, not a graded guideline.",
+      202501,
+      "Cho et al."
      ]
     ],
     "core": [
@@ -3445,7 +3528,7 @@
       201909,
       "Sayed et al.",
       {
-       "d": "meta",
+       "d": "prosp",
        "mc": 0,
        "t": "C",
        "n": 30
@@ -3570,6 +3653,66 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Complications of vertebral augmentation in metastatic spinal fractures: a systematic review of multiple study designs.",
+      "Journal of Bone Oncology · 2026",
+      "https://doi.org/10.1016/j.jbo.2026.100802",
+      "<b>Design:</b> systematic review of 76 studies of mixed design (randomised trials, observational studies, series and case reports) with 3234 patients and at least 5737 vertebral levels treated with vertebroplasty or kyphoplasty for metastatic thoracolumbar fractures; because of heterogeneity summarised descriptively only. <b>Results:</b> the weighted complication rate was 25.5% and the rate of symptomatic complications 3.41%; cement leakage was the most frequently reported complication (20.7%, mostly asymptomatic), followed by post-procedural pain (1.77%), pulmonary cement embolism (1.08%) and adjacent level fracture (0.79%). Studies using CT reported more leakage than studies without (28.6% vs 11.9%, p=0.004). <b>Significance:</b> the broadest quantification of safety; the CT versus fluoroscopy difference shows that leakage rates depend mainly on how carefully it is looked for, and the rare severe complications come from case reports without a denominator.",
+      202601,
+      "Correia et al.",
+      {
+       "d": "meta",
+       "n": 3234,
+       "mc": 1,
+       "cmp": 0,
+       "t": "C"
+      }
+     ],
+     [
+      "Does timing matter? A single-institution analysis of vertebral augmentation before or after radiotherapy in the treatment of painful spine metastases.",
+      "Journal of Neurosurgery: Spine · 2026",
+      "https://doi.org/10.3171/2025.8.spine25764",
+      "<b>Design:</b> retrospective single-centre study (University Health Network, Toronto, 2009 to 2023) of 180 patients with painful spinal metastases who received cement augmentation and radiotherapy within 3 months: 135 with radiotherapy before and 45 with radiotherapy after augmentation; analysis with competing-risk regression and propensity score matching. <b>Results:</b> 40 patients (22%) had a locoregional recurrence, at a median of 2.4 months after radiotherapy; radiotherapy before augmentation was associated with less recurrence (sHR 0.30; 95% CI 0.16 to 0.56), also after matching (sHR 0.41; 95% CI 0.19 to 0.88). <b>Significance:</b> first signal that the sequence of radiotherapy and cement matters; non-randomised and with a small group irradiated afterwards, so selection (for example cement first for a painful unstable fracture) may partly explain the difference.",
+      202601,
+      "Jomy et al.",
+      {
+       "d": "retro",
+       "n": 180,
+       "mc": 0,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Comparative Effectiveness of Kyphoplasty and Radiation with or Without Radiofrequency Ablation in Spinal Metastases from Lung Cancer.",
+      "Healthcare · 2025",
+      "https://doi.org/10.3390/healthcare13233101",
+      "<b>Design:</b> retrospective cohort study in the TriNetX database (2012 to 2024) of 703 patients with spinal metastases from lung cancer: kyphoplasty with radiotherapy versus kyphoplasty with radiotherapy and RFA, with propensity score matching; outcomes derived from diagnosis and prescription codes. <b>Results:</b> after matching no difference in 1-year mortality (RR 1.021; 95% CI 0.83 to 1.256), tumour recurrence (RR 0.989; 95% CI 0.789 to 1.238), neurological complications (RR 1.052; 95% CI 0.563 to 1.967) or opioid use as a pain proxy (RR 0.986; 95% CI 0.76 to 1.28). <b>Significance:</b> comparative signal that RFA adds little on top of kyphoplasty and radiotherapy; registry data without imaging or pain scores measure local recurrence and pain only crudely.",
+      202512,
+      "Shaik et al.",
+      {
+       "d": "retro",
+       "n": 703,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Pain Relief and Safety of Microwave Ablation Combined with Percutaneous Vertebroplasty for Vertebral Metastasis: A Pilot Study.",
+      "Journal of Neurological Surgery Part A: Central European Neurosurgery · 2022",
+      "https://doi.org/10.1055/s-0042-1758121",
+      "<b>Design:</b> randomised single-centre pilot study (2018 to 2019) of 67 patients with vertebral metastases: vertebroplasty alone (n=35) versus microwave ablation (MWA) plus vertebroplasty (n=32). <b>Results:</b> no difference in cement volume, leakage or fluoroscopy time; the VAS pain score was lower after the combination at 6 months (2.7 vs 3.2) and 12 months (3.5 vs 4.0; both p<0.01), at higher treatment cost (26,418 vs 15,606 yuan). <b>Significance:</b> small randomised comparison; a half-point difference on the VAS is statistically significant but clinically modest, at almost 70% higher cost.",
+      202212,
+      "Hu et al.",
+      {
+       "d": "rct",
+       "n": 67,
+       "mc": 0,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -3588,7 +3731,10 @@
       190001
      ]
     ],
-    "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027."
+    "editorial": "Author: TBD · Reviewer: TBD · No industry funding. The authors declare no conflicts of interest. Next review due Jan 2027.",
+    "gl_kort": {
+     "https://doi.org/10.1016/j.spinee.2024.12.028": "Cement augmentation is mainly considered appropriate for a stable fracture with less than 80% height loss, an intact posterior wall, no stenosis or neurological deficit and higher pain scores; in other scenarios the rating is mostly uncertain. Ablation was never rated appropriate with agreement."
+    }
    }
   },
   "rcc-ablatie": {
@@ -26165,7 +26311,10 @@
   "Annals of Medicine and Surgery": "Ann Med Surg",
   "Diagnostic and Interventional Imaging": "Diagn Interv Imaging",
   "Quantitative Imaging in Medicine and Surgery": "Quant Imaging Med Surg",
-  "Seminars in Thoracic and Cardiovascular Surgery": "Semin Thorac Cardiovasc Surg"
+  "Seminars in Thoracic and Cardiovascular Surgery": "Semin Thorac Cardiovasc Surg",
+  "Journal of Bone Oncology": "J Bone Oncol",
+  "Journal of Neurosurgery: Spine": "J Neurosurg Spine",
+  "Journal of Neurological Surgery Part A: Central European Neurosurgery": "J Neurol Surg A Cent Eur Neurosurg"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
