@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1901,
+  "paren": 1887,
   "nl_en_verschil": 19,
   "publicaties": 956,
   "getallen_samenvatting": 6607,
   "niet_herleid_samenvatting": 653,
   "zonder_abstract": 348,
-  "regels": 243,
-  "regels_geen_abstract": 46,
-  "regels_bron_onbekend": 41,
-  "regels_geverifieerd": 76,
-  "regels_niet_herleid": 69,
+  "regels": 235,
+  "regels_geen_abstract": 44,
+  "regels_bron_onbekend": 37,
+  "regels_geverifieerd": 73,
+  "regels_niet_herleid": 70,
   "regels_zonder_getal": 11
  },
  "bevindingen": [
@@ -2043,69 +2043,61 @@
    "van": 16
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
+   "kaart": "tumorbloeding",
+   "veld": "results[0]",
+   "id": "f4581604bd",
+   "bron": "The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:",
+   "url": "https://doi.org/10.21037/cdt-24-157",
+   "niet_in_abstract": [
+    "126",
+    "13.9",
+    "25.4",
+    "77",
+    "97.6",
+    "98.4"
+   ],
+   "tekst": "Hemoptoë bij longtumoren: technisch succes 98,4% en klinisch succes 97,6% bij 126 patiënten met longkanker, met 25,4% nieuwe hemoptoë, mediaan na 13,9 maanden (Li et al., Diagn Interv Radiol 2026); in"
+  },
+  {
+   "soort": "regel_getal",
    "kaart": "tumorbloeding",
    "veld": "results[2]",
-   "id": "7c8190cc36",
-   "tekst": "Gastro-intestinale bloeding (systematische review, 32 artikelen, 1019 patiënten): technisch succes gemiddeld 97,7% (spreiding 62 tot 100%), klinisch succes gemi"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "tumorbloeding",
-   "veld": "results[4]",
-   "id": "36f34eea98",
-   "tekst": "Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie"
+   "id": "a22bd32d0f",
+   "bron": "Trans-arterial embolization of renal cell carcinoma: a systematic review and meta-analysis",
+   "url": "https://doi.org/10.1007/s00261-022-03502-8",
+   "niet_in_abstract": [
+    "201",
+    "80.9",
+    "99"
+   ],
+   "tekst": "Hematurie: bij blaasbloeding technisch succes 99,0% en klinisch succes 80,9% (systematische review, 201 patiënten; Chen et al., Jpn J Radiol 2021); bij niercelcarcinoom verbeterde de hematurie bij 57 "
   },
   {
    "soort": "regel_getal",
    "kaart": "tumorbloeding",
-   "veld": "results[9]",
-   "id": "5f23661a64",
-   "bron": "Safety and effectiveness of endovascular embolization or stent-graft reconstruction for tr",
-   "url": "https://doi.org/10.1002/hed.25018",
+   "veld": "results[3]",
+   "id": "cbd93625c7",
+   "bron": "Early Hemostatic Treatment Could Improve 30-Day Survival After Spontaneous Rupture of Hepa",
+   "url": "https://doi.org/10.1111/liv.70332",
    "niet_in_abstract": [
-    "85.2"
+    "19.1",
+    "28.8"
    ],
-   "tekst": "Carotid-blowoutsyndroom na bestraling van hoofd-halskanker (systematische review, 39 artikelen, 917 patiënten): embolisatie en stent waren de meest gebruikte behandelingen; 30-daagse, 1-jaars- en 2-ja"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "tumorbloeding",
-   "veld": "results[10]",
-   "id": "151b95b5fc",
-   "tekst": "Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald n"
+   "tekst": "Geruptureerd HCC: 30-daagse mortaliteit na spoedembolisatie 28,8%, in studies uit 2020-2021 19,1% (Ma et al., Iranian J Radiol 2023); vroege hemostase was geassocieerd met betere 30-daagse overleving "
   },
   {
    "soort": "regel_getal",
    "kaart": "tumorbloeding",
-   "veld": "results[11]",
-   "id": "48de55be7a",
-   "bron": "Research progress of spontaneous ruptured hepatocellular carcinoma: Systematic review and ",
-   "url": "https://doi.org/10.3389/fonc.2022.973857",
+   "veld": "results[5]",
+   "id": "fee2e8b78f",
+   "bron": "The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:",
+   "url": "https://doi.org/10.21037/cdt-24-157",
    "niet_in_abstract": [
-    "0.56"
+    "20.7",
+    "7.5"
    ],
-   "tekst": "Geruptureerd hepatocellulair carcinoom, behandelingen vergeleken: in een retrospectieve studie (186 patiënten, gewogen met IPTW) gaven embolisatie en chirurgie een vergelijkbaar overlevingsvoordeel te"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "tumorbloeding",
-   "veld": "results[12]",
-   "id": "e6aeb7843c",
-   "bron": "Predictors of Recurrence Following Bronchial Artery Embolisation (BAE) for Haemoptysis: A ",
-   "url": "https://doi.org/10.1007/s00270-026-04520-5",
-   "niet_in_abstract": [
-    "100",
-    "90"
-   ],
-   "tekst": "CIRSE noemt voor bronchiale arterie-embolisatie een technisch succes van 90 tot 100%, direct klinisch succes 82 tot 100% en langetermijn klinisch succes 70 tot 92%, met recidiverende hemoptoë tot 47%;"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "tumorbloeding",
-   "veld": "results[13]",
-   "id": "cc3f7f0512",
-   "tekst": "Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie"
+   "tekst": "Veiligheid: na bronchiale embolisatie majeure complicaties 0,1% (Tao et al., Cardiovasc Diagn Ther 2024); na embolisatie voor onderste gastro-intestinale bloeding ischemie 7,5% en nabloeding 20,7% (Yu"
   },
   {
    "soort": "samenvatting_getal",

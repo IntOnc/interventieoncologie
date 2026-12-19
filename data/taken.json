@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 713,
+  "totaal": 710,
   "per_prioriteit": {
    "1": 1,
-   "2": 499,
-   "3": 213
+   "2": 500,
+   "3": 209
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 185,
+   "getal_herleiden": 186,
    "nl_en_verschil": 19,
    "belasting_invullen": 41,
-   "bron_koppelen": 41,
+   "bron_koppelen": 37,
    "getal_toevoegen": 11,
    "verouderd": 4
   }
@@ -596,34 +596,44 @@
    "uitkomst": "8d106195ba"
   },
   {
-   "id": "effed9e3ee",
+   "id": "8e541fdf11",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "tumorbloeding",
-   "wat": "Resultaatregel: ['85.2'] staat niet in het abstract van 'Safety and effectiveness of endovascular embolization or stent-graft reconstruction for tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[9]",
-   "url": "https://doi.org/10.1002/hed.25018",
-   "uitkomst": "5f23661a64"
+   "wat": "Resultaatregel: ['126', '13.9', '25.4', '77', '97.6', '98.4'] staat niet in het abstract van 'The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://doi.org/10.21037/cdt-24-157",
+   "uitkomst": "f4581604bd"
   },
   {
-   "id": "8c6a66ee81",
+   "id": "e832779c5c",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "tumorbloeding",
-   "wat": "Resultaatregel: ['0.56'] staat niet in het abstract van 'Research progress of spontaneous ruptured hepatocellular carcinoma: Systematic review and '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[11]",
-   "url": "https://doi.org/10.3389/fonc.2022.973857",
-   "uitkomst": "48de55be7a"
+   "wat": "Resultaatregel: ['201', '80.9', '99'] staat niet in het abstract van 'Trans-arterial embolization of renal cell carcinoma: a systematic review and meta-analysis'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://doi.org/10.1007/s00261-022-03502-8",
+   "uitkomst": "a22bd32d0f"
   },
   {
-   "id": "2b7ee9f94d",
+   "id": "e47f31f0bb",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "tumorbloeding",
-   "wat": "Resultaatregel: ['100', '90'] staat niet in het abstract van 'Predictors of Recurrence Following Bronchial Artery Embolisation (BAE) for Haemoptysis: A '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[12]",
-   "url": "https://doi.org/10.1007/s00270-026-04520-5",
-   "uitkomst": "e6aeb7843c"
+   "wat": "Resultaatregel: ['19.1', '28.8'] staat niet in het abstract van 'Early Hemostatic Treatment Could Improve 30-Day Survival After Spontaneous Rupture of Hepa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1111/liv.70332",
+   "uitkomst": "cbd93625c7"
+  },
+  {
+   "id": "81c6de5320",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "tumorbloeding",
+   "wat": "Resultaatregel: ['20.7', '7.5'] staat niet in het abstract van 'The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[5]",
+   "url": "https://doi.org/10.21037/cdt-24-157",
+   "uitkomst": "fee2e8b78f"
   },
   {
    "id": "7ee83b1990",
@@ -6651,38 +6661,6 @@
    "kaart": "thyroid-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Kandidaten voor active surveillance: cumulatieve progressie 3,1% na mediaan 30 maanden bij 100 patiënten, prospectief en zonder controlegroep (Thyroid 2024).",
    "veld": "results[2]"
-  },
-  {
-   "id": "056b086991",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Gastro-intestinale bloeding (systematische review, 32 artikelen, 1019 patiënten): technisch succes gemiddeld 97,7% (spreiding 62 tot 100%), klinisch succes gemi",
-   "veld": "results[2]"
-  },
-  {
-   "id": "0770d2fad6",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Acute onderste gastro-intestinale bloeding (meta-analyse, 66 studies, 2121 patiënten, niet tumorspecifiek): technisch succes 97,0%, nabloeding 20,7% en ischemie",
-   "veld": "results[4]"
-  },
-  {
-   "id": "faa11baca9",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Geruptureerd hepatocellulair carcinoom (meta-analyse, 24 studies, 1083 patiënten): 30-daagse mortaliteit na spoedembolisatie 28,8% (95% BI 23,4-34,4), gedaald n",
-   "veld": "results[10]"
-  },
-  {
-   "id": "4c0b301c96",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij gastro-intestinale embolisatie noemt CIRSE een gemiddeld complicatiepercentage van ongeveer 9%, met darmischemie in milde vorm bij 10% en ernstig, chirurgie",
-   "veld": "results[13]"
   },
   {
    "id": "5eecc897b6",
