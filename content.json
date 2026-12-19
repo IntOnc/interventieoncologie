@@ -9928,6 +9928,35 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Microwave ablation versus radiofrequency ablation for perivascular hepatocellular carcinoma: a propensity score analysis",
+      "HPB · 2020",
+      "https://doi.org/10.1016/j.hpb.2020.08.006",
+      "<b>Opzet:</b> multicentrische retrospectieve studie bij 170 patiënten met een perivasculair HCC die microwave-ablatie of RFA als eerste behandeling kregen, in het totale cohort en na propensity score matching. <b>Resultaten:</b> ziektecontrole 94% na microwave tegen 91% na RFA (p=0,492; na matching 93% tegen 93%); progressievrije overleving na 1, 3 en 5 jaar 71%, 55% en 52% na microwave tegen 61%, 33% en 28% na RFA (p=0,017); totale overleving niet verschillend (p=0,249; na matching p=0,345). In subgroepen een langere progressievrije overleving na microwave bij een periportale ligging (45 tegen 36 maanden; p=0,048) en bij één haard (51 tegen 42 maanden; p=0,014). Majeure complicaties vaker na microwave (27% tegen 7%; p<0,001). <b>Betekenis:</b> wijst erop dat microwave bij een perivasculair HCC de progressie beter remt dan RFA, tegen een duidelijk hogere kans op majeure complicaties. Niet gerandomiseerd; het abstract noemt geen tumorgrootte, ablatiemarge of complicatieschaal, en de subgroepanalyses zijn niet gecorrigeerd voor meervoudig toetsen.",
+      202008,
+      "Feng et al.",
+      {
+       "d": "retro",
+       "n": 170,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Fusion imaging techniques and contrast-enhanced ultrasound for thermal ablation of hepatocellular carcinoma - A prospective randomized controlled trial",
+      "International Journal of Hyperthermia · 2019",
+      "https://doi.org/10.1080/02656736.2019.1687945",
+      "<b>Opzet:</b> gerandomiseerde trial (januari 2016 tot september 2017) bij 374 patiënten met 456 HCC's: thermale ablatie geleid door CT/MR-CEUS-fusie, door 3D-echo-CEUS-fusie of door contrastecho (CEUS) alleen; in de fusiegroepen was een ablatiemarge van 5 mm vereist. Primaire eindpunten: technische effectiviteit en lokale tumorprogressie. <b>Resultaten:</b> technische effectiviteit 99,3%, 100% en 100% (p=1,000). Na een mediane follow-up van 24 maanden lokale tumorprogressie na 1 en 2 jaar 3,4% en 12,2% met CT/MR-fusie, 4,8% en 9,0% met 3D-echofusie en 8,6% en 19,9% met CEUS (p=0,105). Alleen in subgroepen (ALBI-graad 2 en 3, risicovolle ligging) een significant verschil. <b>Betekenis:</b> toont geen significant verschil in lokale tumorprogressie tussen fusiebeeldvorming en CEUS; het voordeel bij een risicovolle ligging komt uit subgroepanalyses en is een hypothese. Alleen de fusiegroepen hadden een vereiste marge van 5 mm, zodat het effect van de beeldvorming en van de marge niet te scheiden is; het abstract noemt niet of RFA of microwave werd gebruikt.",
+      201912,
+      "Huang et al.",
+      {
+       "d": "rct",
+       "n": 374,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -10187,7 +10216,7 @@
         "k": "Microwave gaf minder lokale tumorprogressie dan RFA met één naald in een RCT en een meta-analyse, zonder verschil in overleving; multibipolaire RFA deed het in een gewogen cohort juist beter.",
         "l": "Lokale tumorprogressie na 2 jaar 16,4% tegen 30,4% van de laesies (RR 0,54; p=0,007; Sugimoto et al., JHEP Rep 2024); in de eerdere RCT 6% tegen 12% (p=0,27; Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). Meta-analyse van 38 studies: RR 0,67 (Ortiz et al., Cureus 2026). Bij een perivasculair HCC tot 3 cm na 5 jaar 8,4% tegen 24,3%, gewogen (An et al., Eur Radiol 2021). Multibipolaire RFA tegen microwave: 11,4% tegen 25,2% (Bahloul et al., World J Gastroenterol 2026).",
         "o": "Geen verschil in overleving (Sugimoto et al., JHEP Rep 2024; Yu et al., Abdom Radiol 2021).",
-        "b": "Complicaties niet verschillend in de meta-analyses (Ortiz et al., Cureus 2026); in het DeGIR-register vaker na microwave (4,0% tegen 0,9%; Zensen et al., Eur Radiol 2023).",
+        "b": "Complicaties niet verschillend in de meta-analyses (Ortiz et al., Cureus 2026); in het DeGIR-register vaker na microwave (4,0% tegen 0,9%; Zensen et al., Eur Radiol 2023) en bij een perivasculair HCC majeure complicaties 27% tegen 7% (p<0,001; multicentrisch cohort van 170 patiënten; Feng et al., HPB 2020).",
         "n": "Twee RCT's met een verschillende uitkomst; RFA met één naald is niet de multibipolaire techniek."
        },
        "cryo|rfa": {
@@ -10269,7 +10298,8 @@
      "doi.org/10.1097/md.0000000000020321": "klein",
      "doi.org/10.1016/j.jhep.2020.03.005": "klein",
      "doi.org/10.12659/msm.921782": "groot",
-     "doi.org/10.1080/02656736.2020.1849825": "groot"
+     "doi.org/10.1080/02656736.2020.1849825": "groot",
+     "doi.org/10.1016/j.hpb.2020.08.006": "alg"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Recidiefvrije overleving mediaan 3,0 jaar na RFA tegen 3,5 jaar na resectie (HR 0,92; p=0,58); <span class=\"irplus\">opname mediaan 10 tegen 17 dagen</span>.",
@@ -10333,7 +10363,8 @@
      "doi.org/10.1097/md.0000000000020321": "32 studies bij een solitair HCC tot 2 cm: hogere sterfte (HR 1,61) en meer recidief (HR 1,75) na RFA; deels ongecorrigeerde hazard ratio's gepoold.",
      "doi.org/10.1016/j.jhep.2020.03.005": "Lokaal recidief na 3 jaar 21,2% na SBRT tegen 27,9% na RFA; gematcht HR 0,36 in het voordeel van SBRT, bij een ongunstiger SBRT-groep. Toxiciteit graad 3 of hoger 1,6% tegen 2,6%.",
      "doi.org/10.12659/msm.921782": "Bij één HCC van 31 tot 50 mm 5-jaarsoverleving 37,13% na RFA tegen 63,95% na resectie (gematcht; subdistributie-HR 0,642 voor resectie).",
-     "doi.org/10.1080/02656736.2020.1849825": "5-jaarsoverleving 65,5% na microwave tegen 71% na resectie (p=0,457); <span class=\"irplus\">opname 8 tegen 15 dagen</span>, complicaties 55% tegen 78,8%."
+     "doi.org/10.1080/02656736.2020.1849825": "5-jaarsoverleving 65,5% na microwave tegen 71% na resectie (p=0,457); <span class=\"irplus\">opname 8 tegen 15 dagen</span>, complicaties 55% tegen 78,8%.",
+     "doi.org/10.1016/j.hpb.2020.08.006": "Perivasculair, multicentrisch: progressievrije overleving na 5 jaar 52% na microwave tegen 28% na RFA (p=0,017), overleving niet verschillend; majeure complicaties 27% tegen 7% (p<0,001)."
     }
    },
    "en": {
@@ -11521,6 +11552,35 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Microwave ablation versus radiofrequency ablation for perivascular hepatocellular carcinoma: a propensity score analysis",
+      "HPB · 2020",
+      "https://doi.org/10.1016/j.hpb.2020.08.006",
+      "<b>Design:</b> multicentre retrospective study of 170 patients with a perivascular HCC who received microwave ablation or RFA as first-line treatment, in the total cohort and after propensity score matching. <b>Results:</b> disease control 94% after microwave versus 91% after RFA (p=0.492; after matching 93% versus 93%); progression-free survival at 1, 3 and 5 years 71%, 55% and 52% after microwave versus 61%, 33% and 28% after RFA (p=0.017); overall survival not different (p=0.249; after matching p=0.345). In subgroups longer progression-free survival after microwave for a periportal location (45 versus 36 months; p=0.048) and for a single nodule (51 versus 42 months; p=0.014). Major complications more frequent after microwave (27% versus 7%; p<0.001). <b>Meaning:</b> suggests that microwave controls progression of a perivascular HCC better than RFA, at a clearly higher risk of major complications. Non-randomised; the abstract reports no tumour size, ablation margin or complication scale, and the subgroup analyses are not corrected for multiple testing.",
+      202008,
+      "Feng et al.",
+      {
+       "d": "retro",
+       "n": 170,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Fusion imaging techniques and contrast-enhanced ultrasound for thermal ablation of hepatocellular carcinoma - A prospective randomized controlled trial",
+      "International Journal of Hyperthermia · 2019",
+      "https://doi.org/10.1080/02656736.2019.1687945",
+      "<b>Design:</b> randomised trial (January 2016 to September 2017) in 374 patients with 456 HCCs: thermal ablation guided by CT/MR-CEUS fusion, by 3D ultrasound-CEUS fusion or by contrast-enhanced ultrasound (CEUS) alone; the fusion groups required a 5 mm ablative margin. Primary end points: technique efficacy and local tumour progression. <b>Results:</b> technique efficacy 99.3%, 100% and 100% (p=1.000). After a median follow-up of 24 months, local tumour progression at 1 and 2 years 3.4% and 12.2% with CT/MR fusion, 4.8% and 9.0% with 3D ultrasound fusion and 8.6% and 19.9% with CEUS (p=0.105). Only in subgroups (ALBI grade 2 and 3, risky location) a significant difference. <b>Meaning:</b> shows no significant difference in local tumour progression between fusion imaging and CEUS; the benefit for a risky location comes from subgroup analyses and is a hypothesis. Only the fusion groups required a 5 mm margin, so the effect of imaging and of the margin cannot be separated; the abstract does not state whether RFA or microwave was used.",
+      201912,
+      "Huang et al.",
+      {
+       "d": "rct",
+       "n": 374,
+       "cmp": 1,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -11780,7 +11840,7 @@
         "k": "Microwave gave less local tumour progression than single-needle RFA in an RCT and a meta-analysis, without a survival difference; multibipolar RFA did better in a weighted cohort.",
         "l": "Local tumour progression at 2 years 16.4% versus 30.4% of lesions (RR 0.54; p=0.007; Sugimoto et al., JHEP Rep 2024); in the earlier RCT 6% versus 12% (p=0.27; Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). Meta-analysis of 38 studies: RR 0.67 (Ortiz et al., Cureus 2026). For a perivascular HCC up to 3 cm 8.4% versus 24.3% at 5 years, weighted (An et al., Eur Radiol 2021). Multibipolar RFA versus microwave: 11.4% versus 25.2% (Bahloul et al., World J Gastroenterol 2026).",
         "o": "No survival difference (Sugimoto et al., JHEP Rep 2024; Yu et al., Abdom Radiol 2021).",
-        "b": "Complications not different in the meta-analyses (Ortiz et al., Cureus 2026); in the DeGIR registry more frequent after microwave (4.0% versus 0.9%; Zensen et al., Eur Radiol 2023).",
+        "b": "Complications not different in the meta-analyses (Ortiz et al., Cureus 2026); in the DeGIR registry more frequent after microwave (4.0% versus 0.9%; Zensen et al., Eur Radiol 2023) and for a perivascular HCC major complications 27% versus 7% (p<0.001; multicentre cohort of 170 patients; Feng et al., HPB 2020).",
         "n": "Two RCTs with different outcomes; single-needle RFA is not the multibipolar technique."
        },
        "cryo|rfa": {
@@ -11862,7 +11922,8 @@
      "doi.org/10.1097/md.0000000000020321": "klein",
      "doi.org/10.1016/j.jhep.2020.03.005": "klein",
      "doi.org/10.12659/msm.921782": "groot",
-     "doi.org/10.1080/02656736.2020.1849825": "groot"
+     "doi.org/10.1080/02656736.2020.1849825": "groot",
+     "doi.org/10.1016/j.hpb.2020.08.006": "alg"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Median recurrence-free survival 3.0 years after RFA versus 3.5 years after resection (HR 0.92; p=0.58); <span class=\"irplus\">median stay 10 versus 17 days</span>.",
@@ -11926,7 +11987,8 @@
      "doi.org/10.1097/md.0000000000020321": "32 studies in solitary HCC up to 2 cm: higher mortality (HR 1.61) and more recurrence (HR 1.75) after RFA; partly unadjusted hazard ratios pooled.",
      "doi.org/10.1016/j.jhep.2020.03.005": "Local recurrence at 3 years 21.2% after SBRT versus 27.9% after RFA; matched HR 0.36 in favour of SBRT, with a less favourable SBRT group. Grade 3 or higher toxicity 1.6% versus 2.6%.",
      "doi.org/10.12659/msm.921782": "For a single HCC of 31 to 50 mm 5-year survival 37.13% after RFA versus 63.95% after resection (matched; subdistribution HR 0.642 for resection).",
-     "doi.org/10.1080/02656736.2020.1849825": "5-year survival 65.5% after microwave versus 71% after resection (p=0.457); <span class=\"irplus\">hospital stay 8 versus 15 days</span>, complications 55% versus 78.8%."
+     "doi.org/10.1080/02656736.2020.1849825": "5-year survival 65.5% after microwave versus 71% after resection (p=0.457); <span class=\"irplus\">hospital stay 8 versus 15 days</span>, complications 55% versus 78.8%.",
+     "doi.org/10.1016/j.hpb.2020.08.006": "Perivascular, multicentre: 5-year progression-free survival 52% after microwave versus 28% after RFA (p=0.017), survival not different; major complications 27% versus 7% (p<0.001)."
     }
    }
   },
