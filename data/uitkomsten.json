@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 46,
+  "geen_abstract": 47,
   "bron_onbekend": 22,
   "geverifieerd": 70,
-  "niet_herleid": 76,
+  "niet_herleid": 75,
   "zonder_getal": 9
  },
  "records": [
@@ -739,11 +739,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "0e1c7f7884",
+   "id": "ef25f363a6",
    "kaart": "hcc-ablatie",
    "regel": 0,
-   "tekst_nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patiënten, RFA of microwave) majeure complicaties bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde sterfte binnen 90 dagen bij 1 van 4149 patiënten (Doppelt et al., Radiology 2026).",
-   "tekst_en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave) major complications in 3.0% (95% CI 2.50 to 3.67) and procedure-related death within 90 days in 1 of 4149 patients (Doppelt et al., Radiology 2026).",
+   "tekst_nl": "Veiligheid: majeure complicaties 3,0% (95% BI 2,50 tot 3,67), procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026).",
+   "tekst_en": "Safety: major complications 3.0% (95% CI 2.50 to 3.67), procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026).",
    "soort": "veiligheid",
    "tijdstip": [
     "90 dagen"
@@ -752,8 +752,6 @@
     "3"
    ],
    "getallen": [
-    "49",
-    "4149",
     "3",
     "95",
     "2.5",
@@ -774,11 +772,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "c66f4e89a2",
+   "id": "bca903fd4b",
    "kaart": "hcc-ablatie",
    "regel": 1,
-   "tekst_nl": "Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% bij een perivasculaire tegen een niet-perivasculaire tumor (p<0,001; Kim et al., J Vasc Interv Radiol 2025); bij een peribiliaire ligging geen verschil na RFA (p=0,857; Cui et al., Insights into Imaging 2025), na microwave meer majeure complicaties (25,7% versus 8,0%; Hu et al., Int J Hyperthermia 2021).",
-   "tekst_en": "Location: local tumour progression at 5 years 28.6% versus 12.9% for a perivascular versus a non-perivascular tumour (p<0.001; Kim et al., J Vasc Interv Radiol 2025); no difference for a peribiliary location after RFA (p=0.857; Cui et al., Insights into Imaging 2025), but more major complications after microwave (25.7% versus 8.0%; Hu et al., Int J Hyperthermia 2021).",
+   "tekst_nl": "Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (p<0,001; Kim et al., J Vasc Interv Radiol 2025); peribiliair na microwave meer majeure complicaties (25,7% versus 8,0%; Hu et al., Int J Hyperthermia 2021).",
+   "tekst_en": "Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (p<0.001; Kim et al., J Vasc Interv Radiol 2025); peribiliary more major complications after microwave (25.7% versus 8.0%; Hu et al., Int J Hyperthermia 2021).",
    "soort": "veiligheid",
    "tijdstip": [
     "5 jaar"
@@ -791,25 +789,24 @@
     "5",
     "28.6",
     "12.9",
-    "0001",
-    "0857"
+    "0001"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1186/s13244-025-01919-5",
-    "url": "https://doi.org/10.1186/s13244-025-01919-5",
-    "titel": "Radiofrequency ablation for peribiliary hepatocellular carcinoma: propensity score matching analysis",
+    "sleutel": "doi.org/10.1016/j.jvir.2025.107958",
+    "url": "https://doi.org/10.1016/j.jvir.2025.107958",
+    "titel": "Percutaneous Radiofrequency Ablation of Perivascular versus Nonperivascular Hepatocellular Carcinomas ≤3 cm: Local Tumor Progression and Survival in an Inverse Probability of Treatment Weighting Analysis",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 282
+    "n": 650
    },
    "status": "geen_abstract"
   },
   {
-   "id": "6f803e534f",
+   "id": "6fc6b676ed",
    "kaart": "hcc-ablatie",
    "regel": 2,
-   "tekst_nl": "No-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); in een gerandomiseerde trial vaker een voldoende marge dan met conventionele RFA (95% versus 78,1%; Park et al., Liver Cancer 2021).",
-   "tekst_en": "No-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); in a randomised trial a sufficient margin more often than with conventional RFA (95% versus 78.1%; Park et al., Liver Cancer 2021).",
+   "tekst_nl": "No-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); vaker een voldoende marge dan conventionele RFA (95% versus 78,1%; RCT, Park et al., Liver Cancer 2021).",
+   "tekst_en": "No-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); a sufficient margin more often than conventional RFA (95% versus 78.1%; RCT, Park et al., Liver Cancer 2021).",
    "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [
@@ -821,17 +818,14 @@
     "900"
    ],
    "bron": {
-    "sleutel": "pubmed.ncbi.nlm.nih.gov/33708641",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/33708641/",
-    "titel": "Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Electrodes for Small Hepatocellular Carcinoma: A Randomized Clinical Trial",
-    "lijst": "latest",
-    "opzet": "rct",
-    "n": 116
+    "sleutel": "doi.org/10.1016/j.jhep.2020.09.026",
+    "url": "https://doi.org/10.1016/j.jhep.2020.09.026",
+    "titel": "Proton beam radiotherapy vs. radiofrequency ablation for recurrent hepatocellular carcinoma: A randomized phase III trial",
+    "lijst": "core",
+    "opzet": "rct3",
+    "n": 144
    },
-   "niet_in_abstract": [
-    "6"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "9f4a346c67",
@@ -863,11 +857,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "b67cb5678e",
+   "id": "5aac6801ed",
    "kaart": "hcc-ablatie",
    "regel": 4,
-   "tekst_nl": "Na downstaging met TACE naar BCLC A: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022); na RFA, bij downstaging tot binnen Milaan, 66% versus 69% (p=0,74; Shi et al., Radiology 2019).",
-   "tekst_en": "After downstaging with TACE to BCLC A: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022); after RFA, with downstaging to within Milan, 66% versus 69% (p=0.74; Shi et al., Radiology 2019).",
+   "tekst_nl": "Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
+   "tekst_en": "After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019).",
    "soort": "overleving",
    "tijdstip": [
     "5-jaars"

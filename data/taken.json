@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 680,
+  "totaal": 679,
   "per_prioriteit": {
    "1": 1,
-   "2": 487,
+   "2": 486,
    "3": 192
   },
   "per_soort": {
    "trial_resultaat": 1,
-   "getal_herleiden": 192,
+   "getal_herleiden": 191,
    "nieuwe_publicatie": 411,
    "belasting_invullen": 41,
    "bron_koppelen": 22,
@@ -457,16 +457,6 @@
    "veld": "results[3]",
    "url": "https://link.springer.com/article/10.1245/s10434-012-2643-5",
    "uitkomst": "db80be147a"
-  },
-  {
-   "id": "5739d676c4",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel: ['6'] staat niet in het abstract van 'Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Electrodes for Small He'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33708641/",
-   "uitkomst": "6f803e534f"
   },
   {
    "id": "072508d9de",
@@ -1973,8 +1963,8 @@
    "doi": "10.14366/usg.25264",
    "raakt": [
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Ele",
-    "Surgery versus Radiofrequency Ablation for Small Hepatocellular Carcin"
+    "Surgery versus Radiofrequency Ablation for Small Hepatocellular Carcin",
+    "Switching Monopolar No-Touch Radiofrequency Ablation Using Octopus Ele"
    ],
    "lijkt_op": null
   },
