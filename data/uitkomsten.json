@@ -1357,14 +1357,15 @@
    "status": "geverifieerd"
   },
   {
-   "id": "76f22a7019",
+   "id": "b7cc700791",
    "kaart": "hcc-tace",
    "regel": 2,
-   "tekst_nl": "TACE met cisplatine tegen epirubicine (ACE 500, gerandomiseerd, 455 patiënten): mediane totale overleving 2,93 versus 2,74 jaar (HR 0,90; p=0,22); de keuze van het cytostaticum maakte geen aantoonbaar verschil (Aramaki et al., Eur J Cancer 2021).",
-   "tekst_en": "TACE with cisplatin against epirubicin (ACE 500, randomised, 455 patients): median overall survival 2.93 versus 2.74 years (HR 0.90; p=0.22); the choice of cytotoxic agent made no demonstrable difference (Aramaki et al., Eur J Cancer 2021).",
+   "tekst_nl": "TACE met cisplatine tegen epirubicine (ACE 500, gerandomiseerd, 455 patiënten): mediane totale overleving 2,93 versus 2,74 jaar (HR 0,90; p=0,22); de keuze van het cytostaticum maakte geen aantoonbaar verschil (Aramaki et al., Eur J Cancer 2021). Binnen DEB-TACE gaf idarubicine in een Chinese open-label fase 4-trial (239 patiënten met BCLC B) wel een langere mediane progressievrije overleving dan epirubicine: 10,8 versus 8,7 maanden (HR 0,61; p=0,002) (Liu et al., Radiology 2025).",
+   "tekst_en": "TACE with cisplatin against epirubicin (ACE 500, randomised, 455 patients): median overall survival 2.93 versus 2.74 years (HR 0.90; p=0.22); the choice of cytotoxic agent made no demonstrable difference (Aramaki et al., Eur J Cancer 2021). Within DEB-TACE, idarubicin gave longer median progression-free survival than epirubicin in a Chinese open-label phase 4 trial (239 patients with BCLC B): 10.8 versus 8.7 months (HR 0.61; p=0.002) (Liu et al., Radiology 2025).",
    "soort": "overleving",
    "tijdstip": [
-    "2,74 jaar"
+    "2,74 jaar",
+    "8,7 maanden"
    ],
    "kerngetallen": [
     "2.93",
@@ -1376,15 +1377,21 @@
     "2.93",
     "2.74",
     "0.9",
-    "0.22"
+    "0.22",
+    "4",
+    "239",
+    "10.8",
+    "8.7",
+    "0.61",
+    "0002"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.ejca.2021.08.027",
-    "url": "https://doi.org/10.1016/j.ejca.2021.08.027",
-    "titel": "Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (ACE 500 study): A multicentre, randomised controlled phase 2/3 trial",
+    "sleutel": "doi.org/10.1159/000552229",
+    "url": "https://doi.org/10.1159/000552229",
+    "titel": "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolization alone for Unresectable, Nonmetastatic Hepatocellular Carcinoma: Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
     "lijst": "latest",
-    "opzet": "rct3",
-    "n": 455
+    "opzet": "meta_rct",
+    "n": 2296
    },
    "status": "geen_abstract"
   },
