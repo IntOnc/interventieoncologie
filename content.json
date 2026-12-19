@@ -8720,7 +8720,7 @@
     "bl": "Thermale ablatie (RFA of microwave) is een curatieve behandeling voor vroeg hepatocellulair carcinoom tot 3 cm, met een overleving die in de grootste gerandomiseerde trial niet significant verschilde van resectie.\n\nDat bleek in de SURF-trial (Kawaguchi et al., J Clin Oncol 2025). Meta-analyses van alle gerandomiseerde trials tonen wel meer recidief na ablatie en konden non-inferioriteit voor overleving niet aantonen (Charbonneau et al., HPB 2024); gecorrigeerde cohorten wijzen op een langere overleving na resectie. Stereotactische radiotherapie was in de gerandomiseerde STEREO-trial non-inferieur aan RFA (Jung et al., J Clin Oncol 2026). Boven 3 cm neemt lokaal recidief toe.",
     "crit": [
      "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van <b>≤3 cm</b> en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022).",
-     "Het verschil met resectie is het kleinst bij tumoren <b>≤2 cm</b> (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026).",
+     "Het verschil met resectie is het kleinst bij tumoren <b>≤2 cm</b> (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); een oudere meta-analyse van 32 studies vond ook daar een hogere sterfte na RFA (HR 1,61; Fan et al., Medicine 2020).",
      "Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij 70-plussers wezen Europese gematchte cohorten wel op langere overleving na resectie (Conticchio et al., World J Gastroenterol 2021), een Koreaans cohort niet (Kim et al., Dig Dis Sci 2024)."
     ],
     "results": [
@@ -9812,6 +9812,47 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Long-term Effects of Repeat Hepatectomy vs Percutaneous Radiofrequency Ablation Among Patients With Recurrent Hepatocellular Carcinoma: A Randomized Clinical Trial",
+      "JAMA Oncology · 2020",
+      "https://doi.org/10.1001/jamaoncol.2019.4477",
+      "<b>Opzet:</b> open gerandomiseerde trial in China (2010 tot 2013; NCT00822562) bij 240 patiënten met een vroeg recidief HCC na resectie (een haard tot 5 cm of hoogstens drie haarden tot 3 cm, zonder macroscopische vaatinvasie): herhaalde resectie (120) tegen percutane RFA (120); primair eindpunt totale overleving, mediane follow-up 44,3 maanden, mediane leeftijd 53 jaar. <b>Resultaten:</b> 5-jaarsoverleving 43,6% na herhaalde resectie tegen 38,5% na RFA (p=0,17) en 5-jaars recidiefvrije overleving 36,2% tegen 30,2% (p=0,09), intention-to-treat. Na RFA vaker lokaal nieuw recidief (37,8% tegen 21,7%; p=0,04); complicaties 22,4% na resectie tegen 7,3% na RFA (p=0,001). In subgroepen een kortere overleving na RFA bij een recidief groter dan 3 cm (HR 1,72; 95% BI 1,05 tot 2,84) of een AFP boven 200 ng/ml (HR 1,85; 95% BI 1,15 tot 2,96). <b>Betekenis:</b> bij een klein recidief na resectie geen significant verschil in overleving, met minder complicaties maar meer lokaal recidief na RFA. De trial toetste geen gelijkwaardigheid, de subgroepbevindingen zijn verkennend, en de populatie was jong en grotendeels man (90%).",
+      202001,
+      "Xia et al.",
+      {
+       "d": "rct",
+       "n": 240,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Treatment of solitary hepatocellular carcinoma up to 2 cm: A PRISMA-compliant systematic review and meta-analysis",
+      "Medicine · 2020",
+      "https://doi.org/10.1097/md.0000000000020321",
+      "<b>Opzet:</b> systematische review en meta-analyse van 32 studies naar de behandeling van een solitair HCC tot 2 cm; resectie en RFA werden vergeleken met hazard ratio's uit multivariabele en univariabele analyses. Het abstract noemt geen aantal patiënten en geen gerandomiseerde trials. <b>Resultaten:</b> mediane 5-jaarsoverleving 73% na resectie en 73% na RFA, mediane 5-jaars recidiefvrije overleving 47% tegen 43%. In de gepoolde vergelijking hogere sterfte (HR 1,61; 95% BI 1,35 tot 1,92) en meer recidief (HR 1,75; 95% BI 1,56 tot 1,96) na RFA. <b>Betekenis:</b> wijst erop dat resectie ook bij een HCC tot 2 cm een langere overleving geeft dan RFA. Dit berust op niet-gerandomiseerde studies waarin ook ongecorrigeerde hazard ratio's zijn gepoold; selectie van fittere patiënten voor resectie kan het verschil deels verklaren, en de mediane overlevingspercentages per arm verschilden niet. De recentere meta-analyse van Dai et al. (Syst Rev 2026, studies vanaf 2020) vond onder 2 cm geen verschil in 3-jaarsoverleving.",
+      202006,
+      "Fan et al.",
+      {
+       "d": "meta",
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Development and validation of a clinicopathological-based nomogram to predict seeding risk after percutaneous thermal ablation of primary liver carcinoma",
+      "Cancer Medicine · 2020",
+      "https://doi.org/10.1002/cam4.3250",
+      "<b>Opzet:</b> studie bij 2030 patiënten met een primair levercarcinoom die percutane thermale ablatie kregen (2009 tot 2018), verdeeld in een ontwikkelcohort (1024) en een externe validatiecohort (1006), om een nomogram voor naaldkanaalmetastasen (seeding) te maken; mediane follow-up 30,3 maanden. <b>Resultaten:</b> naaldkanaalmetastasen bij 0,89% per tumor en 1,5% per patiënt in het ontwikkelcohort. Voorspellers waren tumorgrootte, subcapsulaire ligging, AFP en INR; cumulatief na 3 jaar 1,2% in de laagrisicogroep tegen 6,3% in de hoogrisicogroep (p<0,001). C-index 0,722 bij ontwikkeling en 0,706 bij validatie. <b>Betekenis:</b> grote serie die het risico op naaldkanaalmetastasen na thermale ablatie kwantificeert: laag gemiddeld, maar hoger bij een groot of subcapsulair gelegen tumor. Het model onderscheidt matig, en het abstract noemt de ablatietechniek en eventuele maatregelen zoals naaldkanaalablatie niet.",
+      202007,
+      "An et al.",
+      {
+       "d": "serie",
+       "n": 2030,
+       "cmp": 0,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -10009,6 +10050,11 @@
         "b": "Tegen 92,7% na SBRT; gerandomiseerd, recidief tot 5 cm (Xi et al., J Clin Oncol 2024)"
        },
        {
+        "m": "5-jaarsoverleving na RFA",
+        "g": "38,5%",
+        "b": "Tegen 43,6% na herhaalde resectie (p=0,17), complicaties 7,3% tegen 22,4%; gerandomiseerd, 240 patiënten met een vroeg recidief (Xia et al., JAMA Oncol 2020)"
+       },
+       {
         "m": "5-jaarsoverleving met TACE plus RFA",
         "g": "69%",
         "b": "Tegen 76% na resectie; gerandomiseerd, laat recidief (Zhang et al., Radiology 2025)"
@@ -10016,11 +10062,11 @@
       ],
       "vgl_sam": {
        "ablatie|chirurgie": {
-        "k": "Bij een recidief geen significant verschil in overleving met resectie in een RCT en een meta-analyse, met <span class=\"irplus\">minder complicaties</span>; wel meer nieuw recidief.",
-        "o": "5-jaarsoverleving 69% met TACE plus RFA tegen 76% na resectie (HR 1,34; p=0,26; Zhang et al., Radiology 2025); RFA tegen herhaalde resectie HR 1,15 (p=0,094; Yeow et al., World J Surg 2022) en HR 1,01 in een gematcht multicentrisch cohort van 847 patiënten (Zhong et al., Br J Surg 2021). Een bredere meta-analyse (18 studies) vond wel een betere overleving na resectie (HR 0,81; Yang et al., Int J Hyperthermia 2021).",
-        "l": "Meer recidief na RFA (HR 1,30; Yeow et al., World J Surg 2022); mediane recidiefvrije overleving 15,2 tegen 23,6 maanden (Zhong et al., Br J Surg 2021).",
+        "k": "Bij een recidief geen significant verschil in overleving met resectie in twee RCT's en een meta-analyse, met <span class=\"irplus\">minder complicaties</span>; wel meer nieuw recidief.",
+        "o": "5-jaarsoverleving 38,5% na RFA tegen 43,6% na herhaalde resectie (p=0,17; Xia et al., JAMA Oncol 2020) en 69% met TACE plus RFA tegen 76% na resectie (HR 1,34; p=0,26; Zhang et al., Radiology 2025); RFA tegen herhaalde resectie HR 1,15 (p=0,094; Yeow et al., World J Surg 2022) en HR 1,01 in een gematcht multicentrisch cohort van 847 patiënten (Zhong et al., Br J Surg 2021). Een bredere meta-analyse (18 studies) vond wel een betere overleving na resectie (HR 0,81; Yang et al., Int J Hyperthermia 2021).",
+        "l": "Meer lokaal recidief na RFA in de RCT (37,8% tegen 21,7%; p=0,04; Xia et al., JAMA Oncol 2020) en meer recidief in de meta-analyse (HR 1,30; Yeow et al., World J Surg 2022); mediane recidiefvrije overleving 15,2 tegen 23,6 maanden (Zhong et al., Br J Surg 2021).",
         "b": "<span class=\"irplus\">Complicaties 24% tegen 41%</span> (p=0,01; Zhang et al., Radiology 2025); majeure complicaties OR 0,34 en een kortere opname (Yeow et al., World J Surg 2022); complicaties graad 3 of hoger 0,6% tegen 6,2%, opname 3,0 tegen 8,0 dagen (Zhong et al., Br J Surg 2021).",
-        "n": "Eén RCT (laat recidief, TACE plus RFA); de meta-analyses combineren gerandomiseerde en niet-gerandomiseerde studies."
+        "n": "Twee RCT's: RFA bij een vroeg recidief, met in een subgroep boven 3 cm een kortere overleving na RFA (HR 1,72; Xia et al., JAMA Oncol 2020), en TACE plus RFA bij een laat recidief; de meta-analyses combineren gerandomiseerde en niet-gerandomiseerde studies."
        },
        "ablatie|radiotherapie": {
         "k": "Bij een klein recidief gaf radiotherapie in twee RCT's een betere of niet-inferieure lokale controle tegenover RFA, zonder verschil in overleving.",
@@ -10138,7 +10184,9 @@
      "doi.org/10.1001/jamanetworkopen.2021.26992": "groot",
      "doi.org/10.1093/bjs/znab340": "recidief",
      "doi.org/10.3748/wjg.v27.i18.2205": "klein",
-     "doi.org/10.1007/s00330-020-07571-5": "alg"
+     "doi.org/10.1007/s00330-020-07571-5": "alg",
+     "doi.org/10.1001/jamaoncol.2019.4477": "recidief",
+     "doi.org/10.1097/md.0000000000020321": "klein"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Recidiefvrije overleving mediaan 3,0 jaar na RFA tegen 3,5 jaar na resectie (HR 0,92; p=0,58); <span class=\"irplus\">opname mediaan 10 tegen 17 dagen</span>.",
@@ -10197,7 +10245,9 @@
      "doi.org/10.1001/jamanetworkopen.2021.26992": "Lange termijn van Peng 2013: <span class=\"irplus\">7-jaarsoverleving 36,4% met TACE plus RFA tegen 19,4%</span> met RFA alleen (HR 0,55; p=0,001); minder baat bij tumoren tot 3 cm.",
      "doi.org/10.1093/bjs/znab340": "Recidief binnen Milaan: mediane overleving 67,0 tegen 73,5 maanden na herhaalde resectie (HR 1,01), kortere recidiefvrije overleving (15,2 tegen 23,6 maanden); <span class=\"irplus\">complicaties graad 3 of hoger 0,6% tegen 6,2%</span>.",
      "doi.org/10.3748/wjg.v27.i18.2205": "Ouder dan 70 jaar, tien Europese centra: 5-jaarsoverleving 41% tegen 76% na resectie (p=0,001); <span class=\"irplus\">ernstige complicaties 1% tegen 11%</span>, opname 2 tegen 7 dagen.",
-     "doi.org/10.1007/s00330-020-07571-5": "Perivasculair tot 3 cm: <span class=\"irplus\">lokale tumorprogressie na 5 jaar 8,4% na microwave tegen 24,3% na RFA</span> (p=0,030), alleen bij periportale ligging; overleving niet verschillend (p=0,600)."
+     "doi.org/10.1007/s00330-020-07571-5": "Perivasculair tot 3 cm: <span class=\"irplus\">lokale tumorprogressie na 5 jaar 8,4% na microwave tegen 24,3% na RFA</span> (p=0,030), alleen bij periportale ligging; overleving niet verschillend (p=0,600).",
+     "doi.org/10.1001/jamaoncol.2019.4477": "Vroeg recidief na resectie: 5-jaarsoverleving 38,5% na RFA tegen 43,6% na herhaalde resectie (p=0,17); meer lokaal recidief (37,8% tegen 21,7%), <span class=\"irplus\">complicaties 7,3% tegen 22,4%</span>.",
+     "doi.org/10.1097/md.0000000000020321": "32 studies bij een solitair HCC tot 2 cm: hogere sterfte (HR 1,61) en meer recidief (HR 1,75) na RFA; deels ongecorrigeerde hazard ratio's gepoold."
     }
    },
    "en": {
@@ -10209,7 +10259,7 @@
     "bl": "Thermal ablation (RFA or microwave) is a curative treatment for early hepatocellular carcinoma up to 3 cm, with survival that did not differ significantly from resection in the largest randomised trial.\n\nThis was shown in the SURF trial (Kawaguchi et al., J Clin Oncol 2025). Meta-analyses of all randomised trials do show more recurrence after ablation and could not demonstrate non-inferior survival (Charbonneau et al., HPB 2024); adjusted cohorts point to longer survival after resection. Stereotactic radiotherapy was non-inferior to RFA in the randomised STEREO trial (Jung et al., J Clin Oncol 2026). Above 3 cm local recurrence increases.",
     "crit": [
      "Early HCC (BCLC 0/A): up to three tumours of <b>≤3 cm</b> and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022).",
-     "The difference with resection is smallest for tumours <b>≤2 cm</b> (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026).",
+     "The difference with resection is smallest for tumours <b>≤2 cm</b> (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); an earlier meta-analysis of 32 studies still found higher mortality after RFA in that group (HR 1.61; Fan et al., Medicine 2020).",
      "Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In patients over 70, matched European cohorts did point to longer survival after resection (Conticchio et al., World J Gastroenterol 2021), a Korean cohort did not (Kim et al., Dig Dis Sci 2024)."
     ],
     "results": [
@@ -11301,6 +11351,47 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Long-term Effects of Repeat Hepatectomy vs Percutaneous Radiofrequency Ablation Among Patients With Recurrent Hepatocellular Carcinoma: A Randomized Clinical Trial",
+      "JAMA Oncology · 2020",
+      "https://doi.org/10.1001/jamaoncol.2019.4477",
+      "<b>Design:</b> open-label randomised trial in China (2010 to 2013; NCT00822562) in 240 patients with early recurrent HCC after resection (one nodule up to 5 cm or at most three nodules up to 3 cm, without macroscopic vascular invasion): repeat hepatectomy (120) versus percutaneous RFA (120); primary end point overall survival, median follow-up 44.3 months, median age 53 years. <b>Results:</b> 5-year overall survival 43.6% after repeat hepatectomy versus 38.5% after RFA (p=0.17) and 5-year recurrence-free survival 36.2% versus 30.2% (p=0.09), intention-to-treat. Local repeat recurrence was more frequent after RFA (37.8% versus 21.7%; p=0.04); complications 22.4% after resection versus 7.3% after RFA (p=0.001). In subgroups, survival was worse after RFA for recurrences larger than 3 cm (HR 1.72; 95% CI 1.05 to 2.84) or AFP above 200 ng/mL (HR 1.85; 95% CI 1.15 to 2.96). <b>Meaning:</b> for small recurrence after resection no significant survival difference, with fewer complications but more local recurrence after RFA. The trial did not test equivalence, the subgroup findings are exploratory, and the population was young and largely male (90%).",
+      202001,
+      "Xia et al.",
+      {
+       "d": "rct",
+       "n": 240,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Treatment of solitary hepatocellular carcinoma up to 2 cm: A PRISMA-compliant systematic review and meta-analysis",
+      "Medicine · 2020",
+      "https://doi.org/10.1097/md.0000000000020321",
+      "<b>Design:</b> systematic review and meta-analysis of 32 studies on the treatment of solitary HCC up to 2 cm; resection and RFA were compared using hazard ratios from multivariable and univariable analyses. The abstract states neither the number of patients nor any randomised trials. <b>Results:</b> median 5-year overall survival 73% after resection and 73% after RFA, median 5-year recurrence-free survival 47% versus 43%. In the pooled comparison, higher mortality (HR 1.61; 95% CI 1.35 to 1.92) and more recurrence (HR 1.75; 95% CI 1.56 to 1.96) after RFA. <b>Meaning:</b> suggests that resection gives longer survival than RFA even for HCC up to 2 cm. This rests on non-randomised studies in which unadjusted hazard ratios were also pooled; selection of fitter patients for resection may partly explain the difference, and the median survival rates per arm did not differ. The more recent meta-analysis by Dai et al. (Syst Rev 2026, studies from 2020) found no difference in 3-year survival below 2 cm.",
+      202006,
+      "Fan et al.",
+      {
+       "d": "meta",
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Development and validation of a clinicopathological-based nomogram to predict seeding risk after percutaneous thermal ablation of primary liver carcinoma",
+      "Cancer Medicine · 2020",
+      "https://doi.org/10.1002/cam4.3250",
+      "<b>Design:</b> study of 2030 patients with primary liver carcinoma treated with percutaneous thermal ablation (2009 to 2018), split into a development cohort (1024) and an external validation cohort (1006), to build a nomogram for needle tract seeding; median follow-up 30.3 months. <b>Results:</b> seeding in 0.89% per tumour and 1.5% per patient in the development cohort. Predictors were tumour size, subcapsular location, AFP and INR; cumulative 3-year seeding 1.2% in the low-risk group versus 6.3% in the high-risk group (p<0.001). C-index 0.722 at development and 0.706 at validation. <b>Meaning:</b> large series quantifying the risk of needle tract seeding after thermal ablation: low on average, but higher with a large or subcapsular tumour. The model discriminates moderately, and the abstract does not state the ablation technique or measures such as tract ablation.",
+      202007,
+      "An et al.",
+      {
+       "d": "serie",
+       "n": 2030,
+       "cmp": 0,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -11498,6 +11589,11 @@
         "b": "Versus 92.7% after SBRT; randomised, recurrence up to 5 cm (Xi et al., J Clin Oncol 2024)"
        },
        {
+        "m": "5-year survival after RFA",
+        "g": "38.5%",
+        "b": "Versus 43.6% after repeat resection (p=0.17), complications 7.3% versus 22.4%; randomised, 240 patients with early recurrence (Xia et al., JAMA Oncol 2020)"
+       },
+       {
         "m": "5-year survival with TACE plus RFA",
         "g": "69%",
         "b": "Versus 76% after resection; randomised, late recurrence (Zhang et al., Radiology 2025)"
@@ -11505,11 +11601,11 @@
       ],
       "vgl_sam": {
        "ablatie|chirurgie": {
-        "k": "In recurrence no significant survival difference with resection in an RCT and a meta-analysis, with <span class=\"irplus\">fewer complications</span>; but more new recurrence.",
-        "o": "5-year survival 69% with TACE plus RFA versus 76% after resection (HR 1.34; p=0.26; Zhang et al., Radiology 2025); RFA versus repeat resection HR 1.15 (p=0.094; Yeow et al., World J Surg 2022) and HR 1.01 in a matched multicentre cohort of 847 patients (Zhong et al., Br J Surg 2021). A broader meta-analysis (18 studies) did find better survival after resection (HR 0.81; Yang et al., Int J Hyperthermia 2021).",
-        "l": "More recurrence after RFA (HR 1.30; Yeow et al., World J Surg 2022); median recurrence-free survival 15.2 versus 23.6 months (Zhong et al., Br J Surg 2021).",
+        "k": "In recurrence no significant survival difference with resection in two RCTs and a meta-analysis, with <span class=\"irplus\">fewer complications</span>; but more new recurrence.",
+        "o": "5-year survival 38.5% after RFA versus 43.6% after repeat resection (p=0.17; Xia et al., JAMA Oncol 2020) and 69% with TACE plus RFA versus 76% after resection (HR 1.34; p=0.26; Zhang et al., Radiology 2025); RFA versus repeat resection HR 1.15 (p=0.094; Yeow et al., World J Surg 2022) and HR 1.01 in a matched multicentre cohort of 847 patients (Zhong et al., Br J Surg 2021). A broader meta-analysis (18 studies) did find better survival after resection (HR 0.81; Yang et al., Int J Hyperthermia 2021).",
+        "l": "More local recurrence after RFA in the RCT (37.8% versus 21.7%; p=0.04; Xia et al., JAMA Oncol 2020) and more recurrence in the meta-analysis (HR 1.30; Yeow et al., World J Surg 2022); median recurrence-free survival 15.2 versus 23.6 months (Zhong et al., Br J Surg 2021).",
         "b": "<span class=\"irplus\">Complications 24% versus 41%</span> (p=0.01; Zhang et al., Radiology 2025); major complications OR 0.34 and a shorter hospital stay (Yeow et al., World J Surg 2022); grade 3 or higher morbidity 0.6% versus 6.2%, hospital stay 3.0 versus 8.0 days (Zhong et al., Br J Surg 2021).",
-        "n": "One RCT (late recurrence, TACE plus RFA); the meta-analyses combine randomised and non-randomised studies."
+        "n": "Two RCTs: RFA for early recurrence, with shorter survival after RFA in a subgroup above 3 cm (HR 1.72; Xia et al., JAMA Oncol 2020), and TACE plus RFA for late recurrence; the meta-analyses combine randomised and non-randomised studies."
        },
        "ablatie|radiotherapie": {
         "k": "In small recurrences radiotherapy gave better or non-inferior local control compared with RFA in two RCTs, without a survival difference.",
@@ -11627,7 +11723,9 @@
      "doi.org/10.1001/jamanetworkopen.2021.26992": "groot",
      "doi.org/10.1093/bjs/znab340": "recidief",
      "doi.org/10.3748/wjg.v27.i18.2205": "klein",
-     "doi.org/10.1007/s00330-020-07571-5": "alg"
+     "doi.org/10.1007/s00330-020-07571-5": "alg",
+     "doi.org/10.1001/jamaoncol.2019.4477": "recidief",
+     "doi.org/10.1097/md.0000000000020321": "klein"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Median recurrence-free survival 3.0 years after RFA versus 3.5 years after resection (HR 0.92; p=0.58); <span class=\"irplus\">median stay 10 versus 17 days</span>.",
@@ -11686,7 +11784,9 @@
      "doi.org/10.1001/jamanetworkopen.2021.26992": "Long-term results of Peng 2013: <span class=\"irplus\">7-year survival 36.4% with TACE plus RFA versus 19.4%</span> with RFA alone (HR 0.55; p=0.001); less benefit for tumours up to 3 cm.",
      "doi.org/10.1093/bjs/znab340": "Recurrence within Milan: median survival 67.0 versus 73.5 months after repeat resection (HR 1.01), shorter recurrence-free survival (15.2 versus 23.6 months); <span class=\"irplus\">grade 3 or higher morbidity 0.6% versus 6.2%</span>.",
      "doi.org/10.3748/wjg.v27.i18.2205": "Older than 70, ten European centres: 5-year survival 41% versus 76% after resection (p=0.001); <span class=\"irplus\">severe complications 1% versus 11%</span>, stay 2 versus 7 days.",
-     "doi.org/10.1007/s00330-020-07571-5": "Perivascular up to 3 cm: <span class=\"irplus\">local tumour progression at 5 years 8.4% after microwave versus 24.3% after RFA</span> (p=0.030), only for a periportal location; survival not different (p=0.600)."
+     "doi.org/10.1007/s00330-020-07571-5": "Perivascular up to 3 cm: <span class=\"irplus\">local tumour progression at 5 years 8.4% after microwave versus 24.3% after RFA</span> (p=0.030), only for a periportal location; survival not different (p=0.600).",
+     "doi.org/10.1001/jamaoncol.2019.4477": "Early recurrence after resection: 5-year survival 38.5% after RFA versus 43.6% after repeat resection (p=0.17); more local recurrence (37.8% versus 21.7%), <span class=\"irplus\">complications 7.3% versus 22.4%</span>.",
+     "doi.org/10.1097/md.0000000000020321": "32 studies in solitary HCC up to 2 cm: higher mortality (HR 1.61) and more recurrence (HR 1.75) after RFA; partly unadjusted hazard ratios pooled."
     }
    }
   },
