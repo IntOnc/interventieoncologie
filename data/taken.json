@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1122,
+  "totaal": 1124,
   "per_prioriteit": {
    "1": 72,
    "2": 802,
-   "3": 248
+   "3": 250
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 92,
    "nl_en_verschil": 17,
    "belasting_invullen": 40,
-   "bron_koppelen": 103,
+   "bron_koppelen": 105,
    "getal_toevoegen": 28,
    "verouderd": 4
   }
@@ -11401,12 +11401,20 @@
    "veld": "results[11]"
   },
   {
+   "id": "33cee6c613",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "long-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Thermale ablatie bij NSCLC stadium I (meta-analyse van 33 studies, 1400 patiënten): 5-jaarsoverleving 42% en kankerspecifieke 5-jaarsoverleving 58%, lokaal reci",
+   "veld": "results[8]"
+  },
+  {
    "id": "a44ef46fa7",
    "prioriteit": 3,
    "soort": "bron_koppelen",
    "kaart": "long-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longoligometastasen van HCC onder lenvatinib (multicentrisch retrospectief, 384 patiënten, propensity score en IPTW): ablatie plus lenvatinib gaf een langere PF",
-   "veld": "results[10]"
+   "veld": "results[13]"
   },
   {
    "id": "9eafca1f03",
@@ -11414,7 +11422,15 @@
    "soort": "bron_koppelen",
    "kaart": "long-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Longmetastasen, drie lokale behandelingen naast elkaar (retrospectief, één centrum, 511 patiënten, propensity-gewogen, mediane follow-up 22 maanden): geen versc",
-   "veld": "results[11]"
+   "veld": "results[14]"
+  },
+  {
+   "id": "37a3f0bdaa",
+   "prioriteit": 3,
+   "soort": "bron_koppelen",
+   "kaart": "long-ablatie",
+   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave-ablatie tegen VATS voor een tweede primaire longkanker stadium IA na eerdere resectie (retrospectief, één centrum, propensity score matching, 202 pati",
+   "veld": "results[17]"
   },
   {
    "id": "be84cb8e65",
