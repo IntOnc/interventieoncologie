@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 1128,
+  "totaal": 1126,
   "per_prioriteit": {
    "1": 72,
    "2": 799,
-   "3": 257
+   "3": 255
   },
   "per_soort": {
    "nieuwe_publicatie": 838,
    "getal_herleiden": 92,
    "nl_en_verschil": 15,
    "belasting_invullen": 40,
-   "bron_koppelen": 105,
-   "getal_toevoegen": 31,
+   "bron_koppelen": 104,
+   "getal_toevoegen": 30,
    "verouderd": 7
   }
  },
@@ -89,8 +89,8 @@
    "doi": "10.3390/cancers18183017",
    "raakt": [
     "Factors Impacting Survival After Transarterial Radioembolization in Pa",
-    "Radioembolization Plus Chemotherapy for First-line Treatment of Locall",
     "Unresectable intrahepatic cholangiocarcinoma: TARE or TACE, which one ",
+    "Radioembolization Plus Chemotherapy for First-line Treatment of Locall",
     "Survival After Transarterial Radioembolization in Unresectable Intrahe",
     "Treatment of intrahepatic cholangiocarcinoma: evidence for the role of"
    ],
@@ -11071,14 +11071,6 @@
    "veld": "results[2]"
   },
   {
-   "id": "0ed71a5c1a",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "cca-arterieel",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: TARE bij niet-resectabel iCCA: mediane overleving rond 14 maanden in een systematische review en meta-analyse (JVIR 2022).",
-   "veld": "results[1]"
-  },
-  {
    "id": "5978ba16fa",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -12438,14 +12430,6 @@
    "soort": "getal_toevoegen",
    "kaart": "cca-arterieel",
    "wat": "Resultaatregel zonder getal: Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023).",
-   "veld": "results[2]"
-  },
-  {
-   "id": "fee40cc3eb",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "cca-arterieel",
-   "wat": "Resultaatregel zonder getal: TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie.",
    "veld": "results[3]"
   },
   {
