@@ -740,7 +740,7 @@
   ul.plus{list-style:none;margin:0;padding:0 0 0 12px;border-left:3px solid #1d8a66} ul.plus li{font-size:14px;line-height:1.55;color:#22323f;margin:0 0 8px} ul.plus li>b:first-child{color:#147a5a}
   .lay2 #sec-litall h4,.lay2 #sec-gl h4,.lay2 #sec-lop h4{cursor:pointer;display:flex;align-items:center;gap:8px}
   .kl-tel{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted);font-size:12.5px}
-  .loplijst{list-style:none;margin:8px 0 0;padding:0} .loplijst li{padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45} .loplijst a{color:var(--ink);text-decoration:none} .loplijst a:hover{color:var(--brand)} .lop-m{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .loplijst{list-style:none;margin:8px 0 0;padding:0} .trblok{margin:2px 0 10px} .trblok>b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);margin-bottom:2px} .trblok p{margin:0} .trarmen{margin:2px 0 0;padding-left:18px} .trarmen li{margin:2px 0;padding:0;border:0;font-size:13px;line-height:1.45} .trbron{display:block;font-size:11.5px;color:var(--muted);margin-top:2px} .trladen{color:var(--muted);font-size:12px;margin:0} .trrij .prsam>div:not(.trdet){font-size:12.5px;color:var(--muted)} .loplijst li{padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45} .loplijst a{color:var(--ink);text-decoration:none} .loplijst a:hover{color:var(--brand)} .lop-m{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
   .lay2 #sec-litall h4::after,.lay2 #sec-gl h4::after,.lay2 #sec-lop h4::after{margin-left:auto;content:'';width:8px;height:8px;border-right:2px solid #8a98a6;border-bottom:2px solid #8a98a6;transform:rotate(225deg);margin-right:6px}
   .lay2 #sec-litall.dicht h4::after,.lay2 #sec-gl.dicht h4::after,.lay2 #sec-lop.dicht h4::after{transform:rotate(45deg)} .lay2 #sec-litall.dicht>:not(h4),.lay2 #sec-gl.dicht>:not(h4),.lay2 #sec-lop.dicht>:not(h4){display:none}
   .lay2 #sec-gl>.lead{display:none}
@@ -2765,7 +2765,7 @@ async function renderLopend(){
   sec.style.display=''; document.getElementById('c-lopkop').textContent=NE('Lopende studies','Ongoing trials'); klapSec(sec);
   const nl=ts.filter(t=>t.nl_centra.length||t.nl_leiding).length, rct=ts.filter(t=>t.gerandomiseerd).length;
   klapTel(sec,[ts.length+NE(' open',' recruiting'), rct?rct+NE(' gerandomiseerd',' randomised'):'', nl?nl+NE(' met een Nederlands centrum',' with a Dutch site'):''].filter(Boolean).join(' · '));
-  document.getElementById('c-lop').innerHTML=`<ul class="loplijst">${ts.slice(0,8).map(t=>`<li><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</a><span class="lop-m">${[t.nl_centra.length||t.nl_leiding?'NL':'',t.gerandomiseerd?NE('gerandomiseerd','randomised'):'',t.fase&&t.fase!=='n.v.t.'?t.fase:'',t.inclusie?'n='+t.inclusie:'',t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'',t.landen&&t.landen.length?t.landen.slice(0,3).join(', '):''].filter(Boolean).join(' · ')}</span></li>`).join('')}</ul>${ts.length>8?`<a class="meerlink" href="${hashVan('trials','')}">${NE(`alle ${ts.length} studies op de pagina Trials →`,`all ${ts.length} trials on the Trials page →`)}</a>`:''}`;
+  document.getElementById('c-lop').innerHTML=`<div class="loplijst trlijst">${ts.slice(0,8).map(t=>trialRij(t,false,'open')).join('')}</div>${ts.length>8?`<a class="meerlink" href="${hashVan('trials','')}">${NE(`alle ${ts.length} studies op de pagina Trials →`,`all ${ts.length} trials on the Trials page →`)}</a>`:''}`;
 }
 function applyI18nKaart(){ const s=SITE[lang]||{}; document.querySelectorAll('#detail h4[data-i]').forEach(el=>{ const k=el.getAttribute('data-i'); if(typeof s[k]==='string') el.innerHTML=s[k]; }); plaatsSectieKnoppen(); }
 // Opzet 2 (lay: 2): kern met tegels, geschikt/minder geschikt, resultaten in tabs, bijkomende voordelen, richtlijnen, literatuur ingeklapt
@@ -2883,6 +2883,53 @@ async function mdoBlad(){
   window.addEventListener('afterprint',klaar);
   setTimeout(()=>window.print(),80);
 }
+// Eén trial als uitklapbare rij (Trials-pagina en behandelpagina). Uitgebreide gegevens worden pas bij openklikken geladen.
+function trialRij(t,metKaart,baan){
+    const kaart=metKaart&&t.kaarten[0]&&CARDS[t.kaarten[0]]?(INDEX.find(c=>c.id===t.kaarten[0]).kort||{})[lang]||CARDS[t.kaarten[0]][lang].title:'';
+    const datum=baan==='binnenkort'?(t.start?NE('start ','start ')+maandJaar(t.start):''):(t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'');
+    const nl=t.nl_leiding?`<span class="trnl" title="${NE('Nederlandse leiding','Dutch lead')}">NL-leiding</span>`:(t.nl_centra.length?`<span class="trnl zacht" title="${t.nl_centra.join(', ').replace(/"/g,'&quot;')}">NL</span>`:'');
+    const links=[nl,t.fase&&t.fase!=='n.v.t.'?`<span class="kern">${t.fase}</span>`:'',t.gerandomiseerd?`<span class="kern q-rct">${NE('gerandomiseerd','randomised')}</span>`:'',
+      t.inclusie?`<span class="pmeta">n=${t.inclusie}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
+    return `<div class="pubrij trrij" role="button" tabindex="0" aria-expanded="false" onclick="trialOpen(this,'${t.nct}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trialOpen(this,'${t.nct}')}">
+      <div class="pr-titel"><span class="ptitel">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</span></div>
+      <div class="pr-meta"><span class="pr-links">${links}</span><span class="pr-rechts">${kaart?`<span class="pkaart">${kaart}</span>`:''}<span class="pdat">${datum}</span></span></div>
+      <div class="prsam">
+        <div class="trdet" data-nct="${t.nct}"><p class="trladen">${NE('Gegevens laden…','Loading details…')}</p></div>
+        ${t.sponsor?`<div><b>${NE('Opdrachtgever','Sponsor')}:</b> ${hesc(t.sponsor)}</div>`:''}
+        <div><b>${NE('Interventies','Interventions')}:</b> ${t.interventies.map(hesc).join('; ')}</div>
+        <div><b>${NE('Aandoening','Condition')}:</b> ${t.aandoeningen.map(hesc).join('; ')}</div>
+        <div><b>${NE('Landen','Countries')}:</b> ${t.landen.length>8?t.landen.slice(0,8).join(', ')+' +'+(t.landen.length-8):t.landen.join(', ')||'?'}</div>
+        <div><b>Status:</b> ${t.status.toLowerCase().replace(/_/g,' ')}${t.start?' · start '+maandJaar(t.start):''}${t.primair_klaar?' · '+NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):''}
+          · ${NE('registratie bijgewerkt ','registration updated ')}${maandJaar(t.laatste_update)}${t.verouderd?` <span class="trwaarsch">${NE('al ruim twee jaar niet bijgewerkt','not updated for over two years')}</span>`:''}</div>
+        <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a> ${fbBtn('trial','Trial',(t.acroniem||t.titel||'')+' ('+t.nct+')','https://clinicaltrials.gov/study/'+t.nct)}
+        ${metKaart&&t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de stand van zaken →','Open the overview →')}</a>`:''}</span>
+      </div></div>`;
+}
+let TDET=null;
+async function laadTDet(){
+  if(TDET) return TDET;
+  try{ const r=await fetch('data/trials-detail.json?v='+(document.getElementById('bijgewerkt')||{}).textContent); TDET=r.ok?((await r.json()).trials||{}):{}; }catch(e){ TDET={}; }
+  return TDET;
+}
+function trialOpen(el,nct){ klapUit(el); if(el.classList.contains('open')) vulTrial(el,nct); }
+async function vulTrial(el,nct){
+  const box=el.querySelector('.trdet'); if(!box||box.dataset.klaar) return;
+  const d=(await laadTDet())[nct]; box.dataset.klaar='1';
+  const t=(RADAR&&RADAR.trials||[]).find(x=>x.nct===nct)||{};
+  if(!d){ box.innerHTML=t.nl_centra&&t.nl_centra.length?`<div><b>${NE('Nederlandse centra','Dutch sites')}:</b> ${t.nl_centra.map(hesc).join('; ')}</div>`:''; return; }
+  const ontw=[t.gerandomiseerd?NE('gerandomiseerd','randomised'):NE('niet gerandomiseerd','non-randomised'),d.model,d.blindering?NE('geblindeerd: ','masked: ')+d.blindering:'',t.fase&&t.fase!=='n.v.t.'?t.fase:'',t.inclusie?NE('beoogd ','target ')+t.inclusie+NE(' patiënten',' patients'):''].filter(Boolean).join(' · ');
+  const jr=s=>lang==='nl'?String(s).replace(/Years?/,'jaar').replace(/Months?/,'maanden'):String(s).toLowerCase();
+  const lft=d.leeftijd&&(d.leeftijd[0]||d.leeftijd[1])?[d.leeftijd[0]?NE('vanaf ','from ')+jr(d.leeftijd[0]):'',d.leeftijd[1]?NE('tot ','to ')+jr(d.leeftijd[1]):''].filter(Boolean).join(' '):'';
+  box.innerHTML=`
+    ${d.samenvatting?`<div class="trblok"><b>${NE('Onderzoeksvraag','Research question')}</b><p>${hesc(d.samenvatting)}</p><span class="trbron">${NE('Samenvatting uit de registratie (Engels)','Summary from the registration')}</span></div>`:''}
+    <div class="trblok"><b>${NE('Opzet','Design')}</b><p>${hesc(ontw)}</p>
+      ${d.armen&&d.armen.length?`<ul class="trarmen">${d.armen.map(a=>`<li><span>${hesc(a[0])}</span>${a[1]?` <i>(${hesc(a[1])})</i>`:''}${a[2]?`: ${hesc(a[2])}`:''}</li>`).join('')}</ul>`:''}</div>
+    ${d.primair&&d.primair.length?`<div class="trblok"><b>${NE('Primair eindpunt','Primary outcome')}</b><ul class="trarmen">${d.primair.map(p=>`<li>${hesc(p[0])}${p[1]?` <i>(${hesc(p[1])})</i>`:''}</li>`).join('')}</ul>${d.secundair_n?`<span class="trbron">${NE(`plus ${d.secundair_n} secundaire eindpunten`,`plus ${d.secundair_n} secondary outcomes`)}</span>`:''}</div>`:''}
+    <div class="trblok"><b>${NE('Waar','Where')}</b><p>${d.nl_centra&&d.nl_centra.length?`<b class="trnlk">${NE('Nederland','Netherlands')}:</b> ${d.nl_centra.map(hesc).join('; ')}`:NE('Geen Nederlands centrum geregistreerd.','No Dutch site registered.')}
+      ${d.centra_n?`<br>${NE(`${d.centra_n} centra in totaal`,`${d.centra_n} sites in total`)}${t.landen&&t.landen.length?' · '+t.landen.join(', '):''}`:''}</p></div>
+    ${lft?`<div class="trblok"><b>${NE('Leeftijd','Age')}</b><p>${hesc(lft)}</p></div>`:''}`;
+}
+
 async function laadRadar(){
   if(RADAR) return RADAR;
   try{ const r=await fetch('data/radar.json?v='+(document.getElementById('bijgewerkt')||{}).textContent); if(r.ok) RADAR=await r.json(); }catch(e){}
@@ -2908,27 +2955,7 @@ async function renderRadar(){
      <label><input type="checkbox" ${radarF.rct?'checked':''} onchange="radarZet('rct',this.checked)"> ${NE('gerandomiseerd','randomised')}</label></div>`;
   const lijst=R.trials.filter(t=>t.baan===radarF.baan&&pas(t));
   const leeg=`<p class="noresults">${NE('Geen trials met deze filters.','No trials match these filters.')}</p>`;
-  const rijenR=lijst.map(t=>{
-    const kaart=t.kaarten[0]&&CARDS[t.kaarten[0]]?(INDEX.find(c=>c.id===t.kaarten[0]).kort||{})[lang]||CARDS[t.kaarten[0]][lang].title:'';
-    const datum=radarF.baan==='binnenkort'?(t.start?NE('start ','start ')+maandJaar(t.start):''):(t.primair_klaar?NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):'');
-    const nl=t.nl_leiding?`<span class="trnl" title="${NE('Nederlandse leiding','Dutch lead')}">NL-leiding</span>`:(t.nl_centra.length?`<span class="trnl zacht" title="${t.nl_centra.join(', ').replace(/"/g,'&quot;')}">NL</span>`:'');
-    const links=[nl,t.fase&&t.fase!=='n.v.t.'?`<span class="kern">${t.fase}</span>`:'',t.gerandomiseerd?`<span class="kern q-rct">${NE('gerandomiseerd','randomised')}</span>`:'',
-      t.inclusie?`<span class="pmeta">n=${t.inclusie}</span>`:''].filter(Boolean).join('<span class="sp">·</span>');
-    return `<div class="pubrij" role="button" tabindex="0" aria-expanded="false" onclick="klapUit(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();klapUit(this)}">
-      <div class="pr-titel"><span class="ptitel">${t.acroniem?`<b>${hesc(t.acroniem)}</b>: `:''}${hesc(t.titel||'')}</span></div>
-      <div class="pr-meta"><span class="pr-links">${links}</span><span class="pr-rechts">${kaart?`<span class="pkaart">${kaart}</span>`:''}<span class="pdat">${datum}</span></span></div>
-      <div class="prsam">
-        ${t.sponsor?`<div><b>${NE('Opdrachtgever','Sponsor')}:</b> ${hesc(t.sponsor)}</div>`:''}
-        <div><b>${NE('Interventies','Interventions')}:</b> ${t.interventies.map(hesc).join('; ')}</div>
-        <div><b>${NE('Aandoening','Condition')}:</b> ${t.aandoeningen.map(hesc).join('; ')}</div>
-        ${t.nl_centra.length?`<div><b>${NE('Nederlandse centra','Dutch sites')}:</b> ${t.nl_centra.map(hesc).join('; ')}</div>`:''}
-        <div><b>${NE('Landen','Countries')}:</b> ${t.landen.length>8?t.landen.slice(0,8).join(', ')+' +'+(t.landen.length-8):t.landen.join(', ')||'?'}</div>
-        <div><b>Status:</b> ${t.status.toLowerCase().replace(/_/g,' ')}${t.start?' · start '+maandJaar(t.start):''}${t.primair_klaar?' · '+NE('primair eindpunt ','primary end ')+maandJaar(t.primair_klaar):''}
-          · ${NE('registratie bijgewerkt ','registration updated ')}${maandJaar(t.laatste_update)}${t.verouderd?` <span class="trwaarsch">${NE('al ruim twee jaar niet bijgewerkt','not updated for over two years')}</span>`:''}</div>
-        <span class="prlinks"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${NE('Naar de registratie','View registration')} (${t.nct}) ↗</a> ${fbBtn('trial','Trial',(t.acroniem||t.titel||'')+' ('+t.nct+')','https://clinicaltrials.gov/study/'+t.nct)}
-        ${t.kaarten[0]&&CARDS[t.kaarten[0]]?`<a href="#" onclick="event.stopPropagation();event.preventDefault();showCard('${t.kaarten[0]}')">${NE('Naar de stand van zaken →','Open the overview →')}</a>`:''}</span>
-      </div></div>`;
-  });
+  const rijenR=lijst.map(t=>trialRij(t,true,radarF.baan));
   box.innerHTML=rijenR.length?pagineer('radar',rijenR,JSON.stringify(radarF)+lang,10):leeg;
 }
 

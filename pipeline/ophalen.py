@@ -728,7 +728,7 @@ def radar(content, site_ncts, slim):
     over12 = (VANDAAG + timedelta(days=365)).isoformat()
     terug24 = (VANDAAG - timedelta(days=730)).isoformat()
     oud = {t['nct']: t for t in lees(os.path.join(ROOT, 'data', 'radar.json'), {'trials': []}).get('trials', [])}
-    uit = []
+    uit, detail = [], {}
     for st in studies:
         ps = st.get('protocolSection', {})
         idm, sm, dm = ps.get('identificationModule', {}), ps.get('statusModule', {}), ps.get('designModule', {})
@@ -778,6 +778,8 @@ def radar(content, site_ncts, slim):
              'nl_leiding': nl_lead, 'kaarten': kaarten, 'op_kaart': nct in site_ncts,
              'eerst_gezien': (oud.get(nct) or {}).get('eerst_gezien', nu)}
         uit.append(t)
+        if kaarten:
+            detail[nct] = trial_detail(ps, locs)
     volgorde = {'open': 0, 'binnenkort': 1, 'resultaten': 2, 'loopt': 3}
     uit.sort(key=lambda t: (volgorde[t['baan']], not t['nl_leiding'], not t['nl_centra'], not t['gerandomiseerd'], t['primair_klaar'] or '9999'))
     VERSLAG['bronnen']['radar'] = len(uit)
@@ -785,6 +787,39 @@ def radar(content, site_ncts, slim):
     with open(os.path.join(ROOT, 'data', 'radar.json'), 'w', encoding='utf-8') as f:
         json.dump({'bijgewerkt': VANDAAG.isoformat(), 'banen': dict(Counter(t['baan'] for t in uit)), 'trials': uit},
                   f, ensure_ascii=False, separators=(',', ':'))
+    # Uitgebreide gegevens per trial die bij een behandelpagina hoort; de site laadt dit pas bij openklikken.
+    with open(os.path.join(ROOT, 'data', 'trials-detail.json'), 'w', encoding='utf-8') as f:
+        json.dump({'bijgewerkt': VANDAAG.isoformat(), 'trials': detail}, f, ensure_ascii=False, separators=(',', ':'))
+
+
+def _kap(s, n):
+    s = re.sub(r'\s+', ' ', (s or '')).strip()
+    return s if len(s) <= n else s[:n].rsplit(' ', 1)[0] + ' …'
+
+
+def trial_detail(ps, locs):
+    """Onderzoeksvraag, opzet, eindpunten en centra uit de registratie (alleen publieke gegevens, geen contactpersonen)."""
+    idm, dm = ps.get('identificationModule', {}), ps.get('designModule', {})
+    dsm = ps.get('descriptionModule', {})
+    om = ps.get('outcomesModule', {})
+    arms = ps.get('armsInterventionsModule', {}).get('armGroups', [])
+    el = ps.get('eligibilityModule', {})
+    di = dm.get('designInfo', {}) or {}
+    mask = (di.get('maskingInfo') or {}).get('masking')
+    nl = sorted({(l.get('facility') or '') + (', ' + l['city'] if l.get('city') else '')
+                 for l in locs if l.get('country') == 'Netherlands' and l.get('facility')})
+    return {
+        'officieel': idm.get('officialTitle'),
+        'samenvatting': _kap(dsm.get('briefSummary'), 700),
+        'primair': [[_kap(o.get('measure'), 200), _kap(o.get('timeFrame'), 60)] for o in (om.get('primaryOutcomes') or [])[:3]],
+        'secundair_n': len(om.get('secondaryOutcomes') or []),
+        'armen': [[_kap(a.get('label'), 80), (a.get('type') or '').replace('_', ' ').lower(), _kap(a.get('description'), 220)] for a in arms[:4]],
+        'model': (di.get('interventionModel') or '').replace('_', ' ').lower(),
+        'blindering': (mask or '').lower() if mask and mask != 'NONE' else '',
+        'leeftijd': [el.get('minimumAge'), el.get('maximumAge')],
+        'nl_centra': nl,
+        'centra_n': len(locs),
+    }
 
 
 def slimme_context(content):

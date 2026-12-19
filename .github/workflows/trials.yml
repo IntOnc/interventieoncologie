@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "ophalen-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/bronnen/trials.json data/radar.json data/bronnen/verslag-trials-radar.json
+          git add data/bronnen/trials.json data/radar.json data/trials-detail.json data/bronnen/verslag-trials-radar.json
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Trials en radar opgehaald: $(python3 -c "import json;print(json.load(open('data/radar.json')).get('trials',[]).__len__())") trials op de radar"
           for i in 1 2 3 4 5; do
