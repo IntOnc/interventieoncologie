@@ -3,6 +3,70 @@
  "regels": [
   {
    "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "crit",
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Radiofrequency ablation vs. surgery for perivascular hepatocellular carcinoma: Propensity score analyses of long-term outcomes",
+     "bron": "https://doi.org/10.1016/j.jhep.2018.02.026"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van ≤3 cm en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022). • Het verschil met resectie is het kleinst bij tumoren ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026), al vonden een meta-analyse (HR 1,61; Fan et al., Medicine 2020) en een gewogen cohort (aHR 1,29; Chu et al., Liver Int 2019) ook daar een hogere sterfte na RFA. • Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij ouderen wezen gematchte cohorten wel op langere overleving na resectie (Conticchio et al., World J Gastroenterol 2021; HR 1,57; Kaibori et al., Ann Surg 2019), een Koreaans cohort niet (Kim et al., Dig Dis Sci 2024).",
+      "en": "Early HCC (BCLC 0/A): up to three tumours of ≤3 cm and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022). • The difference with resection is smallest for tumours ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026), although a meta-analysis (HR 1.61; Fan et al., Medicine 2020) and a weighted cohort (aHR 1.29; Chu et al., Liver Int 2019) still found higher mortality after RFA in that group. • Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In older patients matched cohorts did point to longer survival after resection (Conticchio et al., World J Gastroenterol 2021; HR 1.57; Kaibori et al., Ann Surg 2019); a Korean cohort did not (Kim et al., Dig Dis Sci 2024)."
+     },
+     "nieuw": {
+      "nl": "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van ≤3 cm en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022). • Het verschil met resectie is het kleinst bij tumoren ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); een meta-analyse (HR 1,61; Fan et al., Medicine 2020) en een gewogen cohort (aHR 1,29; Chu et al., Liver Int 2019) vonden ook daar meer sterfte na RFA. • Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij ouderen wezen gematchte cohorten meestal op langere overleving na resectie (HR 1,57; Kaibori et al., Ann Surg 2019), een Koreaans niet (Kim et al., Dig Dis Sci 2024).",
+      "en": "Early HCC (BCLC 0/A): up to three tumours of ≤3 cm and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022). • The difference with resection is smallest for tumours ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); a meta-analysis (HR 1.61; Fan et al., Medicine 2020) and a weighted cohort (aHR 1.29; Chu et al., Liver Int 2019) still found more deaths after RFA there. • Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In older patients matched cohorts mostly pointed to longer survival after resection (HR 1.57; Kaibori et al., Ann Surg 2019), a Korean one did not (Kim et al., Dig Dis Sci 2024)."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Veiligheid: majeure complicaties 3,0% (95% BI 2,50 tot 3,67), procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026). • Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (pNo-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); vaker een voldoende marge dan conventionele RFA (95% versus 78,1%; RCT, Park et al., Liver Cancer 2021). • IRE bij een ligging ongeschikt voor thermale ablatie: lokale-tumorprogressievrije overleving na 2 jaar 73,7%, complicaties 10,7% (54 patiënten; Peddu et al., CVIR Oncology 2025). • Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
+      "en": "Safety: major complications 3.0% (95% CI 2.50 to 3.67), procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026). • Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (pNo-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); a sufficient margin more often than conventional RFA (95% versus 78.1%; RCT, Park et al., Liver Cancer 2021). • IRE for a location unsuitable for thermal ablation: local tumour progression-free survival at 2 years 73.7%, complications 10.7% (54 patients; Peddu et al., CVIR Oncology 2025). • After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019)."
+     },
+     "nieuw": {
+      "nl": "Veiligheid: majeure complicaties 3,0%, procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026). • Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (pNo-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); vaker een voldoende marge dan conventionele RFA (95% versus 78,1%; RCT, Park et al., Liver Cancer 2021). • Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
+      "en": "Safety: major complications 3.0%, procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026). • Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (pNo-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); a sufficient margin more often than conventional RFA (95% versus 78.1%; RCT, Park et al., Liver Cancer 2021). • After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019)."
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Groter dan 3 cm: meer recidief; overweeg combinatie met TACE (Zaitoun et al., Int J Hyperthermia 2021) of resectie (Kariyama et al., J Liver Cancer 2023). • Perivasculaire of subcapsulaire ligging: meer lokale tumorprogressie na RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025). • Slechte zichtbaarheid of onbereikbare ligging: stereotactische radiotherapie is dan een alternatief (STEREO; Jung et al., J Clin Oncol 2026).",
+      "en": "Larger than 3 cm: more recurrence; consider combination with TACE (Zaitoun et al., Int J Hyperthermia 2021) or resection (Kariyama et al., J Liver Cancer 2023). • Perivascular or subcapsular location: more local tumour progression after RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025). • Poor visibility or inaccessible location: stereotactic radiotherapy is then an alternative (STEREO; Jung et al., J Clin Oncol 2026)."
+     },
+     "nieuw": {
+      "nl": "Groter dan 3 cm: meer recidief; overweeg combinatie met TACE (Zaitoun et al., Int J Hyperthermia 2021) of resectie (Kariyama et al., J Liver Cancer 2023). • Perivasculaire of subcapsulaire ligging: meer lokale tumorprogressie na RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivasculair tot 3 cm kortere overleving dan na resectie (gematcht; Lee et al., J Hepatol 2018). • Slechte zichtbaarheid of onbereikbare ligging: stereotactische radiotherapie is dan een alternatief (STEREO; Jung et al., J Clin Oncol 2026).",
+      "en": "Larger than 3 cm: more recurrence; consider combination with TACE (Zaitoun et al., Int J Hyperthermia 2021) or resection (Kariyama et al., J Liver Cancer 2023). • Perivascular or subcapsular location: more local tumour progression after RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivascular up to 3 cm shorter survival than after resection (matched; Lee et al., J Hepatol 2018). • Poor visibility or inaccessible location: stereotactic radiotherapy is then an alternative (STEREO; Jung et al., J Clin Oncol 2026)."
+     }
+    }
+   ],
+   "reden": "Archiefronde 20 december 00:00, hcc-ablatie: 40 items beoordeeld (37 uit 2018, 3 uit 2017); opgenomen Lee et al. (J Hepatol 2018, RFA tegen resectie bij perivasculair HCC); lim, crit en results gecureerd (zichtbaar 925 naar 900 woorden) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radiofrequency ablation vs. surgery for perivascular hepatocellular carcinoma: Propensity score analyses of long-term outcomes",
+   "bron": "https://doi.org/10.1016/j.jhep.2018.02.026",
+   "reden": "Archiefronde 20 december 00:00, hcc-ablatie: 40 items beoordeeld (37 uit 2018, 3 uit 2017); opgenomen Lee et al. (J Hepatol 2018, RFA tegen resectie bij perivasculair HCC); lim, crit en results gecureerd (zichtbaar 925 naar 900 woorden) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "toegevoegd",
@@ -7783,26 +7847,6 @@
      }
     }
    ],
-   "reden": "Archiefronde lymfe-interventies: Japans PSM-cohort embolisatie tegen ligatie en IPD-meta-analyse conservatief beleid opgenomen, 8 items beoordeeld"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "lymfe-interventies",
-   "kort": "Chyluslekkage",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Chyle Leak Conservative and Medical Management: Systematic Review and Meta-Analysis of Outcomes Following Iatrogenic Injury",
-   "bron": "https://doi.org/10.3390/cancers18233751",
-   "reden": "Archiefronde lymfe-interventies: Japans PSM-cohort embolisatie tegen ligatie en IPD-meta-analyse conservatief beleid opgenomen, 8 items beoordeeld"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "lymfe-interventies",
-   "kort": "Chyluslekkage",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "The efficacy of thoracic duct ligation for post-esophagectomy chylothorax in esophageal cancer: a nationwide inpatient cohort study",
-   "bron": "https://doi.org/10.1016/j.suronc.2025.102279",
    "reden": "Archiefronde lymfe-interventies: Japans PSM-cohort embolisatie tegen ligatie en IPD-meta-analyse conservatief beleid opgenomen, 8 items beoordeeld"
   }
  ]
