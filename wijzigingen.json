@@ -3,6 +3,74 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "tekst",
+   "wat": "Irreversibele elektroporatie (IRE) bij lokaal gevorderd pancreascarcinoom",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Open radiofrequency ablation as upfront treatment for locally advanced pancreatic cancer: Requiem from a randomized controlled trial",
+     "bron": "https://doi.org/10.1016/j.pan.2021.06.005"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
+      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
+     },
+     "nieuw": {
+      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. Ook een RCT met open RFA als eerste behandeling (100 patiënten) vond geen overlevingswinst tegenover chemoradiotherapie: mediaan 14,2 tegen 18,1 maanden (p=0,639) (Pancreatology 2021). • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
+      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. A randomised trial of upfront open RFA (100 patients) also found no survival benefit over chemoradiotherapy: median 14.2 versus 18.1 months (p=0.639) (Pancreatology 2021). • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
+     }
+    }
+   ],
+   "reden": "Archiefronde grensgevallen (werker 6): 59 grensgevallen beoordeeld; RCT open RFA bij LAPC toegevoegd aan IRE-pancreas en SC.24-achtige RCT SBRT tegen conventionele radiotherapie als vergelijkingsarm bij wervelablatie, met lim en alts bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Open radiofrequency ablation as upfront treatment for locally advanced pancreatic cancer: Requiem from a randomized controlled trial",
+   "bron": "https://doi.org/10.1016/j.pan.2021.06.005",
+   "reden": "Archiefronde grensgevallen (werker 6): 59 grensgevallen beoordeeld; RCT open RFA bij LAPC toegevoegd aan IRE-pancreas en SC.24-achtige RCT SBRT tegen conventionele radiotherapie als vergelijkingsarm bij wervelablatie, met lim en alts bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "wervel-ablatie",
+   "kort": "Ablatie wervel",
+   "type": "tekst",
+   "wat": "Percutane ablatie ± cementoplastie bij wervelmetastasen",
+   "velden": [
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Stereotactic body radiotherapy versus conventional external beam radiotherapy in patients with painful spinal metastases: an open-label, multicentre, randomised, controlled, phase 2/3 trial",
+     "bron": "https://doi.org/10.1016/s1470-2045(21)00196-0"
+    }
+   ],
+   "diff": [],
+   "reden": "Archiefronde grensgevallen (werker 6): 59 grensgevallen beoordeeld; RCT open RFA bij LAPC toegevoegd aan IRE-pancreas en SC.24-achtige RCT SBRT tegen conventionele radiotherapie als vergelijkingsarm bij wervelablatie, met lim en alts bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "wervel-ablatie",
+   "kort": "Ablatie wervel",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Stereotactic body radiotherapy versus conventional external beam radiotherapy in patients with painful spinal metastases: an open-label, multicentre, randomised, controlled, phase 2/3 trial",
+   "bron": "https://doi.org/10.1016/s1470-2045(21)00196-0",
+   "reden": "Archiefronde grensgevallen (werker 6): 59 grensgevallen beoordeeld; RCT open RFA bij LAPC toegevoegd aan IRE-pancreas en SC.24-achtige RCT SBRT tegen conventionele radiotherapie als vergelijkingsarm bij wervelablatie, met lim en alts bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "prostaat-ablatie",
    "kort": "Ablatie prostaat",
    "type": "nieuw",
@@ -7239,46 +7307,6 @@
    "lijst": "core",
    "wat": "Survival after yttrium-90 resin microsphere radioembolization of hepatocellular carcinoma across Barcelona clinic liver cancer stages: a European evaluation",
    "bron": "https://doi.org/10.1002/hep.24451",
-   "reden": "Inhaalslag golf 2: 29 geverifieerde publicaties toegevoegd aan zes lever- en galwegkaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Impact of combined selective internal radiation therapy and sorafenib on survival in advanced hepatocellular carcinoma",
-   "bron": "https://doi.org/10.1016/j.jhep.2019.08.006",
-   "reden": "Inhaalslag golf 2: 29 geverifieerde publicaties toegevoegd aan zes lever- en galwegkaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asia-Pacific Patients With Hepatocellular Carcinoma",
-   "bron": "https://doi.org/10.1200/JCO.2017.76.0892",
-   "reden": "Inhaalslag golf 2: 29 geverifieerde publicaties toegevoegd aan zes lever- en galwegkaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Y90 Radioembolization Significantly Prolongs Time to Progression Compared With Chemoembolization in Patients With Hepatocellular Carcinoma",
-   "bron": "https://doi.org/10.1053/j.gastro.2016.08.029",
-   "reden": "Inhaalslag golf 2: 29 geverifieerde publicaties toegevoegd aan zes lever- en galwegkaarten"
-  },
-  {
-   "datum": "2026-07-28",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transarterial chemoembolisation combined with lenvatinib plus pembrolizumab versus dual placebo for unresectable, non-metastatic hepatocellular carcinoma (LEAP-012): a multicentre, randomised, double-blind, phase 3 study",
-   "bron": "https://doi.org/10.1016/S0140-6736(24)02575-3",
    "reden": "Inhaalslag golf 2: 29 geverifieerde publicaties toegevoegd aan zes lever- en galwegkaarten"
   }
  ]
