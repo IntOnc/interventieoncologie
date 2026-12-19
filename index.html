@@ -1909,7 +1909,7 @@ function renderCard(){
   document.getElementById('c-grade').textContent=d.grade;
   document.getElementById('c-date').textContent=d.date;
   { const al=String(d.bl||'').split(/\n\s*\n/).filter(Boolean);
-    document.getElementById('c-bl').innerHTML=`<p>${refLinks(al[0]||'')}</p>`+(al.length>1?`<div class="blmeer" style="display:none">${al.slice(1).map(a=>`<p>${refLinks(a)}</p>`).join('')}</div><button type="button" class="meerlink" onclick="const m=this.previousElementSibling;const o=m.style.display==='none';m.style.display=o?'':'none';this.textContent=o?'${NE('minder','less')}':'${NE('lees verder','read more')}'">${NE('lees verder','read more')}</button>`:''); }
+    document.getElementById('c-bl').innerHTML=al.map(x=>`<p>${refLinks(x)}</p>`).join(''); }
   document.getElementById('c-pos').innerHTML=posHTML(current);
   { const pp=(POS[current]||{})[lang]||{}; const schoon=t=>refLinks(String(t||'').replace(/\s*\[\[verify\]\]\s*/g,' ').trim());
     document.getElementById('c-posl').innerHTML=schoon(pp.l); document.getElementById('c-posl').style.display=pp.l?'':'none';
