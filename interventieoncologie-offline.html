@@ -680,6 +680,7 @@
   .vgsregel{margin:10px 0 0;font-size:14px;line-height:1.7}
   .vgsregel .minikop{display:inline;margin-right:6px}
   .vgsregel a{color:var(--brand);text-decoration:none;font-weight:600}
+  .vgs-sep{color:#8a96a0}
   .vglres .vr-n{font-weight:650}
   .vglres .vr-m{font-size:11.5px;color:var(--muted);margin-left:4px}
   .vglres .vr-t{color:#22323f;margin-top:2px}
@@ -40165,7 +40166,7 @@ function renderVglSamenvatting(){
   if(!namen.length){ box.innerHTML=''; return; }
   namen.sort((a,b)=>vglVolg(g[a][0].v)-vglVolg(g[b][0].v));
   const tegen=n=>{ const v=g[n][0].v, fa=familie(v.vs[0]), fb=familie(v.vs[1]); return fa===fb?paarNaam(v):(VGL_VOLG.some(x=>fa===x)?modNaam(fa):modNaam(fb)); };
-  box.innerHTML=`<p class="vgsregel"><span class="minikop">${NE('Vergeleken met','Compared with')}</span> `+namen.map(n=>`<a href="#" onclick="event.preventDefault();openVglGroep('${n.replace(/'/g,'')}')">${hesc(tegen(n))}</a>`).join('<span class="sp"> · </span>')+`</p>`;
+  box.innerHTML=`<p class="vgsregel"><span class="minikop">${NE('Vergeleken met','Compared with')}</span> `+namen.map(n=>`<a href="#" onclick="event.preventDefault();openVglGroep('${n.replace(/'/g,'')}')">${hesc(tegen(n))}</a>`).join('<span class="vgs-sep"> · </span>')+`</p>`;
 }
 function openVglGroep(naam){
   const d=[...document.querySelectorAll('#c-vgl .vglgroep')].find(e=>(e.dataset.g||'').replace(/'/g,'')===naam);
