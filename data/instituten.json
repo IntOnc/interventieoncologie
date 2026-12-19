@@ -3071,6 +3071,30 @@
   "stad": "Berlin",
   "type": "government"
  },
+ "I1307117695": {
+  "kaarten": [
+   "long-ablatie"
+  ],
+  "land": "US",
+  "leden": [
+   "I4390039344"
+  ],
+  "naam": "Nebraska Medical Center",
+  "onderdelen": [
+   "Fred and Pamela Buffett Cancer Center"
+  ],
+  "personen": [
+   "A5006831359",
+   "A5055721473",
+   "A5070146210"
+  ],
+  "publicaties": [
+   "doi.org/10.6004/jnccn.2018.7269"
+  ],
+  "ror": "03azxga02",
+  "stad": "Omaha",
+  "type": "healthcare"
+ },
  "I130828816": {
   "kaarten": [
    "crc-ablatie",
@@ -3136,18 +3160,24 @@
  },
  "I1310421338": {
   "kaarten": [
-   "bc-cryo"
+   "bc-cryo",
+   "long-ablatie"
   ],
   "land": "US",
   "leden": [
-   "I1310421338"
+   "I1310421338",
+   "I2800275141"
   ],
   "naam": "Allegheny Health Network",
-  "onderdelen": [],
+  "onderdelen": [
+   "Allegheny General Hospital"
+  ],
   "personen": [
+   "A5071827540",
    "A5113489207"
   ],
   "publicaties": [
+   "doi.org/10.6004/jnccn.2018.7269",
    "link.springer.com/article/10.1245/s10434-021-10501-4"
   ],
   "ror": "0101kry21",
@@ -7184,21 +7214,27 @@
    "A5000048544",
    "A5001121988",
    "A5003121861",
+   "A5009944548",
    "A5018280195",
+   "A5019215192",
    "A5028697785",
    "A5034102860",
    "A5039625098",
+   "A5054892432",
    "A5061954467",
    "A5064419838",
    "A5065705156",
    "A5065713817",
    "A5076203317",
    "A5079882961",
+   "A5084546134",
    "A5108401253",
-   "A5112397349"
+   "A5112397349",
+   "A5113512678"
   ],
   "publicaties": [
    "doi.org/10.1007/s10147-025-02783-5",
+   "doi.org/10.1016/j.jvir.2019.11.035",
    "doi.org/10.1016/j.jvir.2022.08.032",
    "doi.org/10.1016/s2468-1253(18)30078-5",
    "doi.org/10.1111/hepr.13633",
@@ -8432,10 +8468,12 @@
   "naam": "Shanghai Jiao Tong University",
   "onderdelen": [],
   "personen": [
+   "A5077836229",
    "A5082268791",
    "A5111512589"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-020-02601-7",
    "doi.org/10.1016/j.acra.2026.03.016",
    "doi.org/10.1148/rycan.260075"
   ],
@@ -10778,6 +10816,7 @@
   ],
   "publicaties": [
    "doi.org/10.1002/cam4.70735",
+   "doi.org/10.1007/s00270-020-02601-7",
    "doi.org/10.1016/j.eclinm.2026.103766",
    "doi.org/10.1016/j.lanepe.2025.101284",
    "doi.org/10.1016/s0140-6736(24)02551-0",
@@ -12848,9 +12887,11 @@
   "naam": "Renji Hospital",
   "onderdelen": [],
   "personen": [
+   "A5077836229",
    "A5111512589"
   ],
   "publicaties": [
+   "doi.org/10.1007/s00270-020-02601-7",
    "doi.org/10.1016/j.acra.2026.03.016"
   ],
   "ror": "03ypbx660",
@@ -19894,6 +19935,7 @@
   "onderdelen": [],
   "personen": [
    "A5007319211",
+   "A5009944548",
    "A5025919611",
    "A5028693527",
    "A5039625098",
@@ -19902,10 +19944,12 @@
    "A5057074413",
    "A5064419838",
    "A5082404337",
-   "A5089750276"
+   "A5089750276",
+   "A5103050023"
   ],
   "publicaties": [
    "doi.org/10.1007/s10147-025-02783-5",
+   "doi.org/10.1016/j.jvir.2019.11.035",
    "link.springer.com/article/10.1007/s11604-022-01302-0"
   ],
   "ror": "019tepx80",
@@ -24900,6 +24944,7 @@
   ],
   "publicaties": [
    "doi.org/10.1002/cam4.70735",
+   "doi.org/10.1007/s00270-020-02601-7",
    "doi.org/10.1016/j.eclinm.2026.103766",
    "doi.org/10.1016/j.lanepe.2025.101284",
    "doi.org/10.1016/s0140-6736(24)02551-0",
@@ -35359,6 +35404,30 @@
   "stad": "Cleveland",
   "type": "education"
  },
+ "I59130452": {
+  "kaarten": [
+   "long-ablatie"
+  ],
+  "land": "US",
+  "leden": [
+   "I59130452"
+  ],
+  "naam": "University of Nebraska Medical Center",
+  "onderdelen": [],
+  "personen": [
+   "A5006831359",
+   "A5041701143",
+   "A5055721473",
+   "A5058086823",
+   "A5070146210"
+  ],
+  "publicaties": [
+   "doi.org/10.6004/jnccn.2018.7269"
+  ],
+  "ror": "00thqtb16",
+  "stad": "Omaha",
+  "type": "healthcare"
+ },
  "I592451": {
   "kaarten": [
    "bc-cryo",
@@ -38111,7 +38180,8 @@
   "kaarten": [
    "haic-hcc",
    "hcc-ablatie",
-   "hcc-tace"
+   "hcc-tace",
+   "long-ablatie"
   ],
   "land": "JP",
   "leden": [
@@ -38120,6 +38190,7 @@
   "naam": "Kindai University",
   "onderdelen": [],
   "personen": [
+   "A5009944548",
    "A5032900701",
    "A5043301078",
    "A5076725199",
@@ -38128,6 +38199,7 @@
    "A5159638031"
   ],
   "publicaties": [
+   "doi.org/10.1016/j.jvir.2019.11.035",
    "doi.org/10.1016/s0140-6736(24)02551-0",
    "doi.org/10.1016/s0140-6736(24)02575-3",
    "doi.org/10.1016/s1470-2045(26)00278-0",
