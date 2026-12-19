@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1990,
+  "paren": 1996,
   "nl_en_verschil": 20,
-  "publicaties": 895,
+  "publicaties": 901,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
-  "zonder_abstract": 287,
+  "zonder_abstract": 293,
   "regels": 317,
-  "regels_geen_abstract": 56,
+  "regels_geen_abstract": 58,
   "regels_bron_onbekend": 87,
-  "regels_zonder_getal": 16,
-  "regels_geverifieerd": 113,
+  "regels_zonder_getal": 15,
+  "regels_geverifieerd": 112,
   "regels_niet_herleid": 45
  },
  "bevindingen": [
@@ -451,10 +451,9 @@
   {
    "soort": "nl_en_getal",
    "kaart": "hcc-ablatie",
-   "veld": "results[15]",
+   "veld": "results[14]",
    "alleen_nl": [],
    "alleen_en": [
-    "2",
     "5"
    ]
   },
@@ -566,7 +565,7 @@
   {
    "soort": "regel_getal",
    "kaart": "hcc-ablatie",
-   "veld": "results[4]",
+   "veld": "results[3]",
    "id": "8c23f0e378",
    "bron": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocell",
    "url": "https://doi.org/10.1200/JCO-26-01003",
@@ -579,21 +578,21 @@
   {
    "soort": "regel_zonder_bron",
    "kaart": "hcc-ablatie",
-   "veld": "results[6]",
+   "veld": "results[5]",
    "id": "ed92276be3",
    "tekst": "Thermale ablatie tegen SBRT bij onbehandeld HCC zonder vaatinvasie (retrospectief, multicentrisch in de Verenigde Staten, 642 patienten met 786 laesies, mediane"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "hcc-ablatie",
-   "veld": "results[7]",
+   "veld": "results[6]",
    "id": "79e5196a23",
    "tekst": "IRE tegen SBRT bij een solitair HCC tot 5 cm (retrospectieve studie in vijf centra, 315 patienten, propensity-matching): minder lokaal recidief na 3 jaar na IRE"
   },
   {
    "soort": "regel_zonder_bron",
    "kaart": "hcc-ablatie",
-   "veld": "results[13]",
+   "veld": "results[12]",
    "id": "da2429a754",
    "tekst": "Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%"
   },

@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 743,
+  "totaal": 742,
   "per_prioriteit": {
    "1": 1,
    "2": 476,
-   "3": 266
+   "3": 265
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
@@ -14,7 +14,7 @@
    "nl_en_verschil": 20,
    "belasting_invullen": 41,
    "bron_koppelen": 87,
-   "getal_toevoegen": 16,
+   "getal_toevoegen": 15,
    "verouderd": 4
   }
  },
@@ -251,7 +251,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel: ['75.8', '92.7'] staat niet in het abstract van 'Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocell'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
+   "veld": "results[3]",
    "url": "https://doi.org/10.1200/JCO-26-01003",
    "uitkomst": "8c23f0e378"
   },
@@ -5782,12 +5782,12 @@
    "veld": "core[3]"
   },
   {
-   "id": "81ccd6d54d",
+   "id": "3f2073ba08",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "hcc-ablatie",
-   "wat": "results[15]: getallen verschillen tussen NL [] en EN ['2', '5'].",
-   "veld": "results[15]"
+   "wat": "results[14]: getallen verschillen tussen NL [] en EN ['5'].",
+   "veld": "results[14]"
   },
   {
    "id": "508ad19b56",
@@ -6442,7 +6442,7 @@
    "soort": "bron_koppelen",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Thermale ablatie tegen SBRT bij onbehandeld HCC zonder vaatinvasie (retrospectief, multicentrisch in de Verenigde Staten, 642 patienten met 786 laesies, mediane",
-   "veld": "results[6]"
+   "veld": "results[5]"
   },
   {
    "id": "767b748dad",
@@ -6450,7 +6450,7 @@
    "soort": "bron_koppelen",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: IRE tegen SBRT bij een solitair HCC tot 5 cm (retrospectieve studie in vijf centra, 315 patienten, propensity-matching): minder lokaal recidief na 3 jaar na IRE",
-   "veld": "results[7]"
+   "veld": "results[6]"
   },
   {
    "id": "bb8a79e6ea",
@@ -6458,7 +6458,7 @@
    "soort": "bron_koppelen",
    "kaart": "hcc-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave tegen resectie binnen Milaan (retrospectieve multicentrische studie, 668 patienten, propensity-matching): gelijke 5-jaarsoverleving (66,9% tegen 70,1%",
-   "veld": "results[13]"
+   "veld": "results[12]"
   },
   {
    "id": "3433741134",
@@ -7977,14 +7977,6 @@
    "kaart": "ect",
    "wat": "Resultaatregel zonder getal: Snelle pijn- en symptoomverlichting met een gunstig veiligheidsprofiel.",
    "veld": "results[5]"
-  },
-  {
-   "id": "9cfed36d10",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel zonder getal: Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018).",
-   "veld": "results[1]"
   },
   {
    "id": "5c3f2efb55",
