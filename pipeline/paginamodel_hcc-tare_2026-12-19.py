@@ -246,7 +246,7 @@ en['alts'] = [
 nl['date'] = 'Herzien: 19 dec 2026 · v1.1'
 en['date'] = 'Reviewed: 19 Dec 2026 · v1.1'
 c['bijgewerkt'] = DATUM
-sla('content.json', c, compact=True)
+sla('content.json', c)
 
 # ---------- vergelijkingen-correcties ----------
 vc = laad('pipeline/vergelijkingen-correcties.json')
