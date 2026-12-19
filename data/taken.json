@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 762,
+  "totaal": 750,
   "per_prioriteit": {
    "1": 1,
-   "2": 475,
-   "3": 286
+   "2": 476,
+   "3": 273
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 164,
+   "getal_herleiden": 165,
    "nl_en_verschil": 18,
    "belasting_invullen": 41,
-   "bron_koppelen": 104,
+   "bron_koppelen": 91,
    "getal_toevoegen": 19,
    "verouderd": 4
   }
@@ -116,34 +116,44 @@
    "uitkomst": "6ccdfac25f"
   },
   {
-   "id": "1a46c0c562",
+   "id": "eb28c81840",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "biopsie",
-   "wat": "Resultaatregel: ['91.2'] staat niet in het abstract van 'Factors associated with success of image-guided tumour biopsies: Results from a prospectiv'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
+   "wat": "Resultaatregel: ['98.2'] staat niet in het abstract van 'Optimising CT-guided biopsies of sclerotic bone lesions in cancer patients'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://link.springer.com/article/10.1007/s00330-022-09011-y",
+   "uitkomst": "668e3162c2"
+  },
+  {
+   "id": "426fe6a3ce",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "biopsie",
+   "wat": "Resultaatregel: ['89.5'] staat niet in het abstract van 'Factors associated with success of image-guided tumour biopsies: Results from a prospectiv'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
    "url": "https://doi.org/10.1016/j.ejca.2016.02.006",
-   "uitkomst": "bc3f8183ea"
+   "uitkomst": "4ae9d497c8"
   },
   {
-   "id": "4d0c2a5308",
+   "id": "39766977f1",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "biopsie",
-   "wat": "Resultaatregel: ['98'] staat niet in het abstract van 'Systematic Review and Meta-analysis on Renal Tumor Biopsy: Accuracy, Safety, and Impact on'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[13]",
-   "url": "https://doi.org/10.1016/j.eururo.2026.07.002",
-   "uitkomst": "8ce4b62ad2"
+   "wat": "Resultaatregel: ['0.02'] staat niet in het abstract van 'Incidence, timing, and risk factors of severe complications after percutaneous ultrasound-'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1186/s12880-026-02430-z",
+   "uitkomst": "5e64f27800"
   },
   {
-   "id": "ccec14948f",
+   "id": "2a03392ea4",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "biopsie",
    "wat": "Resultaatregel: ['13.7', '21.1'] staat niet in het abstract van 'Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[16]",
+   "veld": "results[5]",
    "url": "https://doi.org/10.1148/radiol.250415",
-   "uitkomst": "cada6dbd2d"
+   "uitkomst": "33536b3ebf"
   },
   {
    "id": "bed20c7966",
@@ -6199,110 +6209,6 @@
    "veld": "results[10]"
   },
   {
-   "id": "59bef845c3",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Diagnostische opbrengst per lokalisatie: lever 84% conclusief in een serie van 339 laesies met een niet-diagnostisch percentage van 4,6% in een grotere serie va",
-   "veld": "results[0]"
-  },
-  {
-   "id": "616b27312d",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij weke delen haalt een core-biopsie bijna hetzelfde als een incisiebiopsie: maligniteitsdetectie 96% tegen 100%, subtype 87% tegen 89% (p=0,52) en gradering 8",
-   "veld": "results[1]"
-  },
-  {
-   "id": "017541fa3a",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij bot voorspelt niet de naalddikte maar het volume de opbrengst: drie cores geven een odds ratio van 2,78 en een totale corelengte van 20 mm een odds ratio va",
-   "veld": "results[2]"
-  },
-  {
-   "id": "e377cf9c42",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Bij scleroserend bot zijn de oude cijfers achterhaald. De veelgeciteerde 57% komt uit 2008; moderne series komen op 74 tot 78%. Bepalend is de dichtheid: bij mi",
-   "veld": "results[3]"
-  },
-  {
-   "id": "374a06866c",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Nederlandse praktijkcijfers voor whole genome sequencing: succesvolle diagnostische rapportage bij 89% (793 van 888 monsters), met cytologie 57% tegen 91% voor ",
-   "veld": "results[5]"
-  },
-  {
-   "id": "fc65280f16",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Het aantal benodigde cores hangt af van de naald: met een 20 gauge-naald steeg de moleculaire adequaatheid van 69% naar 92% (p&lt;0,001) door tien passages te n",
-   "veld": "results[6]"
-  },
-  {
-   "id": "92f9f9b672",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Cores zijn onderling zeer wisselend: in 5090 cores uit 1149 biopsieën bevatte 55,8% van de biopsieën ten minste één inadequate core en 18,5% uitsluitend inadequ",
-   "veld": "results[7]"
-  },
-  {
-   "id": "a9f30c36d1",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Extra cores kosten geen extra complicaties: in 827 coaxiale longbiopsieën was er geen enkel verband tussen het aantal cores en pneumothorax (p=0,81), thoraxdrai",
-   "veld": "results[8]"
-  },
-  {
-   "id": "5328c95f6e",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties, long: gepoolde pneumothorax 25,9% met thoraxdrain bij 6,9% over 23.104 procedures; majeure complicaties 5,7% bij core-biopsie. In een landelijke d",
-   "veld": "results[9]"
-  },
-  {
-   "id": "e62a1e63ef",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties, lever: in een landelijke dataset van 12.117 biopsieën waren de totale complicaties 1,9%, majeure complicaties 1,6%, bloeding 1,4% en de mortalitei",
-   "veld": "results[10]"
-  },
-  {
-   "id": "6041a3a502",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Complicaties, nier: in een registry van 5235 biopsieën uit 176 centra waren de totale complicaties 5,04%, waarvan majeur 0,74%.",
-   "veld": "results[12]"
-  },
-  {
-   "id": "d968de6444",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Naaldtractzaaiing is kleiner dan de reputatie. Bij hepatocellulair carcinoom kwam de klassieke 2,7% uit een meta-analyse van praktijk van vóór 2008; een meta-an",
-   "veld": "results[14]"
-  },
-  {
-   "id": "f8defbad10",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "biopsie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: De uitzondering is echt: bij colorectale levermetastasen in operabele patiënten noemt CIRSE een zaaiingskans van 16 tot 19%, met invloed op de overleving. Daar ",
-   "veld": "results[15]"
-  },
-  {
    "id": "d6a5c3441d",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -7076,7 +6982,7 @@
    "soort": "getal_herleiden",
    "kaart": "biopsie",
    "wat": "Samenvatting van 'Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing ': ['0.03', '0.19', '0.29', '0.79'] (van 26) niet in het abstract.",
-   "veld": "latest[10]",
+   "veld": "latest[12]",
    "url": "https://doi.org/10.1148/radiol.250415"
   },
   {
@@ -7085,7 +6991,7 @@
    "soort": "getal_herleiden",
    "kaart": "biopsie",
    "wat": "Samenvatting van 'Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic': ['100', '21', '84', '96'] (van 14) niet in het abstract.",
-   "veld": "latest[12]",
+   "veld": "latest[14]",
    "url": "https://doi.org/10.1111/bju.70045"
   },
   {

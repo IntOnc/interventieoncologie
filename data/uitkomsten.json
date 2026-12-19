@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geverifieerd": 122,
-  "bron_onbekend": 104,
-  "niet_herleid": 46,
+  "geverifieerd": 123,
+  "bron_onbekend": 91,
+  "niet_herleid": 47,
   "zonder_getal": 19,
   "geen_abstract": 42
  },
@@ -8417,133 +8417,72 @@
    "status": "bron_onbekend"
   },
   {
-   "id": "6ccc9e8b73",
+   "id": "668e3162c2",
    "kaart": "biopsie",
    "regel": 0,
-   "tekst_nl": "Diagnostische opbrengst per lokalisatie: lever 84% conclusief in een serie van 339 laesies met een niet-diagnostisch percentage van 4,6% in een grotere serie van 938 biopten; long 82 tot 95%, met 94,1% diagnostisch in 827 coaxiale biopsieën bij een mediaan van 4 cores; bot 98,2% in 2321 biopten met een accuratesse van 97,6%; lymfeklier een gepoolde sensitiviteit voor lymfoom van 94% (95% BI 89-96) bij een specificiteit van 100%.",
-   "tekst_en": "Diagnostic yield by site: liver 84% conclusive in a series of 339 lesions with a non-diagnostic rate of 4.6% in a larger series of 938 biopsies; lung 82 to 95%, with 94.1% diagnostic across 827 coaxial biopsies at a median of 4 cores; bone 98.2% across 2321 biopsies with an accuracy of 97.6%; lymph node a pooled sensitivity for lymphoma of 94% (95% CI 89-96) at a specificity of 100%.",
+   "tekst_nl": "Diagnostische opbrengst: bot 98,2% in 2321 core-biopsieën, beter met drie cores (OR 2,78) en 20 mm totale corelengte (OR 4,16) (Winkler et al., Eur Radiol 2024); long 94,1% in 827 coaxiale biopsieën (Kim et al., Radiology 2024); niertumoren 90% in een meta-analyse van 103 studies (Mjaess et al., Eur Urol 2026); wekedelentumoren 88,5% conclusief bij 392 patiënten (Weigl et al., Cancers 2021). Bij scleroserend bot was 74% tumorpositief: 87% bij milde tegen 56% bij dichte sclerose (p=0,005; Donners et al., Eur Radiol 2022).",
+   "tekst_en": "Diagnostic yield: bone 98.2% in 2321 core biopsies, better with three cores (OR 2.78) and 20 mm total core length (OR 4.16) (Winkler et al., Eur Radiol 2024); lung 94.1% in 827 coaxial biopsies (Kim et al., Radiology 2024); renal tumours 90% in a meta-analysis of 103 studies (Mjaess et al., Eur Urol 2026); soft tissue tumours 88.5% conclusive in 392 patients (Weigl et al., Cancers 2021). In sclerotic bone 74% were tumour-positive: 87% with mild versus 56% with dense sclerosis (p=0.005; Donners et al., Eur Radiol 2022).",
    "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [
-    "84",
-    "82",
-    "95",
     "98.2"
    ],
    "getallen": [
-    "84",
-    "339",
-    "4.6",
-    "938",
-    "82",
-    "95",
-    "94.1",
-    "827",
-    "4",
     "98.2",
     "2321",
-    "97.6",
-    "94",
-    "95",
-    "89",
-    "96",
-    "100"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "2bbcc2362b",
-   "kaart": "biopsie",
-   "regel": 1,
-   "tekst_nl": "Bij weke delen haalt een core-biopsie bijna hetzelfde als een incisiebiopsie: maligniteitsdetectie 96% tegen 100%, subtype 87% tegen 89% (p=0,52) en gradering 87% tegen 84% (p=0,61), maar met een tijd tot het MDO van 8,4 tegen 15,6 dagen (p&lt;0,002).",
-   "tekst_en": "In soft tissue, core biopsy nearly matches incisional biopsy: malignancy detection 96% versus 100%, subtype 87% versus 89% (p=0.52) and grading 87% versus 84% (p=0.61), but with a time to tumour board of 8.4 versus 15.6 days (p&lt;0.002).",
-   "soort": "overig",
-   "tijdstip": [
-    "15,6 dagen"
-   ],
-   "kerngetallen": [
-    "96",
-    "100",
-    "8.4",
-    "15.6"
-   ],
-   "getallen": [
-    "96",
-    "100",
-    "87",
-    "89",
-    "0.52",
-    "87",
-    "84",
-    "0.61",
-    "8.4",
-    "15.6",
-    "0002"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "b34af95360",
-   "kaart": "biopsie",
-   "regel": 2,
-   "tekst_nl": "Bij bot voorspelt niet de naalddikte maar het volume de opbrengst: drie cores geven een odds ratio van 2,78 en een totale corelengte van 20 mm een odds ratio van 4,16 (beide p&lt;0,005). Naalddiameter had geen significant effect op de histologische diagnose (p=0,57).",
-   "tekst_en": "In bone it is not needle gauge but volume that predicts yield: three cores give an odds ratio of 2.78 and a total core length of 20 mm an odds ratio of 4.16 (both p&lt;0.005). Needle diameter had no significant effect on histological diagnosis (p=0.57).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
     "2.78",
     "20",
     "4.16",
-    "0005",
-    "0.57"
+    "94.1",
+    "827",
+    "90",
+    "103",
+    "88.5",
+    "392",
+    "74",
+    "87",
+    "56"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s00330-022-09011-y",
+    "url": "https://link.springer.com/article/10.1007/s00330-022-09011-y",
+    "titel": "Optimising CT-guided biopsies of sclerotic bone lesions in cancer patients",
+    "lijst": "core",
+    "opzet": null,
+    "n": null
+   },
+   "niet_in_abstract": [
+    "98.2"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "0c51139b41",
+   "id": "4ae9d497c8",
    "kaart": "biopsie",
-   "regel": 3,
-   "tekst_nl": "Bij scleroserend bot zijn de oude cijfers achterhaald. De veelgeciteerde 57% komt uit 2008; moderne series komen op 74 tot 78%. Bepalend is de dichtheid: bij milde sclerose (gemiddeld 244 HU) was 87% tumorpositief tegen 56% bij dichte sclerose (gemiddeld 622 HU), en NGS was haalbaar bij 73% van de prostaatkanker-botbiopten.",
-   "tekst_en": "In sclerotic bone the old figures are outdated. The widely cited 57% dates from 2008; modern series reach 74 to 78%. Density is what matters: with mild sclerosis (mean 244 HU) 87% were tumour-positive against 56% with dense sclerosis (mean 622 HU), and NGS was feasible in 73% of prostate cancer bone biopsies.",
-   "soort": "technisch",
+   "regel": 1,
+   "tekst_nl": "Moleculaire geschiktheid: een meta-analyse bij niet-kleincellig longcarcinoom geeft gepoold 89,5% (95% BI 84,3 tot 93,2), met een predictie-interval van 48,4 tot 98,7% (Eur J Radiol 2026). In de Nederlandse whole genome sequencing-praktijk slaagde 89% van 888 monsters, met cytologie 57% tegen 91% voor biopten en resectiepreparaten; 40% van de mislukkingen had minder dan 20% tumorcellen (Nature Medicine 2026). In MOSCATO-01 slaagde de moleculaire analyse bij 87% van 334 patiënten (Tacher et al., Eur J Cancer 2016).",
+   "tekst_en": "Molecular adequacy: a meta-analysis in non-small cell lung cancer gives a pooled 89.5% (95% CI 84.3 to 93.2), with a prediction interval of 48.4 to 98.7% (Eur J Radiol 2026). In Dutch whole genome sequencing practice 89% of 888 samples succeeded, with cytology at 57% versus 91% for biopsies and resection specimens; 40% of failures had fewer than 20% tumour cells (Nature Medicine 2026). In MOSCATO-01 molecular analysis succeeded in 87% of 334 patients (Tacher et al., Eur J Cancer 2016).",
+   "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [
-    "57",
-    "74",
-    "78"
+    "89.5",
+    "89"
    ],
    "getallen": [
+    "89.5",
+    "95",
+    "84.3",
+    "93.2",
+    "48.4",
+    "98.7",
+    "89",
+    "888",
     "57",
-    "74",
-    "78",
-    "244",
+    "91",
+    "40",
+    "20",
     "87",
-    "56",
-    "622",
-    "73"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "bc3f8183ea",
-   "kaart": "biopsie",
-   "regel": 4,
-   "tekst_nl": "Moleculaire adequaatheid is de nieuwe beperkende factor. In een gemengde serie van 153 patiënten was 69,9% van de biopten geschikt voor NGS, waarbij tweederde van de mislukkingen door onvoldoende DNA kwam en niet door onvoldoende weefsel. Met een gestandaardiseerd protocol bij longbiopsie steeg de moleculaire adequaatheid van 82,6% naar 91,2% zonder toename van complicaties. In de prospectieve MOSCATO-01-studie (334 patiënten met een beeldgeleide biopsie) slaagde de moleculaire analyse bij 87% en nam de tumorcellulariteit toe met het aantal monsters (p&lt;0,0001), terwijl de naalddikte er niet mee samenhing (Tacher et al., Eur J Cancer 2016).",
-   "tekst_en": "Molecular adequacy is the new limiting factor. In a mixed series of 153 patients, 69.9% of biopsies were adequate for NGS, with two thirds of failures caused by insufficient DNA rather than insufficient tissue. With a standardised lung biopsy protocol, molecular adequacy rose from 82.6% to 91.2% without any increase in complications. In the prospective MOSCATO-01 study (334 patients with an image-guided biopsy) molecular analysis succeeded in 87% and tumour cellularity increased with the number of samples (p&lt;0.0001), whereas needle size was not associated with it (Tacher et al., Eur J Cancer 2016).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "91.2"
-   ],
-   "getallen": [
-    "153",
-    "69.9",
-    "82.6",
-    "91.2",
-    "334",
-    "87",
-    "0.0001"
+    "334"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.ejca.2016.02.006",
@@ -8554,162 +8493,69 @@
     "n": 334
    },
    "niet_in_abstract": [
-    "91.2"
+    "89.5"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "0a48f264e3",
+   "id": "02c14652e6",
    "kaart": "biopsie",
-   "regel": 5,
-   "tekst_nl": "Nederlandse praktijkcijfers voor whole genome sequencing: succesvolle diagnostische rapportage bij 89% (793 van 888 monsters), met cytologie 57% tegen 91% voor biopten en resectiepreparaten; 40% van de mislukkingen had een tumorcelpercentage onder 20%. De mediane doorlooptijd was 6 werkdagen.",
-   "tekst_en": "Dutch real-world figures for whole genome sequencing: successful diagnostic reporting in 89% (793 of 888 samples), with cytology at 57% versus 91% for biopsies and resection specimens; 40% of failures had a tumour cell percentage below 20%. Median turnaround was 6 working days.",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [
-    "89",
-    "57",
-    "91"
-   ],
-   "getallen": [
-    "89",
-    "793",
-    "888",
-    "57",
-    "91",
-    "40",
-    "20",
-    "6"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "7de3285c9f",
-   "kaart": "biopsie",
-   "regel": 6,
-   "tekst_nl": "Het aantal benodigde cores hangt af van de naald: met een 20 gauge-naald steeg de moleculaire adequaatheid van 69% naar 92% (p&lt;0,001) door tien passages te nemen, terwijl een 16 gauge-naald in ex-vivo werk aan één passage genoeg had en 18 tot 20 gauge er twee tot vijf nodig had.",
-   "tekst_en": "The number of cores needed depends on the needle: with a 20 gauge needle, molecular adequacy rose from 69% to 92% (p&lt;0.001) by taking ten passes, while a 16 gauge needle needed one pass in ex vivo work and 18 to 20 gauge needed two to five.",
-   "soort": "overig",
+   "regel": 2,
+   "tekst_nl": "Meer monsters, meer tumor: in MOSCATO-01 nam de tumorcellulariteit toe met het aantal monsters (p&lt;0,0001) en hing ze niet samen met de naalddikte. Een protocol van tien passages met een 20 gauge-naald bracht de moleculaire geschiktheid van 69% naar 92% (p&lt;0,001; Hoang et al., CVIR 2018), en een gestandaardiseerde werkwijze bij longbiopsie gaf 91,2% tegen 82,6% zonder meer majeure complicaties (Marinelli et al., CVIR 2026). Bij 153 core-biopsieën voor sequencing kwam tweederde van de mislukkingen door te weinig DNA en niet door te weinig weefsel (PLOS ONE 2017), en in 5090 cores bevatte 55,8% van de biopsieën ten minste één ongeschikte core (npj Precision Oncology 2021).",
+   "tekst_en": "More samples, more tumour: in MOSCATO-01 tumour cellularity increased with the number of samples (p&lt;0.0001) and was not associated with needle size. A protocol of ten passes with a 20 gauge needle raised molecular adequacy from 69% to 92% (p&lt;0.001; Hoang et al., CVIR 2018), and a standardised lung biopsy workflow gave 91.2% versus 82.6% without more major complications (Marinelli et al., CVIR 2026). In 153 core biopsies for sequencing, two thirds of failures were due to insufficient DNA rather than insufficient tissue (PLOS ONE 2017), and across 5090 cores 55.8% of biopsies contained at least one inadequate core (npj Precision Oncology 2021).",
+   "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
     "92"
    ],
    "getallen": [
+    "0.0001",
     "20",
     "69",
     "92",
     "0001",
-    "16",
-    "18",
-    "20"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "1fb914b6c3",
-   "kaart": "biopsie",
-   "regel": 7,
-   "tekst_nl": "Cores zijn onderling zeer wisselend: in 5090 cores uit 1149 biopsieën bevatte 55,8% van de biopsieën ten minste één inadequate core en 18,5% uitsluitend inadequate cores. Beoordeling van elke core afzonderlijk is daarom zinvoller dan een vast aantal afspreken.",
-   "tekst_en": "Cores vary greatly between themselves: across 5090 cores from 1149 biopsies, 55.8% of biopsies contained at least one inadequate core and 18.5% exclusively inadequate cores. Assessing each core individually is therefore more useful than agreeing a fixed number.",
-   "soort": "pijn",
-   "tijdstip": [],
-   "kerngetallen": [
-    "55.8",
-    "18.5"
-   ],
-   "getallen": [
+    "91.2",
+    "82.6",
+    "153",
     "5090",
-    "1149",
-    "55.8",
-    "18.5"
+    "55.8"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1016/j.ejrad.2026.113344",
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113344",
+    "titel": "Molecular adequacy of image-guided biopsy techniques in non-small cell lung cancer: a systematic review and meta-analysis",
+    "lijst": "latest",
+    "opzet": null,
+    "n": null
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "e5113ff525",
+   "id": "5e64f27800",
    "kaart": "biopsie",
-   "regel": 8,
-   "tekst_nl": "Extra cores kosten geen extra complicaties: in 827 coaxiale longbiopsieën was er geen enkel verband tussen het aantal cores en pneumothorax (p=0,81), thoraxdrain (p=0,26), bloeding (p=0,63) of hemoptoë (p=0,60). Wel is meer dan één pleurapunctie een sterke voorspeller van pneumothorax (OR 2,43).",
-   "tekst_en": "Extra cores cost no extra complications: in 827 coaxial lung biopsies there was no association between core number and pneumothorax (p=0.81), chest tube (p=0.26), haemorrhage (p=0.63) or haemoptysis (p=0.60). More than one pleural puncture, however, is a strong predictor of pneumothorax (OR 2.43).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
-    "827",
-    "0.81",
-    "0.26",
-    "0.63",
-    "0.6",
-    "2.43"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "1ba08626d8",
-   "kaart": "biopsie",
-   "regel": 9,
-   "tekst_nl": "Complicaties, long: gepoolde pneumothorax 25,9% met thoraxdrain bij 6,9% over 23.104 procedures; majeure complicaties 5,7% bij core-biopsie. In een landelijke dataset van 66.754 patiënten was ernstige pneumothorax die interventie vroeg 2,4%. Risicofactoren zijn het doorkruisen van een bulla (OR 6,13), emfyseem (OR 3,33) en meer dan één pleurapunctie (OR 2,43).",
-   "tekst_en": "Complications, lung: pooled pneumothorax 25.9% with chest drain in 6.9% across 23,104 procedures; major complications 5.7% with core biopsy. In a national dataset of 66,754 patients, severe pneumothorax requiring intervention was 2.4%. Risk factors include crossing a bulla (OR 6.13), emphysema (OR 3.33) and more than one pleural puncture (OR 2.43).",
+   "regel": 3,
+   "tekst_nl": "Complicaties: lever 1,9% in 12.117 biopsieën, met een mortaliteit van 0,02% en minder complicaties na echo- dan na CT-geleide biopsie (p&lt;0,001; Graf et al., PLOS ONE 2025). Long: majeure complicaties 5,7% bij core-biopsie in een meta-analyse van 8133 procedures (Heerink et al., Eur Radiol 2017); in 827 coaxiale longbiopsieën pneumothorax 20,7% en thoraxdrain 3,9%, zonder verband met het aantal cores (p=0,81 en p=0,26; Kim et al.). Nier 3%, met bloeding bij 1% (Mjaess et al.). Na echogeleide biopsie kwam bloeding van 1% of meer alleen voor na milt- (1,6%) en nierbiopsie (1,3%) (Weilert et al.).",
+   "tekst_en": "Complications: liver 1.9% in 12,117 biopsies, with mortality of 0.02% and fewer complications after ultrasound- than after CT-guided biopsy (p&lt;0.001; Graf et al., PLOS ONE 2025). Lung: major complications 5.7% for core biopsy in a meta-analysis of 8133 procedures (Heerink et al., Eur Radiol 2017); in 827 coaxial lung biopsies pneumothorax 20.7% and chest tube 3.9%, with no association with core number (p=0.81 and p=0.26; Kim et al.). Kidney 3%, with bleeding in 1% (Mjaess et al.). After ultrasound-guided biopsy, bleeding of 1% or more occurred only after spleen (1.6%) and kidney biopsy (1.3%) (Weilert et al.).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
-    "25.9",
-    "6.9",
-    "2.4"
-   ],
-   "getallen": [
-    "25.9",
-    "6.9",
-    "23104",
-    "5.7",
-    "66754",
-    "2.4",
-    "6.13",
-    "3.33",
-    "2.43"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "fabfe7fac1",
-   "kaart": "biopsie",
-   "regel": 10,
-   "tekst_nl": "Complicaties, lever: in een landelijke dataset van 12.117 biopsieën waren de totale complicaties 1,9%, majeure complicaties 1,6%, bloeding 1,4% en de mortaliteit 0,02% (3 sterfgevallen, alle door massale intraperitoneale bloeding). Echogeleide biopsie gaf minder complicaties dan CT-geleide (p&lt;0,001).",
-   "tekst_en": "Complications, liver: in a national dataset of 12,117 biopsies, overall complications were 1.9%, major complications 1.6%, bleeding 1.4% and mortality 0.02% (3 deaths, all from massive intraperitoneal bleeding). Ultrasound guidance gave fewer complications than CT guidance (p&lt;0.001).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "1.9",
     "0.02"
    ],
    "getallen": [
-    "12117",
     "1.9",
-    "1.6",
-    "1.4",
+    "12117",
     "0.02",
+    "0001",
+    "5.7",
+    "8133",
+    "827",
+    "20.7",
+    "3.9",
+    "0.81",
+    "0.26",
     "3",
-    "0001"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "274452b791",
-   "kaart": "biopsie",
-   "regel": 11,
-   "tekst_nl": "Complicaties, echogeleide biopsie van thoracale en abdominale tumoren: in 7494 patienten uit één centrum waren ernstige complicaties 0,39%, 90% door bloeding en zonder sterfte. De meeste traden op binnen 6 tot 24 uur, en bloeding van 1% of meer kwam alleen voor na milt- (1,6%) en nierbiopsie (1,3%) (Weilert et al., BMC Med Imaging 2026).",
-   "tekst_en": "Complications, ultrasound-guided biopsy of thoracic and abdominal tumours: in 7494 patients from one centre serious adverse events occurred in 0.39%, 90% bleeding-related and without deaths. Most occurred within 6 to 24 hours, and bleeding of 1% or more occurred only after spleen (1.6%) and kidney biopsy (1.3%) (Weilert et al., BMC Med Imaging 2026).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "0.39"
-   ],
-   "getallen": [
-    "7494",
-    "0.39",
-    "90",
-    "6",
-    "24",
+    "1",
     "1",
     "1.6",
     "1.3"
@@ -8722,132 +8568,62 @@
     "opzet": "retro",
     "n": 7494
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "0.02"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "691532d6b4",
+   "id": "9d672e43e2",
    "kaart": "biopsie",
-   "regel": 12,
-   "tekst_nl": "Complicaties, nier: in een registry van 5235 biopsieën uit 176 centra waren de totale complicaties 5,04%, waarvan majeur 0,74%.",
-   "tekst_en": "Complications, kidney: in a registry of 5235 biopsies from 176 centres, overall complications were 5.04%, of which major 0.74%.",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "5.04",
-    "0.74"
-   ],
-   "getallen": [
-    "5235",
-    "176",
-    "5.04",
-    "0.74"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "8ce4b62ad2",
-   "kaart": "biopsie",
-   "regel": 13,
-   "tekst_nl": "Nier: core-biopsie had in een systematische review van 21 cohorten (1735 patienten) een sensitiviteit voor maligniteit van 98% en een specificiteit van 94%, met 8% niet-diagnostisch bij de eerste poging en een exacte concordantie van de graad van slechts 60% (Stokes et al., BJU Int 2025). Preoperatieve biopsie bij cT1 niercelcarcinoom ging in een gematchte studie (386 tegen 772 patienten, mediane follow-up 58 maanden) niet samen met meer recidief: 5-jaars recidiefvrije overleving 96,7% tegen 97,8% (HR 0,71; p=0,35) (Yoo et al., Ann Surg Oncol 2026). Een grotere meta-analyse van 103 overwegend retrospectieve studies vond een diagnostische opbrengst van 90%, een sensitiviteit van 99% en een specificiteit van 85%, 3% complicaties met bloeding bij 1% (twee patiënten met embolisatie) en een beleidswijziging na de biopsie bij 39% (Mjaess et al., Eur Urol 2026).",
-   "tekst_en": "Kidney: in a systematic review of 21 cohorts (1735 patients) core biopsy had a sensitivity for malignancy of 98% and a specificity of 94%, with 8% non-diagnostic at the first attempt and exact grade concordance of only 60% (Stokes et al., BJU Int 2025). Preoperative biopsy in cT1 renal cell carcinoma was not associated with more recurrence in a matched study (386 versus 772 patients, median follow-up 58 months): 5-year recurrence-free survival 96.7% versus 97.8% (HR 0.71; p=0.35) (Yoo et al., Ann Surg Oncol 2026). A larger meta-analysis of 103 mostly retrospective studies found a diagnostic yield of 90%, a sensitivity of 99% and a specificity of 85%, 3% complications with bleeding in 1% (two patients needing embolisation) and a change in management after biopsy in 39% (Mjaess et al., Eur Urol 2026).",
-   "soort": "veiligheid",
+   "regel": 4,
+   "tekst_nl": "Naaldtractzaaiing: bij leverlaesies gepoold 1% (95% BI 0 tot 2) in een meta-analyse van 23 studies met 8857 patiënten, overwegend met coaxiale techniek (BJS Open 2024). Bij niertumoren gepoold 0% (Mjaess et al.), en bij cT1-niercelcarcinoom in een gematchte studie geen verschil in 5-jaars recidiefvrije overleving na biopsie: 96,7% tegen 97,8% (HR 0,71; p=0,35; Yoo et al., Ann Surg Oncol 2026). CIRSE noemt onder 0,01% bij niercelcarcinoom en 0,061% bij long, maar 16 tot 19% bij colorectale levermetastasen in operabele patiënten.",
+   "tekst_en": "Needle tract seeding: in liver lesions a pooled 1% (95% CI 0 to 2) in a meta-analysis of 23 studies with 8857 patients, mostly with coaxial technique (BJS Open 2024). In renal tumours a pooled 0% (Mjaess et al.), and in cT1 renal cell carcinoma a matched study found no difference in 5-year recurrence-free survival after biopsy: 96.7% versus 97.8% (HR 0.71; p=0.35; Yoo et al., Ann Surg Oncol 2026). CIRSE cites below 0.01% in renal cell carcinoma and 0.061% in lung, but 16 to 19% in colorectal liver metastases in operable patients.",
+   "soort": "lokale_controle",
    "tijdstip": [
-    "58 maanden",
     "5-jaars"
    ],
    "kerngetallen": [
-    "98",
-    "3"
+    "1"
    ],
    "getallen": [
-    "21",
-    "1735",
-    "98",
-    "94",
-    "8",
-    "60",
-    "386",
-    "772",
-    "58",
+    "1",
+    "95",
+    "0",
+    "2",
+    "23",
+    "8857",
+    "0",
     "5",
     "96.7",
     "97.8",
     "0.71",
     "0.35",
-    "103",
-    "90",
-    "99",
-    "85",
-    "3",
-    "1",
-    "39"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1016/j.eururo.2026.07.002",
-    "url": "https://doi.org/10.1016/j.eururo.2026.07.002",
-    "titel": "Systematic Review and Meta-analysis on Renal Tumor Biopsy: Accuracy, Safety, and Impact on Clinical Decision-making",
-    "lijst": "latest",
-    "opzet": "meta",
-    "n": null
-   },
-   "niet_in_abstract": [
-    "98"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "ea70c3d36d",
-   "kaart": "biopsie",
-   "regel": 14,
-   "tekst_nl": "Naaldtractzaaiing is kleiner dan de reputatie. Bij hepatocellulair carcinoom kwam de klassieke 2,7% uit een meta-analyse van praktijk van vóór 2008; een meta-analyse uit 2024 over 8857 patiënten met overwegend coaxiale techniek komt op 1%. Bij niercelcarcinoom is de kans onder 0,01% (1 op 5228 over 57 studies), bij long 0,061% en bij pancreas (endoscopisch) 0,3% zonder verschil in peritoneale disseminatie tegenover niet-gebiopteerde patiënten. Bij mesothelioom is beeldgeleide biopsie juist veiliger dan chirurgische (4% tegen 22%).",
-   "tekst_en": "Needle tract seeding is smaller than its reputation. In hepatocellular carcinoma the classic 2.7% came from a meta-analysis of pre-2008 practice; a 2024 meta-analysis of 8857 patients using predominantly coaxial technique reports 1%. In renal cell carcinoma the rate is below 0.01% (1 in 5228 across 57 studies), in lung 0.061% and in pancreas (endoscopic) 0.3% with no difference in peritoneal dissemination against non-sampled patients. In mesothelioma, image-guided biopsy is in fact safer than surgical biopsy (4% versus 22%).",
-   "soort": "overig",
-   "tijdstip": [],
-   "kerngetallen": [
-    "1",
     "0.01",
-    "0061"
-   ],
-   "getallen": [
-    "2.7",
-    "8857",
-    "1",
-    "0.01",
-    "1",
-    "5228",
-    "57",
     "0061",
-    "0.3",
-    "4",
-    "22"
-   ],
-   "status": "bron_onbekend"
-  },
-  {
-   "id": "60f4b7f99a",
-   "kaart": "biopsie",
-   "regel": 15,
-   "tekst_nl": "De uitzondering is echt: bij colorectale levermetastasen in operabele patiënten noemt CIRSE een zaaiingskans van 16 tot 19%, met invloed op de overleving. Daar is de afweging wezenlijk anders.",
-   "tekst_en": "The exception is genuine: in colorectal liver metastases in operable patients, CIRSE cites a seeding rate of 16 to 19%, with an impact on survival. There the balance is materially different.",
-   "soort": "overleving",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [
     "16",
     "19"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1245/s10434-026-19195-y",
+    "url": "https://doi.org/10.1245/s10434-026-19195-y",
+    "titel": "Percutaneous Biopsy and Recurrence Risk in Stage 1 Renal Cancer: A Propensity Score-Matched Cohort Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 1158
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
-   "id": "cada6dbd2d",
+   "id": "33536b3ebf",
    "kaart": "biopsie",
-   "regel": 16,
-   "tekst_nl": "Het bewijs over recidief na transthoracale naaldbiopsie bij vroeg longcarcinoom is observationeel en niet eenduidig, maar nieuwere studies wijzen op een hoger risico, vooral bij subpleurale tumoren. Een meta-analyse van 8 cohortstudies (2760 patienten) vond over het geheel geen hoger risico op recidief, wel op pleuraal recidief bij subpleurale laesies (Li et al., BMC Pulm Med 2020). Een nieuwere meta-analyse van 8 cohorten (3531 patienten) vond na biopsie meer pleuraal recidief (RR 2,15; 95%-BI 1,17 tot 3,94), vooral bij subpleurale laesies (RR 5,05), maar de gecorrigeerde schattingen waren onnauwkeurig (HR 2,26; 95%-BI 0,59 tot 8,68) (Xu et al., J Thorac Dis 2026). Een gematchte retrospectieve studie (416 tegen 416 patienten na lobectomie) vond na biopsie een 5-jaars cumulatieve incidentie van recidief van 21,1% versus 13,7% (SHR 1,851; p<0,001) (Ann Surg Oncol 2026). Na sublobaire resectie (1144 gematchte patienten) was vooral locoregionaal recidief verhoogd (HR 2,32; p=0,008), zonder verschil in pleuraal recidief (p=0,79) of overleving (HR 1,27; p=0,19) (Ahn et al., Radiology 2025).",
-   "tekst_en": "Evidence on recurrence after transthoracic needle biopsy in early lung cancer is observational and not uniform, but newer studies point to a higher risk, especially in subpleural tumours. A meta-analysis of 8 cohort studies (2760 patients) found no overall increase in recurrence, but a higher risk of pleural recurrence for subpleural lesions (Li et al., BMC Pulm Med 2020). A newer meta-analysis of 8 cohorts (3531 patients) found more pleural recurrence after biopsy (RR 2.15; 95% CI 1.17 to 3.94), especially in subpleural lesions (RR 5.05), but the adjusted estimates were imprecise (HR 2.26; 95% CI 0.59 to 8.68) (Xu et al., J Thorac Dis 2026). A matched retrospective study (416 versus 416 patients after lobectomy) found a 5-year cumulative incidence of recurrence of 21.1% versus 13.7% after biopsy (SHR 1.851; p<0.001) (Ann Surg Oncol 2026). After sublobar resection (1144 matched patients) mainly local-regional recurrence was increased (HR 2.32; p=0.008), with no difference in pleural recurrence (p=0.79) or survival (HR 1.27; p=0.19) (Ahn et al., Radiology 2025).",
+   "regel": 5,
+   "tekst_nl": "Recidief na longbiopsie bij vroeg longcarcinoom: het bewijs is observationeel en niet eenduidig. Een meta-analyse van 8 cohorten (2760 patiënten) vond geen hoger totaal recidief, wel meer pleuraal recidief bij subpleurale laesies (Li et al., BMC Pulm Med 2020); een nieuwere (8 cohorten, 3531 patiënten) meer pleuraal recidief (RR 2,15; 95% BI 1,17 tot 3,94), vooral subpleuraal (RR 5,05), maar met onnauwkeurige gecorrigeerde schattingen (HR 2,26; 95% BI 0,59 tot 8,68; Xu et al., J Thorac Dis 2026). Gematchte studies vonden na biopsie meer recidief na lobectomie (5 jaar 21,1% tegen 13,7%; SHR 1,851; p&lt;0,001; 416 tegen 416 patiënten) en meer locoregionaal recidief na sublobaire resectie (HR 2,32; p=0,008), zonder verschil in overleving (HR 1,27; p=0,19; Ahn et al., Radiology 2025).",
+   "tekst_en": "Recurrence after lung biopsy in early lung cancer: the evidence is observational and inconsistent. A meta-analysis of 8 cohorts (2760 patients) found no higher overall recurrence, but more pleural recurrence in subpleural lesions (Li et al., BMC Pulm Med 2020); a newer one (8 cohorts, 3531 patients) found more pleural recurrence (RR 2.15; 95% CI 1.17 to 3.94), especially subpleural (RR 5.05), but with imprecise adjusted estimates (HR 2.26; 95% CI 0.59 to 8.68; Xu et al., J Thorac Dis 2026). Matched studies found more recurrence after biopsy following lobectomy (5 years 21.1% versus 13.7%; SHR 1.851; p&lt;0.001; 416 versus 416 patients) and more local-regional recurrence after sublobar resection (HR 2.32; p=0.008), with no difference in survival (HR 1.27; p=0.19; Ahn et al., Radiology 2025).",
    "soort": "lokale_controle",
    "tijdstip": [
-    "5-jaars"
+    "5 jaar"
    ],
    "kerngetallen": [
     "21.1",
@@ -8867,19 +8643,15 @@
     "95",
     "0.59",
     "8.68",
-    "416",
-    "416",
     "5",
     "21.1",
     "13.7",
     "1851",
     "0001",
-    "1144",
+    "416",
+    "416",
     "2.32",
-    "0008",
-    "0.79",
-    "1.27",
-    "0.19"
+    "0008"
    ],
    "bron": {
     "sleutel": "doi.org/10.1148/radiol.250415",

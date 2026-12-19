@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1896,
+  "paren": 1884,
   "nl_en_verschil": 18,
-  "publicaties": 756,
+  "publicaties": 758,
   "getallen_samenvatting": 6603,
   "niet_herleid_samenvatting": 660,
-  "zonder_abstract": 148,
-  "regels": 333,
-  "regels_geverifieerd": 122,
-  "regels_bron_onbekend": 104,
-  "regels_niet_herleid": 46,
+  "zonder_abstract": 150,
+  "regels": 322,
+  "regels_geverifieerd": 123,
+  "regels_bron_onbekend": 91,
+  "regels_niet_herleid": 47,
   "regels_zonder_getal": 19,
   "regels_geen_abstract": 42
  },
@@ -2673,7 +2673,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "biopsie",
-   "veld": "latest[10]",
+   "veld": "latest[12]",
    "titel": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing ",
    "url": "https://doi.org/10.1148/radiol.250415",
    "niet_in_abstract": [
@@ -2687,7 +2687,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "biopsie",
-   "veld": "latest[12]",
+   "veld": "latest[14]",
    "titel": "Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic",
    "url": "https://doi.org/10.1111/bju.70045",
    "niet_in_abstract": [
@@ -2699,132 +2699,53 @@
    "van": 14
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[0]",
-   "id": "6ccc9e8b73",
-   "tekst": "Diagnostische opbrengst per lokalisatie: lever 84% conclusief in een serie van 339 laesies met een niet-diagnostisch percentage van 4,6% in een grotere serie va"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[1]",
-   "id": "2bbcc2362b",
-   "tekst": "Bij weke delen haalt een core-biopsie bijna hetzelfde als een incisiebiopsie: maligniteitsdetectie 96% tegen 100%, subtype 87% tegen 89% (p=0,52) en gradering 8"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[2]",
-   "id": "b34af95360",
-   "tekst": "Bij bot voorspelt niet de naalddikte maar het volume de opbrengst: drie cores geven een odds ratio van 2,78 en een totale corelengte van 20 mm een odds ratio va"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[3]",
-   "id": "0c51139b41",
-   "tekst": "Bij scleroserend bot zijn de oude cijfers achterhaald. De veelgeciteerde 57% komt uit 2008; moderne series komen op 74 tot 78%. Bepalend is de dichtheid: bij mi"
+   "id": "668e3162c2",
+   "bron": "Optimising CT-guided biopsies of sclerotic bone lesions in cancer patients",
+   "url": "https://link.springer.com/article/10.1007/s00330-022-09011-y",
+   "niet_in_abstract": [
+    "98.2"
+   ],
+   "tekst": "Diagnostische opbrengst: bot 98,2% in 2321 core-biopsieën, beter met drie cores (OR 2,78) en 20 mm totale corelengte (OR 4,16) (Winkler et al., Eur Radiol 2024); long 94,1% in 827 coaxiale biopsieën ("
   },
   {
    "soort": "regel_getal",
    "kaart": "biopsie",
-   "veld": "results[4]",
-   "id": "bc3f8183ea",
+   "veld": "results[1]",
+   "id": "4ae9d497c8",
    "bron": "Factors associated with success of image-guided tumour biopsies: Results from a prospectiv",
    "url": "https://doi.org/10.1016/j.ejca.2016.02.006",
    "niet_in_abstract": [
-    "91.2"
+    "89.5"
    ],
-   "tekst": "Moleculaire adequaatheid is de nieuwe beperkende factor. In een gemengde serie van 153 patiënten was 69,9% van de biopten geschikt voor NGS, waarbij tweederde van de mislukkingen door onvoldoende DNA "
+   "tekst": "Moleculaire geschiktheid: een meta-analyse bij niet-kleincellig longcarcinoom geeft gepoold 89,5% (95% BI 84,3 tot 93,2), met een predictie-interval van 48,4 tot 98,7% (Eur J Radiol 2026). In de Neder"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
+   "kaart": "biopsie",
+   "veld": "results[3]",
+   "id": "5e64f27800",
+   "bron": "Incidence, timing, and risk factors of severe complications after percutaneous ultrasound-",
+   "url": "https://doi.org/10.1186/s12880-026-02430-z",
+   "niet_in_abstract": [
+    "0.02"
+   ],
+   "tekst": "Complicaties: lever 1,9% in 12.117 biopsieën, met een mortaliteit van 0,02% en minder complicaties na echo- dan na CT-geleide biopsie (p&lt;0,001; Graf et al., PLOS ONE 2025). Long: majeure complicati"
+  },
+  {
+   "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[5]",
-   "id": "0a48f264e3",
-   "tekst": "Nederlandse praktijkcijfers voor whole genome sequencing: succesvolle diagnostische rapportage bij 89% (793 van 888 monsters), met cytologie 57% tegen 91% voor "
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[6]",
-   "id": "7de3285c9f",
-   "tekst": "Het aantal benodigde cores hangt af van de naald: met een 20 gauge-naald steeg de moleculaire adequaatheid van 69% naar 92% (p&lt;0,001) door tien passages te n"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[7]",
-   "id": "1fb914b6c3",
-   "tekst": "Cores zijn onderling zeer wisselend: in 5090 cores uit 1149 biopsieën bevatte 55,8% van de biopsieën ten minste één inadequate core en 18,5% uitsluitend inadequ"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[8]",
-   "id": "e5113ff525",
-   "tekst": "Extra cores kosten geen extra complicaties: in 827 coaxiale longbiopsieën was er geen enkel verband tussen het aantal cores en pneumothorax (p=0,81), thoraxdrai"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[9]",
-   "id": "1ba08626d8",
-   "tekst": "Complicaties, long: gepoolde pneumothorax 25,9% met thoraxdrain bij 6,9% over 23.104 procedures; majeure complicaties 5,7% bij core-biopsie. In een landelijke d"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[10]",
-   "id": "fabfe7fac1",
-   "tekst": "Complicaties, lever: in een landelijke dataset van 12.117 biopsieën waren de totale complicaties 1,9%, majeure complicaties 1,6%, bloeding 1,4% en de mortalitei"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[12]",
-   "id": "691532d6b4",
-   "tekst": "Complicaties, nier: in een registry van 5235 biopsieën uit 176 centra waren de totale complicaties 5,04%, waarvan majeur 0,74%."
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "biopsie",
-   "veld": "results[13]",
-   "id": "8ce4b62ad2",
-   "bron": "Systematic Review and Meta-analysis on Renal Tumor Biopsy: Accuracy, Safety, and Impact on",
-   "url": "https://doi.org/10.1016/j.eururo.2026.07.002",
-   "niet_in_abstract": [
-    "98"
-   ],
-   "tekst": "Nier: core-biopsie had in een systematische review van 21 cohorten (1735 patienten) een sensitiviteit voor maligniteit van 98% en een specificiteit van 94%, met 8% niet-diagnostisch bij de eerste pogi"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[14]",
-   "id": "ea70c3d36d",
-   "tekst": "Naaldtractzaaiing is kleiner dan de reputatie. Bij hepatocellulair carcinoom kwam de klassieke 2,7% uit een meta-analyse van praktijk van vóór 2008; een meta-an"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "biopsie",
-   "veld": "results[15]",
-   "id": "60f4b7f99a",
-   "tekst": "De uitzondering is echt: bij colorectale levermetastasen in operabele patiënten noemt CIRSE een zaaiingskans van 16 tot 19%, met invloed op de overleving. Daar "
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "biopsie",
-   "veld": "results[16]",
-   "id": "cada6dbd2d",
+   "id": "33536b3ebf",
    "bron": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing ",
    "url": "https://doi.org/10.1148/radiol.250415",
    "niet_in_abstract": [
     "13.7",
     "21.1"
    ],
-   "tekst": "Het bewijs over recidief na transthoracale naaldbiopsie bij vroeg longcarcinoom is observationeel en niet eenduidig, maar nieuwere studies wijzen op een hoger risico, vooral bij subpleurale tumoren. E"
+   "tekst": "Recidief na longbiopsie bij vroeg longcarcinoom: het bewijs is observationeel en niet eenduidig. Een meta-analyse van 8 cohorten (2760 patiënten) vond geen hoger totaal recidief, wel meer pleuraal rec"
   },
   {
    "soort": "samenvatting_getal",
