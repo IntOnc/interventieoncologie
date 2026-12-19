@@ -3,6 +3,86 @@
  "regels": [
   {
    "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "crit",
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "A prospective randomized study comparing radiofrequency ablation and hepatic resection for hepatocellular carcinoma",
+     "bron": "https://doi.org/10.4174/astr.2018.94.2.74"
+    },
+    {
+     "wat": "Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Localized Hepatocellular Carcinoma in Nonsurgically Managed Patients: Analysis of the National Cancer Database",
+     "bron": "https://doi.org/10.1200/jco.2017.75.3228"
+    },
+    {
+     "wat": "Microwave vs radiofrequency ablation for hepatocellular carcinoma within the Milan criteria: a propensity score analysis",
+     "bron": "https://doi.org/10.1111/apt.14929"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van ≤3 cm en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022). • Het verschil met resectie is het kleinst bij tumoren ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); een oudere meta-analyse van 32 studies vond ook daar een hogere sterfte na RFA (HR 1,61; Fan et al., Medicine 2020). Ook een gewogen cohort met lange follow-up vond dat (aHR 1,29; Chu et al., Liver Int 2019). • Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij 70-plussers wezen Europese gematchte cohorten wel op langere overleving na resectie (Conticchio et al., World J Gastroenterol 2021) en een Japans landelijk cohort bij 75-plussers (HR 1,57; Kaibori et al., Ann Surg 2019), een Koreaans cohort niet (Kim et al., Dig Dis Sci 2024).",
+      "en": "Early HCC (BCLC 0/A): up to three tumours of ≤3 cm and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022). • The difference with resection is smallest for tumours ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026); an earlier meta-analysis of 32 studies still found higher mortality after RFA in that group (HR 1.61; Fan et al., Medicine 2020). A weighted cohort with long follow-up found the same (aHR 1.29; Chu et al., Liver Int 2019). • Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In patients over 70, matched European cohorts did point to longer survival after resection (Conticchio et al., World J Gastroenterol 2021), as did a Japanese nationwide cohort aged 75 or older (HR 1.57; Kaibori et al., Ann Surg 2019); a Korean cohort did not (Kim et al., Dig Dis Sci 2024)."
+     },
+     "nieuw": {
+      "nl": "Vroeg HCC (BCLC 0/A): hoogstens drie tumoren van ≤3 cm en een Child-Pugh-score tot 7, zoals in SURF (Takayama et al., Liver Cancer 2022). • Het verschil met resectie is het kleinst bij tumoren ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026), al vonden een meta-analyse (HR 1,61; Fan et al., Medicine 2020) en een gewogen cohort (aHR 1,29; Chu et al., Liver Int 2019) ook daar een hogere sterfte na RFA. • Ablatie ligt meer voor de hand bij cirrose, portale hypertensie, beperkte leverfunctie of hogere leeftijd; bespreking in een MDO (NL-richtlijn 2024). Bij ouderen wezen gematchte cohorten wel op langere overleving na resectie (Conticchio et al., World J Gastroenterol 2021; HR 1,57; Kaibori et al., Ann Surg 2019), een Koreaans cohort niet (Kim et al., Dig Dis Sci 2024).",
+      "en": "Early HCC (BCLC 0/A): up to three tumours of ≤3 cm and a Child-Pugh score up to 7, as in SURF (Takayama et al., Liver Cancer 2022). • The difference with resection is smallest for tumours ≤2 cm (Lin et al., Eur J Surg Oncol 2026; Dai et al., Syst Rev 2026), although a meta-analysis (HR 1.61; Fan et al., Medicine 2020) and a weighted cohort (aHR 1.29; Chu et al., Liver Int 2019) still found higher mortality after RFA in that group. • Ablation is the more obvious choice with cirrhosis, portal hypertension, limited liver function or older age; discussion in a multidisciplinary team meeting (Dutch guideline 2024). In older patients matched cohorts did point to longer survival after resection (Conticchio et al., World J Gastroenterol 2021; HR 1.57; Kaibori et al., Ann Surg 2019); a Korean cohort did not (Kim et al., Dig Dis Sci 2024)."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Veiligheid: in een meta-analyse van 49 prospectieve studies (4149 patiënten, RFA of microwave) majeure complicaties bij 3,0% (95% BI 2,50 tot 3,67) en procedure-gerelateerde sterfte binnen 90 dagen bij 1 van 4149 patiënten (Doppelt et al., Radiology 2026). • Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% bij een perivasculaire tegen een niet-perivasculaire tumor (pNo-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); in een gerandomiseerde trial vaker een voldoende marge dan met conventionele RFA (95% versus 78,1%; Park et al., Liver Cancer 2021). • IRE bij een ligging ongeschikt voor thermale ablatie: lokale-tumorprogressievrije overleving na 2 jaar 73,7%, complicaties 10,7% (54 patiënten; Peddu et al., CVIR Oncology 2025). • Na downstaging met TACE naar BCLC A: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022); na RFA, bij downstaging tot binnen Milaan, 66% versus 69% (p=0,74; Shi et al., Radiology 2019).",
+      "en": "Safety: in a meta-analysis of 49 prospective studies (4149 patients, RFA or microwave) major complications in 3.0% (95% CI 2.50 to 3.67) and procedure-related death within 90 days in 1 of 4149 patients (Doppelt et al., Radiology 2026). • Location: local tumour progression at 5 years 28.6% versus 12.9% for a perivascular versus a non-perivascular tumour (pNo-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); in a randomised trial a sufficient margin more often than with conventional RFA (95% versus 78.1%; Park et al., Liver Cancer 2021). • IRE for a location unsuitable for thermal ablation: local tumour progression-free survival at 2 years 73.7%, complications 10.7% (54 patients; Peddu et al., CVIR Oncology 2025). • After downstaging with TACE to BCLC A: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022); after RFA, with downstaging to within Milan, 66% versus 69% (p=0.74; Shi et al., Radiology 2019)."
+     },
+     "nieuw": {
+      "nl": "Veiligheid: majeure complicaties 3,0% (95% BI 2,50 tot 3,67), procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026). • Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (pNo-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); vaker een voldoende marge dan conventionele RFA (95% versus 78,1%; RCT, Park et al., Liver Cancer 2021). • IRE bij een ligging ongeschikt voor thermale ablatie: lokale-tumorprogressievrije overleving na 2 jaar 73,7%, complicaties 10,7% (54 patiënten; Peddu et al., CVIR Oncology 2025). • Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
+      "en": "Safety: major complications 3.0% (95% CI 2.50 to 3.67), procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026). • Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (pNo-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); a sufficient margin more often than conventional RFA (95% versus 78.1%; RCT, Park et al., Liver Cancer 2021). • IRE for a location unsuitable for thermal ablation: local tumour progression-free survival at 2 years 73.7%, complications 10.7% (54 patients; Peddu et al., CVIR Oncology 2025). • After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019)."
+     }
+    }
+   ],
+   "reden": "Archiefronde 19 december 23:01, werker 2 (hcc-ablatie): 40 items beoordeeld (8 uit 2019, 32 uit 2018); opgenomen Lee (Ann Surg Treat Res 2018, RCT RFA tegen resectie), Rajyaguru (J Clin Oncol 2018, RFA tegen SBRT) en Liu (Aliment Pharmacol Ther 2018, microwave tegen RFA); crit en results gecureerd, vergelijkingen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Microwave vs radiofrequency ablation for hepatocellular carcinoma within the Milan criteria: a propensity score analysis",
+   "bron": "https://doi.org/10.1111/apt.14929",
+   "reden": "Archiefronde 19 december 23:01, werker 2 (hcc-ablatie): 40 items beoordeeld (8 uit 2019, 32 uit 2018); opgenomen Lee (Ann Surg Treat Res 2018, RCT RFA tegen resectie), Rajyaguru (J Clin Oncol 2018, RFA tegen SBRT) en Liu (Aliment Pharmacol Ther 2018, microwave tegen RFA); crit en results gecureerd, vergelijkingen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Localized Hepatocellular Carcinoma in Nonsurgically Managed Patients: Analysis of the National Cancer Database",
+   "bron": "https://doi.org/10.1200/jco.2017.75.3228",
+   "reden": "Archiefronde 19 december 23:01, werker 2 (hcc-ablatie): 40 items beoordeeld (8 uit 2019, 32 uit 2018); opgenomen Lee (Ann Surg Treat Res 2018, RCT RFA tegen resectie), Rajyaguru (J Clin Oncol 2018, RFA tegen SBRT) en Liu (Aliment Pharmacol Ther 2018, microwave tegen RFA); crit en results gecureerd, vergelijkingen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "A prospective randomized study comparing radiofrequency ablation and hepatic resection for hepatocellular carcinoma",
+   "bron": "https://doi.org/10.4174/astr.2018.94.2.74",
+   "reden": "Archiefronde 19 december 23:01, werker 2 (hcc-ablatie): 40 items beoordeeld (8 uit 2019, 32 uit 2018); opgenomen Lee (Ann Surg Treat Res 2018, RCT RFA tegen resectie), Rajyaguru (J Clin Oncol 2018, RFA tegen SBRT) en Liu (Aliment Pharmacol Ther 2018, microwave tegen RFA); crit en results gecureerd, vergelijkingen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-19",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "toegevoegd",
@@ -7796,90 +7876,6 @@
    "wat": "Radioembolization Versus Bland Embolization for Hepatic Metastases from Small Intestinal Neuroendocrine Tumors: Short-Term Results of a Randomized Clinical Trial",
    "bron": "https://doi.org/10.1007/s00268-017-4324-9",
    "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Liver Embolisation for Patients with Neuroendocrine Neoplasms: Systematic Review",
-   "bron": "https://doi.org/10.1159/000507194",
-   "reden": "Archiefronde 19 december, NET-embolisatie: 40 archiefitems beoordeeld; zes opnames (Kanabar-review, Elf-RCT, Ngo-meta-analyse TACE tegen TARE, HEPAR PLuS, TACE-STZ tegen TAE, debulking tegen TAE) en resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-arterieel",
-   "kort": "TARE/TACE CCA",
-   "type": "tekst",
-   "wat": "Trans-arteriële behandeling (TARE / TACE) bij intrahepatisch cholangiocarcinoom",
-   "velden": [
-    "results",
-    "pos"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Transarterial Chemoembolization and Radioembolization for Unresectable Intrahepatic Cholangiocarcinoma-a Systemic Review and Meta-Analysis",
-     "bron": "https://doi.org/10.1007/s00270-021-02800-w"
-    },
-    {
-     "wat": "Selective Internal Radiation Therapy with Yttrium-90 Resin Microspheres Followed by Gemcitabine plus Cisplatin for Unresectable Intrahepatic Cholangiocarcinoma: A Phase 2 Single-Arm Multicenter Clinical Trial",
-     "bron": "https://doi.org/10.1159/000525489"
-    },
-    {
-     "wat": "The effect of adjuvant therapy for patients with intrahepatic cholangiocarcinoma after surgical resection: A systematic review and meta-analysis",
-     "bron": "https://doi.org/10.1371/journal.pone.0229292"
-    },
-    {
-     "wat": "First-line chemotherapy with selective internal radiation therapy for intrahepatic cholangiocarcinoma: The French ACABi GERCOR PRONOBIL cohort",
-     "bron": "https://doi.org/10.1016/j.jhepr.2024.101279"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "MISPHEC (Y-90 + chemo, eerste lijn): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie, mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020). • TARE bij niet-resectabel iCCA: mediane overleving rond 14 maanden in een systematische review en meta-analyse (JVIR 2022). • Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie.",
-      "en": "MISPHEC (Y-90 + chemo, first line): objective response 39%, about 22% downstaged to resection, median survival 22 months (Edeline et al., JAMA Oncol 2020). • TARE for unresectable iCCA: median survival around 14 months in a systematic review and meta-analysis (JVIR 2022). • High disease control with a tolerable adverse-event profile in prospective cohorts (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is an alternative for patients not eligible for radioembolization."
-     },
-     "nieuw": {
-      "nl": "MISPHEC (Y-90 + chemo, eerste lijn): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie, mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020). • SIRT plus eerstelijns chemotherapie tegen chemotherapie alleen: in een gecorrigeerde Franse landelijke cohortstudie (277 patienten) mediane progressievrije overleving 10,8 tegen 5,5 maanden (HR 0,54; p12,7 maanden (95%-BI 10,6 tot 14,8), ziektecontrole 82,3% en downstaging naar resectie bij 11% in een systematische review en meta-analyse van 21 studies (921 patienten) (Schartz et al., JVIR 2022). • Hoge ziektecontrole met verdraagbaar bijwerkingenprofiel in prospectieve cohorten (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is een alternatief bij patiënten die niet in aanmerking komen voor radio-embolisatie. In een meta-analyse van 31 studies (1695 patienten) was de mediane overleving 14,2 maanden na TACE en 13,5 maanden na TARE, met klinische bijwerkingen bij 58,5% tegen 43,0% (Mosconi et al., CVIR 2021). Binnen TACE wijst een retrospectieve studie (181 patienten) op een kortere overleving na cTACE dan na HAIC (5,1 tegen 10,3 maanden; p=0,0042), terwijl DEB-TACE en HAIC niet verschilden (12,5 tegen 10,3 maanden; p=0,61) (Eur Radiol 2025). • Adjuvante TACE na resectie: een meta-analyse vond een HR voor totale overleving van 0,56 (95%-BI 0,31 tot 0,82; 309 patienten met TACE) (Ke et al., PLoS One 2020), maar in een gewogen cohort van 356 patienten met HBV-geassocieerd iCCA gaf adjuvante TACE geen langere overleving (p=0,629) en een hoger recidiefrisico (HR 1,53; p=0,0071) (J Hepatocell Carcinoma 2025). Het…",
-      "en": "MISPHEC (Y-90 + chemo, first line): objective response 39%, about 22% downstaged to resection, median survival 22 months (Edeline et al., JAMA Oncol 2020). • SIRT plus first-line chemotherapy versus chemotherapy alone: in an adjusted French nationwide cohort study (277 patients) median progression-free survival 10.8 versus 5.5 months (HR 0.54; p12.7 months (95% CI 10.6 to 14.8), disease control 82.3% and downstaging to resection in 11% in a systematic review and meta-analysis of 21 studies (921 patients) (Schartz et al., JVIR 2022). • High disease control with a tolerable adverse-event profile in prospective cohorts (CIRT; Cardiovasc Intervent Radiol 2023). • TACE is an alternative for patients not eligible for radioembolization. In a meta-analysis of 31 studies (1695 patients) median survival was 14.2 months after TACE and 13.5 months after TARE, with clinical adverse events in 58.5% versus 43.0% (Mosconi et al., CVIR 2021). Within TACE, a retrospective study (181 patients) points to shorter survival after cTACE than after HAIC (5.1 versus 10.3 months; p=0.0042), while DEB-TACE and HAIC did not differ (12.5 versus 10.3 months; p=0.61) (Eur Radiol 2025). • Adjuvant TACE after resection: a meta-analysis found an HR for overall survival of 0.56 (95% CI 0.31 to 0.82; 309 patients with TACE) (Ke et al., PLoS One 2020), but in a weighted cohort of 356 patients with HBV associated iCCA adjuvant TACE gave no longer survival (p=0.629) and a higher recurrence risk (HR 1.53; p=0.0071) (J Hepatocell Carcinoma 2025). The evidence is observational and conflicting."
-     }
-    },
-    {
-     "veld": "pos",
-     "oud": {
-      "nl": "Optie bij leverdominante, niet-resectabele ziekte. Richtlijnen noemen lokoregionale trans-arteriële behandeling bij niet-resectabel iCCA, naast of na eerstelijns chemotherapie. • Niet-resectabel, leverdominant iCCA met behouden leverfunctie. Geen harde grootte-grens; tumorlast, leverfunctie en de mate van leverbetrokkenheid bepalen de keuze tussen TARE en TACE. • Y-90 gecombineerd met eerstelijns chemotherapie (fase 2): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie en een mediane overleving van 22 maanden (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE alleen geeft een mediane overleving rond 14 maanden (meta-analyse, JVIR 2022). Een gerandomiseerde vergelijking met chemotherapie alleen ontbreekt.",
-      "en": "Option in liver-dominant, unresectable disease. Guidelines list locoregional transarterial treatment for unresectable iCCA, alongside or after first-line chemotherapy. • Unresectable, liver-dominant iCCA with preserved liver function. No hard size threshold; tumour burden, liver function and extent of liver involvement drive the choice between TARE and TACE. • Y-90 combined with first-line chemotherapy (phase 2): objective response 39%, about 22% downstaged to resection and median survival 22 months (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE alone gives median survival around 14 months (meta-analysis, JVIR 2022). A randomised comparison with chemotherapy alone is lacking."
-     },
-     "nieuw": {
-      "nl": "Optie bij leverdominante, niet-resectabele ziekte. Richtlijnen noemen lokoregionale trans-arteriële behandeling bij niet-resectabel iCCA, naast of na eerstelijns chemotherapie. • Niet-resectabel, leverdominant iCCA met behouden leverfunctie. Geen harde grootte-grens; tumorlast, leverfunctie en de mate van leverbetrokkenheid bepalen de keuze tussen TARE en TACE. • Y-90 gecombineerd met eerstelijns chemotherapie (fase 2): objectieve respons 39%, ongeveer 22% gedownstaged naar resectie en een mediane overleving van 22 maanden (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE gaf in een meta-analyse van 21 studies een mediane overleving van 12,7 maanden (JVIR 2022). Een gerandomiseerde vergelijking met chemotherapie alleen ontbreekt.",
-      "en": "Option in liver-dominant, unresectable disease. Guidelines list locoregional transarterial treatment for unresectable iCCA, alongside or after first-line chemotherapy. • Unresectable, liver-dominant iCCA with preserved liver function. No hard size threshold; tumour burden, liver function and extent of liver involvement drive the choice between TARE and TACE. • Y-90 combined with first-line chemotherapy (phase 2): objective response 39%, about 22% downstaged to resection and median survival 22 months (MISPHEC; Edeline et al., JAMA Oncol 2020). TARE gave a median survival of 12.7 months in a meta-analysis of 21 studies (JVIR 2022). A randomised comparison with chemotherapy alone is lacking."
-     }
-    }
-   ],
-   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-arterieel",
-   "kort": "TARE/TACE CCA",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transarterial Chemoembolization Following Curative Resection May Not Improve Survival for Hepatitis B Virus Associated Intrahepatic Cholangiocarcinoma: Propensity Score Weighting Analysis",
-   "bron": "https://doi.org/10.2147/jhc.s518418",
-   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-arterieel",
-   "kort": "TARE/TACE CCA",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Hepatic arterial infusion chemotherapy versus transarterial chemoembolization in patients with unresectable intrahepatic cholangiocarcinoma: a multicenter retrospective cohort study",
-   "bron": "https://doi.org/10.1007/s00330-025-11557-6",
-   "reden": "Archiefronde cca-arterieel: 40 besluiten, 6 opnames (Real-SIRTCCA, Mosconi CVIR 2021, fase 2 SIRT plus GemCis, HAIC tegen TACE, adjuvante TACE) en mediane overleving JVIR 2022 gecorrigeerd naar 12,7 maanden (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
