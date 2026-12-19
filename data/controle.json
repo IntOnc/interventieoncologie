@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1977,
+  "paren": 1981,
   "nl_en_verschil": 20,
-  "publicaties": 882,
+  "publicaties": 886,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
-  "zonder_abstract": 274,
+  "zonder_abstract": 278,
   "regels": 317,
-  "regels_geen_abstract": 54,
+  "regels_geen_abstract": 55,
   "regels_bron_onbekend": 88,
   "regels_zonder_getal": 16,
   "regels_geverifieerd": 113,
-  "regels_niet_herleid": 46
+  "regels_niet_herleid": 45
  },
  "bevindingen": [
   {
@@ -2044,23 +2044,6 @@
    "veld": "results[5]",
    "id": "b3a52ba892",
    "tekst": "Complicaties in diezelfde meta-analyse: diarree 18% (95% BI 8-37), hypotensie 16% (95% BI 2-58), misselijkheid of braken 6%, procedurele pijn 7%, en geen majeur"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "neurolyse",
-   "veld": "results[9]",
-   "id": "2da947b3ab",
-   "bron": "Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic",
-   "url": "https://doi.org/10.1097/MPA.0000000000001992",
-   "niet_in_abstract": [
-    "0.81",
-    "1.03",
-    "1.22",
-    "1.32",
-    "1.45",
-    "2507"
-   ],
-   "tekst": "Overleving, meta-analyse van 4 RCT's en 2 niet-gerandomiseerde studies (2507 patiënten): gepoold geen effect van coeliacusneurolyse of splanchnicectomie (HR 1,03; 95% BI 0,81 tot 1,32), in de subgroep"
   },
   {
    "soort": "nl_en_getal",

@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 745,
+  "totaal": 744,
   "per_prioriteit": {
    "1": 1,
-   "2": 477,
+   "2": 476,
    "3": 267
   },
   "per_soort": {
    "nieuwe_publicatie": 412,
-   "getal_herleiden": 164,
+   "getal_herleiden": 163,
    "nl_en_verschil": 20,
    "belasting_invullen": 41,
    "bron_koppelen": 88,
@@ -354,16 +354,6 @@
    "veld": "results[6]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
    "uitkomst": "eea0032991"
-  },
-  {
-   "id": "ea020be0c1",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel: ['0.81', '1.03', '1.22', '1.32', '1.45', '2507'] staat niet in het abstract van 'Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[9]",
-   "url": "https://doi.org/10.1097/MPA.0000000000001992",
-   "uitkomst": "2da947b3ab"
   },
   {
    "id": "941bfb7e9a",
