@@ -50,6 +50,9 @@ Neem in `pipeline/paginamodel.json` de eerste pagina met `"status": "open"`. Wer
    alsnog in een eigen run, vóór de volgende open pagina.
 3d. **Resultaten ordenen.** Breng `results` terug tot hooguit zes themaregels en verplaats vergelijkende
    studies naar `vgl_sam` en `vgl_res` (redactiegids "Resultaten: overzicht, geen oerwoud").
+3e. **Cureren.** Breng de pagina binnen de grenzen van de redactiegids ("Cureren: behapbaar blijven") en
+   controleer met `python3 pipeline/omvang.py`. Pagina's die al af zijn maar in `data/omvang.json` onder
+   `te_groot` staan, krijgen deze stap alsnog, net als de voordelencheck.
 4. **Ontdubbelen.** Loop de pagina van boven naar beneden volgens de tabel in de redactiegids:
    - `bl`: eerste alinea één of twee zinnen (plaats, drempel, sterkste bewijs bij naam); wat dieper gaat mag in
      een tweede alinea, maar geen getal dat elders staat.

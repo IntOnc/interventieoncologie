@@ -1,0 +1,650 @@
+{
+ "grenzen": {
+  "bl_woorden": 120,
+  "results": 6,
+  "crit": 5,
+  "lim": 5,
+  "alts": 5,
+  "sterk": 3,
+  "vgl_sam_woorden": 60,
+  "vgl_res_woorden": 30,
+  "zichtbaar_woorden": 900
+ },
+ "kaarten": {
+  "crc-ablatie": {
+   "bl_woorden": 45,
+   "results": 4,
+   "crit": 5,
+   "lim": 6,
+   "alts": 4,
+   "sterk": 4,
+   "vgl_sam_woorden": 186,
+   "vgl_res_woorden": 36,
+   "zichtbaar_woorden": 1290,
+   "over": [
+    "lim",
+    "sterk",
+    "vgl_sam_woorden",
+    "vgl_res_woorden",
+    "zichtbaar_woorden"
+   ]
+  },
+  "net-embolisatie": {
+   "bl_woorden": 72,
+   "results": 9,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 611,
+   "over": [
+    "results"
+   ]
+  },
+  "vertebroplastiek": {
+   "bl_woorden": 64,
+   "results": 4,
+   "crit": 5,
+   "lim": 3,
+   "alts": 5,
+   "sterk": 2,
+   "vgl_sam_woorden": 98,
+   "vgl_res_woorden": 40,
+   "zichtbaar_woorden": 897,
+   "over": [
+    "vgl_sam_woorden",
+    "vgl_res_woorden"
+   ]
+  },
+  "rcc-ablatie": {
+   "bl_woorden": 86,
+   "results": 6,
+   "crit": 4,
+   "lim": 3,
+   "alts": 4,
+   "sterk": 4,
+   "vgl_sam_woorden": 585,
+   "vgl_res_woorden": 47,
+   "zichtbaar_woorden": 1816,
+   "over": [
+    "sterk",
+    "vgl_sam_woorden",
+    "vgl_res_woorden",
+    "zichtbaar_woorden"
+   ]
+  },
+  "desmoid-cryo": {
+   "bl_woorden": 75,
+   "results": 4,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 416,
+   "over": []
+  },
+  "hcc-ablatie": {
+   "bl_woorden": 88,
+   "results": 17,
+   "crit": 5,
+   "lim": 5,
+   "alts": 5,
+   "sterk": 2,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1379,
+   "over": [
+    "results",
+    "zichtbaar_woorden"
+   ]
+  },
+  "hcc-tace": {
+   "bl_woorden": 86,
+   "results": 5,
+   "crit": 5,
+   "lim": 4,
+   "alts": 5,
+   "sterk": 4,
+   "vgl_sam_woorden": 275,
+   "vgl_res_woorden": 37,
+   "zichtbaar_woorden": 2282,
+   "over": [
+    "sterk",
+    "vgl_sam_woorden",
+    "vgl_res_woorden",
+    "zichtbaar_woorden"
+   ]
+  },
+  "hcc-tare": {
+   "bl_woorden": 109,
+   "results": 7,
+   "crit": 5,
+   "lim": 4,
+   "alts": 4,
+   "sterk": 4,
+   "vgl_sam_woorden": 188,
+   "vgl_res_woorden": 37,
+   "zichtbaar_woorden": 1239,
+   "over": [
+    "results",
+    "sterk",
+    "vgl_sam_woorden",
+    "vgl_res_woorden",
+    "zichtbaar_woorden"
+   ]
+  },
+  "pve": {
+   "bl_woorden": 91,
+   "results": 8,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 608,
+   "over": [
+    "results"
+   ]
+  },
+  "cca-ablatie": {
+   "bl_woorden": 88,
+   "results": 4,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 152,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 493,
+   "over": [
+    "vgl_sam_woorden"
+   ]
+  },
+  "cca-arterieel": {
+   "bl_woorden": 94,
+   "results": 6,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 489,
+   "over": []
+  },
+  "cca-biliair": {
+   "bl_woorden": 84,
+   "results": 6,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 590,
+   "over": []
+  },
+  "bc-cryo": {
+   "bl_woorden": 72,
+   "results": 6,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 482,
+   "over": []
+  },
+  "wervel-ablatie": {
+   "bl_woorden": 116,
+   "results": 5,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 415,
+   "over": []
+  },
+  "wervel-embolisatie": {
+   "bl_woorden": 98,
+   "results": 6,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 459,
+   "over": []
+  },
+  "adrenal-ablatie": {
+   "bl_woorden": 71,
+   "results": 6,
+   "crit": 5,
+   "lim": 5,
+   "alts": 3,
+   "sterk": 3,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 575,
+   "over": []
+  },
+  "long-ablatie": {
+   "bl_woorden": 80,
+   "results": 5,
+   "crit": 5,
+   "lim": 6,
+   "alts": 4,
+   "sterk": 2,
+   "vgl_sam_woorden": 102,
+   "vgl_res_woorden": 25,
+   "zichtbaar_woorden": 858,
+   "over": [
+    "lim",
+    "vgl_sam_woorden"
+   ]
+  },
+  "ire-pancreas": {
+   "bl_woorden": 126,
+   "results": 7,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 531,
+   "over": [
+    "bl_woorden",
+    "results"
+   ]
+  },
+  "ect": {
+   "bl_woorden": 85,
+   "results": 6,
+   "crit": 5,
+   "lim": 5,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 501,
+   "over": []
+  },
+  "ect-wervel": {
+   "bl_woorden": 104,
+   "results": 5,
+   "crit": 5,
+   "lim": 5,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 459,
+   "over": []
+  },
+  "crc-tare": {
+   "bl_woorden": 104,
+   "results": 10,
+   "crit": 5,
+   "lim": 5,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 845,
+   "over": [
+    "results"
+   ]
+  },
+  "crc-ire": {
+   "bl_woorden": 113,
+   "results": 5,
+   "crit": 5,
+   "lim": 5,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 575,
+   "over": []
+  },
+  "bot-ablatie": {
+   "bl_woorden": 123,
+   "results": 9,
+   "crit": 5,
+   "lim": 6,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 847,
+   "over": [
+    "bl_woorden",
+    "results",
+    "lim"
+   ]
+  },
+  "thyroid-ablatie": {
+   "bl_woorden": 115,
+   "results": 22,
+   "crit": 5,
+   "lim": 6,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1603,
+   "over": [
+    "results",
+    "lim",
+    "zichtbaar_woorden"
+   ]
+  },
+  "effusie-drainage": {
+   "bl_woorden": 113,
+   "results": 8,
+   "crit": 5,
+   "lim": 6,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 910,
+   "over": [
+    "results",
+    "lim",
+    "zichtbaar_woorden"
+   ]
+  },
+  "urineweg-drainage": {
+   "bl_woorden": 143,
+   "results": 12,
+   "crit": 5,
+   "lim": 5,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1083,
+   "over": [
+    "bl_woorden",
+    "results",
+    "zichtbaar_woorden"
+   ]
+  },
+  "vcs-stent": {
+   "bl_woorden": 103,
+   "results": 8,
+   "crit": 5,
+   "lim": 6,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 794,
+   "over": [
+    "results",
+    "lim"
+   ]
+  },
+  "neurolyse": {
+   "bl_woorden": 109,
+   "results": 10,
+   "crit": 5,
+   "lim": 7,
+   "alts": 7,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1127,
+   "over": [
+    "results",
+    "lim",
+    "alts",
+    "zichtbaar_woorden"
+   ]
+  },
+  "tumorbloeding": {
+   "bl_woorden": 95,
+   "results": 14,
+   "crit": 5,
+   "lim": 7,
+   "alts": 5,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1518,
+   "over": [
+    "results",
+    "lim",
+    "zichtbaar_woorden"
+   ]
+  },
+  "conduit-enkelj": {
+   "bl_woorden": 134,
+   "results": 11,
+   "crit": 6,
+   "lim": 7,
+   "alts": 6,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1315,
+   "over": [
+    "bl_woorden",
+    "results",
+    "crit",
+    "lim",
+    "alts",
+    "zichtbaar_woorden"
+   ]
+  },
+  "leverperfusie": {
+   "bl_woorden": 127,
+   "results": 14,
+   "crit": 6,
+   "lim": 8,
+   "alts": 6,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1670,
+   "over": [
+    "bl_woorden",
+    "results",
+    "crit",
+    "lim",
+    "alts",
+    "zichtbaar_woorden"
+   ]
+  },
+  "bc-lever": {
+   "bl_woorden": 114,
+   "results": 11,
+   "crit": 5,
+   "lim": 8,
+   "alts": 6,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1424,
+   "over": [
+    "results",
+    "lim",
+    "alts",
+    "zichtbaar_woorden"
+   ]
+  },
+  "biopsie": {
+   "bl_woorden": 79,
+   "results": 6,
+   "crit": 6,
+   "lim": 4,
+   "alts": 5,
+   "sterk": 4,
+   "vgl_sam_woorden": 127,
+   "vgl_res_woorden": 32,
+   "zichtbaar_woorden": 1553,
+   "over": [
+    "crit",
+    "sterk",
+    "vgl_sam_woorden",
+    "vgl_res_woorden",
+    "zichtbaar_woorden"
+   ]
+  },
+  "gastrostomie": {
+   "bl_woorden": 114,
+   "results": 12,
+   "crit": 5,
+   "lim": 7,
+   "alts": 6,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 1426,
+   "over": [
+    "results",
+    "lim",
+    "alts",
+    "zichtbaar_woorden"
+   ]
+  },
+  "lymfe-interventies": {
+   "bl_woorden": 124,
+   "results": 5,
+   "crit": 4,
+   "lim": 3,
+   "alts": 2,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 534,
+   "over": [
+    "bl_woorden"
+   ]
+  },
+  "lymfocele": {
+   "bl_woorden": 92,
+   "results": 5,
+   "crit": 2,
+   "lim": 3,
+   "alts": 3,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 421,
+   "over": []
+  },
+  "sarcoom-lokaal": {
+   "bl_woorden": 99,
+   "results": 7,
+   "crit": 6,
+   "lim": 6,
+   "alts": 4,
+   "sterk": 0,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 700,
+   "over": [
+    "results",
+    "crit",
+    "lim"
+   ]
+  },
+  "bot-consolidatie": {
+   "bl_woorden": 70,
+   "results": 9,
+   "crit": 4,
+   "lim": 4,
+   "alts": 4,
+   "sterk": 3,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 844,
+   "over": [
+    "results"
+   ]
+  },
+  "histotripsie": {
+   "bl_woorden": 89,
+   "results": 7,
+   "crit": 3,
+   "lim": 4,
+   "alts": 4,
+   "sterk": 3,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 633,
+   "over": [
+    "results"
+   ]
+  },
+  "haic-hcc": {
+   "bl_woorden": 91,
+   "results": 2,
+   "crit": 4,
+   "lim": 3,
+   "alts": 4,
+   "sterk": 3,
+   "vgl_sam_woorden": 115,
+   "vgl_res_woorden": 27,
+   "zichtbaar_woorden": 892,
+   "over": [
+    "vgl_sam_woorden"
+   ]
+  },
+  "prostaat-ablatie": {
+   "bl_woorden": 107,
+   "results": 6,
+   "crit": 5,
+   "lim": 4,
+   "alts": 4,
+   "sterk": 3,
+   "vgl_sam_woorden": 0,
+   "vgl_res_woorden": 0,
+   "zichtbaar_woorden": 612,
+   "over": []
+  }
+ },
+ "te_groot": [
+  "conduit-enkelj",
+  "leverperfusie",
+  "crc-ablatie",
+  "hcc-tare",
+  "biopsie",
+  "rcc-ablatie",
+  "hcc-tace",
+  "neurolyse",
+  "bc-lever",
+  "gastrostomie",
+  "bot-ablatie",
+  "thyroid-ablatie",
+  "effusie-drainage",
+  "urineweg-drainage",
+  "tumorbloeding",
+  "sarcoom-lokaal",
+  "vertebroplastiek",
+  "hcc-ablatie",
+  "long-ablatie",
+  "ire-pancreas",
+  "vcs-stent",
+  "net-embolisatie",
+  "pve",
+  "cca-ablatie",
+  "crc-tare",
+  "lymfe-interventies",
+  "bot-consolidatie",
+  "histotripsie",
+  "haic-hcc"
+ ]
+}

@@ -51,6 +51,9 @@ zodat er per uur zes porties worden beoordeeld. Jij bent de coördinator.
 
 ## Werkwijze per run
 
+Let op de omvang: neem je een studie op, werk dan de bestaande themaregel of vergelijking bij in plaats van een
+regel toe te voegen (redactiegids, "Cureren: behapbaar blijven"). De literatuur mag groeien, de zichtbare tekst niet.
+
 1. **Van nieuw naar oud.** De recentste literatuur moet het eerst op de site staan. Bepaal over
    alle kaarten het meest recente publicatiejaar waarin nog open niveau-A-items staan (na aftrek
    van `gezien.json`). **Kies de kaart** met de meeste open niveau-A-items in dat jaar. Werk in

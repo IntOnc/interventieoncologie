@@ -136,3 +136,9 @@ Komt er bij een pagina een nieuwe vergelijkende studie, kostenstudie of studie o
 bij, kijk dan of `sterk` daardoor beter onderbouwd kan worden of een kanttekening nodig heeft. Volg daarbij de
 voordelencheck uit `paginamodel.md` (stap 3c): alleen onderbouwde punten, getallen van beide armen, en een
 kanttekening als het alternatief op een punt beter is.
+
+
+## Cureren (elke run)
+Lees `data/omvang.json`. Staat een pagina die je in deze run naloopt in `te_groot`, breng die dan eerst binnen de
+grenzen volgens de redactiegids ("Cureren: behapbaar blijven"), in beide talen. Draai daarna
+`python3 pipeline/omvang.py` om te controleren.

@@ -272,6 +272,22 @@ samenvatting de een of twee die de uitkomst het meest kleuren.
   besluit `uitgesteld` en de reden.
 
 
+## Cureren: behapbaar blijven
+Een pagina is een overzicht, geen literatuurlijst. De literatuur mag groeien (die staat ingeklapt en volledig in
+"Alle literatuur"); de zichtbare tekst niet. Grenzen per pagina (Nederlands; `pipeline/omvang.py` meet ze in
+`data/omvang.json`):
+- kernboodschap (`bl`) hooguit 120 woorden; `results` hooguit 6 themaregels; `crit`, `lim` en `alts` elk hooguit 5;
+  Kracht van IR hooguit 3 punten; samenvatting per vergelijking hooguit 60 woorden, één regel per studie hooguit
+  30 woorden; alles zichtbaar samen hooguit ongeveer 900 woorden.
+- Per vergelijking toont de site de drie sterkste studies; de rest zit achter "nog N studies". Schrijf `vgl_res`
+  dus vooral voor de sterkste studies goed uit.
+Cureren is kiezen, niet inkorten tot het onleesbaar is:
+- Nieuwe studie erbij? Vervang of herschrijf de bestaande regel; voeg pas een regel toe als er ruimte is.
+- Bij te veel: houd de sterkste en nieuwste bronnen (RCT en meta-analyse boven cohort, groot boven klein, recent
+  boven oud) en voeg regels met dezelfde boodschap samen. Een ongunstige uitkomst mag nooit wegvallen omdat ze
+  ongunstig is; als ze tot de sterkste bronnen hoort, blijft ze staan.
+- Verwijder nooit een publicatie uit de literatuur om de pagina korter te maken; cureren gaat over de zichtbare tekst.
+
 ## Resultaten: overzicht, geen oerwoud
 `results` ("Wat levert het op") geeft per pagina **hooguit zes regels, één per thema**: bijvoorbeeld lokale controle,
 overleving, een specifieke groep (inoperabel, oud, metastasen), veiligheid, en wat de uitkomst bepaalt. Elke regel

@@ -32,11 +32,12 @@ jobs:
       - run: python3 pipeline/vergelijkingen.py
       - run: python3 pipeline/populatie.py
       - run: python3 pipeline/splitsing.py
+      - run: python3 pipeline/omvang.py
       - name: Committen als er iets veranderd is
         run: |
           git config user.name "slim-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content.json data/controle.json data/uitkomsten.json data/netwerk.json data/leerstatistiek.json data/taken.json data/vergelijkingen.json data/populatie.json data/splitsing.json
+          git add content.json data/controle.json data/uitkomsten.json data/netwerk.json data/leerstatistiek.json data/taken.json data/vergelijkingen.json data/populatie.json data/splitsing.json data/omvang.json
           if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
           git commit -m "Zelfcontrole, uitkomsten en taken bijgewerkt"
           for i in 1 2 3 4 5; do
