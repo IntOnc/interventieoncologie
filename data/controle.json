@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-19",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1992,
+  "paren": 1985,
   "nl_en_verschil": 20,
   "publicaties": 901,
   "getallen_samenvatting": 6604,
   "niet_herleid_samenvatting": 660,
   "zonder_abstract": 293,
-  "regels": 317,
-  "regels_geen_abstract": 58,
+  "regels": 316,
+  "regels_geen_abstract": 57,
   "regels_bron_onbekend": 87,
   "regels_zonder_getal": 15,
-  "regels_geverifieerd": 112,
-  "regels_niet_herleid": 45
+  "regels_geverifieerd": 111,
+  "regels_niet_herleid": 46
  },
  "bevindingen": [
   {
@@ -2932,6 +2932,18 @@
    "veld": "results[3]",
    "id": "ef0e7856ee",
    "tekst": "Lymfangiografie bij 40 patiënten met 45 symptomatische lymfoceles na lymfeklierdissectie voor prostaatkanker: actief lek zichtbaar bij 96% (43/45), vrijwel alti"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "sarcoom-lokaal",
+   "veld": "results[5]",
+   "id": "0b75df60d0",
+   "bron": "Stereotactic Body Radiotherapy vs. Metastasectomy for Soft Tissue and Bone Sarcoma Lung Me",
+   "url": "https://doi.org/10.1016/j.ctro.2025.101097",
+   "niet_in_abstract": [
+    "91"
+   ],
+   "tekst": "Ter vergelijking, stereotactische radiotherapie bij longmetastasen (meta-analyse, 533 patiënten): lokale controle 91% na 2 jaar, toxiciteit graad 3 tot 5 0,1% (Singh et al., J Radiosurg SBRT 2025); me"
   },
   {
    "soort": "samenvatting_getal",
