@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 56,
-  "niet_herleid": 89,
+  "niet_herleid": 120,
   "bron_onbekend": 11,
-  "geverifieerd": 61,
+  "geverifieerd": 69,
+  "geen_abstract": 17,
   "zonder_getal": 2
  },
  "records": [
@@ -55,7 +55,11 @@
     "opzet": "prosp",
     "n": 107
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "3.6",
+    "3.64"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "bd297b3414",
@@ -133,7 +137,11 @@
     "opzet": "retro",
     "n": 388
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "30",
+    "48"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "21d767f4db",
@@ -312,7 +320,18 @@
     "opzet": "prosp",
     "n": 33
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "115",
+    "17.73",
+    "2.96",
+    "34.73",
+    "3426",
+    "66.02",
+    "7.05",
+    "7.48",
+    "74.68"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "fcad7e30df",
@@ -409,7 +428,10 @@
     "opzet": "meta",
     "n": 987
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "3.41"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "e3e8775e3b",
@@ -579,7 +601,8 @@
     "opzet": "meta",
     "n": 3202
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "3eab04f8f9",
@@ -897,7 +920,10 @@
     "opzet": "rct3",
     "n": 144
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "6"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "5aac6801ed",
@@ -928,7 +954,10 @@
     "opzet": "retro",
     "n": 429
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "58.1"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "a1f49bce70",
@@ -995,7 +1024,11 @@
     "opzet": "rct",
     "n": 200
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "44",
+    "52"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "be9ae7c52b",
@@ -1083,7 +1116,10 @@
     "opzet": "retro",
     "n": 2264
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0.54"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "ca9185f513",
@@ -1118,7 +1154,10 @@
     "opzet": "prosp",
     "n": 29
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "88"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "4175135c0c",
@@ -1247,7 +1286,11 @@
     "opzet": "prosp",
     "n": 40
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "30.6",
+    "58.08"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "dcac4421ae",
@@ -1301,7 +1344,11 @@
     "opzet": "meta",
     "n": 636
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "2335",
+    "76"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "fcfa4967ab",
@@ -1328,7 +1375,10 @@
     "opzet": "rct",
     "n": 60
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "37.9"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "bd6c4c3d1e",
@@ -1352,7 +1402,11 @@
     "opzet": "retro",
     "n": 144
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "2.8",
+    "6.1"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "1447a05c84",
@@ -1376,7 +1430,8 @@
     "opzet": "meta",
     "n": 1791
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "169d0b3676",
@@ -1745,7 +1800,10 @@
     "opzet": "prosp",
     "n": 109
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "100"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "19be4b56c3",
@@ -1827,7 +1885,8 @@
     "opzet": "rct",
     "n": 60
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "d6c05f5fa3",
@@ -2031,7 +2090,8 @@
     "opzet": "prosp",
     "n": 35
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "f16ba76446",
@@ -2678,7 +2738,11 @@
     "opzet": "retro",
     "n": 54
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "15",
+    "25"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "010a0bca2e",
@@ -2737,7 +2801,10 @@
     "opzet": "prosp",
     "n": 152
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "46"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "535282736c",
@@ -2914,7 +2981,12 @@
     "opzet": "rct",
     "n": 12
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "27",
+    "48",
+    "77.6"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "161bb9019b",
@@ -2973,7 +3045,11 @@
     "opzet": "prosp",
     "n": 105
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "63",
+    "85"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "90c2952a24",
@@ -3024,7 +3100,10 @@
     "opzet": "prosp",
     "n": 34
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "7.8"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "f6beeca9a6",
@@ -3359,7 +3438,11 @@
     "opzet": "retro",
     "n": 78
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "40",
+    "60"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "e9cec4181d",
@@ -3999,7 +4082,12 @@
     "opzet": "prosp",
     "n": 50
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "137",
+    "49",
+    "51"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "d2bcdf78c1",
@@ -4055,7 +4143,12 @@
     "opzet": "prosp",
     "n": 50
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "30",
+    "51",
+    "85.7"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "257858742f",
@@ -4082,7 +4175,13 @@
     "opzet": "prosp",
     "n": 50
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0.8",
+    "2.2",
+    "36.4",
+    "6.6"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "909bed400d",
@@ -4110,7 +4209,11 @@
     "opzet": "serie",
     "n": null
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "100",
+    "80"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "fa366be4ce",
@@ -4504,7 +4607,15 @@
     "opzet": "prosp",
     "n": 50
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "2.31",
+    "3.36",
+    "3.87",
+    "30",
+    "6.72",
+    "90"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "5349f198ac",
@@ -5570,7 +5681,8 @@
     "opzet": "retro",
     "n": 269
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "fc7b04d8a0",
@@ -5709,7 +5821,13 @@
     "opzet": "rct",
     "n": 60
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0330",
+    "11.4",
+    "31",
+    "6.79"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "a1d4490c73",
@@ -5832,7 +5950,8 @@
     "opzet": "retro",
     "n": 105
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "739a4524ac",
@@ -5993,7 +6112,11 @@
     "opzet": "retro",
     "n": 47
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "13",
+    "83"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "25e1f8d7a9",
@@ -6133,7 +6256,11 @@
     "opzet": "retro",
     "n": 66
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "80",
+    "83"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "6e30edb2c9",
@@ -6594,7 +6721,10 @@
     "opzet": "retro",
     "n": 32
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "6.2"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "45baca437a",
@@ -6767,7 +6897,12 @@
     "opzet": "prosp",
     "n": 923
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "3.3",
+    "30",
+    "33"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "9e7ec8bddb",
@@ -6795,7 +6930,13 @@
     "opzet": "prosp",
     "n": 3477
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0.15",
+    "92",
+    "923",
+    "99"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "aae5416360",
@@ -6859,7 +7000,8 @@
     "opzet": "retro",
     "n": 195
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "dcefe8629e",
@@ -6881,7 +7023,8 @@
     "opzet": "retro",
     "n": 1424
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   }
  ]
 }
