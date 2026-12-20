@@ -3,6 +3,26 @@
  "regels": [
   {
    "datum": "2026-12-20",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Treatment of focal liver tumors with percutaneous radio-frequency ablation: complications encountered in a multicenter study",
+   "bron": "https://doi.org/10.1148/radiol.2262012198",
+   "reden": "Archiefronde werker 5: laatste open niveau-A-items van crc-ablatie, leverperfusie, wervel-embolisatie, bot-ablatie, rcc-ablatie en neurolyse beoordeeld (35); Shibata-RCT (Cancer 2000) en Livraghi-complicatieserie (Radiology 2003) opgenomen bij crc-ablatie (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "crc-ablatie",
+   "kort": "Ablatie CRLM",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Microwave coagulation therapy for multiple hepatic metastases from colorectal carcinoma",
+   "bron": "https://pubmed.ncbi.nlm.nih.gov/10918156/",
+   "reden": "Archiefronde werker 5: laatste open niveau-A-items van crc-ablatie, leverperfusie, wervel-embolisatie, bot-ablatie, rcc-ablatie en neurolyse beoordeeld (35); Shibata-RCT (Cancer 2000) en Livraghi-complicatieserie (Radiology 2003) opgenomen bij crc-ablatie (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
    "kaart": "hcc-tace",
    "kort": "TACE HCC",
    "type": "toegevoegd",
@@ -7533,55 +7553,6 @@
    "wat": "Stereotactic Percutaneous Thermal Ablation of Primary and Metastatic Liver Tumors: A Prospective Registry-Based Study",
    "bron": "https://doi.org/10.1016/j.jvir.2026.108855",
    "reden": "Dagelijkse scan 2026-12-19 (tweede run): 14 publicaties opgenomen (hcc-tare 3, hcc-ablatie 2, long-ablatie 2, rcc-ablatie 2, net-embolisatie, bc-cryo, crc-ablatie, thyroid-ablatie, tumorbloeding), 23 afgewezen, ABC-HCC-interimanalyse uitgesteld en in verwacht.json"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "bc-lever",
-   "kort": "Mamma levermeta",
-   "type": "tekst",
-   "wat": "Leverdirecte behandeling van levermetastasen bij mammacarcinoom",
-   "velden": [
-    "results",
-    "alts"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Comparison of Clinical Characteristics and Outcomes of Patients with Breast Cancer and Liver Metastases Who Have or Have Not Undergone Radioembolization.",
-     "bron": "https://doi.org/10.1016/j.jvir.2024.08.019"
-    },
-    {
-     "wat": "Transarterial Embolotherapy Combined with Chemotherapy Versus Immunotherapy for Breast Cancer Liver Metastasis",
-     "bron": "https://doi.org/10.1055/s-0045-1812484"
-    },
-    {
-     "wat": "Selective internal radiation therapy of metastatic breast cancer to the liver: A meta-analysis.",
-     "bron": "https://doi.org/10.3389/fonc.2022.887653"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Thermale ablatie (46 patiënten, 80 metastasen, Royal Marsden): primaire techniekeffectiviteit 95% en secundair 99%, lokale progressie bij 20% van de tumoren, mediane totale overleving 44 maanden (1-, 3- en 5-jaars 94%, 58% en 40%), mediane progressievrije overleving 8,3 maanden, mediaan chemotherapievrij interval 16,4 maanden en majeure complicaties bij 3% van de sessies (Fotiadis et al., Cancers 2026). • Stereotactische RFA (42 patiënten, 110 metastasen, Innsbruck): succesvolle ablatie bij 92,3%, lokaal recidief 7,3%, mediane overleving 32,3 maanden met 1-, 3- en 5-jaars 84,1%, 49,3% en 20,8%, en geen periprocedurele sterfte (Schullian et al., CVIR 2021). • Radio-embolisatie (81 patiënten, München): mediane overleving ongeveer 8 maanden (35 weken), respons bij 52 tot 61% en graad 3 of hoger toxiciteit bij 10% of minder; een tumorlast van 50% of meer voorspelde slechte overleving (HR 5,67; p&lt;0,001) (Fendler et al., J Nucl Med 2016). In de systematische review over 12 cohorten en 452 patiënten was de ziektecontrole 81% met een geschatte gemiddelde overleving van 11,3 maanden, en werd expliciet vastgesteld dat er geen gerandomiseerde trials bestaan. • Trans-arteriële chemo-embolisatie met mitomycine-C, de grootste serie (208 patiënten, 1068 procedures, Frankfurt): objectieve respons slechts 13% met ziektecontrole 63,5%; mediane overleving 18,5 maanden voor de hele groep, maar 13,3 maanden met mitomycine-C alleen, 11 maanden met gemcitabine alleen en 24,8 maanden met de combinatie. De verdeling over die drie protocollen was niet gerandomiseerd en er was geen controlegroep (…",
-      "en": "Thermal ablation (46 patients, 80 metastases, Royal Marsden): primary technique efficacy 95% and secondary 99%, local progression in 20% of tumours, median overall survival 44 months (1, 3 and 5-year 94%, 58% and 40%), median progression-free survival 8.3 months, median chemotherapy-free interval 16.4 months and major complications in 3% of sessions (Fotiadis et al., Cancers 2026). • Stereotactic RFA (42 patients, 110 metastases, Innsbruck): successful ablation in 92.3%, local recurrence 7.3%, median survival 32.3 months with 1, 3 and 5-year 84.1%, 49.3% and 20.8%, and no periprocedural mortality (Schullian et al., CVIR 2021). • Radioembolisation (81 patients, Munich): median survival about 8 months (35 weeks), response in 52 to 61% and grade 3 or higher toxicity in 10% or fewer; a tumour burden of 50% or more predicted poor survival (HR 5.67; p&lt;0.001) (Fendler et al., J Nucl Med 2016). In the systematic review of 12 cohorts and 452 patients, disease control was 81% with an estimated mean survival of 11.3 months, and it explicitly established that no randomised trials exist. • Transarterial chemoembolisation with mitomycin C, the largest series (208 patients, 1068 procedures, Frankfurt): objective response of only 13% with disease control 63.5%; median survival 18.5 months for the whole group, but 13.3 months with mitomycin C alone, 11 months with gemcitabine alone and 24.8 months with the combination. Allocation across those three protocols was not randomised and there was no control group (Vogl et al., Eur Radiol 2010). • The same centre found much worse outcomes in a …"
-     },
-     "nieuw": {
-      "nl": "Thermale ablatie (46 patiënten, 80 metastasen, Royal Marsden): primaire techniekeffectiviteit 95% en secundair 99%, lokale progressie bij 20% van de tumoren, mediane totale overleving 44 maanden (1-, 3- en 5-jaars 94%, 58% en 40%), mediane progressievrije overleving 8,3 maanden, mediaan chemotherapievrij interval 16,4 maanden en majeure complicaties bij 3% van de sessies (Fotiadis et al., Cancers 2026). • Stereotactische RFA (42 patiënten, 110 metastasen, Innsbruck): succesvolle ablatie bij 92,3%, lokaal recidief 7,3%, mediane overleving 32,3 maanden met 1-, 3- en 5-jaars 84,1%, 49,3% en 20,8%, en geen periprocedurele sterfte (Schullian et al., CVIR 2021). • Radio-embolisatie (81 patiënten, München): mediane overleving ongeveer 8 maanden (35 weken), respons bij 52 tot 61% en graad 3 of hoger toxiciteit bij 10% of minder; een tumorlast van 50% of meer voorspelde slechte overleving (HR 5,67; p&lt;0,001) (Fendler et al., J Nucl Med 2016). In de systematische review over 12 cohorten en 452 patiënten was de ziektecontrole 81% met een geschatte gemiddelde overleving van 11,3 maanden, en werd expliciet vastgesteld dat er geen gerandomiseerde trials bestaan. • In een meta-analyse van 24 studies (412 patiënten) was de mediane overleving na radio-embolisatie 9,8 maanden (95%-BI 9,0 tot 11,6), met 5,3 maanden bij bijkomende extrahepatische metastasen tegen 15 maanden bij ziekte beperkt tot de lever (Liu et al., Front Oncol 2022). In de grootste vergelijkende serie (166 patiënten met radio-embolisatie tegen 4332 zonder) was de mediane overleving na propensity score matching 67,1 tegen …",
-      "en": "Thermal ablation (46 patients, 80 metastases, Royal Marsden): primary technique efficacy 95% and secondary 99%, local progression in 20% of tumours, median overall survival 44 months (1, 3 and 5-year 94%, 58% and 40%), median progression-free survival 8.3 months, median chemotherapy-free interval 16.4 months and major complications in 3% of sessions (Fotiadis et al., Cancers 2026). • Stereotactic RFA (42 patients, 110 metastases, Innsbruck): successful ablation in 92.3%, local recurrence 7.3%, median survival 32.3 months with 1, 3 and 5-year 84.1%, 49.3% and 20.8%, and no periprocedural mortality (Schullian et al., CVIR 2021). • Radioembolisation (81 patients, Munich): median survival about 8 months (35 weeks), response in 52 to 61% and grade 3 or higher toxicity in 10% or fewer; a tumour burden of 50% or more predicted poor survival (HR 5.67; p&lt;0.001) (Fendler et al., J Nucl Med 2016). In the systematic review of 12 cohorts and 452 patients, disease control was 81% with an estimated mean survival of 11.3 months, and it explicitly established that no randomised trials exist. • In a meta-analysis of 24 studies (412 patients) median survival after radioembolisation was 9.8 months (95% CI 9.0 to 11.6), with 5.3 months with additional extrahepatic metastases versus 15 months with liver-only disease (Liu et al., Front Oncol 2022). In the largest comparative series (166 patients with radioembolisation versus 4332 without) median survival after propensity score matching was 67.1 versus 38.0 months, but the radioembolisation group was younger and received more systemic treatment…"
-     }
-    }
-   ],
-   "reden": "Archiefronde 2026-12-19 bc-lever: 39 items beoordeeld, 3 publicaties opgenomen (radio-embolisatie tegen geen, TARE tegen TACE, meta-analyse radio-embolisatie), resultaatregels en alternatief bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "bc-lever",
-   "kort": "Mamma levermeta",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Selective internal radiation therapy of metastatic breast cancer to the liver: A meta-analysis.",
-   "bron": "https://doi.org/10.3389/fonc.2022.887653",
-   "reden": "Archiefronde 2026-12-19 bc-lever: 39 items beoordeeld, 3 publicaties opgenomen (radio-embolisatie tegen geen, TARE tegen TACE, meta-analyse radio-embolisatie), resultaatregels en alternatief bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }

@@ -9462,7 +9462,7 @@
     "lim": [
      "Groter dan 3 cm: meer recidief; overweeg combinatie met TACE (Zaitoun et al., Int J Hyperthermia 2021) of resectie (Kariyama et al., J Liver Cancer 2023).",
      "Perivasculaire of subcapsulaire ligging: meer lokale tumorprogressie na RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivasculair tot 3 cm kortere overleving dan na resectie (gematcht; Lee et al., J Hepatol 2018).",
-     "Slechte zichtbaarheid of onbereikbare ligging: stereotactische radiotherapie is dan een alternatief (STEREO; Jung et al., J Clin Oncol 2026)."
+     "Onbereikbaar, of ook met fusiebeeldvorming onzichtbaar: stereotactische radiotherapie is dan een alternatief (STEREO; Jung et al., J Clin Oncol 2026)."
     ],
     "alts": [
      [
@@ -10883,6 +10883,33 @@
        "cmp": 0,
        "t": "A"
       }
+     ],
+     [
+      "Real-time US-CT/MR fusion imaging for percutaneous radiofrequency ablation of hepatocellular carcinoma",
+      "Journal of Hepatology · 2016",
+      "https://doi.org/10.1016/j.jhep.2016.09.003",
+      "<b>Opzet:</b> prospectieve studie (NCT02687113) bij 216 patiënten met 243 HCC's van 5 cm of kleiner, verwezen voor RFA. De operateurs scoorden vooraf de zichtbaarheid en de technische uitvoerbaarheid op B-mode-echo en op real-time fusie van echo met CT of MRI; RFA met een schakelend monopolair systeem en een scheidbare clusterelektrode onder fusiegeleiding. <b>Resultaten:</b> zichtbaarheid en uitvoerbaarheid waren met fusie significant beter dan met B-mode-echo (p<0,001). Technische effectiviteit bij tumoren die op B-mode-echo onzichtbaar waren 96,1% tegen 97,6% bij zichtbare tumoren (p=0,295). Geschatte cumulatieve lokale tumorprogressie na 24 maanden 4,7%; eerdere behandeling van andere levertumoren, meer verwachte elektrodeplaatsingen en een lagere uitvoerbaarheidsscore op fusie voorspelden lokale tumorprogressie. <b>Betekenis:</b> met fusiebeeldvorming is RFA ook mogelijk bij tumoren die op gewone echo slecht zichtbaar zijn, met dezelfde technische effectiviteit. Geen gerandomiseerde vergelijking van de geleiding, één specifiek RFA-systeem en een follow-up op middellange termijn; de RCT van Huang et al. (Int J Hyperthermia 2019) vond geen significant verschil in lokale tumorprogressie tussen fusie en CEUS.",
+      201601,
+      "Ahn et al.",
+      {
+       "d": "prosp",
+       "n": 216,
+       "t": "A"
+      }
+     ],
+     [
+      "Comparison of transarterial chemoembolization with radiofrequency ablation for unresectable Barcelona Clinic Liver Cancer stage 0/A hepatocellular carcinoma: a propensity score matching",
+      "Journal of Gastroenterology and Hepatology · 2016",
+      "https://doi.org/10.1111/jgh.13077",
+      "<b>Opzet:</b> retrospectieve vergelijking (2007 tot 2011) bij onbehandelde patiënten met niet-resectabel HCC BCLC 0/A: TACE (208) tegen RFA (235), met propensity score matching (103 per groep); primair eindpunt totale overleving. <b>Resultaten:</b> vóór matching 1-, 3- en 5-jaarsoverleving 93,7%, 72,6% en 58,1% na RFA tegen 88,1%, 50,3% en 30,4% na TACE (p<0,001); na matching geen significant verschil (p=0,207). In een subgroep met gamma-GT onder 75 IU/L een betere overleving na RFA (p=0,035). Child-Pugh B en hepatitis C voorspelden een kortere overleving. <b>Betekenis:</b> het grote ongecorrigeerde overlevingsverschil in het voordeel van RFA was na correctie voor patiëntkenmerken niet meer significant; de auteurs zien TACE als alternatief als RFA niet uitvoerbaar is. Niet gerandomiseerd en met kleine gematchte groepen; TACE wordt vooral gekozen bij een ligging die ongeschikt is voor RFA, zodat restconfounding mogelijk is, en de subgroepbevinding is een hypothese. De grotere gematchte studie met langere follow-up vond wel een betere overleving na RFA (Kim et al., Eur Radiol 2024).",
+      201601,
+      "Chen et al.",
+      {
+       "d": "retro",
+       "n": 443,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -11034,9 +11061,9 @@
        },
        "ablatie|tace": {
         "k": "Ablatie als eerste behandeling gaf bij een solitair HCC tot 3 cm een betere overleving dan TACE in een groot gematcht cohort; een tweede cohort vond geen verschil als na TACE werd nabehandeld.",
-        "o": "5- en 10-jaarsoverleving 81% en 61% na RFA tegen 77% en 51% na TACE (p=0,021; Kim et al., Eur Radiol 2024); geen verschil in een Australisch cohort (p=0,652; Abdelmalak et al., Cancers 2024).",
+        "o": "5- en 10-jaarsoverleving 81% en 61% na RFA tegen 77% en 51% na TACE (p=0,021; Kim et al., Eur Radiol 2024); geen verschil in een Australisch cohort (p=0,652; Abdelmalak et al., Cancers 2024) en, na matching, bij niet-resectabel BCLC 0/A (p=0,207; Chen et al., J Gastroenterol Hepatol 2016).",
         "l": "Volledige respons na de eerste behandeling 74% tegen 56% (Abdelmalak et al., Cancers 2024).",
-        "n": "Twee gematchte retrospectieve cohorten; geen RCT."
+        "n": "Drie gematchte retrospectieve cohorten; geen RCT."
        }
       }
      },
@@ -11235,7 +11262,8 @@
      "doi.org/10.1016/j.jhep.2018.02.026": "klein",
      "doi.org/10.1002/bjs.10677": "klein",
      "doi.org/10.1158/1078-0432.ccr-16-2433": "klein",
-     "doi.org/10.1002/bjs.10061": "klein"
+     "doi.org/10.1002/bjs.10061": "klein",
+     "doi.org/10.1111/jgh.13077": "klein"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Recidiefvrije overleving mediaan 3,0 jaar na RFA tegen 3,5 jaar na resectie (HR 0,92; p=0,58); <span class=\"irplus\">opname mediaan 10 tegen 17 dagen</span>.",
@@ -11310,7 +11338,8 @@
      "doi.org/10.1016/j.jhep.2018.02.026": "Perivasculair HCC tot 3 cm, gematcht: 5-jaarsoverleving 82,3% na RFA tegen 93,5% na resectie, progressievrije overleving 25,4% tegen 58,0% (beide p<0,001); vooral bij periportale ligging.",
      "doi.org/10.1002/bjs.10677": "Solitair tot 5 cm of hoogstens drie tot 3 cm (109 tegen 109): 10-jaarsoverleving 41,8% na RFA tegen 47,6% (p=0,531); ziektevrije overleving 18,6% tegen 31,9% (p=0,072).",
      "doi.org/10.1158/1078-0432.ccr-16-2433": "Tumoren van 3 tot 7 cm (701 patiënten): progressievrije overleving HR 0,96 (p=0,71) en overleving HR 0,95 (p=0,67); voordeel alleen in een post-hoc subgroep.",
-     "doi.org/10.1002/bjs.10061": "Binnen Milaan (200 patiënten): 5-jaarsoverleving 45,7% met TACE plus RFA tegen 61,9% na hepatectomie (p=0,007); <span class=\"irplus\">complicaties 11,0% tegen 23,0%</span> (p=0,024)."
+     "doi.org/10.1002/bjs.10061": "Binnen Milaan (200 patiënten): 5-jaarsoverleving 45,7% met TACE plus RFA tegen 61,9% na hepatectomie (p=0,007); <span class=\"irplus\">complicaties 11,0% tegen 23,0%</span> (p=0,024).",
+     "doi.org/10.1111/jgh.13077": "Niet-resectabel BCLC 0/A: 5-jaarsoverleving vóór matching 58,1% na RFA tegen 30,4% na TACE (p<0,001), na matching niet significant verschillend (p=0,207)."
     }
    },
    "en": {
@@ -11334,7 +11363,7 @@
     "lim": [
      "Larger than 3 cm: more recurrence; consider combination with TACE (Zaitoun et al., Int J Hyperthermia 2021) or resection (Kariyama et al., J Liver Cancer 2023).",
      "Perivascular or subcapsular location: more local tumour progression after RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivascular up to 3 cm shorter survival than after resection (matched; Lee et al., J Hepatol 2018).",
-     "Poor visibility or inaccessible location: stereotactic radiotherapy is then an alternative (STEREO; Jung et al., J Clin Oncol 2026)."
+     "Inaccessible, or invisible even with fusion imaging: stereotactic radiotherapy is then an alternative (STEREO; Jung et al., J Clin Oncol 2026)."
     ],
     "alts": [
      [
@@ -12755,6 +12784,33 @@
        "cmp": 0,
        "t": "A"
       }
+     ],
+     [
+      "Real-time US-CT/MR fusion imaging for percutaneous radiofrequency ablation of hepatocellular carcinoma",
+      "Journal of Hepatology · 2016",
+      "https://doi.org/10.1016/j.jhep.2016.09.003",
+      "<b>Design:</b> prospective study (NCT02687113) of 216 patients with 243 HCCs of 5 cm or smaller referred for RFA. Before RFA the operators scored tumour visibility and technical feasibility on B-mode ultrasound and on real-time fusion of ultrasound with CT or MRI; RFA with a switching monopolar system and a separable cluster electrode under fusion guidance. <b>Results:</b> visibility and feasibility were significantly better with fusion than with B-mode ultrasound (p<0.001). Technique effectiveness for tumours invisible on B-mode ultrasound 96.1% versus 97.6% for visible tumours (p=0.295). Estimated cumulative local tumour progression at 24 months 4.7%; previous treatment of other hepatic tumours, a higher expected number of electrode insertions and a lower feasibility score on fusion predicted local tumour progression. <b>Meaning:</b> with fusion imaging, RFA is also possible for tumours poorly visible on conventional ultrasound, with the same technique effectiveness. No randomised comparison of guidance, one specific RFA system and mid-term follow-up; the RCT by Huang et al. (Int J Hyperthermia 2019) found no significant difference in local tumour progression between fusion and CEUS.",
+      201601,
+      "Ahn et al.",
+      {
+       "d": "prosp",
+       "n": 216,
+       "t": "A"
+      }
+     ],
+     [
+      "Comparison of transarterial chemoembolization with radiofrequency ablation for unresectable Barcelona Clinic Liver Cancer stage 0/A hepatocellular carcinoma: a propensity score matching",
+      "Journal of Gastroenterology and Hepatology · 2016",
+      "https://doi.org/10.1111/jgh.13077",
+      "<b>Design:</b> retrospective comparison (2007 to 2011) of treatment-naive patients with unresectable BCLC 0/A HCC: TACE (208) versus RFA (235), with propensity score matching (103 per group); primary endpoint overall survival. <b>Results:</b> before matching 1-, 3- and 5-year survival 93.7%, 72.6% and 58.1% after RFA versus 88.1%, 50.3% and 30.4% after TACE (p<0.001); after matching no significant difference (p=0.207). In a subgroup with gamma-GT below 75 IU/L better survival after RFA (p=0.035). Child-Pugh B and hepatitis C predicted shorter survival. <b>Meaning:</b> the large unadjusted survival difference in favour of RFA was no longer significant after adjustment for patient characteristics; the authors regard TACE as an alternative when RFA is not feasible. Not randomised and with small matched groups; TACE is mainly chosen for a location unsuitable for RFA, so residual confounding is possible, and the subgroup finding is a hypothesis. The larger matched study with longer follow-up did find better survival after RFA (Kim et al., Eur Radiol 2024).",
+      201601,
+      "Chen et al.",
+      {
+       "d": "retro",
+       "n": 443,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -12906,9 +12962,9 @@
        },
        "ablatie|tace": {
         "k": "Ablation as first treatment gave better survival than TACE in solitary HCC up to 3 cm in a large matched cohort; a second cohort found no difference when TACE was followed by further treatment.",
-        "o": "5- and 10-year survival 81% and 61% after RFA versus 77% and 51% after TACE (p=0.021; Kim et al., Eur Radiol 2024); no difference in an Australian cohort (p=0.652; Abdelmalak et al., Cancers 2024).",
+        "o": "5- and 10-year survival 81% and 61% after RFA versus 77% and 51% after TACE (p=0.021; Kim et al., Eur Radiol 2024); no difference in an Australian cohort (p=0.652; Abdelmalak et al., Cancers 2024) nor, after matching, in unresectable BCLC 0/A (p=0.207; Chen et al., J Gastroenterol Hepatol 2016).",
         "l": "Complete response after the first treatment 74% versus 56% (Abdelmalak et al., Cancers 2024).",
-        "n": "Two matched retrospective cohorts; no RCT."
+        "n": "Three matched retrospective cohorts; no RCT."
        }
       }
      },
@@ -13107,7 +13163,8 @@
      "doi.org/10.1016/j.jhep.2018.02.026": "klein",
      "doi.org/10.1002/bjs.10677": "klein",
      "doi.org/10.1158/1078-0432.ccr-16-2433": "klein",
-     "doi.org/10.1002/bjs.10061": "klein"
+     "doi.org/10.1002/bjs.10061": "klein",
+     "doi.org/10.1111/jgh.13077": "klein"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Median recurrence-free survival 3.0 years after RFA versus 3.5 years after resection (HR 0.92; p=0.58); <span class=\"irplus\">median stay 10 versus 17 days</span>.",
@@ -13182,7 +13239,8 @@
      "doi.org/10.1016/j.jhep.2018.02.026": "Perivascular HCC up to 3 cm, matched: 5-year survival 82.3% after RFA versus 93.5% after resection, progression-free survival 25.4% versus 58.0% (both p<0.001); mainly for periportal location.",
      "doi.org/10.1002/bjs.10677": "Solitary up to 5 cm or at most three up to 3 cm (109 versus 109): 10-year survival 41.8% after RFA versus 47.6% (p=0.531); disease-free survival 18.6% versus 31.9% (p=0.072).",
      "doi.org/10.1158/1078-0432.ccr-16-2433": "Tumours of 3 to 7 cm (701 patients): progression-free survival HR 0.96 (p=0.71) and overall survival HR 0.95 (p=0.67); benefit only in a post hoc subgroup.",
-     "doi.org/10.1002/bjs.10061": "Within Milan (200 patients): 5-year survival 45.7% with TACE plus RFA versus 61.9% after hepatectomy (p=0.007); <span class=\"irplus\">complications 11.0% versus 23.0%</span> (p=0.024)."
+     "doi.org/10.1002/bjs.10061": "Within Milan (200 patients): 5-year survival 45.7% with TACE plus RFA versus 61.9% after hepatectomy (p=0.007); <span class=\"irplus\">complications 11.0% versus 23.0%</span> (p=0.024).",
+     "doi.org/10.1111/jgh.13077": "Unresectable BCLC 0/A: 5-year survival before matching 58.1% after RFA versus 30.4% after TACE (p<0.001), after matching not significantly different (p=0.207)."
     }
    }
   },
@@ -55429,7 +55487,8 @@
   "Brain and Spine": "Brain Spine",
   "Clinical Radiology": "Clin Radiol",
   "European Archives of Oto-Rhino-Laryngology": "Eur Arch Otorhinolaryngol",
-  "CVIR Endovascular": "CVIR Endovasc"
+  "CVIR Endovascular": "CVIR Endovasc",
+  "Journal of Gastroenterology and Hepatology": "J Gastroenterol Hepatol"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
