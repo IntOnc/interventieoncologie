@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19",
+ "bijgewerkt": "2026-12-20",
  "uitleg": "publicaties: per publicatie de kaarten, welke site-publicaties zij citeert en door welke zij geciteerd wordt, en welke resultaatregels (data/uitkomsten.json) erop steunen. gewicht = hoe dragend een publicatie is voor de site. richtlijnen: op welke site-publicaties een richtlijn steunt. trials: kaarten en publicaties per NCT.",
  "publicaties": {
   "doi.org/10.1016/s1470-2045(24)00660-0": {
@@ -1954,8 +1954,7 @@
    "titel": "Richtlijn Wervelmetastasen (volledig herziene versie)",
    "kaarten": [
     "vertebroplastiek",
-    "wervel-ablatie",
-    "wervel-embolisatie"
+    "wervel-ablatie"
    ],
    "lijsten": [
     "guides"
@@ -9675,8 +9674,10 @@
    "openalex": "W2153811363",
    "citeert": [],
    "geciteerd_door": [],
-   "regels": [],
-   "gewicht": 0
+   "regels": [
+    "5a78cab9bd"
+   ],
+   "gewicht": 2
   },
   "pubmed.ncbi.nlm.nih.gov/25636672": {
    "titel": "Preoperative embolization in surgical treatment of spinal metastases: single-blind, randomized controlled clinical trial of efficacy in decreasing intraoperative blood loss",
@@ -9720,10 +9721,8 @@
    "openalex": "W2222425150",
    "citeert": [],
    "geciteerd_door": [],
-   "regels": [
-    "cff4478d07"
-   ],
-   "gewicht": 2
+   "regels": [],
+   "gewicht": 0
   },
   "sciencedirect.com/science/article/abs/pii/s1529943025000178": {
    "titel": "Optimizing surgical strategies: a systematic review of the effectiveness of preoperative arterial embolization for hypervascular metastatic spinal tumors",
@@ -9752,8 +9751,10 @@
    "openalex": "W4388561207",
    "citeert": [],
    "geciteerd_door": [],
-   "regels": [],
-   "gewicht": 0
+   "regels": [
+    "80ec3c4124"
+   ],
+   "gewicht": 2
   },
   "pubmed.ncbi.nlm.nih.gov/35263662": {
    "titel": "Preoperative embolization in surgical treatment of spinal metastases originating from non-hypervascular primary tumors: a propensity score matched study using 495 patients",
@@ -9812,10 +9813,8 @@
    "openalex": "W4415333097",
    "citeert": [],
    "geciteerd_door": [],
-   "regels": [
-    "e7df96469d"
-   ],
-   "gewicht": 2
+   "regels": [],
+   "gewicht": 0
   },
   "doi.org/10.1097/brs.0000000000005182": {
    "titel": "Surgical Outcomes After Preoperative Embolization in Hypervascular Spinal Metastases: A Propensity Scored Study of 191 Patients",
@@ -9845,7 +9844,7 @@
    "citeert": [],
    "geciteerd_door": [],
    "regels": [
-    "5265a680a3"
+    "bdde2af3bf"
    ],
    "gewicht": 2
   },
@@ -9889,6 +9888,36 @@
    ],
    "lijsten": [
     "ongoing"
+   ],
+   "doi": null,
+   "openalex": null,
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "richtlijnendatabase.nl/richtlijn/botmetastasen/preoperatieve_embolisatie_bij_rl_botmetastasen.html": {
+   "titel": "Richtlijn Botmetastasen - Preoperatieve embolisatie",
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "lijsten": [
+    "guides"
+   ],
+   "doi": null,
+   "openalex": null,
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "richtlijnendatabase.nl/richtlijn/wervelmetastasen/treatment/surgery.html": {
+   "titel": "Richtlijn Wervelmetastasen - Chirurgie",
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "lijsten": [
+    "guides"
    ],
    "doi": null,
    "openalex": null,

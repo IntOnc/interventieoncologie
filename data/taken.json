@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-12-19",
+ "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 679,
+  "totaal": 677,
   "per_prioriteit": {
    "1": 1,
    "2": 494,
-   "3": 184
+   "3": 182
   },
   "per_soort": {
    "trial_resultaat": 1,
@@ -15,7 +15,7 @@
    "nl_en_verschil": 2,
    "belasting_invullen": 41,
    "bron_koppelen": 17,
-   "getal_toevoegen": 7,
+   "getal_toevoegen": 5,
    "verouderd": 4
   }
  },
@@ -830,14 +830,14 @@
    "uitkomst": "fc5ed38f7a"
   },
   {
-   "id": "aa1ff2ea1b",
+   "id": "16123898b8",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "wervel-embolisatie",
-   "wat": "Resultaatregel: ['1100', '948'] staat niet in het abstract van 'Effects of preoperative embolization on outcomes in histopathologically nonhypervascular s'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.3171/2025.6.spine25223",
-   "uitkomst": "e7df96469d"
+   "wat": "Resultaatregel: ['0.01', '0.03', '126'] staat niet in het abstract van 'The role of preoperative transarterial embolization in spinal tumors: a large single-cente'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23218826/",
+   "uitkomst": "5a78cab9bd"
   },
   {
    "id": "011a3cef6b",
@@ -7586,28 +7586,12 @@
    "veld": "results[4]"
   },
   {
-   "id": "37ff8148ae",
+   "id": "8914ef91d2",
    "prioriteit": 3,
    "soort": "getal_toevoegen",
    "kaart": "wervel-embolisatie",
-   "wat": "Resultaatregel zonder getal: Significant lager intraoperatief bloedverlies na preoperatieve embolisatie van hypervasculaire wervelmetastasen (systematische review en met",
-   "veld": "results[0]"
-  },
-  {
-   "id": "0ab93cd81c",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "wervel-embolisatie",
-   "wat": "Resultaatregel zonder getal: Het voordeel is vooral aangetoond bij angiografisch hypervasculaire tumoren, niet bij hypovasculaire (meta-analyse).",
-   "veld": "results[1]"
-  },
-  {
-   "id": "53640a5ad2",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "wervel-embolisatie",
-   "wat": "Resultaatregel zonder getal: Palliatieve embolisatie kan pijn en lokale tumorlast verminderen.",
-   "veld": "results[4]"
+   "wat": "Resultaatregel zonder getal: Pijn: na embolisatie vóór chirurgie en SBRT daalden de pijnscores direct (p<0,001; 47 patiënten, Damante et al., Neurosurgery 2023).",
+   "veld": "results[2]"
   },
   {
    "id": "ef188857bd",

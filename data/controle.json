@@ -1,19 +1,19 @@
 {
- "bijgewerkt": "2026-12-19",
+ "bijgewerkt": "2026-12-20",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1889,
+  "paren": 1884,
   "nl_en_verschil": 19,
   "publicaties": 1019,
   "getallen_samenvatting": 6643,
   "niet_herleid_samenvatting": 649,
   "zonder_abstract": 411,
-  "regels": 220,
-  "regels_geen_abstract": 45,
+  "regels": 218,
+  "regels_geen_abstract": 46,
   "regels_bron_onbekend": 17,
-  "regels_geverifieerd": 70,
+  "regels_geverifieerd": 69,
   "regels_niet_herleid": 81,
-  "regels_zonder_getal": 7
+  "regels_zonder_getal": 5
  },
  "bevindingen": [
   {
@@ -1172,15 +1172,16 @@
   {
    "soort": "regel_getal",
    "kaart": "wervel-embolisatie",
-   "veld": "results[2]",
-   "id": "e7df96469d",
-   "bron": "Effects of preoperative embolization on outcomes in histopathologically nonhypervascular s",
-   "url": "https://doi.org/10.3171/2025.6.spine25223",
+   "veld": "results[1]",
+   "id": "5a78cab9bd",
+   "bron": "The role of preoperative transarterial embolization in spinal tumors: a large single-cente",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23218826/",
    "niet_in_abstract": [
-    "1100",
-    "948"
+    "0.01",
+    "0.03",
+    "126"
    ],
-   "tekst": "Gecorrigeerde vergelijkingen (propensity score) zijn niet eenduidig. Bij hypervasculaire histologie (46 tegen 46 patienten, tumoren kleiner dan 9 cm³) embolisatie tegen geen embolisatie: bloedverlies "
+   "tekst": "Embolisatiegraad: een completere embolisatie ging samen met minder bloedverlies, zowel bij angiografisch hypervasculaire (p=0,01) als niet-hypervasculaire tumoren (p=0,03) (126 patiënten; Huang et al."
   },
   {
    "soort": "regel_getal",
