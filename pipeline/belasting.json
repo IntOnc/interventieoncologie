@@ -93,14 +93,14 @@
   },
   "rcc-ablatie": {
    "opname": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "dagbehandeling",
+    "toelichting": "\"median hospitalization time: 0 days for ablation, 2 days for resection, 2 days for nephrectomy\" (Deens landelijk register, T1a)",
+    "bron": "https://doi.org/10.1148/radiol.251485"
    },
    "verdoving": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "wisselend",
+    "toelichting": "Cryoablatie onder narcose of sedatie: \"148 patients who received PCA in GA ... and 202 patients who received PCA in CS\"; RFA \"more frequently performed under local anesthesia (93.2% vs. 0%\" (Yang et al., Cancers 2026)",
+    "bron": "https://doi.org/10.1007/s00270-025-04079-7"
    },
    "herstel": {
     "waarde": null,
@@ -108,9 +108,9 @@
     "bron": null
    },
    "herhaalbaar": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "ja",
+    "toelichting": "\"Local recurrence was most frequent following ablation ... but was treatable with additional procedures.\"",
+    "bron": "https://doi.org/10.1148/radiol.251485"
    }
   },
   "desmoid-cryo": {
