@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 48,
+  "geen_abstract": 49,
   "bron_onbekend": 17,
-  "geverifieerd": 68,
+  "geverifieerd": 67,
   "niet_herleid": 81,
   "zonder_getal": 4
  },
@@ -4245,11 +4245,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "6ec6c343b5",
+   "id": "67f6ddea32",
    "kaart": "vcs-stent",
    "regel": 3,
-   "tekst_nl": "Stentkeuze: gecoverde stents hadden na 12 maanden een primaire doorgankelijkheid van 90,9% tegen 77,1% en minder herinterventies (1,7% tegen 9,0%), niet gerandomiseerd (Basilio et al., Angiol Cir Vasc 2025); veneuze en conventionele nitinolstents verschilden niet (Matthaiou et al., J Vasc Interv Radiol 2020).",
-   "tekst_en": "Stent choice: covered stents had 12-month primary patency of 90.9% versus 77.1% and fewer reinterventions (1.7% versus 9.0%), not randomised (Basilio et al., Angiol Cir Vasc 2025); venous-dedicated and conventional nitinol stents did not differ (Matthaiou et al., J Vasc Interv Radiol 2020).",
+   "tekst_nl": "Stentkeuze: gecoverde stents hadden na 12 maanden een primaire doorgankelijkheid van 90,9% tegen 77,1% en minder herinterventies (1,7% tegen 9,0%), niet gerandomiseerd (Basilio et al., Angiol Cir Vasc 2025), in een vergelijkend cohort met historische controles 94% tegen 48% (p=0,038; Gwon et al., Radiology 2013); veneuze en conventionele nitinolstents verschilden niet (Matthaiou et al., J Vasc Interv Radiol 2020).",
+   "tekst_en": "Stent choice: covered stents had 12-month primary patency of 90.9% versus 77.1% and fewer reinterventions (1.7% versus 9.0%), not randomised (Basilio et al., Angiol Cir Vasc 2025), in a comparative cohort with historical controls 94% versus 48% (p=0.038; Gwon et al., Radiology 2013); venous-dedicated and conventional nitinol stents did not differ (Matthaiou et al., J Vasc Interv Radiol 2020).",
    "soort": "pijn",
    "tijdstip": [
     "12 maanden"
@@ -4260,7 +4260,10 @@
     "90.9",
     "77.1",
     "1.7",
-    "9"
+    "9",
+    "94",
+    "48",
+    "0038"
    ],
    "bron": {
     "sleutel": "pubmed.ncbi.nlm.nih.gov/33127247",
@@ -4271,7 +4274,9 @@
     "n": 156
    },
    "niet_in_abstract": [
+    "0038",
     "1.7",
+    "48",
     "77.1",
     "90.9"
    ],
@@ -4383,11 +4388,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "cb21e68a81",
+   "id": "0c742004db",
    "kaart": "neurolyse",
    "regel": 1,
-   "tekst_nl": "Beloop na CT-geleide neurolyse: gepoolde pijnscore 6,72 vooraf, 2,31 op dag 1 tot 2, 3,36 op dag 30 en 3,87 op dag 90 (Matsumoto et al., Abdom Radiol 2022).",
-   "tekst_en": "Course after CT-guided neurolysis: pooled pain score 6.72 before, 2.31 at day 1 to 2, 3.36 at day 30 and 3.87 at day 90 (Matsumoto et al., Abdom Radiol 2022).",
+   "tekst_nl": "Beloop na CT-geleide neurolyse: gepoolde pijnscore 6,72 vooraf, 2,31 op dag 1 tot 2, 3,36 op dag 30 en 3,87 op dag 90 (Matsumoto et al., Abdom Radiol 2022). Bij een kopcarcinoom vaker verlichting dan bij een corpus- of staartcarcinoom: 92% tegen 29% in een prospectieve serie van 50 patiënten (Rykowski et al., Anesthesiology 2000).",
+   "tekst_en": "Course after CT-guided neurolysis: pooled pain score 6.72 before, 2.31 at day 1 to 2, 3.36 at day 30 and 3.87 at day 90 (Matsumoto et al., Abdom Radiol 2022). Relief was more frequent with a head tumour than with a body or tail tumour: 92% versus 29% in a prospective series of 50 patients (Rykowski et al., Anesthesiology 2000).",
    "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [],
@@ -4399,18 +4404,20 @@
     "3.36",
     "30",
     "3.87",
-    "90"
+    "90",
+    "92",
+    "29",
+    "50"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00261-022-03670-7",
-    "url": "https://link.springer.com/article/10.1007/s00261-022-03670-7",
-    "titel": "Computed tomography-guided single celiac plexus neurolysis analgesic efficacy and safety: a systematic review and meta-analysis",
+    "sleutel": "doi.org/10.1097/00000542-200002000-00014",
+    "url": "https://doi.org/10.1097/00000542-200002000-00014",
+    "titel": "Efficacy of neurolytic celiac plexus block in varying locations of pancreatic cancer: influence on pain relief",
     "lijst": "latest",
-    "opzet": null,
-    "n": null
+    "opzet": "prosp",
+    "n": 50
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "5349f198ac",
