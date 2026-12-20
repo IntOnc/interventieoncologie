@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 677,
+  "totaal": 678,
   "per_prioriteit": {
    "1": 1,
-   "2": 494,
+   "2": 495,
    "3": 182
   },
   "per_soort": {
    "trial_resultaat": 1,
    "getal_herleiden": 196,
    "nieuwe_publicatie": 411,
-   "nl_en_verschil": 2,
+   "nl_en_verschil": 3,
    "belasting_invullen": 41,
    "bron_koppelen": 17,
    "getal_toevoegen": 5,
@@ -6094,6 +6094,14 @@
    "kaart": "hcc-tare",
    "wat": "latest[41]: getallen verschillen tussen NL ['7'] en EN [].",
    "veld": "latest[41]"
+  },
+  {
+   "id": "5439aeb167",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "vertebroplastiek",
+   "wat": "latest[19]: getallen verschillen tussen NL ['0', '10'] en EN ['11'].",
+   "veld": "latest[19]"
   },
   {
    "id": "8ddada13eb",
