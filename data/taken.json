@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 621,
+  "totaal": 610,
   "per_prioriteit": {
-   "2": 478,
-   "3": 143
+   "2": 480,
+   "3": 130
   },
   "per_soort": {
-   "getal_herleiden": 165,
+   "getal_herleiden": 155,
    "nieuwe_publicatie": 397,
    "nl_en_verschil": 6,
    "belasting_invullen": 38,
-   "bron_koppelen": 10,
+   "bron_koppelen": 9,
    "getal_toevoegen": 2,
    "verouderd": 3
   }
@@ -427,6 +427,26 @@
    "veld": "results[1]",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y",
    "uitkomst": "b9e6a21be5"
+  },
+  {
+   "id": "f5d1c931c7",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel: ['47', '59.4'] staat niet in het abstract van 'Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1007/s11547-025-02167-9",
+   "uitkomst": "c8c01cd153"
+  },
+  {
+   "id": "990025cf2e",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel: ['0.54'] staat niet in het abstract van 'Embolization alone is as effective as TACE for unresectable HCC: systematic review and met'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1186/s12876-024-03282-z",
+   "uitkomst": "48f7a0c4fe"
   },
   {
    "id": "072508d9de",
@@ -6161,14 +6181,6 @@
    "veld": "results[1]"
   },
   {
-   "id": "3433741134",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
-   "veld": "results[4]"
-  },
-  {
    "id": "08d17c9ece",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -6573,114 +6585,6 @@
    "wat": "Samenvatting van 'Transarterial Chemoembolization with Radiofrequency Ablation versus Surgical Resection for': ['0.01', '0.26', '0.78'] (van 21) niet in het abstract.",
    "veld": "latest[17]",
    "url": "https://doi.org/10.1148/radiol.241096"
-  },
-  {
-   "id": "fa58c6bf8d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Sorafenib in combination with transarterial chemoembolisation in patients with unresectabl': ['0.94', '0.99'] (van 5) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://doi.org/10.1016/S2468-1253(17)30156-5"
-  },
-  {
-   "id": "3cdbef2b01",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Lenvatinib Combined With Transarterial Chemoembolization as First-Line Treatment for Advan': ['20.8', '45.9'] (van 5) niet in het abstract.",
-   "veld": "core[5]",
-   "url": "https://doi.org/10.1200/JCO.22.00392"
-  },
-  {
-   "id": "3f3d82e3c6",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Safety, efficacy, and survival of different transarterial chemoembolization techniques in ': ['0.44', '82.2', '95.2', '96.4'] (van 7) niet in het abstract.",
-   "veld": "latest[3]",
-   "url": "https://link.springer.com/article/10.1007/s00432-024-05722-5"
-  },
-  {
-   "id": "802cbf585b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'High-concentration doxorubicin in cTACE: a retrospective cohort study of efficacy and safe': ['1.27', '1.35', '106', '12.7', '5.9', '51', '55', '57', '7.3'] (van 19) niet in het abstract.",
-   "veld": "latest[4]",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00022-2"
-  },
-  {
-   "id": "47f2cd4054",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Durvalumab with or without bevacizumab with transarterial chemoembolisation in hepatocellu': ['0.77', '8.2'] (van 5) niet in het abstract.",
-   "veld": "latest[6]",
-   "url": "https://doi.org/10.1016/S0140-6736(24)02551-0"
-  },
-  {
-   "id": "796368417c",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Durvalumab and tremelimumab, with or without lenvatinib, combined with transarterial chemo': ['0.0007', '0.18', '0.7', '0.84', '34.7', '39.5', '9.8'] (van 16) niet in het abstract.",
-   "veld": "latest[10]",
-   "url": "https://doi.org/10.1016/S1470-2045(26)00278-0"
-  },
-  {
-   "id": "333a5d1ec1",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'On-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab in pa': ['0.0089', '0.71', '0.96', '11.3', '34.53', '35.38', '7.03', '7.7'] (van 12) niet in het abstract.",
-   "veld": "latest[11]",
-   "url": "https://doi.org/10.1016/S2468-1253(26)00212-8"
-  },
-  {
-   "id": "51b08cddee",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (': ['0.22', '0.31', '0.9', '2.74', '2.93', '32.7', '48.3', '49.8', '60.6', '65.3'] (van 14) niet in het abstract.",
-   "veld": "latest[14]",
-   "url": "https://doi.org/10.1016/j.ejca.2021.08.027"
-  },
-  {
-   "id": "206e947b12",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Orantinib versus placebo combined with transcatheter arterial chemoembolisation in patient': ['1090', '31.1', '32.3'] (van 8) niet in het abstract.",
-   "veld": "latest[15]",
-   "url": "https://doi.org/10.1016/S2468-1253(17)30290-X"
-  },
-  {
-   "id": "afc20e8e6b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he': ['25', '89'] (van 9) niet in het abstract.",
-   "veld": "latest[33]",
-   "url": "https://doi.org/10.1007/s11547-025-02167-9"
-  },
-  {
-   "id": "707ce82179",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Extent of Embolization as an Independent Prognostic Factor in Superselective Conventional ': ['0.01', '0.16'] (van 17) niet in het abstract.",
-   "veld": "latest[34]",
-   "url": "https://doi.org/10.2147/jhc.s573705"
-  },
-  {
-   "id": "9805d02e2e",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Transarterial chemoembolization plus apatinib for unresectable hepatocellular carcinoma: a': ['0.45', '15', '178', '280'] (van 10) niet in het abstract.",
-   "veld": "latest[41]",
-   "url": "https://doi.org/10.1186/s12916-025-04159-y"
   },
   {
    "id": "82eacec49d",

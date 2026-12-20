@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1970,
+  "paren": 1971,
   "nl_en_verschil": 21,
-  "publicaties": 1103,
-  "getallen_samenvatting": 6642,
-  "niet_herleid_samenvatting": 626,
-  "zonder_abstract": 495,
+  "publicaties": 1104,
+  "getallen_samenvatting": 6627,
+  "niet_herleid_samenvatting": 607,
+  "zonder_abstract": 496,
   "regels": 219,
   "regels_geen_abstract": 51,
-  "regels_niet_herleid": 89,
-  "regels_bron_onbekend": 12,
-  "regels_geverifieerd": 65,
+  "regels_niet_herleid": 91,
+  "regels_bron_onbekend": 11,
+  "regels_geverifieerd": 64,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -537,51 +537,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "core[5]",
-   "titel": "Lenvatinib Combined With Transarterial Chemoembolization as First-Line Treatment for Advan",
-   "url": "https://doi.org/10.1200/JCO.22.00392",
-   "niet_in_abstract": [
-    "20.8",
-    "45.9"
-   ],
-   "van": 5
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-tace",
-   "veld": "latest[3]",
-   "titel": "Safety, efficacy, and survival of different transarterial chemoembolization techniques in ",
-   "url": "https://link.springer.com/article/10.1007/s00432-024-05722-5",
-   "niet_in_abstract": [
-    "0.44",
-    "82.2",
-    "95.2",
-    "96.4"
-   ],
-   "van": 7
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-tace",
-   "veld": "latest[4]",
-   "titel": "High-concentration doxorubicin in cTACE: a retrospective cohort study of efficacy and safe",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00022-2",
-   "niet_in_abstract": [
-    "1.27",
-    "1.35",
-    "106",
-    "12.7",
-    "5.9",
-    "51",
-    "55",
-    "57",
-    "7.3"
-   ],
-   "van": 19
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-tace",
    "veld": "latest[6]",
    "titel": "Durvalumab with or without bevacizumab with transarterial chemoembolisation in hepatocellu",
    "url": "https://doi.org/10.1016/S0140-6736(24)02551-0",
@@ -684,25 +639,29 @@
    "van": 17
   },
   {
-   "soort": "samenvatting_getal",
+   "soort": "regel_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[41]",
-   "titel": "Transarterial chemoembolization plus apatinib for unresectable hepatocellular carcinoma: a",
-   "url": "https://doi.org/10.1186/s12916-025-04159-y",
+   "veld": "results[3]",
+   "id": "c8c01cd153",
+   "bron": "Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he",
+   "url": "https://doi.org/10.1007/s11547-025-02167-9",
    "niet_in_abstract": [
-    "0.45",
-    "15",
-    "178",
-    "280"
+    "47",
+    "59.4"
    ],
-   "van": 10
+   "tekst": "Techniek en selectiviteit: alleen retrospectief onderzocht; TACE volgens vooraf vastgelegde technische criteria gaf vaker objectieve respons na de eerste sessie (59,4% versus 47,0%) en een langere tot"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "hcc-tace",
    "veld": "results[4]",
-   "id": "99efcbcfdc",
-   "tekst": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025)."
+   "id": "48f7a0c4fe",
+   "bron": "Embolization alone is as effective as TACE for unresectable HCC: systematic review and met",
+   "url": "https://doi.org/10.1186/s12876-024-03282-z",
+   "niet_in_abstract": [
+    "0.54"
+   ],
+   "tekst": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025)."
   },
   {
    "soort": "nl_en_getal",

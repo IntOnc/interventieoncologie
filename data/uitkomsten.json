@@ -3,9 +3,9 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 51,
-  "niet_herleid": 89,
-  "bron_onbekend": 12,
-  "geverifieerd": 65,
+  "niet_herleid": 91,
+  "bron_onbekend": 11,
+  "geverifieerd": 64,
   "zonder_getal": 2
  },
  "records": [
@@ -963,30 +963,22 @@
    "status": "geverifieerd"
   },
   {
-   "id": "8c67bd7198",
+   "id": "71094afae4",
    "kaart": "hcc-tace",
    "regel": 1,
-   "tekst_nl": "DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010); bij selectieve TACE gaf conventionele TACE vaker een complete respons na 3 maanden (75,2% versus 27,6%; 200 patiënten), maar ook vaker koorts (45,5% versus 19,4%; Ikeda et al., Liver Cancer 2022).",
-   "tekst_en": "DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010); in selective TACE, conventional TACE gave complete response at 3 months more often (75.2% versus 27.6%; 200 patients), but also more fever (45.5% versus 19.4%; Ikeda et al., Liver Cancer 2022).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "3 maanden"
-   ],
+   "tekst_nl": "DEB-TACE of conventionele TACE: objectieve respons 52% versus 44% (p=0,11; PRECISION V, gerandomiseerd, 212 patiënten; Lammer et al., CVIR 2010); bij selectieve TACE vaker complete respons na conventionele TACE (75,2% versus 27,6%; 200 patiënten; Ikeda et al., Liver Cancer 2022).",
+   "tekst_en": "DEB-TACE or conventional TACE: objective response 52% versus 44% (p=0.11; PRECISION V, randomised, 212 patients; Lammer et al., CVIR 2010); in selective TACE more complete responses after conventional TACE (75.2% versus 27.6%; 200 patients; Ikeda et al., Liver Cancer 2022).",
+   "soort": "respons",
+   "tijdstip": [],
    "kerngetallen": [
     "52",
-    "44",
-    "75.2",
-    "27.6"
+    "44"
    ],
    "getallen": [
-    "212",
     "52",
     "44",
     "0.11",
-    "3",
-    "75.2",
-    "27.6",
-    "200"
+    "212"
    ],
    "bron": {
     "sleutel": "doi.org/10.1159/000525500",
@@ -999,24 +991,22 @@
    "status": "geen_abstract"
   },
   {
-   "id": "4bdfbeeb5d",
+   "id": "be9ae7c52b",
    "kaart": "hcc-tace",
    "regel": 2,
-   "tekst_nl": "Cytostaticum en bereiding: cisplatine of epirubicine maakte geen verschil in totale overleving (ACE 500, 455 patiënten; HR 0,90; p=0,22; Aramaki et al., Eur J Cancer 2021), miriplatine of epirubicine evenmin (fase III, 247 patiënten; HR 1,01; p=0,946; Ikeda et al., J Gastroenterol 2017); kleinere trials wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025).",
-   "tekst_en": "Cytotoxic agent and preparation: cisplatin or epirubicin made no difference in overall survival (ACE 500, 455 patients; HR 0.90; p=0.22; Aramaki et al., Eur J Cancer 2021), nor did miriplatin or epirubicin (phase III, 247 patients; HR 1.01; p=0.946; Ikeda et al., J Gastroenterol 2017); smaller trials point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025).",
+   "tekst_nl": "Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025).",
+   "tekst_en": "Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025).",
    "soort": "overleving",
    "tijdstip": [],
    "kerngetallen": [
     "0.9"
    ],
    "getallen": [
-    "500",
-    "455",
     "0.9",
     "0.22",
-    "247",
+    "455",
     "1.01",
-    "0946"
+    "247"
    ],
    "bron": {
     "sleutel": "doi.org/10.1159/000552229",
@@ -1030,18 +1020,22 @@
    "status": "geverifieerd"
   },
   {
-   "id": "09cec5c935",
+   "id": "c8c01cd153",
    "kaart": "hcc-tace",
    "regel": 3,
-   "tekst_nl": "Selectiviteit: alleen retrospectief onderzocht; bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026).",
-   "tekst_en": "Selectivity: studied only retrospectively; for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026).",
+   "tekst_nl": "Techniek en selectiviteit: alleen retrospectief onderzocht; TACE volgens vooraf vastgelegde technische criteria gaf vaker objectieve respons na de eerste sessie (59,4% versus 47,0%) en een langere totale overleving (HR 0,792; 3059 patiënten; Jiang et al., Liver Cancer 2026); bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026).",
+   "tekst_en": "Technique and selectivity: studied only retrospectively; TACE meeting predefined technical criteria gave objective response after the first session more often (59.4% versus 47.0%) and longer overall survival (HR 0.792; 3059 patients; Jiang et al., Liver Cancer 2026); for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026).",
    "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [
-    "38",
-    "7.5"
+    "59.4",
+    "47"
    ],
    "getallen": [
+    "59.4",
+    "47",
+    "0792",
+    "3059",
     "3"
    ],
    "bron": {
@@ -1052,15 +1046,18 @@
     "opzet": "retro",
     "n": 89
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "47",
+    "59.4"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "99efcbcfdc",
+   "id": "48f7a0c4fe",
    "kaart": "hcc-tace",
    "regel": 4,
-   "tekst_nl": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
-   "tekst_en": "Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025).",
+   "tekst_nl": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025).",
+   "tekst_en": "Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Wang et al., Quant Imaging Med Surg 2025).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -1071,7 +1068,18 @@
     "32",
     "7.73"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1186/s12876-024-03282-z",
+    "url": "https://doi.org/10.1186/s12876-024-03282-z",
+    "titel": "Embolization alone is as effective as TACE for unresectable HCC: systematic review and meta-analysis of randomized controlled trails",
+    "lijst": "latest",
+    "opzet": "meta_rct",
+    "n": 683
+   },
+   "niet_in_abstract": [
+    "0.54"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "ca9185f513",
