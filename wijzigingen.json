@@ -3,6 +3,16 @@
  "regels": [
   {
    "datum": "2026-12-20",
+   "kaart": "hcc-tare",
+   "kort": "TARE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radioembolization Versus Chemoembolization (DEBDOX) for the Treatment of Unresectable Hepatocellular Carcinoma: A Propensity Matched Study",
+   "bron": "https://pubmed.ncbi.nlm.nih.gov/26722049/",
+   "reden": "Archiefronde hcc-tare: laatste 9 niveau-A-items beoordeeld, gematcht cohort Y90 tegen DEBDOX (Akinwande 2016) opgenomen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
    "kaart": "wervel-embolisatie",
    "kort": "Embolisatie wervel",
    "type": "richtlijn",
@@ -7765,52 +7775,6 @@
    "wat": "Percutaneous Nephrostomy Versus Retrograde Ureteral Stent for Management of Malignant Ureteral Obstruction in Adults: a Systematic Review of the Literature",
    "bron": "https://doi.org/10.48083/aykf2124",
    "reden": "Archiefronde urineweg-drainage: 27 items niveau A beoordeeld, 6 publicaties opgenomen (SIUJ 2023, BJUI Compass 2024, Lapitan 2011, Carrafiello 2007, Zanon 2026, Selman Mert 2026), kernboodschap overleving gecorrigeerd (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "desmoid-cryo",
-   "kort": "Cryo desmoïd",
-   "type": "tekst",
-   "wat": "Cryoablatie van desmoïdtumor",
-   "velden": [
-    "results",
-    "pos"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation",
-     "bron": "https://doi.org/10.1007/s00270-022-03091-5"
-    },
-    {
-     "wat": "Percutaneous Management of Desmoid Tumors",
-     "bron": "https://doi.org/10.1007/s11912-026-01821-3"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Non-progressie ongeveer 86% en 1-jaars progressievrije overleving ongeveer 85% (3-jaars circa 78%) in een systematische review van 214 patiënten (Vora et al., PLOS One 2021). • Pijn: bij een uitgangs-VAS ≥3 haalde ongeveer 87% een daling van ≥3 punten; mediane tijd tot verbetering 2,5 maanden (Vora et al., PLOS One 2021). • Prospectieve bevestiging (CRYODESMO-O1; Kurtz et al., Eur J Cancer 2021): mediane progressievrije overleving niet bereikt bij 31 maanden follow-up. • Gunstig veiligheidsprofiel: majeure complicaties ongeveer 4%, met zenuwletsel als belangrijkste (Vora et al., PLOS One 2021).",
-      "en": "Non-progression about 86% and 1-year progression-free survival about 85% (3-year around 78%) in a systematic review of 214 patients (Vora et al., PLOS One 2021). • Pain: with baseline VAS ≥3, about 87% achieved a decrease of ≥3 points; median time to improvement 2.5 months (Vora et al., PLOS One 2021). • Prospective confirmation (CRYODESMO-O1; Kurtz et al., Eur J Cancer 2021): median progression-free survival not reached at 31 months of follow-up. • Favourable safety profile: major complications about 4%, with nerve injury the most common (Vora et al., PLOS One 2021)."
-     },
-     "nieuw": {
-      "nl": "Non-progressie ongeveer 86% en 1-jaars progressievrije overleving ongeveer 85% (3-jaars circa 78%) in een systematische review van 214 patiënten (Vora et al., PLOS One 2021). • Pijn: bij een uitgangs-VAS ≥3 haalde ongeveer 87% een daling van ≥3 punten; mediane tijd tot verbetering 2,5 maanden (Vora et al., PLOS One 2021). • Prospectieve bevestiging (CRYODESMO-O1; Kurtz et al., Eur J Cancer 2021): mediane progressievrije overleving niet bereikt bij 31 maanden follow-up. • Majeure complicaties gepoold ongeveer 4%, met zenuwletsel als belangrijkste (Vora et al., PLOS One 2021). Per patiënt gerekend ligt het hoger: graad 3 tot 4-toxiciteit bij 22% in de prospectieve CRYODESMO-O1-studie (50 patiënten, mediane tumordiameter 89 mm), en majeure complicaties bij 13,3 tot 30% van de patiënten tegen 2,4 tot 6,7% van de sessies in een systematische review van 5 studies met 146 patiënten (Cazzato et al., CVIR 2022).",
-      "en": "Non-progression about 86% and 1-year progression-free survival about 85% (3-year around 78%) in a systematic review of 214 patients (Vora et al., PLOS One 2021). • Pain: with baseline VAS ≥3, about 87% achieved a decrease of ≥3 points; median time to improvement 2.5 months (Vora et al., PLOS One 2021). • Prospective confirmation (CRYODESMO-O1; Kurtz et al., Eur J Cancer 2021): median progression-free survival not reached at 31 months of follow-up. • Pooled major complications about 4%, with nerve injury the most common (Vora et al., PLOS One 2021). Per patient the rate is higher: grade 3 to 4 toxicity in 22% in the prospective CRYODESMO-O1 study (50 patients, median tumour diameter 89 mm), and major complications in 13.3 to 30% of patients versus 2.4 to 6.7% of sessions in a systematic review of 5 studies with 146 patients (Cazzato et al., CVIR 2022)."
-     }
-    },
-    {
-     "veld": "pos",
-     "oud": {
-      "nl": "Lokale optie na active surveillance. Richtlijnen en het internationale desmoïd-consensus plaatsen active surveillance als eerste stap, met cryoablatie als lokale behandeling bij progressie of symptomen. • Progressieve of symptomatische, meestal extra-abdominale desmoïdtumor die percutaan bereikbaar is met een veilige marge tot zenuwen en vitale structuren. Er is geen vaste grootte-grens; de ligging ten opzichte van zenuwen weegt zwaarder dan de diameter. • Non-progressie ongeveer 86% en 1-jaars progressievrije overleving ongeveer 85% bij 214 patiënten, met majeure complicaties bij ongeveer 4% (Vora et al., PLOS One 2021). Chirurgie is grotendeels verlaten wegens hoge recidiefkans en functieverlies; een directe gerandomiseerde vergelijking met chirurgie of radiotherapie bestaat niet.",
-      "en": "Local option after active surveillance. Guidelines and the international desmoid consensus place active surveillance first, with cryoablation as local treatment on progression or symptoms. • Progressive or symptomatic, usually extra-abdominal desmoid tumour reachable percutaneously with a safe margin to nerves and vital structures. There is no fixed size threshold; position relative to nerves matters more than diameter. • Non-progression about 86% and 1-year progression-free survival about 85% in 214 patients, with major complications in about 4% (Vora et al., PLOS One 2021). Surgery has largely been abandoned because of high recurrence and functional loss; no direct randomised comparison with surgery or radiotherapy exists."
-     },
-     "nieuw": {
-      "nl": "Lokale optie na active surveillance. Richtlijnen en het internationale desmoïd-consensus plaatsen active surveillance als eerste stap, met cryoablatie als lokale behandeling bij progressie of symptomen. De update van de mondiale consensus (Desmoid Tumor Working Group, JAMA Oncology 2024) plaatst lokale ablatieve behandelingen zoals cryotherapie naast chirurgie en radiotherapie in het behandelalgoritme en legt de behandeling bij verwijscentra met een multidisciplinair tumorboard. • Progressieve of symptomatische, meestal extra-abdominale desmoïdtumor die percutaan bereikbaar is met een veilige marge tot zenuwen en vitale structuren. Er is geen vaste grootte-grens; de ligging ten opzichte van zenuwen weegt zwaarder dan de diameter. • Non-progressie ongeveer 86% en 1-jaars progressievrije overleving ongeveer 85% bij 214 patiënten, met majeure complicaties bij ongeveer 4% (Vora et al., PLOS One 2021). Chirurgie is grotendeels verlaten wegens hoge recidiefkans en functieverlies; een directe gerandomiseerde vergelijking met chirurgie of radiotherapie bestaat niet.",
-      "en": "Local option after active surveillance. Guidelines and the international desmoid consensus place active surveillance first, with cryoablation as local treatment on progression or symptoms. The update of the global consensus (Desmoid Tumor Working Group, JAMA Oncology 2024) positions local ablative treatments such as cryotherapy alongside surgery and radiotherapy in the treatment algorithm and places treatment in referral centres with a multidisciplinary tumour board. • Progressive or symptomatic, usually extra-abdominal desmoid tumour reachable percutaneously with a safe margin to nerves and vital structures. There is no fixed size threshold; position relative to nerves matters more than diameter. • Non-progression about 86% and 1-year progression-free survival about 85% in 214 patients, with major complications in about 4% (Vora et al., PLOS One 2021). Surgery has largely been abandoned because of high recurrence and functional loss; no direct randomised comparison with surgery or radiotherapy exists."
-     }
-    }
-   ],
-   "reden": "Archiefronde desmoid-cryo: consensusupdate 2024, systematische review Cazzato 2022 en overzicht Landinez 2026 toegevoegd; veiligheidsregel en CRYODESMO-O1-samenvatting aangevuld; 10 archiefitems beoordeeld (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
