@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 676,
+  "totaal": 675,
   "per_prioriteit": {
-   "2": 495,
-   "3": 181
+   "2": 499,
+   "3": 176
   },
   "per_soort": {
-   "getal_herleiden": 196,
+   "getal_herleiden": 200,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 3,
    "belasting_invullen": 41,
-   "bron_koppelen": 17,
-   "getal_toevoegen": 4,
+   "bron_koppelen": 13,
+   "getal_toevoegen": 3,
    "verouderd": 4
   }
  },
@@ -587,6 +587,46 @@
    "veld": "results[4]",
    "url": "https://doi.org/10.1007/s00330-021-08145-9",
    "uitkomst": "739a4524ac"
+  },
+  {
+   "id": "128dfab7ac",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel: ['46', '64'] staat niet in het abstract van 'Management of Postoperative Lymphoceles After Lymphadenectomy: Percutaneous Catheter Drain'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[0]",
+   "url": "https://doi.org/10.1007/s00270-012-0375-3",
+   "uitkomst": "044896958d"
+  },
+  {
+   "id": "af1e3af534",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel: ['15', '335', '6.7', '97.4'] staat niet in het abstract van 'Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://doi.org/10.1186/s42155-022-00332-z",
+   "uitkomst": "3b20d6c6b0"
+  },
+  {
+   "id": "8c2abfbcaf",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel: ['34', '43', '45', '84', '96'] staat niet in het abstract van 'Therapeutic lymphangiography with ethiodized oil for the management of lymphoceles and chy'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://doi.org/10.1016/j.diii.2023.05.003",
+   "uitkomst": "bf5a5e5dd7"
+  },
+  {
+   "id": "0c745d6951",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "lymfocele",
+   "wat": "Resultaatregel: ['12.2', '16', '26'] staat niet in het abstract van 'A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.4274/dir.2023.232135",
+   "uitkomst": "25e1f8d7a9"
   },
   {
    "id": "d7b43d2047",
@@ -6428,38 +6468,6 @@
    "veld": "results[4]"
   },
   {
-   "id": "15eebc1b2a",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Klinisch succes 97% met percutane drainage alleen en 100% met aanvullende povidonjood-sclerotherapie bij 64 patiënten/70 lymfoceles (CVIR 2013).",
-   "veld": "results[0]"
-  },
-  {
-   "id": "7f01799326",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: OK-432-sclerotherapie: technisch succes 100%, klinisch succes 93% (15/16), geen recidief bij gemiddeld 17 maanden follow-up; één ernstige complicatie (dunnedarm",
-   "veld": "results[1]"
-  },
-  {
-   "id": "1122b3ed30",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Meta-analyse van 16 studies (335 lymfoceles): ethanol toonde als scleroticum de meest consistente resultaten, met klinisch succes 97,4% en recidief 6,7%; milde ",
-   "veld": "results[2]"
-  },
-  {
-   "id": "f686efdc42",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lymfangiografie bij 40 patiënten met 45 symptomatische lymfoceles na lymfeklierdissectie voor prostaatkanker: actief lek zichtbaar bij 96% (43/45), vrijwel alti",
-   "veld": "results[3]"
-  },
-  {
    "id": "849d2d6d59",
    "prioriteit": 3,
    "soort": "bron_koppelen",
@@ -7556,14 +7564,6 @@
    "soort": "getal_toevoegen",
    "kaart": "crc-ire",
    "wat": "Resultaatregel zonder getal: De laesies die met IRE worden behandeld zijn per definitie de moeilijkste; de lokale controle is daarom niet af te zetten tegen die van ther",
-   "veld": "results[4]"
-  },
-  {
-   "id": "a946734e82",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel zonder getal: Sclerotherapie verkort doorgaans de drainageduur en verlaagt het recidiefrisico bij aanhoudend veel drainageproductie.",
    "veld": "results[4]"
   },
   {

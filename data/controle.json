@@ -5,15 +5,15 @@
   "paren": 1920,
   "nl_en_verschil": 20,
   "publicaties": 1055,
-  "getallen_samenvatting": 6643,
-  "niet_herleid_samenvatting": 649,
+  "getallen_samenvatting": 6646,
+  "niet_herleid_samenvatting": 650,
   "zonder_abstract": 447,
   "regels": 218,
   "regels_geen_abstract": 49,
-  "regels_bron_onbekend": 17,
-  "regels_geverifieerd": 67,
-  "regels_niet_herleid": 81,
-  "regels_zonder_getal": 4
+  "regels_bron_onbekend": 13,
+  "regels_geverifieerd": 68,
+  "regels_niet_herleid": 85,
+  "regels_zonder_getal": 3
  },
  "bevindingen": [
   {
@@ -2848,32 +2848,62 @@
    "van": 12
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "lymfocele",
    "veld": "results[0]",
-   "id": "b9606a315d",
-   "tekst": "Klinisch succes 97% met percutane drainage alleen en 100% met aanvullende povidonjood-sclerotherapie bij 64 patiënten/70 lymfoceles (CVIR 2013)."
+   "id": "044896958d",
+   "bron": "Management of Postoperative Lymphoceles After Lymphadenectomy: Percutaneous Catheter Drain",
+   "url": "https://doi.org/10.1007/s00270-012-0375-3",
+   "niet_in_abstract": [
+    "46",
+    "64"
+   ],
+   "tekst": "Drainage: klinisch succes 97% met drainage alleen (46 van 64 patiënten) en 100% bij de 18 met aanvullende povidonjood-sclerotherapie bij productie boven 50 mL per dag; drain gemiddeld 16 tegen 29 dage"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "lymfocele",
    "veld": "results[1]",
-   "id": "4ab50ec39d",
-   "tekst": "OK-432-sclerotherapie: technisch succes 100%, klinisch succes 93% (15/16), geen recidief bij gemiddeld 17 maanden follow-up; één ernstige complicatie (dunnedarm"
+   "id": "3b20d6c6b0",
+   "bron": "Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade",
+   "url": "https://doi.org/10.1186/s42155-022-00332-z",
+   "niet_in_abstract": [
+    "15",
+    "335",
+    "6.7",
+    "97.4"
+   ],
+   "tekst": "Sclerotherapie: met ethanol klinisch succes 97,4% en recidief 6,7% (meta-analyse van 16 niet-vergelijkende studies, 335 lymfoceles; Lippi et al., Cardiovasc Intervent Radiol 2026); met OK-432 klinisch"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "lymfocele",
    "veld": "results[2]",
-   "id": "1e4b42b1d1",
-   "tekst": "Meta-analyse van 16 studies (335 lymfoceles): ethanol toonde als scleroticum de meest consistente resultaten, met klinisch succes 97,4% en recidief 6,7%; milde "
+   "id": "bf5a5e5dd7",
+   "bron": "Therapeutic lymphangiography with ethiodized oil for the management of lymphoceles and chy",
+   "url": "https://doi.org/10.1016/j.diii.2023.05.003",
+   "niet_in_abstract": [
+    "34",
+    "43",
+    "45",
+    "84",
+    "96"
+   ],
+   "tekst": "Lymfangiografie en embolisatie: lek zichtbaar bij 96% (43 van 45 lymfoceles) en klinisch succes van embolisatie 84% (prospectief, één centrum; Ridouani et al., J Urol 2026); bij een therapieresistente"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "lymfocele",
-   "veld": "results[3]",
-   "id": "ef0e7856ee",
-   "tekst": "Lymfangiografie bij 40 patiënten met 45 symptomatische lymfoceles na lymfeklierdissectie voor prostaatkanker: actief lek zichtbaar bij 96% (43/45), vrijwel alti"
+   "veld": "results[4]",
+   "id": "25e1f8d7a9",
+   "bron": "A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic a",
+   "url": "https://doi.org/10.4274/dir.2023.232135",
+   "niet_in_abstract": [
+    "12.2",
+    "16",
+    "26"
+   ],
+   "tekst": "Veiligheid: milde complicaties na sclerotherapie 12,2% (Lippi et al., Cardiovasc Intervent Radiol 2026); één dunnedarmfistel na OK-432 (1 van 16; Kashiwagi et al., CVIR Endovasc 2022); na embolisatie "
   },
   {
    "soort": "regel_getal",
