@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 53,
+  "geen_abstract": 54,
   "niet_herleid": 90,
   "bron_onbekend": 11,
-  "geverifieerd": 63,
+  "geverifieerd": 62,
   "zonder_getal": 2
  },
  "records": [
@@ -2642,30 +2642,36 @@
    "status": "geverifieerd"
   },
   {
-   "id": "2dd246a0c1",
+   "id": "c9c12c44d1",
    "kaart": "long-ablatie",
    "regel": 4,
-   "tekst_nl": "Wat de lokale controle bepaalt: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en bij colorectale metastasen een KRAS-mutatie (lokale progressie na 3 jaar 25% tegen 15%; Fan et al., Int J Surg 2025).",
-   "tekst_en": "What determines local control: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and in colorectal metastases a KRAS mutation (3-year local progression 25% versus 15%; Fan et al., Int J Surg 2025).",
+   "tekst_nl": "Wat de lokale controle bepaalt: een ablatiemarge onder 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), een diameter van 2 cm of meer, en een KRAS-mutatie: bij colorectale metastasen lokale progressie na 3 jaar 25% tegen 15% (Fan et al., Int J Surg 2025), bij primair adenocarcinoom lokaal recidief na 3 jaar 63% tegen 35% (Ziv et al., Radiology 2016).",
+   "tekst_en": "What determines local control: an ablative margin below 2 mm (MLCSG-0802; Hasegawa et al., J Vasc Interv Radiol 2022), a diameter of 2 cm or more, and a KRAS mutation: in colorectal metastases 3-year local progression 25% versus 15% (Fan et al., Int J Surg 2025), in primary adenocarcinoma 3-year local recurrence 63% versus 35% (Ziv et al., Radiology 2016).",
    "soort": "lokale_controle",
    "tijdstip": [
+    "3 jaar",
     "3 jaar"
    ],
    "kerngetallen": [],
    "getallen": [
     "2",
-    "2"
+    "2",
+    "3",
+    "25",
+    "15",
+    "3",
+    "63",
+    "35"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1097/js9.0000000000004089",
-    "url": "https://doi.org/10.1097/js9.0000000000004089",
-    "titel": "Combating colorectal lung metastases via systemic therapy and thermal ablation: RAS mutation impact",
+    "sleutel": "doi.org/10.1148/radiol.2016160003",
+    "url": "https://doi.org/10.1148/radiol.2016160003",
+    "titel": "Lung Adenocarcinoma: Predictive Value of KRAS Mutation Status in Assessing Local Recurrence in Patients Undergoing Image-guided Ablation",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 387
+    "n": 54
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "010a0bca2e",
