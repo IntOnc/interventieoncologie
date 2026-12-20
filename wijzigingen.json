@@ -3,6 +3,60 @@
  "regels": [
   {
    "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Real-time US-CT/MR fusion imaging for percutaneous radiofrequency ablation of hepatocellular carcinoma",
+     "bron": "https://doi.org/10.1016/j.jhep.2016.09.003"
+    },
+    {
+     "wat": "Comparison of transarterial chemoembolization with radiofrequency ablation for unresectable Barcelona Clinic Liver Cancer stage 0/A hepatocellular carcinoma: a propensity score matching",
+     "bron": "https://doi.org/10.1111/jgh.13077"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Groter dan 3 cm: meer recidief; overweeg combinatie met TACE (Zaitoun et al., Int J Hyperthermia 2021) of resectie (Kariyama et al., J Liver Cancer 2023). • Perivasculaire of subcapsulaire ligging: meer lokale tumorprogressie na RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivasculair tot 3 cm kortere overleving dan na resectie (gematcht; Lee et al., J Hepatol 2018). • Slechte zichtbaarheid of onbereikbare ligging: stereotactische radiotherapie is dan een alternatief (STEREO; Jung et al., J Clin Oncol 2026).",
+      "en": "Larger than 3 cm: more recurrence; consider combination with TACE (Zaitoun et al., Int J Hyperthermia 2021) or resection (Kariyama et al., J Liver Cancer 2023). • Perivascular or subcapsular location: more local tumour progression after RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivascular up to 3 cm shorter survival than after resection (matched; Lee et al., J Hepatol 2018). • Poor visibility or inaccessible location: stereotactic radiotherapy is then an alternative (STEREO; Jung et al., J Clin Oncol 2026)."
+     },
+     "nieuw": {
+      "nl": "Groter dan 3 cm: meer recidief; overweeg combinatie met TACE (Zaitoun et al., Int J Hyperthermia 2021) of resectie (Kariyama et al., J Liver Cancer 2023). • Perivasculaire of subcapsulaire ligging: meer lokale tumorprogressie na RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivasculair tot 3 cm kortere overleving dan na resectie (gematcht; Lee et al., J Hepatol 2018). • Onbereikbaar, of ook met fusiebeeldvorming onzichtbaar: stereotactische radiotherapie is dan een alternatief (STEREO; Jung et al., J Clin Oncol 2026).",
+      "en": "Larger than 3 cm: more recurrence; consider combination with TACE (Zaitoun et al., Int J Hyperthermia 2021) or resection (Kariyama et al., J Liver Cancer 2023). • Perivascular or subcapsular location: more local tumour progression after RFA (Han et al., Eur Radiol 2023; Kim et al., J Vasc Interv Radiol 2025), perivascular up to 3 cm shorter survival than after resection (matched; Lee et al., J Hepatol 2018). • Inaccessible, or invisible even with fusion imaging: stereotactic radiotherapy is then an alternative (STEREO; Jung et al., J Clin Oncol 2026)."
+     }
+    }
+   ],
+   "reden": "Archiefronde hcc-ablatie (werker 2): 40 items uit 2016 beoordeeld, Ahn (J Hepatol 2016, fusiebeeldvorming) en Chen (J Gastroenterol Hepatol 2016, TACE tegen RFA) opgenomen; beperking zichtbaarheid en vergelijking ablatie tegen TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of transarterial chemoembolization with radiofrequency ablation for unresectable Barcelona Clinic Liver Cancer stage 0/A hepatocellular carcinoma: a propensity score matching",
+   "bron": "https://doi.org/10.1111/jgh.13077",
+   "reden": "Archiefronde hcc-ablatie (werker 2): 40 items uit 2016 beoordeeld, Ahn (J Hepatol 2016, fusiebeeldvorming) en Chen (J Gastroenterol Hepatol 2016, TACE tegen RFA) opgenomen; beperking zichtbaarheid en vergelijking ablatie tegen TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Real-time US-CT/MR fusion imaging for percutaneous radiofrequency ablation of hepatocellular carcinoma",
+   "bron": "https://doi.org/10.1016/j.jhep.2016.09.003",
+   "reden": "Archiefronde hcc-ablatie (werker 2): 40 items uit 2016 beoordeeld, Ahn (J Hepatol 2016, fusiebeeldvorming) en Chen (J Gastroenterol Hepatol 2016, TACE tegen RFA) opgenomen; beperking zichtbaarheid en vergelijking ablatie tegen TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
    "kaart": "crc-ablatie",
    "kort": "Ablatie CRLM",
    "type": "toegevoegd",
@@ -7522,36 +7576,6 @@
    "lijst": "latest",
    "wat": "Oncologic Outcomes of Microwave Ablation of Biopsy-Proven cT1a Renal Cell Carcinomas",
    "bron": "https://doi.org/10.1016/j.jvir.2026.108782",
-   "reden": "Dagelijkse scan 2026-12-19 (tweede run): 14 publicaties opgenomen (hcc-tare 3, hcc-ablatie 2, long-ablatie 2, rcc-ablatie 2, net-embolisatie, bc-cryo, crc-ablatie, thyroid-ablatie, tumorbloeding), 23 afgewezen, ABC-HCC-interimanalyse uitgesteld en in verwacht.json"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous Cryoablation of Clinical T1b Renal Tumors: A Tertiary Cancer Center Experience",
-   "bron": "https://doi.org/10.1007/s00270-026-04381-y",
-   "reden": "Dagelijkse scan 2026-12-19 (tweede run): 14 publicaties opgenomen (hcc-tare 3, hcc-ablatie 2, long-ablatie 2, rcc-ablatie 2, net-embolisatie, bc-cryo, crc-ablatie, thyroid-ablatie, tumorbloeding), 23 afgewezen, ABC-HCC-interimanalyse uitgesteld en in verwacht.json"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "net-embolisatie",
-   "kort": "Embolisatie NET",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Efficacy and evaluation of dose-response relationship of selective internal radiation therapy for the management of liver metastases in neuroendocrine neoplasia",
-   "bron": "https://doi.org/10.1007/s00259-026-07762-0",
-   "reden": "Dagelijkse scan 2026-12-19 (tweede run): 14 publicaties opgenomen (hcc-tare 3, hcc-ablatie 2, long-ablatie 2, rcc-ablatie 2, net-embolisatie, bc-cryo, crc-ablatie, thyroid-ablatie, tumorbloeding), 23 afgewezen, ABC-HCC-interimanalyse uitgesteld en in verwacht.json"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Stereotactic Percutaneous Thermal Ablation of Primary and Metastatic Liver Tumors: A Prospective Registry-Based Study",
-   "bron": "https://doi.org/10.1016/j.jvir.2026.108855",
    "reden": "Dagelijkse scan 2026-12-19 (tweede run): 14 publicaties opgenomen (hcc-tare 3, hcc-ablatie 2, long-ablatie 2, rcc-ablatie 2, net-embolisatie, bc-cryo, crc-ablatie, thyroid-ablatie, tumorbloeding), 23 afgewezen, ABC-HCC-interimanalyse uitgesteld en in verwacht.json"
   }
  ]
