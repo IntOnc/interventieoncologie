@@ -17583,6 +17583,20 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Radioembolization Versus Chemoembolization (DEBDOX) for the Treatment of Unresectable Hepatocellular Carcinoma: A Propensity Matched Study",
+      "Anticancer Research · 2016",
+      "https://pubmed.ncbi.nlm.nih.gov/26722049/",
+      "<b>Opzet:</b> analyse van een prospectief bijgehouden database van locoregionale therapie bij irresectabel HCC: 358 patiënten, 291 met DEB-TACE (DEBDOX) en 67 met yttrium-90; propensity score matching tot 48 paren. <b>Resultaten:</b> mediane overleving 6 maanden na Y90 tegen 15 maanden na DEBDOX (p<0,0001), progressievrije overleving eveneens 6 tegen 15 maanden (p<0,0001); na matching overleving 4 tegen 13 maanden (p=0,0077), ziektecontrole 48% tegen 72% (p=0,02) en bijwerkingen van elke graad 20% tegen 14% (p=0,3). <b>Kanttekening:</b> retrospectieve vergelijking; stadium, leverfunctie en de matchingvariabelen per groep staan niet in het abstract, en een mediane overleving van 4 maanden na Y90 wijst op restconfounding (selectie van gevorderde ziekte voor Y90). Ongunstig voor TARE en in tegenspraak met de RCT TRACE.",
+      201601,
+      "Akinwande et al.",
+      {
+       "d": "retro",
+       "n": 358,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -17691,7 +17705,8 @@
      "doi.org/10.1016/j.jvir.2017.02.018": "Gewogen, één centrum: <span class=\"irplus\">complete respons van de indexlaesie 92% tegen 74%</span> en progressie na 2 jaar 15% tegen 42%; progressievrije overleving 564 tegen 271 dagen, totale overleving niet verschillend (p=0,35).",
      "doi.org/10.1007/s00270-014-1012-0": "Geen verschil in progressievrije overleving (180 tegen 216 dagen), tijd tot progressie (371 tegen 336 dagen) of overleving (592 tegen 788 dagen; p=0,9271); leverfalen als doodsoorzaak bij 4 van 12 patiënten na SIRT.",
      "doi.org/10.1111/liv.12750": "Kwaliteit van leven na 12 weken niet verschillend, met <span class=\"irplus\">één SIRT-sessie tegen gemiddeld 3,4 TACE-sessies</span>; objectieve respons 30,8% tegen 13,3%, ziektecontrole 76,9% tegen 73,3%; geen overlevingsgegevens.",
-     "doi.org/10.1007/s00270-012-0481-2": "Geen verschil in overleving (15,0 tegen 14,4 maanden; p=0,47) of respons; <span class=\"irplus\">poliklinisch bij 97% tegen opname bij 98% na TACE</span>, wel meer vermoeidheid."
+     "doi.org/10.1007/s00270-012-0481-2": "Geen verschil in overleving (15,0 tegen 14,4 maanden; p=0,47) of respons; <span class=\"irplus\">poliklinisch bij 97% tegen opname bij 98% na TACE</span>, wel meer vermoeidheid.",
+     "pubmed.ncbi.nlm.nih.gov/26722049": "Kortere overleving na TARE dan na DEB-TACE: 4 tegen 13 maanden na matching (48 paren; p=0,0077); ziektecontrole 48% tegen 72%; bijwerkingen 20% tegen 14% (p=0,3). Retrospectief."
     },
     "lay": 2,
     "naam_kort": "TARE",
@@ -17751,7 +17766,7 @@
       "vgl_sam": {
        "tace|tare": {
         "k": "In de grootste RCT <span class=\"irplus\">langere overleving dan na DEB-TACE</span>; een meta-analyse van vooral observationele studies vond geen verschil.",
-        "o": "30,2 tegen 15,6 maanden tegen DEB-TACE (HR 0,48; TRACE; Dhondt et al., Radiology 2022); 18,6 tegen 17,7 maanden tegen cTACE (p=0,99; PREMIERE; Salem et al., Gastroenterology 2016); HR 0,99 over 14 studies (Gogna et al., Cancers 2026). Met lenvatinib en een PD-(L)1-remmer 2-jaarsoverleving 68,9% tegen 39,1% (retrospectief; Huang et al., Int J Surg 2025).",
+        "o": "30,2 tegen 15,6 maanden tegen DEB-TACE (HR 0,48; TRACE; Dhondt et al., Radiology 2022); 18,6 tegen 17,7 maanden tegen cTACE (p=0,99; PREMIERE; Salem et al., Gastroenterology 2016); HR 0,99 over 14 studies (Gogna et al., Cancers 2026); in een propensity-gematcht cohort korter na TARE (4 tegen 13 maanden; p=0,0077; retrospectief; Akinwande et al., Anticancer Res 2016). Met lenvatinib en een PD-(L)1-remmer 2-jaarsoverleving 68,9% tegen 39,1% (retrospectief; Huang et al., Int J Surg 2025).",
         "l": "Tijd tot progressie 17,1 tegen 9,5 maanden (Dhondt et al., Radiology 2022) en meer dan 26 tegen 6,8 maanden (Salem et al., Gastroenterology 2016).",
         "b": "Ernstige bijwerkingen 39% tegen 53% (p=0,47; Dhondt et al., Radiology 2022); in een pilot-RCT was leverfalen de doodsoorzaak bij 4 van 12 patiënten na SIRT, tumorprogressie bij 4 van 12 na DEB-TACE (Pitton et al., CVIR 2015); <span class=\"irplus\">hypoalbuminemie 4% tegen 58%</span> na cTACE (Salem et al., Gastroenterology 2016). Poliklinisch bij 97% na TARE tegen opname bij 98% na TACE (gematcht, retrospectief; Moreno-Luna et al., CVIR 2012). Kosteneffectiviteit tegenover DEB-TACE in Japan afhankelijk van de microsferenprijs (Shirota et al., Jpn J Radiol 2024).",
         "n": "Twee kleine gerandomiseerde fase 2-trials (72 en 45 patiënten); TRACE werd gestopt bij de interimanalyse. Twee nog kleinere pilot-RCT's vonden geen verschil in overleving tegenover DEB-TACE (24 patiënten; Pitton et al., CVIR 2015) en in kwaliteit van leven tegenover TACE (28 patiënten; Kolligs et al., Liver Int 2015). In een netwerkmeta-analyse van 55 RCT's gaf TARE, net als TACE en DEB-TACE, geen langere overleving dan bland embolisatie (lage bewijskwaliteit; Katsanos et al., PLoS One 2017)."
@@ -17846,7 +17861,8 @@
      "doi.org/10.1016/j.jvir.2017.02.018": "vroeg",
      "doi.org/10.1007/s00270-014-1012-0": "intermediair",
      "doi.org/10.1111/liv.12750": "intermediair",
-     "doi.org/10.1007/s00270-012-0481-2": "intermediair"
+     "doi.org/10.1007/s00270-012-0481-2": "intermediair",
+     "pubmed.ncbi.nlm.nih.gov/26722049": "intermediair"
     },
     "res_noot": "De gerandomiseerde trials tegenover TACE zijn klein (72, 45, 28 en 24 patiënten) en de fase 3-trials tegenover sorafenib gebruikten geen gepersonaliseerde dosimetrie. Radiation segmentectomy en de combinatie met immuuntherapie berusten op cohorten zonder gerandomiseerde vergelijking."
    },
@@ -18698,6 +18714,20 @@
        "cmp": 1,
        "t": "B"
       }
+     ],
+     [
+      "Radioembolization Versus Chemoembolization (DEBDOX) for the Treatment of Unresectable Hepatocellular Carcinoma: A Propensity Matched Study",
+      "Anticancer Research · 2016",
+      "https://pubmed.ncbi.nlm.nih.gov/26722049/",
+      "<b>Design:</b> analysis of a prospectively maintained locoregional therapy database in unresectable HCC: 358 patients, 291 treated with DEB-TACE (DEBDOX) and 67 with yttrium-90; propensity score matching produced 48 pairs. <b>Results:</b> median overall survival 6 months after Y90 versus 15 months after DEBDOX (p<0.0001), progression-free survival likewise 6 versus 15 months (p<0.0001); after matching survival 4 versus 13 months (p=0.0077), disease control 48% versus 72% (p=0.02) and all-grade adverse events 20% versus 14% (p=0.3). <b>Caveat:</b> retrospective comparison; stage, liver function and the matching variables per group are not reported in the abstract, and a median survival of 4 months after Y90 suggests residual confounding (selection of advanced disease for Y90). Unfavourable for TARE and at odds with the TRACE RCT.",
+      201601,
+      "Akinwande et al.",
+      {
+       "d": "retro",
+       "n": 358,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -18806,7 +18836,8 @@
      "doi.org/10.1016/j.jvir.2017.02.018": "Weighted, single centre: <span class=\"irplus\">index lesion complete response 92% versus 74%</span> and progression at 2 years 15% versus 42%; progression-free survival 564 versus 271 days, overall survival not different (p=0.35).",
      "doi.org/10.1007/s00270-014-1012-0": "No difference in progression-free survival (180 versus 216 days), time to progression (371 versus 336 days) or survival (592 versus 788 days; p=0.9271); liver failure as cause of death in 4 of 12 patients after SIRT.",
      "doi.org/10.1111/liv.12750": "Quality of life at week 12 not different, with <span class=\"irplus\">one SIRT session versus a mean of 3.4 TACE sessions</span>; objective response 30.8% versus 13.3%, disease control 76.9% versus 73.3%; no survival data.",
-     "doi.org/10.1007/s00270-012-0481-2": "No difference in survival (15.0 versus 14.4 months; p=0.47) or response; <span class=\"irplus\">outpatient treatment in 97% versus admission in 98% after TACE</span>, but more fatigue."
+     "doi.org/10.1007/s00270-012-0481-2": "No difference in survival (15.0 versus 14.4 months; p=0.47) or response; <span class=\"irplus\">outpatient treatment in 97% versus admission in 98% after TACE</span>, but more fatigue.",
+     "pubmed.ncbi.nlm.nih.gov/26722049": "Shorter survival after TARE than after DEB-TACE: 4 versus 13 months after matching (48 pairs; p=0.0077); disease control 48% versus 72%; adverse events 20% versus 14% (p=0.3). Retrospective."
     },
     "lay": 2,
     "naam_kort": "TARE",
@@ -18866,7 +18897,7 @@
       "vgl_sam": {
        "tace|tare": {
         "k": "In the largest RCT <span class=\"irplus\">longer survival than after DEB-TACE</span>; a meta-analysis of mainly observational studies found no difference.",
-        "o": "30.2 versus 15.6 months against DEB-TACE (HR 0.48; TRACE; Dhondt et al., Radiology 2022); 18.6 versus 17.7 months against cTACE (p=0.99; PREMIERE; Salem et al., Gastroenterology 2016); HR 0.99 across 14 studies (Gogna et al., Cancers 2026). With lenvatinib and a PD-(L)1 inhibitor 2-year survival 68.9% versus 39.1% (retrospective; Huang et al., Int J Surg 2025).",
+        "o": "30.2 versus 15.6 months against DEB-TACE (HR 0.48; TRACE; Dhondt et al., Radiology 2022); 18.6 versus 17.7 months against cTACE (p=0.99; PREMIERE; Salem et al., Gastroenterology 2016); HR 0.99 across 14 studies (Gogna et al., Cancers 2026); in a propensity-matched cohort shorter after TARE (4 versus 13 months; p=0.0077; retrospective; Akinwande et al., Anticancer Res 2016). With lenvatinib and a PD-(L)1 inhibitor 2-year survival 68.9% versus 39.1% (retrospective; Huang et al., Int J Surg 2025).",
         "l": "Time to progression 17.1 versus 9.5 months (Dhondt et al., Radiology 2022) and more than 26 versus 6.8 months (Salem et al., Gastroenterology 2016).",
         "b": "Serious adverse events 39% versus 53% (p=0.47; Dhondt et al., Radiology 2022); in a pilot RCT liver failure was the cause of death in 4 of 12 patients after SIRT, tumour progression in 4 of 12 after DEB-TACE (Pitton et al., CVIR 2015); <span class=\"irplus\">hypoalbuminemia 4% versus 58%</span> after cTACE (Salem et al., Gastroenterology 2016). Outpatient treatment in 97% after TARE versus admission in 98% after TACE (matched, retrospective; Moreno-Luna et al., CVIR 2012). Cost-effectiveness against DEB-TACE in Japan depends on the microsphere price (Shirota et al., Jpn J Radiol 2024).",
         "n": "Two small randomised phase 2 trials (72 and 45 patients); TRACE was stopped at the interim analysis. Two even smaller pilot RCTs found no difference in survival against DEB-TACE (24 patients; Pitton et al., CVIR 2015) or in quality of life against TACE (28 patients; Kolligs et al., Liver Int 2015). In a network meta-analysis of 55 RCTs, TARE, like TACE and DEB-TACE, gave no longer survival than bland embolization (low quality of evidence; Katsanos et al., PLoS One 2017)."
@@ -18961,7 +18992,8 @@
      "doi.org/10.1016/j.jvir.2017.02.018": "vroeg",
      "doi.org/10.1007/s00270-014-1012-0": "intermediair",
      "doi.org/10.1111/liv.12750": "intermediair",
-     "doi.org/10.1007/s00270-012-0481-2": "intermediair"
+     "doi.org/10.1007/s00270-012-0481-2": "intermediair",
+     "pubmed.ncbi.nlm.nih.gov/26722049": "intermediair"
     },
     "res_noot": "The randomised trials against TACE are small (72, 45, 28 and 24 patients) and the phase 3 trials against sorafenib did not use personalised dosimetry. Radiation segmentectomy and the combination with immunotherapy rest on cohorts without a randomised comparison."
    }
