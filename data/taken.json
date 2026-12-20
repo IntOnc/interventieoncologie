@@ -2,13 +2,13 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 670,
+  "totaal": 662,
   "per_prioriteit": {
-   "2": 499,
-   "3": 171
+   "2": 494,
+   "3": 168
   },
   "per_soort": {
-   "getal_herleiden": 194,
+   "getal_herleiden": 186,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 6,
    "belasting_invullen": 41,
@@ -179,16 +179,6 @@
    "uitkomst": "cc6a60317e"
   },
   {
-   "id": "9bf1f602d1",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bot-consolidatie",
-   "wat": "Resultaatregel: ['143', '24', '82', '96.5', '99'] staat niet in het abstract van 'A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic Lesion of the Pelvi'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/39977531/",
-   "uitkomst": "ef7688f027"
-  },
-  {
    "id": "f87c1b01d8",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -219,16 +209,6 @@
    "uitkomst": "d4d94fb195"
   },
   {
-   "id": "6303d778f6",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "cca-arterieel",
-   "wat": "Resultaatregel: ['22', '39'] staat niet in het abstract van 'Factors Impacting Survival After Transarterial Radioembolization in Patients with Unresect'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://link.springer.com/article/10.1007/s00270-023-03657-x",
-   "uitkomst": "5123c1b1d4"
-  },
-  {
    "id": "9c67b3db17",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -247,26 +227,6 @@
    "veld": "results[4]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/31670746/",
    "uitkomst": "e3cd873118"
-  },
-  {
-   "id": "dbeb16f8b9",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Resultaatregel: ['150', '42'] staat niet in het abstract van 'Improving biliary stent patency for malignant obstructive jaundice using endobiliary radio'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://link.springer.com/article/10.1007/s00464-021-08457-3",
-   "uitkomst": "b654ce7eaa"
-  },
-  {
-   "id": "49185aa1ce",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "conduit-enkelj",
-   "wat": "Resultaatregel: ['22', '44', '49', '56', '61', '89.8', '91.8'] staat niet in het abstract van 'External-internal nephro-uretero-ileal stents in patients with an ileal conduit: long-term'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15028433/",
-   "uitkomst": "9dfc768736"
   },
   {
    "id": "d26082b9fa",
@@ -307,16 +267,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1016/j.urolonc.2016.10.005",
    "uitkomst": "0830e819ae"
-  },
-  {
-   "id": "1f833bb81b",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ire",
-   "wat": "Resultaatregel: ['74'] staat niet in het abstract van 'Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1007/s00270-026-04617-x",
-   "uitkomst": "aa965a191b"
   },
   {
    "id": "eee627b4ad",
@@ -6858,33 +6808,6 @@
    "wat": "Samenvatting van 'Short- and Long-Term Outcomes and Catheter Durability After Venting Percutaneous Transesop': ['100', '41', '91.1'] (van 11) niet in het abstract.",
    "veld": "latest[0]",
    "url": "https://journals.sagepub.com/doi/10.1177/08465371261437627"
-  },
-  {
-   "id": "96f93be570",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "haic-hcc",
-   "wat": "Samenvatting van 'Arterial Chemotherapy of Oxaliplatin Plus Fluorouracil Versus Sorafenib in Advanced Hepato': ['132', '20.3', '4.3', '48.1', '7.8'] (van 14) niet in het abstract.",
-   "veld": "core[1]",
-   "url": "https://doi.org/10.1200/JCO.21.01963"
-  },
-  {
-   "id": "786dd04c4f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "haic-hcc",
-   "wat": "Samenvatting van 'Sorafenib plus low-dose cisplatin and fluorouracil hepatic arterial infusion chemotherapy ': ['1009', '11.5', '11.8', '17.5', '36.3'] (van 7) niet in het abstract.",
-   "veld": "core[3]",
-   "url": "https://doi.org/10.1016/s2468-1253(18)30078-5"
-  },
-  {
-   "id": "2976d681f4",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "haic-hcc",
-   "wat": "Samenvatting van 'Postoperative Adjuvant Hepatic Arterial Infusion Chemotherapy With FOLFOX in Hepatocellula': ['0130', '22.6', '41.1'] (van 12) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://doi.org/10.1200/JCO.22.01142"
   },
   {
    "id": "080caf000e",
