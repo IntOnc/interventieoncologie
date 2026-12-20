@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 49,
+  "geen_abstract": 50,
   "bron_onbekend": 13,
   "geverifieerd": 66,
-  "niet_herleid": 89,
+  "niet_herleid": 88,
   "zonder_getal": 2
  },
  "records": [
@@ -262,12 +262,12 @@
    "status": "geverifieerd"
   },
   {
-   "id": "a258b73bab",
+   "id": "7d97ec0625",
    "kaart": "vertebroplastiek",
    "regel": 0,
-   "tekst_nl": "Pijn en functie: in een systematische review (3426 patiënten, overwegend niet-gerandomiseerd) daalde de pijnscore bij de eerste controle van 7,48 naar 3,00 na vertebroplastiek en van 7,05 naar 2,96 na kyfoplastiek; de ODI verbeterde van 74,68 naar 17,73 en van 66,02 naar 34,73 (Sorensen et al., Spine J 2019). In een prospectieve serie (115 patiënten) daalde de VAS mediaan 4 punten (Markmiller et al., 2015).",
-   "tekst_en": "Pain and function: in a systematic review (3426 patients, mostly non-randomised) the pain score at first follow-up fell from 7.48 to 3.00 after vertebroplasty and from 7.05 to 2.96 after kyphoplasty; ODI improved from 74.68 to 17.73 and from 66.02 to 34.73 (Sorensen et al., Spine J 2019). In a prospective series (115 patients) VAS fell by a median of 4 points (Markmiller et al., 2015).",
-   "soort": "pijn",
+   "tekst_nl": "Pijn en functie: in een systematische review (3426 patiënten, overwegend niet-gerandomiseerd) daalde de pijnscore bij de eerste controle van 7,48 naar 3,00 na vertebroplastiek en van 7,05 naar 2,96 na kyfoplastiek; de ODI verbeterde van 74,68 naar 17,73 en van 66,02 naar 34,73 (Sorensen et al., Spine J 2019). In een prospectieve serie (115 patiënten) daalde de VAS mediaan 4 punten (Markmiller et al., 2015). In een prospectieve fase 1/2-studie (33 patiënten) reageerde 70% (95% BI 54% tot 83%) na 1 week, met een mediane tijd tot respons van 1 dag (Kobayashi et al., Ann Oncol 2009).",
+   "tekst_en": "Pain and function: in a systematic review (3426 patients, mostly non-randomised) the pain score at first follow-up fell from 7.48 to 3.00 after vertebroplasty and from 7.05 to 2.96 after kyphoplasty; ODI improved from 74.68 to 17.73 and from 66.02 to 34.73 (Sorensen et al., Spine J 2019). In a prospective series (115 patients) VAS fell by a median of 4 points (Markmiller et al., 2015). In a prospective phase 1/2 study (33 patients) 70% (95% CI 54% to 83%) responded at 1 week, with a median time to response of 1 day (Kobayashi et al., Ann Oncol 2009).",
+   "soort": "respons",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
@@ -281,27 +281,26 @@
     "66.02",
     "34.73",
     "115",
-    "4"
+    "4",
+    "1",
+    "2",
+    "33",
+    "70",
+    "95",
+    "54",
+    "83",
+    "1",
+    "1"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00586-014-3751-7",
-    "url": "https://link.springer.com/article/10.1007/s00586-014-3751-7",
-    "titel": "Percutaneous balloon kyphoplasty of malignant lesions of the spine: a prospective consecutive study in 115 patients",
+    "sleutel": "doi.org/10.1093/annonc/mdp242",
+    "url": "https://doi.org/10.1093/annonc/mdp242",
+    "titel": "Phase I/II clinical study of percutaneous vertebroplasty (PVP) as palliation for painful malignant vertebral compression fractures (PMVCF): JIVROSG-0202",
     "lijst": "latest",
     "opzet": "prosp",
-    "n": 115
+    "n": 33
    },
-   "niet_in_abstract": [
-    "17.73",
-    "2.96",
-    "34.73",
-    "3426",
-    "66.02",
-    "7.05",
-    "7.48",
-    "74.68"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "fcad7e30df",
