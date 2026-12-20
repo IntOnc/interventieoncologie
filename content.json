@@ -47379,7 +47379,7 @@
      ],
      [
       "Neusmaagsonde",
-      "Bij korte verwachte duur of als overbrugging; ongeschikt voor langdurige voeding. Bij darmobstructie gaf PTEG in een RCT minder klachten (Support Care Cancer 2020)."
+      "Bij korte verwachte duur of als overbrugging; ongeschikt voor langdurige voeding. Bij darmobstructie gaf PTEG in een RCT minder klachten (Support Care Cancer 2020). Bij hoofd-halskanker tijdens chemoradiotherapie faalde de neusmaagsonde mechanisch bij 32 van 40 patiënten, tegen zeven van de vijftig na radiologische gastrostomie (niet gerandomiseerd; Magné et al., Eur Arch Otorhinolaryngol 2001)."
      ],
      [
       "Parenterale voeding of afzien van plaatsing",
@@ -47654,6 +47654,34 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Radiologic gastrojejunostomy and percutaneous endoscopic gastrostomy: a prospective, randomized comparison",
+      "Journal of Vascular and Interventional Radiology · 1999",
+      "https://doi.org/10.1016/s1051-0443(99)70058-8",
+      "<b>Opzet:</b> gerandomiseerde vergelijking van radiologische gastrojejunostomie (PGJ, 66 patiënten) en endoscopische gastrostomie (PEG, 69 patiënten); indicatie vooral langdurige voeding (97%), bij neurologische aandoeningen (81%) en hoofd-halstumoren (12%). Gemiddelde follow-up 202 dagen, 30-daagse follow-up bij 85%. <b>Resultaten:</b> toegang geslaagd bij 66 van 66 na radiologische tegen 63 van 69 (91%) na endoscopische plaatsing (p=0,014); ingreep gemiddeld 53 tegen 24 minuten (p=0,001). Na 30 dagen 33 tegen 45 complicaties, door meer pneumonie na PEG (p=0,013); op lange termijn meer sondeproblemen na PGJ (17 tegen vier; p=0,007). PGJ was duurder, maar dat werd gecompenseerd door de kosten van complicaties. <b>Betekenis:</b> de oudste RCT tussen beide routes, met voor- en nadelen aan beide kanten; overwegend neurologische patiënten, een gastrojejunostomie in plaats van een gastrostomie en een ouder tijdperk, dus beperkt over te zetten naar de huidige oncologische praktijk.",
+      199901,
+      "Hoffer et al.",
+      {
+       "d": "rct",
+       "n": 135,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison between nasogastric tube feeding and percutaneous fluoroscopic gastrostomy in advanced head and neck cancer patients",
+      "European Archives of Oto-Rhino-Laryngology · 2001",
+      "https://doi.org/10.1007/s004050000311",
+      "<b>Opzet:</b> analyse uit een prospectieve database van 90 patiënten met stadium IV oro- of hypofarynxcarcinoom tijdens gelijktijdige chemoradiotherapie: radiologische (doorlichtingsgeleide) gastrostomie tegen neusmaagsonde, niet gerandomiseerd en zonder correctie voor verschillen tussen de groepen. <b>Resultaten:</b> mechanisch falen bij 32 van de 40 patiënten met een neusmaagsonde tegen zeven in de gastrostomiegroep; aspiratiepneumonie bij 21 met een neusmaagsonde tegen zes na gastrostomie, plus twee wondinfecties na gastrostomie. Na de radiotherapie hield 80% van de gastrostomiegroep de voeding aan, niemand in de neusmaagsondegroep. Gewicht en BMI bleven na 3 en 6 weken in beide groepen even goed behouden. <b>Betekenis:</b> een directe vergelijking van radiologische gastrostomie en neusmaagsonde bij hoofd-halskanker, met minder mechanisch falen en aspiratie en volgens de auteurs betere mobiliteit en kwaliteit van leven na gastrostomie; de toewijzing was niet gerandomiseerd, dus selectie kan meespelen.",
+      200101,
+      "Magné et al.",
+      {
+       "d": "retro",
+       "n": 90,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "latest": [
@@ -47757,7 +47785,8 @@
      "doi.org/10.1148/radiology.197.3.7480742": "Literatuur tot 1995: plaatsing geslaagd bij 99,2% radiologisch tegen 95,7% endoscopisch; <span class=\"irplus\">majeure complicaties 5,9% tegen 9,4%</span> (chirurgisch 19,9%).",
      "doi.org/10.1016/j.ejrad.2005.02.007": "Complicaties in de eerste 30 dagen 23% na radiologische tegen 11% na endoscopische plaatsing, vooral infectie; de radiologische groep had vaker kanker (69%).",
      "ncbi.nlm.nih.gov/books/nbk77408": "Alleen hoofd-halskanker: in de meta-analyse geen duidelijk verschil in sterfte of complicaties; in het eigen prospectieve cohort meer majeure complicaties na radiologische plaatsing.",
-     "doi.org/10.1007/s00520-019-05066-8": "Symptoomscore over 2 weken <span class=\"irplus\">149,6 na PTEG tegen 44,9 met neusmaagsonde</span> (hoger is minder klachten; p&lt;0,0001); geen verschil in overleving."
+     "doi.org/10.1007/s00520-019-05066-8": "Symptoomscore over 2 weken <span class=\"irplus\">149,6 na PTEG tegen 44,9 met neusmaagsonde</span> (hoger is minder klachten; p&lt;0,0001); geen verschil in overleving.",
+     "doi.org/10.1016/s1051-0443(99)70058-8": "Radiologische gastrojejunostomie tegen PEG: <span class=\"irplus\">toegang geslaagd bij 66 van 66 tegen 63 van 69</span> (p=0,014) en minder pneumonie, maar ingreep 53 tegen 24 minuten en meer sondeproblemen op lange termijn (17 tegen vier)."
     },
     "sterk": {
      "punten": [
@@ -47826,7 +47855,7 @@
        "gastrostomie|endoscopisch": {
         "k": "In RCT's <span class=\"irplus\">gelijk technisch succes, complicaties en sterfte</span>, met een langere ingreep; niet-gerandomiseerde studies vonden meer sterfte en sondeproblemen na radiologische plaatsing.",
         "o": "Sterfte gelijk in de meta-analyse van RCT's (RR 1,25; 95% BI 0,63-2,47; Meine et al., JPEN 2024). Wel meer 30-daagse sterfte na radiologische plaatsing in één RCT (14% tegen 2%; Sundbom et al., Scand J Surg 2023), in een meta-analyse van vooral niet-gerandomiseerde studies (10,5% tegen 5,5%; Lim et al., Intest Res 2016) en bij patiënten bij wie een pull-PEG niet lukte (15% tegen 0%; Kohli et al., Dig Dis Sci 2022).",
-        "b": "Meer bijwerkingen na radiologische plaatsing in één RCT (51% tegen 22%; Sundbom et al., Scand J Surg 2023) en meer sondeproblemen (risicoverschil 0,16; Strijbos et al., J Clin Gastroenterol 2018); in de oncologische RCT geen verschil (4,18 tegen 2,80 complicaties per 1000 dagen; Mohamed Elfadil et al., JPEN 2022). Ingreep gemiddeld 19 minuten langer (Meine et al., JPEN 2024), wel <span class=\"irplus\">minder midazolam (1,23 tegen 4,5 mg)</span> (Kohli et al., Dig Dis Sci 2022).",
+        "b": "Meer bijwerkingen na radiologische plaatsing in één RCT (51% tegen 22%; Sundbom et al., Scand J Surg 2023) en meer sondeproblemen (risicoverschil 0,16; Strijbos et al., J Clin Gastroenterol 2018); in de oncologische RCT geen verschil (4,18 tegen 2,80 complicaties per 1000 dagen; Mohamed Elfadil et al., JPEN 2022). Ingreep gemiddeld 19 minuten langer (Meine et al., JPEN 2024), wel <span class=\"irplus\">minder midazolam (1,23 tegen 4,5 mg)</span> (Kohli et al., Dig Dis Sci 2022). In de oudste RCT minder pneumonie na radiologische gastrojejunostomie (p=0,013), maar meer sondeproblemen op lange termijn (17 tegen vier; Hoffer et al., JVIR 1999).",
         "n": "De meta-analyse van RCT's geeft voor sterfte zeer lage en voor complicaties lage zekerheid; de oncologische RCT telde 42 patiënten. In de niet-gerandomiseerde studies krijgen juist patiënten bij wie endoscopie niet lukt de radiologische route."
        }
       }
@@ -47904,7 +47933,8 @@
      "doi.org/10.1148/radiology.197.3.7480742": "voeding",
      "doi.org/10.1016/j.ejrad.2005.02.007": "voeding",
      "ncbi.nlm.nih.gov/books/nbk77408": "voeding",
-     "doi.org/10.1007/s00520-019-05066-8": "ontlasting"
+     "doi.org/10.1007/s00520-019-05066-8": "ontlasting",
+     "doi.org/10.1016/s1051-0443(99)70058-8": "voeding"
     }
    },
    "en": {
@@ -47947,7 +47977,7 @@
      ],
      [
       "Nasogastric tube",
-      "For a short expected duration or as a bridge; unsuitable for long-term feeding. In bowel obstruction, PTEG gave fewer symptoms in an RCT (Support Care Cancer 2020)."
+      "For a short expected duration or as a bridge; unsuitable for long-term feeding. In bowel obstruction, PTEG gave fewer symptoms in an RCT (Support Care Cancer 2020). In head and neck cancer during chemoradiotherapy, the nasogastric tube failed mechanically in 32 of 40 patients, versus seven of fifty after radiological gastrostomy (non-randomised; Magné et al., Eur Arch Otorhinolaryngol 2001)."
      ],
      [
       "Parenteral nutrition or no placement",
@@ -48222,6 +48252,34 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Radiologic gastrojejunostomy and percutaneous endoscopic gastrostomy: a prospective, randomized comparison",
+      "Journal of Vascular and Interventional Radiology · 1999",
+      "https://doi.org/10.1016/s1051-0443(99)70058-8",
+      "<b>Design:</b> randomised comparison of radiological gastrojejunostomy (PGJ, 66 patients) and percutaneous endoscopic gastrostomy (PEG, 69 patients); indication mostly prolonged enteral nutrition (97%), in neurological impairment (81%) and head and neck neoplasm (12%). Mean follow-up 202 days, 30-day follow-up in 85%. <b>Results:</b> access established in 66 of 66 after radiological versus 63 of 69 (91%) after endoscopic placement (p=0.014); mean procedure time 53 versus 24 minutes (p=0.001). At 30 days 33 versus 45 complications, due to more pneumonia after PEG (p=0.013); long term more tube-related problems after PGJ (17 versus four; p=0.007). PGJ cost more, but this was offset by the cost of complications. <b>Meaning:</b> the oldest RCT between the two routes, with advantages and disadvantages on both sides; mostly neurological patients, a gastrojejunostomy rather than a gastrostomy and an older era, so of limited transferability to current oncological practice.",
+      199901,
+      "Hoffer et al.",
+      {
+       "d": "rct",
+       "n": 135,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Comparison between nasogastric tube feeding and percutaneous fluoroscopic gastrostomy in advanced head and neck cancer patients",
+      "European Archives of Oto-Rhino-Laryngology · 2001",
+      "https://doi.org/10.1007/s004050000311",
+      "<b>Design:</b> analysis from a prospective database of 90 patients with stage IV oropharyngeal or hypopharyngeal cancer during concomitant chemoradiotherapy: radiological (fluoroscopic) gastrostomy versus nasogastric tube, non-randomised and without adjustment for differences between the groups. <b>Results:</b> mechanical failure in 32 of the 40 patients with a nasogastric tube versus seven in the gastrostomy group; aspiration pneumonia in 21 with a nasogastric tube versus six after gastrostomy, plus two wound infections after gastrostomy. After radiotherapy 80% of the gastrostomy group continued feeding, none in the nasogastric group. Weight and BMI were maintained equally well in both groups at 3 and 6 weeks. <b>Meaning:</b> a direct comparison of radiological gastrostomy and nasogastric tube in head and neck cancer, with less mechanical failure and aspiration and, according to the authors, better mobility and quality of life after gastrostomy; allocation was not randomised, so selection may play a role.",
+      200101,
+      "Magné et al.",
+      {
+       "d": "retro",
+       "n": 90,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "latest": [
@@ -48325,7 +48383,8 @@
      "doi.org/10.1148/radiology.197.3.7480742": "Literature up to 1995: successful placement in 99.2% radiological versus 95.7% endoscopic; <span class=\"irplus\">major complications 5.9% versus 9.4%</span> (surgical 19.9%).",
      "doi.org/10.1016/j.ejrad.2005.02.007": "Complications in the first 30 days 23% after radiological versus 11% after endoscopic placement, mainly infection; the radiological group more often had cancer (69%).",
      "ncbi.nlm.nih.gov/books/nbk77408": "Head and neck cancer only: no clear difference in mortality or complications in the meta-analysis; in the authors' own prospective cohort more major complications after radiological placement.",
-     "doi.org/10.1007/s00520-019-05066-8": "Symptom score over 2 weeks <span class=\"irplus\">149.6 after PTEG versus 44.9 with a nasogastric tube</span> (higher means fewer symptoms; p&lt;0.0001); no difference in survival."
+     "doi.org/10.1007/s00520-019-05066-8": "Symptom score over 2 weeks <span class=\"irplus\">149.6 after PTEG versus 44.9 with a nasogastric tube</span> (higher means fewer symptoms; p&lt;0.0001); no difference in survival.",
+     "doi.org/10.1016/s1051-0443(99)70058-8": "Radiological gastrojejunostomy versus PEG: <span class=\"irplus\">access established in 66 of 66 versus 63 of 69</span> (p=0.014) and less pneumonia, but procedure 53 versus 24 minutes and more long-term tube problems (17 versus four)."
     },
     "sterk": {
      "punten": [
@@ -48394,7 +48453,7 @@
        "gastrostomie|endoscopisch": {
         "k": "In RCTs <span class=\"irplus\">similar technical success, complications and mortality</span>, with a longer procedure; non-randomised studies found more deaths and tube problems after radiological placement.",
         "o": "Mortality similar in the meta-analysis of RCTs (RR 1.25; 95% CI 0.63-2.47; Meine et al., JPEN 2024). Higher 30-day mortality after radiological placement in one RCT (14% versus 2%; Sundbom et al., Scand J Surg 2023), in a meta-analysis of mainly non-randomised studies (10.5% versus 5.5%; Lim et al., Intest Res 2016) and in patients unable to undergo a pull PEG (15% versus 0%; Kohli et al., Dig Dis Sci 2022).",
-        "b": "More adverse events after radiological placement in one RCT (51% versus 22%; Sundbom et al., Scand J Surg 2023) and more tube problems (risk difference 0.16; Strijbos et al., J Clin Gastroenterol 2018); no difference in the oncological RCT (4.18 versus 2.80 complications per 1000 days; Mohamed Elfadil et al., JPEN 2022). Procedure on average 19 minutes longer (Meine et al., JPEN 2024), but <span class=\"irplus\">less midazolam (1.23 versus 4.5 mg)</span> (Kohli et al., Dig Dis Sci 2022).",
+        "b": "More adverse events after radiological placement in one RCT (51% versus 22%; Sundbom et al., Scand J Surg 2023) and more tube problems (risk difference 0.16; Strijbos et al., J Clin Gastroenterol 2018); no difference in the oncological RCT (4.18 versus 2.80 complications per 1000 days; Mohamed Elfadil et al., JPEN 2022). Procedure on average 19 minutes longer (Meine et al., JPEN 2024), but <span class=\"irplus\">less midazolam (1.23 versus 4.5 mg)</span> (Kohli et al., Dig Dis Sci 2022). In the oldest RCT less pneumonia after radiological gastrojejunostomy (p=0.013), but more long-term tube problems (17 versus four; Hoffer et al., JVIR 1999).",
         "n": "The meta-analysis of RCTs gives very low certainty for mortality and low certainty for complications; the oncological RCT had 42 patients. In the non-randomised studies, precisely the patients in whom endoscopy fails receive the radiological route."
        }
       }
@@ -48472,7 +48531,8 @@
      "doi.org/10.1148/radiology.197.3.7480742": "voeding",
      "doi.org/10.1016/j.ejrad.2005.02.007": "voeding",
      "ncbi.nlm.nih.gov/books/nbk77408": "voeding",
-     "doi.org/10.1007/s00520-019-05066-8": "ontlasting"
+     "doi.org/10.1007/s00520-019-05066-8": "ontlasting",
+     "doi.org/10.1016/s1051-0443(99)70058-8": "voeding"
     }
    }
   },
@@ -54485,7 +54545,8 @@
   "British Journal of Cancer": "Br J Cancer",
   "Journal of Gastrointestinal Oncology": "J Gastrointest Oncol",
   "Brain and Spine": "Brain Spine",
-  "Clinical Radiology": "Clin Radiol"
+  "Clinical Radiology": "Clin Radiol",
+  "European Archives of Oto-Rhino-Laryngology": "Eur Arch Otorhinolaryngol"
  },
  "auteurs": {
   "frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1878151/full": [
