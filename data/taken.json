@@ -2,16 +2,16 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 645,
+  "totaal": 621,
   "per_prioriteit": {
-   "2": 494,
-   "3": 151
+   "2": 478,
+   "3": 143
   },
   "per_soort": {
-   "getal_herleiden": 174,
-   "nieuwe_publicatie": 411,
+   "getal_herleiden": 165,
+   "nieuwe_publicatie": 397,
    "nl_en_verschil": 6,
-   "belasting_invullen": 39,
+   "belasting_invullen": 38,
    "bron_koppelen": 10,
    "getal_toevoegen": 2,
    "verouderd": 3
@@ -497,26 +497,6 @@
    "veld": "results[3]",
    "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
    "uitkomst": "2ca246a911"
-  },
-  {
-   "id": "78942dde1e",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel: ['42'] staat niet in het abstract van 'Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a s'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.21037/jtd-2026-1-0304",
-   "uitkomst": "f3d77c0ab7"
-  },
-  {
-   "id": "eaf53e5603",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel: ['99'] staat niet in het abstract van 'Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer i'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015",
-   "uitkomst": "0cb7010902"
   },
   {
    "id": "c04fd7b379",
@@ -4836,176 +4816,6 @@
    "lijkt_op": null
   },
   {
-   "id": "4174127a95",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Consensus from the Asian conference on tumor ablation working group on image-guided thermal ablation for lung tumor: 10 key questions and answers. (J Cancer Res Ther): citeert 4 publicaties van de site.",
-   "doi": "10.4103/jcrt.jcrt_1705_25",
-   "raakt": [
-    "Three-year Survival Rate after Radiofrequency Ablation for Surgically ",
-    "Up-to-date evidence on image-guided thermal ablation for metastatic lu",
-    "Radiofrequency ablation is a valid treatment option for lung metastase",
-    "Radiofrequency ablation of stage IA non-small cell lung cancer in medi"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "4f92e8cb93",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Ablation plus immunotherapy in advanced NSCLC patients who develop oligo-residual disease after anti–PD-1/L1 therapy: Updated results from the BOOSTER trial. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse, lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1200/jco.2026.44.16_suppl.8563",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1038/s41392-025-02460-z",
-    "gelijkenis": 0.598
-   }
-  },
-  {
-   "id": "ee49edb0da",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "A Randomized Phase 2 Trial of Nivolumab and Stereotactic Ablative Body Radiation Therapy in Advanced Non-Small Cell Lung Cancer, Progressing After First- or Second-Line Chemotherapy (NIVORAD) (International Journal of Radiation Oncology*Biology*Physics): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.ijrobp.2025.12.021",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "dd27328108",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Ablation for paediatric solid tumours: current evidence from a scoping review. (Pediatr Surg Int): gerandomiseerd of meta-analyse.",
-   "doi": "10.1007/s00383-026-06535-y",
-   "raakt": [
-    "Radiofrequency ablation is a valid treatment option for lung metastase",
-    "Radiofrequency ablation of stage IA non-small cell lung cancer in medi"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "1dbbac7ffa",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "State-of-the-Art Advances and Management of Unresectable Locally Advanced (stage III) Non-Small Cell Lung Cancer. (Am Soc Clin Oncol Educ Book): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/edbk-26-518252",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "ebeec14bc5",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Image-Guided Thermal Ablation of Stage 1 Single and Multiple Primary Lung Carcinoma: Five-Year Outcomes. (Med Sci (Basel)): citeert 4 publicaties van de site.",
-   "doi": "10.3390/medsci14020272",
-   "raakt": [
-    "Survival Rates after Thermal Ablation versus Stereotactic Radiation Th",
-    "Response to radiofrequency ablation of pulmonary tumours: a prospectiv",
-    "Radiofrequency ablation of stage IA non-small cell lung cancer in medi",
-    "Multicenter Study of Metastatic Lung Tumors Targeted by Interventional"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "539e83f584",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "The role of bronchoscopic cryoimmunotherapy in non-small cell lung cancer: current evidence and future perspectives. (Immunotherapy): gerandomiseerd of meta-analyse.",
-   "doi": "10.1080/1750743x.2026.2651072",
-   "raakt": [
-    "Multicenter Study of Metastatic Lung Tumors Targeted by Interventional"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "2fbbbcc2d9",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Changes in Respiratory Function over Time after Radiofrequency Ablation for Lung Tumors. (Interv Radiol (Higashimatsuyama)): citeert 4 publicaties van de site.",
-   "doi": "10.22575/interventionalradiology.2025-0050",
-   "raakt": [
-    "A Systematic Review and Meta-analysis of Patient Survival and Disease ",
-    "Three-year Survival Rate after Radiofrequency Ablation for Surgically ",
-    "Up-to-date evidence on image-guided thermal ablation for metastatic lu",
-    "Radiofrequency ablation of stage IA non-small cell lung cancer in medi"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "fb7394bf40",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Stereotactic Ablative Radiotherapy Versus Surgical Resection for Early-Stage Non–Small Cell Lung Cancer: An Emulated Target Trial (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco-26-00399",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "755f8b49e4",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "6-Year Overall Survival of Nivolumab Following Stereotactic Ablative Radiotherapy in Early-Stage Non–Small Cell Lung Cancer: Randomized I-SABR Trial (International Journal of Radiation Oncology*Biology*Physics): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.ijrobp.2026.06.010",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "947ce00652",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Survival outcomes following thermal ablation of lung oligometastases categorized by the ESTRO-EORTC classification system. (Clin Imaging): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.clinimag.2026.110949",
-   "raakt": [
-    "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Comparison of Percutaneous Image-Guided Microwave Ablation and Cryoabl",
-    "Multicenter Study of Metastatic Lung Tumors Targeted by Interventional"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "b743a75ad5",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Future directions of image-guided thermal ablation in colorectal cancer lung oligometastases. (World J Gastroenterol): gerandomiseerd of meta-analyse.",
-   "doi": "10.3748/wjg.v32.i2.114727",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "b1f45f2a5e",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Peripheral CD8+ T Cell Dynamics and Clinical Outcomes in Metastatic Non-Small Cell Lung Cancer Following Bronchoscopic Cryotherapy and Pembrolizumab-Based Therapy (Cancers): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/cancers18111793",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "1dc7bd97b4",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "OUTCOMES FOR OCTOGENARIANS WITH EARLY-STAGE NON-SMALL CELL LUNG CANCER RECEIVING STEREOTACTIC ABLATIVE RADIOTHERAPY (CHEST): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.chest.2026.07.3473",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "pubmed.ncbi.nlm.nih.gov/35830244",
-    "gelijkenis": 0.494
-   }
-  },
-  {
    "id": "9b636221d9",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -6245,13 +6055,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "011aeec3d8",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "long-ablatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "e7eaff3acf",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -6977,69 +6780,6 @@
    "wat": "Samenvatting van 'Subgroup analyses of the phase 3 FOCUS study of melphalan/hepatic delivery system in patie': ['20.5', '20.8', '35.3', '37.5'] (van 14) niet in het abstract.",
    "veld": "latest[2]",
    "url": "https://link.springer.com/article/10.1007/s00432-025-06291-x"
-  },
-  {
-   "id": "957d652901",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Survival Rates after Thermal Ablation versus Stereotactic Radiation Therapy for Stage 1 No': ['0.69', '27732'] (van 10) niet in het abstract.",
-   "veld": "core[5]",
-   "url": "https://pubs.rsna.org/doi/10.1148/radiol.2018180979"
-  },
-  {
-   "id": "ee9b9a7774",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Microwave ablation plus chemotherapy versus chemotherapy in advanced non-small cell lung c': ['145', '148'] (van 13) niet in het abstract.",
-   "veld": "core[9]",
-   "url": "https://doi.org/10.1007/s00330-019-06613-x"
-  },
-  {
-   "id": "50da0d8ed3",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Effects of CT-guided Radiofrequency Versus Microwave Ablation on Pulmonary Function in Ind': ['0.33', '0.38', '0.77'] (van 14) niet in het abstract.",
-   "veld": "latest[2]",
-   "url": "https://doi.org/10.1148/rycan.260075"
-  },
-  {
-   "id": "f85f6385eb",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Cost and effectiveness of microwave ablation versus video-assisted thoracoscopic surgical ': ['21465', '54314'] (van 3) niet in het abstract.",
-   "veld": "latest[8]",
-   "url": "https://doi.org/10.3389/fonc.2022.962630"
-  },
-  {
-   "id": "eb418c5820",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Use and Outcomes of SBRT for Early Stage NSCLC Without Pathologic Confirmation in the Vete': ['29', '65'] (van 5) niet in het abstract.",
-   "veld": "latest[10]",
-   "url": "https://doi.org/10.1016/j.adro.2021.100707"
-  },
-  {
-   "id": "ce71004efe",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer i': ['0043', '111'] (van 18) niet in het abstract.",
-   "veld": "latest[20]",
-   "url": "https://doi.org/10.1016/j.jtcvs.2025.08.015"
-  },
-  {
-   "id": "6e7316e511",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Impact of the Ablative Margin on Local Tumor Progression after Radiofrequency Ablation for': ['0023', '0025', '0048', '70'] (van 11) niet in het abstract.",
-   "veld": "latest[26]",
-   "url": "https://doi.org/10.1016/j.jvir.2022.08.032"
   },
   {
    "id": "18e6e90137",
