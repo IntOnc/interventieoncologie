@@ -14046,7 +14046,8 @@
      "<b>DEB-TACE of conventionele TACE</b>: objectieve respons <b>52% versus 44%</b> (p=0,11; PRECISION V, gerandomiseerd, 212 patiënten; Lammer et al., CVIR 2010); bij selectieve TACE vaker complete respons na conventionele TACE (75,2% versus 27,6%; 200 patiënten; Ikeda et al., Liver Cancer 2022).",
      "<b>Cytostaticum</b>: geen verschil in totale overleving tussen cisplatine en epirubicine (<b>HR 0,90</b>; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025).",
      "<b>Techniek en selectiviteit</b>: alleen retrospectief onderzocht; TACE volgens vooraf vastgelegde technische criteria gaf vaker objectieve respons na de eerste sessie (<b>59,4% versus 47,0%</b>) en een langere totale overleving (HR 0,792; 3059 patiënten; Jiang et al., Liver Cancer 2026); bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026).",
-     "<b>Leverabces</b>: gepoolde incidentie <b>0,54%</b> over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025)."
+     "<b>Leverabces</b>: gepoolde incidentie <b>0,54%</b> over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025).",
+     "<b>Leverabces en nierschade</b>: gepoolde incidentie van leverabces <b>0,54%</b> over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025); acute nierschade vaker dan bij HCC-patiënten zonder TACE (HR 1,66; 1132 gematchte paren; retrospectief; Lee et al., Eur Radiol 2017)."
     ],
     "lim": [
      "Duidelijke leverdisfunctie (ALBI-graad 2 tot 3), een tumortrombus in de vena porta of meer dan 50% tumorlast in de lever: dan komt systemische therapie in beeld (AASLD 2023).",
@@ -15803,6 +15804,79 @@
        "cmp": 0,
        "t": "B"
       }
+     ],
+     [
+      "Transarterial chemoembolization prior to liver transplantation for patients with hepatocellular carcinoma: A meta-analysis",
+      "Journal of Gastroenterology and Hepatology · 2017",
+      "https://doi.org/10.1111/jgh.13727",
+      "<b>Opzet:</b> meta-analyse (zoekdatum tot juli 2016; PubMed, Embase, Cochrane en Science Citation Index) van studies naar TACE voor levertransplantatie bij HCC, tegenover transplantatie zonder TACE; aantal en opzet van de gepoolde studies staan niet in het abstract. <b>Resultaten:</b> perioperatieve sterfte (RR 1,10; 95%-BI 0,49 tot 2,48; p=0,82) en galwegcomplicaties (RR 0,96; p=0,83) niet verschillend; totale overleving niet langer met TACE (HR 1,05; 95%-BI 0,65 tot 1,72; p=0,83), wel meer vaatcomplicaties (RR 2,01; 95%-BI 1,23 tot 3,27; p=0,005) en een kortere ziektevrije overleving (HR 1,66; 95%-BI 1,02 tot 2,70; p=0,04). In Aziatische studies een kortere totale overleving met TACE (HR 2,65; p=0,0009). <b>Betekenis:</b> overbrugging met TACE gaf in deze analyse geen overlevingswinst en ging samen met meer vaatcomplicaties. Bij niet-gerandomiseerde vergelijkingen kan selectie (meer tumorlast of een langere wachttijd bij wie TACE kreeg) de kortere ziektevrije overleving deels verklaren; de Aziatische subgroep is een losse subgroepanalyse. Een later gematcht Europees cohort vond geen significant verhoogd risico op arteriële complicaties (Sneiders et al., Br J Surg 2021).",
+      201701,
+      "Si et al.",
+      {
+       "d": "meta",
+       "cmp": 1,
+       "vs": [
+        "tace+chirurgie",
+        "chirurgie"
+       ],
+       "t": "C"
+      }
+     ],
+     [
+      "Transarterial chemoembolization in hepatocellular carcinoma with portal vein tumor thrombosis: a systematic review and meta-analysis",
+      "HPB · 2017",
+      "https://doi.org/10.1016/j.hpb.2017.04.016",
+      "<b>Opzet:</b> systematische review en meta-analyse (PubMed, januari 2006 tot augustus 2016) van 13 cohorten met 1933 patiënten die TACE kregen voor HCC met een portatrombus, in de hoofdstam of in een zijtak. <b>Resultaten:</b> mediane totale overleving 8 maanden (95%-BI 5 tot 15); overleving na 1, 3 en 5 jaar 29%, 4% en 1%. Leverfalen bij 1%, complicaties na de behandeling bij 18%. Bij een trombus in de hoofdstam slechtere overleving dan in een zijtak (p<0,001), bij gelijke respons volgens mRECIST (14% tegen 16%; p=0,238). <b>Betekenis:</b> TACE is bij een portatrombus in geselecteerde patiënten uitvoerbaar, maar de overleving is kort; de auteurs zien een trombus in de hoofdstam niet als absolute contra-indicatie. Alleen cohorten zonder vergelijkingsarm, gezocht in één database; de overleving weerspiegelt vooral selectie en ziektestadium.",
+      201701,
+      "Silva et al.",
+      {
+       "d": "meta",
+       "n": 1933,
+       "cmp": 0,
+       "t": "B"
+      }
+     ],
+     [
+      "Risk of acute kidney injury after transarterial chemoembolisation in hepatocellular carcinoma patients: A nationwide population-based cohort study",
+      "European Radiology · 2017",
+      "https://doi.org/10.1007/s00330-017-4893-x",
+      "<b>Opzet:</b> landelijk populatiecohort uit Taiwan (verzekeringsdata, januari 1998 tot maart 2010) van patiënten met HCC zonder chronische nierschade of eindstadium nierfalen: 1132 met TACE tegen 1132 zonder TACE, 1:1 gematcht op propensity score. <b>Resultaten:</b> acute nierschade bij 72 van de 1132 patiënten met TACE; het aantal in de controlegroep staat in het abstract tegenstrijdig (66 en 62 van 1132). Na correctie voor leeftijd, geslacht, comorbiditeit en medicatie een hoger risico op acute nierschade na TACE (HR 1,66; 95%-BI 1,17 tot 2,34); HR 1,56 (95%-BI 1,02 tot 2,37) bij ten minste één comorbiditeit en 1,74 (95%-BI 1,23 tot 2,48) bij hooguit drie TACE-sessies. <b>Betekenis:</b> TACE gaat samen met een hoger risico op acute nierschade, ook bij een normale nierfunctie vooraf. Administratieve data: definitie van nierschade, contrastvolume en tijdvenster staan niet in het abstract, en de controlegroep (HCC zonder TACE) kan andere behandelingen hebben gekregen.",
+      201701,
+      "Lee et al.",
+      {
+       "d": "retro",
+       "n": 2264,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "The Role of Cone-Beam CT in Transcatheter Arterial Chemoembolization for Hepatocellular Carcinoma: A Systematic Review and Meta-analysis",
+      "Journal of Vascular and Interventional Radiology · 2017",
+      "https://doi.org/10.1016/j.jvir.2016.11.037",
+      "<b>Opzet:</b> systematische review en meta-analyse (tot mei 2016; PubMed, Scopus en Cochrane) van 18 studies bij volwassenen met HCC en TACE met cone-beam-CT, naar de detectie van tumoren en voedende arteriën. <b>Resultaten:</b> gepoolde sensitiviteit voor tumoren 90% (95%-BI 82 tot 95%) met cone-beam-CT tegen 67% (95%-BI 51 tot 80%) met DSA; voor voedende arteriën 93% (95%-BI 91 tot 95%) tegen 55% (95%-BI 36 tot 74%). <b>Betekenis:</b> cone-beam-CT naast DSA vindt meer tumoren en voedende vaten en ondersteunt zo selectieve TACE. Diagnostisch eindpunt: het effect op respons, lokale controle of overleving is niet onderzocht; aantal patiënten en heterogeniteit staan niet in het abstract.",
+      201701,
+      "Pung et al.",
+      {
+       "d": "meta",
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Health-Related Quality of Life in Patients with Hepatocellular Carcinoma Treated with Initial Transarterial Chemoembolization",
+      "CardioVascular and Interventional Radiology · 2017",
+      "https://doi.org/10.1007/s00270-017-1681-6",
+      "<b>Opzet:</b> prospectieve studie bij 79 patiënten met HCC en een eerste TACE: kwaliteit van leven met de gestandaardiseerde vragenlijsten QLQ-C30 en HCC18 voor en 2 weken na TACE. <b>Resultaten:</b> globale gezondheidsscore 12,1% lager; fysiek functioneren 21,4%, rolfunctioneren 23,4% en sociaal functioneren 21,5% lager; vermoeidheid (30,1%), verlies van eetlust (25,3%) en pijn (19,4%) namen toe. ECOG-performancestatus boven 1 ging samen met meer misselijkheid en braken (p=0,002) en een lagere globale score (p=0,01), een MELD-score boven 10 met meer vermoeidheid (p=0,021) en buikzwelling (p<0,001). <b>Betekenis:</b> de auteurs concluderen dat de eerste TACE in het algemeen geen groot verlies van kwaliteit van leven geeft; twee weken na de ingreep waren functioneren en klachten wel duidelijk slechter. Eén meting kort na de ingreep, zonder vergelijkingsarm en zonder langere follow-up.",
+      201701,
+      "Hinrichs et al.",
+      {
+       "d": "prosp",
+       "n": 79,
+       "cmp": 0,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -15977,7 +16051,8 @@
      "doi.org/10.1001/jamaoncol.2017.5847": "Macroscopische vaatinvasie: progressievrije overleving na 12 weken 86,7% met TACE plus radiotherapie tegen 34,3% met sorafenib; totale overleving 55,0 tegen 43,0 weken (p=0,04).",
      "doi.org/10.1097/tp.0000000000001936": "TACE voor transplantatie: leverarteriecomplicaties vaker (OR 1,57; 95%-BI 1,09 tot 2,26; p=0,02), trombose alleen en galwegcomplicaties niet; 14 retrospectieve studies.",
      "doi.org/10.1111/j.1349-7006.1996.tb03160.x": "Solitair HCC van 2 tot 5 cm: necrose 74,8% na preoperatieve TAE tegen 6,8%, maar kankervrije overleving 39,1% tegen 31,1%, weinig verschil.",
-     "doi.org/10.1001/archsurg.133.2.183": "Adjuvant lipiodol-cisplatine intra-arterieel plus epirubicine intraveneus: vaker recidief (23 van 30 tegen 17 van 36; p=0,01) en 3-jaars ziektevrije overleving 18% tegen 48% (p=0,04)."
+     "doi.org/10.1001/archsurg.133.2.183": "Adjuvant lipiodol-cisplatine intra-arterieel plus epirubicine intraveneus: vaker recidief (23 van 30 tegen 17 van 36; p=0,01) en 3-jaars ziektevrije overleving 18% tegen 48% (p=0,04).",
+     "doi.org/10.1111/jgh.13727": "Na TACE voor transplantatie geen langere totale overleving (HR 1,05; p=0,83), een kortere ziektevrije overleving (HR 1,66; p=0,04) en meer vaatcomplicaties (RR 2,01; p=0,005)."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -16062,6 +16137,11 @@
         "m": "TACE-ongeschikt HCC: overleving na 24 maanden met TACE",
         "g": "60,2%",
         "b": "842 patiënten, retrospectief (Giannini et al., Liver Cancer 2026)"
+       },
+       {
+        "m": "TACE bij een portatrombus: mediane overleving",
+        "g": "8 mnd",
+        "b": "95%-BI 5 tot 15; 13 cohorten, 1933 patiënten, zonder vergelijkingsarm; korter bij een trombus in de hoofdstam dan in een zijtak (p<0,001; Silva et al., HPB 2017)"
        }
       ],
       "vgl_sam": {
@@ -16120,7 +16200,7 @@
        },
        "tace+chirurgie|chirurgie": {
         "k": "Adjuvante TACE gaf in de grootste RCT geen langere overleving en lijkt alleen bij een hoog recidiefrisico te helpen; preoperatieve TACE gaf in een meta-analyse geen winst.",
-        "o": "Adjuvant: recidiefvrije HR 0,88 en totale HR 1,06 (Ma et al., Hepatology 2025); bij een verhoogd recidiefrisico wel een langere totale overleving in twee kleinere RCT's (HR 0,68 bij een solitair HCC van 5 cm of groter met microvasculaire invasie, Wei et al., Cancer Commun 2018; HR 0,59, Wang et al., Clin Cancer Res 2018); over 40 overwegend niet-gerandomiseerde studies totale overleving HR 0,71, maar zonder microvasculaire invasie HR 1,14 en een kortere ziektevrije overleving (HR 1,20; Chen et al., HPB 2020); bij een portatrombus met sorafenib wel langer (HR 0,57; JAMA Surg 2024), bij laag recidiefrisico juist vaker recidief in twee gematchte cohorten (HR 1,95 en 1,57; Feng et al., Front Oncol 2023). Preoperatief: geen winst over 12 studies (HR 0,87; Chan et al., Acta Chir Belg 2023); buiten de Milaan-criteria slechter in één cohort (aHR 2,72; Park et al., Eur Radiol 2026), beter in een ander (HR 0,62; Lan et al., Eur J Surg Oncol 2025).",
+        "o": "Adjuvant: recidiefvrije HR 0,88 en totale HR 1,06 (Ma et al., Hepatology 2025); bij een verhoogd recidiefrisico wel een langere totale overleving in twee kleinere RCT's (HR 0,68 bij een solitair HCC van 5 cm of groter met microvasculaire invasie, Wei et al., Cancer Commun 2018; HR 0,59, Wang et al., Clin Cancer Res 2018); over 40 overwegend niet-gerandomiseerde studies totale overleving HR 0,71, maar zonder microvasculaire invasie HR 1,14 en een kortere ziektevrije overleving (HR 1,20; Chen et al., HPB 2020); bij een portatrombus met sorafenib wel langer (HR 0,57; JAMA Surg 2024), bij laag recidiefrisico juist vaker recidief in twee gematchte cohorten (HR 1,95 en 1,57; Feng et al., Front Oncol 2023). Preoperatief: geen winst over 12 studies (HR 0,87; Chan et al., Acta Chir Belg 2023), voor transplantatie evenmin (totale overleving HR 1,05), met een kortere ziektevrije overleving (HR 1,66; Si et al., J Gastroenterol Hepatol 2017); buiten de Milaan-criteria slechter in één cohort (aHR 2,72; Park et al., Eur Radiol 2026), beter in een ander (HR 0,62; Lan et al., Eur J Surg Oncol 2025).",
         "n": "Drie RCT's voor adjuvante TACE, waarvan de grootste zonder winst bij TNM-stadium I tot II; preoperatief twee kleinere RCT's zonder winst in ziektevrije overleving (Jpn J Cancer Res 1996; CSGO-HBP-005, Hepatol Res 2024), verder cohorten.",
         "b": "Voor transplantatie: leverarteriecomplicaties na de transplantatie vaker na TACE over 14 retrospectieve studies (OR 1,57; 95%-BI 1,09 tot 2,26; p=0,02; Sneiders et al., Transplantation 2018), niet significant vaker in een later gematcht cohort uit zes Europese centra (OR 1,73; 95%-BI 0,82 tot 3,63; p=0,149), met evenveel intraoperatieve ingrepen aan de leverarterie (OR 0,94; p=0,870; Sneiders et al., Br J Surg 2021)."
        },
@@ -16256,7 +16336,8 @@
      "doi.org/10.1001/jamaoncol.2017.5847": "gev",
      "doi.org/10.1097/tp.0000000000001936": "chir",
      "doi.org/10.1111/j.1349-7006.1996.tb03160.x": "chir",
-     "doi.org/10.1001/archsurg.133.2.183": "chir"
+     "doi.org/10.1001/archsurg.133.2.183": "chir",
+     "doi.org/10.1111/jgh.13727": "chir"
     }
    },
    "en": {
@@ -16276,7 +16357,8 @@
      "<b>DEB-TACE or conventional TACE</b>: objective response <b>52% versus 44%</b> (p=0.11; PRECISION V, randomised, 212 patients; Lammer et al., CVIR 2010); in selective TACE more complete responses after conventional TACE (75.2% versus 27.6%; 200 patients; Ikeda et al., Liver Cancer 2022).",
      "<b>Cytotoxic agent</b>: no difference in overall survival between cisplatin and epirubicin (<b>HR 0.90</b>; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025).",
      "<b>Technique and selectivity</b>: studied only retrospectively; TACE meeting predefined technical criteria gave objective response after the first session more often (<b>59.4% versus 47.0%</b>) and longer overall survival (HR 0.792; 3059 patients; Jiang et al., Liver Cancer 2026); for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026).",
-     "<b>Liver abscess</b>: pooled incidence <b>0.54%</b> across 32 mostly observational studies, with abscess-related mortality of 7.73% (Wang et al., Quant Imaging Med Surg 2025)."
+     "<b>Liver abscess</b>: pooled incidence <b>0.54%</b> across 32 mostly observational studies, with abscess-related mortality of 7.73% (Wang et al., Quant Imaging Med Surg 2025).",
+     "<b>Liver abscess and kidney injury</b>: pooled incidence of liver abscess <b>0.54%</b> across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025); acute kidney injury more frequent than in HCC patients without TACE (HR 1.66; 1132 matched pairs; retrospective; Lee et al., Eur Radiol 2017)."
     ],
     "lim": [
      "Clear liver dysfunction (ALBI grade 2 to 3), portal vein tumour thrombus or more than 50% tumour burden in the liver: systemic therapy then comes into view (AASLD 2023).",
@@ -18033,6 +18115,79 @@
        "cmp": 0,
        "t": "B"
       }
+     ],
+     [
+      "Transarterial chemoembolization prior to liver transplantation for patients with hepatocellular carcinoma: A meta-analysis",
+      "Journal of Gastroenterology and Hepatology · 2017",
+      "https://doi.org/10.1111/jgh.13727",
+      "<b>Design:</b> meta-analysis (search up to July 2016; PubMed, Embase, Cochrane and Science Citation Index) of studies of TACE before liver transplantation for HCC, versus transplantation without TACE; the number and design of the pooled studies are not reported in the abstract. <b>Results:</b> perioperative mortality (RR 1.10; 95% CI 0.49 to 2.48; p=0.82) and biliary complications (RR 0.96; p=0.83) did not differ; overall survival was not longer with TACE (HR 1.05; 95% CI 0.65 to 1.72; p=0.83), but there were more vascular complications (RR 2.01; 95% CI 1.23 to 3.27; p=0.005) and shorter disease-free survival (HR 1.66; 95% CI 1.02 to 2.70; p=0.04). In Asian studies overall survival was shorter with TACE (HR 2.65; p=0.0009). <b>Significance:</b> bridging with TACE gave no survival benefit in this analysis and was associated with more vascular complications. In non-randomised comparisons, selection (greater tumour burden or longer waiting time in those who received TACE) may partly explain the shorter disease-free survival; the Asian subgroup is a single subgroup analysis. A later matched European cohort found no significantly increased risk of arterial complications (Sneiders et al., Br J Surg 2021).",
+      201701,
+      "Si et al.",
+      {
+       "d": "meta",
+       "cmp": 1,
+       "vs": [
+        "tace+chirurgie",
+        "chirurgie"
+       ],
+       "t": "C"
+      }
+     ],
+     [
+      "Transarterial chemoembolization in hepatocellular carcinoma with portal vein tumor thrombosis: a systematic review and meta-analysis",
+      "HPB · 2017",
+      "https://doi.org/10.1016/j.hpb.2017.04.016",
+      "<b>Design:</b> systematic review and meta-analysis (PubMed, January 2006 to August 2016) of 13 cohorts with 1933 patients who received TACE for HCC with portal vein tumour thrombosis, in the main portal vein or a branch. <b>Results:</b> median overall survival 8 months (95% CI 5 to 15); survival at 1, 3 and 5 years 29%, 4% and 1%. Liver failure in 1%, post-treatment complications in 18%. With main portal vein thrombosis survival was worse than with branch thrombosis (p<0.001), with similar mRECIST response (14% versus 16%; p=0.238). <b>Significance:</b> TACE is feasible in selected patients with portal vein thrombosis, but survival is short; the authors do not consider main portal vein thrombosis an absolute contraindication. Only cohorts without a comparison arm, searched in a single database; survival mainly reflects selection and disease stage.",
+      201701,
+      "Silva et al.",
+      {
+       "d": "meta",
+       "n": 1933,
+       "cmp": 0,
+       "t": "B"
+      }
+     ],
+     [
+      "Risk of acute kidney injury after transarterial chemoembolisation in hepatocellular carcinoma patients: A nationwide population-based cohort study",
+      "European Radiology · 2017",
+      "https://doi.org/10.1007/s00330-017-4893-x",
+      "<b>Design:</b> nationwide population-based cohort from Taiwan (insurance data, January 1998 to March 2010) of patients with HCC without chronic kidney disease or end-stage renal disease: 1132 with TACE versus 1132 without TACE, matched 1:1 on propensity score. <b>Results:</b> acute kidney injury in 72 of the 1132 patients with TACE; the number in the control group is reported inconsistently in the abstract (66 and 62 of 1132). After adjustment for age, sex, comorbidity and medication, the risk of acute kidney injury was higher after TACE (HR 1.66; 95% CI 1.17 to 2.34); HR 1.56 (95% CI 1.02 to 2.37) with at least one comorbidity and 1.74 (95% CI 1.23 to 2.48) with three or fewer TACE sessions. <b>Significance:</b> TACE is associated with a higher risk of acute kidney injury, also with normal baseline renal function. Administrative data: the definition of kidney injury, contrast volume and time window are not reported in the abstract, and the control group (HCC without TACE) may have received other treatments.",
+      201701,
+      "Lee et al.",
+      {
+       "d": "retro",
+       "n": 2264,
+       "mc": 1,
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "The Role of Cone-Beam CT in Transcatheter Arterial Chemoembolization for Hepatocellular Carcinoma: A Systematic Review and Meta-analysis",
+      "Journal of Vascular and Interventional Radiology · 2017",
+      "https://doi.org/10.1016/j.jvir.2016.11.037",
+      "<b>Design:</b> systematic review and meta-analysis (up to May 2016; PubMed, Scopus and Cochrane) of 18 studies in adults with HCC treated with TACE using cone-beam CT, on detection of tumours and feeding arteries. <b>Results:</b> pooled sensitivity for tumours 90% (95% CI 82 to 95%) with cone-beam CT versus 67% (95% CI 51 to 80%) with DSA; for feeding arteries 93% (95% CI 91 to 95%) versus 55% (95% CI 36 to 74%). <b>Significance:</b> cone-beam CT added to DSA detects more tumours and feeding vessels and so supports selective TACE. Diagnostic endpoint: the effect on response, local control or survival was not studied; the number of patients and heterogeneity are not reported in the abstract.",
+      201701,
+      "Pung et al.",
+      {
+       "d": "meta",
+       "cmp": 1,
+       "t": "B"
+      }
+     ],
+     [
+      "Health-Related Quality of Life in Patients with Hepatocellular Carcinoma Treated with Initial Transarterial Chemoembolization",
+      "CardioVascular and Interventional Radiology · 2017",
+      "https://doi.org/10.1007/s00270-017-1681-6",
+      "<b>Design:</b> prospective study in 79 patients with HCC receiving a first TACE: quality of life with the standardised QLQ-C30 and HCC18 questionnaires before and 2 weeks after TACE. <b>Results:</b> global health score 12.1% lower; physical functioning 21.4%, role functioning 23.4% and social functioning 21.5% lower; fatigue (30.1%), loss of appetite (25.3%) and pain (19.4%) increased. ECOG performance status above 1 was associated with more nausea and vomiting (p=0.002) and a lower global score (p=0.01), a MELD score above 10 with more fatigue (p=0.021) and abdominal swelling (p<0.001). <b>Significance:</b> the authors conclude that the first TACE does not cause a major loss of quality of life in general; two weeks after the procedure, functioning and symptoms were nonetheless clearly worse. A single measurement shortly after the procedure, without a comparison arm and without longer follow-up.",
+      201701,
+      "Hinrichs et al.",
+      {
+       "d": "prosp",
+       "n": 79,
+       "cmp": 0,
+       "t": "B"
+      }
      ]
     ],
     "ongoing": [
@@ -18207,7 +18362,8 @@
      "doi.org/10.1001/jamaoncol.2017.5847": "Macroscopic vascular invasion: progression-free survival at 12 weeks 86.7% with TACE plus radiotherapy versus 34.3% with sorafenib; overall survival 55.0 versus 43.0 weeks (p=0.04).",
      "doi.org/10.1097/tp.0000000000001936": "TACE before transplantation: hepatic artery complications more frequent (OR 1.57; 95% CI 1.09 to 2.26; p=0.02), thrombosis alone and biliary complications not; 14 retrospective studies.",
      "doi.org/10.1111/j.1349-7006.1996.tb03160.x": "Solitary HCC of 2 to 5 cm: necrosis 74.8% after preoperative TAE versus 6.8%, but cancer-free survival 39.1% versus 31.1%, little difference.",
-     "doi.org/10.1001/archsurg.133.2.183": "Adjuvant intra-arterial lipiodol-cisplatin plus intravenous epirubicin: more recurrence (23 of 30 versus 17 of 36; p=0.01) and 3-year disease-free survival 18% versus 48% (p=0.04)."
+     "doi.org/10.1001/archsurg.133.2.183": "Adjuvant intra-arterial lipiodol-cisplatin plus intravenous epirubicin: more recurrence (23 of 30 versus 17 of 36; p=0.01) and 3-year disease-free survival 18% versus 48% (p=0.04).",
+     "doi.org/10.1111/jgh.13727": "After TACE before transplantation no longer overall survival (HR 1.05; p=0.83), shorter disease-free survival (HR 1.66; p=0.04) and more vascular complications (RR 2.01; p=0.005)."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -18292,6 +18448,11 @@
         "m": "TACE-unsuitable HCC: survival at 24 months with TACE",
         "g": "60.2%",
         "b": "842 patients, retrospective (Giannini et al., Liver Cancer 2026)"
+       },
+       {
+        "m": "TACE with portal vein thrombosis: median survival",
+        "g": "8 mo",
+        "b": "95% CI 5 to 15; 13 cohorts, 1933 patients, no comparison arm; shorter with main portal vein than branch thrombosis (p<0.001; Silva et al., HPB 2017)"
        }
       ],
       "vgl_sam": {
@@ -18350,7 +18511,7 @@
        },
        "tace+chirurgie|chirurgie": {
         "k": "Adjuvant TACE gave no longer survival in the largest RCT and appears to help only at high recurrence risk; preoperative TACE gave no gain in a meta-analysis.",
-        "o": "Adjuvant: recurrence-free HR 0.88 and overall HR 1.06 (Ma et al., Hepatology 2025); with increased recurrence risk longer overall survival in two smaller RCTs (HR 0.68 with a solitary HCC of 5 cm or larger and microvascular invasion, Wei et al., Cancer Commun 2018; HR 0.59, Wang et al., Clin Cancer Res 2018); across 40 mostly non-randomised studies overall survival HR 0.71, but without microvascular invasion HR 1.14 and shorter disease-free survival (HR 1.20; Chen et al., HPB 2020); with portal vein thrombus, with sorafenib, longer (HR 0.57; JAMA Surg 2024), with low recurrence risk more recurrence in two matched cohorts (HR 1.95 and 1.57; Feng et al., Front Oncol 2023). Preoperative: no gain across 12 studies (HR 0.87; Chan et al., Acta Chir Belg 2023); beyond the Milan criteria worse in one cohort (aHR 2.72; Park et al., Eur Radiol 2026), better in another (HR 0.62; Lan et al., Eur J Surg Oncol 2025).",
+        "o": "Adjuvant: recurrence-free HR 0.88 and overall HR 1.06 (Ma et al., Hepatology 2025); with increased recurrence risk longer overall survival in two smaller RCTs (HR 0.68 with a solitary HCC of 5 cm or larger and microvascular invasion, Wei et al., Cancer Commun 2018; HR 0.59, Wang et al., Clin Cancer Res 2018); across 40 mostly non-randomised studies overall survival HR 0.71, but without microvascular invasion HR 1.14 and shorter disease-free survival (HR 1.20; Chen et al., HPB 2020); with portal vein thrombus, with sorafenib, longer (HR 0.57; JAMA Surg 2024), with low recurrence risk more recurrence in two matched cohorts (HR 1.95 and 1.57; Feng et al., Front Oncol 2023). Preoperative: no gain across 12 studies (HR 0.87; Chan et al., Acta Chir Belg 2023), nor before transplantation (overall survival HR 1.05), with shorter disease-free survival (HR 1.66; Si et al., J Gastroenterol Hepatol 2017); beyond the Milan criteria worse in one cohort (aHR 2.72; Park et al., Eur Radiol 2026), better in another (HR 0.62; Lan et al., Eur J Surg Oncol 2025).",
         "n": "Three RCTs for adjuvant TACE, the largest without benefit in TNM stage I to II; preoperative two smaller RCTs without benefit in disease-free survival (Jpn J Cancer Res 1996; CSGO-HBP-005, Hepatol Res 2024), otherwise cohorts.",
         "b": "Before transplantation: hepatic artery complications after transplantation more frequent after TACE across 14 retrospective studies (OR 1.57; 95% CI 1.09 to 2.26; p=0.02; Sneiders et al., Transplantation 2018), not significantly more frequent in a later matched cohort from six European centres (OR 1.73; 95% CI 0.82 to 3.63; p=0.149), with as many intraoperative hepatic artery interventions (OR 0.94; p=0.870; Sneiders et al., Br J Surg 2021)."
        },
@@ -18486,7 +18647,8 @@
      "doi.org/10.1001/jamaoncol.2017.5847": "gev",
      "doi.org/10.1097/tp.0000000000001936": "chir",
      "doi.org/10.1111/j.1349-7006.1996.tb03160.x": "chir",
-     "doi.org/10.1001/archsurg.133.2.183": "chir"
+     "doi.org/10.1001/archsurg.133.2.183": "chir",
+     "doi.org/10.1111/jgh.13727": "chir"
     }
    }
   },
