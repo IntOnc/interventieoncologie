@@ -3,6 +3,86 @@
  "regels": [
   {
    "datum": "2026-12-20",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "tekst",
+   "wat": "Trans-arteriële chemo-embolisatie (TACE) bij HCC",
+   "velden": [
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Transarterial chemoembolization with miriplatin vs. epirubicin for unresectable hepatocellular carcinoma: a phase III randomized trial",
+     "bron": "https://doi.org/10.1007/s00535-017-1374-6"
+    },
+    {
+     "wat": "A randomized placebo-controlled trial of prophylactic dexamethasone for transcatheter arterial chemoembolization",
+     "bron": "https://doi.org/10.1002/hep.29403"
+    },
+    {
+     "wat": "Hepatic Function during Repeated TACE Procedures and Prognosis after Introducing Sorafenib in Patients with Unresectable Hepatocellular Carcinoma: Multicenter Analysis",
+     "bron": "https://doi.org/10.1159/000480256"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Overleving: na superselectieve conventionele TACE was de 5-jaarsoverleving 55,6% (95%-BI 41,6 tot 68,8%) in een meta-analyse van zes geselecteerde observationele cohorten (790 patiënten) zonder vergelijkingsarm (Okumura et al., CVIR 2026). • DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010); bij selectieve TACE gaf conventionele TACE vaker een complete respons na 3 maanden (75,2% versus 27,6%; 200 patiënten), maar ook vaker koorts (45,5% versus 19,4%; Ikeda et al., Liver Cancer 2022). • Cytostaticum en bereiding: cisplatine of epirubicine maakte geen verschil in totale overleving (ACE 500, 455 patiënten; HR 0,90; p=0,22; Aramaki et al., Eur J Cancer 2021); kleinere trials wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). • Selectiviteit: alleen retrospectief onderzocht; bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026). • Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
+      "en": "Survival: after superselective conventional TACE, 5-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of six selected observational cohorts (790 patients) without a comparison arm (Okumura et al., CVIR 2026). • DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010); in selective TACE, conventional TACE gave complete response at 3 months more often (75.2% versus 27.6%; 200 patients), but also more fever (45.5% versus 19.4%; Ikeda et al., Liver Cancer 2022). • Cytotoxic agent and preparation: cisplatin or epirubicin made no difference in overall survival (ACE 500, 455 patients; HR 0.90; p=0.22; Aramaki et al., Eur J Cancer 2021); smaller trials point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). • Selectivity: studied only retrospectively; for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026). • Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025)."
+     },
+     "nieuw": {
+      "nl": "Overleving: na superselectieve conventionele TACE was de 5-jaarsoverleving 55,6% (95%-BI 41,6 tot 68,8%) in een meta-analyse van zes geselecteerde observationele cohorten (790 patiënten) zonder vergelijkingsarm (Okumura et al., CVIR 2026). • DEB-TACE of conventionele TACE: in PRECISION V (gerandomiseerd, 212 patiënten) objectieve respons 52% versus 44% (p=0,11), met minder ernstige levertoxiciteit na DEB-TACE (Lammer et al., CVIR 2010); bij selectieve TACE gaf conventionele TACE vaker een complete respons na 3 maanden (75,2% versus 27,6%; 200 patiënten), maar ook vaker koorts (45,5% versus 19,4%; Ikeda et al., Liver Cancer 2022). • Cytostaticum en bereiding: cisplatine of epirubicine maakte geen verschil in totale overleving (ACE 500, 455 patiënten; HR 0,90; p=0,22; Aramaki et al., Eur J Cancer 2021), miriplatine of epirubicine evenmin (fase III, 247 patiënten; HR 1,01; p=0,946; Ikeda et al., J Gastroenterol 2017); kleinere trials wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). • Selectiviteit: alleen retrospectief onderzocht; bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026). • Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025).",
+      "en": "Survival: after superselective conventional TACE, 5-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of six selected observational cohorts (790 patients) without a comparison arm (Okumura et al., CVIR 2026). • DEB-TACE or conventional TACE: in PRECISION V (randomised, 212 patients) objective response 52% versus 44% (p=0.11), with less serious liver toxicity after DEB-TACE (Lammer et al., CVIR 2010); in selective TACE, conventional TACE gave complete response at 3 months more often (75.2% versus 27.6%; 200 patients), but also more fever (45.5% versus 19.4%; Ikeda et al., Liver Cancer 2022). • Cytotoxic agent and preparation: cisplatin or epirubicin made no difference in overall survival (ACE 500, 455 patients; HR 0.90; p=0.22; Aramaki et al., Eur J Cancer 2021), nor did miriplatin or epirubicin (phase III, 247 patients; HR 1.01; p=0.946; Ikeda et al., J Gastroenterol 2017); smaller trials point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). • Selectivity: studied only retrospectively; for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026). • Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025)."
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Duidelijke leverdisfunctie (ALBI-graad 2 tot 3), een tumortrombus in de vena porta of meer dan 50% tumorlast in de lever: dan komt systemische therapie in beeld (AASLD 2023). • Geen respons of progressie na één tot twee sessies betekent TACE-refractair; herhaalde TACE kan de leverfunctie aantasten (AASLD 2023). • Groot HCC (7 cm of groter): in een fase 3-trial gaf FOLFOX-HAIC een langere overleving dan TACE (Li et al., J Clin Oncol 2022).",
+      "en": "Clear liver dysfunction (ALBI grade 2 to 3), portal vein tumour thrombus or more than 50% tumour burden in the liver: systemic therapy then comes into view (AASLD 2023). • No response or progression after one to two sessions means TACE-refractory; repeated TACE can impair liver function (AASLD 2023). • Large HCC (7 cm or more): in a phase 3 trial FOLFOX-HAIC gave longer survival than TACE (Li et al., J Clin Oncol 2022)."
+     },
+     "nieuw": {
+      "nl": "Duidelijke leverdisfunctie (ALBI-graad 2 tot 3), een tumortrombus in de vena porta of meer dan 50% tumorlast in de lever: dan komt systemische therapie in beeld (AASLD 2023). • Geen respons of progressie na één tot twee sessies betekent TACE-refractair; herhaalde TACE kan de leverfunctie aantasten (AASLD 2023): per sessie ging 9 tot 14% van Child-Pugh A naar B (Hiraoka et al., Dig Dis 2017). • Groot HCC (7 cm of groter): in een fase 3-trial gaf FOLFOX-HAIC een langere overleving dan TACE (Li et al., J Clin Oncol 2022).",
+      "en": "Clear liver dysfunction (ALBI grade 2 to 3), portal vein tumour thrombus or more than 50% tumour burden in the liver: systemic therapy then comes into view (AASLD 2023). • No response or progression after one to two sessions means TACE-refractory; repeated TACE can impair liver function (AASLD 2023): with each session 9 to 14% moved from Child-Pugh A to B (Hiraoka et al., Dig Dis 2017). • Large HCC (7 cm or more): in a phase 3 trial FOLFOX-HAIC gave longer survival than TACE (Li et al., J Clin Oncol 2022)."
+     }
+    }
+   ],
+   "reden": "Archiefronde hcc-tace (werker 1): 40 niveau-A-items beoordeeld (laatste 14 uit 2018, eerste 26 uit 2017); fase III-RCT miriplatine tegen epirubicine (Ikeda, J Gastroenterol 2017), RCT dexamethason rond TACE (Ogasawara, Hepatology 2018) en leverfunctie bij herhaalde TACE (Hiraoka, Dig Dis 2017) opgenomen; cytostaticumregel en beperking herhaalde TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Hepatic Function during Repeated TACE Procedures and Prognosis after Introducing Sorafenib in Patients with Unresectable Hepatocellular Carcinoma: Multicenter Analysis",
+   "bron": "https://doi.org/10.1159/000480256",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 niveau-A-items beoordeeld (laatste 14 uit 2018, eerste 26 uit 2017); fase III-RCT miriplatine tegen epirubicine (Ikeda, J Gastroenterol 2017), RCT dexamethason rond TACE (Ogasawara, Hepatology 2018) en leverfunctie bij herhaalde TACE (Hiraoka, Dig Dis 2017) opgenomen; cytostaticumregel en beperking herhaalde TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "A randomized placebo-controlled trial of prophylactic dexamethasone for transcatheter arterial chemoembolization",
+   "bron": "https://doi.org/10.1002/hep.29403",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 niveau-A-items beoordeeld (laatste 14 uit 2018, eerste 26 uit 2017); fase III-RCT miriplatine tegen epirubicine (Ikeda, J Gastroenterol 2017), RCT dexamethason rond TACE (Ogasawara, Hepatology 2018) en leverfunctie bij herhaalde TACE (Hiraoka, Dig Dis 2017) opgenomen; cytostaticumregel en beperking herhaalde TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transarterial chemoembolization with miriplatin vs. epirubicin for unresectable hepatocellular carcinoma: a phase III randomized trial",
+   "bron": "https://doi.org/10.1007/s00535-017-1374-6",
+   "reden": "Archiefronde hcc-tace (werker 1): 40 niveau-A-items beoordeeld (laatste 14 uit 2018, eerste 26 uit 2017); fase III-RCT miriplatine tegen epirubicine (Ikeda, J Gastroenterol 2017), RCT dexamethason rond TACE (Ogasawara, Hepatology 2018) en leverfunctie bij herhaalde TACE (Hiraoka, Dig Dis 2017) opgenomen; cytostaticumregel en beperking herhaalde TACE bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
    "kaart": "hcc-ablatie",
    "kort": "Ablatie HCC",
    "type": "toegevoegd",
@@ -7561,46 +7641,6 @@
    "wat": "Percutaneous Microwave Ablation of Small (<4 cm) Renal Masses Performed under Moderate Sedation",
    "bron": "https://doi.org/10.1016/j.jvir.2025.03.024",
    "reden": "Paginamodel: rcc-ablatie herzien (richtlijnen, Kracht van IR met kosten en verdoving, samenvatting en regel per vergelijking, ontdubbeld, auteursvelden rechtgezet) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "SABR Versus Radiofrequency Ablation and Cryoablation for Primary Renal Cell Carcinoma: An Economic Evaluation of the FASTRACK II Trial",
-   "bron": "https://doi.org/10.1016/j.ijrobp.2025.05.089",
-   "reden": "Paginamodel: rcc-ablatie herzien (richtlijnen, Kracht van IR met kosten en verdoving, samenvatting en regel per vergelijking, ontdubbeld, auteursvelden rechtgezet) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous cryoablation versus robot-assisted partial nephrectomy for small renal cell carcinoma: a retrospective cost analysis at Japanese single-institution",
-   "bron": "https://doi.org/10.1007/s10147-025-02783-5",
-   "reden": "Paginamodel: rcc-ablatie herzien (richtlijnen, Kracht van IR met kosten en verdoving, samenvatting en regel per vergelijking, ontdubbeld, auteursvelden rechtgezet) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Comparison of health economics in robot-assisted partial nephrectomy and CT-guided cryoablation for the management of T1 renal cell carcinoma: an analysis of a prospective Danish cohort",
-   "bron": "https://doi.org/10.1007/s00270-025-04224-2",
-   "reden": "Paginamodel: rcc-ablatie herzien (richtlijnen, Kracht van IR met kosten en verdoving, samenvatting en regel per vergelijking, ontdubbeld, auteursvelden rechtgezet) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "tumorbloeding",
-   "kort": "Tumorbloeding",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Hemoptysis recurrence after arterial embolization in lung cancer: a 5-year retrospective cohort study",
-   "bron": "https://doi.org/10.4274/dir.2026.264035",
-   "reden": "Dagelijkse scan 2026-12-19 (tweede run): 14 publicaties opgenomen (hcc-tare 3, hcc-ablatie 2, long-ablatie 2, rcc-ablatie 2, net-embolisatie, bc-cryo, crc-ablatie, thyroid-ablatie, tumorbloeding), 23 afgewezen, ABC-HCC-interimanalyse uitgesteld en in verwacht.json"
   }
  ]
 }
