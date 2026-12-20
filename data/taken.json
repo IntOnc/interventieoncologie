@@ -8,9 +8,9 @@
    "3": 130
   },
   "per_soort": {
-   "getal_herleiden": 154,
+   "getal_herleiden": 153,
    "nieuwe_publicatie": 397,
-   "nl_en_verschil": 6,
+   "nl_en_verschil": 7,
    "belasting_invullen": 38,
    "bron_koppelen": 9,
    "getal_toevoegen": 2,
@@ -317,16 +317,6 @@
    "veld": "results[3]",
    "url": "https://doi.org/10.1007/s00259-026-07948-6",
    "uitkomst": "47fd602054"
-  },
-  {
-   "id": "92de158e25",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel: ['40', '60'] staat niet in het abstract van 'Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Colorectal Liver Metastas'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://link.springer.com/article/10.1007/s00270-025-04175-8",
-   "uitkomst": "8769e9aa59"
   },
   {
    "id": "21ed820bac",
@@ -2161,10 +2151,10 @@
    "wat": "Tumor absorbed dose and outcomes after Y-90 glass radioembolization for colorectal liver metastases: does dose escalation improve survival in real-world practice? (Eur J Nucl Med Mol Imaging): citeert 5 publicaties van de site.",
    "doi": "10.1007/s00259-026-07933-z",
    "raakt": [
-    "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Color",
     "A global evaluation of advanced dosimetry in transarterial radioemboli",
     "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
     "Predictive Factors for Adverse Event Outcomes After Transarterial Radi",
+    "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Color",
     "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A"
    ],
    "lijkt_op": null
@@ -5887,6 +5877,14 @@
    "kaart": "histotripsie",
    "wat": "latest[8]: getallen verschillen tussen NL [] en EN ['1'].",
    "veld": "latest[8]"
+  },
+  {
+   "id": "9f571d4409",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "lymfocele",
+   "wat": "latest[2]: getallen verschillen tussen NL ['3'] en EN [].",
+   "veld": "latest[2]"
   },
   {
    "id": "8ea40356ba",

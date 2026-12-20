@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1986,
-  "nl_en_verschil": 21,
-  "publicaties": 1119,
+  "paren": 1989,
+  "nl_en_verschil": 22,
+  "publicaties": 1122,
   "getallen_samenvatting": 6627,
   "niet_herleid_samenvatting": 607,
-  "zonder_abstract": 511,
+  "zonder_abstract": 514,
   "regels": 219,
-  "regels_geen_abstract": 54,
-  "regels_niet_herleid": 90,
+  "regels_geen_abstract": 56,
+  "regels_niet_herleid": 89,
   "regels_bron_onbekend": 11,
-  "regels_geverifieerd": 62,
+  "regels_geverifieerd": 61,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -1369,19 +1369,6 @@
   },
   {
    "soort": "regel_getal",
-   "kaart": "crc-tare",
-   "veld": "results[4]",
-   "id": "8769e9aa59",
-   "bron": "Tumor Absorbed Dose Predicts Survival and Local Tumor Control in Colorectal Liver Metastas",
-   "url": "https://link.springer.com/article/10.1007/s00270-025-04175-8",
-   "niet_in_abstract": [
-    "40",
-    "60"
-   ],
-   "tekst": "Dosis: responsdrempel voor de gemiddelde tumordosis 40 tot 60 Gy (Roosen et al., Eur J Nucl Med Mol Imaging 2021); een tumordosis van 120 Gy of meer voorspelde een betere overleving (p=0,043; Dimopoul"
-  },
-  {
-   "soort": "regel_getal",
    "kaart": "crc-ire",
    "veld": "results[1]",
    "id": "aa965a191b",
@@ -2717,6 +2704,15 @@
     "55"
    ],
    "tekst": "Veiligheid: vier graad 1-complicaties bij 55 procedures (Aly et al., J Vasc Interv Radiol 2024); één ernstige complicatie, galperitonitis, bij 45 patiënten (Jun et al., Eur Radiol 2022)."
+  },
+  {
+   "soort": "nl_en_getal",
+   "kaart": "lymfocele",
+   "veld": "latest[2]",
+   "alleen_nl": [
+    "3"
+   ],
+   "alleen_en": []
   },
   {
    "soort": "samenvatting_getal",
