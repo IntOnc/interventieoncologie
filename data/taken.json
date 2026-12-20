@@ -2,18 +2,18 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 675,
+  "totaal": 677,
   "per_prioriteit": {
-   "2": 499,
-   "3": 176
+   "2": 503,
+   "3": 174
   },
   "per_soort": {
-   "getal_herleiden": 200,
+   "getal_herleiden": 203,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 3,
    "belasting_invullen": 41,
    "bron_koppelen": 13,
-   "getal_toevoegen": 3,
+   "getal_toevoegen": 2,
    "verouderd": 4
   }
  },
@@ -347,6 +347,46 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1016/j.urolonc.2016.10.005",
    "uitkomst": "0830e819ae"
+  },
+  {
+   "id": "1f833bb81b",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ire",
+   "wat": "Resultaatregel: ['74'] staat niet in het abstract van 'Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[1]",
+   "url": "https://doi.org/10.1007/s00270-026-04617-x",
+   "uitkomst": "aa965a191b"
+  },
+  {
+   "id": "eee627b4ad",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ire",
+   "wat": "Resultaatregel: ['77.5'] staat niet in het abstract van 'Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporation, and Stereotacti'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://link.springer.com/article/10.1007/s11912-022-01248-6",
+   "uitkomst": "9b3aca792d"
+  },
+  {
+   "id": "48133e244a",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ire",
+   "wat": "Resultaatregel: ['2.7'] staat niet in het abstract van 'Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1007/s00270-026-04617-x",
+   "uitkomst": "82a0a7e167"
+  },
+  {
+   "id": "0f912965d6",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "crc-ire",
+   "wat": "Resultaatregel: ['40'] staat niet in het abstract van 'Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[4]",
+   "url": "https://doi.org/10.1007/s00270-026-04617-x",
+   "uitkomst": "1be5cbe7ba"
   },
   {
    "id": "db12d614b3",
@@ -1497,10 +1537,10 @@
    "doi": "10.1007/s11912-026-01807-1",
    "raakt": [
     "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Thermal ablation versus surgical resection of small-size colorectal li",
     "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa"
+    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
+    "Radioembolization Plus Chemotherapy for First-line Treatment of Locall"
    ],
    "lijkt_op": null
   },
@@ -1864,10 +1904,10 @@
    "doi": "10.1148/radiol.250263",
    "raakt": [
     "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Radiofrequency and Microwave Ablation Compared to Systemic Chemotherap",
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporat"
+    "Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporat",
+    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me"
    ],
    "lijkt_op": null
   },
@@ -1939,9 +1979,9 @@
    "wat": "Liver-Directed Therapy for Colorectal Cancer: Where Are We Now? (Am Soc Clin Oncol Educ Book): citeert 7 publicaties van de site.",
    "doi": "10.1200/edbk-26-515562",
    "raakt": [
-    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Thermal ablation versus surgical resection of small-size colorectal li",
     "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
+    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A",
     "First-line selective internal radiotherapy plus chemotherapy versus ch"
    ],
@@ -2090,10 +2130,10 @@
    "wat": "How to Integrate Surgery into the Multidisciplinary Treatment of Liver-Only Metastatic Colorectal Cancer. (Cancers (Basel)): citeert 6 publicaties van de site.",
    "doi": "10.3390/cancers18030489",
    "raakt": [
-    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Thermal ablation versus surgical resection of small-size colorectal li",
     "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
     "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
+    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "First-line selective internal radiotherapy plus chemotherapy versus ch"
    ],
    "lijkt_op": null
@@ -2155,10 +2195,10 @@
    "doi": "10.3390/diagnostics16142239",
    "raakt": [
     "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me",
     "Radiofrequency and Microwave Ablation Compared to Systemic Chemotherap",
     "Thermal ablation versus surgical resection of small-size colorectal li",
-    "Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporat"
+    "Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporat",
+    "Irreversible Electroporation to Treat Unresectable Colorectal Liver Me"
    ],
    "lijkt_op": null
   },
@@ -6767,15 +6807,6 @@
    "url": "https://doi.org/10.1001/jama.2026.1929"
   },
   {
-   "id": "0b7a7cc4de",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ire",
-   "wat": "Samenvatting van 'Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporation, and Stereotacti': ['26', '27', '39'] (van 8) niet in het abstract.",
-   "veld": "core[1]",
-   "url": "https://link.springer.com/article/10.1007/s11912-022-01248-6"
-  },
-  {
    "id": "9d1454c149",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -7557,14 +7588,6 @@
    "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases originating from non-': ['0.32', '441'] (van 7) niet in het abstract.",
    "veld": "latest[2]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35263662/"
-  },
-  {
-   "id": "3834dfecdb",
-   "prioriteit": 3,
-   "soort": "getal_toevoegen",
-   "kaart": "crc-ire",
-   "wat": "Resultaatregel zonder getal: De laesies die met IRE worden behandeld zijn per definitie de moeilijkste; de lokale controle is daarom niet af te zetten tegen die van ther",
-   "veld": "results[4]"
   },
   {
    "id": "15f644411e",

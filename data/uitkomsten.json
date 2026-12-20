@@ -4,9 +4,9 @@
  "samenvatting": {
   "geen_abstract": 49,
   "bron_onbekend": 13,
-  "geverifieerd": 68,
-  "niet_herleid": 85,
-  "zonder_getal": 3
+  "geverifieerd": 66,
+  "niet_herleid": 89,
+  "zonder_getal": 2
  },
  "records": [
   {
@@ -3329,125 +3329,98 @@
    "status": "niet_herleid"
   },
   {
-   "id": "afd336b7b1",
+   "id": "e9cec4181d",
    "kaart": "crc-ire",
    "regel": 0,
-   "tekst_nl": "COLDFIRE-2 (fase 2, twee centra, 50 behandelde patiënten, 76 metastasen, 62 procedures): 1-jaars lokale progressievrije overleving 68% (95% BI 59-84), boven de vooraf gestelde drempel van 50% (Meijerink et al., Radiology 2021).",
-   "tekst_en": "COLDFIRE-2 (phase 2, two centres, 50 treated patients, 76 metastases, 62 procedures): 1-year local progression-free survival 68% (95% CI 59-84), above the prespecified 50% threshold (Meijerink et al., Radiology 2021).",
+   "tekst_nl": "Lokale controle: na 1 jaar 68% van de patiënten vrij van lokale progressie (95% BI 59 tot 84; COLDFIRE-2; Meijerink et al., Radiology 2021); per tumor 68,2% na 1 en 52,6% na 3 jaar in drie expertcentra (van der Lei et al., Cardiovasc Intervent Radiol 2026).",
+   "tekst_en": "Local control: at 1 year 68% of patients free of local progression (95% CI 59 to 84; COLDFIRE-2; Meijerink et al., Radiology 2021); per tumour 68.2% at 1 and 52.6% at 3 years in three expert centres (van der Lei et al., Cardiovasc Intervent Radiol 2026).",
    "soort": "lokale_controle",
    "tijdstip": [
-    "1-jaars"
+    "1 jaar",
+    "3 jaar"
    ],
    "kerngetallen": [
     "68"
    ],
    "getallen": [
-    "2",
-    "50",
-    "76",
-    "62",
     "1",
     "68",
     "95",
     "59",
     "84",
-    "50"
+    "68.2",
+    "1",
+    "52.6",
+    "3"
    ],
    "bron": {
-    "sleutel": "pubs.rsna.org/doi/full/10.1148/radiol.2021203089",
-    "url": "https://pubs.rsna.org/doi/full/10.1148/radiol.2021203089",
-    "titel": "Irreversible Electroporation to Treat Unresectable Colorectal Liver Metastases (COLDFIRE-2): A Phase II, Two-Center, Single-Arm Clinical Trial",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
+    "sleutel": "doi.org/10.1007/s00270-026-04617-x",
+    "url": "https://doi.org/10.1007/s00270-026-04617-x",
+    "titel": "Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Transatlantic Multicenter Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 162
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
   },
   {
-   "id": "93254ac622",
+   "id": "aa965a191b",
    "kaart": "crc-ire",
    "regel": 1,
-   "tekst_nl": "Mediane totale overleving vanaf de eerste IRE 2,7 jaar (95% BI 1,6-3,8) in een populatie die per definitie niet resectabel en niet thermisch ableerbaar was (Meijerink et al., Radiology 2021).",
-   "tekst_en": "Median overall survival from first IRE 2.7 years (95% CI 1.6-3.8) in a population that by definition was neither resectable nor thermally ablatable (Meijerink et al., Radiology 2021).",
-   "soort": "overleving",
+   "tekst_nl": "Na herbehandeling: lokale controle bij 74% van de patiënten (37 van 50; Meijerink et al., Radiology 2021); per tumor 94,8% na 3 jaar (van der Lei et al., Cardiovasc Intervent Radiol 2026).",
+   "tekst_en": "After repeat treatment: local control in 74% of patients (37 of 50; Meijerink et al., Radiology 2021); per tumour 94.8% at 3 years (van der Lei et al., Cardiovasc Intervent Radiol 2026).",
+   "soort": "lokale_controle",
    "tijdstip": [
-    "2,7 jaar"
+    "3 jaar"
    ],
    "kerngetallen": [
-    "2.7"
+    "74"
    ],
    "getallen": [
-    "2.7",
-    "95",
-    "1.6",
-    "3.8"
+    "74",
+    "37",
+    "50",
+    "94.8",
+    "3"
    ],
    "bron": {
-    "sleutel": "pubs.rsna.org/doi/full/10.1148/radiol.2021203089",
-    "url": "https://pubs.rsna.org/doi/full/10.1148/radiol.2021203089",
-    "titel": "Irreversible Electroporation to Treat Unresectable Colorectal Liver Metastases (COLDFIRE-2): A Phase II, Two-Center, Single-Arm Clinical Trial",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
+    "sleutel": "doi.org/10.1007/s00270-026-04617-x",
+    "url": "https://doi.org/10.1007/s00270-026-04617-x",
+    "titel": "Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Transatlantic Multicenter Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 162
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "niet_in_abstract": [
+    "74"
+   ],
+   "status": "niet_herleid"
   },
   {
-   "id": "4aba585696",
+   "id": "9b3aca792d",
    "kaart": "crc-ire",
    "regel": 2,
-   "tekst_nl": "Complicaties bij 40% van de 62 procedures (25 van 62), met 34 bijwerkingen bij 23 deelnemers en één graad 5-bijwerking, een behandelingsgerelateerd overlijden binnen 90 dagen (Meijerink et al., Radiology 2021).",
-   "tekst_en": "Complications in 40% of the 62 procedures (25 of 62), with 34 adverse events in 23 participants and one grade 5 event, a treatment-related death within 90 days (Meijerink et al., Radiology 2021).",
-   "soort": "veiligheid",
-   "tijdstip": [
-    "90 dagen"
-   ],
-   "kerngetallen": [
-    "40",
-    "5"
-   ],
-   "getallen": [
-    "40",
-    "62",
-    "25",
-    "62",
-    "34",
-    "23",
-    "5",
-    "90"
-   ],
-   "bron": {
-    "sleutel": "pubs.rsna.org/doi/full/10.1148/radiol.2021203089",
-    "url": "https://pubs.rsna.org/doi/full/10.1148/radiol.2021203089",
-    "titel": "Irreversible Electroporation to Treat Unresectable Colorectal Liver Metastases (COLDFIRE-2): A Phase II, Two-Center, Single-Arm Clinical Trial",
-    "lijst": "core",
-    "opzet": null,
-    "n": null
-   },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
-  },
-  {
-   "id": "863f2b610f",
-   "kaart": "crc-ire",
-   "regel": 3,
-   "tekst_nl": "Bij intermediaire laesies van 3 tot 5 cm lag de lokale controle van IRE in de enige beschikbare serie op 44%, tegen 22 tot 89% voor thermale ablatie en 67 tot 90% voor SBRT; de auteurs concluderen dat superioriteit van welke techniek dan ook niet onderbouwd is (Nieuwenhuizen et al., Curr Oncol Rep 2022).",
-   "tekst_en": "In intermediate lesions of 3 to 5 cm, IRE local control in the only available series was 44%, against 22 to 89% for thermal ablation and 67 to 90% for SBRT; the authors conclude that superiority of any technique is unsubstantiated (Nieuwenhuizen et al., Curr Oncol Rep 2022).",
+   "tekst_nl": "Tumorgrootte: tot 3 cm na 1 jaar 77,5% vrij van lokale progressie, boven 3 cm 37,4% (HR 2,89; p<0,001; van der Lei et al., Cardiovasc Intervent Radiol 2026); bij 3 tot 5 cm lokale controle 44% in de enige serie (Nieuwenhuizen et al., Curr Oncol Rep 2022).",
+   "tekst_en": "Tumour size: up to 3 cm 77.5% free of local progression at 1 year, above 3 cm 37.4% (HR 2.89; p<0.001; van der Lei et al., Cardiovasc Intervent Radiol 2026); at 3 to 5 cm local control 44% in the only series (Nieuwenhuizen et al., Curr Oncol Rep 2022).",
    "soort": "lokale_controle",
-   "tijdstip": [],
+   "tijdstip": [
+    "1 jaar"
+   ],
    "kerngetallen": [
-    "44"
+    "77.5"
    ],
    "getallen": [
     "3",
+    "1",
+    "77.5",
+    "3",
+    "37.4",
+    "2.89",
+    "0001",
+    "3",
     "5",
-    "44",
-    "22",
-    "89",
-    "67",
-    "90"
+    "44"
    ],
    "bron": {
     "sleutel": "link.springer.com/article/10.1007/s11912-022-01248-6",
@@ -3455,22 +3428,103 @@
     "titel": "Microwave Ablation, Radiofrequency Ablation, Irreversible Electroporation, and Stereotactic Ablative Body Radiotherapy for Intermediate Size (3-5 cm) Unresectable Colorectal Liver Metastases: a Systematic Review and Meta-analysis",
     "lijst": "core",
     "opzet": "meta",
-    "n": 27
+    "n": null
+   },
+   "niet_in_abstract": [
+    "77.5"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "82a0a7e167",
+   "kaart": "crc-ire",
+   "regel": 3,
+   "tekst_nl": "Overleving: mediaan 2,7 jaar vanaf de eerste IRE (Meijerink et al., Radiology 2021); 5-jaarsoverleving 24,2% (van der Lei et al., Cardiovasc Intervent Radiol 2026). Dit weerspiegelt mede de selectie.",
+   "tekst_en": "Survival: median 2.7 years from the first IRE (Meijerink et al., Radiology 2021); 5-year survival 24.2% (van der Lei et al., Cardiovasc Intervent Radiol 2026). This partly reflects selection.",
+   "soort": "overleving",
+   "tijdstip": [
+    "2,7 jaar",
+    "5-jaars"
+   ],
+   "kerngetallen": [
+    "2.7"
+   ],
+   "getallen": [
+    "2.7",
+    "5",
+    "24.2"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-026-04617-x",
+    "url": "https://doi.org/10.1007/s00270-026-04617-x",
+    "titel": "Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Transatlantic Multicenter Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 162
+   },
+   "niet_in_abstract": [
+    "2.7"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "1be5cbe7ba",
+   "kaart": "crc-ire",
+   "regel": 4,
+   "tekst_nl": "Complicaties: bij 40% van de 62 procedures, één overlijden (Meijerink et al., Radiology 2021); 23,0% zonder graad 5 (van der Lei et al., Cardiovasc Intervent Radiol 2026); gepoolde procedure-gerelateerde sterfte 1,1% (Cancers 2023).",
+   "tekst_en": "Complications: in 40% of the 62 procedures, one death (Meijerink et al., Radiology 2021); 23.0% with no grade 5 (van der Lei et al., Cardiovasc Intervent Radiol 2026); pooled procedure-related mortality 1.1% (Cancers 2023).",
+   "soort": "veiligheid",
+   "tijdstip": [],
+   "kerngetallen": [
+    "40"
+   ],
+   "getallen": [
+    "40",
+    "62",
+    "23",
+    "5",
+    "1.1"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-026-04617-x",
+    "url": "https://doi.org/10.1007/s00270-026-04617-x",
+    "titel": "Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Transatlantic Multicenter Study",
+    "lijst": "latest",
+    "opzet": "retro",
+    "n": 162
+   },
+   "niet_in_abstract": [
+    "40"
+   ],
+   "status": "niet_herleid"
+  },
+  {
+   "id": "8c91759c4b",
+   "kaart": "crc-ire",
+   "regel": 5,
+   "tekst_nl": "Galwegen en naaldkanaal: cholestase bij 5 van 21 patiënten met een tumor naast de poortader en groei langs het naaldkanaal bij 26% van de tumoren (Distelmaier et al., Radiology 2017).",
+   "tekst_en": "Bile ducts and needle tract: cholestasis in 5 of 21 patients with a tumour next to the portal vein and growth along the needle tract in 26% of tumours (Distelmaier et al., Radiology 2017).",
+   "soort": "overig",
+   "tijdstip": [],
+   "kerngetallen": [
+    "5",
+    "21"
+   ],
+   "getallen": [
+    "5",
+    "21",
+    "26"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.2017161561",
+    "url": "https://doi.org/10.1148/radiol.2017161561",
+    "titel": "Midterm Safety and Efficacy of Irreversible Electroporation of Malignant Liver Tumors Located Close to Major Portal or Hepatic Veins",
+    "lijst": "core",
+    "opzet": "prosp",
+    "n": 29
    },
    "niet_in_abstract": [],
    "status": "geverifieerd"
-  },
-  {
-   "id": "80466b762d",
-   "kaart": "crc-ire",
-   "regel": 4,
-   "tekst_nl": "De laesies die met IRE worden behandeld zijn per definitie de moeilijkste; de lokale controle is daarom niet af te zetten tegen die van thermale ablatie bij gunstig gelegen laesies.",
-   "tekst_en": "The lesions treated with IRE are by definition the hardest ones, so its local control cannot be set against that of thermal ablation in favourably located lesions.",
-   "soort": "lokale_controle",
-   "tijdstip": [],
-   "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
   },
   {
    "id": "0262a3301c",
