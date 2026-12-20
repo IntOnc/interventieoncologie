@@ -2,19 +2,19 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 676,
+  "totaal": 677,
   "per_prioriteit": {
-   "2": 502,
-   "3": 174
+   "2": 504,
+   "3": 173
   },
   "per_soort": {
    "getal_herleiden": 202,
    "nieuwe_publicatie": 411,
-   "nl_en_verschil": 3,
+   "nl_en_verschil": 5,
    "belasting_invullen": 41,
    "bron_koppelen": 13,
    "getal_toevoegen": 2,
-   "verouderd": 4
+   "verouderd": 3
   }
  },
  "taken": [
@@ -6139,28 +6139,44 @@
    "lijkt_op": null
   },
   {
-   "id": "6030baf22c",
+   "id": "50d0779832",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
-   "kaart": "crc-tare",
-   "wat": "core[10]: getallen verschillen tussen NL [] en EN ['90'].",
-   "veld": "core[10]"
+   "kaart": "crc-ablatie",
+   "wat": "latest[20]: getallen verschillen tussen NL ['2'] en EN [].",
+   "veld": "latest[20]"
   },
   {
-   "id": "bbfe642bbb",
+   "id": "b7054a8d5c",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "desmoid-cryo",
+   "wat": "latest[1]: getallen verschillen tussen NL [] en EN ['10'].",
+   "veld": "latest[1]"
+  },
+  {
+   "id": "01145a51d7",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[21]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[21]"
+  },
+  {
+   "id": "82f01472d7",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "hcc-tare",
-   "wat": "latest[41]: getallen verschillen tussen NL ['7'] en EN [].",
-   "veld": "latest[41]"
+   "wat": "latest[44]: getallen verschillen tussen NL ['7'] en EN [].",
+   "veld": "latest[44]"
   },
   {
-   "id": "5439aeb167",
+   "id": "8ea40356ba",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
-   "kaart": "vertebroplastiek",
-   "wat": "latest[19]: getallen verschillen tussen NL ['0', '10'] en EN ['11'].",
-   "veld": "latest[19]"
+   "kaart": "rcc-ablatie",
+   "wat": "latest[39]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[39]"
   },
   {
    "id": "8ddada13eb",
@@ -6757,7 +6773,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van 'Software-based versus visual assessment of the minimal ablative margin in patients with li': ['2.2', '5.9'] (van 6) niet in het abstract.",
-   "veld": "latest[9]",
+   "veld": "latest[10]",
    "url": "https://doi.org/10.1016/S2468-1253(25)00024-X"
   },
   {
@@ -6766,7 +6782,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van '3D Quantitative Ablation Margins for Prediction of Ablation Site Recurrence After Stereota': ['10', '2.4'] (van 5) niet in het abstract.",
-   "veld": "latest[14]",
+   "veld": "latest[15]",
    "url": "https://doi.org/10.3389/fonc.2021.757167"
   },
   {
@@ -6775,7 +6791,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van 'Local Treatment of Colorectal Liver Metastases in the Presence of Extrahepatic Disease: Su': ['1.03', '1.48', '1.98', '2.12'] (van 11) niet in het abstract.",
-   "veld": "latest[18]",
+   "veld": "latest[19]",
    "url": "https://doi.org/10.3390/cancers16061098"
   },
   {
@@ -6784,7 +6800,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van 'Ablation versus resection for resectable colorectal liver metastases - Health care related': ['110059', '80964'] (van 4) niet in het abstract.",
-   "veld": "latest[20]",
+   "veld": "latest[21]",
    "url": "https://doi.org/10.1016/j.ejso.2022.09.006"
   },
   {
@@ -6793,7 +6809,7 @@
    "soort": "getal_herleiden",
    "kaart": "crc-ablatie",
    "wat": "Samenvatting van 'Tumor Debulking in Combination With Chemotherapy in Multiorgan Metastatic Colorectal Cance': ['0.08', '0.26'] (van 21) niet in het abstract.",
-   "veld": "latest[21]",
+   "veld": "latest[22]",
    "url": "https://doi.org/10.1001/jama.2026.1929"
   },
   {
@@ -7000,7 +7016,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Safety, efficacy, and survival of different transarterial chemoembolization techniques in ': ['0.44', '82.2', '95.2', '96.4'] (van 7) niet in het abstract.",
-   "veld": "latest[2]",
+   "veld": "latest[3]",
    "url": "https://link.springer.com/article/10.1007/s00432-024-05722-5"
   },
   {
@@ -7009,7 +7025,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'High-concentration doxorubicin in cTACE: a retrospective cohort study of efficacy and safe': ['1.27', '1.35', '106', '12.7', '5.9', '51', '55', '57', '7.3'] (van 19) niet in het abstract.",
-   "veld": "latest[3]",
+   "veld": "latest[4]",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00022-2"
   },
   {
@@ -7018,7 +7034,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Durvalumab with or without bevacizumab with transarterial chemoembolisation in hepatocellu': ['0.77', '8.2'] (van 5) niet in het abstract.",
-   "veld": "latest[5]",
+   "veld": "latest[6]",
    "url": "https://doi.org/10.1016/S0140-6736(24)02551-0"
   },
   {
@@ -7027,7 +7043,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Durvalumab and tremelimumab, with or without lenvatinib, combined with transarterial chemo': ['0.0007', '0.18', '0.7', '0.84', '34.7', '39.5', '9.8'] (van 16) niet in het abstract.",
-   "veld": "latest[9]",
+   "veld": "latest[10]",
    "url": "https://doi.org/10.1016/S1470-2045(26)00278-0"
   },
   {
@@ -7036,7 +7052,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'On-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab in pa': ['0.0089', '0.71', '0.96', '11.3', '34.53', '35.38', '7.03', '7.7'] (van 12) niet in het abstract.",
-   "veld": "latest[10]",
+   "veld": "latest[11]",
    "url": "https://doi.org/10.1016/S2468-1253(26)00212-8"
   },
   {
@@ -7045,7 +7061,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (': ['0.22', '0.31', '0.9', '2.74', '2.93', '32.7', '48.3', '49.8', '60.6', '65.3'] (van 14) niet in het abstract.",
-   "veld": "latest[13]",
+   "veld": "latest[14]",
    "url": "https://doi.org/10.1016/j.ejca.2021.08.027"
   },
   {
@@ -7054,7 +7070,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Orantinib versus placebo combined with transcatheter arterial chemoembolisation in patient': ['1090', '31.1', '32.3'] (van 8) niet in het abstract.",
-   "veld": "latest[14]",
+   "veld": "latest[15]",
    "url": "https://doi.org/10.1016/S2468-1253(17)30290-X"
   },
   {
@@ -7063,7 +7079,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he': ['25', '89'] (van 9) niet in het abstract.",
-   "veld": "latest[32]",
+   "veld": "latest[33]",
    "url": "https://doi.org/10.1007/s11547-025-02167-9"
   },
   {
@@ -7072,7 +7088,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Extent of Embolization as an Independent Prognostic Factor in Superselective Conventional ': ['0.01', '0.16'] (van 17) niet in het abstract.",
-   "veld": "latest[33]",
+   "veld": "latest[34]",
    "url": "https://doi.org/10.2147/jhc.s573705"
   },
   {
@@ -7081,7 +7097,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Transarterial chemoembolization plus apatinib for unresectable hepatocellular carcinoma: a': ['0.45', '15', '178', '280'] (van 10) niet in het abstract.",
-   "veld": "latest[40]",
+   "veld": "latest[41]",
    "url": "https://doi.org/10.1186/s12916-025-04159-y"
   },
   {
@@ -7099,7 +7115,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tare",
    "wat": "Samenvatting van 'Microbubble-based Radiosensitization of Hepatocellular Carcinoma: Evaluation of Safety and': ['0.01', '0.03'] (van 15) niet in het abstract.",
-   "veld": "latest[6]",
+   "veld": "latest[9]",
    "url": "https://doi.org/10.1148/radiol.250083"
   },
   {
@@ -7108,7 +7124,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tare",
    "wat": "Samenvatting van 'Effectiveness and safety of selective internal radiation therapy using yttrium-90 glass mi': ['13.3', '16.8', '18.9', '19.7', '20.1', '21.1', '21.8', '23.3', '30.7', '35.3', '5.8', '57.9'] (van 19) niet in het abstract.",
-   "veld": "latest[8]",
+   "veld": "latest[11]",
    "url": "https://doi.org/10.1016/j.eclinm.2026.103884"
   },
   {
@@ -7117,7 +7133,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tare",
    "wat": "Samenvatting van 'Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit': ['14', '16.1', '18.3'] (van 15) niet in het abstract.",
-   "veld": "latest[12]",
+   "veld": "latest[15]",
    "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5"
   },
   {
@@ -7297,7 +7313,7 @@
    "soort": "getal_herleiden",
    "kaart": "net-embolisatie",
    "wat": "Samenvatting van 'Trans-arterial embolization versus chemoembolization for neuroendocrine liver metastases: ': ['10.7', '29.3'] (van 10) niet in het abstract.",
-   "veld": "latest[5]",
+   "veld": "latest[6]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/39271375/"
   },
   {
@@ -7306,7 +7322,7 @@
    "soort": "getal_herleiden",
    "kaart": "net-embolisatie",
    "wat": "Samenvatting van 'Surgical liver debulking and bland embolization for controlling liver metastases in patien': ['0.03', '0.04', '0.31'] (van 26) niet in het abstract.",
-   "veld": "latest[12]",
+   "veld": "latest[13]",
    "url": "https://doi.org/10.1016/j.surg.2026.110594"
   },
   {
@@ -7369,7 +7385,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Long-term outcomes of stereotactic ablative body radiotherapy for primary kidney cancer (T': ['64', '78'] (van 13) niet in het abstract.",
-   "veld": "latest[33]",
+   "veld": "latest[34]",
    "url": "https://doi.org/10.1016/S1470-2045(26)00091-4"
   },
   {
@@ -7378,7 +7394,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Percutaneous Ablation of T1 Renal Masses: Comparative Local Control and Complications afte': ['82', '90', '93.1', '97.9'] (van 11) niet in het abstract.",
-   "veld": "latest[35]",
+   "veld": "latest[36]",
    "url": "https://doi.org/10.3390/diagnostics13193059"
   },
   {
@@ -7387,7 +7403,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'MulticentRe rEal World outcomes of IrReversible Electroporation for complex small kiDney c': ['15.5', '88', '91', '98'] (van 22) niet in het abstract.",
-   "veld": "latest[38]",
+   "veld": "latest[39]",
    "url": "https://link.springer.com/article/10.1007/s44343-026-00049-z"
   },
   {
@@ -7396,7 +7412,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Partial Nephrectomy versus Percutaneous Cryoablation of Small Renal Cell Carcinomas: A Com': ['0.15', '0.48', '0.98'] (van 10) niet in het abstract.",
-   "veld": "latest[41]",
+   "veld": "latest[42]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35842025/"
   },
   {
@@ -7405,7 +7421,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Thermal Ablation Modalities That Best Compete with Partial Nephrectomy for T1A and T1B Ren': ['0029', '0033', '0369', '0547', '0655', '32'] (van 9) niet in het abstract.",
-   "veld": "latest[45]",
+   "veld": "latest[46]",
    "url": "https://doi.org/10.1016/j.jvir.2025.05.032"
   },
   {
@@ -7423,7 +7439,7 @@
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Samenvatting van 'Microwave Ablation Versus Thyroid Lobectomy for Solitary cT1aN0M0 Papillary Thyroid Carcin': ['0.01', '0.08'] (van 9) niet in het abstract.",
-   "veld": "latest[9]",
+   "veld": "latest[10]",
    "url": "https://doi.org/10.1016/j.mayocpiqo.2026.100696"
   },
   {
@@ -7432,7 +7448,7 @@
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Samenvatting van 'Thermal Ablation Versus Thyroid Lobectomy for Subcapsular Papillary Thyroid Microcarcinoma': ['0.01', '0.66', '0.97'] (van 12) niet in het abstract.",
-   "veld": "latest[10]",
+   "veld": "latest[11]",
    "url": "https://doi.org/10.1016/j.eprac.2026.02.004"
   },
   {
@@ -7441,7 +7457,7 @@
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Samenvatting van 'Retrospective multicenter study of thermal ablation outcomes in subcapsular versus intrapa': ['3.36', '95'] (van 19) niet in het abstract.",
-   "veld": "latest[11]",
+   "veld": "latest[12]",
    "url": "https://doi.org/10.1080/02656736.2026.2639806"
   },
   {
@@ -7450,7 +7466,7 @@
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Samenvatting van 'Thermal ablation vs surgical resection for ultrasound-detected T2N0M0 papillary thyroid ca': ['0.37', '0.59'] (van 12) niet in het abstract.",
-   "veld": "latest[14]",
+   "veld": "latest[15]",
    "url": "https://doi.org/10.1093/oncolo/oyaf170"
   },
   {
@@ -7615,13 +7631,6 @@
    "soort": "verouderd",
    "kaart": "ect-wervel",
    "wat": "Nieuwste publicatie is 15 maanden oud (202509)."
-  },
-  {
-   "id": "7de5023458",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "vcs-stent",
-   "wat": "Nieuwste publicatie is 13 maanden oud (202511)."
   }
  ]
 }
