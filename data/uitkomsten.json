@@ -2,11 +2,11 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 46,
+  "geen_abstract": 48,
   "bron_onbekend": 17,
-  "geverifieerd": 69,
+  "geverifieerd": 68,
   "niet_herleid": 81,
-  "zonder_getal": 5
+  "zonder_getal": 4
  },
  "records": [
   {
@@ -1688,14 +1688,15 @@
    "status": "niet_herleid"
   },
   {
-   "id": "38ca229601",
+   "id": "20f52a5ffa",
    "kaart": "cca-biliair",
    "regel": 0,
-   "tekst_nl": "Percutane drainage: technisch succes 100% en klinisch succes 81,6% bij 175 patiënten, met betere kwaliteit van leven na 1 maand; complicaties bij 50%, meestal lekkage langs de katheter (Sahoo et al., Abdom Radiol 2025).",
-   "tekst_en": "Percutaneous drainage: technical success 100% and clinical success 81.6% in 175 patients, with better quality of life at 1 month; complications in 50%, mostly leakage along the catheter (Sahoo et al., Abdom Radiol 2025).",
+   "tekst_nl": "Percutane drainage: technisch succes 100% en klinisch succes 81,6% bij 175 patiënten, met betere kwaliteit van leven na 1 maand; complicaties bij 50%, meestal lekkage langs de katheter (Sahoo et al., Abdom Radiol 2025). In een prospectieve studie bij 109 patiënten verbeterde de jeuk maar daalde de kwaliteit van leven, met 28% sterfte binnen 8 weken (Robson et al., Ann Surg Oncol 2010).",
+   "tekst_en": "Percutaneous drainage: technical success 100% and clinical success 81.6% in 175 patients, with better quality of life at 1 month; complications in 50%, mostly leakage along the catheter (Sahoo et al., Abdom Radiol 2025). In a prospective study of 109 patients pruritus improved but quality of life declined, with 28% mortality within 8 weeks (Robson et al., Ann Surg Oncol 2010).",
    "soort": "veiligheid",
    "tijdstip": [
-    "1 maand"
+    "1 maand",
+    "8 weken"
    ],
    "kerngetallen": [
     "100"
@@ -1705,18 +1706,20 @@
     "81.6",
     "175",
     "1",
-    "50"
+    "50",
+    "109",
+    "28",
+    "8"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00261-025-05140-2",
-    "url": "https://doi.org/10.1007/s00261-025-05140-2",
-    "titel": "Clinical outcomes of percutaneous biliary drainage and quality of life assessment: a prospective observational study",
+    "sleutel": "doi.org/10.1245/s10434-010-1045-9",
+    "url": "https://doi.org/10.1245/s10434-010-1045-9",
+    "titel": "Prospective study of outcomes after percutaneous biliary drainage for malignant biliary obstruction",
     "lijst": "latest",
     "opzet": "prosp",
-    "n": 175
+    "n": 109
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "19be4b56c3",
@@ -1778,16 +1781,27 @@
    "status": "niet_herleid"
   },
   {
-   "id": "f5130f9181",
+   "id": "67bad870ce",
    "kaart": "cca-biliair",
    "regel": 3,
-   "tekst_nl": "Stenttechniek: gecoverde stents gaven in twee RCT's geen langere doorgankelijkheid of overleving dan ongecoverde (Eur Radiol 2019; J Vasc Interv Radiol 2019); unilateraal en bilateraal stenten gaven vergelijkbare overleving (Fu et al., Abdom Radiol 2019).",
-   "tekst_en": "Stent technique: covered stents gave no longer patency or survival than uncovered stents in two RCTs (Eur Radiol 2019; J Vasc Interv Radiol 2019); unilateral and bilateral stenting gave similar survival (Fu et al., Abdom Radiol 2019).",
+   "tekst_nl": "Stenttechniek: gecoverde stents gaven in twee RCT's geen langere doorgankelijkheid of overleving dan ongecoverde (Eur Radiol 2019; J Vasc Interv Radiol 2019); een kleinere RCT bij extrahepatisch cholangiocarcinoom vond wel minder stentdisfunctie (13,3% tegen 30%; Krokidis et al., CVIR 2009). Unilateraal en bilateraal stenten gaven vergelijkbare overleving (Fu et al., Abdom Radiol 2019).",
+   "tekst_en": "Stent technique: covered stents gave no longer patency or survival than uncovered stents in two RCTs (Eur Radiol 2019; J Vasc Interv Radiol 2019); a smaller RCT in extrahepatic cholangiocarcinoma did find less stent dysfunction (13.3% versus 30%; Krokidis et al., CVIR 2009). Unilateral and bilateral stenting gave similar survival (Fu et al., Abdom Radiol 2019).",
    "soort": "overleving",
    "tijdstip": [],
    "kerngetallen": [],
-   "getallen": [],
-   "status": "zonder_getal"
+   "getallen": [
+    "13.3",
+    "30"
+   ],
+   "bron": {
+    "sleutel": "doi.org/10.1007/s00270-009-9604-9",
+    "url": "https://doi.org/10.1007/s00270-009-9604-9",
+    "titel": "Percutaneous treatment of malignant jaundice due to extrahepatic cholangiocarcinoma: covered Viabil stent versus uncovered Wallstents",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 60
+   },
+   "status": "geen_abstract"
   },
   {
    "id": "d6c05f5fa3",
