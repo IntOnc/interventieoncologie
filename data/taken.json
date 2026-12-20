@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 677,
+  "totaal": 670,
   "per_prioriteit": {
-   "2": 504,
-   "3": 173
+   "2": 499,
+   "3": 171
   },
   "per_soort": {
-   "getal_herleiden": 202,
+   "getal_herleiden": 194,
    "nieuwe_publicatie": 411,
-   "nl_en_verschil": 5,
+   "nl_en_verschil": 6,
    "belasting_invullen": 41,
    "bron_koppelen": 13,
    "getal_toevoegen": 2,
@@ -18,16 +18,6 @@
   }
  },
  "taken": [
-  {
-   "id": "c21fd4b877",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "adrenal-ablatie",
-   "wat": "Resultaatregel: ['43'] staat niet in het abstract van 'Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerations and Technical Su'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1148/radiol.10100631",
-   "uitkomst": "8914ee0872"
-  },
   {
    "id": "c0b59a933a",
    "prioriteit": 2,
@@ -37,16 +27,6 @@
    "veld": "results[4]",
    "url": "https://doi.org/10.1007/s00261-020-02848-1",
    "uitkomst": "b8025ce82a"
-  },
-  {
-   "id": "00977ec87c",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bc-cryo",
-   "wat": "Resultaatregel: ['3.64', '4.3'] staat niet in het abstract van 'Local recurrence and residual tumor rates following cryoablation for small early-stage bre'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1007/s12282-024-01643-w",
-   "uitkomst": "58d289f08c"
   },
   {
    "id": "baa85415d6",
@@ -87,16 +67,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1186/s13058-026-02302-y",
    "uitkomst": "f16ba76446"
-  },
-  {
-   "id": "f8d69cf759",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bc-lever",
-   "wat": "Resultaatregel: ['44', '95'] staat niet in het abstract van 'Stereotactic Radiofrequency Ablation of Breast Cancer Liver Metastases: Short- and Long-Te'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33825059/",
-   "uitkomst": "db774fd30d"
   },
   {
    "id": "814a2a1f84",
@@ -187,16 +157,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1148/radiol.250415",
    "uitkomst": "5c76aabea8"
-  },
-  {
-   "id": "f9900234ec",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bot-ablatie",
-   "wat": "Resultaatregel: ['92'] staat niet in het abstract van 'Cryoablation for Palliation of Painful Bone Metastases: The MOTION Multicenter Study'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101",
-   "uitkomst": "0262a3301c"
   },
   {
    "id": "524e9298f8",
@@ -527,26 +487,6 @@
    "veld": "results[2]",
    "url": "https://doi.org/10.1016/j.eclinm.2026.103884",
    "uitkomst": "0f24877918"
-  },
-  {
-   "id": "c4b985464f",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "histotripsie",
-   "wat": "Resultaatregel: ['94.1'] staat niet in het abstract van 'Clinical outcomes of histotripsy for liver malignancies: a systematic review of early clin'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.hpb.2026.06.015",
-   "uitkomst": "cb24150bce"
-  },
-  {
-   "id": "e40f281ab4",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "histotripsie",
-   "wat": "Resultaatregel: ['11.1', '30'] staat niet in het abstract van 'Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
-   "url": "https://doi.org/10.1001/jamanetworkopen.2026.27493",
-   "uitkomst": "45baca437a"
   },
   {
    "id": "5bdbdd8f5c",
@@ -6171,6 +6111,14 @@
    "veld": "latest[44]"
   },
   {
+   "id": "3b70205dc0",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "histotripsie",
+   "wat": "latest[8]: getallen verschillen tussen NL [] en EN ['1'].",
+   "veld": "latest[8]"
+  },
+  {
    "id": "8ea40356ba",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -7135,24 +7083,6 @@
    "wat": "Samenvatting van 'Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit': ['14', '16.1', '18.3'] (van 15) niet in het abstract.",
    "veld": "latest[15]",
    "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5"
-  },
-  {
-   "id": "1739955143",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "histotripsie",
-   "wat": "Samenvatting van 'Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice': ['1.2', '11.1', '12.4', '26.7', '30', '69.8', '972'] (van 7) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://doi.org/10.1001/jamanetworkopen.2026.27493"
-  },
-  {
-   "id": "ddcff5faba",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "histotripsie",
-   "wat": "Samenvatting van 'First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasibility study': ['11'] (van 2) niet in het abstract.",
-   "veld": "latest[4]",
-   "url": "https://doi.org/10.1080/02656736.2022.2112309"
   },
   {
    "id": "cdcdc1b217",

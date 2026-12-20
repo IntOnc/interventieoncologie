@@ -2,9 +2,9 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 50,
+  "geen_abstract": 51,
   "bron_onbekend": 13,
-  "geverifieerd": 66,
+  "geverifieerd": 65,
   "niet_herleid": 88,
   "zonder_getal": 2
  },
@@ -6539,11 +6539,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "598e7ec15a",
+   "id": "6fb7b00122",
    "kaart": "histotripsie",
    "regel": 4,
-   "tekst_nl": "Acute nierschade na 6,2% van 146 procedures in vijf centra, waarvan twee patiënten overleden (SIR-graad 5) (Poe et al., J Vasc Interv Radiol 2026).",
-   "tekst_en": "Acute kidney injury after 6.2% of 146 procedures at five centres, with two deaths (SIR grade 5) (Poe et al., J Vasc Interv Radiol 2026).",
+   "tekst_nl": "Acute nierschade na 6,2% van 146 procedures in vijf centra, waarvan twee patiënten overleden (SIR-graad 5) (Poe et al., J Vasc Interv Radiol 2026); in een serie met neuro-endocriene levermetastasen bij 3 van 32 patiënten (Liu et al., Surgery 2026).",
+   "tekst_en": "Acute kidney injury after 6.2% of 146 procedures at five centres, with two deaths (SIR grade 5) (Poe et al., J Vasc Interv Radiol 2026); in a series of neuroendocrine liver metastases in 3 of 32 patients (Liu et al., Surgery 2026).",
    "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
@@ -6552,18 +6552,19 @@
    "getallen": [
     "6.2",
     "146",
-    "5"
+    "5",
+    "3",
+    "32"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2026.108882",
-    "url": "https://doi.org/10.1016/j.jvir.2026.108882",
-    "titel": "Histotripsy-Induced Acute Kidney Injury Following Liver Tumor Treatment: A Preliminary Report of 9 Cases",
+    "sleutel": "doi.org/10.1016/j.surg.2026.110084",
+    "url": "https://doi.org/10.1016/j.surg.2026.110084",
+    "titel": "Histotripsy for neuroendocrine liver metastases: Early single-institution outcomes and safety",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 146
+    "n": 32
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "45baca437a",
