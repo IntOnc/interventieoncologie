@@ -3,6 +3,74 @@
  "regels": [
   {
    "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "tekst",
+   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Randomized clinical trial of hepatic resection versus radiofrequency ablation for early-stage hepatocellular carcinoma",
+     "bron": "https://doi.org/10.1002/bjs.10677"
+    },
+    {
+     "wat": "Phase III HEAT Study Adding Lyso-Thermosensitive Liposomal Doxorubicin to Radiofrequency Ablation in Patients with Unresectable Hepatocellular Carcinoma Lesions",
+     "bron": "https://doi.org/10.1158/1078-0432.ccr-16-2433"
+    },
+    {
+     "wat": "Radiofrequency ablation using a 10-mm target margin for small hepatocellular carcinoma in patients with liver cirrhosis: A prospective randomized trial",
+     "bron": "https://doi.org/10.1002/jso.24607"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Veiligheid: majeure complicaties 3,0%, procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026). • Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (pNo-touch RFA: gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022); vaker een voldoende marge dan conventionele RFA (95% versus 78,1%; RCT, Park et al., Liver Cancer 2021). • Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
+      "en": "Safety: major complications 3.0%, procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026). • Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (pNo-touch RFA: pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022); a sufficient margin more often than conventional RFA (95% versus 78.1%; RCT, Park et al., Liver Cancer 2021). • After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019)."
+     },
+     "nieuw": {
+      "nl": "Veiligheid: majeure complicaties 3,0%, procedure-gerelateerde sterfte binnen 90 dagen 1 van 4149 (49 prospectieve studies, RFA of microwave; Doppelt et al., Radiology 2026). • Ligging: lokale tumorprogressie na 5 jaar 28,6% versus 12,9% perivasculair tegen niet-perivasculair (pMarge: na no-touch RFA gepoolde lokale tumorprogressie 6% (12 studies, 900 patiënten; Kim et al., Eur Radiol 2022), vaker een voldoende marge dan conventionele RFA (95% versus 78,1%; RCT, Park et al., Liver Cancer 2021); een beoogde marge van 10 mm gaf minder lokale tumorprogressie na 3 jaar dan 5 tot 10 mm (14,9% versus 30,2%; RCT, Liao et al., J Surg Oncol 2017). • Na downstaging met TACE: 5-jaarsoverleving na microwave 58,1% versus 61,6% bij primair BCLC A (p=0,162; Yan et al., J Vasc Interv Radiol 2022), na RFA 66% versus 69% bij primair binnen Milaan (p=0,74; Shi et al., Radiology 2019).",
+      "en": "Safety: major complications 3.0%, procedure-related death within 90 days 1 of 4149 (49 prospective studies, RFA or microwave; Doppelt et al., Radiology 2026). • Location: local tumour progression at 5 years 28.6% versus 12.9% perivascular versus non-perivascular (pMargin: after no-touch RFA pooled local tumour progression 6% (12 studies, 900 patients; Kim et al., Eur Radiol 2022), a sufficient margin more often than conventional RFA (95% versus 78.1%; RCT, Park et al., Liver Cancer 2021); a targeted 10 mm margin gave less local tumour progression at 3 years than 5 to 10 mm (14.9% versus 30.2%; RCT, Liao et al., J Surg Oncol 2017). • After downstaging with TACE: 5-year survival after microwave 58.1% versus 61.6% in initial BCLC A (p=0.162; Yan et al., J Vasc Interv Radiol 2022), after RFA 66% versus 69% in initial within-Milan (p=0.74; Shi et al., Radiology 2019)."
+     }
+    }
+   ],
+   "reden": "Archiefronde hcc-ablatie: 40 items uit 2017 beoordeeld, 3 RCT's opgenomen (Ng Br J Surg 2017, HEAT Clin Cancer Res 2017, Liao J Surg Oncol 2017), 3 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Radiofrequency ablation using a 10-mm target margin for small hepatocellular carcinoma in patients with liver cirrhosis: A prospective randomized trial",
+   "bron": "https://doi.org/10.1002/jso.24607",
+   "reden": "Archiefronde hcc-ablatie: 40 items uit 2017 beoordeeld, 3 RCT's opgenomen (Ng Br J Surg 2017, HEAT Clin Cancer Res 2017, Liao J Surg Oncol 2017), 3 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Phase III HEAT Study Adding Lyso-Thermosensitive Liposomal Doxorubicin to Radiofrequency Ablation in Patients with Unresectable Hepatocellular Carcinoma Lesions",
+   "bron": "https://doi.org/10.1158/1078-0432.ccr-16-2433",
+   "reden": "Archiefronde hcc-ablatie: 40 items uit 2017 beoordeeld, 3 RCT's opgenomen (Ng Br J Surg 2017, HEAT Clin Cancer Res 2017, Liao J Surg Oncol 2017), 3 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Randomized clinical trial of hepatic resection versus radiofrequency ablation for early-stage hepatocellular carcinoma",
+   "bron": "https://doi.org/10.1002/bjs.10677",
+   "reden": "Archiefronde hcc-ablatie: 40 items uit 2017 beoordeeld, 3 RCT's opgenomen (Ng Br J Surg 2017, HEAT Clin Cancer Res 2017, Liao J Surg Oncol 2017), 3 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-20",
    "kaart": "vertebroplastiek",
    "kort": "Vertebroplastiek",
    "type": "tekst",
@@ -7707,102 +7775,6 @@
    "wat": "Usage characteristics and adverse event rates of the direct puncture and pull techniques for percutaneous endoscopic gastrostomy in patients with malignant tumors of the upper aerodigestive tract",
    "bron": "https://doi.org/10.1055/s-0043-121879",
    "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 opgenomen (RCT radiologisch tegen endoscopisch, gastropexie-RCT, directe punctie tegen pull, DPEG tegen IRG, stent tegen gastrostomie, meta-analyse timing), lim en results bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Randomized Controlled Trial of Percutaneous Radiologic Gastrostomy Performed With and Without Gastropexy: Technical Success, Patient-Reported Outcomes and Safety",
-   "bron": "https://doi.org/10.1007/s00270-021-02806-4",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 opgenomen (RCT radiologisch tegen endoscopisch, gastropexie-RCT, directe punctie tegen pull, DPEG tegen IRG, stent tegen gastrostomie, meta-analyse timing), lim en results bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Direct Percutaneous Endoscopic Gastrostomy Versus Radiological Gastrostomy in Patients Unable to Undergo Transoral Endoscopic Pull Gastrostomy",
-   "bron": "https://doi.org/10.1007/s10620-022-07569-7",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 opgenomen (RCT radiologisch tegen endoscopisch, gastropexie-RCT, directe punctie tegen pull, DPEG tegen IRG, stent tegen gastrostomie, meta-analyse timing), lim en results bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Safety and effectiveness of radiologic and endoscopic percutaneous gastrostomy placement: A randomized study",
-   "bron": "https://doi.org/10.1002/jpen.2365",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 opgenomen (RCT radiologisch tegen endoscopisch, gastropexie-RCT, directe punctie tegen pull, DPEG tegen IRG, stent tegen gastrostomie, meta-analyse timing), lim en results bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "urineweg-drainage",
-   "kort": "Urinewegdrainage",
-   "type": "tekst",
-   "wat": "Percutane urinewegdrainage bij maligne ureterobstructie",
-   "velden": [
-    "bl",
-    "results",
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Percutaneous Nephrostomy Versus Retrograde Ureteral Stent for Management of Malignant Ureteral Obstruction in Adults: a Systematic Review of the Literature",
-     "bron": "https://doi.org/10.48083/aykf2124"
-    },
-    {
-     "wat": "Malignant upper urinary tract obstruction in cancer patients: A systematic review",
-     "bron": "https://doi.org/10.1002/bco2.340"
-    },
-    {
-     "wat": "Impact of palliative urinary diversion by percutaneous nephrostomy drainage and ureteral stenting among patients with advanced cervical cancer and obstructive uropathy: a prospective cohort",
-     "bron": "https://doi.org/10.1111/j.1447-0756.2010.01486.x"
-    },
-    {
-     "wat": "Direct primary or secondary percutaneous ureteral stenting: what is the most compliant option in patients with malignant ureteral obstructions?",
-     "bron": "https://doi.org/10.1007/s00270-007-9016-7"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "bl",
-     "oud": {
-      "nl": "Maligne ureterobstructie geeft postrenale nierinsufficiëntie en urosepsis en blokkeert vaak ook de systemische therapie. Percutane nefrostomie herstelt de afvloed met een technisch succes dat bij gedilateerde systemen tegen 100% loopt. De keuze tussen nefrostomie en ureterstent is een haalbaarheids-, geen kwaliteitsvraag: in een meta-analyse van tien studies gaf de double J-stent een kortere ingreep, 1,3 dag kortere opname en minder dislocaties, zonder verschil in complicaties, nierfunctieherstel, koortsepisodes of overleving. Retrograde plaatsing lukt echter vaak niet: in een serie van 164 patiënten mislukte ze bij 34,7% van de ureters, met blaaswandinvasie en ernstige hydronefrose als voorspellers. Belangrijk voor het gesprek: de mediane overleving na drainage is kort (ongeveer 5,6 maanden) en 30,8% overleefde de opname waarin de nefrostomie werd geplaatst niet.",
-      "en": "Malignant ureteric obstruction causes postrenal renal failure and urosepsis and often blocks systemic therapy as well. Percutaneous nephrostomy restores drainage with a technical success approaching 100% in dilated systems. The choice between nephrostomy and ureteric stent is one of feasibility, not quality: in a meta-analysis of ten studies the double J stent gave a shorter procedure, a 1.3 day shorter stay and fewer dislodgements, with no difference in complications, renal function recovery, febrile episodes or survival. Retrograde placement often fails, however: in a series of 164 patients it failed in 34.7% of ureters, with bladder wall invasion and severe hydronephrosis as predictors. Important for the conversation: median survival after drainage is short (about 5.6 months) and 30.8% did not survive the admission during which the nephrostomy was placed."
-     },
-     "nieuw": {
-      "nl": "Maligne ureterobstructie geeft postrenale nierinsufficiëntie en urosepsis en blokkeert vaak ook de systemische therapie. Percutane nefrostomie herstelt de afvloed met een technisch succes dat bij gedilateerde systemen tegen 100% loopt. De keuze tussen nefrostomie en ureterstent is een haalbaarheids-, geen kwaliteitsvraag: in een meta-analyse van tien studies gaf de double J-stent een kortere ingreep, 1,3 dag kortere opname en minder dislocaties, zonder verschil in complicaties, nierfunctieherstel, koortsepisodes of overleving. Retrograde plaatsing lukt echter vaak niet: in een serie van 164 patiënten mislukte ze bij 34,7% van de ureters, met blaaswandinvasie en ernstige hydronefrose als voorspellers. Belangrijk voor het gesprek: de overleving na drainage is kort, gemiddeld 5,6 maanden na nefrostomie in een review van 21 studies en een mediaan van ongeveer 11,7 maanden in een review van 82 studies. In de eerste review overleefde 30,8% de opname waarin de nefrostomie werd geplaatst niet.",
-      "en": "Malignant ureteric obstruction causes postrenal renal failure and urosepsis and often blocks systemic therapy as well. Percutaneous nephrostomy restores drainage with a technical success approaching 100% in dilated systems. The choice between nephrostomy and ureteric stent is one of feasibility, not quality: in a meta-analysis of ten studies the double J stent gave a shorter procedure, a 1.3 day shorter stay and fewer dislodgements, with no difference in complications, renal function recovery, febrile episodes or survival. Retrograde placement often fails, however: in a series of 164 patients it failed in 34.7% of ureters, with bladder wall invasion and severe hydronephrosis as predictors. Important for the conversation: survival after drainage is short, a mean of 5.6 months after nephrostomy in a review of 21 studies and a median of around 11.7 months in a review of 82 studies. In the first review, 30.8% did not survive the admission during which the nephrostomy was placed."
-     }
-    },
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (CIRSE 2026, SIR-kwaliteitsnormen). • Double J-stent tegenover nefrostomie (meta-analyse, 10 vergelijkende studies): ingreepduur 10,3 minuten korter (95% BI -12,40 tot -8,02; p&lt;0,00001), opnameduur 1,3 dag korter (95% BI -1,69 tot -0,92; p&lt;0,0001) en minder accidentele dislocaties (OR 0,25; 95% BI 0,13-0,48; p&lt;0,0001), zonder verschil in complicaties, creatininedaling, koortsepisodes, ongeplande vervanging of overleving (Gauhar et al., Int Braz J Urol 2022). • De grootste meta-analyse (18 vergelijkende studies, 1228 patienten) bevestigt dit beeld en vult het aan: nefrostomie faalde minder vaak als procedure (p&lt;0,00001) en als definitieve interventie (p=0,0004), de stent bleef superieur voor dislocaties (p=0,003), ingreepduur en opnameduur (beide p&lt;0,00001), zonder verschil in infecties of verstoppingen (Ahmad et al., Urology 2024). • Retrograde stentplaatsing mislukt vaak: bij 34,7% van 202 ureters in 164 patiënten met maligne obstructie, met ECOG 2 of hoger (66,7% falen), hydronefrose boven 30 mm (87,5% falen) en blaaswandinvasie als onafhankelijke voorspellers (Wang et al., Oncol Lett 2016). In een groter cohort van 284 patiënten was het faalpercentage per patiënt 14,1%, met graad 4-hydronefrose (HR 4,10) en blaasinvasie (HR 4,78) als voorspellers. • Systematische review van nefrostomie bij maligne obstructie (21 artikelen, 1674 patiënten): gemiddelde overleving na plaatsing 5,6 maanden (spreiding 2 to…",
-      "en": "Technical success of percutaneous nephrostomy in a dilated system approaches 100%; the SIR threshold is 96%, and 80% in a non-dilated system (CIRSE 2026, SIR quality standards). • Double J stent versus nephrostomy (meta-analysis, 10 comparative studies): procedure time 10.3 minutes shorter (95% CI -12.40 to -8.02; p&lt;0.00001), hospital stay 1.3 days shorter (95% CI -1.69 to -0.92; p&lt;0.0001) and fewer accidental dislodgements (OR 0.25; 95% CI 0.13-0.48; p&lt;0.0001), with no difference in complications, creatinine reduction, febrile episodes, unplanned replacement or survival (Gauhar et al., Int Braz J Urol 2022). • The largest meta-analysis (18 comparative studies, 1228 patients) confirms and extends this picture: nephrostomy failed less often as a procedure (p&lt;0.00001) and as definitive intervention (p=0.0004), while the stent remained superior for displacement (p=0.003), procedure time and length of stay (both p&lt;0.00001), with no difference in infection or blockage rates (Ahmad et al., Urology 2024). • Retrograde stenting often fails: in 34.7% of 202 ureters in 164 patients with malignant obstruction, with ECOG 2 or higher (66.7% failure), hydronephrosis above 30 mm (87.5% failure) and bladder wall invasion as independent predictors (Wang et al., Oncol Lett 2016). In a larger cohort of 284 patients the per-patient failure rate was 14.1%, with grade 4 hydronephrosis (HR 4.10) and bladder invasion (HR 4.78) as predictors. • Systematic review of nephrostomy in malignant obstruction (21 articles, 1674 patients): mean survival after placement 5.6 months (range 2 to …"
-     },
-     "nieuw": {
-      "nl": "Technisch succes van percutane nefrostomie bij een gedilateerd systeem loopt tegen 100%; de SIR-drempelwaarde is 96%, en bij een niet-gedilateerd systeem 80% (CIRSE 2026, SIR-kwaliteitsnormen). • Double J-stent tegenover nefrostomie (meta-analyse, 10 vergelijkende studies): ingreepduur 10,3 minuten korter (95% BI -12,40 tot -8,02; p&lt;0,00001), opnameduur 1,3 dag korter (95% BI -1,69 tot -0,92; p&lt;0,0001) en minder accidentele dislocaties (OR 0,25; 95% BI 0,13-0,48; p&lt;0,0001), zonder verschil in complicaties, creatininedaling, koortsepisodes, ongeplande vervanging of overleving (Gauhar et al., Int Braz J Urol 2022). • De grootste meta-analyse (18 vergelijkende studies, 1228 patienten) bevestigt dit beeld en vult het aan: nefrostomie faalde minder vaak als procedure (p&lt;0,00001) en als definitieve interventie (p=0,0004), de stent bleef superieur voor dislocaties (p=0,003), ingreepduur en opnameduur (beide p&lt;0,00001), zonder verschil in infecties of verstoppingen (Ahmad et al., Urology 2024). • Een systematische review van 25 directe vergelijkingen (1864 patiënten) vond een technisch succes van 98,8% voor nefrostomie tegen 70,3% voor de retrograde stent, met conversie van stent naar nefrostomie bij gemiddeld 22,5%. Nierfunctieherstel, complicaties en kwaliteit van leven waren vergelijkbaar, opnameduur en kosten hoger na nefrostomie; door heterogeniteit werd niet gepoold (SIUJ 2023). • Retrograde stentplaatsing mislukt vaak: bij 34,7% van 202 ureters in 164 patiënten met maligne obstructie, met ECOG 2 of hoger (66,7% falen), hydronefrose boven 30 mm (87,5% falen) en…",
-      "en": "Technical success of percutaneous nephrostomy in a dilated system approaches 100%; the SIR threshold is 96%, and 80% in a non-dilated system (CIRSE 2026, SIR quality standards). • Double J stent versus nephrostomy (meta-analysis, 10 comparative studies): procedure time 10.3 minutes shorter (95% CI -12.40 to -8.02; p&lt;0.00001), hospital stay 1.3 days shorter (95% CI -1.69 to -0.92; p&lt;0.0001) and fewer accidental dislodgements (OR 0.25; 95% CI 0.13-0.48; p&lt;0.0001), with no difference in complications, creatinine reduction, febrile episodes, unplanned replacement or survival (Gauhar et al., Int Braz J Urol 2022). • The largest meta-analysis (18 comparative studies, 1228 patients) confirms and extends this picture: nephrostomy failed less often as a procedure (p&lt;0.00001) and as definitive intervention (p=0.0004), while the stent remained superior for displacement (p=0.003), procedure time and length of stay (both p&lt;0.00001), with no difference in infection or blockage rates (Ahmad et al., Urology 2024). • A systematic review of 25 head-to-head comparisons (1864 patients) found technical success of 98.8% for nephrostomy versus 70.3% for the retrograde stent, with conversion from stent to nephrostomy in a mean of 22.5%. Renal function improvement, complications and quality of life were similar, length of stay and cost higher after nephrostomy; data were not pooled because of heterogeneity (SIUJ 2023). • Retrograde stenting often fails: in 34.7% of 202 ureters in 164 patients with malignant obstruction, with ECOG 2 or higher (66.7% failure), hydronephrosis above 30 m…"
-     }
-    },
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Er is geen gerandomiseerde trial die nefrostomie met ureterstent vergelijkt bij maligne obstructie; alle vergelijkende data zijn retrospectief of niet-gerandomiseerd prospectief. • De prognose na drainage is beperkt: gemiddelde overleving 5,6 maanden en 30,8% overlijdt tijdens dezelfde opname. Drainage kan daardoor een uitkomst zijn, maar ook een verlenging van een slechte situatie. • Kwaliteit van leven na nefrostomie is matig onderzocht; in de beschikbare studies bereikte slechts ongeveer de helft van de patiënten een adequaat niveau. • De nefrostomiezak is voor veel patiënten een aanzienlijke belasting van lichaamsbeeld en dagelijks functioneren, terwijl een interne stent dat niet is. Dislocaties komen echter juist vaker voor bij nefrostomie. • Er is geen kwantitatief verschil in nierfunctieherstel tussen nefrostomie en stent beschikbaar; de meta-analyse rapporteert alleen dat er geen verschil is.",
-      "en": "There is no randomised trial comparing nephrostomy with ureteric stent in malignant obstruction; all comparative data are retrospective or non-randomised prospective. • Prognosis after drainage is limited: mean survival 5.6 months and 30.8% die during the same admission. Drainage can therefore be a solution, but also a prolongation of a poor situation. • Quality of life after nephrostomy is poorly studied; in the available studies only about half of patients achieved an adequate level. • The nephrostomy bag is a considerable burden on body image and daily functioning for many patients, whereas an internal stent is not. Dislodgements, however, are more frequent with nephrostomy. • No quantitative difference in renal function recovery between nephrostomy and stent is available; the meta-analysis reports only that there is no difference."
-     },
-     "nieuw": {
-      "nl": "Er is geen gerandomiseerde trial die nefrostomie met ureterstent vergelijkt bij maligne obstructie; alle vergelijkende data zijn retrospectief of niet-gerandomiseerd prospectief. • De prognose na drainage is beperkt: gemiddelde overleving 5,6 maanden en 30,8% overlijdt tijdens dezelfde opname. Drainage kan daardoor een uitkomst zijn, maar ook een verlenging van een slechte situatie. • Kwaliteit van leven na nefrostomie is matig onderzocht; in de beschikbare studies bereikte slechts ongeveer de helft van de patiënten een adequaat niveau, en in een prospectief cohort bij cervixcarcinoom verschilde de kwaliteit van leven niet tussen wel en geen drainage. • De nefrostomiezak is voor veel patiënten een aanzienlijke belasting van lichaamsbeeld en dagelijks functioneren, terwijl een interne stent dat niet is. Dislocaties komen echter juist vaker voor bij nefrostomie. • Er is geen kwantitatief verschil in nierfunctieherstel tussen nefrostomie en stent beschikbaar; de meta-analyse rapporteert alleen dat er geen verschil is.",
-      "en": "There is no randomised trial comparing nephrostomy with ureteric stent in malignant obstruction; all comparative data are retrospective or non-randomised prospective. • Prognosis after drainage is limited: mean survival 5.6 months and 30.8% die during the same admission. Drainage can therefore be a solution, but also a prolongation of a poor situation. • Quality of life after nephrostomy is poorly studied; in the available studies only about half of patients achieved an adequate level, and in a prospective cohort in cervical cancer quality of life did not differ between drainage and no drainage. • The nephrostomy bag is a considerable burden on body image and daily functioning for many patients, whereas an internal stent is not. Dislodgements, however, are more frequent with nephrostomy. • No quantitative difference in renal function recovery between nephrostomy and stent is available; the meta-analysis reports only that there is no difference."
-     }
-    }
-   ],
-   "reden": "Archiefronde urineweg-drainage: 27 items niveau A beoordeeld, 6 publicaties opgenomen (SIUJ 2023, BJUI Compass 2024, Lapitan 2011, Carrafiello 2007, Zanon 2026, Selman Mert 2026), kernboodschap overleving gecorrigeerd (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
