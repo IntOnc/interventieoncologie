@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "geen_abstract": 52,
+  "geen_abstract": 53,
   "niet_herleid": 90,
   "bron_onbekend": 11,
-  "geverifieerd": 64,
+  "geverifieerd": 63,
   "zonder_getal": 2
  },
  "records": [
@@ -6085,11 +6085,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "08216c7e14",
+   "id": "5cd780ffb7",
    "kaart": "sarcoom-lokaal",
    "regel": 2,
-   "tekst_nl": "Levermetastasen (55 patiënten, 84 laesies, mediaan 1,8 cm): lokale progressievrije overleving 83% na 1 jaar en 80% na 2 jaar, complicaties 3,6% (Awad et al., Cancer 2024).",
-   "tekst_en": "Liver metastases (55 patients, 84 lesions, median 1.8 cm): local progression-free survival 83% at 1 year and 80% at 2 years, complications 3.6% (Awad et al., Cancer 2024).",
+   "tekst_nl": "Levermetastasen (55 patiënten, 84 laesies, mediaan 1,8 cm): lokale progressievrije overleving 83% na 1 jaar en 80% na 2 jaar, complicaties 3,6% (Awad et al., Cancer 2024). In een oudere chirurgische serie (66 patiënten, open RFA, 1996 tot 2005) ging RFA samen met een kortere ziektevrije overleving dan resectie alleen (p=0,002; Pawlik et al., Arch Surg 2006).",
+   "tekst_en": "Liver metastases (55 patients, 84 lesions, median 1.8 cm): local progression-free survival 83% at 1 year and 80% at 2 years, complications 3.6% (Awad et al., Cancer 2024). In an older surgical series (66 patients, open RFA, 1996 to 2005) RFA was associated with shorter disease-free survival than resection alone (p=0.002; Pawlik et al., Arch Surg 2006).",
    "soort": "veiligheid",
    "tijdstip": [
     "1 jaar",
@@ -6109,18 +6109,18 @@
     "1",
     "80",
     "2",
-    "3.6"
+    "3.6",
+    "66"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1002/cncr.35330",
-    "url": "https://doi.org/10.1002/cncr.35330",
-    "titel": "Safety and efficacy of percutaneous image-guided ablation for soft tissue sarcoma metastases to the liver",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1001/archsurg.141.6.537",
+    "url": "https://doi.org/10.1001/archsurg.141.6.537",
+    "titel": "Results of a single-center experience with resection and ablation for sarcoma metastatic to the liver",
+    "lijst": "latest",
     "opzet": "retro",
-    "n": 55
+    "n": 66
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "6e30edb2c9",
