@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 1964,
+  "paren": 1967,
   "nl_en_verschil": 21,
-  "publicaties": 1097,
-  "getallen_samenvatting": 6638,
-  "niet_herleid_samenvatting": 638,
-  "zonder_abstract": 489,
+  "publicaties": 1100,
+  "getallen_samenvatting": 6642,
+  "niet_herleid_samenvatting": 626,
+  "zonder_abstract": 492,
   "regels": 219,
   "regels_geen_abstract": 51,
-  "regels_bron_onbekend": 13,
+  "regels_niet_herleid": 89,
+  "regels_bron_onbekend": 12,
   "regels_geverifieerd": 65,
-  "regels_niet_herleid": 88,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -55,38 +55,16 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "crc-ablatie",
-   "veld": "core[1]",
-   "titel": "Radiofrequency and Microwave Ablation Compared to Systemic Chemotherapy and to Partial Hep",
-   "url": "https://link.springer.com/article/10.1007/s00270-018-1959-3",
-   "niet_in_abstract": [
-    "0.38",
-    "0.58",
-    "0.84",
-    "0.88",
-    "1.24",
-    "1.35",
-    "1.78",
-    "1.84",
-    "1824",
-    "2.33",
-    "35.9",
-    "8.9",
-    "95"
-   ],
-   "van": 16
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "crc-ablatie",
    "veld": "core[2]",
    "titel": "Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase",
    "url": "https://doi.org/10.1093/jnci/djx015",
    "niet_in_abstract": [
+    "0.01",
     "16.8",
     "40004",
     "9.9"
    ],
-   "van": 10
+   "van": 18
   },
   {
    "soort": "samenvatting_getal",
@@ -108,9 +86,9 @@
    "url": "https://doi.org/10.3389/fonc.2021.757167",
    "niet_in_abstract": [
     "10",
-    "2.4"
+    "95"
    ],
-   "van": 5
+   "van": 14
   },
   {
    "soort": "samenvatting_getal",
@@ -151,11 +129,17 @@
    "van": 21
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "crc-ablatie",
    "veld": "results[1]",
-   "id": "b0a729a287",
-   "tekst": "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele "
+   "id": "bd297b3414",
+   "bron": "Software-based versus visual assessment of the minimal ablative margin in patients with li",
+   "url": "https://doi.org/10.1016/S2468-1253(25)00024-X",
+   "niet_in_abstract": [
+    "2.2",
+    "5.9"
+   ],
+   "tekst": "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele beoordeling (p<0,0001; 24 tegen 26 patië"
   },
   {
    "soort": "regel_zonder_bron",

@@ -3,9 +3,9 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 51,
-  "bron_onbekend": 13,
+  "niet_herleid": 89,
+  "bron_onbekend": 12,
   "geverifieerd": 65,
-  "niet_herleid": 88,
   "zonder_getal": 2
  },
  "records": [
@@ -58,11 +58,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "b0a729a287",
+   "id": "bd297b3414",
    "kaart": "crc-ablatie",
    "regel": 1,
-   "tekst_nl": "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele beoordeling (p<0,0001; 24 tegen 26 patiënten, 42% met colorectale levermetastasen); lokale controle is daarin nog niet gerapporteerd.",
-   "tekst_en": "In the randomised phase 2 COVER-ALL trial, software-based margin assessment gave a mean minimal ablative margin of 5.9 mm versus 2.2 mm with visual assessment (p<0.0001; 24 versus 26 patients, 42% with colorectal liver metastases); local control has not yet been reported.",
+   "tekst_nl": "In de gerandomiseerde fase 2-trial COVER-ALL gaf software-gebaseerde margebeoordeling een gemiddelde minimale ablatiemarge van 5,9 mm versus 2,2 mm bij visuele beoordeling (p<0,0001; 24 tegen 26 patiënten, 42% met colorectale levermetastasen; Odisio et al., Lancet Gastroenterol Hepatol 2025); lokale controle is daarin nog niet gerapporteerd.",
+   "tekst_en": "In the randomised phase 2 COVER-ALL trial, software-based margin assessment gave a mean minimal ablative margin of 5.9 mm versus 2.2 mm with visual assessment (p<0.0001; 24 versus 26 patients, 42% with colorectal liver metastases; Odisio et al., Lancet Gastroenterol Hepatol 2025); local control has not yet been reported.",
    "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [
@@ -78,7 +78,19 @@
     "26",
     "42"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1016/s2468-1253(25)00024-x",
+    "url": "https://doi.org/10.1016/S2468-1253(25)00024-X",
+    "titel": "Software-based versus visual assessment of the minimal ablative margin in patients with liver tumours undergoing percutaneous thermal ablation (COVER-ALL): a randomised phase 2 trial",
+    "lijst": "latest",
+    "opzet": "rct",
+    "n": 50
+   },
+   "niet_in_abstract": [
+    "2.2",
+    "5.9"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "cb0388297e",
