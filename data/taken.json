@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-20",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 662,
+  "totaal": 653,
   "per_prioriteit": {
-   "2": 494,
-   "3": 168
+   "2": 493,
+   "3": 160
   },
   "per_soort": {
-   "getal_herleiden": 186,
+   "getal_herleiden": 179,
    "nieuwe_publicatie": 411,
    "nl_en_verschil": 6,
-   "belasting_invullen": 41,
-   "bron_koppelen": 13,
+   "belasting_invullen": 40,
+   "bron_koppelen": 12,
    "getal_toevoegen": 2,
    "verouderd": 3
   }
@@ -617,16 +617,6 @@
    "veld": "results[4]",
    "url": "https://doi.org/10.1093/bjs/znae087",
    "uitkomst": "169d0b3676"
-  },
-  {
-   "id": "309dda9695",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel: ['19'] staat niet in het abstract van 'Low rate of severe-end-stage kidney disease after SABR for localised primary kidney cancer'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://link.springer.com/article/10.1186/s13014-024-02413-w",
-   "uitkomst": "e821a8e778"
   },
   {
    "id": "f49ddc1980",
@@ -6301,13 +6291,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "40ef8aeb93",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "rcc-ablatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "348b6f6d04",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -6425,14 +6408,6 @@
    "soort": "bron_koppelen",
    "kaart": "prostaat-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol",
-   "veld": "results[3]"
-  },
-  {
-   "id": "62fabc103d",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "rcc-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Microwave-ablatie bij kwaadaardige niertumoren, meta-analyse van 27 studies (1584 patiënten): technische effectiviteit 96,2%, lokaal recidief 3,2%, ernstige com",
    "veld": "results[3]"
   },
   {
@@ -7222,60 +7197,6 @@
    "wat": "Samenvatting van 'ALPPS VS PVE VS LVD: selecting the optimal liver hypertrophy method for patients with live': ['0.21', '0.93', '1.23', '1.75', '1.99', '2.22', '3.24', '58.57'] (van 19) niet in het abstract.",
    "veld": "latest[4]",
    "url": "https://doi.org/10.1016/j.hpb.2026.04.464"
-  },
-  {
-   "id": "170cf066bb",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Percutaneous Cryoablation for Stage 1 Renal Cell Carcinoma: Outcomes from a 10-year Prospe': ['13090', '134', '3.7', '6645'] (van 13) niet in het abstract.",
-   "veld": "core[6]",
-   "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.2020192325"
-  },
-  {
-   "id": "45d03b7e71",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Long-term outcomes of stereotactic ablative body radiotherapy for primary kidney cancer (T': ['64', '78'] (van 13) niet in het abstract.",
-   "veld": "latest[34]",
-   "url": "https://doi.org/10.1016/S1470-2045(26)00091-4"
-  },
-  {
-   "id": "b05621f1ec",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Percutaneous Ablation of T1 Renal Masses: Comparative Local Control and Complications afte': ['82', '90', '93.1', '97.9'] (van 11) niet in het abstract.",
-   "veld": "latest[36]",
-   "url": "https://doi.org/10.3390/diagnostics13193059"
-  },
-  {
-   "id": "546d337be7",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'MulticentRe rEal World outcomes of IrReversible Electroporation for complex small kiDney c': ['15.5', '88', '91', '98'] (van 22) niet in het abstract.",
-   "veld": "latest[39]",
-   "url": "https://link.springer.com/article/10.1007/s44343-026-00049-z"
-  },
-  {
-   "id": "64d0c074c0",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Partial Nephrectomy versus Percutaneous Cryoablation of Small Renal Cell Carcinomas: A Com': ['0.15', '0.48', '0.98'] (van 10) niet in het abstract.",
-   "veld": "latest[42]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35842025/"
-  },
-  {
-   "id": "bac123ea4a",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Thermal Ablation Modalities That Best Compete with Partial Nephrectomy for T1A and T1B Ren': ['0029', '0033', '0369', '0547', '0655', '32'] (van 9) niet in het abstract.",
-   "veld": "latest[46]",
-   "url": "https://doi.org/10.1016/j.jvir.2025.05.032"
   },
   {
    "id": "da9586fb42",
