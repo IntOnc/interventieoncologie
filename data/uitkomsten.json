@@ -3,7 +3,7 @@
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "geen_abstract": 52,
-  "niet_herleid": 91,
+  "niet_herleid": 90,
   "bron_onbekend": 11,
   "geverifieerd": 64,
   "zonder_getal": 2
@@ -1053,40 +1053,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "48f7a0c4fe",
+   "id": "54af8b898f",
    "kaart": "hcc-tace",
    "regel": 4,
-   "tekst_nl": "Leverabces: gepoolde incidentie 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025).",
-   "tekst_en": "Liver abscess: pooled incidence 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Wang et al., Quant Imaging Med Surg 2025).",
-   "soort": "veiligheid",
-   "tijdstip": [],
-   "kerngetallen": [
-    "0.54"
-   ],
-   "getallen": [
-    "0.54",
-    "32",
-    "7.73"
-   ],
-   "bron": {
-    "sleutel": "doi.org/10.1186/s12876-024-03282-z",
-    "url": "https://doi.org/10.1186/s12876-024-03282-z",
-    "titel": "Embolization alone is as effective as TACE for unresectable HCC: systematic review and meta-analysis of randomized controlled trails",
-    "lijst": "latest",
-    "opzet": "meta_rct",
-    "n": 683
-   },
-   "niet_in_abstract": [
-    "0.54"
-   ],
-   "status": "niet_herleid"
-  },
-  {
-   "id": "0cecbe0f60",
-   "kaart": "hcc-tace",
-   "regel": 5,
-   "tekst_nl": "Leverabces en nierschade: gepoolde incidentie van leverabces 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Quant Imaging Med Surg 2025); acute nierschade vaker dan bij HCC-patiënten zonder TACE (HR 1,66; 1132 gematchte paren; retrospectief; Lee et al., Eur Radiol 2017).",
-   "tekst_en": "Liver abscess and kidney injury: pooled incidence of liver abscess 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Quant Imaging Med Surg 2025); acute kidney injury more frequent than in HCC patients without TACE (HR 1.66; 1132 matched pairs; retrospective; Lee et al., Eur Radiol 2017).",
+   "tekst_nl": "Leverabces en nierschade: gepoolde incidentie van leverabces 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025); acute nierschade vaker dan bij HCC-patiënten zonder TACE (HR 1,66; 1132 gematchte paren; retrospectief; Lee et al., Eur Radiol 2017).",
+   "tekst_en": "Liver abscess and kidney injury: pooled incidence of liver abscess 0.54% across 32 mostly observational studies, with abscess-related mortality of 7.73% (Wang et al., Quant Imaging Med Surg 2025); acute kidney injury more frequent than in HCC patients without TACE (HR 1.66; 1132 matched pairs; retrospective; Lee et al., Eur Radiol 2017).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
