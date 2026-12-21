@@ -1,16 +1,17 @@
 {
- "bijgewerkt": "2026-12-20",
+ "bijgewerkt": "2026-12-21",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 534,
+  "totaal": 663,
   "per_prioriteit": {
    "1": 3,
-   "2": 339,
+   "2": 468,
    "3": 192
   },
   "per_soort": {
-   "nieuwe_publicatie": 227,
-   "trial_resultaat": 2,
+   "kandidaat": 150,
+   "nieuwe_publicatie": 207,
+   "richtlijn_gewijzigd": 1,
    "getal_herleiden": 244,
    "nl_en_verschil": 7,
    "belasting_invullen": 38,
@@ -21,6 +22,14 @@
   }
  },
  "taken": [
+  {
+   "id": "445dabb4ab",
+   "prioriteit": 1,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Resectability and Ablatability Criteria for the Treatment of Liver Only Colorectal Metastases: Multidisciplinary Consensus Document from the COLLISION Trial Group (Cancers, 2020): verbonden met 10 site-publicaties, noemt NCT04081168.",
+   "doi": "10.3390/cancers12071779"
+  },
   {
    "id": "e5de54dd6c",
    "prioriteit": 1,
@@ -38,22 +47,13 @@
    "lijkt_op": null
   },
   {
-   "id": "95e16fba48",
+   "id": "76ec234582",
    "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "haic-hcc",
-   "wat": "NCT06904170 (ALICE): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: 248eP Prognostic value of baseline neutrophil-to-lymphocyte ratio and on-treatment changes in alpha-fetoprotein in advanced hepatocellular carcinoma treated with first-line immunotherapy: A real-world study",
-   "nct": "NCT06904170",
-   "doi": "10.1016/j.annonc.2026.05.290"
-  },
-  {
-   "id": "de44300146",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "haic-hcc",
-   "wat": "NCT05198609 (Camrelizumab, Apatinib Plus HAIC Versus Camrelizumab and Apatinib for HCC With Portal Vein Invasion: a Randomized Trial): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: The Tumor Microenvironment of Hepatocellular Carcinoma: Untying an Intricate Immunological Network",
-   "nct": "NCT05198609",
-   "doi": "10.3390/cancers14246151"
+   "soort": "richtlijn_gewijzigd",
+   "kaart": "rcc-ablatie",
+   "wat": "Richtlijn lijkt herzien: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up (AUA Guideline) (nu: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow Up (2021) - American Urological Association). Controleer versie, aanbeveling en de positieregel.",
+   "url": "https://www.auanet.org/guidelines-and-quality/guidelines/renal-mass-and-localized-renal-cancer-evaluation-management-and-follow-up",
+   "steunt_op": []
   },
   {
    "id": "c0b59a933a",
@@ -1116,17 +1116,1196 @@
    "uitkomst": "5a78cab9bd"
   },
   {
-   "id": "0c1338aa12",
+   "id": "0f99e59e68",
    "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": null,
-   "wat": "Open versus Laparoscopic Ablation of Liver Malignancies – A Randomized Controlled Trial (HPB): gerandomiseerd of meta-analyse, lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hpb.2026.08.835",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1038/s41598-021-03802-x",
-    "gelijkenis": 0.553
-   }
+   "soort": "kandidaat",
+   "kaart": "bot-ablatie",
+   "wat": "Painful Metastases Involving Bone: Percutaneous Image-guided Cryoablation—Prospective Trial Interim Analysis (Radiology, 2006): verbonden met 7 site-publicaties.",
+   "doi": "10.1148/radiol.2412051247"
+  },
+  {
+   "id": "d65e65a977",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "bot-ablatie",
+   "wat": "Complications of Percutaneous Bone Tumor Cryoablation: A 10-year Experience (Radiology, 2019): verbonden met 7 site-publicaties.",
+   "doi": "10.1148/radiol.2019181262"
+  },
+  {
+   "id": "0c2817e5ca",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "bot-ablatie",
+   "wat": "Spine Cryoablation: Pain Palliation and Local Tumor Control for Vertebral Metastases (American Journal of Neuroradiology, 2015): verbonden met 7 site-publicaties.",
+   "doi": "10.3174/ajnr.a4521"
+  },
+  {
+   "id": "0fb0e813cd",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "bot-ablatie",
+   "wat": "Treatment of Bone Metastases with Microwave Thermal Ablation (Journal of Vascular and Interventional Radiology, 2012): verbonden met 7 site-publicaties.",
+   "doi": "10.1016/j.jvir.2012.10.009"
+  },
+  {
+   "id": "c532d4eb50",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "bot-consolidatie",
+   "wat": "Percutaneous osteosynthesis in the pelvis in cancer patients (European Radiology, 2015): verbonden met 7 site-publicaties.",
+   "doi": "10.1007/s00330-015-3971-1"
+  },
+  {
+   "id": "805cdca41c",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "cca-biliair",
+   "wat": "Plastic or metal stents for malignant stricture of the common bile duct? Results of a randomized prospective study (Gastrointestinal Endoscopy, 2003): verbonden met 6 site-publicaties.",
+   "doi": "10.1067/mge.2003.66"
+  },
+  {
+   "id": "3dc0d82e5b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "cca-biliair",
+   "wat": "RANDOMISED TRIAL OF ENDOSCOPIC VERSUS PERCUTANEOUS STENT INSERTION IN MALIGNANT OBSTRUCTIVE JAUNDICE (The Lancet, 1987): verbonden met 5 site-publicaties.",
+   "doi": "10.1016/s0140-6736(87)92733-4"
+  },
+  {
+   "id": "807f664761",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "cca-biliair",
+   "wat": "Analysis of Endoscopic Radiofrequency Ablation of Biliary Malignant Strictures in Pancreatic Cancer Suggests Potential Survival Benefit (Digestive Diseases and Sciences, 2015): verbonden met 12 site-publicaties.",
+   "doi": "10.1007/s10620-015-3731-8"
+  },
+  {
+   "id": "46bb3808fc",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Quantitative Ablation Confirmation Methods in Percutaneous Thermal Ablation of Malignant Liver Tumors: Technical Insights, Clinical Evidence, and Future Outlook (Radiology: Imaging Cancer, 2025): verbonden met 9 site-publicaties.",
+   "doi": "10.1148/rycan.240293"
+  },
+  {
+   "id": "01d87e0de9",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Advancements in microwave ablation for tumor treatment and future directions (iScience, 2025): verbonden met 14 site-publicaties.",
+   "doi": "10.1016/j.isci.2025.112175"
+  },
+  {
+   "id": "b0ff9e732a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "CT-guided Thermal Ablation of Liver Tumors Using Intraprocedural CT-CT Fusion for Applicator Position and Ablation Completeness Assessment: a Single-Center Comparative Analysis (CardioVascular and Interventional Radiology, 2025): verbonden met 8 site-publicaties.",
+   "doi": "10.1007/s00270-025-04111-w"
+  },
+  {
+   "id": "c4eb813f13",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Consensus Guideline of Ablation for Metastatic Liver Tumors by Taiwan Academy of Tumor Ablation (Liver Cancer, 2025): verbonden met 8 site-publicaties.",
+   "doi": "10.1159/000546765"
+  },
+  {
+   "id": "23b4c0af56",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Safety and Effectiveness of Microwave Ablation of Liver Tumors: Initial Real-World Results from the Multinational NeuWave Observational Liver Ablation (NOLA) Registry (Journal of Vascular and Interventional Radiology, 2025): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.jvir.2025.01.035"
+  },
+  {
+   "id": "c37229a19a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Ablative Margins of Colorectal Liver Metastases Using Deformable CT Image Registration and Autosegmentation (Radiology, 2023): verbonden met 9 site-publicaties.",
+   "doi": "10.1148/radiol.221373"
+  },
+  {
+   "id": "b2f5de9bb4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Volumetric assessment of the periablational safety margin after thermal ablation of colorectal liver metastases (European Radiology, 2021): verbonden met 14 site-publicaties.",
+   "doi": "10.1007/s00330-020-07579-x"
+  },
+  {
+   "id": "eca0a241b5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Consensus Guidelines for the Definition of Time-to-Event End Points in Image-guided Tumor Ablation: Results of the SIO and DATECAN Initiative (Radiology, 2021): verbonden met 30 site-publicaties.",
+   "doi": "10.1148/radiol.2021203715"
+  },
+  {
+   "id": "f4ad403246",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Role of thermal ablation in the management of colorectal liver metastasis (HepatoBiliary Surgery and Nutrition, 2020): verbonden met 6 site-publicaties.",
+   "doi": "10.21037/hbsn.2019.06.08"
+  },
+  {
+   "id": "361e1b077b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "CIRSE Standards of Practice on Thermal Ablation of Liver Tumours (CardioVascular and Interventional Radiology, 2020): verbonden met 10 site-publicaties.",
+   "doi": "10.1007/s00270-020-02471-z"
+  },
+  {
+   "id": "2de3123389",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "A Single-Center Retrospective Analysis of Periprocedural Variables Affecting Local Tumor Progression after Radiofrequency Ablation of Colorectal Cancer Liver Metastases (Radiology, 2020): verbonden met 8 site-publicaties.",
+   "doi": "10.1148/radiol.2020200109"
+  },
+  {
+   "id": "e9c2a79058",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Ablation of colorectal liver metastasis: Interaction of ablation margins and RAS mutation profiling on local tumour progression-free survival (European Radiology, 2018): verbonden met 11 site-publicaties.",
+   "doi": "10.1007/s00330-017-5273-2"
+  },
+  {
+   "id": "b86533d11b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Volumetric 3D assessment of ablation zones after thermal ablation of colorectal liver metastases to improve prediction of local tumor progression (European Radiology, 2018): verbonden met 12 site-publicaties.",
+   "doi": "10.1007/s00330-018-5809-0"
+  },
+  {
+   "id": "d357435e58",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Local tumour progression after percutaneous ablation of colorectal liver metastases according to RAS mutation status (British journal of surgery, 2017): verbonden met 9 site-publicaties.",
+   "doi": "10.1002/bjs.10490"
+  },
+  {
+   "id": "7b0eda5524",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Kras mutation is a marker of worse oncologic outcomes after percutaneous radiofrequency ablation of colorectal liver metastases (Oncotarget, 2017): verbonden met 6 site-publicaties.",
+   "doi": "10.18632/oncotarget.19806"
+  },
+  {
+   "id": "da374721bc",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Percutaneous Microwave versus Radiofrequency Ablation of Colorectal Liver Metastases: Ablation with Clear Margins (A0) Provides the Best Local Tumor Control (Journal of Vascular and Interventional Radiology, 2017): verbonden met 21 site-publicaties.",
+   "doi": "10.1016/j.jvir.2017.08.021"
+  },
+  {
+   "id": "04cf3e721a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Outcomes after resection and/or radiofrequency ablation for recurrence after treatment of colorectal liver metastases (British journal of surgery, 2016): verbonden met 9 site-publicaties.",
+   "doi": "10.1002/bjs.10162"
+  },
+  {
+   "id": "e96be09d5b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Percutaneous Radiofrequency Ablation of Colorectal Cancer Liver Metastases: Factors Affecting Outcomes—A 10-year Experience at a Single Center (Radiology, 2015): verbonden met 28 site-publicaties.",
+   "doi": "10.1148/radiol.2015142489"
+  },
+  {
+   "id": "acfd20ca24",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Long-term outcomes following microwave ablation for liver malignancies (British journal of surgery, 2015): verbonden met 6 site-publicaties.",
+   "doi": "10.1002/bjs.9649"
+  },
+  {
+   "id": "63b321c7d4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Percutaneous microwave ablation vs radiofrequency ablation in the treatment of hepatocellular carcinoma (World Journal of Hepatology, 2015): verbonden met 7 site-publicaties.",
+   "doi": "10.4254/wjh.v7.i8.1054"
+  },
+  {
+   "id": "dca6eadd58",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-ablatie",
+   "wat": "Margin Size is an Independent Predictor of Local Tumor Progression After Ablation of Colon Cancer Liver Metastases (CardioVascular and Interventional Radiology, 2012): verbonden met 21 site-publicaties.",
+   "doi": "10.1007/s00270-012-0377-1"
+  },
+  {
+   "id": "100d063f45",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-tare",
+   "wat": "Clinical and dosimetric considerations for yttrium-90 glass microspheres radioembolization of intrahepatic cholangiocarcinoma, metastatic colorectal carcinoma, and metastatic neuroendocrine carcinoma: recommendations from an international multidisciplinary working group (European Journal of Nuclear Medicine and Molecular Imaging, 2025): verbonden met 8 site-publicaties.",
+   "doi": "10.1007/s00259-025-07229-8"
+  },
+  {
+   "id": "1d2a50044a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-tare",
+   "wat": "90Y Radioembolization of Colorectal Hepatic Metastases Using Glass Microspheres: Safety and Survival Outcomes from a 531-Patient Multicenter Study (Journal of Nuclear Medicine, 2015): verbonden met 6 site-publicaties.",
+   "doi": "10.2967/jnumed.115.166082"
+  },
+  {
+   "id": "ffdd76c684",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "crc-tare",
+   "wat": "EANM procedure guideline for the treatment of liver cancer and liver metastases with intra-arterial radioactive compounds (European Journal of Nuclear Medicine and Molecular Imaging, 2022): verbonden met 9 site-publicaties.",
+   "doi": "10.1007/s00259-021-05600-z"
+  },
+  {
+   "id": "2dec635041",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "desmoid-cryo",
+   "wat": "CRYODESMO-O1: A prospective, open phase II study of cryoablation in desmoid tumour patients progressing after medical treatment (European Journal of Cancer, 2020): verbonden met 10 site-publicaties.",
+   "doi": "10.1016/j.ejca.2020.10.035"
+  },
+  {
+   "id": "4941ec5620",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "desmoid-cryo",
+   "wat": "Percutaneous Cryoablation of Extraabdominal Desmoid Tumors: A 10-Year Experience (American Journal of Roentgenology, 2016): verbonden met 11 site-publicaties.",
+   "doi": "10.2214/ajr.15.14391"
+  },
+  {
+   "id": "9a5975a2af",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ect",
+   "wat": "Electrochemotherapy for large cutaneous recurrence of breast cancer: A phase II clinical trial (Acta Oncologica, 2012): verbonden met 7 site-publicaties.",
+   "doi": "10.3109/0284186x.2012.685524"
+  },
+  {
+   "id": "fed2727cb4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ect",
+   "wat": "Electrochemotherapy in the Treatment of Kaposi Sarcoma Cutaneous Lesions: A Two-Center Prospective Phase II Trial (Annals of Surgical Oncology, 2011): verbonden met 7 site-publicaties.",
+   "doi": "10.1245/s10434-011-1860-7"
+  },
+  {
+   "id": "8fa1abf2a5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ect",
+   "wat": "Updated standard operating procedures for electrochemotherapy of cutaneous tumours and skin metastases (Acta Oncologica, 2018): verbonden met 10 site-publicaties.",
+   "doi": "10.1080/0284186x.2018.1454602"
+  },
+  {
+   "id": "27ee97beaf",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ect",
+   "wat": "Electrochemotherapy for disseminated superficial metastases from malignant melanoma (British journal of surgery, 2012): verbonden met 7 site-publicaties.",
+   "doi": "10.1002/bjs.8749"
+  },
+  {
+   "id": "1ade77767b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ect-wervel",
+   "wat": "Interventional radiology in bone metastases: Current concepts and perspectives (Joint Bone Spine, 2026): verbonden met 8 site-publicaties.",
+   "doi": "10.1016/j.jbspin.2026.106076"
+  },
+  {
+   "id": "21ab230c54",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "effusie-drainage",
+   "wat": "Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial (The Lancet Respiratory Medicine, 2026): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/s2213-2600(25)00409-6"
+  },
+  {
+   "id": "32ca6a6978",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "effusie-drainage",
+   "wat": "A randomized comparison of indwelling pleural catheter and doxycycline pleurodesis in the management of malignant pleural effusions (Cancer, 1999): verbonden met 6 site-publicaties.",
+   "doi": "10.1002/(sici)1097-0142(19991115)86:10<1992::aid-cncr16>3.0.co;2-m"
+  },
+  {
+   "id": "ea27f86459",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "haic-hcc",
+   "wat": "Lenvatinib plus hepatic arterial infusion chemotherapy of oxaliplatin, fluorouracil, and leucovorin versus lenvatinib alone for advanced hepatocellular carcinoma: a multicenter retrospective cohort study (Journal of Gastroenterology, 2026): verbonden met 5 site-publicaties.",
+   "doi": "10.1007/s00535-026-02406-4"
+  },
+  {
+   "id": "00f4c3aa8a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "haic-hcc",
+   "wat": "Hepatic arterial infusion chemotherapy combined with apatinib plus camrelizumab for advanced hepatocellular carcinoma with type Vp4 portal vein tumor thrombosis: a multicenter propensity score-matching analysis (Frontiers in Immunology, 2026): verbonden met 5 site-publicaties.",
+   "doi": "10.3389/fimmu.2026.1742116"
+  },
+  {
+   "id": "389962a0e5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Recurrent Hepatocellular Carcinoma Treated with Sequential Transcatheter Arterial Chemoembolization and RF Ablation versus RF Ablation Alone: A Prospective Randomized Trial (Radiology, 2011): verbonden met 10 site-publicaties.",
+   "doi": "10.1148/radiol.11110637"
+  },
+  {
+   "id": "1cd378f706",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Hepatocellular Carcinoma Treated with Radiofrequency Ablation with or without Ethanol Injection: A Prospective Randomized Trial (Radiology, 2007): verbonden met 6 site-publicaties.",
+   "doi": "10.1148/radiol.2442060826"
+  },
+  {
+   "id": "1536cfe426",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "A randomized controlled trial of radiofrequency ablation and surgical resection in the treatment of small hepatocellular carcinoma (Journal of Hepatology, 2012): verbonden met 43 site-publicaties.",
+   "doi": "10.1016/j.jhep.2012.05.007"
+  },
+  {
+   "id": "756f6b1c5c",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "A Randomized Trial Comparing Radiofrequency Ablation and Surgical Resection for HCC Conforming to the Milan Criteria (Annals of Surgery, 2010): verbonden met 33 site-publicaties.",
+   "doi": "10.1097/sla.0b013e3181efc656"
+  },
+  {
+   "id": "08b4c3eaf8",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Radiofrequency ablation versus ethanol injection for early hepatocellular carcinoma: A randomized controlled trial (Scandinavian Journal of Gastroenterology, 2008): verbonden met 8 site-publicaties.",
+   "doi": "10.1080/00365520701885481"
+  },
+  {
+   "id": "feb1b944c5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "A Randomized Controlled Trial of Radiofrequency Ablation With Ethanol Injection for Small Hepatocellular Carcinoma (Gastroenterology, 2005): verbonden met 8 site-publicaties.",
+   "doi": "10.1053/j.gastro.2005.04.009"
+  },
+  {
+   "id": "77b5d61044",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Randomised controlled trial comparing percutaneous radiofrequency thermal ablation, percutaneous ethanol injection, and percutaneous acetic acid injection to treat hepatocellular carcinoma of 3 cm or less (Gut, 2005): verbonden met 9 site-publicaties.",
+   "doi": "10.1136/gut.2004.045203"
+  },
+  {
+   "id": "d1e34a5083",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Small Hepatocellular Carcinoma in Cirrhosis: Randomized Comparison of Radio-frequency Thermal Ablation versus Percutaneous Ethanol Injection (Radiology, 2003): verbonden met 7 site-publicaties.",
+   "doi": "10.1148/radiol.2281020718"
+  },
+  {
+   "id": "669dd99cb3",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Taiwan Academy of Tumor Ablation (TATA) consensus on hepatocellular carcinoma ablation (Hepatology International, 2026): verbonden met 12 site-publicaties.",
+   "doi": "10.1007/s12072-026-11050-2"
+  },
+  {
+   "id": "78574a454e",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "The Current Role of Radiofrequency Ablation in the Management of Hepatocellular Carcinoma: A Systematic Review (Annals of Surgery, 2008): verbonden met 6 site-publicaties.",
+   "doi": "10.1097/sla.0b013e31818eec29"
+  },
+  {
+   "id": "47b648a036",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Radiofrequency ablation for large perivascular hepatocellular carcinoma: from biophysical limitations to holistic integrative strategies (Holistic Integrative Oncology, 2026): verbonden met 8 site-publicaties.",
+   "doi": "10.1007/s44178-026-00244-1"
+  },
+  {
+   "id": "a0cb9f39c1",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Recent Advances in Ablative Therapies for Hepatocellular Carcinoma (Cancers, 2025): verbonden met 15 site-publicaties.",
+   "doi": "10.3390/cancers17193251"
+  },
+  {
+   "id": "b2ef7d5264",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Radiofrequency Ablation of Small Hepatocellular Carcinoma in Cirrhotic Patients Awaiting Liver Transplantation: A Prospective Study (Annals of Surgery, 2004): verbonden met 7 site-publicaties.",
+   "doi": "10.1097/01.sla.0000143301.56154.95"
+  },
+  {
+   "id": "4fc775c6c5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Long-term effectiveness of resection and radiofrequency ablation for single hepatocellular carcinoma ⩽3cm. Results of a multicenter Italian survey (Journal of Hepatology, 2013): verbonden met 22 site-publicaties.",
+   "doi": "10.1016/j.jhep.2013.03.009"
+  },
+  {
+   "id": "ecba774ebf",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Midterm outcomes in patients with intermediate‐sized hepatocellular carcinoma: A randomized controlled trial for determining the efficacy of radiofrequency ablation combined with transcatheter arterial chemoembolization (Cancer, 2010): verbonden met 5 site-publicaties.",
+   "doi": "10.1002/cncr.25314"
+  },
+  {
+   "id": "080241142f",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Surgical resection versus percutaneous thermal ablation for early-stage hepatocellular carcinoma: a randomized clinical trial (PubMed, 2006): verbonden met 5 site-publicaties.",
+   "doi": null
+  },
+  {
+   "id": "c9abce3c73",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Minimal ablative margin (MAM) assessment with image fusion: an independent predictor for local tumor progression in hepatocellular carcinoma after stereotactic radiofrequency ablation (European Radiology, 2020): verbonden met 9 site-publicaties.",
+   "doi": "10.1007/s00330-019-06609-7"
+  },
+  {
+   "id": "90c6710195",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Radiofrequency Ablation and Microwave Ablation in Liver Tumors: An Update (The Oncologist, 2019): verbonden met 10 site-publicaties.",
+   "doi": "10.1634/theoncologist.2018-0337"
+  },
+  {
+   "id": "246729be85",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Percutaneous treatment of hepatocellular carcinoma: State of the art and innovations (Journal of Hepatology, 2017): verbonden met 10 site-publicaties.",
+   "doi": "10.1016/j.jhep.2017.10.004"
+  },
+  {
+   "id": "df93cf0d23",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Comparison of no-touch multi-bipolar vs. monopolar radiofrequency ablation for small HCC (Journal of Hepatology, 2016): verbonden met 10 site-publicaties.",
+   "doi": "10.1016/j.jhep.2016.07.010"
+  },
+  {
+   "id": "6b275c4240",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Aggressive Intrasegmental Recurrence of Hepatocellular Carcinoma after Radiofrequency Ablation: Risk Factors and Clinical Significance (Radiology, 2015): verbonden met 9 site-publicaties.",
+   "doi": "10.1148/radiol.15141215"
+  },
+  {
+   "id": "a66d1d8046",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Image-Guided Tumor Ablation: Standardization of Terminology and Reporting Criteria—A 10-Year Update (Journal of Vascular and Interventional Radiology, 2014): verbonden met 31 site-publicaties.",
+   "doi": "10.1016/j.jvir.2014.08.027"
+  },
+  {
+   "id": "4966146483",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Image-guided Tumor Ablation: Standardization of Terminology and Reporting Criteria—A 10-Year Update (Radiology, 2014): verbonden met 72 site-publicaties.",
+   "doi": "10.1148/radiol.14132958"
+  },
+  {
+   "id": "3d90aa9c4d",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Therapeutic Efficacy of Percutaneous Radiofrequency Ablation versus Microwave Ablation for Hepatocellular Carcinoma (PLoS ONE, 2013): verbonden met 6 site-publicaties.",
+   "doi": "10.1371/journal.pone.0076119"
+  },
+  {
+   "id": "0c87a83fa1",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Radiofrequency Ablation of Hepatocellular Carcinoma as First-Line Treatment: Long-term Results and Prognostic Factors in 162 Patients with Cirrhosis (Radiology, 2013): verbonden met 10 site-publicaties.",
+   "doi": "10.1148/radiol.13130940"
+  },
+  {
+   "id": "d6c32a1afa",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Comparison of resection and ablation for hepatocellular carcinoma: A cohort study based on a Japanese nationwide survey (Journal of Hepatology, 2012): verbonden met 13 site-publicaties.",
+   "doi": "10.1016/j.jhep.2012.11.009"
+  },
+  {
+   "id": "cc8b990705",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-ablatie",
+   "wat": "Efficacy of microwave versus radiofrequency ablation for treatment of small hepatocellular carcinoma: experimental and clinical studies (European Radiology, 2012): verbonden met 6 site-publicaties.",
+   "doi": "10.1007/s00330-012-2442-1"
+  },
+  {
+   "id": "b707856a0d",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Combination locoregional and systemic therapies in hepatocellular carcinoma (The Lancet. Gastroenterology & hepatology, 2025): verbonden met 45 site-publicaties.",
+   "doi": "10.1016/s2468-1253(24)00247-4"
+  },
+  {
+   "id": "9beaa4d005",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Precision transarterial chemoembolization in hepatocellular carcinoma: patient selection, standardized techniques, and quantitative evaluation (HepatoBiliary Surgery and Nutrition, 2026): verbonden met 7 site-publicaties.",
+   "doi": "10.21037/hbsn-24-545"
+  },
+  {
+   "id": "6fca3a5c3e",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Systematic review of randomized trials for unresectable hepatocellular carcinoma: Chemoembolization improves survival (Hepatology, 2003): verbonden met 41 site-publicaties.",
+   "doi": "10.1053/jhep.2003.50047"
+  },
+  {
+   "id": "b7fffedd9c",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Transarterial Chemoembolization for Unresectable Hepatocellular Carcinoma: Meta-Analysis of Randomized Controlled Trials (Radiology, 2002): verbonden met 19 site-publicaties.",
+   "doi": "10.1148/radiol.2241011262"
+  },
+  {
+   "id": "b08e3b4c8f",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Advances in Locoregional and Systemic Treatments for Hepatocellular Carcinoma (Gastroenterology, 2025): verbonden met 27 site-publicaties.",
+   "doi": "10.1053/j.gastro.2025.03.047"
+  },
+  {
+   "id": "6ff8a4cc11",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "A randomised phase II/III trial of 3-weekly cisplatin-based sequential transarterial chemoembolisation vs embolisation alone for hepatocellular carcinoma (British Journal of Cancer, 2013): verbonden met 6 site-publicaties.",
+   "doi": "10.1038/bjc.2013.85"
+  },
+  {
+   "id": "6c6cdfa7b4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Phase III study of sorafenib after transarterial chemoembolisation in Japanese and Korean patients with unresectable hepatocellular carcinoma (European Journal of Cancer, 2011): verbonden met 14 site-publicaties.",
+   "doi": "10.1016/j.ejca.2011.05.007"
+  },
+  {
+   "id": "809ba3ca9e",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "A Prospective, Randomized, Controlled Trial of Preoperative Transarterial Chemoembolization for Resectable Large Hepatocellular Carcinoma (Annals of Surgery, 2009): verbonden met 8 site-publicaties.",
+   "doi": "10.1097/sla.0b013e3181961c16"
+  },
+  {
+   "id": "c44915fb68",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Prospective Randomized Comparison of Chemoembolization with Doxorubicin-Eluting Beads and Bland Embolization with BeadBlock for Hepatocellular Carcinoma (CardioVascular and Interventional Radiology, 2009): verbonden met 6 site-publicaties.",
+   "doi": "10.1007/s00270-009-9750-0"
+  },
+  {
+   "id": "a92c49f33b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Treatment of unresectable hepatocellular carcinoma with lipiodol chemoembolization: a multicenter randomized trial (Journal of Hepatology, 1998): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/s0168-8278(98)80187-6"
+  },
+  {
+   "id": "f62a001cb9",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Randomised controlled trial of doxorubicin-eluting beads vs conventional chemoembolisation for hepatocellular carcinoma (British Journal of Cancer, 2014): verbonden met 21 site-publicaties.",
+   "doi": "10.1038/bjc.2014.199"
+  },
+  {
+   "id": "a273f2a41a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Randomized controlled trial of transarterial lipiodol chemoembolization for unresectable hepatocellular carcinoma (Hepatology, 2002): verbonden met 40 site-publicaties.",
+   "doi": "10.1053/jhep.2002.33156"
+  },
+  {
+   "id": "bba8a591f4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Transarterial embolization versus symptomatic treatment in patients with advanced hepatocellular carcinoma: Results of a randomized, controlled trial in a single institution (Hepatology, 1998): verbonden met 6 site-publicaties.",
+   "doi": "10.1002/hep.510270617"
+  },
+  {
+   "id": "e0cfc2497f",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Hepatic arterial embolization in patients with unresectable hepatocellular carcinoma—A randomized controlled trial (Gastroenterology, 1988): verbonden met 8 site-publicaties.",
+   "doi": "10.1016/0016-5085(88)90436-2"
+  },
+  {
+   "id": "e60994eeb5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Advances and Emerging Techniques in Transarterial Chemoembolization for Hepatocellular Carcinoma (Cancers, 2026): verbonden met 8 site-publicaties.",
+   "doi": "10.3390/cancers18030514"
+  },
+  {
+   "id": "543ca65725",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Conversion Therapy Based on TACE/HAIC-Based Treatment to Improve the Therapeutic Effect of Initially Unresectable Hepatocellular Carcinoma (Liver Cancer, 2025): verbonden met 8 site-publicaties.",
+   "doi": "10.1159/000547725"
+  },
+  {
+   "id": "dd58a20dc8",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Advances in transarterial chemoembolization for hepatocellular carcinoma: Integration with systemic therapies and emerging treatment strategies (Cancer Pathogenesis and Therapy, 2025): verbonden met 7 site-publicaties.",
+   "doi": "10.1016/j.cpt.2025.04.004"
+  },
+  {
+   "id": "411db8f4d1",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Next‐Generation Flexible Embolic Systems: Targeted Transarterial Chemoembolization Strategies for Hepatocellular Carcinoma (Advanced Materials, 2025): verbonden met 9 site-publicaties.",
+   "doi": "10.1002/adma.202503971"
+  },
+  {
+   "id": "51c45a0259",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Transarterial Chemoembolization: A Consistent and Continuously Evolving Therapy for Hepatocellular Carcinoma (Journal of Clinical and Experimental Hepatology, 2025): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.jceh.2025.102538"
+  },
+  {
+   "id": "86cd300315",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Advances in radiation therapy for HCC: Integration with liver-directed treatments (Hepatology Communications, 2025): verbonden met 6 site-publicaties.",
+   "doi": "10.1097/hc9.0000000000000653"
+  },
+  {
+   "id": "1c82969300",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Locoregional Therapies for Hepatocellular Carcinoma with Portal Vein Tumor Thrombus (Journal of Gastrointestinal Cancer, 2025): verbonden met 7 site-publicaties.",
+   "doi": "10.1007/s12029-025-01280-2"
+  },
+  {
+   "id": "d946c28273",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Prospective Cohort Study of Transarterial Chemoembolization for Unresectable Hepatocellular Carcinoma in 8510 Patients (Gastroenterology, 2006): verbonden met 10 site-publicaties.",
+   "doi": "10.1053/j.gastro.2006.05.021"
+  },
+  {
+   "id": "07085fa3a7",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Multicenter, retrospective GUIDANCE001 study comparing transarterial chemoembolization with or without tyrosine kinase and immune checkpoint inhibitors as conversion therapy to treat unresectable hepatocellular carcinoma: Survival benefit in intermediate or advanced, but not early, stages (Hepatology, 2025): verbonden met 5 site-publicaties.",
+   "doi": "10.1097/hep.0000000000001229"
+  },
+  {
+   "id": "d8f6322391",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "A randomized trial of hepatic arterial chemoembolization in patients with unresectable hepatocellular carcinoma (Journal of Hepatology, 1990): verbonden met 5 site-publicaties.",
+   "doi": "10.1016/0168-8278(90)90110-d"
+  },
+  {
+   "id": "4e5469d53f",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "A Phase 2, Prospective, Multicenter, Single-Arm Trial of Transarterial Chemoembolization Therapy in Combination Strategy with Lenvatinib in Patients with Unresectable Intermediate-Stage Hepatocellular Carcinoma: TACTICS-L Trial (Liver Cancer, 2023): verbonden met 5 site-publicaties.",
+   "doi": "10.1159/000531377"
+  },
+  {
+   "id": "239b42ea31",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Locoregional therapies in the era of molecular and immune treatments for hepatocellular carcinoma (Nature Reviews Gastroenterology & Hepatology, 2021): verbonden met 13 site-publicaties.",
+   "doi": "10.1038/s41575-020-00395-0"
+  },
+  {
+   "id": "a77f5b8205",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Trans-arterial chemoembolization as a loco-regional inducer of immunogenic cell death in hepatocellular carcinoma: implications for immunotherapy. (Journal for ImmunoTherapy of Cancer, 2021): verbonden met 9 site-publicaties.",
+   "doi": "10.1136/jitc-2021-003311"
+  },
+  {
+   "id": "75e09a20d9",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Clinical practice of transarterial chemoembolization for hepatocellular carcinoma: consensus statement from an international expert panel of International Society of Multidisciplinary Interventional Oncology (ISMIO) (HepatoBiliary Surgery and Nutrition, 2021): verbonden met 11 site-publicaties.",
+   "doi": "10.21037/hbsn-21-260"
+  },
+  {
+   "id": "154eee7ea9",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Transcatheter Arterial Chemoembolization Plus Radiotherapy Compared With Chemoembolization Alone for Hepatocellular Carcinoma: A Systematic Review and Meta-analysis (JAMA Oncology, 2015): verbonden met 5 site-publicaties.",
+   "doi": "10.1001/jamaoncol.2015.2189"
+  },
+  {
+   "id": "820e043b41",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Complete response at first chemoembolization is still the most robust predictor for favorable outcome in hepatocellular carcinoma (Journal of Hepatology, 2015): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.jhep.2015.01.022"
+  },
+  {
+   "id": "cad9685e37",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Hepatocellular Carcinoma with Portal Vein Tumor Thrombus: Treatment with Transarterial Chemoembolization Combined with Sorafenib—A Retrospective Controlled Study (Radiology, 2014): verbonden met 6 site-publicaties.",
+   "doi": "10.1148/radiol.14131946"
+  },
+  {
+   "id": "80b0fd30df",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tace",
+   "wat": "Roles Played by Chemolipiodolization and Embolization in Chemoembolization for Hepatocellular Carcinoma: Single-Blind, Randomized Trial (JNCI Journal of the National Cancer Institute, 2012): verbonden met 5 site-publicaties.",
+   "doi": "10.1093/jnci/djs464"
+  },
+  {
+   "id": "a024030969",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Optimizing Yttrium-90 Radioembolization Dosimetry for Hepatocellular Carcinoma: A Korean Perspective (Korean Journal of Radiology, 2025): verbonden met 9 site-publicaties.",
+   "doi": "10.3348/kjr.2025.0308"
+  },
+  {
+   "id": "133131bb65",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Expert consensus on clinical trials for use of systemic therapy in patients with hepatocellular carcinoma undergoing surgical and locoregional therapies (Gut, 2026): verbonden met 5 site-publicaties.",
+   "doi": "10.1136/gutjnl-2026-339505"
+  },
+  {
+   "id": "3a7e138c45",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Interventional oncology: A primer for clinicians on the role of ablation and embolization for solid tumors (CA: A Cancer Journal for Clinicians, 2025): verbonden met 32 site-publicaties.",
+   "doi": "10.3322/caac.70051"
+  },
+  {
+   "id": "044bc0384a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Long-term outcomes of Yttrium-90 transarterial radioembolization for patients with hepatocellular carcinoma (European Journal of Nuclear Medicine and Molecular Imaging, 2025): verbonden met 7 site-publicaties.",
+   "doi": "10.1007/s00259-025-07185-3"
+  },
+  {
+   "id": "7646e52e8f",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Histopathologic outcomes of hepatocellular carcinoma treated with transarterial radioembolization with yttrium-90 resin microspheres (European Journal of Nuclear Medicine and Molecular Imaging, 2025): verbonden met 7 site-publicaties.",
+   "doi": "10.1007/s00259-025-07471-0"
+  },
+  {
+   "id": "bb737964ff",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Yttrium-90 glass microsphere radioembolization as frontline treatment for hepatocellular carcinoma with localized portal vein invasion (European Radiology, 2025): verbonden met 11 site-publicaties.",
+   "doi": "10.1007/s00330-025-11882-w"
+  },
+  {
+   "id": "5cb4b774d5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Hydrogel-based tumor embolization and synergistic therapeutic strategies (Bioactive Materials, 2025): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.bioactmat.2025.12.031"
+  },
+  {
+   "id": "fc59a7d831",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Yttrium-90 combination therapies in hepatocellular carcinoma: current evidence and future directions (Hepatoma Research, 2026): verbonden met 6 site-publicaties.",
+   "doi": "10.20517/2394-5079.2025.70"
+  },
+  {
+   "id": "b21cc190fc",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Evolution of embolization microspheres from physical occlusion to theranostic modulation in hepatocellular carcinoma treatment (EngMedicine, 2026): verbonden met 9 site-publicaties.",
+   "doi": "10.1016/j.engmed.2026.100136"
+  },
+  {
+   "id": "00446192cd",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carcinoma: confirmatory multicenter analysis in 45 explants (European Journal of Nuclear Medicine and Molecular Imaging, 2020): verbonden met 13 site-publicaties.",
+   "doi": "10.1007/s00259-020-04976-8"
+  },
+  {
+   "id": "4ff679430a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "International recommendations for personalised selective internal radiation therapy of primary and metastatic liver diseases with yttrium-90 resin microspheres (European Journal of Nuclear Medicine and Molecular Imaging, 2021): verbonden met 10 site-publicaties.",
+   "doi": "10.1007/s00259-020-05163-5"
+  },
+  {
+   "id": "7e563b5d30",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Immune activation underlies a sustained clinical response to Yttrium-90 radioembolisation in hepatocellular carcinoma (Gut, 2018): verbonden met 7 site-publicaties.",
+   "doi": "10.1136/gutjnl-2017-315485"
+  },
+  {
+   "id": "88f65c0a3d",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "hcc-tare",
+   "wat": "Increased Quality of Life Among Hepatocellular Carcinoma Patients Treated With Radioembolization, Compared With Chemoembolization (Clinical Gastroenterology and Hepatology, 2013): verbonden met 10 site-publicaties.",
+   "doi": "10.1016/j.cgh.2013.04.028"
+  },
+  {
+   "id": "012b27bed5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "histotripsie",
+   "wat": "Histotripsy of Liver Tumors: Patient Selection, Ethical Discussions, and How We Do It (Cancers, 2025): verbonden met 8 site-publicaties.",
+   "doi": "10.3390/cancers17071100"
+  },
+  {
+   "id": "e52c1b1377",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "histotripsie",
+   "wat": "The first full year of histotripsy for liver tumors: Local tumor control and preliminary oncologic efficacy (Surgery, 2025): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.surg.2025.109898"
+  },
+  {
+   "id": "284a3e89b5",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "histotripsie",
+   "wat": "Stereotactic body radiotherapy vs. TACE or RFA as a bridge to transplant in patients with hepatocellular carcinoma. An intention-to-treat analysis (Journal of Hepatology, 2017): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.jhep.2017.02.022"
+  },
+  {
+   "id": "a71b63bfbf",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ire-pancreas",
+   "wat": "Novel Combination of Irreversible Electroporation and Allogenic Chimeric Antigen Receptor T-Cell Therapy Synergizes Therapeutic Outcomes in a Preclinical Human Pancreatic Cancer Mouse Model (Research, 2026): verbonden met 6 site-publicaties.",
+   "doi": "10.34133/research.1105"
+  },
+  {
+   "id": "61e5abed3d",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "ire-pancreas",
+   "wat": "Safety and Feasibility of Irreversible Electroporation (IRE) in Patients with Locally Advanced Pancreatic Cancer: Results of a Prospective Study (Digestive Surgery, 2015): verbonden met 9 site-publicaties.",
+   "doi": "10.1159/000375323"
+  },
+  {
+   "id": "f7644f74ca",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "long-ablatie",
+   "wat": "Stereotactic ablative radiotherapy versus lobectomy for operable stage I non-small-cell lung cancer: a pooled analysis of two randomised trials (The Lancet Oncology, 2015): verbonden met 5 site-publicaties.",
+   "doi": "10.1016/s1470-2045(15)70168-3"
+  },
+  {
+   "id": "f8e585df18",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "long-ablatie",
+   "wat": "Percutaneous microwave ablation of stage I medically inoperable non‐small cell lung cancer: Clinical evaluation of 47 cases (Journal of Surgical Oncology, 2014): verbonden met 8 site-publicaties.",
+   "doi": "10.1002/jso.23701"
+  },
+  {
+   "id": "bdfd2a3447",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "long-ablatie",
+   "wat": "Percutaneous Cryoablation for the Treatment of Medically Inoperable Stage I Non-Small Cell Lung Cancer (PLoS ONE, 2012): verbonden met 6 site-publicaties.",
+   "doi": "10.1371/journal.pone.0033223"
+  },
+  {
+   "id": "17e2f3750a",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "net-embolisatie",
+   "wat": "Phase II Study of Chemoembolization With Drug-Eluting Beads in Patients With Hepatic Neuroendocrine Metastases: High Incidence of Biliary Injury (CardioVascular and Interventional Radiology, 2012): verbonden met 6 site-publicaties.",
+   "doi": "10.1007/s00270-012-0424-y"
+  },
+  {
+   "id": "404876d148",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "net-embolisatie",
+   "wat": "Role of Interventional Oncology in the Management of Neuroendocrine Tumors: 2026 Update (Current Oncology Reports, 2026): verbonden met 5 site-publicaties.",
+   "doi": "10.1007/s11912-026-01822-2"
+  },
+  {
+   "id": "39d2c71274",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "net-embolisatie",
+   "wat": "Transarterial embolization (TAE) is equally effective and slightly safer than transarterial chemoembolization (TACE) to manage liver metastases in neuroendocrine tumors (Endocrine, 2014): verbonden met 9 site-publicaties.",
+   "doi": "10.1007/s12020-013-0130-9"
+  },
+  {
+   "id": "ec68fe1ddb",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "net-embolisatie",
+   "wat": "Role of hepatic intra-arterial therapies in metastatic neuroendocrine tumours (NET): guidelines from the NET-Liver-Metastases Consensus Conference (HPB, 2014): verbonden met 9 site-publicaties.",
+   "doi": "10.1111/hpb.12326"
+  },
+  {
+   "id": "b42c984fc4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "neurolyse",
+   "wat": "Three Posterior Percutaneous Celiac Plexus Block Techniques A Prospective, Randomized Study in 61 Patients with Pancreatic Cancer Pain (Anesthesiology, 1992): verbonden met 6 site-publicaties.",
+   "doi": "10.1097/00000542-199204000-00008"
+  },
+  {
+   "id": "342f830550",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "pve",
+   "wat": "Kinetic Growth Rate after Portal Vein Embolization Predicts Posthepatectomy Outcomes: Toward Zero Liver-Related Mortality in Patients with Colorectal Liver Metastases and Small Future Liver Remnant (Journal of the American College of Surgeons, 2012): verbonden met 7 site-publicaties.",
+   "doi": "10.1016/j.jamcollsurg.2012.10.018"
+  },
+  {
+   "id": "e624416bf4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Stereotactic ablative body radiotherapy for primary kidney cancer (TROG 15.03 FASTRACK II): a non-randomised phase 2 trial (The Lancet Oncology, 2024): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/s1470-2045(24)00020-2"
+  },
+  {
+   "id": "1f60b21763",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Current use of percutaneous ablation in renal tumors: an analysis of the registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (European Radiology, 2025): verbonden met 6 site-publicaties.",
+   "doi": "10.1007/s00330-024-11343-w"
+  },
+  {
+   "id": "3fb4266db8",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "5-year outcomes after stereotactic ablative body radiotherapy for primary renal cell carcinoma: an individual patient data meta-analysis from IROCK (the International Radiosurgery Consortium of the Kidney) (The Lancet Oncology, 2022): verbonden met 7 site-publicaties.",
+   "doi": "10.1016/s1470-2045(22)00656-8"
+  },
+  {
+   "id": "91049c5e40",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Precision oncology: The role of minimally-invasive ablation therapy in the management of solid organ tumors (World Journal of Radiology, 2025): verbonden met 11 site-publicaties.",
+   "doi": "10.4329/wjr.v17.i1.98618"
+  },
+  {
+   "id": "d52aa609cb",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Image-guided Cryoablation for Sporadic Renal Cell Carcinoma: Three- and 5-year Outcomes in 220 Patients with Biopsy-proven Renal Cell Carcinoma (Radiology, 2018): verbonden met 7 site-publicaties.",
+   "doi": "10.1148/radiol.2018180249"
+  },
+  {
+   "id": "dcc0f63ac9",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Cryoablation versus Partial Nephrectomy for Clinical T1b Renal Tumors: A Matched Group Comparative Analysis (European Urology, 2016): verbonden met 9 site-publicaties.",
+   "doi": "10.1016/j.eururo.2016.08.039"
+  },
+  {
+   "id": "830747c4ff",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Cryoablation for Small Renal Masses: Selection Criteria, Complications, and Functional and Oncologic Results (European Urology, 2015): verbonden met 8 site-publicaties.",
+   "doi": "10.1016/j.eururo.2015.03.027"
+  },
+  {
+   "id": "7d561ccc87",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Percutaneous Cryoablation of Stage T1b Renal Cell Carcinoma: Technique Considerations, Safety, and Local Tumor Control (Journal of Vascular and Interventional Radiology, 2015): verbonden met 7 site-publicaties.",
+   "doi": "10.1016/j.jvir.2015.02.010"
+  },
+  {
+   "id": "b5cfb7d3e4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "rcc-ablatie",
+   "wat": "Image-Guided Tumor Ablation: Standardization of Terminology and Reporting Criteria—A 10-Year Update: Supplement to the Consensus Document (Journal of Vascular and Interventional Radiology, 2014): verbonden met 7 site-publicaties.",
+   "doi": "10.1016/j.jvir.2014.09.005"
+  },
+  {
+   "id": "487d3fbb4b",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "2024 International Expert Consensus on US-guided Thermal Ablation for T1N0M0 Papillary Thyroid Cancer (Radiology, 2025): verbonden met 10 site-publicaties.",
+   "doi": "10.1148/radiol.240347"
+  },
+  {
+   "id": "8dc5f35284",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "Efficacy and Safety of Thermal Ablation for Treatment of Solitary T1N0M0 Papillary Thyroid Carcinoma: A Multicenter Retrospective Study (Radiology, 2021): verbonden met 13 site-publicaties.",
+   "doi": "10.1148/radiol.2021202735"
+  },
+  {
+   "id": "d622d75554",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "European Thyroid Association and Cardiovascular and Interventional Radiological Society of Europe 2021 Clinical Practice Guideline for the Use of Minimally Invasive Treatments in Malignant Thyroid Lesions (European Thyroid Journal, 2021): verbonden met 7 site-publicaties.",
+   "doi": "10.1159/000516469"
+  },
+  {
+   "id": "9f4483d0da",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "Radiofrequency ablation and related ultrasound‐guided ablation technologies for treatment of benign and malignant thyroid disease: An international multidisciplinary consensus statement of the American Head and Neck Society Endocrine Surgery Section with the Asia Pacific Society of Thyroid Surgery, Associazione Medici Endocrinologi, British Association of Endocrine and Thyroid Surgeons, European Thyroid Association, Italian Society of Endocrine Surgery Units, Korean Society of Thyroid Radiology, Latin American Thyroid Society, and Thyroid Nodules Therapies Association (Head & Neck, 2021): verbonden met 8 site-publicaties.",
+   "doi": "10.1002/hed.26960"
+  },
+  {
+   "id": "7cab092b8c",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "Long-Term Follow-Up Results of Ultrasound-Guided Radiofrequency Ablation for Low-Risk Papillary Thyroid Microcarcinoma: More Than 5-Year Follow-Up for 84 Tumors (Thyroid, 2020): verbonden met 6 site-publicaties.",
+   "doi": "10.1089/thy.2020.0106"
+  },
+  {
+   "id": "ee6faf0906",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "Thermal ablation of tumours: biological mechanisms and advances in therapy (Nature reviews. Cancer, 2014): verbonden met 15 site-publicaties.",
+   "doi": "10.1038/nrc3672"
+  },
+  {
+   "id": "ddcda07057",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "thyroid-ablatie",
+   "wat": "Efficacy and safety of radiofrequency ablation for treating locoregional recurrence from papillary thyroid cancer (European Radiology, 2014): verbonden met 6 site-publicaties.",
+   "doi": "10.1007/s00330-014-3405-5"
+  },
+  {
+   "id": "330350b501",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "vcs-stent",
+   "wat": "Steroids, Radiotherapy, Chemotherapy and Stents for Superior Vena Caval Obstruction in Carcinoma of the Bronchus: a Systematic Review (Clinical Oncology, 2002): verbonden met 7 site-publicaties.",
+   "doi": "10.1053/clon.2002.0095"
+  },
+  {
+   "id": "66249f1ef4",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "wervel-ablatie",
+   "wat": "Percutaneous image-guided cryoablation: current applications and results in the oncologic field (Medical Oncology, 2016): verbonden met 7 site-publicaties.",
+   "doi": "10.1007/s12032-016-0848-3"
+  },
+  {
+   "id": "519d1ef6ed",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "wervel-ablatie",
+   "wat": "Radiofrequency ablation and vertebral augmentation for palliation of painful spinal metastases (Journal of Neuro-Oncology, 2015): verbonden met 8 site-publicaties.",
+   "doi": "10.1007/s11060-015-1813-2"
+  },
+  {
+   "id": "962ab9a8fc",
+   "prioriteit": 2,
+   "soort": "kandidaat",
+   "kaart": "wervel-ablatie",
+   "wat": "Microwave Thermal Ablation of Spinal Metastatic Bone Tumors (Journal of Vascular and Interventional Radiology, 2014): verbonden met 6 site-publicaties.",
+   "doi": "10.1016/j.jvir.2014.06.007"
   },
   {
    "id": "9a6556fd8d",
@@ -1138,7 +2317,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "pubmed.ncbi.nlm.nih.gov/35830244",
-    "gelijkenis": 0.466
+    "gelijkenis": 0.483
    }
   },
   {
@@ -1251,16 +2430,6 @@
    "lijkt_op": null
   },
   {
-   "id": "e4370a68cb",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "bc-cryo",
-   "wat": "Advances in locoregional surgical treatment of de-novo stage IV breast cancer: a review (Frontiers in Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.1831950",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "5d7ffef06e",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1344,6 +2513,22 @@
    "lijkt_op": null
   },
   {
+   "id": "cef687e212",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bc-lever",
+   "wat": "Advancements in selective internal radiotherapy: Efficacy, safety, and future directions. (J Cancer Res Ther): citeert 13 publicaties van de site.",
+   "doi": "10.4103/jcrt.jcrt_707_25",
+   "raakt": [
+    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
+    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
+    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
+    "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
+    "Impact of combined selective internal radiation therapy and sorafenib "
+   ],
+   "lijkt_op": null
+  },
+  {
    "id": "baac78947a",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1366,7 +2551,7 @@
    ],
    "lijkt_op": {
     "publicatie": "mdpi.com/2072-6694/18/12/1997",
-    "gelijkenis": 0.542
+    "gelijkenis": 0.536
    }
   },
   {
@@ -1415,6 +2600,20 @@
    "lijkt_op": null
   },
   {
+   "id": "f57dd0c64b",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "bot-ablatie",
+   "wat": "Evolving role of cryoablation and cryoneurolysis for interventional pain management (European Radiology): citeert 3 publicaties van de site.",
+   "doi": "10.1007/s00330-026-13035-z",
+   "raakt": [
+    "Percutaneous image-guided cryoablation of painful metastases involving",
+    "Treatment of Solitary Painful Osseous Metastases with Radiotherapy, Cr",
+    "Radiofrequency Ablation and Cryoablation in Treating Painful Bone Meta"
+   ],
+   "lijkt_op": null
+  },
+  {
    "id": "be0c5cbce6",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1444,10 +2643,10 @@
    "lijkt_op": null
   },
   {
-   "id": "cad293d1f6",
+   "id": "452a394078",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
-   "kaart": "bot-ablatie",
+   "kaart": "bot-consolidatie",
    "wat": "Image-guided Percutaneous Osteosynthesis: Beyond the Limits. (Semin Musculoskelet Radiol): citeert 3 publicaties van de site.",
    "doi": "10.1055/a-2725-0345",
    "raakt": [
@@ -1458,18 +2657,16 @@
    "lijkt_op": null
   },
   {
-   "id": "05a03e7ccd",
+   "id": "fe3e684015",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "bot-consolidatie",
-   "wat": "Spine interventional oncology: An illustrated review of minimally invasive techniques. (Neurochirurgie): citeert 10 publicaties van de site.",
-   "doi": "10.1016/j.neuchi.2026.101884",
+   "wat": "Safety of image-guided percutaneous osteosynthesis: A six-year cohort study. (Diagn Interv Imaging): citeert 3 publicaties van de site.",
+   "doi": "10.1016/j.diii.2026.12.003",
    "raakt": [
-    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Systematic ",
-    "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic",
-    "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
-    "Radiofrequency Ablation Provides Rapid and Durable Pain Relief for the"
+    "Image-guided Percutaneous Fixation with Internal Cemented Screws of Im",
+    "Fluoroscopy and Cone-Beam CT-guided Fixation by Internal Cemented Scre",
+    "Restoring mobility: roles of percutaneous consolidation for pelvic rin"
    ],
    "lijkt_op": null
   },
@@ -1498,22 +2695,6 @@
     "Thermal ablation in the treatment of intrahepatic cholangiocarcinoma: ",
     "Efficacy of microwave ablation for intrahepatic cholangiocarcinoma: a ",
     "Intrahepatic Cholangiocarcinoma and Thermal Ablation: Long-term Result"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "595a6eade9",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-arterieel",
-   "wat": "Advancements in selective internal radiotherapy: Efficacy, safety, and future directions. (J Cancer Res Ther): citeert 13 publicaties van de site.",
-   "doi": "10.4103/jcrt.jcrt_707_25",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
-    "Impact of combined selective internal radiation therapy and sorafenib "
    ],
    "lijkt_op": null
   },
@@ -1592,22 +2773,6 @@
    "lijkt_op": null
   },
   {
-   "id": "3320f1142a",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-arterieel",
-   "wat": "The effect of prior transarterial chemoembolization on response to immune checkpoint inhibitor treatment in patients with hepatocellular carcinoma. (Clin Mol Hepatol): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.3350/cmh.2026.0298",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
-   ],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.3389/fonc.2025.1385304",
-    "gelijkenis": 0.482
-   }
-  },
-  {
    "id": "90b006f23d",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1664,7 +2829,7 @@
    ],
    "lijkt_op": {
     "publicatie": "link.springer.com/article/10.1007/s00270-026-04461-z",
-    "gelijkenis": 0.471
+    "gelijkenis": 0.476
    }
   },
   {
@@ -1684,16 +2849,6 @@
    "kaart": "cca-biliair",
    "wat": "Self-expandable metallic versus plastic biliary stents in malignant biliary obstruction: A systematic review and meta-analysis. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
    "doi": "10.1200/jco.2026.44.16_suppl.e16248",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "bf6c77b25c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "505eP Endoscopic radiofrequency ablation combined with gemcitabine, cisplatin, and durvalumab, in advanced biliary tract cancer: A multicenter, prospective, phase II trial (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.08.594",
    "raakt": [],
    "lijkt_op": null
   },
@@ -1772,6 +2927,20 @@
    "lijkt_op": null
   },
   {
+   "id": "cb86f6685e",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "crc-tare",
+   "wat": "Yttrium-90 radioembolization treatment of metastatic thyroid carcinoma to the liver: a 3-case series. (JCEM Case Rep): citeert 3 publicaties van de site.",
+   "doi": "10.1210/jcemcr/luag060",
+   "raakt": [
+    "Personalised versus standard dosimetry approach of selective internal ",
+    "First-line selective internal radiotherapy plus chemotherapy versus ch",
+    "Radiation Segmentectomy for the Treatment of Hepatocellular Carcinoma:"
+   ],
+   "lijkt_op": null
+  },
+  {
    "id": "846c99689d",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1800,32 +2969,6 @@
    "lijkt_op": null
   },
   {
-   "id": "711be18360",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Efficacy and Safety of Yttrium-90 Microsphere Selective Internal Radiation Therapy Combined with Fruquintinib as Second-line and Beyond Treatment for Metastatic Colorectal Cancer Dominated by Liver Metastases (HPB): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hpb.2026.08.541",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.ctrv.2016.09.007",
-    "gelijkenis": 0.474
-   }
-  },
-  {
-   "id": "55f761ef9e",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Real-world Efficacy of Yttrium-90 Selective Internal Radiation Therapy in Patients with Colorectal Liver Metastases (HPB): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hpb.2026.08.514",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.ctrv.2016.09.007",
-    "gelijkenis": 0.463
-   }
-  },
-  {
    "id": "b9c072234e",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1852,20 +2995,6 @@
     "Cryoablation in Extra-Abdominal Desmoid Tumors: A 10-Year Experience i",
     "Percutaneous cryoablation for the treatment of extra-abdominal desmoid",
     "Percutaneous Cryoablation Provides Disease Control for Extra-Abdominal"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "2324c88596",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "desmoid-cryo",
-   "wat": "Evolving role of cryoablation and cryoneurolysis for interventional pain management (European Radiology): citeert 3 publicaties van de site.",
-   "doi": "10.1007/s00330-026-13035-z",
-   "raakt": [
-    "Percutaneous image-guided cryoablation of painful metastases involving",
-    "Treatment of Solitary Painful Osseous Metastases with Radiotherapy, Cr",
-    "Radiofrequency Ablation and Cryoablation in Treating Painful Bone Meta"
    ],
    "lijkt_op": null
   },
@@ -1940,16 +3069,6 @@
    "lijkt_op": null
   },
   {
-   "id": "5786bc5456",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect",
-   "wat": "Bleomycin-induced pulmonary toxicity: A systematic review and meta-analysis of incidence and risk factors. (Crit Rev Oncol Hematol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.critrevonc.2026.105685",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "6b0c0996f4",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1963,16 +3082,6 @@
     "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bo",
     "Electrochemotherapy in the Treatment of Bone Metastases: A Narrative R"
    ],
-   "lijkt_op": null
-  },
-  {
-   "id": "8cf846c7cf",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect-wervel",
-   "wat": "Spinal cord protection by epidural separation during vertebral cryoablation for metastatic spine disease: A proof-of-concept preclinical study. (Brain Spine): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.bas.2026.105975",
-   "raakt": [],
    "lijkt_op": null
   },
   {
@@ -2053,21 +3162,6 @@
    "wat": "Transarterial Therapies Combined with Immune Checkpoint Inhibitor-Based Regimens for Unresectable Hepatocellular Carcinoma: An Evidence-Stratified, Phenotype-Matched Narrative Review (Journal of Hepatocellular Carcinoma): gerandomiseerd of meta-analyse.",
    "doi": "10.2147/jhc.s642925",
    "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "1ffc24d23a",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Transforming the treatment landscape for unresectable hepatocellular carcinoma: A perspective on transarterial chemoembolization-anchored triple-combination therapy. (Hepatobiliary Pancreat Dis Int): citeert 4 publicaties van de site.",
-   "doi": "10.1016/j.hbpd.2026.07.011",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
    "lijkt_op": null
   },
   {
@@ -2153,43 +3247,18 @@
    "lijkt_op": null
   },
   {
-   "id": "2756d8f74a",
+   "id": "61cbdcaba8",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "haic-hcc",
-   "wat": "Yttrium-90 Resin Microspheres for Large Hepatocellular Carcinoma with Portal Vein Tumor Thrombosis: Efficacy and Safety in a Chinese Cohort (HPB): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hpb.2026.08.756",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.hpb.2017.04.016",
-    "gelijkenis": 0.52
-   }
-  },
-  {
-   "id": "8803d69c85",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Combining Hepatic Arterial Interventional Therapies with Lenvatinib and Programmed Cell Death-1 Inhibitors for Hepatocellular Carcinoma with Portal Vein Tumor Thrombosis (HPB): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hpb.2026.08.200",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.hpb.2017.04.016",
-    "gelijkenis": 0.477
-   }
-  },
-  {
-   "id": "a74067bdd5",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "370P Triplet therapy with tyrosine kinase inhibitors, immune checkpoint inhibitors, and TACE in hepatocellular carcinoma: A systematic synthesis of clinical evidence and alignment with emerging trials (Annals of Oncology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.annonc.2025.10.196",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1007/s00270-024-03724-x",
-    "gelijkenis": 0.509
-   }
+   "wat": "Efficacy and safety of transarterial chemoembolization combined with sintilimab and bevacizumab in hepatocellular carcinoma (Frontiers in Oncology): citeert 3 publicaties van de site.",
+   "doi": "10.3389/fonc.2025.1739249",
+   "raakt": [
+    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
+    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
+    "Sorafenib in combination with transarterial chemoembolisation in patie"
+   ],
+   "lijkt_op": null
   },
   {
    "id": "8a7220e7e6",
@@ -2223,7 +3292,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "doi.org/10.3350/cmh.2026.0535",
-    "gelijkenis": 0.523
+    "gelijkenis": 0.493
    }
   },
   {
@@ -2231,13 +3300,10 @@
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "hcc-ablatie",
-   "wat": "GS-006 Stereotactic body radiotherapy versus radiofrequency ablation for small (≤3 cm) hepatocellular carcinoma (STEREO): a randomized, non-inferiority, phase 3 trial (Journal of Hepatology): gerandomiseerd of meta-analyse, lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
+   "wat": "GS-006 Stereotactic body radiotherapy versus radiofrequency ablation for small (≤3 cm) hepatocellular carcinoma (STEREO): a randomized, non-inferiority, phase 3 trial (Journal of Hepatology): gerandomiseerd of meta-analyse.",
    "doi": "10.1016/s0168-8278(26)00298-9",
    "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1200/jco.2015.61.4925",
-    "gelijkenis": 0.477
-   }
+   "lijkt_op": null
   },
   {
    "id": "c6b47f246a",
@@ -2263,6 +3329,20 @@
    "lijkt_op": null
   },
   {
+   "id": "89038db645",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "Hepatocellular Carcinoma Guidelines: Convergence, Divergence and Clinical Implications. (Liver Int): citeert 3 publicaties van de site.",
+   "doi": "10.1111/liv.70989",
+   "raakt": [
+    "Personalised versus standard dosimetry approach of selective internal ",
+    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
+    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
+   ],
+   "lijkt_op": null
+  },
+  {
    "id": "b91700fe90",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2274,6 +3354,21 @@
     "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
     "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
     "Arterial embolisation or chemoembolisation versus symptomatic treatmen"
+   ],
+   "lijkt_op": null
+  },
+  {
+   "id": "c361e57980",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "Transforming the treatment landscape for unresectable hepatocellular carcinoma: A perspective on transarterial chemoembolization-anchored triple-combination therapy. (Hepatobiliary Pancreat Dis Int): citeert 4 publicaties van de site.",
+   "doi": "10.1016/j.hbpd.2026.07.011",
+   "raakt": [
+    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
+    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
+    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
+    "Randomised, multicentre prospective trial of transarterial chemoemboli"
    ],
    "lijkt_op": null
   },
@@ -2406,19 +3501,6 @@
    "lijkt_op": null
   },
   {
-   "id": "d40b741f6f",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Abstract No. 19 Should Transarterial Chemoembolization Be Applied with Systemic Therapy for Hepatocellular Carcinoma with Hepatic Vein And/or Inferior Vena Cava Tumor Thrombus (CHANCE2505)?: A Multicenter Study (Journal of Vascular and Interventional Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.jvir.2026.108023",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1097/js9.0000000000004144",
-    "gelijkenis": 0.538
-   }
-  },
-  {
    "id": "5cff052a56",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2431,12 +3513,12 @@
    "lijkt_op": null
   },
   {
-   "id": "de64685fe7",
+   "id": "b9547cc52b",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "hcc-tace",
-   "wat": "Hepatocellular carcinoma in non-cirrhotic liver: a prospective Spanish multicenter study. (Rev Esp Enferm Dig): gerandomiseerd of meta-analyse.",
-   "doi": "10.17235/reed.2025.11674/2025",
+   "wat": "Survival Benefit of Atezolizumab plus Bevacizumab with Transcatheter Arterial Chemoembolization for Unresectable Hepatocellular Carcinoma: A Multicenter Retrospective Study (Liver Cancer): gerandomiseerd of meta-analyse.",
+   "doi": "10.1159/lic/admag030",
    "raakt": [],
    "lijkt_op": null
   },
@@ -2464,6 +3546,34 @@
    "lijkt_op": null
   },
   {
+   "id": "45553db08a",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "Advances and Emerging Techniques in Transarterial Chemoembolization for Hepatocellular Carcinoma (Cancers): citeert 4 publicaties van de site, lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
+   "doi": "10.3390/cancers18030514",
+   "raakt": [
+    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
+    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
+    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
+    "Arterial embolisation or chemoembolisation versus symptomatic treatmen"
+   ],
+   "lijkt_op": {
+    "publicatie": "mdpi.com/2072-6694/17/9/1494",
+    "gelijkenis": 0.529
+   }
+  },
+  {
+   "id": "9edd61e63f",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "Yttrium-90 SIRT plus atezolizumab/bevacizumab in unresectable huge HCC (>10 cm): A multicenter retrospective study. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
+   "doi": "10.1200/jco.2026.44.16_suppl.4144",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
    "id": "9c56503f31",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2480,16 +3590,6 @@
    "kaart": "hcc-tace",
    "wat": "Fatty Acid Degradation (FAD) Subtype-Informed Treatment Allocation in Unresectable Hepatocellular Carcinoma (FAD-HCC-01): Protocol for a Prospective Multicentre Proof-of-Concept Study. (J Hepatocell Carcinoma): gerandomiseerd of meta-analyse.",
    "doi": "10.2147/jhc.s608436",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "80ac5c6c92",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "468eP Efficacy of transarterial chemoembolization with and without apatinib in patients with unresectable hepatocellular carcinoma: A systematic review and meta-analysis (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2025.10.294",
    "raakt": [],
    "lijkt_op": null
   },
@@ -2518,20 +3618,6 @@
    "lijkt_op": null
   },
   {
-   "id": "c4aa82af27",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Efficacy and safety of transarterial chemoembolization combined with sintilimab and bevacizumab in hepatocellular carcinoma (Frontiers in Oncology): citeert 3 publicaties van de site.",
-   "doi": "10.3389/fonc.2025.1739249",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Sorafenib in combination with transarterial chemoembolisation in patie"
-   ],
-   "lijkt_op": null
-  },
-  {
    "id": "2dd02de942",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2555,7 +3641,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "link.springer.com/article/10.1245/s10434-026-20226-x",
-    "gelijkenis": 0.583
+    "gelijkenis": 0.584
    }
   },
   {
@@ -2585,20 +3671,6 @@
     "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
     "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
     "Yttrium-90 radioembolization is associated with a lower risk of liver "
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "34c1d023da",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Hepatocellular Carcinoma Guidelines: Convergence, Divergence and Clinical Implications. (Liver Int): citeert 3 publicaties van de site.",
-   "doi": "10.1111/liv.70989",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
    ],
    "lijkt_op": null
   },
@@ -2846,50 +3918,12 @@
    "lijkt_op": null
   },
   {
-   "id": "88c32ab4a9",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Survival Benefit of Atezolizumab plus Bevacizumab with Transcatheter Arterial Chemoembolization for Unresectable Hepatocellular Carcinoma: A Multicenter Retrospective Study (Liver Cancer): gerandomiseerd of meta-analyse.",
-   "doi": "10.1159/lic/admag030",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "1701754af1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Advances and Emerging Techniques in Transarterial Chemoembolization for Hepatocellular Carcinoma (Cancers): citeert 4 publicaties van de site, lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.3390/cancers18030514",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Arterial embolisation or chemoembolisation versus symptomatic treatmen"
-   ],
-   "lijkt_op": {
-    "publicatie": "mdpi.com/2072-6694/17/9/1494",
-    "gelijkenis": 0.537
-   }
-  },
-  {
    "id": "bb17b8c747",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "hcc-tare",
    "wat": "Phase I/II, first-in-human study of yttrium-90 carbon microspheres in patients with unresectable hepatocellular carcinoma: Safety and early efficacy profiles. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
    "doi": "10.1200/jco.2026.44.16_suppl.4169",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "db7684b812",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Yttrium-90 SIRT plus atezolizumab/bevacizumab in unresectable huge HCC (>10 cm): A multicenter retrospective study. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.4144",
    "raakt": [],
    "lijkt_op": null
   },
@@ -2994,21 +4028,8 @@
     "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
    ],
    "lijkt_op": {
-    "publicatie": "doi.org/10.1245/s10434-012-2736-1",
-    "gelijkenis": 0.712
-   }
-  },
-  {
-   "id": "a103288993",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Imaging after Irreversible Electroporation in Locally Advanced Pancreatic Carcinoma: CT and MRI Findings with Contrast Enhancement (HPB): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hpb.2026.08.276",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1245/s10434-012-2736-1",
-    "gelijkenis": 0.455
+    "publicatie": "pubmed.ncbi.nlm.nih.gov/42425450",
+    "gelijkenis": 0.608
    }
   },
   {
@@ -3058,6 +4079,19 @@
    "doi": "10.1016/j.esmorc.2026.100548",
    "raakt": [],
    "lijkt_op": null
+  },
+  {
+   "id": "7602dc8a09",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "leverperfusie",
+   "wat": "2102P Sequential isolated hepatic perfusion and immune checkpoint inhibitors in the first-line treatment of metastatic uveal melanoma: Observational study results (Annals of Oncology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
+   "doi": "10.1016/j.annonc.2026.08.2393",
+   "raakt": [],
+   "lijkt_op": {
+    "publicatie": "mdpi.com/2072-6694/13/18/4726",
+    "gelijkenis": 0.457
+   }
   },
   {
    "id": "7e9a234407",
@@ -3442,20 +4476,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.864
-   }
-  },
-  {
-   "id": "b313aa95e1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "A0678 10-year oncological outcomes following focal HIFU and cryotherapy for treatment of non-metastatic prostate cancer: An analysis of 3471 patients from the prospective HEAT and ICE registries (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/s0302-2838(26)00729-3",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.723
+    "gelijkenis": 0.478
    }
   },
   {
@@ -3468,7 +4489,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.969
+    "gelijkenis": 0.536
    }
   },
   {
@@ -3481,7 +4502,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.89
+    "gelijkenis": 0.486
    }
   },
   {
@@ -3494,20 +4515,7 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.89
-   }
-  },
-  {
-   "id": "7618f79f04",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Oncological and functional outcomes of focal irreversible electroporation for localised prostate cancer: a single institution series of 171 cases. (Prostate Cancer Prostatic Dis): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1038/s41391-026-01148-x",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.21037/tau-2025-678",
-    "gelijkenis": 0.474
+    "gelijkenis": 0.486
    }
   },
   {
@@ -3519,58 +4527,6 @@
    "doi": "10.3390/cancers18132025",
    "raakt": [],
    "lijkt_op": null
-  },
-  {
-   "id": "da55c718fc",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Image-fusion-guided focal irreversible electroporation for prostate cancer: Step-by-step technique. (BJUI Compass): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1002/bco2.70266",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.21037/tau-2025-678",
-    "gelijkenis": 0.651
-   }
-  },
-  {
-   "id": "58d84219cd",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "One-year follow-up after US-guided transperineal focal laser ablation of localized prostate cancer: worldwide registry study. (Minerva Urol Nephrol): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.23736/s2724-6051.26.07515-4",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1148/radiol.251658",
-    "gelijkenis": 1.0
-   }
-  },
-  {
-   "id": "68ee1db9cf",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "A0690 Hemigland cryoablation versus HIFU for localized prostate cancer: A propensity-weighted 2-yrs comparison of functional and oncologic outcomes from a single tertiary-care center (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/s0302-2838(26)00741-4",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1007/s00345-026-06378-1",
-    "gelijkenis": 0.658
-   }
-  },
-  {
-   "id": "f3930db10a",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "A0686 ProFocal™ cooled focal laser ablation for localised prostate cancer: 12-month outcomes from the PFLT-PC trial (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/s0302-2838(26)00737-2",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.21037/tau-2025-678",
-    "gelijkenis": 0.526
-   }
   },
   {
    "id": "06ece71239",
@@ -3802,36 +4758,12 @@
    "lijkt_op": null
   },
   {
-   "id": "79b4b8dd66",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Yttrium-90 radioembolization treatment of metastatic thyroid carcinoma to the liver: a 3-case series. (JCEM Case Rep): citeert 3 publicaties van de site.",
-   "doi": "10.1210/jcemcr/luag060",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "First-line selective internal radiotherapy plus chemotherapy versus ch",
-    "Radiation Segmentectomy for the Treatment of Hepatocellular Carcinoma:"
-   ],
-   "lijkt_op": null
-  },
-  {
    "id": "0d17f532f1",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "thyroid-ablatie",
    "wat": "Active Surveillance for Locoregional Recurrent Differentiated Thyroid Cancer: A Systematic Review and Meta-Analysis (Thyroid®): gerandomiseerd of meta-analyse.",
    "doi": "10.1177/10507256251412323",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "8ed871a3a1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Persistent Primary Hyperparathyroidism After Parathyroidectomy: Mechanisms of Failure, Precision Re-Localization, and Reoperative Management. (Biomedicines): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/biomedicines14112628",
    "raakt": [],
    "lijkt_op": null
   },
@@ -3856,22 +4788,28 @@
    "lijkt_op": null
   },
   {
+   "id": "cbc27d926e",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "thyroid-ablatie",
+   "wat": "Letter to the Editor: Microwave ablation versus surgical resection for unifocal T1aN0M0 papillary thyroid carcinoma—a 10-year follow-up study (European Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
+   "doi": "10.1007/s00330-026-12963-0",
+   "raakt": [
+    "Long-Term Outcomes and Risk Factors of Radiofrequency Ablation for T1N",
+    "Microwave ablation versus surgical resection for unifocal T1aN0M0 papi"
+   ],
+   "lijkt_op": {
+    "publicatie": "link.springer.com/article/10.1007/s00330-026-12724-z",
+    "gelijkenis": 0.453
+   }
+  },
+  {
    "id": "78899b8d12",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "tumorbloeding",
    "wat": "SELECTIVE BRONCHIAL ARTERY CHEMOINFUSION IN NSCLC: CURRENT STATE OF REGIONAL THERAPY AND ITS ROLE IN MULTIMODAL APPROACHES. (Georgian Med News): gerandomiseerd of meta-analyse.",
    "doi": null,
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "23babf77c8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "tumorbloeding",
-   "wat": "Definitive embolization of meningiomas: a 20-year updated systematic review. (J Neurointerv Surg): gerandomiseerd of meta-analyse.",
-   "doi": "10.1136/jnis-2025-024837",
    "raakt": [],
    "lijkt_op": null
   },
@@ -3901,29 +4839,6 @@
    }
   },
   {
-   "id": "4af6b2d9ed",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "urineweg-drainage",
-   "wat": "P0239 Tandem ureteral stent in malignant ureteral obstruction: Developing clinically based risk-adapted follow-up protocol (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/s0302-2838(26)01145-0",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1007/s00520-022-07354-2",
-    "gelijkenis": 0.466
-   }
-  },
-  {
-   "id": "e0461a0c8c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "urineweg-drainage",
-   "wat": "Comparison of magnetic resonance imaging- and computed tomography-based target delineation in image-guided brachytherapy for cervical cancer: a systematic review and meta-analysis (Frontiers in Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.1950157",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "4bd5f09c91",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -3938,13 +4853,42 @@
    "lijkt_op": null
   },
   {
-   "id": "bcdd86ceec",
+   "id": "684732cfd7",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
-   "kaart": "vertebroplastiek",
+   "kaart": "vcs-stent",
+   "wat": "Abstract No. 19 Should Transarterial Chemoembolization Be Applied with Systemic Therapy for Hepatocellular Carcinoma with Hepatic Vein And/or Inferior Vena Cava Tumor Thrombus (CHANCE2505)?: A Multicenter Study (Journal of Vascular and Interventional Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
+   "doi": "10.1016/j.jvir.2026.108023",
+   "raakt": [],
+   "lijkt_op": {
+    "publicatie": "doi.org/10.1097/js9.0000000000004144",
+    "gelijkenis": 0.539
+   }
+  },
+  {
+   "id": "60d8d345a9",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-ablatie",
    "wat": "SPINAL: study protocol for a multicenter non-inferiority trial evaluating reduce vertebral irradiation volumes in palliative radiotherapy for spinal bone metastases on analgesic efficacy. (BMC Cancer): gerandomiseerd of meta-analyse.",
    "doi": "10.1186/s12885-026-16053-8",
    "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "d8a01e0e4e",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-ablatie",
+   "wat": "Spine interventional oncology: An illustrated review of minimally invasive techniques. (Neurochirurgie): citeert 10 publicaties van de site.",
+   "doi": "10.1016/j.neuchi.2026.101884",
+   "raakt": [
+    "Percutaneous image-guided cryoablation of spinal metastases: over 10-y",
+    "Electrochemotherapy in the Treatment of Bone Metastases: A Systematic ",
+    "A Comprehensive Analysis of Percutaneous Screw Fixation for Metastatic",
+    "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
+    "Radiofrequency Ablation Provides Rapid and Durable Pain Relief for the"
+   ],
    "lijkt_op": null
   },
   {
@@ -3960,6 +4904,16 @@
     "Electrochemotherapy Is Effective in the Treatment of Bone Metastases",
     "Radiofrequency Ablation and Cryoablation in Treating Painful Bone Meta"
    ],
+   "lijkt_op": null
+  },
+  {
+   "id": "33155e0ae0",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "wervel-ablatie",
+   "wat": "Spinal cord protection by epidural separation during vertebral cryoablation for metastatic spine disease: A proof-of-concept preclinical study. (Brain Spine): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.bas.2026.105975",
+   "raakt": [],
    "lijkt_op": null
   },
   {
