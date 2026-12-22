@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21",
+ "bijgewerkt": "2026-12-22",
  "uitleg": "Nog niet beoordeelde publicaties, hoogste score eerst. Leg elk besluit vast in pipeline/gezien.json; dan verdwijnt het item hier vanzelf.",
  "items": [
   {
@@ -132,6 +132,42 @@
     "cca-arterieel": 0.035
    },
    "opzet": 14,
+   "richtlijn": false,
+   "score": 18
+  },
+  {
+   "doi": "10.1080/02656736.2026.2777063",
+   "pmid": "43219345",
+   "titel": "Optimized protocol of percutaneous radiofrequency ablation for patients with sub-cardiac colorectal liver metastases: a prospective cohort study",
+   "tijdschrift": "International Journal of Hyperthermia",
+   "issn": "0265-6736",
+   "groep": "groep_a",
+   "datum": "2026-12-21",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift",
+    "pubmed"
+   ],
+   "abstract": "PURPOSE: To investigated the clinical safety and efficacy of the optimized protocol for percutaneous ultrasound-guided radiofrequency ablation (RFA) for the treatment of sub-cardiac colorectal liver metastases (CRLMs). METHODS: This non-randomized study with historical controls was conducted on patients with sub-cardiac CRLMs who underwent RFA in our center from January 2018 to June 2025. We developed the comprehensive strategies of four modes of ablation protocol. Patients were divided into regular RFA group (2018-2023) and optimized RFA group (2024-2025). The technical success, local tumor progression (LTP), intrahepatic distant recurrence, local tumor progression-free survival (LTPFS), overall survival (OS) and complications were examined and compared. RESULTS: Among the 55 enrolled patients, 33 underwent regular RFA and 22 received optimized RFA. Technical success was 100% in both groups. No major complications occurred in either group. The LTP rate was 27.3% (9/33, 95%CI: 15.1-44.2%) in regular RFA group versus 4.5% (1/22, 95%CI: 0.8-21.8%) in optimized RFA group (p = 0.038). No significant difference was observed between the two groups in terms of intrahepatic distant recurrence rate (75.8%, 95%CI: 58.9-87.1% vs 63.6%, 95%CI: 42.9-80.3%, p = 0.332). The rates of LTPFS at 6-, 12-month were 75.76%, 69.69% in regular RFA group and 95.45%, 90.90% in optimized RFA group, respectively (p = 0.034). The 6-, 12-month OS rates were 96.96%, 96.96% in regular RFA group and 100.0%, 95.45% in optimized RFA group, respectively (p = 0.595). CONCLUSION: The optimized RFA protocol serves as a safe and effective treatment option for patients with sub-cardiac CRLMs and was associated with lower LTP.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Zhou LP",
+    "Zhang ZY",
+    "Wang S",
+    "Yang W"
+   ],
+   "kaarten": [
+    "crc-ire"
+   ],
+   "kaart_scores": {
+    "crc-ire": 0.063,
+    "crc-ablatie": 0.05,
+    "hcc-ablatie": 0.032
+   },
+   "opzet": 9,
    "richtlijn": false,
    "score": 18
   },
@@ -4882,6 +4918,32 @@
     "bc-lever": 0.032
    },
    "opzet": 11,
+   "richtlijn": false,
+   "score": 11.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.472",
+   "pmid": null,
+   "titel": "294RO Atezolizumab (A) and bevacizumab (B) with transarterial chemoembolization (TACE) or upfront AB in unresectable embolization-eligible hepatocellular carcinoma (eeHCC): Primary analysis of the randomized phase II DEMAND trial (AIO-HEP-0418)",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "kaart_scores": {
+    "hcc-tace": 0.06,
+    "haic-hcc": 0.036,
+    "hcc-ablatie": 0.029
+   },
+   "opzet": 9,
    "richtlijn": false,
    "score": 11.8
   },
@@ -10832,6 +10894,30 @@
     "histotripsie": 0.031,
     "hcc-tace": 0.024,
     "hcc-ablatie": 0.02
+   },
+   "opzet": 9,
+   "richtlijn": false,
+   "score": 9.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.471",
+   "pmid": null,
+   "titel": "LBA4 EMERALD-2: A phase III, randomised, placebo (PBO)-controlled study of durvalumab (d) ± bevacizumab (B) as adjuvant therapy in participants (PTS) with hepatocellular carcinoma (HCC) at high risk of recurrence after curative-intent hepatic resection or ablation",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.045,
+    "hcc-ablatie": 0.035,
+    "hcc-tare": 0.029
    },
    "opzet": 9,
    "richtlijn": false,
@@ -20339,6 +20425,32 @@
    "score": 7.8
   },
   {
+   "doi": "10.1016/j.annonc.2026.10.969",
+   "pmid": null,
+   "titel": "614P Role of preoperative embolization in surgical management of carotid body tumors: A systematic review and meta-analysis",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "kaart_scores": {
+    "wervel-embolisatie": 0.091,
+    "tumorbloeding": 0.029,
+    "net-embolisatie": 0.016
+   },
+   "opzet": 5,
+   "richtlijn": false,
+   "score": 7.8
+  },
+  {
    "doi": "10.1016/j.jvir.2026.108825",
    "pmid": "42150296",
    "titel": "MR Imaging–Guided Cryoablation of Penile Prostate Cancer Metastasis",
@@ -28855,6 +28967,39 @@
     "thyroid-ablatie": 0.028,
     "crc-ablatie": 0.028,
     "biopsie": 0.028
+   },
+   "opzet": 5,
+   "richtlijn": false,
+   "score": 7
+  },
+  {
+   "doi": "10.1002/advs.79377",
+   "pmid": "43218695",
+   "titel": "Generative Diffusion Modeling for Phase Recognition and Prediction in Endoscopic Submucosal Dissection.",
+   "tijdschrift": "Adv Sci (Weinh)",
+   "issn": "2198-3844",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "While endoscopic submucosal dissection (ESD) is the standard treatment for early gastrointestinal neoplasms, its steep learning curve and technical complexity increase the risk of intraoperative complications. Current intelligent endoscopic systems mainly focus on surgical phase recognition (SPR), which recognizes the present procedural state but provides limited forward-looking support. To address this gap, we present ESDFusion, a unified diffusion framework for simultaneous SPR and long-horizon surgical phase prediction (SPP) in ESD. By coupling current-phase supervision with a diffusion-based temporal masking mechanism, ESDFusion effectively captures the inherent stochasticity and complex multi-step dynamics of fine-grained ESD workflows. We trained and extensively validated the model on a large-scale, multicenter cohort of 1413 surgical videos across diverse imaging systems. ESDFusion achieved 88.37% recognition accuracy and maintained a Mean over Classes (MoC) of 51.52% at the longest evaluated prediction horizon. Exploratory analyses showed preliminary cross-procedure transfer under a shared label taxonomy and numerically competitive long-horizon forecasting versus participating clinicians, with no statistically significant difference detected. Prospective online evaluation across five ESD procedures further confirmed real-time feasibility. Ablation studies verified the individual contributions of recognition supervision, temporal masking, and diffusion decoding. These results demonstrate that ESDFusion provides a robust computational foundation for future cognitive endoscopic systems.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Zhang X",
+    "Chen J",
+    "Lu J",
+    "Qian D"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "biopsie": 0.025,
+    "thyroid-ablatie": 0.018,
+    "gastrostomie": 0.017
    },
    "opzet": 5,
    "richtlijn": false,
@@ -39172,6 +39317,48 @@
    "score": 6
   },
   {
+   "doi": "10.1007/s11701-026-04401-6",
+   "pmid": "43218711",
+   "titel": "Partial-gland ablation versus radical prostatectomy: a propensity score-matched comparison of failure-free survival.",
+   "tijdschrift": "J Robot Surg",
+   "issn": "1863-2491",
+   "groep": "pubmed",
+   "datum": "2026-12-21",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "Partial-gland ablation (PGA) aims to treat clinically significant localized prostate cancer while preserving uninvolved tissue and adjacent structures, but direct comparisons with radical prostatectomy remain limited. The objective of this study was to compare failure-free survival (FFS) between patients undergoing PGA using cryotherapy or irreversible electroporation and those undergoing radical prostatectomy. We retrospectively identified 276 PGA and 2,000 prostatectomy patients treated in 2014-2026. Maximum-cardinality 1:1 matching used exact grade-group, calendar-period, and magnetic-resonance-imaging-stage strata plus propensity-score caliper, age, and balance restrictions. Among prespecified covariates, the maximum absolute standardized mean difference was 0.096 in 206 pairs. FFS was time to active treatment outside the index strategy or metastatic progression. Any active postoperative oncological treatment after prostatectomy counted as failure; repeat PGA did not. Kaplan-Meier estimates and marginal pair-clustered robust Cox models were used. Median follow-up was 44.4 months (IQR 16.6-77.2) after PGA and 35.1 months (IQR 14.7-66.6) after prostatectomy. There were 36 versus 18 failures, including 34 versus 16 active post-index treatments and 2 cases of metastatic progression before treatment in each group. Three-year FFS was 90.7% versus 91.4%; 5-year FFS was 80% versus 87.9%, (difference - 8% points, 95% confidence interval [CI] - 17.7 to 1.4). The primary model favored prostatectomy (HR 1.78, 95% CI 1.01-3.13; p = 0.05). PGA was associated with a higher rate of failure in the primary analysis. Nevertheless, approximately four in five PGA patients remained free of radical treatment or metastasis at 5 years.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "auteurs": [
+    "Domínguez Argomedo R",
+    "de Pablos-Rodríguez P",
+    "Domínguez Escrig JL",
+    "Gómez-Ferrer Lozano Á"
+   ],
+   "openalex": "W7253663670",
+   "type": "article",
+   "citaties": 0,
+   "citeert_site": [
+    "doi.org/10.1016/j.eururo.2026.05.007"
+   ],
+   "kaarten": [
+    "prostaat-ablatie"
+   ],
+   "kaart_scores": {
+    "prostaat-ablatie": 0.127,
+    "rcc-ablatie": 0.03,
+    "lymfocele": 0.023
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 6
+  },
+  {
    "doi": "10.1016/j.annonc.2025.10.294",
    "pmid": null,
    "titel": "468eP Efficacy of transarterial chemoembolization with and without apatinib in patients with unresectable hepatocellular carcinoma: A systematic review and meta-analysis",
@@ -39361,6 +39548,56 @@
     "haic-hcc": 0.069,
     "hcc-tace": 0.054,
     "cca-arterieel": 0.045
+   },
+   "opzet": 3,
+   "richtlijn": false,
+   "score": 5.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.501",
+   "pmid": null,
+   "titel": "323P Transarterial chemoembolisation plus adebrelimab and apatinib for intermediate-to-advanced hepatocellular carcinoma: A multicentre phase II study",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.047,
+    "haic-hcc": 0.027,
+    "bc-lever": 0.024
+   },
+   "opzet": 5,
+   "richtlijn": false,
+   "score": 5.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.492",
+   "pmid": null,
+   "titel": "314P Neoadjuvant lenvatinib, tislelizumab and hepatic arterial infusion chemotherapy followed by adjuvant tislelizumab for high-risk resectable hepatocellular carcinoma: A phase II trial",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [
+    "haic-hcc"
+   ],
+   "kaart_scores": {
+    "haic-hcc": 0.081,
+    "hcc-tace": 0.048,
+    "cca-arterieel": 0.036
    },
    "opzet": 3,
    "richtlijn": false,
@@ -49636,6 +49873,39 @@
    "score": 5
   },
   {
+   "doi": "10.1371/journal.pone.0364779",
+   "pmid": "43222355",
+   "titel": "Input-image reconstruction and post-processing modulate automated tumor-feeding artery candidate detection on CT hepatic arteriography during superselective chemoembolization for hepatocellular carcinoma.",
+   "tijdschrift": "PLoS One",
+   "issn": "1932-6203",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "OBJECTIVE: To evaluate how CT hepatic arteriography reconstruction and post-processing affect automated tumor-feeding artery candidate detection for superselective chemoembolization. METHODS: This retrospective paired proof-of-concept study compared original filtered back projection (FBP), AIDR 3D Strong, and SwiftMR-processed FBP from the same acquisition in 15 patients undergoing superselective conventional transarterial chemoembolization for hepatocellular carcinoma. Canon Embolization Plan outputs were assessed in 50 branch-level units: 41 clinically confirmed feeding arteries and nine nonfeeding candidates extracted under at least one condition. The clinical reference incorporated consensus review of CT hepatic arteriography, digital subtraction angiography, and post-embolization iodized-oil CT. Image measurements and detection performance were compared. Binomial confidence intervals did not account for within-patient clustering. RESULTS: For FBP, AIDR, and SwiftMR-processed FBP, respectively, sensitivity was 78.0% (95% CI, 62.4-89.4%), 80.5% (65.1-91.2%), and 100.0% (91.4-100.0%). Positive predictive value was 86.5% (95% CI, 71.2-95.5%), 89.2% (74.6-97.0%), and 83.7% (70.3-92.7%). The three inputs yielded 5, 4, and 8 false-positive candidates across 15 patients, corresponding to means of 0.33, 0.27, and 0.53 per patient. Median unnormalized standard deviations of liver attenuation were 32.48, 23.57, and 28.12 HU, respectively. Measured liver and vessel attenuation were lower with SwiftMR than with FBP. CONCLUSIONS: SwiftMR-processed input increased sensitivity and false-positive calls without establishing improved discrimination, CT fidelity, procedural efficiency, or clinical outcomes. Without an upsampling-only control, the contribution of grid densification could not be separated from other processing effects. Candidates require angiographic confirmation, and prospective validation is needed before clinical benefit can be inferred.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Okumura K",
+    "Kozaka K",
+    "Matsumoto J",
+    "Ogi T"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.045,
+    "tumorbloeding": 0.034,
+    "hcc-tare": 0.025
+   },
+   "opzet": 3,
+   "richtlijn": false,
+   "score": 5
+  },
+  {
    "doi": "10.1016/j.annonc.2026.08.2426",
    "pmid": null,
    "titel": "2135P Outcomes of combined percutaneous hepatic perfusion with ipilimumab plus nivolumab versus tebentafusp in liver-metastatic uveal melanoma",
@@ -51326,7 +51596,7 @@
    "routes": [
     "pubmed"
    ],
-   "abstract": "INTRODUCTION AND OBJECTIVES: Management of hepatocellular carcinoma (HCC) requires complex infrastructure and multidisciplinary care. We aimed to characterize the availability and accessibility of a diagnostic or treatment modality for HCC across Latin America. MATERIALS AND METHODS: We conducted a cross-sectional survey-based study endorsed by the Latin American Association for the Study of the Liver (ALEH) across 19 Latin American countries. We defined \"availability\" as whether a service existed within the national or local healthcare setting, and \"accessibility\" or \"access\" as whether patients could obtain and use that service, including financial, geographic, organizational, and social barriers. We focused on centers providing any type of HCC treatment. RESULTS: Among 500 respondents from 19 countries, 79.3% (n=245) provided HCC treatment, 65.7% reported multidisciplinary care, and only 34% had all treatments available across all BCLC stages. Among locoregional therapies, RFA (62.0%) and PEI (53.9%) were the most available ablative modalities, surgery was universally available in 80.0% of centers, while TACE was available in 75.5% and SIRT in only 26.9%, with reduced access limited by insurance coverage. Liver transplantation was accessible in 57.9% of participating countries. Regarding systemic therapies, sorafenib showed the highest availability/accessibility (100%/63.2%), followed by atezolizumab/bevacizumab (84.2%/52.6%) and lenvatinib (84.2%/15.8%), while second-line agents had the greatest access limitations. Country-specific HCC treatment access was highly heterogeneous, with broad availability but limited accessibility due to health coverage restrictions. CONCLUSION: A substantial gap between the availability and accessibility to HCC therapies across Latin America exists, driven mainly by health insurance barriers and fragmented reimbursement systems.",
+   "abstract": "INTRODUCTION AND OBJECTIVES: Management of hepatocellular carcinoma (HCC) requires complex infrastructure and multidisciplinary care. We aimed to characterize the availability and accessibility of a diagnostic or treatment modality for HCC across Latin America. MATERIALS AND METHODS: We conducted a cross-sectional survey-based study endorsed by the Latin American Association for the Study of the Liver (ALEH) across 19 Latin American countries. We defined \"availability\" as whether a service existed within the national or local healthcare setting, and \"accessibility\" or \"access\" as whether patients could obtain and use that service, including financial, geographic, organizational, and social barriers. We focused on centers providing any type of HCC treatment. RESULTS: Among 500 respondents from 19 countries, 79.3% (n = 245) provided HCC treatment, 65.7% reported multidisciplinary care, and only 34% had all treatments available across all BCLC stages. Among locoregional therapies, RFA (62.0%) and PEI (53.9%) were the most available ablative modalities, surgery was universally available in 80.0% of centers, while TACE was available in 75.5% and SIRT in only 26.9%, with reduced access limited by insurance coverage. Liver transplantation was accessible in 57.9% of participating countries. Regarding systemic therapies, sorafenib showed the highest availability/accessibility (100%/63.2%), followed by atezolizumab/bevacizumab (84.2%/52.6%) and lenvatinib (84.2%/15.8%), while second-line agents had the greatest access limitations. Country-specific HCC treatment access was highly heterogeneous, with broad availability but limited accessibility due to health coverage restrictions. CONCLUSION: A substantial gap between the availability and accessibility to HCC therapies across Latin America exists, driven mainly by health insurance barriers and fragmented reimbursement systems.",
    "pubmed_typen": [
     "Journal Article"
    ],
@@ -78800,6 +79070,165 @@
    "score": 4
   },
   {
+   "doi": "10.1186/s40580-026-00591-9",
+   "pmid": "43222114",
+   "titel": "Ablation-based assessment of the contributions of SERS spectral regions from serum extracellular vesicles to deep learning performance in non-small cell lung cancer.",
+   "tijdschrift": "Nano Converg",
+   "issn": "2196-5404",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "The molecular composition of extracellular vesicles (EVs) depends on their cells of origin, and surface-enhanced Raman spectroscopy (SERS) yields label-free spectra that may reflect this heterogeneity. Previous EV-SERS studies applied deep learning to these spectra for cancer classification; however, attribution-based feature importance cannot directly determine how removing selected spectral regions affects classification performance. Here, we evaluated how attribution-selected SERS spectral regions affect the performance of one-dimensional convolutional neural network (1D-CNN) models trained on serum-derived EV spectra acquired using a gold nanopillar substrate. The models discriminated patients with non-small cell lung cancer (NSCLC) from healthy individuals and squamous cell carcinoma from adenocarcinoma, with test areas under the receiver operating characteristic curve (AUCs) of 0.947 and 0.877, respectively (means across 10 spectral partitions: 0.939 and 0.876). The two-step models correctly classified all five independent specimens in a preliminary external validation. Integrated Gradients (IG) attribution, pairwise intensity-ratio analysis, and single- and combined-peak ablation identified distinct three-peak sets for NSCLC (1428.73, 1519.58, 1590.91) cm-1 and subtype classification (1170.83, 1302.67, 1589.90) cm-1. Replacing these regions with baseline values in the trained models reduced validation AUC by 0.299 and 0.124, respectively. After retraining without these regions, test AUC decreased by 0.101 and 0.057, compared with mean decreases of 0.122 and 0.030 for 30 matched random-region controls. Comparison with matched random-region controls after retraining allowed us to assess the observed performance changes relative to random spectral-region removal.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Song S",
+    "Jeong J",
+    "Lee HL",
+    "Sung YJ"
+   ],
+   "kaarten": [
+    "long-ablatie",
+    "biopsie"
+   ],
+   "kaart_scores": {
+    "long-ablatie": 0.088,
+    "biopsie": 0.06,
+    "vcs-stent": 0.034
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 4
+  },
+  {
+   "doi": "10.7759/cureus.120004",
+   "pmid": "43219553",
+   "titel": "Volumetric and Dosimetric Changes in Patients With Carcinoma of the Oropharynx Undergoing Chemoradiotherapy by Image-Guided Radiotherapy Technique.",
+   "tijdschrift": "Cureus",
+   "issn": "2168-8184",
+   "groep": "pubmed",
+   "datum": "2026-11-20",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "Background Oropharyngeal squamous cell carcinoma (OPSCC) is a major component of the global head and neck cancer burden, with treatment increasingly shaped by conformal radiotherapy, concurrent chemotherapy, and biomarker stratification. During chemoradiotherapy, progressive anatomical changes may alter dose distribution to both target volumes and organs at risk (OARs), which supports interest in adaptive image-guided radiotherapy (IGRT). Objective This study aimed to evaluate volumetric and dosimetric changes in target volumes and OARs during IGRT-based concurrent chemoradiotherapy for carcinoma of the oropharynx, assess treatment-related quality of life, and examine the prognostic context of HPV and p53 status. Methods This prospective single-center study included 30 consecutive adults with histologically confirmed squamous cell carcinoma of the oropharynx treated at the Department of Radiation Oncology at Himalayan Institute of Medical Sciences (HIMS), a tertiary care center in Swami Rama Himalayan University, Dehradun, over 12 months. Patients underwent definitive radiotherapy to 66-70 Gy in 30-35 fractions with concurrent cisplatin-based chemotherapy as indicated, and serial assessment was performed using planning CT and repeat synthetic CT datasets generated from CBCT at approximately 15 and 30 fractions. Volumetric and dosimetric comparisons were performed using analysis of variance, with statistical significance defined as p < 0.05. Results The cohort was predominantly male (96.7%), most commonly aged 61-70 years (45.2%), and largely presented with locally advanced disease, including T4 tumors in 53.3% and stage IV disease in 70.0%. The mean planning target volume (PTV) decreased significantly from 262.89 ± 79.67 cc at baseline to 232.96 ± 77.87 cc after 15 fractions and 207.36 ± 74.11 cc after 30 fractions (p < 0.001), while PTV D50% and D95% remained stable at 101.7% and 99.0%, respectively. OAR dose increased over treatment, including spinal cord Dmax from 37.31 ± 4.63 Gy to 40.15 ± 4.04 Gy and ipsilateral cochlear D50 from 13.48 ± 9.54 Gy to 17.94 ± 9.11 Gy (both p < 0.001). Salivary gland shrinkage was accompanied by rising mean dose and worsening xerostomia and sticky saliva scores over follow-up (all p < 0.001). Four patients (13.3%) died during follow-up. Kaplan-Meier overall survival was 68.29% at 12 months. Conclusions Patients with carcinoma of the oropharynx undergoing IGRT-based concurrent chemoradiotherapy experience significant target regression and measurable dosimetric drift to OARs despite maintained target coverage. These findings support closer on-treatment imaging review and strengthen the rationale for adaptive radiotherapy strategies to reduce toxicity while preserving disease control.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Singh S",
+    "Kumar V",
+    "Nautiyal V",
+    "Dobhal R"
+   ],
+   "openalex": "W7237160142",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "IN"
+   ],
+   "citeert_site": [],
+   "kaarten": [],
+   "kaart_scores": {
+    "gastrostomie": 0.034,
+    "tumorbloeding": 0.03,
+    "hcc-tace": 0.026
+   },
+   "opzet": 3,
+   "richtlijn": false,
+   "score": 4.0
+  },
+  {
+   "doi": "10.1186/s12967-026-09031-y",
+   "pmid": "43218570",
+   "titel": "Intratumoral CXCL13 + T follicular helper cells are associated with the formation and maturation of tertiary lymphoid structures in unresectable hepatocellular carcinoma treated with triple therapy.",
+   "tijdschrift": "J Transl Med",
+   "issn": "1479-5876",
+   "groep": "pubmed",
+   "datum": "2026-09-30",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "BACKGROUND: Hepatocellular carcinoma (HCC) is a heterogeneous, lethal cancer with a poor prognosis. Transarterial chemoembolization (TACE) combined with lenvatinib and anti-programmed death-1 antibodies (triple therapy) treats unresectable HCC (uHCC) without severe adverse events. However, mechanisms underlying this triple therapy remain unclear. METHODS: Patients with uHCC who underwent salvage resection after triple therapy, with a partial pathological response, were enrolled. Because intratumoral tertiary lymphoid structures (iTLSs) cannot be reliably assessed in pre-therapy fine-needle aspiration biopsies, no true pre-treatment tissue was available; a comparator cohort of specimens from patients treated by upfront surgery without prior therapy was matched 1:1 by propensity score on age, sex, etiology, BCLC stage, and maximum tumor diameter (n = 62 per cohort). The comparison was cross-sectional and between-patient, not longitudinal within-patient; balance was assessed using standardized mean differences. Patients with a pathological complete response were ineligible because extensive necrosis precluded microenvironment assessment. Immunohistochemistry, multiplex immunofluorescence, and single-cell RNA sequencing (10 tumor samples) characterized the tumor microenvironment. RESULTS: TLSs were identified in 93.5% (58/62) of post-treatment specimens and 59.6% (37/62) of comparator specimens. iTLS density was higher in the post-treatment cohort (0.216 ± 0.125 versus 0.028 ± 0.046 TLS/mm², P < 0.001), whereas peritumoral TLS (pTLS) density did not differ (0.020 ± 0.020 versus 0.022 ± 0.019 TLS/mm², P = 0.63), and iTLS density was positively correlated with maturation. Overall, 41 of 62 patients (66%) achieved a major pathological response (MPR), and higher iTLS density and maturity were associated with a pathological response and longer relapse-free survival (RFS) and overall survival (OS). Single-cell analysis showed higher proportions of CXCL13 + T follicular helper (TFH) cells and CXCR5 + germinal center (GC) B cells after triple therapy, and ligand-receptor analysis indicated stronger CXCL13-CXCR5 signaling between these populations. CONCLUSION: Triple therapy was associated with denser, more mature iTLSs and enrichment of CXCL13 + TFH and CXCR5 + GC B cells. We propose a model wherein triple therapy is associated with increased TFH-derived CXCL13 signaling, which may promote the recruitment of CXCR5 + GC B cells and thereby support iTLS assembly and maturation. iTLS density and maturity are candidate biomarkers for stratifying patients after salvage resection.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Li S",
+    "Xu L",
+    "Zeng Z",
+    "Yan M"
+   ],
+   "openalex": "W7214977188",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "CN"
+   ],
+   "citeert_site": [],
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "kaart_scores": {
+    "hcc-tace": 0.06,
+    "haic-hcc": 0.051,
+    "hcc-ablatie": 0.039
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 4
+  },
+  {
+   "doi": "10.1186/s40644-026-01136-3",
+   "pmid": "43218544",
+   "titel": "Pretreatment arterial-phase CT-based prediction of time to progression after transarterial chemoembolization in hepatocellular carcinoma: a multicenter study.",
+   "tijdschrift": "Cancer Imaging",
+   "issn": "1470-7330",
+   "groep": "pubmed",
+   "datum": "2026-09-30",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "BACKGROUND: Despite the widespread use of transarterial chemoembolization (TACE) for unresectable hepatocellular carcinoma (HCC), clinical outcomes vary substantially, and pretreatment tools for identifying patients at high risk of early progression remain limited. This study aimed to develop and externally validate an integrated CT-clinical model for predicting time to progression (TTP) after TACE. METHODS: This retrospective multicenter study included 508 patients from three cohorts. The public WAW-TACE dataset ([Formula: see text]) was used for model development and was divided into a training cohort ([Formula: see text]) and an internal validation cohort ([Formula: see text]). Two institutional cohorts, cohort A ([Formula: see text]) and cohort B ([Formula: see text]), were used for independent external validation. Eligible patients had treatment-naive unresectable HCC treated with conventional TACE as the initial therapy, preserved liver function, no extrahepatic metastasis, no major vascular invasion, and available pretreatment contrast-enhanced CT. Clinical variables, radiomics features, and 2·5D deep learning features derived from arterial-phase CT were integrated to construct a time-to-progression prediction network (TTP-Net). RESULTS: TTP-Net achieved the highest observed performance among the compared models, achieving C-indices of 0.719, 0.723, 0.713, and 0.707 in the training cohort, internal validation cohort, external cohort A, and external cohort B, respectively. The corresponding 12-month AUCs were 0.872, 0.862, 0.816, and 0.832. Kaplan-Meier analysis showed significant separation between high-risk and low-risk groups in all four cohorts. Twelve-month decision-curve analysis further supported its potential clinical utility. CONCLUSIONS: Integration of pretreatment arterial-phase CT-derived imaging features and clinical variables enabled identification of patients with HCC at high risk of early progression after the first TACE session, supporting individualized surveillance planning and timely treatment reassessment after TACE.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "auteurs": [
+    "Wang L",
+    "Xia C",
+    "Peng Z",
+    "Wu R"
+   ],
+   "openalex": "W7214994518",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "CN"
+   ],
+   "citeert_site": [],
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.05,
+    "hcc-tare": 0.049,
+    "hcc-ablatie": 0.045
+   },
+   "opzet": 2,
+   "richtlijn": false,
+   "score": 4
+  },
+  {
    "doi": "10.1016/j.annonc.2025.10.238",
    "pmid": null,
    "titel": "412eP TACE plus lenvatinib and tislelizumab as perioperative therapy in resectable hepatocellular carcinoma at CNLC stages IB and IIA: A prospective, single-arm, phase II trial",
@@ -78951,6 +79380,30 @@
     "histotripsie": 0.038,
     "hcc-tace": 0.03
    }
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.556",
+   "pmid": null,
+   "titel": "377eP Phase II trial of para-toluenesulfonamide (PTS), a novel liquid intratumoral ablative agent, plus TACE in unresectable HCC",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.038,
+    "haic-hcc": 0.031,
+    "hcc-tare": 0.025
+   },
+   "opzet": 3,
+   "richtlijn": false,
+   "score": 3.8
   },
   {
    "doi": "10.3390/cancers18233795",
@@ -83364,6 +83817,84 @@
     "prostaat-ablatie": 0.063,
     "lymfocele": 0.021,
     "histotripsie": 0.021
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.499",
+   "pmid": null,
+   "titel": "321P Developing a prognostic score for unresectable hepatocellular carcinoma (uHCC) treated with on-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab (TACE+atezo+bev): A post hoc analysis of the TALENTACE trial",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "kaart_scores": {
+    "hcc-tace": 0.077,
+    "haic-hcc": 0.046,
+    "hcc-tare": 0.044
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.1216",
+   "pmid": null,
+   "titel": "981P Impact of radiofrequency ablation on disease progression patterns and CNS metastasis risk in EGFR-mutated advanced non-small cell lung cancer (ABLATE study)",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "kaart_scores": {
+    "long-ablatie": 0.061,
+    "biopsie": 0.041,
+    "vcs-stent": 0.032
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.550",
+   "pmid": null,
+   "titel": "372P Liver-directed therapy in second and later lines for uveal melanoma liver metastases: Transarterial chemoembolization and radioembolization",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [
+    "leverperfusie"
+   ],
+   "kaart_scores": {
+    "leverperfusie": 0.147,
+    "net-embolisatie": 0.064,
+    "bc-lever": 0.049
    },
    "opzet": 0,
    "richtlijn": false,
@@ -111830,9 +112361,9 @@
    "richtlijn": false,
    "score": 2,
    "kaart_scores": {
-    "biopsie": 0.024,
-    "crc-ablatie": 0.023,
-    "hcc-ablatie": 0.021
+    "biopsie": 0.02,
+    "hcc-ablatie": 0.019,
+    "crc-ablatie": 0.019
    }
   },
   {
@@ -199367,7 +199898,7 @@
    "tijdschrift": "Magn Reson Med",
    "issn": "1522-2594",
    "groep": "pubmed",
-   "datum": "2026",
+   "datum": "2026-12-20",
    "eerst_gezien": "2026-12-21",
    "routes": [
     "pubmed"
@@ -199391,7 +199922,14 @@
    },
    "opzet": 0,
    "richtlijn": false,
-   "score": 2
+   "score": 2,
+   "openalex": "W7253609341",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "US"
+   ],
+   "citeert_site": []
   },
   {
    "doi": "10.1177/20552076261506214",
@@ -199634,6 +200172,251 @@
     "ect": 0.026,
     "crc-ire": 0.026,
     "histotripsie": 0.025
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1016/j.jcis.2026.142233",
+   "pmid": "43223122",
+   "titel": "Interface-regulated aluminium-magnesium oxide/polyacrylonitrile composite for highly selective strontium-yttrium separation.",
+   "tijdschrift": "J Colloid Interface Sci",
+   "issn": "1095-7103",
+   "groep": "pubmed",
+   "datum": "2026-12-01",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "90Y is the key nuclide used in selective internal radiation therapy (SIRT) for liver cancer and is typically produced using a strontium-90/yttrium-90 (90Sr-90Y) generator. To obtain high-purity Y, an aluminium‑magnesium oxide/Polyacrylonitrile (AMO/PAN) composite material was prepared by sequential co-precipitation, hydrothermal treatment, and high-temperature calcination, followed by loading onto PAN. Analyses with X-ray diffraction, X-ray photoelectron spectroscopy, scanning electron microscopy, and transmission electron microscopy confirm that the amorphous aluminium oxide layer encapsulates magnesium oxide, confining the OH- generated by MgO hydration to the interfacial region and allowing Y3+ to be selectively adsorbed on the AMO/PAN surface. AMO/PAN exhibits a separation factor SFY/Sr exceeding 105 in the pH range of 2-6, and maintains high selectivity toward Y3+ over a wide range of strontium-to‑yttrium molar ratios (4000:1 to 1:100). Dynamic column experiments further verified its dynamic separation capabilities. AMO/PAN provides a novel separation solution for 90Sr-90Y generators capable of stable operation and high-selectivity separation.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Liu J",
+    "Ning S",
+    "Yi Z",
+    "Wei Y"
+   ],
+   "openalex": "W7252920741",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "CN"
+   ],
+   "citeert_site": [],
+   "kaarten": [],
+   "kaart_scores": {
+    "crc-tare": 0.034,
+    "hcc-tare": 0.03,
+    "cca-arterieel": 0.03
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1088/1748-605x/aed1c3",
+   "pmid": "43222847",
+   "titel": "A binary synergistic nanoplatform of hypocrellin A and manganese ions for enhanced immuno-photodynamic therapy against ovarian cancer.",
+   "tijdschrift": "Biomed Mater",
+   "issn": "1748-605X",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "Photodynamic therapy (PDT) faces significant challenges in treating metastatic cancers due to its localized nature and limited immunogenicity. To overcome these limitations, we designed a minimalist yet potent binary nanoplatform through the coordination-driven self-assembly of the natural photosensitizer hypocrellin A (HA) with manganese ions (Mn 2 ⁺). The resulting HA-Mn nanoparticles (NPs) serve a dual function. HA acts as the photodynamic agent for localized tumor ablation and immunogenic cell death (ICD) induction, while the coordinated Mn²⁺ functions as a potent amplifier of the cGAS-STING innate immune pathway. Upon laser irradiation, the NPs efficiently generate reactive oxygen species (ROS) to directly kill tumor cells and trigger the release of tumor-associated antigens. Concurrently, the released Mn²⁺ dramatically sensitizes the cGAS sensor to cytosolic DNA released from damaged cells, leading to robust STING pathway activation, type I interferon production, and dendritic cell maturation. In a bilateral tumor model, localized treatment of the primary tumor with HA-Mn NPs plus light not only eradicated the primary lesion but also elicited a potent systemic antitumor immune response, significantly inhibiting the growth of distant, non-irradiated tumors. This work presents a streamlined and effective strategy that successfully converts localized PDT into a systemic immunotherapy, offering a promising approach for controlling metastatic disease.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Guo X",
+    "Wu X",
+    "Wang Z",
+    "Liu Y"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "ect": 0.03,
+    "gastrostomie": 0.022,
+    "prostaat-ablatie": 0.021
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1093/jjco/hyag182",
+   "pmid": "43222385",
+   "titel": "A transarterial approach to the management of locally advanced breast cancer.",
+   "tijdschrift": "Jpn J Clin Oncol",
+   "issn": "1465-3621",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "Treatment options are often limited for patients with local recurrence after standard treatment for breast cancer or for those who develop locally advanced breast cancer because standard treatment cannot be performed. Intra-arterial administration of anticancer agents directly to local breast cancer lesions represents a treatment concept distinct from standard systemic therapy and has a long history. Although favourable tumour-reduction effects have been reported, this approach has not been incorporated as an established treatment option for breast cancer for various reasons. However, recent advances in diagnostic imaging and interventional radiology techniques have led to increasing efforts to apply transarterial approaches to the treatment of various malignancies. In breast cancer, selective drug delivery to target lesions combined with modulation of tumour blood flow may achieve local effects while minimizing serious complications. In this review, we discuss the historical development of transarterial treatment, vascular anatomy, imaging required for treatment, and technical aspects of transarterial therapy based on previous reports and examine the therapeutic effects currently reported in the literature. Selective transarterial chemoembolization for the treatment of breast cancer remains a relatively new approach, and its clinical usefulness has not yet been objectively established. Nevertheless, this treatment could potentially be expanded to selected patients with recurrent or locally advanced breast cancer. Further studies are needed to verify its therapeutic effects, strengthen the evidence base, and clarify whether it can become one of the treatment options that contributes to improved outcomes for patients with breast cancer. For the literature search, PubMed and Google Scholar were searched using relevant keywords. In this manuscript, locally advanced breast cancer was defined as a primary tumour classified as T3 (tumour diameter ≥ 5 cm) or T4 (tumour with skin or chest wall invasion, regardless of size), irrespective of the presence or absence of lymph node or distant metastases.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Hori A",
+    "Takeuchi M",
+    "Kuzumi R",
+    "Hori S"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "bc-lever": 0.047,
+    "ect": 0.042,
+    "bc-cryo": 0.038
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1002/cbdv.72017",
+   "pmid": "43219914",
+   "titel": "Microwave-Assisted Hydrodistillation and Cryogenic Grinding of Algerian Cyperus rotundus L.: Effects on Essential Oil Yield, Chemical Composition, and Antimicrobial and Cytotoxic Activities.",
+   "tijdschrift": "Chem Biodivers",
+   "issn": "1612-1880",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "Cyperus rotundus L. is a widely distributed perennial herb used in traditional medicine. However, the effects of extraction conditions and geographical origin on the chemical profile and bioactivity of its essential oil (EO) remain poorly documented. This study investigated EO extraction from two Algerian Saharan populations (El-Oued and Touggourt) using hydrodistillation (HD) and microwave-assisted hydrodistillation (MAHD; 450-800 W), combined with simple and cryogenic grinding (SG and CG; N2 at -196°C). EO yield was highest for Touggourt rhizomes via HD-CG (0.55% ± 0.05%), while MAHD-SG-600 W was most effective for El-Oued samples. GC-MS revealed predominance of oxygenated sesquiterpenes in MAHD-CG-E-800 W EO, with humulene epoxide II and caryophyllene oxide as major components. Extraction method and geographical origin were critical factors affecting EO yield (p < 0.001), chemical profile, and bioactivity. Notably, MAHD-SG-T-800 W EO showed a lower MIC than amoxicillin against Staphylococcus aureus and Bacillus subtilis (MIC ≤ 5 µg/mL) under the conditions tested. Whereas, MAHD-CG-T and HD-SG-E essential oils showed in vitro cytotoxicity against MCF-7 breast cancer cells (IC50 = 45.31 and 53.50 µg/mL, respectively), with selectivity indices of 4.8 and 3.0, respectively (doxorubicin; 2.6). ADMET predictions of major constituents suggested acceptable pharmacokinetic properties, requiring further experimental validation.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Belabbes C",
+    "Benkaci-Ali F",
+    "Laoufi NA",
+    "Abdelsalam SS"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "ect": 0.029,
+    "thyroid-ablatie": 0.021,
+    "hcc-ablatie": 0.021
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1002/mp.70798",
+   "pmid": "43219169",
+   "titel": "Quantitative in vivo assessment of hepatic steatosis using non-invasive microwave-induced thermoacoustic imaging.",
+   "tijdschrift": "Med Phys",
+   "issn": "2473-4209",
+   "groep": "pubmed",
+   "datum": "2027",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "BACKGROUND: Non-alcoholic fatty liver disease (NAFLD) represents approximately 78% of chronic liver diseases globally and is a leading cause of cirrhosis and hepatocellular carcinoma. Early detection is critical, as the condition is reversible in its initial stages. However, current imaging modalities are limited in their ability to provide real-time, quantitative monitoring of hepatic steatosis. PURPOSE: To develop and validate microwave-induced thermoacoustic imaging (MTAI) as a noninvasive method for quantitative assessment and grading of hepatic fat fraction. METHODS: This technique leverages the dielectric contrast between fat and water, where distinct microwave energy absorption profiles generate thermoacoustic signals proportional to tissue conductivity. A quantitative power-law model was first established using tissue-mimicking phantoms with defined fat fractions (0% to 80%). In vivo validation was performed in a diet-induced NAFLD mouse model comprising 95 C57BL/6J mice, divided into a calibration cohort (n = 60) and an independent validation cohort (n = 35). A preliminary human trial included 14 volunteers (yielding 32 imaging acquisitions). Histological triglyceride (TG) staining and MRI-PDFF served as the absolute reference benchmarks for mice and humans, respectively. Quantitative accuracy was evaluated using the coefficient of determination (R2) via non-linear and linear regression, while diagnostic efficacy was assessed by the area under the receiver operating characteristic curve (AUROC). Group comparisons across steatosis grades were conducted using one-way ANOVA with Tukey's HSD post-hoc test to correct for cumulative Type I error rates, maintaining a two-sided significance level of α = 0.05. RESULTS: Phantom experiments established an inverse power-law relationship between normalized thermoacoustic amplitude and fat fractions (R2 = 0.9787, p < 0.001). In vivo mouse studies yielded MTAI-predicted fat fractions that showed a linear correlation with absolute histological benchmarks (R2 = 0.94, p < 0.001). Consistency with the histological benchmark, expressed as the mean bias, was -0.3%. Furthermore, MTAI differentiated all steatosis grades in vivo (p < 0.05 between adjacent grades; p < 0.001 between extreme grades). In the human pilot study, MTAI stratified clinical NAFLD severity against MRI-PDFF benchmarks, achieving an overall diagnostic accuracy of 90.6%. The classifier achieved an AUROC of 1.00 for identifying severe steatosis (Grade 3) and an AUROC of 0.991 for distinguishing normal liver from any grade of steatosis (Grade 1-3). CONCLUSIONS: MTAI enables noninvasive, real-time, and quantitative assessment of hepatic steatosis. The method demonstrates strong translational potential for early diagnosis and longitudinal monitoring of NAFLD progression.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Zhang B",
+    "Li Z",
+    "Huang F",
+    "Qin H"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "biopsie": 0.051,
+    "histotripsie": 0.037,
+    "hcc-ablatie": 0.032
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1002/advs.78995",
+   "pmid": "43218781",
+   "titel": "Lensless Multimode-Fiber Microendoscopy Resolves Nuclear Morphology in Vivo in an Orthotopic Lung Tumor Model.",
+   "tijdschrift": "Adv Sci (Weinh)",
+   "issn": "2198-3844",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "A persistent scale gap separates macroscopic image guidance from the nuclear morphology required for pathological interpretation. We present a lensless fluorescence microendoscope that uses transmission-matrix-guided wavefront shaping to transform a 125 µm-diameter graded-index multimode fiber into a programmable scanning probe, delivering focused excitation and collecting fluorescence through the same fiber for proximal bucket detection, with a bare, mechanically simple distal interface. Following systemic administration of the vital nuclear stain acridine orange (AO), the platform directly visualises nuclear-associated fluorescence in a murine orthotopic xenograft model of human lung adenocarcinoma. Tumor-bearing tissue exhibited densely packed, morphologically heterogeneous, and spatially disordered nuclear patterns, whereas normal pulmonary tissue showed sparser, more uniform nuclear organization. Nuclear fluorescence remained detectable at successive intraparenchymal sampling positions reaching 5 mm below the tissue surface. Images showed qualitative correspondence with haematoxylin-and-eosin-stained sections and benchtop fluorescence microscopy, and exploratory intensity, texture, edge, and morphological analyses captured tumor-associated heterogeneity. By integrating fiber optics, in vivo nuclear labelling, and quantitative cytomorphology, this work advances multimode-fiber microendoscopy from structural navigation toward direct interrogation of nuclear morphology in living tissue, providing an ultrathin platform for minimally invasive optical biopsy, rapid margin assessment during tumor resection, and real-time microscopic feedback during biopsy or thermal ablation.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Zang Y",
+    "Zeng X",
+    "Xu B",
+    "Yang Y"
+   ],
+   "kaarten": [],
+   "kaart_scores": {
+    "biopsie": 0.034,
+    "long-ablatie": 0.028,
+    "crc-ablatie": 0.025
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 2
+  },
+  {
+   "doi": "10.1186/s13014-026-02931-9",
+   "pmid": "43218754",
+   "titel": "A novel 3D-printed applicator for image-guided interstitial brachytherapy in locally advanced cervical cancer: superior dosimetry, efficacy, and safety.",
+   "tijdschrift": "Radiat Oncol",
+   "issn": "1748-717X",
+   "groep": "pubmed",
+   "datum": "2026-10-01",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "OBJECTIVE: To evaluate the dosimetry, efficacy and safety of individualized 3-dimensional (3D)-printed applicator for interstitial brachytherapy (ISBT) compared to the freehand ISBT in locally advanced cervical cancer (LACC). METHODS: This retrospective study included 100 patients with LACC who underwent concurrent chemoradiotherapy at our institution between January 2020 and December 2024. Among them, 49 patients received ISBT using 3D-printed applicators, and 51 underwent freehand ISBT. The high-risk clinical target volume (HR-CTV) D90 and D2cc for organs at risks were compared between the two groups. The survival outcomes and treatment-related complications were assessed. RESULTS: The HR-CTV D90 was significantly higher in the 3D-printed group than in the freehand group (91.27 ± 1.76 Gy vs. 89.33 ± 1.72 Gy, P < 0.001), while bladder and rectum D2cc were significantly lower (83.77 ± 2.03 Gy vs. 85.37 ± 1.81 Gy, P < 0.001; 70.26 ± 1.87 Gy vs. 72.01 ± 1.53 Gy, P < 0.001). And a lower sigmoid D2cc trend was observed in the 3D-printed group (68.07 ± 2.07 Gy vs. 68.69 ± 1.50 Gy, P = 0.09). The incidence of treatment-related complications did not differ significantly between the two groups. The 3-year overall survival (71.5% vs. 69.8%; P = 0.79) and 3-year disease-free survival (71.7% vs. 67.0%; P = 0.80) rates were comparable between the 3D-printed and freehand groups. However, the 3D-printed group showed significantly improved 3-year local recurrence-free survival (86.5% vs. 67.0%; P = 0.04). CONCLUSION: Compared to freehand ISBT, the 3D-printed ISBT provides superior dosimetric outcomes with a favorable safety. CLINICAL TRIAL NUMBER: Not applicable.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Li H",
+    "Lin X",
+    "Li Q",
+    "Liu Z"
+   ],
+   "openalex": "W7215067876",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "CN"
+   ],
+   "citeert_site": [],
+   "kaarten": [],
+   "kaart_scores": {
+    "urineweg-drainage": 0.039,
+    "adrenal-ablatie": 0.035,
+    "cca-arterieel": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -202000,6 +202783,54 @@
     "hcc-tace": 0.03,
     "haic-hcc": 0.03,
     "crc-ablatie": 0.03
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 1.1
+  },
+  {
+   "doi": "10.2147/jhc.s667140",
+   "pmid": null,
+   "titel": "Evolution and Evidence of Postoperative TACE-Based Adjuvant Strategies After R0 Resection of Hepatocellular Carcinoma: From TACE Monotherapy to Combination Strategies",
+   "tijdschrift": "Journal of Hepatocellular Carcinoma",
+   "issn": "2253-5969",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.046,
+    "haic-hcc": 0.03,
+    "hcc-tare": 0.025
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 1.1
+  },
+  {
+   "doi": "10.2147/jhc.s539656",
+   "pmid": null,
+   "titel": "Risk Factors for Recurrence After Microwave Ablation and a Simplified Risk Stratification Framework in Patients with Solitary 3–5 cm Hepatocellular Carcinoma: A Retrospective Secondary Analysis",
+   "tijdschrift": "Journal of Hepatocellular Carcinoma",
+   "issn": "2253-5969",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-ablatie": 0.025,
+    "cca-arterieel": 0.021,
+    "thyroid-ablatie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -206364,6 +207195,102 @@
     "hcc-ablatie": 0.03,
     "hcc-tace": 0.028,
     "haic-hcc": 0.027
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 0.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.503",
+   "pmid": null,
+   "titel": "325P Retrospective analysis of the efficacy of adding systemic therapy to TACE for intermediate-stage HCC",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.042,
+    "hcc-tare": 0.021,
+    "hcc-ablatie": 0.018
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 0.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.504",
+   "pmid": null,
+   "titel": "326P Conversion outcomes following Yttrium-90 radioembolization-based multidisciplinary treatment for hepatocellular carcinoma: A real-world single-center study",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tare": 0.042,
+    "crc-tare": 0.024,
+    "hcc-tace": 0.021
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 0.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.1238",
+   "pmid": null,
+   "titel": "1003P Combined efficacy of radioactive Iodine-125 seed brachytherapy and radiofrequency ablation for thoracic malignancies",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-ablatie": 0.02,
+    "adrenal-ablatie": 0.019,
+    "lymfe-interventies": 0.016
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": 0.8
+  },
+  {
+   "doi": "10.1016/j.annonc.2026.10.493",
+   "pmid": null,
+   "titel": "315P Real-world adjuvant treatment patterns in Chinese patients with hepatocellular carcinoma following curative surgery or ablation: A nationwide physician survey",
+   "tijdschrift": "Annals of Oncology",
+   "issn": "0923-7534",
+   "groep": "groep_b",
+   "datum": "2026-12",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "hcc-tace": 0.035,
+    "haic-hcc": 0.03,
+    "hcc-ablatie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -211600,6 +212527,32 @@
    "score": -2.0
   },
   {
+   "doi": "10.3389/fonc.2026.1950165",
+   "pmid": null,
+   "titel": "Comparative prognostic performance of the ALBI and PALBI grading systems in patients with hepatocellular carcinoma undergoing TACE-based interventional therapy",
+   "tijdschrift": "Frontiers in Oncology",
+   "issn": "2234-943X",
+   "groep": "mega",
+   "datum": "2026-12-22",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "Background The albumin–bilirubin (ALBI) and platelet–albumin–bilirubin (PALBI) grading systems assess hepatic reserve, but their comparative prognostic performance after transarterial chemoembolization (TACE)-based therapy for hepatocellular carcinoma (HCC) remains uncertain. Methods This single-center retrospective study included 131 patients undergoing their first TACE-based treatment for the current HCC episode between April 2018 and June 2024, with follow-up through November 2025. Overall survival (OS) and progression-free survival (PFS) were analyzed using Kaplan–Meier methods, time-dependent receiver operating characteristic (ROC) curves, and Cox regression. Barcelona Clinic Liver Cancer (BCLC)-stratified models were used for OS. Incremental model fit was assessed using the Akaike information criterion (AIC) and likelihood-ratio tests (LRTs), while paired bootstrap analyses compared discrimination. Results Among 131 patients, 86 deaths and 111 progression-or-death events occurred. Median OS and PFS were 28.67 and 7.90 months, respectively. PALBI grade stratified OS and PFS in the overall cohort and showed survival separation among patients with BCLC stage C disease, whereas ALBI grade did not significantly stratify survival. PALBI grade yielded higher unadjusted areas under the curve (AUCs) than ALBI grade at the evaluated OS time points and at 18 months for PFS, but none of these comparisons remained significant after Holm adjustment. Continuous-score differences were not significant. Neither grading system was independently associated with OS or PFS after multivariable adjustment. Adding PALBI grade improved BCLC-stratified OS model fit (AIC: 574.532 vs. 578.906; LRT P = 0.015), whereas ALBI grade did not. Neither grade significantly improved PFS model fit, and paired bootstrap comparisons showed no clear difference in discrimination between the two models. Conclusions PALBI grading provided clearer unadjusted survival stratification than ALBI grading, particularly for OS and BCLC stage C disease. However, its discrimination advantage was not statistically robust, and independent prognostic significance was not established. PALBI may complement, but should not replace, established staging systems.",
+   "inhaal": false,
+   "kaarten": [
+    "hcc-tare"
+   ],
+   "kaart_scores": {
+    "hcc-tare": 0.063,
+    "hcc-ablatie": 0.055,
+    "hcc-tace": 0.053
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": -2.0
+  },
+  {
    "doi": "10.3390/diagnostics16111629",
    "pmid": "42279497",
    "titel": "Federated Privacy-Preserving Multi-Modal Deep Learning for Breast Cancer Diagnosis: A Physics-Aware Approach.",
@@ -213213,6 +214166,30 @@
     "vertebroplastiek": 0.027,
     "long-ablatie": 0.027,
     "rcc-ablatie": 0.019
+   },
+   "opzet": 0,
+   "richtlijn": false,
+   "score": -3
+  },
+  {
+   "doi": "10.3390/diagnostics16244369",
+   "pmid": null,
+   "titel": "Pulmonary Embolism and Cause-of-Death Attribution in Gynecologic Cancer: A Focused Narrative Review",
+   "tijdschrift": "Diagnostics",
+   "issn": "2075-4418",
+   "groep": "mega",
+   "datum": "2026-12-21",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "tijdschrift"
+   ],
+   "abstract": "In a patient with gynecologic cancer, pulmonary embolism (PE) may be found on a staging scan, suspected during sudden deterioration, or discovered only at autopsy. In fatal cases, the difficult question is what role it played in death. This focused narrative review brings together gynecologic venous thromboembolism (VTE) cohorts, a cancer autopsy cohort with a gynecologic subgroup, clinical and imaging studies of PE, and autopsy-based pathological evidence. Gynecologic cohorts document thrombotic risk but rarely establish the frequency or causal role of fatal PE. A pulmonary arterial filling defect, and even a thrombus found after death, must be interpreted alongside the time course, right ventricular findings, a possible venous source, histology, and competing causes. Tumor emboli and pulmonary tumor thrombotic microangiopathy further complicate the differential diagnosis. We propose a four-outcome framework that classifies the causal role of PE as dominant, contributing, incidental, or undetermined. The framework is an aid to transparent reasoning, not a validated diagnostic rule. The strongest conclusion rests on concordant clinical, imaging, autopsy, and histopathological evidence.",
+   "inhaal": false,
+   "kaarten": [],
+   "kaart_scores": {
+    "vcs-stent": 0.027,
+    "histotripsie": 0.023,
+    "biopsie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -216299,6 +217276,47 @@
    },
    "opzet": -8,
    "richtlijn": false,
+   "score": -4
+  },
+  {
+   "doi": "10.1186/s12887-026-07680-y",
+   "pmid": "43218424",
+   "titel": "Guideline-discordant biopsy in suspected bilateral Wilms tumor and its surgical complications: a case report from a low-resource setting and review of current protocols.",
+   "tijdschrift": "BMC Pediatr",
+   "issn": "1471-2431",
+   "groep": "pubmed",
+   "datum": "2026-09-30",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "BACKGROUND: Wilms tumor (WT) is the most common malignant renal tumor in children. Paediatricians are typically the first point of contact for children presenting with an abdominal mass and may prematurely refer them for biopsy or upfront nephrectomy. Such interventions can unnecessarily delay chemotherapy and increase the risk of procedural complications. CASE PRESENTATION: We report the case of an 18-month-old girl with suspected bilateral Wilms tumor who underwent a bilateral renal biopsy at an outside facility prior to referral. The right-sided biopsy was non-diagnostic, while the left-sided sample confirmed WT. The patient subsequently developed a draining sinus at the right biopsy site with purulent discharge, later intraoperatively confirmed as a pelviureteric fistula complicated by a refractory Escherichia coli infection. This complication significantly delayed both neoadjuvant chemotherapy (NACT) and definitive surgery. DISCUSSION: The two major international cooperative groups governing WT management-the Children's Oncology Group (COG) and the SIOP Renal Tumour Study Group (SIOP-RTSG)-discourage routine diagnostic biopsy in children with typical imaging findings, allowing only narrowly defined exceptions. Crucially, neither recommends routine biopsy for bilateral disease at initial presentation. While emerging evidence supports the safety of image-guided biopsy in specific unilateral cases, these findings should not be extrapolated to bilateral tumors. CONCLUSION: This case with confirmed bilateral Wilms tumor reinforces existing guideline recommendations to avoid routine biopsy in suspected bilateral disease at initial presentation. Protocols such as COG AREN0534 permit selective biopsy later in the treatment course, guided by the patient's response to initial chemotherapy, prior to definitive surgery. This report highlights the significant morbidity and treatment delays associated with guideline-discordant biopsies performed outside specialized paediatric oncology centers.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article",
+    "Case Reports"
+   ],
+   "auteurs": [
+    "Aujla R",
+    "Aujla R"
+   ],
+   "openalex": "W7214975130",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "IN"
+   ],
+   "citeert_site": [],
+   "kaarten": [
+    "biopsie"
+   ],
+   "kaart_scores": {
+    "biopsie": 0.071,
+    "rcc-ablatie": 0.029,
+    "sarcoom-lokaal": 0.025
+   },
+   "opzet": -10,
+   "richtlijn": true,
    "score": -4
   },
   {
@@ -223029,6 +224047,85 @@
     "conduit-enkelj": 0.019,
     "cca-biliair": 0.019
    }
+  },
+  {
+   "doi": "10.1016/j.eucr.2026.103692",
+   "pmid": "43219736",
+   "titel": "Inflammatory myofibroblastic tumor-like bladder tumor requiring radical cystectomy: A case report.",
+   "tijdschrift": "Urol Case Rep",
+   "issn": "2214-4420",
+   "groep": "pubmed",
+   "datum": "2026-12-10",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "A 36-year-old man presented with gross hematuria, dizziness, severe anemia, and a bladder mass. Initial transurethral biopsy showed dense lymphocytic infiltration without evidence of malignancy. The tumor enlarged rapidly, causing bilateral hydronephrosis and acute renal failure that required left nephrostomy. Transperineal biopsy revealed spindle cell proliferation but remained inconclusive. Radical cystectomy with ileal conduit diversion was performed because of rapid progression and diagnostic uncertainty. Final pathology favored an inflammatory myofibroblastic tumor-like lesion. This case illustrates the difficulty of managing a rapidly progressive bladder tumor when repeated biopsies do not establish a definitive diagnosis.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Sakai R",
+    "Nagai T",
+    "Kato H",
+    "Yasui T"
+   ],
+   "openalex": "W7250074563",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "JP"
+   ],
+   "citeert_site": [],
+   "kaarten": [
+    "conduit-enkelj"
+   ],
+   "kaart_scores": {
+    "conduit-enkelj": 0.132,
+    "urineweg-drainage": 0.049,
+    "biopsie": 0.025
+   },
+   "opzet": -10,
+   "richtlijn": false,
+   "score": -6
+  },
+  {
+   "doi": "10.1002/cnr2.70809",
+   "pmid": "43218829",
+   "titel": "Delayed Hepatogastric Fistula Following Radiofrequency Ablation During Atezolizumab Plus Bevacizumab Therapy for Hepatocellular Carcinoma: A Case Report.",
+   "tijdschrift": "Cancer Rep (Hoboken)",
+   "issn": "2573-8348",
+   "groep": "pubmed",
+   "datum": "2026",
+   "eerst_gezien": "2026-12-22",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "BACKGROUND: Hepatogastric fistula is a rare but serious complication in hepatocellular carcinoma (HCC) treatment. Atezolizumab plus bevacizumab (Atezo/Bev) and radiofrequency ablation (RFA) are both established modalities, and they are increasingly used sequentially or in combination. CASE: We report a 65-year-old man with Barcelona Clinic Liver Cancer stage B HCC who underwent RFA for residual tumors after 12 cycles of Atezo/Bev. The Segment 2 lesion was subcapsular but did not protrude from the liver surface. Preprocedural computed tomography showed intervening tissue between the lesion and stomach without direct contact. Atezo/Bev therapy was resumed 10 days after RFA. Although no immediate complication was evident, contrast-enhanced computed tomography (CECT) 48 days after RFA revealed a fistula between the ablation site in Segment 2 and the stomach. The patient remained asymptomatic, and endoscopy showed no perforation or abscess. A conservative approach was chosen, and Atezo/Bev therapy was withheld. Subclinical thermal injury related to the lesion location was considered the initiating event, while persistent vascular endothelial growth factor (VEGF) inhibition may have impaired tissue repair and contributed to delayed fistula formation. CONCLUSION: For lesions near the gastrointestinal tract, protective procedures may merit consideration even without apparent direct contact, and peri-procedural management of bevacizumab requires careful attention.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Kose N",
+    "Unome S",
+    "Hiraoka S",
+    "Shimizu M"
+   ],
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "kaart_scores": {
+    "hcc-tace": 0.061,
+    "hcc-tare": 0.059,
+    "hcc-ablatie": 0.046
+   },
+   "opzet": -10,
+   "richtlijn": false,
+   "score": -6
   },
   {
    "doi": "10.3389/fimmu.2026.1592656",
