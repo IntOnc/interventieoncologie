@@ -1,19 +1,20 @@
 {
- "bijgewerkt": "2026-12-22",
+ "bijgewerkt": "2026-12-23",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 666,
+  "totaal": 669,
   "per_prioriteit": {
-   "1": 3,
-   "2": 471,
+   "1": 5,
+   "2": 472,
    "3": 192
   },
   "per_soort": {
    "kandidaat": 150,
-   "nieuwe_publicatie": 210,
+   "nieuwe_publicatie": 212,
    "richtlijn_gewijzigd": 1,
    "getal_herleiden": 244,
    "nl_en_verschil": 7,
+   "trial_status": 1,
    "belasting_invullen": 38,
    "bron_koppelen": 9,
    "getal_toevoegen": 2,
@@ -31,6 +32,22 @@
    "doi": "10.3390/cancers12071779"
   },
   {
+   "id": "6b078fc18d",
+   "prioriteit": 1,
+   "soort": "nieuwe_publicatie",
+   "kaart": "hcc-tace",
+   "wat": "Evolution and Evidence of Postoperative TACE-Based Adjuvant Strategies After R0 Resection of Hepatocellular Carcinoma: From TACE Monotherapy to Combination Strategies (Journal of Hepatocellular Carcinoma): citeert 7 publicaties van de site, gerandomiseerd of meta-analyse.",
+   "doi": "10.2147/jhc.s667140",
+   "raakt": [
+    "Adjuvant Transarterial Chemoembolization for HBV-Related Hepatocellula",
+    "Adjuvant transcatheter arterial chemoembolization after curative resec",
+    "A systematic review and meta-analysis of adjuvant transarterial chemoe",
+    "Adjuvant Transarterial Chemoembolization With Sorafenib for Portal Vei",
+    "Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab f"
+   ],
+   "lijkt_op": null
+  },
+  {
    "id": "e5de54dd6c",
    "prioriteit": 1,
    "soort": "nieuwe_publicatie",
@@ -43,6 +60,22 @@
     "Ablation plus immunotherapy versus immunotherapy alone in patients of ",
     "Outcomes following microwave ablation of 669 primary and metastatic lu",
     "Response to radiofrequency ablation of pulmonary tumours: a prospectiv"
+   ],
+   "lijkt_op": null
+  },
+  {
+   "id": "fe42e4059c",
+   "prioriteit": 1,
+   "soort": "nieuwe_publicatie",
+   "kaart": "rcc-ablatie",
+   "wat": "Percutaneous and Laparoscopic Cryoablation Versus Partial Nephrectomy for Clinical T1b Renal Tumors: A Systematic Review and Meta-Analysis. (Cureus): citeert 13 publicaties van de site, gerandomiseerd of meta-analyse.",
+   "doi": "10.7759/cureus.120021",
+   "raakt": [
+    "Percutaneous Cryoablation for Stage 1 Renal Cell Carcinoma: Outcomes f",
+    "Differential efficacy of ablation therapy versus partial nephrectomy b",
+    "A multicenter comparative matched-pair analysis of percutaneous tumor ",
+    "Outcomes After Cryoablation Versus Partial Nephrectomy for Sporadic Re",
+    "Thermal Ablation Modalities That Best Compete with Partial Nephrectomy"
    ],
    "lijkt_op": null
   },
@@ -2893,7 +2926,9 @@
    "kaart": "crc-ire",
    "wat": "Optimized protocol of percutaneous radiofrequency ablation for patients with sub-cardiac colorectal liver metastases: a prospective cohort study (International Journal of Hyperthermia): gerandomiseerd of meta-analyse.",
    "doi": "10.1080/02656736.2026.2777063",
-   "raakt": [],
+   "raakt": [
+    "Thermal ablation versus surgical resection of small-size colorectal li"
+   ],
    "lijkt_op": null
   },
   {
@@ -5031,6 +5066,14 @@
    "kaart": "rcc-ablatie",
    "wat": "latest[39]: getallen verschillen tussen NL ['5'] en EN [].",
    "veld": "latest[39]"
+  },
+  {
+   "id": "908cdc65e3",
+   "prioriteit": 2,
+   "soort": "trial_status",
+   "kaart": "sarcoom-lokaal",
+   "wat": "NCT03548428: status: RECRUITING -> ACTIVE_NOT_RECRUITING; primair_klaar: 2026-02-04 -> 2026-12-15; klaar: 2031-02-04 -> 2032-02-04. Werk de regel op de kaart bij.",
+   "nct": "NCT03548428"
   },
   {
    "id": "8ddada13eb",
