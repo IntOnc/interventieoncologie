@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "niet_herleid": 117,
+  "niet_herleid": 122,
   "bron_onbekend": 11,
-  "geverifieerd": 66,
-  "geen_abstract": 23,
+  "geverifieerd": 67,
+  "geen_abstract": 17,
   "zonder_getal": 2
  },
  "records": [
@@ -1753,7 +1753,16 @@
     "opzet": "rct",
     "n": 40
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0042",
+    "13.5",
+    "14.2",
+    "29.4",
+    "31",
+    "40",
+    "51.2"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "e3cd873118",
@@ -2725,7 +2734,8 @@
     "opzet": "serie",
     "n": 137
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "c9c12c44d1",
@@ -3842,7 +3852,10 @@
     "opzet": "retro",
     "n": 40
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "65"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "cd9e93f0ad",
@@ -3875,7 +3888,10 @@
     "opzet": "retro",
     "n": 169
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "4.6"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "25ce64cb9e",
@@ -5400,7 +5416,11 @@
     "opzet": "retro",
     "n": 176
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "10.2",
+    "7"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "97678e8fb5",
@@ -5961,7 +5981,12 @@
     "opzet": "retro",
     "n": 45
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "56",
+    "92",
+    "98"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "231f31f1f9",

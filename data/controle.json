@@ -5,14 +5,14 @@
   "paren": 2095,
   "nl_en_verschil": 24,
   "publicaties": 1222,
-  "getallen_samenvatting": 11956,
-  "niet_herleid_samenvatting": 871,
-  "zonder_abstract": 183,
+  "getallen_samenvatting": 12719,
+  "niet_herleid_samenvatting": 905,
+  "zonder_abstract": 126,
   "regels": 219,
-  "regels_niet_herleid": 117,
+  "regels_niet_herleid": 122,
   "regels_bron_onbekend": 11,
-  "regels_geverifieerd": 66,
-  "regels_geen_abstract": 23,
+  "regels_geverifieerd": 67,
+  "regels_geen_abstract": 17,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -1117,6 +1117,19 @@
    "van": 19
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tace",
+   "veld": "latest[120]",
+   "titel": "Hepatocellular Carcinoma: A Phase II Randomized Controlled Double-Blind Trial of Transarte",
+   "url": "https://doi.org/10.1148/radiol.2015142140",
+   "niet_in_abstract": [
+    "0049",
+    "0195",
+    "32"
+   ],
+   "van": 20
+  },
+  {
    "soort": "regel_getal",
    "kaart": "hcc-tace",
    "veld": "results[1]",
@@ -1448,6 +1461,33 @@
    "van": 6
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "cca-arterieel",
+   "veld": "core[12]",
+   "titel": "Yttrium-90 Radioembolization Is Cost Effective in Intrahepatic Cholangiocarcinoma: A SEER ",
+   "url": "https://doi.org/10.1016/j.jvir.2018.07.033",
+   "niet_in_abstract": [
+    "0.02",
+    "0029"
+   ],
+   "van": 18
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "cca-arterieel",
+   "veld": "core[13]",
+   "titel": "DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a",
+   "url": "https://doi.org/10.3389/fbioe.2022.1112500",
+   "niet_in_abstract": [
+    "0018",
+    "0042",
+    "0047",
+    "0280",
+    "40"
+   ],
+   "van": 17
+  },
+  {
    "soort": "regel_getal",
    "kaart": "cca-arterieel",
    "veld": "results[0]",
@@ -1459,6 +1499,24 @@
     "39"
    ],
    "tekst": "Met eerstelijns chemotherapie: in MISPHEC respons 39%, 22% gedownstaged naar resectie en mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020); eerstelijns TARE met systemische therapie 32,5"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "cca-arterieel",
+   "veld": "results[3]",
+   "id": "d245fb5e50",
+   "bron": "DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a",
+   "url": "https://doi.org/10.3389/fbioe.2022.1112500",
+   "niet_in_abstract": [
+    "0042",
+    "13.5",
+    "14.2",
+    "29.4",
+    "31",
+    "40",
+    "51.2"
+   ],
+   "tekst": "TACE en TARE: mediane overleving 14,2 en 13,5 maanden in een indirecte meta-analyse van 31 studies (Mosconi et al., CVIR 2021); binnen TACE respons 51,2% na DEB-TACE tegen 29,4% na cTACE, zonder aange"
   },
   {
    "soort": "regel_getal",
@@ -1838,6 +1896,18 @@
    "tekst": "Embolisatiegraad: een completere embolisatie ging samen met minder bloedverlies, zowel bij angiografisch hypervasculaire (p=0,01) als niet-hypervasculaire tumoren (p=0,03) (126 patiënten; Huang et al."
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "adrenal-ablatie",
+   "veld": "latest[0]",
+   "titel": "Percutaneous Image Guided Cryoablation of Adrenal Metastases From Renal Cell Carcinoma: A ",
+   "url": "https://doi.org/10.1016/j.urology.2023.10.001",
+   "niet_in_abstract": [
+    "25",
+    "46"
+   ],
+   "van": 26
+  },
+  {
    "soort": "regel_getal",
    "kaart": "adrenal-ablatie",
    "veld": "results[3]",
@@ -1947,6 +2017,18 @@
     "70"
    ],
    "van": 11
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "long-ablatie",
+   "veld": "latest[44]",
+   "titel": "Renal cell carcinoma lung metastases treated by radiofrequency ablation integrated with sy",
+   "url": "https://doi.org/10.1186/s12885-019-6345-2",
+   "niet_in_abstract": [
+    "100",
+    "13"
+   ],
+   "van": 14
   },
   {
    "soort": "regel_getal",
@@ -2369,6 +2451,31 @@
    "van": 11
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "bot-ablatie",
+   "veld": "latest[8]",
+   "titel": "Percutaneous Ablation versus Radiotherapy for Pain Related to Bone and Soft Tissue Maligna",
+   "url": "https://doi.org/10.1016/j.jvir.2025.01.045",
+   "niet_in_abstract": [
+    "0.11",
+    "0019",
+    "0046"
+   ],
+   "van": 20
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "bot-ablatie",
+   "veld": "latest[9]",
+   "titel": "Complications Following Percutaneous Image-guided Radiofrequency Ablation of Bone Tumors: ",
+   "url": "https://doi.org/10.1148/radiol.2020191905",
+   "niet_in_abstract": [
+    "0.02",
+    "0.03"
+   ],
+   "van": 17
+  },
+  {
    "soort": "regel_getal",
    "kaart": "bot-ablatie",
    "veld": "results[0]",
@@ -2393,6 +2500,30 @@
     "54"
    ],
    "tekst": "Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablati"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bot-ablatie",
+   "veld": "results[4]",
+   "id": "13164f232f",
+   "bron": "Cryoablation of Bone Metastases from Renal Cell Carcinoma for Local Tumor Control",
+   "url": "https://doi.org/10.2106/jbjs.16.01182",
+   "niet_in_abstract": [
+    "65"
+   ],
+   "tekst": "Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024); na cryoablatie van botm"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bot-ablatie",
+   "veld": "results[5]",
+   "id": "cd9e93f0ad",
+   "bron": "Complications Following Percutaneous Image-guided Radiofrequency Ablation of Bone Tumors: ",
+   "url": "https://doi.org/10.1148/radiol.2020191905",
+   "niet_in_abstract": [
+    "4.6"
+   ],
+   "tekst": "Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; "
   },
   {
    "soort": "samenvatting_getal",
@@ -3360,6 +3491,19 @@
   {
    "soort": "regel_getal",
    "kaart": "bc-lever",
+   "veld": "results[2]",
+   "id": "bf25a049b7",
+   "bron": "Intra-arterial Mitomycin C infusion in a large cohort of advanced liver metastatic breast ",
+   "url": "https://doi.org/10.1007/s10549-019-05254-4",
+   "niet_in_abstract": [
+    "10.2",
+    "7"
+   ],
+   "tekst": "Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van h"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "bc-lever",
    "veld": "results[5]",
    "id": "05e3404ce2",
    "bron": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of",
@@ -3663,6 +3807,20 @@
   {
    "soort": "regel_getal",
    "kaart": "lymfe-interventies",
+   "veld": "results[2]",
+   "id": "7ff298cdc8",
+   "bron": "Lymphatic embolization for early post-operative lymphatic leakage after radical cystectomy",
+   "url": "https://doi.org/10.1371/journal.pone.0305240",
+   "niet_in_abstract": [
+    "56",
+    "92",
+    "98"
+   ],
+   "tekst": "Chyleuze ascites na oncologische chirurgie: intranodale lymfangiografie technisch geslaagd bij 98%, embolisatie bij 92%; klinisch succes 56% (22 van 39) (Aly et al., J Vasc Interv Radiol 2024). Bij ee"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "lymfe-interventies",
    "veld": "results[4]",
    "id": "739a4524ac",
    "bron": "Thoracic duct embolization in treating postoperative chylothorax: does bail-out retrograde",
@@ -3846,6 +4004,30 @@
     "17"
    ],
    "van": 8
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "bot-consolidatie",
+   "veld": "latest[8]",
+   "titel": "Percutaneous Cementation for Improvement of Pain and Function for Osteolytic Pelvic Metast",
+   "url": "https://doi.org/10.5435/jaaos-d-23-00969",
+   "niet_in_abstract": [
+    "12",
+    "14"
+   ],
+   "van": 17
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "bot-consolidatie",
+   "veld": "latest[10]",
+   "titel": "Cementoplasty of metastases of the proximal femur: is it a safe palliative option?",
+   "url": "https://doi.org/10.1016/j.jvir.2012.06.027",
+   "niet_in_abstract": [
+    "0.0005",
+    "0.0009"
+   ],
+   "van": 9
   },
   {
    "soort": "regel_getal",
