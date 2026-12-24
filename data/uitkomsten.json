@@ -4,8 +4,8 @@
  "samenvatting": {
   "niet_herleid": 117,
   "bron_onbekend": 11,
-  "geverifieerd": 67,
-  "geen_abstract": 22,
+  "geverifieerd": 66,
+  "geen_abstract": 23,
   "zonder_getal": 2
  },
  "records": [
@@ -2684,11 +2684,11 @@
    "status": "geen_abstract"
   },
   {
-   "id": "97c170ebe9",
+   "id": "6434a8a493",
    "kaart": "long-ablatie",
    "regel": 3,
-   "tekst_nl": "Veiligheid: majeure complicaties 1%, zonder sterfte rond de ingreep; pneumothorax bij ongeveer 44% van de sessies, bij de helft daarvan met drain (Nguyenhuy et al.).",
-   "tekst_en": "Safety: major complications 1%, without periprocedural death; pneumothorax in about 44% of sessions, half of them requiring a drain (Nguyenhuy et al.).",
+   "tekst_nl": "Veiligheid: majeure complicaties 1%, zonder sterfte rond de ingreep; pneumothorax bij ongeveer 44% van de sessies, bij de helft daarvan met drain (Nguyenhuy et al.). In een vroege RFA-serie (137 patiënten, 211 sessies) majeure complicaties bij 17,1% en 2 doden (0,9%) door pneumothorax en massale hemoptoë (Sano et al., Cancer 2007).",
+   "tekst_en": "Safety: major complications 1%, without periprocedural death; pneumothorax in about 44% of sessions, half of them requiring a drain (Nguyenhuy et al.). In an early RFA series (137 patients, 211 sessions) major complications in 17.1% and 2 deaths (0.9%) from pneumothorax and massive haemoptysis (Sano et al., Cancer 2007).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -2696,18 +2696,22 @@
    ],
    "getallen": [
     "1",
-    "44"
+    "44",
+    "137",
+    "211",
+    "17.1",
+    "2",
+    "0.9"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s00270-022-03116-z",
-    "url": "https://link.springer.com/article/10.1007/s00270-022-03116-z",
-    "titel": "A Systematic Review and Meta-analysis of Patient Survival and Disease Recurrence Following Percutaneous Ablation of Pulmonary Metastasis",
-    "lijst": "core",
-    "opzet": "meta",
-    "n": 24
+    "sleutel": "doi.org/10.1002/cncr.22541",
+    "url": "https://doi.org/10.1002/cncr.22541",
+    "titel": "Feasibility of percutaneous radiofrequency ablation for intrathoracic malignancies: a large single-center experience",
+    "lijst": "latest",
+    "opzet": "serie",
+    "n": 137
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "c9c12c44d1",
