@@ -7,6 +7,11 @@ vannacht om 01:05 UTC alle bronnen opgehaald.
 
 ## Stappen
 
+**Eerst: is er iets te doen?** Draai `python3 pipeline/scan_nodig.py`. Geeft dat `NIETS`, zet dan in
+`pipeline/status.json` onder `rondes.dagelijks` de datum van vandaag met `geslaagd: true`, `bekeken: 0` en de
+toelichting "niets nieuws", publiceer met `veilig_publiceren.py` en stop. Zo kost een rustige dag bijna niets.
+Geeft het `NODIG`, werk dan de stappen hieronder af.
+
 0. Lees `data/taken.json` en handel de taken met prioriteit 1 af van de soorten
    `teruggetrokken`, `trial_resultaat`, `nieuwe_publicatie` en `kandidaat`, daarna
    `nl_en_verschil` (een verschil in getallen tussen de talen: zoek de juiste waarde
@@ -16,10 +21,15 @@ vannacht om 01:05 UTC alle bronnen opgehaald.
 2. Lees `data/bronnen/nieuw.json`. Werk de items af van hoog naar laag `score`.
    Het abstract staat erbij; beoordeel daarop. Groep A (interventieradiologische
    bladen) is bijna altijd relevant; `mega` en `overig` beoordeel je extra kritisch
-   op opzet en aantal. Items met `richtlijn: true` horen eerder bij de
+   op opzet en aantal. Route `feed` komt uit de nieuwsfeeds van de tijdschriften (online first, vaak dagen vóór
+   PubMed); heeft zo'n item geen DOI, gebruik dan `link` en leg het besluit vast op titel. Items met `richtlijn: true` horen eerder bij de
    richtlijnronde: zet ze in het overzicht, en neem ze op als het een echte
    richtlijn of standard of practice is.
-3. Lees `data/bronnen/trials.json`. Een trial met `nieuwe_publicatie: true` of
+3. Lees `data/bronnen/trials.json`. Trials met `radar:<kaart>` in `kaarten` staan niet op een pagina maar zijn
+   belangrijke trials van de radar (gerandomiseerd of met Nederlands centrum, resultaten nabij). Is er bij zo'n trial
+   een nieuwe publicatie en is het de resultatenpublicatie, beoordeel die dan als kandidaat voor die pagina; zijn er
+   alleen resultaten gepost op ClinicalTrials.gov, meld dat in je verslag met "Let op: resultaten <trial>".
+   Daarnaast: Lees `data/bronnen/trials.json`. Een trial met `nieuwe_publicatie: true` of
    `resultaten_gepost: true` die op een kaart onder `ongoing` staat: kijk of de
    nieuwe publicatie de resultatenpublicatie is (in `nieuw.json`, `kandidaten.json`
    of `abstracts.json`). Zo ja, dan verhuist de studie van `ongoing` naar `core`

@@ -185,6 +185,53 @@ def crossref_nieuw(issns, sinds):
     return uit
 
 
+def feeds_nieuw():
+    """RSS/Atom-feeds uit pipeline/feeds.json. Geeft items met titel, doi (indien te vinden), abstract, link, datum."""
+    cfg = lees(os.path.join(ROOT, 'pipeline', 'feeds.json'), {'feeds': []}).get('feeds', [])
+    uit, per_feed = [], {}
+    for fe in cfg:
+        data = haal(fe['url'], soort='bytes', pogingen=2, timeout=30, kop={'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml'})
+        n = 0
+        if data:
+            try:
+                root = ET.fromstring(data)
+            except ET.ParseError:
+                fout(f"feed niet leesbaar: {fe['naam']}")
+                root = None
+            if root is not None:
+                for el in root.iter():
+                    tag = el.tag.rsplit('}', 1)[-1]
+                    if tag not in ('item', 'entry'):
+                        continue
+                    velden = {}
+                    for k in el:
+                        kn = k.tag.rsplit('}', 1)[-1].lower()
+                        waarde = (k.text or '').strip() or k.attrib.get('href', '')
+                        if kn == 'link' and k.attrib.get('href'):
+                            waarde = k.attrib['href']
+                        velden.setdefault(kn, waarde)
+                    titel = schoon(velden.get('title'))
+                    if not titel:
+                        continue
+                    link = velden.get('link') or velden.get('guid') or ''
+                    blob = ' '.join([velden.get('doi', ''), velden.get('identifier', ''), link, velden.get('guid', '')])
+                    m = re.search(r'(10\.\d{4,9}/[^\s"<>?#&]+)', urllib.parse.unquote(blob))
+                    doi = norm_doi(m.group(1).rstrip('.')) if m else None
+                    ab = schoon(velden.get('encoded') or velden.get('description') or velden.get('summary') or velden.get('content') or '')
+                    if 'Author(s):' in ab or ab.startswith('Publication date'):  # ScienceDirect: kop met datum/bron/auteurs
+                        rest = ab.split('Author(s):', 1)[-1]
+                        m2 = re.search(r'\b(Purpose|Background|Objectives?|Introduction|Abstract|Aims?|Methods|Rationale)\b', rest)
+                        ab = rest[m2.start():] if m2 else ''
+                    datum = velden.get('date') or velden.get('pubdate') or velden.get('published') or velden.get('updated') or ''
+                    uit.append({'titel': titel, 'doi': doi, 'abstract': ab if len(ab) > 150 else '', 'link': link,
+                                'datum': datum[:25], 'issn': fe.get('issn'), 'tijdschrift': fe['naam'].split(' (')[0]})
+                    n += 1
+        per_feed[fe['naam']] = n
+        time.sleep(0.5)
+    VERSLAG['bronnen']['feeds_per_blad'] = per_feed
+    return uit
+
+
 def pubmed_nieuw(term, dagen):
     r = haal('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=' + ('9000' if INHALEN else '1000') + ''
              f'&datetype=edat&reldate={dagen}&term=' + urllib.parse.quote(term))
@@ -303,7 +350,7 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
         else:  # groep B en mega: interventieterm in de titel
             if not (TERMEN.search(titel) and ONCO.search(tekst)):
                 return
-        sleutel = doi or ('pmid:' + str(pmid))
+        sleutel = doi or (('pmid:' + str(pmid)) if pmid else 'titel:' + re.sub(r'\W+', '', titel.lower())[:80])
         it = items.get(sleutel)
         if not it:
             it = items[sleutel] = {'doi': doi, 'pmid': pmid or None, 'titel': titel, 'tijdschrift': tijdschrift,
@@ -330,6 +377,21 @@ def nieuwe_publicaties(content, gezien, bronnen, personen, instituten, hints, si
         datum = '-'.join(f'{x:02d}' if i else str(x) for i, x in enumerate(d) if x) if d and d[0] else None
         kandidaat(w.get('DOI'), None, (w.get('title') or [''])[0], schoon(w.get('abstract')),
                   (w.get('container-title') or [''])[0], issn, datum, 'tijdschrift')
+
+    # Nieuwsfeeds van de belangrijkste bladen: online first, vaak met abstract (vult ook ontbrekende abstracts aan)
+    fd = feeds_nieuw()
+    VERSLAG['bronnen']['feeds'] = len(fd)
+    op_titel = {re.sub(r'\W+', '', (v.get('titel') or '').lower())[:80]: v for v in items.values()}
+    for f in fd:
+        bestaand = op_titel.get(re.sub(r'\W+', '', f['titel'].lower())[:80])
+        if bestaand and not f['doi']:
+            if f['abstract'] and len(f['abstract']) > len(bestaand.get('abstract') or ''):
+                bestaand['abstract'] = f['abstract']
+            if 'feed' not in bestaand.setdefault('routes', []):
+                bestaand['routes'].append('feed')
+            continue
+        kandidaat(f['doi'], None, f['titel'], f['abstract'], f['tijdschrift'], f['issn'], f['datum'], 'feed',
+                  {'link': f['link']})
 
     # PubMed op onderwerp: vangt ook bladen buiten de lijst
     pm = pubmed_nieuw(bronnen['pubmed_zoekvraag'], INHALEN or 10)
@@ -444,6 +506,12 @@ def trials(content, verwacht, site_ncts):
     for v in (verwacht if isinstance(verwacht, list) else verwacht.get('items', [])):
         for n in re.findall(r'NCT\d{8}', json.dumps(v)):
             ncts.setdefault(n, set()).add((v.get('kaart') if isinstance(v, dict) else None) or 'verwacht')
+    # Belangrijke trials van de radar (gerandomiseerd of met NL-centrum, bij een behandelpagina, resultaten nabij of
+    # binnen): ook bewaken op statuswijziging, geposte resultaten en publicaties die het NCT-nummer noemen.
+    for rt in lees(os.path.join(ROOT, 'data', 'radar.json'), {'trials': []}).get('trials', []):
+        if rt.get('kaarten') and (rt.get('gerandomiseerd') or rt.get('nl_centra')) and rt.get('baan') in ('resultaten', 'loopt'):
+            for k in rt['kaarten'][:2]:
+                ncts.setdefault(rt['nct'], set()).add('radar:' + k)
     lijst_ = sorted(ncts)
     uit = []
     for i in range(0, len(lijst_), 100):
