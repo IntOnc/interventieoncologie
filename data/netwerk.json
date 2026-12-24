@@ -2579,7 +2579,7 @@
     "latest"
    ],
    "doi": "10.1002/jso.24222",
-   "openalex": null,
+   "openalex": "W2303482917",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -12064,7 +12064,7 @@
     "latest"
    ],
    "doi": "10.1245/s10434-020-08960-2",
-   "openalex": null,
+   "openalex": "W3046325138",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -16806,7 +16806,7 @@
     "latest"
    ],
    "doi": "10.3389/fonc.2020.622318",
-   "openalex": null,
+   "openalex": "W3128733970",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -19917,7 +19917,7 @@
     "latest"
    ],
    "doi": "10.1007/s00330-020-07283-w",
-   "openalex": null,
+   "openalex": "W3087362778",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -27324,6 +27324,32 @@
   }
  },
  "trials": {
+  "NCT07380633": {
+   "kaarten": [
+    "radar:haic-hcc",
+    "radar:hcc-tace"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": []
+  },
+  "NCT05701488": {
+   "kaarten": [
+    "radar:hcc-tare"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.3389/fonc.2024.1429919",
+    "10.1016/j.hlife.2024.06.007",
+    "10.3748/wjg.v30.i40.4399",
+    "10.1016/j.jvir.2024.11.012",
+    "10.21037/hbsn-23-504",
+    "10.3389/fsurg.2025.1531852",
+    "10.1007/s10620-025-09139-z",
+    "10.21037/cco-25-53",
+    "10.1007/s12672-026-05154-2",
+    "10.1097/hc9.0000000000000977"
+   ]
+  },
   "NCT07090122": {
    "kaarten": [
     "wervel-ablatie"
@@ -27360,7 +27386,8 @@
   },
   "NCT04727307": {
    "kaarten": [
-    "hcc-ablatie"
+    "hcc-ablatie",
+    "radar:hcc-ablatie"
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
@@ -27376,9 +27403,29 @@
     "10.1245/s10434-026-20690-5"
    ]
   },
+  "NCT04522544": {
+   "kaarten": [
+    "radar:hcc-tace",
+    "radar:hcc-tare"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.3389/fonc.2024.1483454",
+    "10.20517/2394-5079.2024.92",
+    "10.21037/hbsn-23-504",
+    "10.1177/17588359251323199",
+    "10.3390/cancers17020236",
+    "10.1007/s10620-025-09139-z",
+    "10.3390/cancers18010039",
+    "10.3390/curroncol33030172",
+    "10.5306/wjco.v17.i5.119163",
+    "10.25259/ijnm_173_2026"
+   ]
+  },
   "NCT05320692": {
    "kaarten": [
-    "hcc-tace"
+    "hcc-tace",
+    "radar:hcc-tace"
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
@@ -27392,6 +27439,24 @@
     "10.1016/j.esmogo.2026.100371",
     "10.1021/acsomega.6c11141",
     "10.3389/fimmu.2026.2025132"
+   ]
+  },
+  "NCT03778957": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.3748/wjg.v32.i13.116481",
+    "10.3389/fradi.2026.1763042",
+    "10.20517/2394-5079.2025.74",
+    "10.5306/wjco.v17.i5.119163",
+    "10.1016/j.annonc.2026.05.226",
+    "10.1016/j.esmogo.2026.100371",
+    "10.3389/fonc.2026.1927223",
+    "10.1080/20450923.2026.2736861",
+    "10.1136/jitc-2026-sitc2026.0026",
+    "10.3390/cancers18223598"
    ]
   },
   "NCT05655949": {
@@ -27467,6 +27532,13 @@
     "10.3390/livers6060114"
    ]
   },
+  "NCT07109336": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "COMPLETED",
+   "publicaties": []
+  },
   "NCT04339036": {
    "kaarten": [
     "net-embolisatie"
@@ -27484,7 +27556,8 @@
   },
   "NCT05198609": {
    "kaarten": [
-    "haic-hcc"
+    "haic-hcc",
+    "radar:haic-hcc"
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
@@ -27562,6 +27635,7 @@
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
+    "10.1038/s41598-026-74217-9",
     "10.11152/mu-4680",
     "10.1093/bjr/tqag047",
     "10.1038/s41598-026-42319-z",
@@ -27570,8 +27644,7 @@
     "10.31435/ijitss.3(51).2026.5954",
     "10.64898/2026.09.18.752667",
     "10.1016/j.ultrasmedbio.2026.08.023",
-    "10.1177/17562872261485822",
-    "10.1016/j.ultrasmedbio.2026.07.025"
+    "10.1177/17562872261485822"
    ]
   },
   "NCT06647342": {
@@ -27580,6 +27653,28 @@
    ],
    "status": "RECRUITING",
    "publicaties": []
+  },
+  "NCT06204159": {
+   "kaarten": [
+    "radar:hcc-tace",
+    "radar:net-embolisatie"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": []
+  },
+  "NCT01918683": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.1155/2019/4304817",
+    "10.1111/liv.14621",
+    "10.3748/wjg.v27.i24.3630",
+    "10.1111/liv.15052",
+    "10.1016/j.iliver.2022.04.002",
+    "10.1080/20450923.2025.2549676"
+   ]
   },
   "NCT06185556": {
    "kaarten": [
@@ -27625,6 +27720,15 @@
    "publicaties": [
     "10.3390/jcm13133828",
     "10.3389/fimmu.2026.1984950"
+   ]
+  },
+  "NCT06114082": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "COMPLETED",
+   "publicaties": [
+    "10.1007/s00270-023-03621-9"
    ]
   },
   "NCT07291973": {
@@ -27714,6 +27818,7 @@
   },
   "NCT04242589": {
    "kaarten": [
+    "radar:vertebroplastiek",
     "vertebroplastiek"
    ],
    "status": "ACTIVE_NOT_RECRUITING",
@@ -27746,6 +27851,42 @@
    "status": "UNKNOWN",
    "publicaties": []
   },
+  "NCT04712643": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.1002/cam4.71787",
+    "10.5306/wjco.v17.i5.119163",
+    "10.1016/j.esmogo.2026.100371",
+    "10.1016/s2468-1253(26)00212-8",
+    "10.1080/20450923.2026.2736861",
+    "10.1016/j.annonc.2026.08.1990",
+    "10.1016/j.annonc.2026.08.5355",
+    "10.1016/j.annonc.2026.08.1991",
+    "10.1021/acsomega.6c11141",
+    "10.1016/j.annonc.2026.10.499"
+   ]
+  },
+  "NCT05377034": {
+   "kaarten": [
+    "radar:hcc-tare"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.3389/fimmu.2024.1460282",
+    "10.1016/j.jvir.2024.11.012",
+    "10.21037/hbsn-23-504",
+    "10.1177/17588359251323199",
+    "10.3892/ol.2025.15088",
+    "10.1007/s10620-025-09139-z",
+    "10.1097/js9.0000000000003520",
+    "10.54097/a36v5b03",
+    "10.3390/cancers18152380",
+    "10.1159/lic/admag012"
+   ]
+  },
   "NCT06184321": {
    "kaarten": [
     "effusie-drainage"
@@ -27773,7 +27914,8 @@
   },
   "NCT05129787": {
    "kaarten": [
-    "crc-ablatie"
+    "crc-ablatie",
+    "radar:crc-ablatie"
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
@@ -27815,6 +27957,18 @@
     "10.1080/17476348.2025.2582248"
    ]
   },
+  "NCT04375891": {
+   "kaarten": [
+    "radar:wervel-ablatie"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.1186/s13063-020-04895-x",
+    "10.1001/jamanetworkopen.2022.31930",
+    "10.3390/ijms232415680",
+    "10.1093/neuonc/noaf231"
+   ]
+  },
   "NCT05364502": {
    "kaarten": [
     "tumorbloeding"
@@ -27824,6 +27978,17 @@
     "10.1002/btm2.10680",
     "10.21203/rs.3.rs-7236105/v1",
     "10.3390/biomedicines14071610"
+   ]
+  },
+  "NCT05546372": {
+   "kaarten": [
+    "cca-biliair"
+   ],
+   "status": "RECRUITING",
+   "publicaties": [
+    "10.3390/cancers15082368",
+    "10.1080/17474124.2026.2729325",
+    "10.1186/s13063-026-10070-5"
    ]
   },
   "NCT05286814": {
@@ -27856,12 +28021,41 @@
     "10.1016/j.annonc.2026.05.289"
    ]
   },
+  "NCT06798194": {
+   "kaarten": [
+    "radar:hcc-ablatie"
+   ],
+   "status": "COMPLETED",
+   "publicaties": []
+  },
   "NCT07594340": {
    "kaarten": [
     "haic-hcc"
    ],
    "status": "RECRUITING",
    "publicaties": []
+  },
+  "NCT06900543": {
+   "kaarten": [
+    "radar:hcc-tace",
+    "radar:hcc-tare"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.1002/cai2.70059"
+   ]
+  },
+  "NCT05563870": {
+   "kaarten": [
+    "radar:cca-biliair"
+   ],
+   "status": "COMPLETED",
+   "publicaties": [
+    "10.3390/cancers15082368",
+    "10.1055/s-0044-1782948",
+    "10.31925/farmacia.2024.3.10",
+    "10.1055/s-0045-1805333"
+   ]
   },
   "NCT05428735": {
    "kaarten": [
@@ -27878,6 +28072,13 @@
     "10.21037/hbsn-2025-511",
     "10.21037/hbsn-2025-560"
    ]
+  },
+  "NCT07247565": {
+   "kaarten": [
+    "radar:neurolyse"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": []
   },
   "NCT06480955": {
    "kaarten": [
@@ -27900,6 +28101,19 @@
     "10.1111/bju.70448"
    ]
   },
+  "NCT05551299": {
+   "kaarten": [
+    "cca-biliair"
+   ],
+   "status": "RECRUITING",
+   "publicaties": [
+    "10.3390/molecules29153704",
+    "10.71781/4502",
+    "10.1039/d6cs00165c",
+    "10.6084/m9.figshare.c.8892026",
+    "10.1186/s12876-026-05557-z"
+   ]
+  },
   "NCT05405101": {
    "kaarten": [
     "adrenal-ablatie"
@@ -27915,6 +28129,32 @@
     "10.1136/bmjopen-2025-111798"
    ]
   },
+  "NCT05128032": {
+   "kaarten": [
+    "radar:crc-tare",
+    "radar:hcc-tare"
+   ],
+   "status": "COMPLETED",
+   "publicaties": []
+  },
+  "NCT05016245": {
+   "kaarten": [
+    "radar:hcc-tace",
+    "radar:hcc-tare"
+   ],
+   "status": "COMPLETED",
+   "publicaties": [
+    "10.3389/fmed.2025.1549676",
+    "10.3389/978-2-8325-7221-4"
+   ]
+  },
+  "NCT07845266": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "COMPLETED",
+   "publicaties": []
+  },
   "NCT07326137": {
    "kaarten": [
     "neurolyse"
@@ -27929,6 +28169,7 @@
    ],
    "status": "RECRUITING",
    "publicaties": [
+    "10.4292/wjgpt.126397",
     "10.11152/mu-4680",
     "10.3390/biomedicines13092182",
     "10.3390/cancers17183072",
@@ -27937,8 +28178,7 @@
     "10.1016/j.eclinm.2026.103926",
     "10.1002/cncr.70547",
     "10.1016/j.ijrobp.2026.06.891",
-    "10.3390/cancers18182931",
-    "10.1007/s12029-026-01632-6"
+    "10.3390/cancers18182931"
    ]
   },
   "NCT06304766": {
@@ -27956,6 +28196,24 @@
     "thyroid-ablatie"
    ],
    "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": []
+  },
+  "NCT02435953": {
+   "kaarten": [
+    "radar:hcc-ablatie",
+    "radar:hcc-tace"
+   ],
+   "status": "COMPLETED",
+   "publicaties": [
+    "10.1002/14651858.cd013345",
+    "10.1001/jamaoncol.2026.2366"
+   ]
+  },
+  "NCT07761650": {
+   "kaarten": [
+    "radar:neurolyse"
+   ],
+   "status": "COMPLETED",
    "publicaties": []
   },
   "NCT05422690": {
@@ -27978,6 +28236,42 @@
    ],
    "status": "NOT_YET_RECRUITING",
    "publicaties": []
+  },
+  "NCT05301842": {
+   "kaarten": [
+    "radar:hcc-tace"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.2147/jhc.s579537",
+    "10.1002/cai2.70059",
+    "10.1002/cam4.71787",
+    "10.1007/s10147-026-02990-8",
+    "10.1200/jco.2026.44.17_suppl.lba4000",
+    "10.1016/j.annonc.2026.06.007",
+    "10.1016/j.esmogo.2026.100371",
+    "10.1016/s1470-2045(26)00278-0",
+    "10.1016/j.annonc.2026.10.041",
+    "10.1021/acsomega.6c11141"
+   ]
+  },
+  "NCT04283890": {
+   "kaarten": [
+    "radar:leverperfusie"
+   ],
+   "status": "ACTIVE_NOT_RECRUITING",
+   "publicaties": [
+    "10.1007/s10555-025-10298-8",
+    "10.1016/j.esmorw.2025.100385",
+    "10.1016/j.esmorw.2025.100384",
+    "10.1159/000549994",
+    "10.32604/or.2025.071831",
+    "10.3390/cancers18030475",
+    "10.3389/fdgth.2025.1721363",
+    "10.1016/s1470-2045(25)00720-x",
+    "10.3322/caac.70091",
+    "10.1111/pcmr.70102"
+   ]
   },
   "NCT05949099": {
    "kaarten": [
