@@ -7,15 +7,15 @@ Lees eerst `gemeenschappelijk.md` (opstarten, bronnen, publiceren) en `redactieg
 ## 1. Steekproef trekken
 Trek met een script een willekeurige steekproef (seed = datum van vandaag), uit tekst die in de afgelopen 24 uur
 is gewijzigd (git log van `content.json`) voor minstens de helft, de rest uit de hele site:
-- **dagelijks (ma-za), 10 items:** 5 getallen uit `results`, `vgl_res`, `vgl_sam`, `sterk` en `bl`, elk met de bron
+- **maandag en woensdag, 10 items:** 5 getallen uit `results`, `vgl_res`, `vgl_sam`, `sterk` en `bl`, elk met de bron
   waaraan ze zijn toegeschreven; 2 samenvattingen van literatuurrijen (`core`/`latest`); 1 richtlijnregel
   (`gl_kort` of `guides`); 1 groen accent of punt in `sterk`; 1 trialkoppeling (`ongoing` of `data/trials`).
-- **elke dag extra:** 3 artikelen die de archiefronde in de afgelopen 24 uur heeft afgewezen of als
+- **elke run extra:** 3 artikelen die de archiefronde sinds de vorige steekproef heeft afgewezen of als
   `gezien_archief` heeft gemarkeerd (`gezien.json`, `"bron": "archief"`). Was de afwijzing onterecht (de
   studie had volgens de regels van `archief.md` opgenomen moeten worden), neem hem dan alsnog op en meld het
   met "Let op:". Bij twee of meer onterechte afwijzingen in een week: zet in `pipeline/rondes/archief.md`
   het aantal werkers terug van zes naar drie en meld dat.
-- **zondag, 20 items:** 10 getallen, 5 samenvattingen, 3 richtlijnregels en 2 trialkoppelingen, uit de hele week;
+- **vrijdag, 20 items:** 10 getallen, 5 samenvattingen, 3 richtlijnregels en 2 trialkoppelingen, uit de hele week;
   daarnaast een trendanalyse over `pipeline/steekproef.json` van de afgelopen 7 dagen (foutpercentage per ronde
   en per soort fout).
 Controleer geen item dat in de afgelopen 30 dagen al in `pipeline/steekproef.json` als gecontroleerd staat
@@ -33,7 +33,7 @@ Controleer geen item dat in de afgelopen 30 dagen al in `pipeline/steekproef.jso
   `results`) en op tekst die door twee rondes over elkaar heen is geschreven.
 
 ## 2b. Eerlijke selectie (pagina's in de nieuwe opzet, `lay: 2`)
-Kies elke dag drie pagina's met `lay: 2` (eerst de nog nooit gecontroleerde, dan de langst niet gecontroleerde; houd dat bij in `pipeline/steekproef.json`) en
+Kies elke run drie pagina's met `lay: 2` (eerst de nog nooit gecontroleerde, dan de langst niet gecontroleerde; houd dat bij in `pipeline/steekproef.json`) en
 toets of de zichtbare selectie eerlijk is. Leg de zichtbare tekst (`bl`, `sterk.kort`, `regels`, en `k` per
 vergelijking) naast de volledige literatuur en `vgl_res` van de pagina:
 - Staat de sterkste ongunstige studie (RCT, meta-analyse of groot gecorrigeerd cohort) zichtbaar, in de conclusie

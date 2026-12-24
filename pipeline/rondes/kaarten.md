@@ -9,6 +9,12 @@ de datum van vandaag in dat bestand: `{"<id>": "JJJJ-MM-DD"}`.
 deze ronde `pipeline/rondes/paginamodel.md` uit (zes pagina's per run, elk door een eigen werker). Een pagina die de inhaalslag herzag, telt als
 nagelopen: zet die datum ook in `nagelopen.json`. Pas als `klaar` true is, geldt de ronde hieronder.
 
+**Zuinig (sinds 24 december 2026).** Een pagina die al in de nieuwe opzet staat, herzie je niet opnieuw van
+voren af aan. Kijk alleen naar wat sinds de datum in `nagelopen.json` is bijgekomen of veranderd: nieuwe
+kandidaten en archiefitems voor de kaart, nieuwe vergelijkende studies, open taken in `data/taken.json`, nieuwe
+richtlijnen en trials. Is er niets wezenlijks nieuw, dan zet je alleen de datum bij en ga je door naar de
+volgende pagina. Werk zonder extra werkers (geen Agent-tool), tenzij een pagina echt grondig herzien moet worden.
+
 Lees eerst `gemeenschappelijk.md`.
 
 De dagelijkse scan vangt wat nieuw verschijnt. Deze ronde zoekt wat de site mist

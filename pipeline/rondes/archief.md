@@ -21,22 +21,24 @@ het onderdeel "Kritische beoordeling: lezen als hoogleraar interventieradiologie
 - `pipeline/gezien.json`: alles wat al beoordeeld is. Sla elk item over dat daar al staat
   (het overzicht wordt niet na elke ronde opnieuw gemaakt).
 
-## Zes werkers per run (parallel)
+## Twee werkers per run (parallel)
 
-Deze geplande taak draait één keer per uur; binnen elke run werk je met **zes werkers tegelijk**,
-zodat er per uur zes porties worden beoordeeld. Jij bent de coördinator.
+Sinds 24 december 2026 draait deze geplande taak **één keer per nacht** met **twee werkers** (zuiniger met het
+gebruikstegoed; Kenneth). Jij bent de coördinator.
 
-1. Kloon zoals de opdracht zegt en lees de bronnen hieronder. Bepaal de **vijf kaarten** die als
-   eerste aan de beurt zijn volgens stap 1 van de werkwijze (meest recente jaar met open
-   niveau-A-items, daarbinnen de kaarten met de meeste open items; vijf verschillende kaarten).
-   Zijn er minder dan vijf kaarten met open niveau-A-items, dan krijgen de vrije werkers elk een eigen deel van
-   de grensgevallen (verdeel op jaar, zodat ze niet dezelfde items pakken), met dezelfde volgorde als werker 6.
-   Werker 6 doet alleen grensgevallen (stap 3, tot 60 items, in de volgorde: sterke opzet, dan
-   n rond de grens, dan opzet onbekend met een kaarthint, dan de rest).
+1. Kloon zoals de opdracht zegt en lees de bronnen hieronder.
+   - **Werker 1, niveau A:** de kaart die als eerste aan de beurt is volgens stap 1 van de werkwijze (meest recente
+     jaar met open niveau-A-items, daarbinnen de kaart met de meeste open items). Kaarten over behandelingen die
+     het AVL niet aanbiedt (HCC, cholangiocarcinoom, prostaat, IRE, leverperfusie) komen pas aan de beurt als
+     de andere kaarten geen open niveau-A-items meer hebben.
+   - **Werker 2, grensgevallen:** tot 40 grensgevallen (stap 3), nieuwste jaar eerst, in de volgorde: sterke
+     opzet, dan n rond de grens, dan opzet onbekend met een kaarthint, dan de rest. Zo worden de grensgevallen
+     geleidelijk afgewerkt.
+   - Zijn er geen open niveau-A-items meer, dan doen beide werkers grensgevallen (verdeel op jaar).
 2. Maak per werker een eigen kopie van de kloon: `cp -a <kloon> /tmp/werker1` tot en met
-   `/tmp/werker6` (de push-URL zit in de kopie; zet het token nergens anders neer en geef het
+   `/tmp/werker2` (de push-URL zit in de kopie; zet het token nergens anders neer en geef het
    nooit door in een opdracht aan een werker).
-3. Start de zes werkers tegelijk met de Agent-tool (subagent_type general-purpose, op de
+3. Start de twee werkers tegelijk met de Agent-tool (subagent_type general-purpose, op de
    achtergrond). Geef elke werker: zijn map, zijn kaart (of "grensgevallen"), en de opdracht om
    `pipeline/rondes/gemeenschappelijk.md` en `pipeline/rondes/archief.md` (onderdeel "Werkwijze
    per run", stap 2 tot en met 5) uit te voeren voor alleen die kaart, te publiceren met
