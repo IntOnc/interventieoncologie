@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 612,
+  "totaal": 605,
   "per_prioriteit": {
    "1": 5,
-   "2": 432,
-   "3": 175
+   "2": 426,
+   "3": 174
   },
   "per_soort": {
-   "kandidaat": 149,
-   "nieuwe_publicatie": 203,
+   "kandidaat": 147,
+   "nieuwe_publicatie": 201,
    "richtlijn_gewijzigd": 1,
-   "getal_herleiden": 200,
+   "getal_herleiden": 198,
    "nl_en_verschil": 9,
    "trial_status": 1,
-   "belasting_invullen": 34,
+   "belasting_invullen": 33,
    "bron_koppelen": 9,
    "getal_toevoegen": 2,
    "link_kapot": 2,
@@ -197,26 +197,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1007/s00268-013-2321-1",
    "uitkomst": "87fd4a2d63"
-  },
-  {
-   "id": "a572fd6d03",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel: ['11.4', '24', '37.2', '47'] staat niet in het abstract van 'Outpatient Talc Administration by Indwelling Pleural Catheter for Malignant Effusion'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1056/NEJMoa1716883",
-   "uitkomst": "3964dba21f"
-  },
-  {
-   "id": "3370ae3cb3",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "effusie-drainage",
-   "wat": "Resultaatregel: ['88'] staat niet in het abstract van 'Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Cathete'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1097/LBR.0000000000001108",
-   "uitkomst": "f523347a10"
   },
   {
    "id": "85fefcb845",
@@ -1131,22 +1111,6 @@
    "kaart": "ect-wervel",
    "wat": "Interventional radiology in bone metastases: Current concepts and perspectives (Joint Bone Spine, 2026): verbonden met 8 site-publicaties.",
    "doi": "10.1016/j.jbspin.2026.106076"
-  },
-  {
-   "id": "21ab230c54",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "effusie-drainage",
-   "wat": "Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial (The Lancet Respiratory Medicine, 2026): verbonden met 6 site-publicaties.",
-   "doi": "10.1016/s2213-2600(25)00409-6"
-  },
-  {
-   "id": "32ca6a6978",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "effusie-drainage",
-   "wat": "A randomized comparison of indwelling pleural catheter and doxycycline pleurodesis in the management of malignant pleural effusions (Cancer, 1999): verbonden met 6 site-publicaties.",
-   "doi": "10.1002/(sici)1097-0142(19991115)86:10<1992::aid-cncr16>3.0.co;2-m"
   },
   {
    "id": "ea27f86459",
@@ -2711,35 +2675,6 @@
     "Operating procedures for electrochemotherapy in bone metastases: Resul",
     "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
     "Electrochemotherapy in metastatic epidural spinal cord compression: a "
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "0a8a549645",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "effusie-drainage",
-   "wat": "Combined Ultrasound-Guided Thoracentesis, Percutaneous Pleural Biopsy, and Indwelling Pleural Catheter Insertion as the First Intervention in Patients With High Likelihood of Malignant Pleural Effusion. (CHEST Pulm): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.chpulm.2025.100201",
-   "raakt": [
-    "Outpatient Talc Administration by Indwelling Pleural Catheter for Mali",
-    "Effect of an Indwelling Pleural Catheter vs Chest Tube and Talc Pleuro",
-    "Effect of an Indwelling Pleural Catheter vs Talc Pleurodesis on Hospit"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "8939dcf113",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "effusie-drainage",
-   "wat": "Contemporary Pleural Drainage in Adult Practice: Image-Guided Techniques, Procedural Safety, Training Standards, and Malignant Pleural Effusion Management (Journal of Clinical Medicine): citeert 4 publicaties van de site.",
-   "doi": "10.3390/jcm15145585",
-   "raakt": [
-    "Outpatient Talc Administration by Indwelling Pleural Catheter for Mali",
-    "Aggressive versus symptom-guided drainage of malignant pleural effusio",
-    "Effect of an Indwelling Pleural Catheter vs Chest Tube and Talc Pleuro",
-    "Effect of an Indwelling Pleural Catheter vs Talc Pleurodesis on Hospit"
    ],
    "lijkt_op": null
   },
@@ -4723,13 +4658,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "ba906e6b53",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "effusie-drainage",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "c6f77717f9",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -5199,15 +5127,6 @@
    "url": "https://link.springer.com/article/10.1186/s12957-020-01940-6"
   },
   {
-   "id": "067e25aa34",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "effusie-drainage",
-   "wat": "Samenvatting van 'Aggressive versus symptom-guided drainage of malignant pleural effusion via indwelling ple': ['11.4', '37.2'] (van 5) niet in het abstract.",
-   "veld": "core[5]",
-   "url": "https://doi.org/10.1016/S2213-2600(18)30288-1"
-  },
-  {
    "id": "5c6db7b7aa",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -5215,6 +5134,15 @@
    "wat": "Samenvatting van 'Risk factors associated with complications of palliative drainage of ascites with tunneled': ['1.8', '100', '2.2', '21.1', '26.6', '36.4', '42.1', '43', '43.9', '8.8'] (van 13) niet in het abstract.",
    "veld": "latest[2]",
    "url": "https://journals.sagepub.com/doi/10.1177/17562848241310183"
+  },
+  {
+   "id": "a0e6c4681e",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "effusie-drainage",
+   "wat": "Samenvatting van 'Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus m': ['0.26', '19.6'] (van 16) niet in het abstract.",
+   "veld": "latest[6]",
+   "url": "https://doi.org/10.1016/S2213-2600(25)00409-6"
   },
   {
    "id": "100c358ae6",

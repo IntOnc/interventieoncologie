@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2063,
+  "paren": 2066,
   "nl_en_verschil": 24,
-  "publicaties": 1192,
-  "getallen_samenvatting": 11879,
-  "niet_herleid_samenvatting": 872,
-  "zonder_abstract": 161,
+  "publicaties": 1195,
+  "getallen_samenvatting": 11907,
+  "niet_herleid_samenvatting": 874,
+  "zonder_abstract": 162,
   "regels": 219,
   "regels_niet_herleid": 117,
   "regels_bron_onbekend": 11,
@@ -2605,6 +2605,18 @@
     "8.8"
    ],
    "van": 13
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "effusie-drainage",
+   "veld": "latest[6]",
+   "titel": "Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus m",
+   "url": "https://doi.org/10.1016/S2213-2600(25)00409-6",
+   "niet_in_abstract": [
+    "0.26",
+    "19.6"
+   ],
+   "van": 16
   },
   {
    "soort": "regel_getal",
