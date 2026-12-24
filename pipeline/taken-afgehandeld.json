@@ -1083,5 +1083,60 @@
   "id": "ea02ac3d41",
   "datum": "2026-12-24",
   "reden": "Herhaalbaar staat ingevuld (Hyder et al., mediaan 2 sessies); voor opname, verdoving en herstel staat in geen enkel abstract op de pagina een letterlijke waarde. Volledige tekst van CIRT (Springer) ophalen werd niet toegestaan; velden bewust leeg gelaten."
+ },
+ {
+  "id": "87daac2349",
+  "datum": "2026-12-24",
+  "reden": "6,3% staat letterlijk in het abstract van Ward et al. (AJR 2024, 10.2214/AJR.24.31392; data/bronnen/abstracts.json): 'seven of 112 (6.3%) patients had a minor AE'. De regel noemt Ward voor dit getal; de taak koppelde het aan FIRST (Sanvido et al.). Regel klopt, geen wijziging."
+ },
+ {
+  "id": "7ec0d4349e",
+  "datum": "2026-12-24",
+  "reden": "Alle getallen staan letterlijk in de abstracts van de studies die de regel noemt: 662, 88,1% en 3,5% in Felicia et al. (Diagn Interv Imaging 2026, 10.1016/j.diii.2026.12.003; data/bronnen/nieuw.json): '662 interventions ... 583/662 (88.1%) involved the pelvis ... a major complication after 23/662 (3.5%)'; 2,8% in Goker et al. (J Bone Joint Surg Am 2025, PMID 39977531): 'Complications were observed in 3 cases (2.8%)'; 11% en 10% in Park et al. (Ann Surg Oncol 2021, 10.1245/s10434-021-10640-8): 'observed in 11% and 10%'. De taak koppelde ze aan Liu et al. (CVIR 2019), wiens 27,78% wel in diens abstract staat. Geen wijziging."
+ },
+ {
+  "id": "1082d39de2",
+  "datum": "2026-12-24",
+  "reden": "30 en 48 maanden staan letterlijk in het abstract van Lu et al. (Cancer Med 2025, 10.1002/cam4.70735; data/bronnen/abstracts.json): 'shorter in the residual tumor group (30 vs. 48 months, p = 0.009)'. De regel noemt Lu 2025; de taak koppelde het aan Jiang et al. (Front Oncol 2020). Geen wijziging."
+ },
+ {
+  "id": "48133e244a",
+  "datum": "2026-12-24",
+  "reden": "2,7 jaar staat letterlijk in het abstract van COLDFIRE-2 (Meijerink et al., Radiology 2021, 10.1148/radiol.2021203089; data/bronnen/abstracts.json): 'Median overall survival from first IRE was 2.7 years (95% CI: 1.6, 3.8)'. De regel noemt Meijerink; de taak koppelde het aan van der Lei et al. (CVIR 2026). Geen wijziging."
+ },
+ {
+  "id": "0f912965d6",
+  "datum": "2026-12-24",
+  "reden": "40% en 62 procedures staan letterlijk in het abstract van COLDFIRE-2 (Meijerink et al., Radiology 2021): '34 adverse events in 25 of the 62 procedures (overall complication rate, 40%)'. De regel noemt Meijerink; de taak koppelde het aan van der Lei et al. (CVIR 2026). Geen wijziging."
+ },
+ {
+  "id": "6ff39374e6",
+  "datum": "2026-12-24",
+  "reden": "Tapping et al. (JVIR 2014): de p-waarden 0,012, 0,022, 0,023 en 0,032 staan letterlijk in het abstract ('P = .012' enz.). '24 uur' en de aard van de complicaties (sepsis, ureterletsel) staan niet in het abstract in de repo (daar verminkt); de samenvatting is teruggebracht tot 'twee onmiddellijke complicaties' en de oude kanttekening over niet-geverifieerde p-waarden is geschrapt. Volledige tekst niet opgehaald (WebFetch PubMed niet beantwoord)."
+ },
+ {
+  "id": "63ccc6cc6e",
+  "datum": "2026-12-24",
+  "reden": "van Son et al. (World J Urol 2019): de percentages per techniek (42,2/36,4/26,7) en de HR 0,36 (0,17-0,74) staan niet in het abstract en de volledige tekst is niet opgehaald; ze zijn uit de samenvatting gehaald. Clavien 3-4 gecorrigeerd naar 'Clavien 3' zoals in het abstract."
+ },
+ {
+  "id": "3c6f9778e6",
+  "datum": "2026-12-24",
+  "reden": "Ramadan et al. (J Robot Surg 2025): aantal studies (9), follow-up 16 tot 42,4 maanden en de betrouwbaarheidsintervallen staan niet in het abstract; uit de samenvatting en uit de resultaatregel in res_groepen ('meta-analyse, 277 patiënten') gehaald."
+ },
+ {
+  "id": "d83ae91e46",
+  "datum": "2026-12-24",
+  "reden": "Oddens et al. (Tijdschr Urol 2017): het abstract noemt geen patiëntaantallen of termijnen (12 dagen, 15 en 18 maanden, 8 bij 20 mm); samenvatting herschreven naar de inhoud van het abstract."
+ },
+ {
+  "id": "9074eafb73",
+  "datum": "2026-12-24",
+  "reden": "belasting.json conduit-enkelj ingevuld: opname 'dagbehandeling' (Maher et al., J Med Imaging Radiat Oncol 2008: '331 of 378 procedures (87 %) were carried out as outpatients') en herhaalbaar 'ja' (Tapping et al., JVIR 2014: '100% (70 of 70) for stent exchange'). Verdoving en herstel bewust leeg: geen bron op de pagina noemt ze voor de conduitroute."
+ },
+ {
+  "id": "ef188857bd",
+  "datum": "2026-12-24",
+  "reden": "Nieuwste publicatie blijft 202501: in nieuw.json, kandidaten.json en het archief geen nieuwere studie over trans-conduit drainage van een uretero-enterale strictuur (wel case reports en nefrostomiestudies voor urineweg-drainage); WebSearch leverde geen bruikbare sleutelstudie. Wel Maher et al. 2008 toegevoegd (archief). Kaart zonder beweging gemeld."
  }
 ]
