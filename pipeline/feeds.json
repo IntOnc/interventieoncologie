@@ -1,18 +1,70 @@
 {
  "uitleg": "Nieuwsfeeds (RSS/Atom) van de belangrijkste bladen, voor artikelen die online first verschijnen, vaak met abstract. Opgehaald door ophalen.py (route 'feed'); een feed die faalt staat in data/bronnen/verslag.json onder fouten. issn = het ISSN zoals in pipeline/bronnen.json, zodat de groep (A/B/mega) klopt.",
  "feeds": [
-  {"naam": "CardioVascular and Interventional Radiology", "issn": "1432-086X", "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=270&channel-name=CardioVascular+and+Interventional+Radiology"},
-  {"naam": "CVIR Endovascular", "issn": "2520-8934", "url": "https://cvirendovasc.springeropen.com/articles/most-recent/rss.xml"},
-  {"naam": "Journal of Vascular and Interventional Radiology (in press)", "issn": "1051-0443", "url": "https://www.jvir.org/inpress.rss"},
-  {"naam": "Journal of Vascular and Interventional Radiology (huidig nummer)", "issn": "1051-0443", "url": "https://www.jvir.org/current.rss"},
-  {"naam": "Journal of Vascular and Interventional Radiology (ScienceDirect)", "issn": "1051-0443", "url": "https://rss.sciencedirect.com/publication/science/10510443"},
-  {"naam": "European Radiology", "issn": "1432-1084", "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=330&channel-name=European+Radiology"},
-  {"naam": "Radiology (ahead of print)", "issn": "1527-1315", "url": "https://pubs.rsna.org/action/showFeed?type=axatoc&feed=rss&jc=radiology"},
-  {"naam": "International Journal of Hyperthermia", "issn": "0265-6736", "url": "https://www.tandfonline.com/feed/rss/ihyt20"},
-  {"naam": "European Journal of Radiology", "issn": "0720-048X", "url": "https://rss.sciencedirect.com/publication/science/0720048X"},
-  {"naam": "Diagnostic and Interventional Imaging", "issn": "2211-5684", "url": "https://rss.sciencedirect.com/publication/science/22115684"},
-  {"naam": "Lancet Oncology (online first)", "issn": "1474-5488", "url": "https://www.thelancet.com/rssfeed/lanonc_online.xml"},
-  {"naam": "Journal of Clinical Oncology (ahead of print)", "issn": "1527-7755", "url": "https://ascopubs.org/action/showFeed?type=axatoc&feed=rss&jc=jco"},
-  {"naam": "Annals of Surgical Oncology", "issn": "1534-4681", "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=10434&channel-name=Annals+of+Surgical+Oncology"}
+  {
+   "naam": "CardioVascular and Interventional Radiology",
+   "issn": "1432-086X",
+   "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=270&channel-name=CardioVascular+and+Interventional+Radiology"
+  },
+  {
+   "naam": "CVIR Endovascular",
+   "issn": "2520-8934",
+   "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=42155&channel-name=CVIR+Endovascular"
+  },
+  {
+   "naam": "Journal of Vascular and Interventional Radiology (in press)",
+   "issn": "1051-0443",
+   "url": "https://www.jvir.org/inpress.rss"
+  },
+  {
+   "naam": "Journal of Vascular and Interventional Radiology (huidig nummer)",
+   "issn": "1051-0443",
+   "url": "https://www.jvir.org/current.rss"
+  },
+  {
+   "naam": "Journal of Vascular and Interventional Radiology (ScienceDirect)",
+   "issn": "1051-0443",
+   "url": "https://rss.sciencedirect.com/publication/science/10510443"
+  },
+  {
+   "naam": "European Radiology",
+   "issn": "1432-1084",
+   "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=330&channel-name=European+Radiology"
+  },
+  {
+   "naam": "Radiology (ahead of print)",
+   "issn": "1527-1315",
+   "url": "https://pubs.rsna.org/action/showFeed?type=etoc&feed=rss&jc=radiology"
+  },
+  {
+   "naam": "International Journal of Hyperthermia",
+   "issn": "0265-6736",
+   "url": "https://www.tandfonline.com/feed/rss/ihyt20"
+  },
+  {
+   "naam": "European Journal of Radiology",
+   "issn": "0720-048X",
+   "url": "https://rss.sciencedirect.com/publication/science/0720048X"
+  },
+  {
+   "naam": "Diagnostic and Interventional Imaging",
+   "issn": "2211-5684",
+   "url": "https://rss.sciencedirect.com/publication/science/22115684"
+  },
+  {
+   "naam": "Lancet Oncology (online first)",
+   "issn": "1474-5488",
+   "url": "https://www.thelancet.com/rssfeed/lanonc_online.xml"
+  },
+  {
+   "naam": "Journal of Clinical Oncology (ahead of print)",
+   "issn": "1527-7755",
+   "url": "https://ascopubs.org/action/showFeed?type=axatoc&feed=rss&jc=jco"
+  },
+  {
+   "naam": "Annals of Surgical Oncology",
+   "issn": "1534-4681",
+   "url": "https://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=10434&channel-name=Annals+of+Surgical+Oncology"
+  }
  ]
 }
