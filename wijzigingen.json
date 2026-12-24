@@ -3,6 +3,552 @@
  "regels": [
   {
    "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "tekst",
+   "wat": "Cementoplastiek en percutane schroeffixatie bij botmetastasen buiten de wervelkolom",
+   "velden": [
+    "crit",
+    "results",
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Safety of image-guided percutaneous osteosynthesis: A six-year cohort study",
+     "bron": "https://doi.org/10.1016/j.diii.2026.12.003"
+    },
+    {
+     "wat": "Percutaneous Cementation for Improvement of Pain and Function for Osteolytic Pelvic Metastasis: A Systematic Review",
+     "bron": "https://doi.org/10.5435/jaaos-d-23-00969"
+    },
+    {
+     "wat": "Mechanisms and protective factors of pulmonary cement embolism associated with percutaneous cementoplasty for bone metastasis in the pelvis: A retro-prospective study",
+     "bron": "https://doi.org/10.1007/s00256-025-05015-z"
+    },
+    {
+     "wat": "Cementoplasty of metastases of the proximal femur: is it a safe palliative option?",
+     "bron": "https://doi.org/10.1016/j.jvir.2012.06.027"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Lytische metastase in bekken, sacrum, acetabulum of proximaal femur met mechanische pijn of een dreigende of bestaande pathologische fractuur (Dien et al., Eur Radiol 2024; Dassa et al., Radiology 2020). • Open chirurgie is te belastend, of de systemische behandeling mag niet lang worden onderbroken (Dowd et al., J Am Acad Orthop Surg 2026). • Cement alleen bij drukbelasting (acetabulumdak, sacrum); bij buig- en torsiekrachten, zoals in de femurhals, schroeven erbij, omdat cement daar onvoldoende weerstand biedt (Cazzato et al., Cardiovasc Intervent Radiol 2015; Tian et al., Cardiovasc Intervent Radiol 2015).",
+      "en": "Lytic metastasis in the pelvis, sacrum, acetabulum or proximal femur with mechanical pain or an impending or existing pathological fracture (Dien et al., Eur Radiol 2024; Dassa et al., Radiology 2020). • Open surgery is too burdensome, or systemic treatment must not be interrupted for long (Dowd et al., J Am Acad Orthop Surg 2026). • Cement alone under compressive load (acetabular roof, sacrum); under bending and torsional forces, such as in the femoral neck, add screws, because cement offers insufficient resistance there (Cazzato et al., Cardiovasc Intervent Radiol 2015; Tian et al., Cardiovasc Intervent Radiol 2015)."
+     },
+     "nieuw": {
+      "nl": "Lytische metastase in bekken, sacrum, acetabulum of proximaal femur met mechanische pijn of een dreigende of bestaande pathologische fractuur (Dien et al., Eur Radiol 2024; Dassa et al., Radiology 2020). • Open chirurgie is te belastend, of de systemische behandeling mag niet lang worden onderbroken (Dowd et al., J Am Acad Orthop Surg 2026). • Cement alleen bij drukbelasting (acetabulumdak, sacrum); bij buig- en torsiekrachten, zoals in de femurhals, schroeven erbij, omdat cement daar onvoldoende weerstand biedt: na cement alleen in het proximale femur een fractuur bij 7 van 11 patiënten met corticale aantasting over meer dan 30 mm (Cazzato et al., Cardiovasc Intervent Radiol 2015; Tian et al., Cardiovasc Intervent Radiol 2015; Deschamps et al., J Vasc Interv Radiol 2012).",
+      "en": "Lytic metastasis in the pelvis, sacrum, acetabulum or proximal femur with mechanical pain or an impending or existing pathological fracture (Dien et al., Eur Radiol 2024; Dassa et al., Radiology 2020). • Open surgery is too burdensome, or systemic treatment must not be interrupted for long (Dowd et al., J Am Acad Orthop Surg 2026). • Cement alone under compressive load (acetabular roof, sacrum); under bending and torsional forces, such as in the femoral neck, add screws, because cement offers insufficient resistance there: after cement alone in the proximal femur, fracture in 7 of 11 patients with cortical involvement over 30 mm (Cazzato et al., Cardiovasc Intervent Radiol 2015; Tian et al., Cardiovasc Intervent Radiol 2015; Deschamps et al., J Vasc Interv Radiol 2012)."
+     }
+    },
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Uitgebreide destructie rond het acetabulum: open reconstructie gaf meer pijnverlichting en betere loopfunctie (Colman et al., J Arthroplasty 2015). • Langdurige belastbaarheid nodig: na percutane fixatie van de femurhals vaker een revisie dan na een intramedullaire pen (16% tegen 5%; Jiang et al., Cardiovasc Intervent Radiol 2023). • Pijn zonder mechanische component of fractuurdreiging: dan komen radiotherapie of ablatie eerst in beeld; de richtlijn Botmetastasen noemt radiotherapie als alternatief voor stabilisatie.",
+      "en": "Extensive destruction around the acetabulum: open reconstruction gave more pain relief and better walking function (Colman et al., J Arthroplasty 2015). • Long-term weight-bearing needed: revision more often after percutaneous fixation of the femoral neck than after an intramedullary nail (16% versus 5%; Jiang et al., Cardiovasc Intervent Radiol 2023). • Pain without a mechanical component or fracture risk: radiotherapy or ablation come first; the Dutch guideline on bone metastases names radiotherapy as an alternative to stabilisation."
+     },
+     "nieuw": {
+      "nl": "Uitgebreide destructie rond het acetabulum: open reconstructie gaf meer pijnverlichting en betere loopfunctie (Colman et al., J Arthroplasty 2015). • Langdurige belastbaarheid nodig: na percutane fixatie van de femurhals een revisie bij 16% tegen 5% na een intramedullaire pen, een niet-significant verschil (p=0,234; Jiang et al., Cardiovasc Intervent Radiol 2023). • Pijn zonder mechanische component of fractuurdreiging: dan komen radiotherapie of ablatie eerst in beeld; de richtlijn Botmetastasen noemt radiotherapie als alternatief voor stabilisatie.",
+      "en": "Extensive destruction around the acetabulum: open reconstruction gave more pain relief and better walking function (Colman et al., J Arthroplasty 2015). • Long-term weight-bearing needed: after percutaneous fixation of the femoral neck revision in 16% versus 5% after an intramedullary nail, a non-significant difference (p=0.234; Jiang et al., Cardiovasc Intervent Radiol 2023). • Pain without a mechanical component or fracture risk: radiotherapy or ablation come first; the Dutch guideline on bone metastases names radiotherapy as an alternative to stabilisation."
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Assessment of risk factors for occurrence or worsening of acetabular fracture following percutaneous cementoplasty of acetabulum malignancies",
+   "bron": "https://doi.org/10.1016/j.ejrad.2019.108694",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous Palliative Surgery for Femoral Neck Metastasis Using Hollow Perforated Screw Fixation and Bone Cement",
+   "bron": "https://doi.org/10.2106/jbjs.oa.16.00018",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Cementoplasty of metastases of the proximal femur: is it a safe palliative option?",
+   "bron": "https://doi.org/10.1016/j.jvir.2012.06.027",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Mechanisms and protective factors of pulmonary cement embolism associated with percutaneous cementoplasty for bone metastasis in the pelvis: A retro-prospective study",
+   "bron": "https://doi.org/10.1007/s00256-025-05015-z",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous Cementation for Improvement of Pain and Function for Osteolytic Pelvic Metastasis: A Systematic Review",
+   "bron": "https://doi.org/10.5435/jaaos-d-23-00969",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-consolidatie",
+   "kort": "Cement en schroeven bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Safety of image-guided percutaneous osteosynthesis: A six-year cohort study",
+   "bron": "https://doi.org/10.1016/j.diii.2026.12.003",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "tekst",
+   "wat": "Beeldgeleide biopsie voor diagnose en moleculaire diagnostiek",
+   "velden": [
+    "results",
+    "alts"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Navigational Bronchoscopy or Transthoracic Needle Biopsy for Lung Nodules",
+     "bron": "https://doi.org/10.1056/NEJMoa2414059"
+    },
+    {
+     "wat": "Core needle biopsy in patients with suspected lymphoproliferative disease: diagnostic yield in a large single-center cohort and procedural techniques",
+     "bron": "https://doi.org/10.1007/s44343-026-00051-5"
+    },
+    {
+     "wat": "Percutaneous Adrenal Biopsies in Patients with Cancer: The Utility of Preprocedural Endocrine Workup",
+     "bron": "https://doi.org/10.1016/j.jvir.2025.107989"
+    },
+    {
+     "wat": "Quality and safety of research biopsies in oncology clinical trials",
+     "bron": "https://doi.org/10.1016/j.ejca.2026.116819"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters, cytologie 57% tegen 91% voor biopten (van Putten et al., Nature Medicine 2026); een protocol van tien passages bracht de geschiktheid van 69% naar 92% (Hoang et al., CVIR 2018). • Long: diagnostisch bij 94,1% van 827 coaxiale biopsieën, pneumothorax 20,7%, zonder verband met het aantal cores (Kim et al., Radiology 2024); majeure complicaties 5,7% in een meta-analyse (Heerink et al., Eur Radiol 2017). • Lever en pancreas: CEUS-geleid 96% accuraat tegen 93% met echo in een RCT (Wu et al., Radiology 2022); complicaties 1,9% en mortaliteit 0,02% bij 12.117 biopsieën (Graf et al., PLOS ONE 2025); zaaiing gepoold 1% (BJS Open 2024). • Nier: diagnostische opbrengst 90%, complicaties 3%, zaaiing gepoold 0% (Mjaess et al., Eur Urol 2026); geen verschil in 5-jaars recidiefvrije overleving na biopsie, 96,7% tegen 97,8% (Yoo et al., Ann Surg Oncol 2026). • Bot en weke delen: bot 98,2% diagnostisch in 2321 core-biopsieën (Winkler et al., Eur Radiol 2024), scleroserend bot gepoold 74% (Suh et al., AJR 2018); weke delen 88,5% conclusief (Weigl et al., Cancers 2021). • Recidief na longbiopsie: observationeel en niet eenduidig; meer ipsilateraal pleuraal recidief (sHR 2,58; Hong et al., Thorax 2021) en na lobectomie 21,1% tegen 13,7% recidief na 5 jaar (Jung et al., Ann Surg Oncol 2026), zonder verschil in overleving na sublobaire resectie (Ahn et al., Radiology 2025).",
+      "en": "Molecular profiling: pooled 89.5% adequate in non-small cell lung cancer (Marinelli et al., Eur J Radiol 2026); whole genome sequencing succeeded in 89% of 888 samples, cytology 57% versus 91% for biopsies (van Putten et al., Nature Medicine 2026); a ten-pass protocol raised adequacy from 69% to 92% (Hoang et al., CVIR 2018). • Lung: diagnostic in 94.1% of 827 coaxial biopsies, pneumothorax 20.7%, with no association with core number (Kim et al., Radiology 2024); major complications 5.7% in a meta-analysis (Heerink et al., Eur Radiol 2017). • Liver and pancreas: CEUS-guided 96% accurate versus 93% with ultrasound in an RCT (Wu et al., Radiology 2022); complications 1.9% and mortality 0.02% in 12,117 biopsies (Graf et al., PLOS ONE 2025); seeding pooled 1% (BJS Open 2024). • Kidney: diagnostic yield 90%, complications 3%, seeding pooled 0% (Mjaess et al., Eur Urol 2026); no difference in 5-year recurrence-free survival after biopsy, 96.7% versus 97.8% (Yoo et al., Ann Surg Oncol 2026). • Bone and soft tissue: bone 98.2% diagnostic in 2321 core biopsies (Winkler et al., Eur Radiol 2024), sclerotic bone pooled 74% (Suh et al., AJR 2018); soft tissue 88.5% conclusive (Weigl et al., Cancers 2021). • Recurrence after lung biopsy: observational and inconsistent; more ipsilateral pleural recurrence (sHR 2.58; Hong et al., Thorax 2021) and after lobectomy 21.1% versus 13.7% recurrence at 5 years (Jung et al., Ann Surg Oncol 2026), with no difference in survival after sublobar resection (Ahn et al., Radiology 2025)."
+     },
+     "nieuw": {
+      "nl": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters (van Putten et al., Nature Medicine 2026); een protocol van tien passages bracht de geschiktheid van 69% naar 92% (Hoang et al., CVIR 2018). • Long: niet-diagnostisch gepoold 6,8% van 35.059 biopsieën (Chae et al., Sci Rep 2019); pneumothorax 20,7% bij 827 coaxiale biopsieën, zonder verband met het aantal cores (Kim et al., Radiology 2024); majeure complicaties 5,7% in een meta-analyse (Heerink et al., Eur Radiol 2017). • Lever en pancreas: CEUS-geleid 96% accuraat tegen 93% met echo in een RCT (Wu et al., Radiology 2022); complicaties 1,9% en mortaliteit 0,02% bij 12.117 biopsieën (Graf et al., PLOS ONE 2025); zaaiing gepoold 1% (BJS Open 2024). • Nier: diagnostische opbrengst 90%, complicaties 3%, zaaiing gepoold 0% (Mjaess et al., Eur Urol 2026); geen verschil in 5-jaars recidiefvrije overleving na biopsie, 96,7% tegen 97,8% (Yoo et al., Ann Surg Oncol 2026). • Bot en weke delen: bot 98,2% diagnostisch in 2321 core-biopsieën (Winkler et al., Eur Radiol 2024), scleroserend bot gepoold 74% (Suh et al., AJR 2018); weke delen 88,5% conclusief (Weigl et al., Cancers 2021). • Recidief na longbiopsie: observationeel en niet eenduidig; meer ipsilateraal pleuraal recidief (sHR 2,58; Hong et al., Thorax 2021) en na lobectomie 21,1% tegen 13,7% recidief na 5 jaar (Jung et al., Ann Surg Oncol 2026), zonder verschil in overleving na sublobaire resectie (Ahn et al., Radiology 2025).",
+      "en": "Molecular profiling: pooled 89.5% adequate in non-small cell lung cancer (Marinelli et al., Eur J Radiol 2026); whole genome sequencing succeeded in 89% of 888 samples (van Putten et al., Nature Medicine 2026); a ten-pass protocol raised adequacy from 69% to 92% (Hoang et al., CVIR 2018). • Lung: non-diagnostic in a pooled 6.8% of 35,059 biopsies (Chae et al., Sci Rep 2019); pneumothorax 20.7% in 827 coaxial biopsies, with no association with core number (Kim et al., Radiology 2024); major complications 5.7% in a meta-analysis (Heerink et al., Eur Radiol 2017). • Liver and pancreas: CEUS-guided 96% accurate versus 93% with ultrasound in an RCT (Wu et al., Radiology 2022); complications 1.9% and mortality 0.02% in 12,117 biopsies (Graf et al., PLOS ONE 2025); seeding pooled 1% (BJS Open 2024). • Kidney: diagnostic yield 90%, complications 3%, seeding pooled 0% (Mjaess et al., Eur Urol 2026); no difference in 5-year recurrence-free survival after biopsy, 96.7% versus 97.8% (Yoo et al., Ann Surg Oncol 2026). • Bone and soft tissue: bone 98.2% diagnostic in 2321 core biopsies (Winkler et al., Eur Radiol 2024), sclerotic bone pooled 74% (Suh et al., AJR 2018); soft tissue 88.5% conclusive (Weigl et al., Cancers 2021). • Recurrence after lung biopsy: observational and inconsistent; more ipsilateral pleural recurrence (sHR 2.58; Hong et al., Thorax 2021) and after lobectomy 21.1% versus 13.7% recurrence at 5 years (Jung et al., Ann Surg Oncol 2026), with no difference in survival after sublobar resection (Ahn et al., Radiology 2025)."
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Current Use, Effectiveness, and Safety of Image-Guided Bone Biopsies: Insights from the Registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (DeGIR) Data 2018-2022",
+   "bron": "https://doi.org/10.1055/a-2600-3915",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Quality and safety of research biopsies in oncology clinical trials",
+   "bron": "https://doi.org/10.1016/j.ejca.2026.116819",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous Adrenal Biopsies in Patients with Cancer: The Utility of Preprocedural Endocrine Workup",
+   "bron": "https://doi.org/10.1016/j.jvir.2025.107989",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Core needle biopsy in patients with suspected lymphoproliferative disease: diagnostic yield in a large single-center cohort and procedural techniques",
+   "bron": "https://doi.org/10.1007/s44343-026-00051-5",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "biopsie",
+   "kort": "Biopsie",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Navigational Bronchoscopy or Transthoracic Needle Biopsy for Lung Nodules",
+   "bron": "https://doi.org/10.1056/NEJMoa2414059",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "tekst",
+   "wat": "Leverdirecte behandeling van levermetastasen bij mammacarcinoom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Intra-arterial Mitomycin C infusion in a large cohort of advanced liver metastatic breast cancer patients: safety, efficacy and factors influencing survival",
+     "bron": "https://doi.org/10.1007/s10549-019-05254-4"
+    },
+    {
+     "wat": "Hepatic Resection or Ablation for Isolated Breast Cancer Liver Metastasis: A Case-control Study With Comparison to Medically Treated Patients",
+     "bron": "https://doi.org/10.1097/sla.0000000000001371"
+    },
+    {
+     "wat": "Liver-dominant Breast Cancer Metastasis: A Comparative Outcomes Study of Chemoembolization Versus Radioembolization",
+     "bron": "https://doi.org/10.21873/anticanres.12563"
+    },
+    {
+     "wat": "Interventional oncological treatment of breast cancer liver metastasis (BCLM): single center long-term evaluation over 26 years using thermoablation techniques like LITT, MWA and TACE in a multimodal application",
+     "bron": "https://doi.org/10.1080/02656736.2023.2200582"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Thermale ablatie: techniekeffectiviteit 95% (99% na herhaling), lokale progressie bij 20% van de tumoren en mediane overleving 44 maanden (46 patiënten; Ahmed et al., Cancers 2026); in Innsbruck mediane overleving 32,3 maanden (42 patiënten; Schullian et al., Cardiovasc Intervent Radiol 2021). • Radio-embolisatie: mediane overleving 10,7 maanden in het prospectieve CIRT-register (47 patiënten; Arnold et al., CVIR Oncology 2026) en 9,8 maanden in een meta-analyse van 412 patiënten (Liu et al., Front Oncol 2022). • Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van hetzelfde centrum (Eichler et al., Eur J Radiol 2013) en 7 maanden in twee onafhankelijke centra (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017). • Intra-arteriële behandelingen samen (26 studies, 1266 patiënten): gepoolde respons 49% na radio-embolisatie, 34% na chemo-embolisatie en 19% na chemo-infusie; mediane overleving na chemo-embolisatie 4,6 tot 47,0 maanden (Aarts et al., Cardiovasc Intervent Radiol 2021). • Selectie bepaalt de getallen: mediane overleving 45 maanden na resectie, 38 na RFA, 19,6 na chemo-embolisatie en 11,5 na radio-embolisatie, met een lagere ziektelast bij resectie en RFA (Rivera et al., Front Oncol 2021). • Veiligheid: na radio-embolisatie graad 3 of hogere toxiciteit bij 10% of minder, met 2 van 81 patiënten overleden aan stralingsgeïnduceerde leverziekte (Fendler et al., J Nucl Med 2016); na intra-art…",
+      "en": "Thermal ablation: technique efficacy 95% (99% after repeat treatment), local progression in 20% of tumours and median survival 44 months (46 patients; Ahmed et al., Cancers 2026); in Innsbruck median survival 32.3 months (42 patients; Schullian et al., Cardiovasc Intervent Radiol 2021). • Radioembolisation: median survival 10.7 months in the prospective CIRT registry (47 patients; Arnold et al., CVIR Oncology 2026) and 9.8 months in a meta-analysis of 412 patients (Liu et al., Front Oncol 2022). • Transarterial chemotherapy: median survival 18.5 months in a non-randomised series (208 patients; Vogl et al., Eur Radiol 2010), but 10.2 months in the prospective phase 2 study from the same centre (Eichler et al., Eur J Radiol 2013) and 7 months in two independent centres (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017). • Intra-arterial treatments combined (26 studies, 1266 patients): pooled response 49% after radioembolisation, 34% after chemoembolisation and 19% after chemo-infusion; median survival after chemoembolisation 4.6 to 47.0 months (Aarts et al., Cardiovasc Intervent Radiol 2021). • Selection drives the numbers: median survival 45 months after resection, 38 after RFA, 19.6 after chemoembolisation and 11.5 after radioembolisation, with lower disease burden in resection and RFA (Rivera et al., Front Oncol 2021). • Safety: after radioembolisation grade 3 or higher toxicity in 10% or less, with 2 of 81 patients dying of radioembolisation-induced liver disease (Fendler et al., J Nucl Med 2016); after intra-arterial mitomycin C throm…"
+     },
+     "nieuw": {
+      "nl": "Thermale ablatie: techniekeffectiviteit 95% (99% na herhaling), lokale progressie bij 20% van de tumoren en mediane overleving 44 maanden (46 patiënten; Ahmed et al., Cancers 2026); in Innsbruck mediane overleving 32,3 maanden (42 patiënten; Schullian et al., Cardiovasc Intervent Radiol 2021). • Radio-embolisatie: mediane overleving 10,7 maanden in het prospectieve CIRT-register (47 patiënten; Arnold et al., CVIR Oncology 2026) en 9,8 maanden in een meta-analyse van 412 patiënten (Liu et al., Front Oncol 2022). • Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van hetzelfde centrum (Eichler et al., Eur J Radiol 2013) en 7 maanden in twee onafhankelijke centra (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017); in het grootste cohort met intra-arterieel mitomycine-C 7,8 maanden (176 patiënten; Aarts et al., Breast Cancer Res Treat 2019). • Intra-arteriële behandelingen samen (26 studies, 1266 patiënten): gepoolde respons 49% na radio-embolisatie, 34% na chemo-embolisatie en 19% na chemo-infusie; mediane overleving na chemo-embolisatie 4,6 tot 47,0 maanden (Aarts et al., Cardiovasc Intervent Radiol 2021). • Selectie bepaalt de getallen: mediane overleving 45 maanden na resectie, 38 na RFA, 19,6 na chemo-embolisatie en 11,5 na radio-embolisatie, met een lagere ziektelast bij resectie en RFA (Rivera et al., Front Oncol 2021). • Veiligheid: na radio-embolisatie graad 3 of hogere toxiciteit bij 10% …",
+      "en": "Thermal ablation: technique efficacy 95% (99% after repeat treatment), local progression in 20% of tumours and median survival 44 months (46 patients; Ahmed et al., Cancers 2026); in Innsbruck median survival 32.3 months (42 patients; Schullian et al., Cardiovasc Intervent Radiol 2021). • Radioembolisation: median survival 10.7 months in the prospective CIRT registry (47 patients; Arnold et al., CVIR Oncology 2026) and 9.8 months in a meta-analysis of 412 patients (Liu et al., Front Oncol 2022). • Transarterial chemotherapy: median survival 18.5 months in a non-randomised series (208 patients; Vogl et al., Eur Radiol 2010), but 10.2 months in the prospective phase 2 study from the same centre (Eichler et al., Eur J Radiol 2013) and 7 months in two independent centres (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017); in the largest cohort with intra-arterial mitomycin C 7.8 months (176 patients; Aarts et al., Breast Cancer Res Treat 2019). • Intra-arterial treatments combined (26 studies, 1266 patients): pooled response 49% after radioembolisation, 34% after chemoembolisation and 19% after chemo-infusion; median survival after chemoembolisation 4.6 to 47.0 months (Aarts et al., Cardiovasc Intervent Radiol 2021). • Selection drives the numbers: median survival 45 months after resection, 38 after RFA, 19.6 after chemoembolisation and 11.5 after radioembolisation, with lower disease burden in resection and RFA (Rivera et al., Front Oncol 2021). • Safety: after radioembolisation grade 3 or higher toxicity in 10% or less, with 2 of 81 patien…"
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Locoregional Therapies for Primary and Metastatic Breast Cancer: AJR Expert Panel Narrative Review",
+   "bron": "https://doi.org/10.2214/ajr.23.29454",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Surgical treatment of breast cancer liver metastases - A study from the Danish Liver Cancer Group",
+   "bron": "https://doi.org/10.1016/j.suronc.2026.102569",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Interventional oncological treatment of breast cancer liver metastasis (BCLM): single center long-term evaluation over 26 years using thermoablation techniques like LITT, MWA and TACE in a multimodal application",
+   "bron": "https://doi.org/10.1080/02656736.2023.2200582",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Liver-dominant Breast Cancer Metastasis: A Comparative Outcomes Study of Chemoembolization Versus Radioembolization",
+   "bron": "https://doi.org/10.21873/anticanres.12563",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Hepatic Resection or Ablation for Isolated Breast Cancer Liver Metastasis: A Case-control Study With Comparison to Medically Treated Patients",
+   "bron": "https://doi.org/10.1097/sla.0000000000001371",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-lever",
+   "kort": "Mamma levermeta",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Intra-arterial Mitomycin C infusion in a large cohort of advanced liver metastatic breast cancer patients: safety, efficacy and factors influencing survival",
+   "bron": "https://doi.org/10.1007/s10549-019-05254-4",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "tekst",
+   "wat": "Percutane ablatie bij botmetastasen buiten de wervelkolom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Percutaneous Ablation versus Radiotherapy for Pain Related to Bone and Soft Tissue Malignancies: A Multipayor Database Analysis of Outcomes",
+     "bron": "https://doi.org/10.1016/j.jvir.2025.01.045"
+    },
+    {
+     "wat": "Complications Following Percutaneous Image-guided Radiofrequency Ablation of Bone Tumors: A 10-year Dual-Center Experience",
+     "bron": "https://doi.org/10.1148/radiol.2020191905"
+    },
+    {
+     "wat": "Complications of Percutaneous Bone Tumor Cryoablation: A 10-year Experience",
+     "bron": "https://doi.org/10.1148/radiol.2019181262"
+    },
+    {
+     "wat": "Cryoablation of Bone Metastases from Renal Cell Carcinoma for Local Tumor Control",
+     "bron": "https://doi.org/10.2106/jbjs.16.01182"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Pijn na cryoablatie: in MOTION (prospectief, multicentrisch, 65 behandelde patiënten, overwegend rib en bekken) daalde de ergste pijnscore 2,61 punten op 8 weken en bereikte 92% (59 van 64) palliatie; pijn keerde bij 56,3% terug (Jennings et al., Radiol Imaging Cancer 2021). • Ablatie met cement: pijnscore 7,60 vooraf, 3,30 op dag 1 en 1,62 na 6 maanden, majeure complicaties 4% (meta-analyse, 21 studies, 661 casus; Matsumoto et al., Int J Clin Oncol 2024). • Bekken: na embolisatie, RFA en cementoplastiek bij niercelcarcinoom daalde de mediane VAS van 7 naar 3 bij ontslag en 2 na 6 maanden, met gehalveerd narcoticagebruik bij 77% (52 patiënten, prospectief register; Pellerin et al., Cardiovasc Intervent Radiol 2014); na microwave met osteoplastiek VAS 7,20 naar 3,60 op dag 1, met cementlekkage en lokaal recidief elk bij 20% (20 patiënten, retrospectief; Wang et al., Br J Radiol 2024). • Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablatie alleen gaf pijnverlichting bij 69% na 4 weken (Torabi et al., Skeletal Radiol 2025). • Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024). • Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; Stokes et al., CVIR Oncology 2025…",
+      "en": "Pain after cryoablation: in MOTION (prospective, multicentre, 65 treated patients, mostly rib and pelvis) the worst pain score fell by 2.61 points at 8 weeks and 92% (59 of 64) achieved palliation; pain recurred in 56.3% (Jennings et al., Radiol Imaging Cancer 2021). • Ablation with cement: pain score 7.60 before, 3.30 at day 1 and 1.62 at 6 months, major complications 4% (meta-analysis, 21 studies, 661 cases; Matsumoto et al., Int J Clin Oncol 2024). • Pelvis: after embolisation, RFA and cementoplasty for renal cell carcinoma the median VAS fell from 7 to 3 at discharge and 2 at 6 months, with narcotic use halved in 77% (52 patients, prospective registry; Pellerin et al., Cardiovasc Intervent Radiol 2014); after microwave with osteoplasty VAS 7.20 to 3.60 at day 1, with cement leakage and local recurrence each in 20% (20 patients, retrospective; Wang et al., Br J Radiol 2024). • By technique: mean pain reduction 49% after RFA, 54% after cryoablation and 48% after microwave, adverse events 4.9%, 9.6% and 48.9% (54 studies, not pooled; Yao et al., J Vasc Interv Radiol 2024); stand-alone cryoablation gave pain relief in 69% at 4 weeks (Torabi et al., Skeletal Radiol 2025). • Local control in oligometastases: pooled 65% per lesion (95% CI 51 to 78%; 17 single-arm studies, I² 89.3%) after curative-intent ablation (Leporace et al., Radiol Med 2024). • Safety: serious adverse events in 4.6% (3 of 65) in MOTION, including one frostbite injury that led to amputation; with thermoprotection complications in 4% after cryoablation and 3.4% after RFA (364 ablations; Stokes et al., CVIR …"
+     },
+     "nieuw": {
+      "nl": "Pijn na cryoablatie: in MOTION (prospectief, multicentrisch, 65 behandelde patiënten, overwegend rib en bekken) daalde de ergste pijnscore 2,61 punten op 8 weken en bereikte 92% (59 van 64) palliatie; pijn keerde bij 56,3% terug (Jennings et al., Radiol Imaging Cancer 2021). • Ablatie met cement: pijnscore 7,60 vooraf, 3,30 op dag 1 en 1,62 na 6 maanden, majeure complicaties 4% (meta-analyse, 21 studies, 661 casus; Matsumoto et al., Int J Clin Oncol 2024). • Bekken: na embolisatie, RFA en cementoplastiek bij niercelcarcinoom daalde de mediane VAS van 7 naar 3 bij ontslag en 2 na 6 maanden, met gehalveerd narcoticagebruik bij 77% (52 patiënten, prospectief register; Pellerin et al., Cardiovasc Intervent Radiol 2014); na microwave met osteoplastiek VAS 7,20 naar 3,60 op dag 1, met cementlekkage en lokaal recidief elk bij 20% (20 patiënten, retrospectief; Wang et al., Br J Radiol 2024). • Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablatie alleen gaf pijnverlichting bij 69% na 4 weken (Torabi et al., Skeletal Radiol 2025). • Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024); na cryoablatie van botmetastasen van niercelcarcinoom 82% per laesie en 96% (24 van 25) bij hooguit 5 metastasen (40 patiënten, retrospectief; Gardner et al., J Bone Joint Surg Am 2017). • Veiligheid: ernstige bijwerkingen bij 4,6% (3 …",
+      "en": "Pain after cryoablation: in MOTION (prospective, multicentre, 65 treated patients, mostly rib and pelvis) the worst pain score fell by 2.61 points at 8 weeks and 92% (59 of 64) achieved palliation; pain recurred in 56.3% (Jennings et al., Radiol Imaging Cancer 2021). • Ablation with cement: pain score 7.60 before, 3.30 at day 1 and 1.62 at 6 months, major complications 4% (meta-analysis, 21 studies, 661 cases; Matsumoto et al., Int J Clin Oncol 2024). • Pelvis: after embolisation, RFA and cementoplasty for renal cell carcinoma the median VAS fell from 7 to 3 at discharge and 2 at 6 months, with narcotic use halved in 77% (52 patients, prospective registry; Pellerin et al., Cardiovasc Intervent Radiol 2014); after microwave with osteoplasty VAS 7.20 to 3.60 at day 1, with cement leakage and local recurrence each in 20% (20 patients, retrospective; Wang et al., Br J Radiol 2024). • By technique: mean pain reduction 49% after RFA, 54% after cryoablation and 48% after microwave, adverse events 4.9%, 9.6% and 48.9% (54 studies, not pooled; Yao et al., J Vasc Interv Radiol 2024); stand-alone cryoablation gave pain relief in 69% at 4 weeks (Torabi et al., Skeletal Radiol 2025). • Local control in oligometastases: pooled 65% per lesion (95% CI 51 to 78%; 17 single-arm studies, I² 89.3%) after curative-intent ablation (Leporace et al., Radiol Med 2024); after cryoablation of bone metastases from renal cell carcinoma 82% per lesion and 96% (24 of 25) with at most 5 metastases (40 patients, retrospective; Gardner et al., J Bone Joint Surg Am 2017). • Safety: serious adverse events in …"
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Evolving role of cryoablation and cryoneurolysis for interventional pain management",
+   "bron": "https://doi.org/10.1007/s00330-026-13035-z",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Cryoablation of Bone Metastases from Renal Cell Carcinoma for Local Tumor Control",
+   "bron": "https://doi.org/10.2106/jbjs.16.01182",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Complications of Percutaneous Bone Tumor Cryoablation: A 10-year Experience",
+   "bron": "https://doi.org/10.1148/radiol.2019181262",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Complications Following Percutaneous Image-guided Radiofrequency Ablation of Bone Tumors: A 10-year Dual-Center Experience",
+   "bron": "https://doi.org/10.1148/radiol.2020191905",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bot-ablatie",
+   "kort": "Ablatie bot",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous Ablation versus Radiotherapy for Pain Related to Bone and Soft Tissue Malignancies: A Multipayor Database Analysis of Outcomes",
+   "bron": "https://doi.org/10.1016/j.jvir.2025.01.045",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "tekst",
+   "wat": "Cryoablatie van vroeg mammacarcinoom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "The Role of Cryoablation in Breast Cancer Beyond the Oncologic Control: COST and Breast-Q Patient-Reported Outcomes",
+     "bron": "https://doi.org/10.1245/s10434-022-12570-5"
+    },
+    {
+     "wat": "Role of Cryoablation in Breast Cancer: Current Evidence, Clinical Applications, and Future Directions",
+     "bron": "https://doi.org/10.1148/rg.260039"
+    }
+   ],
+   "diff": [],
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Role of Cryoablation in Breast Cancer: Current Evidence, Clinical Applications, and Future Directions",
+   "bron": "https://doi.org/10.1148/rg.260039",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "bc-cryo",
+   "kort": "Cryo mamma",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "The Role of Cryoablation in Breast Cancer Beyond the Oncologic Control: COST and Breast-Q Patient-Reported Outcomes",
+   "bron": "https://doi.org/10.1245/s10434-022-12570-5",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "tekst",
+   "wat": "Trans-arteriële behandeling (TARE / TACE) bij intrahepatisch cholangiocarcinoom",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Yttrium-90 Radioembolization Is Cost Effective in Intrahepatic Cholangiocarcinoma: A SEER Medicare Population Study",
+     "bron": "https://doi.org/10.1016/j.jvir.2018.07.033"
+    },
+    {
+     "wat": "DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a prospective clinical study",
+     "bron": "https://doi.org/10.3389/fbioe.2022.1112500"
+    },
+    {
+     "wat": "Downstaging with Radioembolization or Chemotherapy for Initially Unresectable Intrahepatic Cholangiocarcinoma",
+     "bron": "https://doi.org/10.1245/s10434-020-08486-7"
+    },
+    {
+     "wat": "Influence of postoperative adjuvant transarterial chemoembolization on the prognosis of early-stage intrahepatic cholangiocarcinoma: a single center study",
+     "bron": "https://doi.org/10.21037/apm-20-1337"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Met eerstelijns chemotherapie: in MISPHEC respons 39%, 22% gedownstaged naar resectie en mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020); eerstelijns TARE met systemische therapie 32,5 maanden tegen 16,2 maanden voor TARE alleen, niet gerandomiseerd (CIRT; Cardiovasc Intervent Radiol 2023). • TARE als leverbehandeling: mediane overleving 12,7 maanden (95%-BI 10,6 tot 14,8), ziektecontrole 82,3% en downstaging naar resectie bij 11% in een meta-analyse van 21 studies (921 patienten) (Schartz et al., JVIR 2022). • Behandelnaïef of niet: gemiddelde overleving 19,7 tegen 12,2 maanden na eerdere behandeling, in een meta-regressie van 27 studies (1365 patienten) (Cocozza et al., CVIR 2024). • TACE en TARE: mediane overleving 14,2 en 13,5 maanden in een indirecte meta-analyse van 31 studies (Mosconi et al., CVIR 2021); binnen TACE respons 51,2% na DEB-TACE tegen 29,4% na cTACE, zonder aangetoond overlevingsverschil (He et al., J Cancer Res Clin Oncol 2023). • Veiligheid: ernstige bijwerkingen na TARE bij 5,9% (Cocozza et al., CVIR 2024); samen met chemotherapie graad 3 of 4 bij 71% (Edeline et al., JAMA Oncol 2020).",
+      "en": "With first-line chemotherapy: in MISPHEC response 39%, 22% downstaged to resection and median survival 22 months (Edeline et al., JAMA Oncol 2020); first-line TARE with systemic therapy 32.5 months versus 16.2 months for TARE alone, not randomised (CIRT; Cardiovasc Intervent Radiol 2023). • TARE as liver treatment: median survival 12.7 months (95% CI 10.6 to 14.8), disease control 82.3% and downstaging to resection in 11% in a meta-analysis of 21 studies (921 patients) (Schartz et al., JVIR 2022). • Treatment-naive or not: mean survival 19.7 versus 12.2 months after prior treatment, in a meta-regression of 27 studies (1365 patients) (Cocozza et al., CVIR 2024). • TACE and TARE: median survival 14.2 and 13.5 months in an indirect meta-analysis of 31 studies (Mosconi et al., CVIR 2021); within TACE response 51.2% after DEB-TACE versus 29.4% after cTACE, without a demonstrated survival difference (He et al., J Cancer Res Clin Oncol 2023). • Safety: severe adverse events after TARE in 5.9% (Cocozza et al., CVIR 2024); combined with chemotherapy grade 3 or 4 in 71% (Edeline et al., JAMA Oncol 2020)."
+     },
+     "nieuw": {
+      "nl": "Met eerstelijns chemotherapie: in MISPHEC respons 39%, 22% gedownstaged naar resectie en mediane overleving 22 maanden (Edeline et al., JAMA Oncol 2020); eerstelijns TARE met systemische therapie 32,5 maanden tegen 16,2 maanden voor TARE alleen, niet gerandomiseerd (CIRT; Cardiovasc Intervent Radiol 2023). • TARE als leverbehandeling: mediane overleving 12,7 maanden (95%-BI 10,6 tot 14,8), ziektecontrole 82,3% en downstaging naar resectie bij 11% in een meta-analyse van 21 studies (921 patienten) (Schartz et al., JVIR 2022). • Behandelnaïef of niet: gemiddelde overleving 19,7 tegen 12,2 maanden na eerdere behandeling, in een meta-regressie van 27 studies (1365 patienten) (Cocozza et al., CVIR 2024). • TACE en TARE: mediane overleving 14,2 en 13,5 maanden in een indirecte meta-analyse van 31 studies (Mosconi et al., CVIR 2021); binnen TACE respons 51,2% na DEB-TACE tegen 29,4% na cTACE, zonder aangetoond overlevingsverschil (He et al., J Cancer Res Clin Oncol 2023); gerandomiseerd (40 patiënten) progressievrije overleving 8,0 tegen 3,0 maanden na DEB-TACE (p=0,042) (Wang et al., Front Bioeng Biotechnol 2023). • Veiligheid: ernstige bijwerkingen na TARE bij 5,9% (Cocozza et al., CVIR 2024); samen met chemotherapie graad 3 of 4 bij 71% (Edeline et al., JAMA Oncol 2020).",
+      "en": "With first-line chemotherapy: in MISPHEC response 39%, 22% downstaged to resection and median survival 22 months (Edeline et al., JAMA Oncol 2020); first-line TARE with systemic therapy 32.5 months versus 16.2 months for TARE alone, not randomised (CIRT; Cardiovasc Intervent Radiol 2023). • TARE as liver treatment: median survival 12.7 months (95% CI 10.6 to 14.8), disease control 82.3% and downstaging to resection in 11% in a meta-analysis of 21 studies (921 patients) (Schartz et al., JVIR 2022). • Treatment-naive or not: mean survival 19.7 versus 12.2 months after prior treatment, in a meta-regression of 27 studies (1365 patients) (Cocozza et al., CVIR 2024). • TACE and TARE: median survival 14.2 and 13.5 months in an indirect meta-analysis of 31 studies (Mosconi et al., CVIR 2021); within TACE response 51.2% after DEB-TACE versus 29.4% after cTACE, without a demonstrated survival difference (He et al., J Cancer Res Clin Oncol 2023); randomised (40 patients) progression-free survival 8.0 versus 3.0 months after DEB-TACE (p=0.042) (Wang et al., Front Bioeng Biotechnol 2023). • Safety: severe adverse events after TARE in 5.9% (Cocozza et al., CVIR 2024); combined with chemotherapy grade 3 or 4 in 71% (Edeline et al., JAMA Oncol 2020)."
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Clinical and dosimetric considerations for yttrium-90 glass microspheres radioembolization of intrahepatic cholangiocarcinoma, metastatic colorectal carcinoma, and metastatic neuroendocrine carcinoma: recommendations from an international multidisciplinary working group",
+   "bron": "https://doi.org/10.1007/s00259-025-07229-8",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Long-Term Outcomes of Transarterial Chemoembolization for Intrahepatic Cholangiocarcinoma: Overall Survival and Tumor Response",
+   "bron": "https://doi.org/10.7759/cureus.101629",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Influence of postoperative adjuvant transarterial chemoembolization on the prognosis of early-stage intrahepatic cholangiocarcinoma: a single center study",
+   "bron": "https://doi.org/10.21037/apm-20-1337",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Downstaging with Radioembolization or Chemotherapy for Initially Unresectable Intrahepatic Cholangiocarcinoma",
+   "bron": "https://doi.org/10.1245/s10434-020-08486-7",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a prospective clinical study",
+   "bron": "https://doi.org/10.3389/fbioe.2022.1112500",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "cca-arterieel",
+   "kort": "TARE/TACE CCA",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Yttrium-90 Radioembolization Is Cost Effective in Intrahepatic Cholangiocarcinoma: A SEER Medicare Population Study",
+   "bron": "https://doi.org/10.1016/j.jvir.2018.07.033",
+   "reden": "Kaartenronde 2026-12-24: zes pagina's nagelopen (bc-cryo, bc-lever, biopsie, bot-ablatie, bot-consolidatie, cca-arterieel); 649 beoordeeld, 30 opgenomen, 34 tekstwijzigingen, tien getaltaken op andere kaarten afgehandeld"
+  },
+  {
+   "datum": "2026-12-24",
    "kaart": "biopsie",
    "kort": "Biopsie",
    "type": "toegevoegd",
@@ -6822,629 +7368,6 @@
    "wat": "A randomized, controlled trial of the efficacy of percutaneous transesophageal gastro-tubing (PTEG) as palliative care for patients with malignant bowel obstruction: the JIVROSG0805 trial",
    "bron": "https://doi.org/10.1007/s00520-019-05066-8",
    "reden": "Archief grensgevallen: 60 beoordeeld, 5 opgenomen (PTEG-RCT gastrostomie, cementoplastiek femur bot-consolidatie, NCDB sublobaire resectie tegen ablatie long-ablatie, preoperatieve drainage cca-biliair, radio-embolisatie-hypertrofie pve) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "long-ablatie",
-   "kort": "Ablatie long",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Sublobar resection compared with stereotactic body radiation therapy and ablation for early stage non-small cell lung cancer: A National Cancer Database study",
-   "bron": "https://doi.org/10.1016/j.jtcvs.2019.11.132",
-   "reden": "Archief grensgevallen: 60 beoordeeld, 5 opgenomen (PTEG-RCT gastrostomie, cementoplastiek femur bot-consolidatie, NCDB sublobaire resectie tegen ablatie long-ablatie, preoperatieve drainage cca-biliair, radio-embolisatie-hypertrofie pve) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "tekst",
-   "wat": "Galwegdrainage en endobiliaire RFA bij (peri)hilair cholangiocarcinoom",
-   "velden": [
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Endoscopic Versus Percutaneous Preoperative Biliary Drainage in Patients With Klatskin Tumor Undergoing Curative Surgery: A Systematic Review and Meta-Analysis of Short-Term and Long-Term Outcomes",
-     "bron": "https://doi.org/10.1177/1553350620911291"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "De behandeling is palliatief; ze behandelt de obstructie, niet de tumor curatief. • Niet alle studies tonen een overlevingswinst, en ook het effect op de stent-doorgankelijkheid wisselt: de grootste meta-analyse van RCT's vond geen langere doorgankelijkheid (Endoscopy 2024) en de grootste RCT geen winst in overleving of doorgankelijkheid (Gut 2023). • Percutane drainage kent een externe drain-fase, met risico op verplaatsing, infectie en ongemak. • Endobiliaire RFA kan complicaties geven (cholangitis, galwegletsel, hemobilie). • Endoscopische drainage heeft meestal de voorkeur; de percutane route is voor complexe of hoge obstructies.",
-      "en": "The treatment is palliative; it treats the obstruction, not the tumour curatively. • Not all studies show a survival benefit, and the effect on stent patency also varies: the largest meta-analysis of RCTs found no longer patency (Endoscopy 2024) and the largest RCT no gain in survival or patency (Gut 2023). • Percutaneous drainage involves an external drain phase, with risk of displacement, infection and discomfort. • Endobiliary RFA can cause complications (cholangitis, bile-duct injury, haemobilia). • Endoscopic drainage is usually preferred; the percutaneous route is for complex or high obstructions."
-     },
-     "nieuw": {
-      "nl": "De behandeling is palliatief; ze behandelt de obstructie, niet de tumor curatief. • Niet alle studies tonen een overlevingswinst, en ook het effect op de stent-doorgankelijkheid wisselt: de grootste meta-analyse van RCT's vond geen langere doorgankelijkheid (Endoscopy 2024) en de grootste RCT geen winst in overleving of doorgankelijkheid (Gut 2023). • Percutane drainage kent een externe drain-fase, met risico op verplaatsing, infectie en ongemak. Vóór resectie van perihilair CCA ging percutane drainage in observationele studies samen met meer entmetastasen dan endoscopische drainage (OR 0,46 voor endoscopisch; Surg Innov 2020). • Endobiliaire RFA kan complicaties geven (cholangitis, galwegletsel, hemobilie). • Endoscopische drainage heeft meestal de voorkeur; de percutane route is voor complexe of hoge obstructies.",
-      "en": "The treatment is palliative; it treats the obstruction, not the tumour curatively. • Not all studies show a survival benefit, and the effect on stent patency also varies: the largest meta-analysis of RCTs found no longer patency (Endoscopy 2024) and the largest RCT no gain in survival or patency (Gut 2023). • Percutaneous drainage involves an external drain phase, with risk of displacement, infection and discomfort. Before resection of perihilar CCA, percutaneous drainage was associated in observational studies with more seeding metastasis than endoscopic drainage (OR 0.46 for endoscopic; Surg Innov 2020). • Endobiliary RFA can cause complications (cholangitis, bile-duct injury, haemobilia). • Endoscopic drainage is usually preferred; the percutaneous route is for complex or high obstructions."
-     }
-    }
-   ],
-   "reden": "Archief grensgevallen: 60 beoordeeld, 5 opgenomen (PTEG-RCT gastrostomie, cementoplastiek femur bot-consolidatie, NCDB sublobaire resectie tegen ablatie long-ablatie, preoperatieve drainage cca-biliair, radio-embolisatie-hypertrofie pve) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Endoscopic Versus Percutaneous Preoperative Biliary Drainage in Patients With Klatskin Tumor Undergoing Curative Surgery: A Systematic Review and Meta-Analysis of Short-Term and Long-Term Outcomes",
-   "bron": "https://doi.org/10.1177/1553350620911291",
-   "reden": "Archief grensgevallen: 60 beoordeeld, 5 opgenomen (PTEG-RCT gastrostomie, cementoplastiek femur bot-consolidatie, NCDB sublobaire resectie tegen ablatie long-ablatie, preoperatieve drainage cca-biliair, radio-embolisatie-hypertrofie pve) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "pve",
-   "kort": "PVE",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Contralateral Liver Hypertrophy and Oncological Outcome Following Radioembolization with 90Y-Microspheres: A Systematic Review",
-   "bron": "https://doi.org/10.3390/cancers12020294",
-   "reden": "Archief grensgevallen: 60 beoordeeld, 5 opgenomen (PTEG-RCT gastrostomie, cementoplastiek femur bot-consolidatie, NCDB sublobaire resectie tegen ablatie long-ablatie, preoperatieve drainage cca-biliair, radio-embolisatie-hypertrofie pve) (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-ablatie",
-   "kort": "Ablatie CCA",
-   "type": "tekst",
-   "wat": "Thermale ablatie bij intrahepatisch cholangiocarcinoom",
-   "velden": [
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Microwave ablation versus liver resection for primary intrahepatic cholangiocarcinoma within Milan criteria: a long-term multicenter cohort study",
-     "bron": "https://doi.org/10.1016/j.eclinm.2023.102336"
-    },
-    {
-     "wat": "Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable intrahepatic cholangiocarcinoma: a propensity score matching analysis",
-     "bron": "https://doi.org/10.1080/17474124.2022.2021067"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Boven 3 cm en bij multifocaliteit nemen lokaal recidief en mortaliteit toe. • iCCA groeit vaak infiltratief, wat een adequate ablatiemarge lastig maakt. • De evidence is observationeel (cohorten en meta-analyses), zonder gerandomiseerde vergelijking met resectie. • Perihilaire ligging en nabijheid van galwegen verhogen het risico. • Ablatie behandelt de lokale laesie; systemische therapie blijft vaak nodig.",
-      "en": "Above 3 cm and with multifocality, local recurrence and mortality rise. • iCCA often grows infiltratively, making an adequate ablation margin difficult. • The evidence is observational (cohorts and meta-analyses), without a randomised comparison with resection. • Perihilar location and proximity to bile ducts raise the risk. • Ablation treats the local lesion; systemic therapy often remains necessary."
-     },
-     "nieuw": {
-      "nl": "Boven 3 cm en bij multifocaliteit nemen lokaal recidief en mortaliteit toe. • iCCA groeit vaak infiltratief, wat een adequate ablatiemarge lastig maakt; in een gematcht cohort verklaarde de marge 34,5% van het verschil in ziektevrije overleving met resectie, en bij een marge van ten minste 5 mm verdween dat verschil (Pang et al., EClinicalMedicine 2024). • De evidence is observationeel (cohorten en meta-analyses), zonder gerandomiseerde vergelijking met resectie. • Perihilaire ligging en nabijheid van galwegen verhogen het risico. • Ablatie behandelt de lokale laesie; systemische therapie blijft vaak nodig.",
-      "en": "Above 3 cm and with multifocality, local recurrence and mortality rise. • iCCA often grows infiltratively, making an adequate ablation margin difficult; in a matched cohort the margin explained 34.5% of the difference in disease-free survival with resection, and with a margin of at least 5 mm that difference disappeared (Pang et al., EClinicalMedicine 2024). • The evidence is observational (cohorts and meta-analyses), without a randomised comparison with resection. • Perihilar location and proximity to bile ducts raise the risk. • Ablation treats the local lesion; systemic therapy often remains necessary."
-     }
-    }
-   ],
-   "reden": "Archief cca-ablatie: Pang 2024 (MWA tegen resectie, PSM) en Yan 2021 (ablatie plus chemotherapie) opgenomen, vergelijking ablatie-chirurgie samengevat, 15 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-ablatie",
-   "kort": "Ablatie CCA",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable intrahepatic cholangiocarcinoma: a propensity score matching analysis",
-   "bron": "https://doi.org/10.1080/17474124.2022.2021067",
-   "reden": "Archief cca-ablatie: Pang 2024 (MWA tegen resectie, PSM) en Yan 2021 (ablatie plus chemotherapie) opgenomen, vergelijking ablatie-chirurgie samengevat, 15 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-ablatie",
-   "kort": "Ablatie CCA",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Microwave ablation versus liver resection for primary intrahepatic cholangiocarcinoma within Milan criteria: a long-term multicenter cohort study",
-   "bron": "https://doi.org/10.1016/j.eclinm.2023.102336",
-   "reden": "Archief cca-ablatie: Pang 2024 (MWA tegen resectie, PSM) en Yan 2021 (ablatie plus chemotherapie) opgenomen, vergelijking ablatie-chirurgie samengevat, 15 besluiten (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "tekst",
-   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
-   "velden": [
-    "results",
-    "alts"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Recurrent Small Hepatocellular Carcinoma: A Randomized, Open-Label, Controlled Trial",
-     "bron": "https://doi.org/10.1200/JCO-24-01532"
-    },
-    {
-     "wat": "Laparoscopic liver resection versus radiofrequency ablation for small hepatocellular carcinoma: randomized clinical trial",
-     "bron": "https://doi.org/10.1093/bjs/znae099"
-    },
-    {
-     "wat": "Partial hepatectomy versus interventional treatment in patients with hepatitis B virus-related hepatocellular carcinoma and clinically significant portal hypertension: a randomized comparative clinical trial",
-     "bron": "https://doi.org/10.1002/cac2.12614"
-    },
-    {
-     "wat": "Oncological outcomes of tumor ablation compared to surgical resection in early-stage hepatocellular carcinomas: a systematic review with meta-analysis",
-     "bron": "https://doi.org/10.1016/j.hpb.2024.08.008"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Tegenover resectie bij kleine HCC (gerandomiseerde SURF-trial, 302 patienten, hoogstens drie tumoren van maximaal 3 cm): 5-jaarsoverleving 70,4% na RFA tegen 74,6% na resectie (HR 0,96; gecorrigeerde p=0,84) en 5-jaars recidiefvrije overleving 42,7% tegen 42,9%, met ernstige bijwerkingen bij geen enkele patient na RFA tegen 3,3% na resectie (Kawaguchi et al., J Clin Oncol 2025; eerdere rapportage Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). • Uitwendige radiotherapie (SBRT of protonen) tegen ablatie: in een meta-analyse van 12 niet-gerandom…",
-      "en": "Against resection for small HCC (randomised SURF trial, 302 patients, at most three tumours of up to 3 cm): 5-year overall survival 70.4% after RFA versus 74.6% after resection (HR 0.96; adjusted p=0.84) and 5-year recurrence-free survival 42.7% versus 42.9%, with serious adverse events in no patient after RFA versus 3.3% after resection (Kawaguchi et al., J Clin Oncol 2025; earlier report Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). • External beam radiotherapy (SBRT or protons) versus ablation: in a meta-analysis of 12 non-randomised comparative studies (2768 patients) no d…"
-     },
-     "nieuw": {
-      "nl": "Tegenover resectie bij kleine HCC (gerandomiseerde SURF-trial, 302 patienten, hoogstens drie tumoren van maximaal 3 cm): 5-jaarsoverleving 70,4% na RFA tegen 74,6% na resectie (HR 0,96; gecorrigeerde p=0,84) en 5-jaars recidiefvrije overleving 42,7% tegen 42,9%, met ernstige bijwerkingen bij geen enkele patient na RFA tegen 3,3% na resectie (Kawaguchi et al., J Clin Oncol 2025; eerdere rapportage Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). Bij een klein recidief (één tumor tot 5 cm; gerandomiseerde trial, 166 patiënten) gaf SBRT een betere…",
-      "en": "Against resection for small HCC (randomised SURF trial, 302 patients, at most three tumours of up to 3 cm): 5-year overall survival 70.4% after RFA versus 74.6% after resection (HR 0.96; adjusted p=0.84) and 5-year recurrence-free survival 42.7% versus 42.9%, with serious adverse events in no patient after RFA versus 3.3% after resection (Kawaguchi et al., J Clin Oncol 2025; earlier report Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). For a small recurrence (single tumour up to 5 cm; randomised trial, 166 patients) SBRT gave better local progression-free survival than RFA (2 y…"
-     }
-    }
-   ],
-   "reden": "Archief hcc-ablatie: 40 items 2024-2025 beoordeeld, 5 opgenomen (RCT SBRT tegen RFA bij recidief, RCT laparoscopische resectie tegen RFA, RCT bij portale hypertensie, twee RCT-meta-analyses), resultaten en alternatieven bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Locoregional Therapies for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis",
-   "bron": "https://doi.org/10.1001/jamanetworkopen.2024.47995",
-   "reden": "Archief hcc-ablatie: 40 items 2024-2025 beoordeeld, 5 opgenomen (RCT SBRT tegen RFA bij recidief, RCT laparoscopische resectie tegen RFA, RCT bij portale hypertensie, twee RCT-meta-analyses), resultaten en alternatieven bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Oncological outcomes of tumor ablation compared to surgical resection in early-stage hepatocellular carcinomas: a systematic review with meta-analysis",
-   "bron": "https://doi.org/10.1016/j.hpb.2024.08.008",
-   "reden": "Archief hcc-ablatie: 40 items 2024-2025 beoordeeld, 5 opgenomen (RCT SBRT tegen RFA bij recidief, RCT laparoscopische resectie tegen RFA, RCT bij portale hypertensie, twee RCT-meta-analyses), resultaten en alternatieven bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Partial hepatectomy versus interventional treatment in patients with hepatitis B virus-related hepatocellular carcinoma and clinically significant portal hypertension: a randomized comparative clinical trial",
-   "bron": "https://doi.org/10.1002/cac2.12614",
-   "reden": "Archief hcc-ablatie: 40 items 2024-2025 beoordeeld, 5 opgenomen (RCT SBRT tegen RFA bij recidief, RCT laparoscopische resectie tegen RFA, RCT bij portale hypertensie, twee RCT-meta-analyses), resultaten en alternatieven bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Laparoscopic liver resection versus radiofrequency ablation for small hepatocellular carcinoma: randomized clinical trial",
-   "bron": "https://doi.org/10.1093/bjs/znae099",
-   "reden": "Archief hcc-ablatie: 40 items 2024-2025 beoordeeld, 5 opgenomen (RCT SBRT tegen RFA bij recidief, RCT laparoscopische resectie tegen RFA, RCT bij portale hypertensie, twee RCT-meta-analyses), resultaten en alternatieven bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Recurrent Small Hepatocellular Carcinoma: A Randomized, Open-Label, Controlled Trial",
-   "bron": "https://doi.org/10.1200/JCO-24-01532",
-   "reden": "Archief hcc-ablatie: 40 items 2024-2025 beoordeeld, 5 opgenomen (RCT SBRT tegen RFA bij recidief, RCT laparoscopische resectie tegen RFA, RCT bij portale hypertensie, twee RCT-meta-analyses), resultaten en alternatieven bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "sarcoom-lokaal",
-   "kort": "Sarcoom lokaal",
-   "type": "tekst",
-   "wat": "Lokale behandeling van sarcoommetastasen en -recidieven",
-   "velden": [
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Effect on survival of local ablative treatment of metastases from sarcomas: a study of the French sarcoma group",
-     "bron": "https://doi.org/10.1016/j.clon.2014.09.010"
-    },
-    {
-     "wat": "Monitoring Sarcoma Response to Immune Checkpoint Inhibition and Local Cryotherapy with Circulating Tumor DNA Analysis",
-     "bron": "https://doi.org/10.1158/1078-0432.ccr-23-0250"
-    },
-    {
-     "wat": "A Phase II Study of Tumor Ablation in Patients with Metastatic Sarcoma Stable on Chemotherapy",
-     "bron": "https://doi.org/10.1634/theoncologist.2017-0536"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Vrijwel alleen retrospectieve single-centerseries met heterogene histologie; geen gerandomiseerde vergelijking met metastasectomie of SBRT. • De overleving in deze series (mediaan tot 5,4 jaar na de eerste metastase) weerspiegelt sterke selectie (klein volume, lang ziektevrij interval); ze bewijst niet dat lokale behandeling de overleving verlengt. • Lokale controle daalt duidelijk bij laesies groter dan 1 tot 2 cm. • Na lokale behandeling ontstaan vaak nieuwe metastasen elders (na stereotactische radiotherapie was na 2 jaar slechts 19,4% progressievrij op afstand); herhaalde behandeling of systemische therapie blijft nodig. • Bij longablatie is pneumothorax met drain een veelvoorkomende complicatie (tot ongeveer een kwart van de sessies).",
-      "en": "Almost only retrospective single-centre series with heterogeneous histology; no randomised comparison with metastasectomy or SBRT. • Survival in these series (median up to 5.4 years after first metastasis) reflects strong selection (low volume, long disease-free interval); it does not prove that local treatment prolongs survival. • Local control drops clearly for lesions larger than 1 to 2 cm. • New metastases elsewhere are common after local treatment (after stereotactic radiotherapy only 19.4% were free of distant progression at 2 years); repeat treatment or systemic therapy remains necessary. • In lung ablation, pneumothorax requiring a drain is a common complication (up to about a quarter of sessions)."
-     },
-     "nieuw": {
-      "nl": "Vrijwel alleen retrospectieve single-centerseries met heterogene histologie; geen gerandomiseerde vergelijking met metastasectomie of SBRT. Een prospectieve fase II-studie naar ablatie na stabiele ziekte op chemotherapie stopte na 8 patienten wegens trage inclusie (Hirbe et al., Oncologist 2018). • De overleving in deze series (mediaan tot 5,4 jaar na de eerste metastase) weerspiegelt sterke selectie (klein volume, lang ziektevrij interval); ze bewijst niet dat lokale behandeling de overleving verlengt. Ook een multicentrische analyse met propensity scores (281 patienten met 1 tot 5 metastasen; HR 0,47 voor overleving na lokale behandeling, vooral chirurgie) kan die selectie niet uitsluiten (Falk et al., Clin Oncol 2015). • Lokale controle daalt duidelijk bij laesies groter dan 1 tot 2 cm. • Na lokale behandeling ontstaan vaak nieuwe metastasen elders (na stereotactische radiotherapie was na 2 jaar slechts 19,4% progressievrij op afstand); herhaalde behandeling of systemische therapie blijft nodig. • Cryoablatie toegevoegd aan ipilimumab en nivolumab verhoogde de respons niet: objectieve respons 4% volgens RECIST en 11% volgens irRECIST bij 27 evalueerbare patienten met gevorderd weke-delensarcoom (Bui et al., Clin Cancer Res 2023). • Bij longablatie is pneumothorax met drain een veelvoorkomende complicatie (tot ongeveer een kwart van de sessies).",
-      "en": "Almost only retrospective single-centre series with heterogeneous histology; no randomised comparison with metastasectomy or SBRT. A prospective phase II trial of ablation after stable disease on chemotherapy closed after 8 patients because of slow accrual (Hirbe et al., Oncologist 2018). • Survival in these series (median up to 5.4 years after first metastasis) reflects strong selection (low volume, long disease-free interval); it does not prove that local treatment prolongs survival. Even a multicentre propensity score analysis (281 patients with 1 to 5 metastases; HR 0.47 for survival after local treatment, mostly surgery) cannot exclude that selection (Falk et al., Clin Oncol 2015). • Local control drops clearly for lesions larger than 1 to 2 cm. • New metastases elsewhere are common after local treatment (after stereotactic radiotherapy only 19.4% were free of distant progression at 2 years); repeat treatment or systemic therapy remains necessary. • Adding cryoablation to ipilimumab and nivolumab did not increase response: objective response 4% by RECIST and 11% by irRECIST in 27 evaluable patients with advanced soft tissue sarcoma (Bui et al., Clin Cancer Res 2023). • In lung ablation, pneumothorax requiring a drain is a common complication (up to about a quarter of sessions)."
-     }
-    }
-   ],
-   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "sarcoom-lokaal",
-   "kort": "Sarcoom lokaal",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "A Phase II Study of Tumor Ablation in Patients with Metastatic Sarcoma Stable on Chemotherapy",
-   "bron": "https://doi.org/10.1634/theoncologist.2017-0536",
-   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "sarcoom-lokaal",
-   "kort": "Sarcoom lokaal",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Monitoring Sarcoma Response to Immune Checkpoint Inhibition and Local Cryotherapy with Circulating Tumor DNA Analysis",
-   "bron": "https://doi.org/10.1158/1078-0432.ccr-23-0250",
-   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "sarcoom-lokaal",
-   "kort": "Sarcoom lokaal",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Effect on survival of local ablative treatment of metastases from sarcomas: a study of the French sarcoma group",
-   "bron": "https://doi.org/10.1016/j.clon.2014.09.010",
-   "reden": "Archief sarcoom-lokaal: 17 open niveau-A-items beoordeeld, 3 opgenomen (Falk 2015, Bui 2023, Hirbe 2018), lim aangevuld, populatie nagekeken (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "leverperfusie",
-   "kort": "Leverperfusie",
-   "type": "tekst",
-   "wat": "Percutane leverperfusie met melfalan bij levermetastasen van uveamelanoom",
-   "velden": [
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Management of isolated nonresectable liver metastases in colorectal cancer patients: a case-control study of isolated hepatic perfusion with melphalan versus systemic chemotherapy",
-     "bron": "https://doi.org/10.1093/annonc/mdp589"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Noch de percutane noch de chirurgische leverperfusie heeft in een gerandomiseerde trial een significante overlevingswinst laten zien. De Amerikaanse registratie berust op een eenarmig responspercentage van 36,3% met een responsduur van 14 maanden, niet op overleving. • De twee FOCUS-populaties geven verschillende getallen (36,3% eenarmig tegen 27,5% gerandomiseerd) en worden in secundaire literatuur vaak door elkaar gehaald. Noem altijd welke populatie erbij hoort. • In de gerandomiseerde FOCUS-arm is geen hazard ratio berekend en waren de analyses exploratief; de arm was met 40 tegen 32 patiënten nooit gedimensioneerd op overleving. • In Nederland botst de richtlijn met de vergoeding: de richtlijn uveamelanoom uit 2017 beveelt percutane leverperfusie aan, terwijl Zorginstituut Nederland in februari 2019 oordeelde dat de behandeling niet voldoet aan de stand van wetenschap en praktijk en daarom geen onderdeel is van het basispakket. Dat standpunt dateert van vóór FOCUS en CHOPIN. • De toxiciteit is fors en niet te vergelijken met een gewone embolisatie: graad 3-4 bijwerkingen bij ruim 80%, universele G-CSF-behoefte, transfusie bij een aanzienlijk deel, en noradrenaline bij vrijwel iedere procedure. • Buiten uveamelanoom is de onderbouwing dun tot afwezig. Bij intrahepatisch cholangiocarcinoom is de respons 20 tot 31% in series van 15 en 14 patiënten; bij colorectale levermetastasen werd de Nederlandse studie na 8 patiënten voortijdig gestopt; bij hepatocellulair carcinoom was de respons 0% in 6 patiënten; en voor cutaan melanoom bestaat geen enkele serie met apart gerapport…",
-      "en": "Neither percutaneous nor surgical hepatic perfusion has shown a significant survival benefit in a randomised trial. The US approval rests on a single-arm response rate of 36.3% with a duration of response of 14 months, not on survival. • The two FOCUS populations give different figures (36.3% single-arm versus 27.5% randomised) and secondary literature frequently conflates them. Always name the population alongside the figure. • In the randomised FOCUS arm no hazard ratio was calculated and the analyses were exploratory; with 40 versus 32 patients the arm was never powered for survival. • In the Netherlands the guideline conflicts with reimbursement: the 2017 uveal melanoma guideline recommends percutaneous hepatic perfusion, while the national health institute ruled in February 2019 that it does not meet the standard of science and practice and is therefore not part of basic insurance cover. That ruling predates FOCUS and CHOPIN. • Toxicity is substantial and not comparable to a routine embolisation: grade 3-4 adverse events in over 80%, universal G-CSF requirement, transfusion in a substantial proportion, and noradrenaline in virtually every procedure. • Outside uveal melanoma the evidence is thin to absent. In intrahepatic cholangiocarcinoma response is 20 to 31% in series of 15 and 14 patients; in colorectal liver metastases the Dutch study was terminated early after 8 patients; in hepatocellular carcinoma response was 0% in 6 patients; and for cutaneous melanoma no series with separately reported outcomes exists. • Percutaneous hepatic perfusion and tebentafusp have ne…"
-     },
-     "nieuw": {
-      "nl": "Noch de percutane noch de chirurgische leverperfusie heeft in een gerandomiseerde trial een significante overlevingswinst laten zien. De Amerikaanse registratie berust op een eenarmig responspercentage van 36,3% met een responsduur van 14 maanden, niet op overleving. • De twee FOCUS-populaties geven verschillende getallen (36,3% eenarmig tegen 27,5% gerandomiseerd) en worden in secundaire literatuur vaak door elkaar gehaald. Noem altijd welke populatie erbij hoort. • In de gerandomiseerde FOCUS-arm is geen hazard ratio berekend en waren de analyses exploratief; de arm was met 40 tegen 32 patiënten nooit gedimensioneerd op overleving. • In Nederland botst de richtlijn met de vergoeding: de richtlijn uveamelanoom uit 2017 beveelt percutane leverperfusie aan, terwijl Zorginstituut Nederland in februari 2019 oordeelde dat de behandeling niet voldoet aan de stand van wetenschap en praktijk en daarom geen onderdeel is van het basispakket. Dat standpunt dateert van vóór FOCUS en CHOPIN. • De toxiciteit is fors en niet te vergelijken met een gewone embolisatie: graad 3-4 bijwerkingen bij ruim 80%, universele G-CSF-behoefte, transfusie bij een aanzienlijk deel, en noradrenaline bij vrijwel iedere procedure. • Buiten uveamelanoom is de onderbouwing dun tot afwezig. Bij intrahepatisch cholangiocarcinoom is de respons 20 tot 31% in series van 15 en 14 patiënten; bij colorectale levermetastasen werd de Nederlandse studie na 8 patiënten voortijdig gestopt; bij hepatocellulair carcinoom was de respons 0% in 6 patiënten; en voor cutaan melanoom bestaat geen enkele serie met apart gerapport…",
-      "en": "Neither percutaneous nor surgical hepatic perfusion has shown a significant survival benefit in a randomised trial. The US approval rests on a single-arm response rate of 36.3% with a duration of response of 14 months, not on survival. • The two FOCUS populations give different figures (36.3% single-arm versus 27.5% randomised) and secondary literature frequently conflates them. Always name the population alongside the figure. • In the randomised FOCUS arm no hazard ratio was calculated and the analyses were exploratory; with 40 versus 32 patients the arm was never powered for survival. • In the Netherlands the guideline conflicts with reimbursement: the 2017 uveal melanoma guideline recommends percutaneous hepatic perfusion, while the national health institute ruled in February 2019 that it does not meet the standard of science and practice and is therefore not part of basic insurance cover. That ruling predates FOCUS and CHOPIN. • Toxicity is substantial and not comparable to a routine embolisation: grade 3-4 adverse events in over 80%, universal G-CSF requirement, transfusion in a substantial proportion, and noradrenaline in virtually every procedure. • Outside uveal melanoma the evidence is thin to absent. In intrahepatic cholangiocarcinoma response is 20 to 31% in series of 15 and 14 patients; in colorectal liver metastases the Dutch study was terminated early after 8 patients; in hepatocellular carcinoma response was 0% in 6 patients; and for cutaneous melanoma no series with separately reported outcomes exists. The surgical variant likewise showed no survival benefit…"
-     }
-    }
-   ],
-   "reden": "Archief leverperfusie: van Iersel 2010 (IHP tegen chemotherapie bij colorectale levermetastasen) opgenomen, lim aangevuld, 13 archiefitems beoordeeld"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "leverperfusie",
-   "kort": "Leverperfusie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Management of isolated nonresectable liver metastases in colorectal cancer patients: a case-control study of isolated hepatic perfusion with melphalan versus systemic chemotherapy",
-   "bron": "https://doi.org/10.1093/annonc/mdp589",
-   "reden": "Archief leverperfusie: van Iersel 2010 (IHP tegen chemotherapie bij colorectale levermetastasen) opgenomen, lim aangevuld, 13 archiefitems beoordeeld"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "tekst",
-   "wat": "Beeldgeleide biopsie voor diagnose en moleculaire diagnostiek",
-   "velden": [
-    "bl",
-    "crit",
-    "results",
-    "lim",
-    "alts",
-    "pos"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Percutaneous guided biopsy for diagnosing suspected primary malignant bone tumors in pediatric patients: a safe, accurate, and cost-saving procedure",
-     "bron": "https://doi.org/10.1007/s00247-016-3735-3"
-    },
-    {
-     "wat": "Efficacy and Cost-effectiveness of Surgical Biopsy for Histologic Diagnosis of Indeterminate Nodules Suspected for Early Stage Lung Cancer: Comparison with Percutaneous Needle Biopsy",
-     "bron": "https://doi.org/10.3346/jkms.2020.35.e261"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "bl",
-     "oud": {
-      "nl": "Vrijwel elke behandelbeslissing in de oncologie begint met naaldweefsel, en de eisen zijn de afgelopen tien jaar verschoven. Een biopt dat volstaat voor de diagnose volstaat niet automatisch voor moleculaire diagnostiek: twee verschillende eindpunten, en het moleculaire ligt consequent lager. In de Nederlandse whole genome sequencing-praktijk slaagde 89% van 888 monsters, maar bij cytologie slechts 57% tegen 91% bij biopten en resectiepreparaten; 40% van de mislukkingen kwam door een tumorcelpercentage onder 20%. Daardoor worden het aantal cores en de naalddikte nu bepaald door de moleculaire vraag, niet meer door de histologische. Het goede nieuws: extra cores via een coaxiale sheath verhogen de complicatiekans niet, terwijl elke extra pleurapunctie dat wél doet.",
-      "en": "Almost every treatment decision in oncology starts with needle tissue, and the requirements have shifted over the past decade. A biopsy adequate for diagnosis is not automatically adequate for molecular profiling: two different endpoints, and the molecular one is consistently lower. In Dutch whole genome sequencing practice, 89% of 888 samples succeeded, but only 57% of cytology samples against 91% of biopsies and resection specimens; 40% of failures had a tumour cell percentage below 20%. As a result, core number and needle gauge are now driven by the molecular question rather than the histological one. The good news: taking extra cores through a coaxial sheath does not raise the complication rate, whereas each additional pleural puncture does."
-     },
-     "nieuw": {
-      "nl": "Beeldgeleide percutane naaldbiopsie is de gangbare route naar weefsel voor diagnose, subtypering en moleculaire diagnostiek bij solide tumoren buiten het bereik van de endoscoop. Een biopt dat volstaat voor de diagnose volstaat niet automatisch voor moleculaire diagnostiek. Een meta-analyse bij niet-kleincellig longcarcinoom toont dat de moleculaire geschiktheid sterk verschilt tussen centra en protocollen (Eur J Radiol 2026). Daarom bepaalt de moleculaire vraag (tumorcelpercentage en hoeveelheid DNA) nu het aantal cores en de naalddikte, en niet meer alleen de histologische.",
-      "en": "Image-guided percutaneous needle biopsy is the usual route to tissue for diagnosis, subtyping and molecular profiling of solid tumours beyond the reach of the endoscope. A biopsy adequate for diagnosis is not automatically adequate for molecular profiling. A meta-analysis in non-small cell lung cancer shows that molecular adequacy varies widely between centres and protocols (Eur J Radiol 2026). The molecular question (tumour cell percentage and amount of DNA) therefore now drives core number and needle gauge, no longer the histological question alone."
-     }
-    },
-    {
-     "veld": "crit",
-     "oud": {
-      "nl": "Weefseldiagnose bij een verdachte laesie, subtypering bij een bekende maligniteit, of hernieuwde biopsie bij progressie wanneer het moleculaire profiel kan zijn veranderd. • Plan de biopsie op de moleculaire vraag en niet alleen op de histologische: spreek vooraf met de patholoog af welk panel of welke sequencing er gaat volgen, want de vereiste hoeveelheid tumorweefsel verschilt per platform. • Voor whole genome sequencing in Nederland zijn een tumorcelpercentage van ten minste 20% en ten minste 50 ng DNA nodig. Kies daarom de laesie met de hoogste verwachte tumorfractie en niet de best bereikbare. • Gebruik een coaxiale techniek wanneer meerdere cores nodig zijn: die ontkoppelt het aantal cores van het aantal puncties, en juist het aantal puncties bepaalt de complicatiekans. • Bij scleroserend bot is de attenuatie een betere voorspeller dan het etiket sclerotisch of lytisch: onder 610 HU is de kans op een diagnostisch biopt hoog, onder 370 HU is de kans op een NGS-geschikt monster hoog. • Weeg naaldtractzaaiing alleen daar waar die reëel is. Bij colorectale levermetastasen in een resectabele patiënt is de gerapporteerde kans 16 tot 19% en is terughoudendheid terecht; bij niercelcarcinoom en pancreas is de kans zo klein dat de biopsie er niet om moet worden nagelaten. Bij vroeg longcarcinoom dat voor resectie in aanmerking komt, vooral subpleuraal, is wel een individuele afweging nodig: daar is na biopsie in observationele studies vaker pleuraal of locoregionaal recidief gezien.",
-      "en": "Tissue diagnosis of a suspicious lesion, subtyping in a known malignancy, or rebiopsy at progression when the molecular profile may have changed. • Plan the biopsy around the molecular question and not the histological one alone: agree in advance with the pathologist which panel or sequencing will follow, since the tumour tissue required differs by platform. • Whole genome sequencing in the Netherlands requires a tumour cell percentage of at least 20% and at least 50 ng of DNA. Choose the lesion with the highest expected tumour fraction rather than the most accessible one. • Use a coaxial technique whenever multiple cores are needed: it decouples core number from puncture number, and it is the puncture number that drives the complication rate. • In sclerotic bone, attenuation predicts better than the sclerotic versus lytic label: below 610 HU the chance of a diagnostic biopsy is high, and below 370 HU the chance of an NGS-suitable sample is high. • Weigh needle tract seeding only where it is real. In colorectal liver metastases in a resectable patient the reported rate is 16 to 19% and caution is justified; in renal cell carcinoma and pancreas the rate is so low that biopsy should not be withheld for it. In early lung cancer that is a candidate for resection, especially subpleural, an individual decision is needed: observational studies have shown more pleural or local-regional recurrence after biopsy there."
-     },
-     "nieuw": {
-      "nl": "Weefseldiagnose bij een verdachte laesie, subtypering bij een bekende maligniteit, of hernieuwde biopsie bij progressie wanneer het moleculaire profiel kan zijn veranderd. • Plan de biopsie op de moleculaire vraag en niet alleen op de histologische: spreek vooraf met de patholoog af welk panel of welke sequencing er gaat volgen, want de vereiste hoeveelheid tumorweefsel verschilt per platform. • Voor whole genome sequencing in Nederland zijn een tumorcelpercentage van ten minste 20% en ten minste 50 ng DNA nodig. Kies daarom de laesie met de hoogste verwachte tumorfractie en niet de best bereikbare. • Gebruik een coaxiale techniek wanneer meerdere cores nodig zijn: die ontkoppelt het aantal cores van het aantal puncties, en elke extra pleurapunctie verhoogt de kans op pneumothorax. • Bij bot: streef naar ten minste drie cores en 20 mm totale corelengte. Bij scleroserend bot voorspelt de attenuatie beter dan het etiket sclerotisch of lytisch: onder 610 HU is de kans op een diagnostisch biopt hoog, onder 370 HU de kans op een NGS-geschikt monster. • Weeg naaldtractzaaiing waar die reëel is: bij een resectabele colorectale levermetastase is terughoudendheid terecht, en bij vroeg, vooral subpleuraal longcarcinoom dat voor resectie in aanmerking komt is een individuele afweging nodig.",
-      "en": "Tissue diagnosis of a suspicious lesion, subtyping in a known malignancy, or rebiopsy at progression when the molecular profile may have changed. • Plan the biopsy around the molecular question and not the histological one alone: agree in advance with the pathologist which panel or sequencing will follow, since the tumour tissue required differs by platform. • Whole genome sequencing in the Netherlands requires a tumour cell percentage of at least 20% and at least 50 ng of DNA. Choose the lesion with the highest expected tumour fraction rather than the most accessible one. • Use a coaxial technique whenever multiple cores are needed: it decouples core number from puncture number, and every additional pleural puncture raises the chance of pneumothorax. • In bone: aim for at least three cores and 20 mm total core length. In sclerotic bone, attenuation predicts better than the sclerotic versus lytic label: below 610 HU the chance of a diagnostic biopsy is high, below 370 HU the chance of an NGS-suitable sample. • Weigh needle tract seeding where it is real: in a resectable colorectal liver metastasis caution is justified, and in early, especially subpleural lung cancer that is a candidate for resection an individual decision is needed."
-     }
-    },
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Diagnostische opbrengst per lokalisatie: lever 84% conclusief in een serie van 339 laesies met een niet-diagnostisch percentage van 4,6% in een grotere serie van 938 biopten; long 82 tot 95%, met 94,1% diagnostisch in 827 coaxiale biopsieën bij een mediaan van 4 cores; bot 98,2% in 2321 biopten met een accuratesse van 97,6%; lymfeklier een gepoolde sensitiviteit voor lymfoom van 94% (95% BI 89-96) bij een specificiteit van 100%. • Bij weke delen haalt een core-biopsie bijna hetzelfde als een incisiebiopsie: maligniteitsdetectie 96% tegen 100%, subtype 87% tegen 89% (p=0,52) en gradering 87% tegen 84% (p=0,61), maar met een tijd tot het MDO van 8,4 tegen 15,6 dagen (p&lt;0,002). • Bij bot voorspelt niet de naalddikte maar het volume de opbrengst: drie cores geven een odds ratio van 2,78 en een totale corelengte van 20 mm een odds ratio van 4,16 (beide p&lt;0,005). Naalddiameter had geen significant effect op de histologische diagnose (p=0,57). • Bij scleroserend bot zijn de oude cijfers achterhaald. De veelgeciteerde 57% komt uit 2008; moderne series komen op 74 tot 78%. Bepalend is de dichtheid: bij milde sclerose (gemiddeld 244 HU) was 87% tumorpositief tegen 56% bij dichte sclerose (gemiddeld 622 HU), en NGS was haalbaar bij 73% van de prostaatkanker-botbiopten. • Moleculaire adequaatheid is de nieuwe beperkende factor. In een gemengde serie van 153 patiënten was 69,9% van de biopten geschikt voor NGS, waarbij tweederde van de mislukkingen door onvoldoende DNA kwam en niet door onvoldoende weefsel. Met een gestandaardiseerd protocol bij longbiopsie steeg de moleculaire ad…",
-      "en": "Diagnostic yield by site: liver 84% conclusive in a series of 339 lesions with a non-diagnostic rate of 4.6% in a larger series of 938 biopsies; lung 82 to 95%, with 94.1% diagnostic across 827 coaxial biopsies at a median of 4 cores; bone 98.2% across 2321 biopsies with an accuracy of 97.6%; lymph node a pooled sensitivity for lymphoma of 94% (95% CI 89-96) at a specificity of 100%. • In soft tissue, core biopsy nearly matches incisional biopsy: malignancy detection 96% versus 100%, subtype 87% versus 89% (p=0.52) and grading 87% versus 84% (p=0.61), but with a time to tumour board of 8.4 versus 15.6 days (p&lt;0.002). • In bone it is not needle gauge but volume that predicts yield: three cores give an odds ratio of 2.78 and a total core length of 20 mm an odds ratio of 4.16 (both p&lt;0.005). Needle diameter had no significant effect on histological diagnosis (p=0.57). • In sclerotic bone the old figures are outdated. The widely cited 57% dates from 2008; modern series reach 74 to 78%. Density is what matters: with mild sclerosis (mean 244 HU) 87% were tumour-positive against 56% with dense sclerosis (mean 622 HU), and NGS was feasible in 73% of prostate cancer bone biopsies. • Molecular adequacy is the new limiting factor. In a mixed series of 153 patients, 69.9% of biopsies were adequate for NGS, with two thirds of failures caused by insufficient DNA rather than insufficient tissue. With a standardised lung biopsy protocol, molecular adequacy rose from 82.6% to 91.2% without any increase in complications. In the prospective MOSCATO-01 study (334 patients with an image-g…"
-     },
-     "nieuw": {
-      "nl": "Diagnostische opbrengst: bot 98,2% in 2321 core-biopsieën, beter met drie cores (OR 2,78) en 20 mm totale corelengte (OR 4,16) (Winkler et al., Eur Radiol 2024); long 94,1% in 827 coaxiale biopsieën (Kim et al., Radiology 2024); niertumoren 90% in een meta-analyse van 103 studies (Mjaess et al., Eur Urol 2026); wekedelentumoren 88,5% conclusief bij 392 patiënten (Weigl et al., Cancers 2021). Bij scleroserend bot was 74% tumorpositief: 87% bij milde tegen 56% bij dichte sclerose (p=0,005; Donners et al., Eur Radiol 2022). • Moleculaire geschiktheid: een meta-analyse bij niet-kleincellig longcarcinoom geeft gepoold 89,5% (95% BI 84,3 tot 93,2), met een predictie-interval van 48,4 tot 98,7% (Eur J Radiol 2026). In de Nederlandse whole genome sequencing-praktijk slaagde 89% van 888 monsters, met cytologie 57% tegen 91% voor biopten en resectiepreparaten; 40% van de mislukkingen had minder dan 20% tumorcellen (Nature Medicine 2026). In MOSCATO-01 slaagde de moleculaire analyse bij 87% van 334 patiënten (Tacher et al., Eur J Cancer 2016). • Meer monsters, meer tumor: in MOSCATO-01 nam de tumorcellulariteit toe met het aantal monsters (p&lt;0,0001) en hing ze niet samen met de naalddikte. Een protocol van tien passages met een 20 gauge-naald bracht de moleculaire geschiktheid van 69% naar 92% (p&lt;0,001; Hoang et al., CVIR 2018), en een gestandaardiseerde werkwijze bij longbiopsie gaf 91,2% tegen 82,6% zonder meer majeure complicaties (Marinelli et al., CVIR 2026). Bij 153 core-biopsieën voor sequencing kwam tweederde van de mislukkingen door te weinig DNA en niet door te weinig …",
-      "en": "Diagnostic yield: bone 98.2% in 2321 core biopsies, better with three cores (OR 2.78) and 20 mm total core length (OR 4.16) (Winkler et al., Eur Radiol 2024); lung 94.1% in 827 coaxial biopsies (Kim et al., Radiology 2024); renal tumours 90% in a meta-analysis of 103 studies (Mjaess et al., Eur Urol 2026); soft tissue tumours 88.5% conclusive in 392 patients (Weigl et al., Cancers 2021). In sclerotic bone 74% were tumour-positive: 87% with mild versus 56% with dense sclerosis (p=0.005; Donners et al., Eur Radiol 2022). • Molecular adequacy: a meta-analysis in non-small cell lung cancer gives a pooled 89.5% (95% CI 84.3 to 93.2), with a prediction interval of 48.4 to 98.7% (Eur J Radiol 2026). In Dutch whole genome sequencing practice 89% of 888 samples succeeded, with cytology at 57% versus 91% for biopsies and resection specimens; 40% of failures had fewer than 20% tumour cells (Nature Medicine 2026). In MOSCATO-01 molecular analysis succeeded in 87% of 334 patients (Tacher et al., Eur J Cancer 2016). • More samples, more tumour: in MOSCATO-01 tumour cellularity increased with the number of samples (p&lt;0.0001) and was not associated with needle size. A protocol of ten passes with a 20 gauge needle raised molecular adequacy from 69% to 92% (p&lt;0.001; Hoang et al., CVIR 2018), and a standardised lung biopsy workflow gave 91.2% versus 82.6% without more major complications (Marinelli et al., CVIR 2026). In 153 core biopsies for sequencing, two thirds of failures were due to insufficient DNA rather than insufficient tissue (PLOS ONE 2017), and across 5090 cores 55.8% of bi…"
-     }
-    },
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Een diagnostisch adequaat biopt is niet hetzelfde als een moleculair adequaat biopt. Die twee percentages worden in de literatuur en in kwaliteitsregistraties vaak door elkaar gehaald. • Er is geen enkele studie die de moleculaire adequaatheid netjes per orgaan uitsplitst binnen één cohort. Wat vaststaat is de rangorde: resectiepreparaten ongeveer 97 tot 98%, cores 70 tot 92% afhankelijk van het protocol, cytologie 57 tot 87% en scleroserend bot rond 73%. • Cytologie presteert beter dan interventieradiologen doorgaans aannemen: in gepaarde bemonstering was de tumorfractie in punctaten juist hoger dan in cores (p=0,003) en werden alle mutaties uit de cores ook in de punctaten gevonden. De DNA-opbrengst is wel lager (p=0,01). Het is dus geen simpele hiërarchie. • Coaxiale techniek verlaagt de pneumothoraxkans niet (23,2% tegen 27%; p=0,14). Het voordeel zit in het ontkoppelen van het aantal cores van het aantal puncties, en niet in een lager complicatiekans op zichzelf. • Voor het zaaiingsrisico bestaat geen richtlijnzin die zegt dat men een biopsie er niet om moet nalaten. CIRSE vraagt om een individuele afweging bij de risicovollere tumoren. De dichtstbijzijnde expliciete uitspraak is Nederlands en staat in de HCC-module. • Bij niercelcarcinoom betreft de gemeten zaaiing vrijwel uitsluitend papillair type: histologisch werd bij 6 van 98 nefrectomiepreparaten tractweefsel gevonden, alle papillair (6 van 28), en geen enkele bij helderceltype. • Vergelijkingen tussen echografische en CT-geleide biopsie zijn vertekend doordat de moeilijkere laesies onder CT worden gedaan.",
-      "en": "A diagnostically adequate biopsy is not the same as a molecularly adequate one. Those two percentages are frequently conflated in the literature and in quality registries. • No study breaks molecular adequacy down cleanly by organ within a single cohort. What is established is the ordering: resection specimens about 97 to 98%, cores 70 to 92% depending on protocol, cytology 57 to 87% and sclerotic bone around 73%. • Cytology performs better than interventional radiologists generally assume: in paired sampling the tumour fraction was higher in aspirates than in cores (p=0.003) and all mutations found in cores were also found in aspirates. DNA yield is lower (p=0.01). It is therefore not a simple hierarchy. • Coaxial technique does not lower the pneumothorax rate (23.2% versus 27%; p=0.14). Its advantage lies in decoupling core number from puncture number, not in a lower complication risk in itself. • For seeding risk there is no guideline sentence saying biopsy should not be withheld because of it. CIRSE asks for an individual assessment in the higher-risk tumours. The closest explicit statement is Dutch and sits in the HCC module. • In renal cell carcinoma, measured seeding is almost exclusively papillary: histologically, tract tissue was found in 6 of 98 nephrectomy specimens, all papillary (6 of 28), and none in clear cell. • Comparisons between ultrasound and CT guidance are confounded because the more difficult lesions are done under CT."
-     },
-     "nieuw": {
-      "nl": "Een diagnostisch adequaat biopt is niet hetzelfde als een moleculair adequaat biopt. Die twee percentages worden in de literatuur en in kwaliteitsregistraties vaak door elkaar gehaald. • Cytologie is geen simpele tweede keus: in gepaarde bemonstering binnen SHIVA02 kwam 80% van de moleculaire afwijkingen overeen tussen punctie en core (Dupain et al., Mol Oncol 2021), maar waar veel DNA nodig is blijven cores de basis. • Voor het zaaiingsrisico bestaat geen richtlijnzin die zegt dat men een biopsie er niet om moet nalaten. CIRSE vraagt om een individuele afweging bij potentieel resectabele patiënten; de duidelijkste uitspraak staat in de Nederlandse HCC-richtlijn. • Vergelijkingen tussen echografische en CT-geleide biopsie zijn vertekend doordat de moeilijkere laesies onder CT worden gedaan.",
-      "en": "A diagnostically adequate biopsy is not the same as a molecularly adequate one. Those two percentages are frequently conflated in the literature and in quality registries. • Cytology is not simply second best: in paired sampling within SHIVA02, 80% of molecular alterations were concordant between aspirate and core (Dupain et al., Mol Oncol 2021), but where substantial DNA is needed cores remain the basis. • For seeding risk there is no guideline sentence saying biopsy should not be withheld because of it. CIRSE asks for an individual assessment in potentially resectable patients; the clearest statement sits in the Dutch HCC guideline. • Comparisons between ultrasound and CT guidance are confounded because the more difficult lesions are done under CT."
-     }
-    },
-    {
-     "veld": "pos",
-     "oud": {
-      "nl": "De praktijkstandaard van CIRSE (2017) is nog steeds het geldende document en noemt een technisch succes van 70 tot 96%, met een door SIR voorgestelde drempelwaarde van 70 tot 75%. Voor de moleculaire vraag bestaat geen internationale richtlijn; de bruikbaarste Nederlandse uitspraak staat in de HCC-richtlijn, die stelt dat de risico's van een biopt niet vaak voorkomen, behandelbaar zijn en het ziekteverloop en de overleving niet beïnvloeden. • Niet de laesiegrootte maar de tumorfractie is de grens. Whole genome sequencing vraagt in Nederland ten minste 20% tumorcellen en 50 ng DNA. Bij bot zijn drie cores en 20 mm totale corelengte de streefwaarden (OR 2,78 en 4,16); bij scleroserend bot voorspelt de attenuatie beter dan het etiket, met 610 HU als grens voor een diagnostisch biopt en 370 HU voor een NGS-geschikt monster. • Tegenover chirurgische biopsie bij weke delen: vrijwel gelijke subtypering (87% tegen 89%) en gradering (87% tegen 84%), maar de helft van de tijd tot het MDO (8,4 tegen 15,6 dagen). Tegenover cytologie: hogere DNA-opbrengst maar niet per se een hogere tumorfractie; in de Nederlandse WGS-praktijk 91% tegen 57% succes. Het echte verschil zit niet in de techniek maar in het protocol: standaardisatie bracht de moleculaire adequaatheid van 82,6% naar 91,2%, en extra cores door een coaxiale sheath kosten aantoonbaar geen extra complicaties (alle p&gt;0,25). De poliklinische kernbiopsie stelt de diagnose bovendien goedkoper dan chirurgische excisiebiopsie (Golub et al., J Clin Oncol 2004).",
-      "en": "The CIRSE practice standard (2017) remains the governing document and cites technical success of 70 to 96%, with an SIR-suggested threshold of 70 to 75%. No international guideline covers the molecular question; the most usable Dutch statement sits in the HCC guideline, which states that the risks of a biopsy are infrequent, treatable, and do not influence disease course or survival. • Not lesion size but tumour fraction is the threshold. Whole genome sequencing in the Netherlands requires at least 20% tumour cells and 50 ng of DNA. In bone, three cores and 20 mm total core length are the targets (OR 2.78 and 4.16); in sclerotic bone, attenuation predicts better than the label, with 610 HU as the cut-off for a diagnostic biopsy and 370 HU for an NGS-suitable sample. • Against surgical biopsy in soft tissue: near-identical subtyping (87% versus 89%) and grading (87% versus 84%), but half the time to tumour board (8.4 versus 15.6 days). Against cytology: higher DNA yield though not necessarily a higher tumour fraction; in Dutch WGS practice 91% versus 57% success. The real difference lies not in the technique but in the protocol: standardisation raised molecular adequacy from 82.6% to 91.2%, and extra cores through a coaxial sheath demonstrably cost no extra complications (all p&gt;0.25). The outpatient core biopsy also reaches the diagnosis more cheaply than surgical excisional biopsy (Golub et al., J Clin Oncol 2004)."
-     },
-     "nieuw": {
-      "nl": "CIRSE (2017) is de geldende praktijkstandaard voor percutane naaldbiopsie. Nederlandse richtlijnen normeren de naalddikte bij wekedelentumoren en noemen bij HCC de risico's van een biopt beperkt; voor de moleculaire vraag bestaat geen internationale richtlijn. • Tegenover chirurgische biopsie bij weke delen: vrijwel gelijke subtypering (87% tegen 89%) en gradering (87% tegen 84%), maar de helft van de tijd tot het MDO (8,4 tegen 15,6 dagen). Tegenover cytologie: hogere DNA-opbrengst maar niet per se een hogere tumorfractie; in de Nederlandse WGS-praktijk 91% tegen 57% succes. Het echte verschil zit niet in de techniek maar in het protocol: standaardisatie bracht de moleculaire adequaatheid van 82,6% naar 91,2%, en extra cores door een coaxiale sheath kosten aantoonbaar geen extra complicaties (alle p&gt;0,25). De poliklinische kernbiopsie stelt de diagnose bovendien goedkoper dan chirurgische excisiebiopsie (Golub et al., J Clin Oncol 2004).",
-      "en": "CIRSE (2017) is the governing practice standard for percutaneous needle biopsy. Dutch guidelines set needle gauge for soft tissue tumours and describe the risks of a biopsy in HCC as limited; no international guideline covers the molecular question. • Against surgical biopsy in soft tissue: near-identical subtyping (87% versus 89%) and grading (87% versus 84%), but half the time to tumour board (8.4 versus 15.6 days). Against cytology: higher DNA yield though not necessarily a higher tumour fraction; in Dutch WGS practice 91% versus 57% success. The real difference lies not in the technique but in the protocol: standardisation raised molecular adequacy from 82.6% to 91.2%, and extra cores through a coaxial sheath demonstrably cost no extra complications (all p&gt;0.25). The outpatient core biopsy also reaches the diagnosis more cheaply than surgical excisional biopsy (Golub et al., J Clin Oncol 2004)."
-     }
-    }
-   ],
-   "reden": "Paginamodel biopsie: kernboodschap, Kracht van IR, gl_kort, vgl_sam en vgl_res (biopsie tegen chirurgie en endoscopie), resultaten naar zes themaregels, twee kostenstudies opgenomen, getallen zonder bron weggehaald"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Efficacy and Cost-effectiveness of Surgical Biopsy for Histologic Diagnosis of Indeterminate Nodules Suspected for Early Stage Lung Cancer: Comparison with Percutaneous Needle Biopsy",
-   "bron": "https://doi.org/10.3346/jkms.2020.35.e261",
-   "reden": "Paginamodel biopsie: kernboodschap, Kracht van IR, gl_kort, vgl_sam en vgl_res (biopsie tegen chirurgie en endoscopie), resultaten naar zes themaregels, twee kostenstudies opgenomen, getallen zonder bron weggehaald"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "biopsie",
-   "kort": "Biopsie",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous guided biopsy for diagnosing suspected primary malignant bone tumors in pediatric patients: a safe, accurate, and cost-saving procedure",
-   "bron": "https://doi.org/10.1007/s00247-016-3735-3",
-   "reden": "Paginamodel biopsie: kernboodschap, Kracht van IR, gl_kort, vgl_sam en vgl_res (biopsie tegen chirurgie en endoscopie), resultaten naar zes themaregels, twee kostenstudies opgenomen, getallen zonder bron weggehaald"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "tekst",
-   "wat": "Percutane radiologische gastrostomie bij kankerpatiënten",
-   "velden": [
-    "results",
-    "alts"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Randomized Trial Comparing Radiologic Pigtail Gastrostomy and Peroral Image-Guided Gastrostomy: Intra- and Postprocedural Pain, Radiation Exposure, Complications, and Quality of Life",
-     "bron": "https://doi.org/10.1016/j.jvir.2015.07.012"
-    },
-    {
-     "wat": "Percutaneous radiological gastrostomy in esophageal cancer patients: a feasible and safe access for nutritional support during multimodal therapy",
-     "bron": "https://doi.org/10.1007/s00464-012-2506-y"
-    },
-    {
-     "wat": "Phase II study of percutaneous transesophageal gastrotubing for patients with malignant gastrointestinal obstruction; JIVROSG-0205",
-     "bron": "https://doi.org/10.1016/j.jvir.2013.04.005"
-    },
-    {
-     "wat": "Palliative gastrostomy in the setting of voluminous ascites",
-     "bron": "https://doi.org/10.1089/jpm.2013.0397"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "De klassieke drieweg-vergelijking (5752 patiënten) gaf een succesvolle plaatsing bij 99,2% radiologisch tegen 95,7% endoscopisch (p&lt;0,001), majeure complicaties bij 5,9% radiologisch, 9,4% endoscopisch en 19,9% chirurgisch, en een 30-daagse procedure-gerelateerde mortaliteit van 0,3%, 0,53% en 2,5% (p&lt;0,001). Dit is echter een publicatie uit 1995 en wordt door de moderne meta-analyses tegengesproken. • Meta-analyse van de 30-daagse mortaliteit (15 studies, 2183 patiënten): 5,5% na endoscopische en 10,5% na radiologische plaatsing, met een odds ratio van 0,60 (95% BI 0,38-0,94; p=0,026) in het voordeel van endoscopie. In de subgroep motorneuronziekte was er geen verschil (OR 0,84; p=0,637), maar in de subgroep hoofd-halskanker van drie studies juist een sterk verschil (OR 0,09; p&lt;0,001). • De hoofd-hals-specifieke meta-analyse spreekt dat tegen: over 1281 endoscopische en 1098 radiologische plaatsingen was de sterfte 2,2% tegen 1,8%, waren majeure complicaties 7,4% tegen 8,9% en minor complicaties 19,5% tegen 22,1%. Op elke uitkomst overlappen de betrouwbaarheidsintervallen. • Een gerandomiseerde vergelijking bij volwassenen in een gemengde populatie (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minuten), minder bijwerkingen (22% tegen 51%) en een lagere 30-daagse mortaliteit (2% tegen 14,5%). Belangrijke beperking: slechts 12 van de 106 patiënten hadden kanker, dus deze trial beantwoordt de oncologische vraag niet. • In een kleine gerandomiseerde vergelijking in een overwegend oncologische populatie (42 patiënten, 95% en 90,9% hoof…",
-      "en": "The classic three-way comparison (5752 patients) gave successful placement in 99.2% radiologically against 95.7% endoscopically (p&lt;0.001), major complications in 5.9% radiological, 9.4% endoscopic and 19.9% surgical, and 30-day procedure-related mortality of 0.3%, 0.53% and 2.5% (p&lt;0.001). This is however a 1995 publication and is contradicted by the modern meta-analyses. • Meta-analysis of 30-day mortality (15 studies, 2183 patients): 5.5% after endoscopic and 10.5% after radiological placement, with an odds ratio of 0.60 (95% CI 0.38-0.94; p=0.026) favouring endoscopy. In the motor neuron disease subgroup there was no difference (OR 0.84; p=0.637), but in the three-study head and neck cancer subgroup a strong difference (OR 0.09; p&lt;0.001). • The head and neck specific meta-analysis contradicts that: across 1281 endoscopic and 1098 radiological placements, mortality was 2.2% versus 1.8%, major complications 7.4% versus 8.9% and minor complications 19.5% versus 22.1%. On every outcome the confidence intervals overlap. • A randomised comparison in adults in a mixed population (106 patients) gave a shorter procedure endoscopically (median 10 versus 20 minutes), fewer adverse events (22% versus 51%) and lower 30-day mortality (2% versus 14.5%). Important limitation: only 12 of 106 patients had cancer, so this trial does not answer the oncological question. • In a small randomised comparison in a predominantly oncological population (42 patients, 95% and 90.9% head and neck cancer) there were 4.18 versus 2.80 complications per 1000 days of home enteral nutrition after …"
-     },
-     "nieuw": {
-      "nl": "De klassieke drieweg-vergelijking (5752 patiënten) gaf een succesvolle plaatsing bij 99,2% radiologisch tegen 95,7% endoscopisch (p&lt;0,001), majeure complicaties bij 5,9% radiologisch, 9,4% endoscopisch en 19,9% chirurgisch, en een 30-daagse procedure-gerelateerde mortaliteit van 0,3%, 0,53% en 2,5% (p&lt;0,001). Dit is echter een publicatie uit 1995 en wordt door de moderne meta-analyses tegengesproken. • Meta-analyse van de 30-daagse mortaliteit (15 studies, 2183 patiënten): 5,5% na endoscopische en 10,5% na radiologische plaatsing, met een odds ratio van 0,60 (95% BI 0,38-0,94; p=0,026) in het voordeel van endoscopie. In de subgroep motorneuronziekte was er geen verschil (OR 0,84; p=0,637), maar in de subgroep hoofd-halskanker van drie studies juist een sterk verschil (OR 0,09; p&lt;0,001). • De hoofd-hals-specifieke meta-analyse spreekt dat tegen: over 1281 endoscopische en 1098 radiologische plaatsingen was de sterfte 2,2% tegen 1,8%, waren majeure complicaties 7,4% tegen 8,9% en minor complicaties 19,5% tegen 22,1%. Op elke uitkomst overlappen de betrouwbaarheidsintervallen. Het prospectieve cohort uit dezelfde publicatie (172 patiënten) was wel ongunstig voor de radiologische route: majeure complicaties 15,6% tegen 3,3% en sterfte 3,9% tegen 1,0%; de auteurs koppelen dat aan patiënten die niet in aanmerking kwamen voor endoscopische plaatsing. • Een gerandomiseerde vergelijking bij volwassenen in een gemengde populatie (106 patiënten) gaf een kortere procedureduur endoscopisch (mediaan 10 tegen 20 minuten), minder bijwerkingen (22% tegen 51%) en een lagere 30-daags…",
-      "en": "The classic three-way comparison (5752 patients) gave successful placement in 99.2% radiologically against 95.7% endoscopically (p&lt;0.001), major complications in 5.9% radiological, 9.4% endoscopic and 19.9% surgical, and 30-day procedure-related mortality of 0.3%, 0.53% and 2.5% (p&lt;0.001). This is however a 1995 publication and is contradicted by the modern meta-analyses. • Meta-analysis of 30-day mortality (15 studies, 2183 patients): 5.5% after endoscopic and 10.5% after radiological placement, with an odds ratio of 0.60 (95% CI 0.38-0.94; p=0.026) favouring endoscopy. In the motor neuron disease subgroup there was no difference (OR 0.84; p=0.637), but in the three-study head and neck cancer subgroup a strong difference (OR 0.09; p&lt;0.001). • The head and neck specific meta-analysis contradicts that: across 1281 endoscopic and 1098 radiological placements, mortality was 2.2% versus 1.8%, major complications 7.4% versus 8.9% and minor complications 19.5% versus 22.1%. On every outcome the confidence intervals overlap. The prospective cohort in the same publication (172 patients) was unfavourable for the radiological route: major complications 15.6% versus 3.3% and mortality 3.9% versus 1.0%; the authors attribute this to patients who were ineligible for endoscopic placement. • A randomised comparison in adults in a mixed population (106 patients) gave a shorter procedure endoscopically (median 10 versus 20 minutes), fewer adverse events (22% versus 51%) and lower 30-day mortality (2% versus 14.5%). Important limitation: only 12 of 106 patients had cancer, so this t…"
-     }
-    }
-   ],
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Percutaneous radiologic gastrostomy versus percutaneous endoscopic gastrostomy: a comparison of indications, complications and outcomes in 370 patients",
-   "bron": "https://doi.org/10.1016/j.ejrad.2005.02.007",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Enteral feeding methods for nutritional management in patients with head and neck cancers being treated with radiotherapy and/or chemotherapy",
-   "bron": "https://doi.org/10.1002/14651858.cd007904.pub3",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Palliative gastrostomy in the setting of voluminous ascites",
-   "bron": "https://doi.org/10.1089/jpm.2013.0397",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Phase II study of percutaneous transesophageal gastrotubing for patients with malignant gastrointestinal obstruction; JIVROSG-0205",
-   "bron": "https://doi.org/10.1016/j.jvir.2013.04.005",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Percutaneous radiological gastrostomy in esophageal cancer patients: a feasible and safe access for nutritional support during multimodal therapy",
-   "bron": "https://doi.org/10.1007/s00464-012-2506-y",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "gastrostomie",
-   "kort": "Gastrostomie",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Randomized Trial Comparing Radiologic Pigtail Gastrostomy and Peroral Image-Guided Gastrostomy: Intra- and Postprocedural Pain, Radiation Exposure, Complications, and Quality of Life",
-   "bron": "https://doi.org/10.1016/j.jvir.2015.07.012",
-   "reden": "Archiefronde gastrostomie: 40 items beoordeeld, 6 publicaties opgenomen en 4 tekstwijzigingen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Revisiting the role of postoperative adjuvant transarterial chemoembolization in hepatocellular carcinoma: a propensity score matching analysis",
-   "bron": "https://doi.org/10.21037/jgo-2025-655",
-   "reden": "Archief hcc-tace (werker 1): 40 items 2025 beoordeeld, 3 opgenomen (FOLFOX-HAIC tegen TACE bij groot HCC, TACE-HAIC tegen TACE boven 10 cm, adjuvante TACE gematcht), vgl_sam TACE tegen HAIC toegevoegd en adjuvante TACE aangevuld (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "TACE-HAIC versus TACE as Initial Regional Therapy for Unresectable Huge Hepatocellular Carcinoma (>10 cm): A Propensity Score-Matched Study",
-   "bron": "https://doi.org/10.2147/jhc.s537950",
-   "reden": "Archief hcc-tace (werker 1): 40 items 2025 beoordeeld, 3 opgenomen (FOLFOX-HAIC tegen TACE bij groot HCC, TACE-HAIC tegen TACE boven 10 cm, adjuvante TACE gematcht), vgl_sam TACE tegen HAIC toegevoegd en adjuvante TACE aangevuld (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil, and Leucovorin Versus Transarterial Chemoembolization for Large Hepatocellular Carcinoma: A Randomized Phase III Trial",
-   "bron": "https://doi.org/10.1200/jco.21.00608",
-   "reden": "Archief hcc-tace (werker 1): 40 items 2025 beoordeeld, 3 opgenomen (FOLFOX-HAIC tegen TACE bij groot HCC, TACE-HAIC tegen TACE boven 10 cm, adjuvante TACE gematcht), vgl_sam TACE tegen HAIC toegevoegd en adjuvante TACE aangevuld (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "tekst",
-   "wat": "Galwegdrainage en endobiliaire RFA bij (peri)hilair cholangiocarcinoom",
-   "velden": [
-    "results"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Impact of endobiliary radiofrequency ablation on biliary drainage in patients with malignant biliary strictures treated with uncovered self-expandable metal stents: a randomized controlled multicenter trial",
-     "bron": "https://doi.org/10.1016/j.gie.2022.05.022"
-    },
-    {
-     "wat": "Is percutaneous drainage better than endoscopic drainage in the management of patients with malignant obstructive jaundice? A meta-analysis of RCTs",
-     "bron": "https://doi.org/10.3389/fonc.2023.1105728"
-    },
-    {
-     "wat": "Endoscopic Biliary Darinage (EBD) versus Percutaneous Transhepatic Biliary Drainage (PTBD) for biliary drainage in patients with Perihilar Cholangiocarcinoma (PCCA): A systematic review and meta-analysis",
-     "bron": "https://doi.org/10.1016/j.clinsp.2022.100163"
-    },
-    {
-     "wat": "Clinical and cost effectiveness of endoscopic bipolar radiofrequency ablation for the treatment of malignant biliary obstruction: a systematic review",
-     "bron": "https://doi.org/10.3310/yymn9802"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ramai et al., Endoscopy 2024). In een meta-analyse van vijf RCT's bij cholangiocarcinoom (370 patiënten) was juist de doorgankelijkheid beter (HR 0,64; p=0,01) en verschilde de overleving niet significant (HR 0,62; p=0,09) (Balducci et al., Cancers 2024). • In een gerandomiseerde studie verlengde endoscopische RFA de overleving bij niet-resectabel extrahepatisch CCA (Yang et al., Endoscopy 2018). • Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst in oudere series. • Galwegdrainage verlicht geelzucht en cholangitis en maakt systemische therapie mogelijk. • Primaire percutane metalen stent zonder externe drain bij hilaire obstructie (eenarmige fase II-studie TESLA, 67 patiënten): ernstige drainagegerelateerde complicaties binnen 90 dagen bij 17,9%, geen cholangitis na de eerste drainage, en 62,7% kon systemische therapie starten (Franssen et al., JHEP Reports 2025). • PTBD tegen EUS-geleide drainage bij distale obstructie na mislukte of niet haalbare ERCP (prospectief, niet gerandomiseerd, propensity-gematcht, 209 patiënten in 14 centra): technisch succes 91,2% versus 97,1% (non-inferioriteit van PTBD niet aangetoond, p=0,17), klinisch succes 55,9% versus 73,5% (p=0,05) en meer reïnterventies binnen 30 dagen na PTBD; complicaties en overleving verschilden niet (Schmitz et al., Endoscopy 2026).",
-      "en": "Endobiliary RFA plus stent versus stent alone (meta-analysis of nine RCTs, 750 patients): better survival at 6 months (RR 0.84; p=0.01), equal stent patency at 3 months (RR 1.01) (Ramai et al., Endoscopy 2024). In a meta-analysis of five RCTs in cholangiocarcinoma (370 patients) patency was better (HR 0.64; p=0.01) while survival did not differ significantly (HR 0.62; p=0.09) (Balducci et al., Cancers 2024). • In a randomised study, endoscopic RFA prolonged survival in unresectable extrahepatic CCA (Yang et al., Endoscopy 2018). • Percutaneous intraductal RFA improves stent patency, with a less consistent survival benefit in older series. • Biliary drainage relieves jaundice and cholangitis and enables systemic therapy. • Primary percutaneous metal stenting without an external drain in hilar obstruction (single-arm phase II TESLA trial, 67 patients): drainage-related severe complications within 90 days in 17.9%, no cholangitis after the first drainage, and 62.7% could start systemic therapy (Franssen et al., JHEP Reports 2025). • PTBD versus EUS-guided drainage in distal obstruction after failed or unfeasible ERCP (prospective, non-randomised, propensity-matched, 209 patients in 14 centres): technical success 91.2% versus 97.1% (non-inferiority of PTBD not demonstrated, p=0.17), clinical success 55.9% versus 73.5% (p=0.05) and more reinterventions within 30 days after PTBD; adverse events and survival did not differ (Schmitz et al., Endoscopy 2026)."
-     },
-     "nieuw": {
-      "nl": "Endobiliaire RFA plus stent tegen stent alleen (meta-analyse van negen RCT's, 750 patiënten): overleving op 6 maanden beter (RR 0,84; p=0,01), stent-doorgankelijkheid op 3 maanden gelijk (RR 1,01) (Ramai et al., Endoscopy 2024). In een meta-analyse van vijf RCT's bij cholangiocarcinoom (370 patiënten) was juist de doorgankelijkheid beter (HR 0,64; p=0,01) en verschilde de overleving niet significant (HR 0,62; p=0,09) (Balducci et al., Cancers 2024). Een Britse HTA-analyse (4 gepoolde studies, 336 patiënten) vond een HR voor mortaliteit van 0,34 en achtte primaire endoscopische RFA waarschijnlijk kosteneffectief (£14.392 per QALY, drempel £20.000), maar dateert van voor de negatieve RCT's (Beyer et al., Health Technol Assess 2023). • Afzonderlijke RCT's wisselen: endoscopische RFA verlengde de gemiddelde overleving bij niet-resectabel extrahepatisch CCA (13,2 versus 8,3 maanden; Yang et al., Endoscopy 2018), maar in een multicentrische RCT met ongecoverde metalen stents (86 patiënten) gaf RFA geen langere doorgankelijkheid (na 6 maanden 33,3% versus 52,4%; p=0,6) of overleving (HR 0,72; p=0,389) (Albers et al., Gastrointest Endosc 2022). • Percutane intraductale RFA verbetert de stent-doorgankelijkheid, met een minder consistente overlevingswinst. Een retrospectieve propensity-gematchte studie (163 patiënten, 54 paren) wijst op een langere primaire doorgankelijkheid (8,5 versus 5,1 maanden; p17,9%, geen cholangitis na de eerste drainage, en 62,7% kon systemische therapie starten (Franssen et al., JHEP Reports 2025). • PTBD tegen EUS-geleide drainage bij distale obstructie na…",
-      "en": "Endobiliary RFA plus stent versus stent alone (meta-analysis of nine RCTs, 750 patients): better survival at 6 months (RR 0.84; p=0.01), equal stent patency at 3 months (RR 1.01) (Ramai et al., Endoscopy 2024). In a meta-analysis of five RCTs in cholangiocarcinoma (370 patients) patency was better (HR 0.64; p=0.01) while survival did not differ significantly (HR 0.62; p=0.09) (Balducci et al., Cancers 2024). A UK HTA analysis (4 pooled studies, 336 patients) found an HR for mortality of 0.34 and judged primary endoscopic RFA likely cost-effective (£14,392 per QALY, threshold £20,000), but predates the negative RCTs (Beyer et al., Health Technol Assess 2023). • Individual RCTs differ: endoscopic RFA prolonged mean survival in unresectable extrahepatic CCA (13.2 versus 8.3 months; Yang et al., Endoscopy 2018), but in a multicentre RCT with uncovered metal stents (86 patients) RFA gave no longer patency (at 6 months 33.3% versus 52.4%; p=0.6) or survival (HR 0.72; p=0.389) (Albers et al., Gastrointest Endosc 2022). • Percutaneous intraductal RFA improves stent patency, with a less consistent survival benefit. A retrospective propensity-matched study (163 patients, 54 pairs) points to longer primary patency (8.5 versus 5.1 months; p17.9%, no cholangitis after the first drainage, and 62.7% could start systemic therapy (Franssen et al., JHEP Reports 2025). • PTBD versus EUS-guided drainage in distal obstruction after failed or unfeasible ERCP (prospective, non-randomised, propensity-matched, 209 patients in 14 centres): technical success 91.2% versus 97.1% (non-inferiority of PTB…"
-     }
-    }
-   ],
-   "reden": "Archiefronde cca-biliair (werker 3): 40 publicaties 2022-2024 beoordeeld, 5 opgenomen (RCT Albers 2022, meta-analyses Bian 2023, Moll 2023, NIHR HTA 2023, PSM Cui 2024) en vier resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous endobiliary radiofrequency ablation and stent placement for unresectable malignant biliary obstruction: a propensity score matching retrospective study",
-   "bron": "https://doi.org/10.1186/s12876-024-03357-x",
-   "reden": "Archiefronde cca-biliair (werker 3): 40 publicaties 2022-2024 beoordeeld, 5 opgenomen (RCT Albers 2022, meta-analyses Bian 2023, Moll 2023, NIHR HTA 2023, PSM Cui 2024) en vier resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Clinical and cost effectiveness of endoscopic bipolar radiofrequency ablation for the treatment of malignant biliary obstruction: a systematic review",
-   "bron": "https://doi.org/10.3310/yymn9802",
-   "reden": "Archiefronde cca-biliair (werker 3): 40 publicaties 2022-2024 beoordeeld, 5 opgenomen (RCT Albers 2022, meta-analyses Bian 2023, Moll 2023, NIHR HTA 2023, PSM Cui 2024) en vier resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "cca-biliair",
-   "kort": "Galwegdrainage",
-   "type": "toegevoegd",
-   "lijst": "core",
-   "wat": "Endoscopic Biliary Darinage (EBD) versus Percutaneous Transhepatic Biliary Drainage (PTBD) for biliary drainage in patients with Perihilar Cholangiocarcinoma (PCCA): A systematic review and meta-analysis",
-   "bron": "https://doi.org/10.1016/j.clinsp.2022.100163",
-   "reden": "Archiefronde cca-biliair (werker 3): 40 publicaties 2022-2024 beoordeeld, 5 opgenomen (RCT Albers 2022, meta-analyses Bian 2023, Moll 2023, NIHR HTA 2023, PSM Cui 2024) en vier resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
