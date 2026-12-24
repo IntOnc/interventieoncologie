@@ -49055,6 +49055,20 @@
        "d": "review",
        "t": "B"
       }
+     ],
+     [
+      "Treatment outcome of patients with liver-only metastases from breast cancer after mastectomy: a retrospective analysis",
+      "Journal of Cancer Research and Clinical Oncology · 2011",
+      "https://doi.org/10.1007/s00432-011-1008-y",
+      "<b>Opzet:</b> retrospectieve vergelijking bij levermetastasen van mammacarcinoom zonder metastasen elders, na mastectomie: 44 patiënten kregen chemo-embolisatie (TACE) met systemische chemotherapie, 43 alleen systemische chemotherapie. <b>Resultaten:</b> mediane follow-up 29 maanden. Respons 59,1% tegen 34,9% (p<0,05). Overleving na 1, 2 en 3 jaar 76,2%, 66,7% en 47,6% met TACE erbij tegen 48,1%, 29,6% en 7,4% met alleen chemotherapie (p=0,027). Alleen systemische chemotherapie, een ER-negatieve primaire tumor en een ziektevrij interval onder 24 maanden waren onafhankelijk geassocieerd met een slechtere prognose (p=0,030; p=0,009; p=0,023). <b>Kanttekening:</b> niet gerandomiseerd; hoe de behandeling werd gekozen staat niet in het abstract, dus selectie kan een deel van het verschil verklaren. De systemische therapie is van vóór de huidige behandelingen.",
+      201101,
+      "Duan et al.",
+      {
+       "d": "retro",
+       "n": 87,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -49116,7 +49130,8 @@
      "ablatie+systemisch|systemisch": "In een propensity-gematcht cohort was de mediane overleving met ablatie naast systemische therapie 65,5 tegen 40,4 maanden bij hooguit 3 metastasen van hooguit 3 cm (HR 0,48), maar bij grotere of meer laesies niet significant langer (p=0,084) (Zou et al., The Breast 2025). Dit berust op één retrospectieve studie.",
      "chirurgie+systemisch|systemisch": "Een meta-analyse van 9 retrospectieve studies vond een betere overleving wanneer chirurgie aan systemische therapie werd toegevoegd, ook in gematchte cohorten (Sun et al., Front Surg 2021). Een case-controlstudie vond na resectie en/of ablatie geen verschil: mediaan 50 tegen 45 maanden (Sadot et al., Ann Surg 2016). Gerandomiseerde gegevens ontbreken en geopereerde patiënten zijn sterk geselecteerd.",
      "tare+systemisch|systemisch": "Na propensity score matching was de mediane overleving 67,1 tegen 38,0 maanden bij wie radio-embolisatie kreeg, maar die groep was jonger en kreeg 8,6 tegen 5,2 behandellijnen (Bryce et al., JVIR 2024). Dit berust op één studie; een behandeleffect is niet aangetoond.",
-     "tare|tace": "In Amerikaanse dossiers was de mediane overleving 36 maanden na radio-embolisatie tegen 25 maanden na chemo-embolisatie (p=0,04), met meer bijwerkingen na chemo-embolisatie (J Clin Interv Radiol ISVIR 2025). Een kleinere studie vond 12,9 tegen 4,6 maanden (p=0,2349) en bijwerkingen bij 44% tegen 71% (p=0,02) (Chang et al., Anticancer Res 2018). Beide zijn retrospectief, zonder gegevens over tumorlast."
+     "tare|tace": "In Amerikaanse dossiers was de mediane overleving 36 maanden na radio-embolisatie tegen 25 maanden na chemo-embolisatie (p=0,04), met meer bijwerkingen na chemo-embolisatie (J Clin Interv Radiol ISVIR 2025). Een kleinere studie vond 12,9 tegen 4,6 maanden (p=0,2349) en bijwerkingen bij 44% tegen 71% (p=0,02) (Chang et al., Anticancer Res 2018). Beide zijn retrospectief, zonder gegevens over tumorlast.",
+     "tace+systemisch|systemisch": "In één retrospectieve studie was de 3-jaarsoverleving 47,6% met chemo-embolisatie naast chemotherapie tegen 7,4% zonder (p=0,027) (Duan et al., J Cancer Res Clin Oncol 2011); selectie kan het verschil verklaren."
     },
     "vgl_res": {
      "doi.org/10.1016/j.breast.2025.103876": "Hooguit 3 metastasen van hooguit 3 cm: mediane overleving <span class=\"irplus\">65,5 tegen 40,4 maanden</span> (HR 0,48); groter of meer laesies 45,2 tegen 29 maanden (p=0,084).",
@@ -49124,7 +49139,8 @@
      "doi.org/10.1016/j.jvir.2024.08.019": "Mediane overleving 67,1 tegen 38,0 maanden na matching (p=0,001), maar de radio-embolisatiegroep was jonger en kreeg 8,6 tegen 5,2 behandellijnen.",
      "doi.org/10.1055/s-0045-1812484": "Mediane overleving <span class=\"irplus\">36 tegen 25 maanden</span> (p=0,04) na radio-embolisatie tegen chemo-embolisatie, met meer bijwerkingen na chemo-embolisatie; tumorlast onbekend.",
      "doi.org/10.1097/sla.0000000000001371": "Geen overlevingsverschil na resectie en/of ablatie tegen medicamenteuze behandeling: mediaan 50 tegen 45 maanden, 5-jaarsoverleving 38% tegen 39%; de chirurgische groep had een lagere tumorlast.",
-     "doi.org/10.21873/anticanres.12563": "Mediane overleving 12,9 tegen 4,6 maanden na radio-embolisatie tegen chemo-embolisatie (p=0,2349, niet significant); bijwerkingen van elke graad <span class=\"irplus\">44% tegen 71%</span> (p=0,02)."
+     "doi.org/10.21873/anticanres.12563": "Mediane overleving 12,9 tegen 4,6 maanden na radio-embolisatie tegen chemo-embolisatie (p=0,2349, niet significant); bijwerkingen van elke graad <span class=\"irplus\">44% tegen 71%</span> (p=0,02).",
+     "doi.org/10.1007/s00432-011-1008-y": "Overleving na 3 jaar <span class=\"irplus\">47,6% tegen 7,4%</span> (p=0,027) met TACE naast chemotherapie; niet gerandomiseerd."
     },
     "res_groepen": [
      {
@@ -49219,7 +49235,13 @@
         "b": "Meta-analyse van 26 niet-gerandomiseerde studies (Aarts et al., Cardiovasc Intervent Radiol 2021)"
        }
       ],
-      "vgl_sam": {}
+      "vgl_sam": {
+       "tace+systemisch|systemisch": {
+        "k": "Langere overleving met chemo-embolisatie naast chemotherapie in één retrospectieve studie.",
+        "o": "Na 3 jaar 47,6% tegen 7,4% (p=0,027); respons 59,1% tegen 34,9% (Duan et al., J Cancer Res Clin Oncol 2011).",
+        "n": "Niet gerandomiseerd (44 tegen 43 patiënten) en de keuze voor TACE is niet beschreven; selectie kan het verschil verklaren."
+       }
+      }
      },
      {
       "id": "alg",
@@ -49255,7 +49277,8 @@
      "doi.org/10.1016/j.jvir.2024.08.019": "tare",
      "doi.org/10.1055/s-0045-1812484": "tare",
      "doi.org/10.1097/sla.0000000000001371": "beperkt",
-     "doi.org/10.21873/anticanres.12563": "tare"
+     "doi.org/10.21873/anticanres.12563": "tare",
+     "doi.org/10.1007/s00432-011-1008-y": "tace"
     }
    },
    "en": {
@@ -49670,6 +49693,20 @@
        "d": "review",
        "t": "B"
       }
+     ],
+     [
+      "Treatment outcome of patients with liver-only metastases from breast cancer after mastectomy: a retrospective analysis",
+      "Journal of Cancer Research and Clinical Oncology · 2011",
+      "https://doi.org/10.1007/s00432-011-1008-y",
+      "<b>Design:</b> retrospective comparison in liver-only metastases from breast cancer after mastectomy: 44 patients received chemoembolisation (TACE) with systemic chemotherapy, 43 systemic chemotherapy alone. <b>Results:</b> median follow-up 29 months. Response 59.1% versus 34.9% (p<0.05). Survival at 1, 2 and 3 years 76.2%, 66.7% and 47.6% with TACE added versus 48.1%, 29.6% and 7.4% with chemotherapy alone (p=0.027). Systemic chemotherapy alone, ER-negative primary tumour and a disease-free interval under 24 months were independently associated with poorer prognosis (p=0.030; p=0.009; p=0.023). <b>Caveat:</b> not randomised; the abstract does not state how treatment was chosen, so selection may explain part of the difference. Systemic therapy predates current treatments.",
+      201101,
+      "Duan et al.",
+      {
+       "d": "retro",
+       "n": 87,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -49731,7 +49768,8 @@
      "ablatie+systemisch|systemisch": "In a propensity-matched cohort, median survival with ablation alongside systemic therapy was 65.5 versus 40.4 months with at most 3 metastases of at most 3 cm (HR 0.48), but not significantly longer with larger or more lesions (p=0.084) (Zou et al., The Breast 2025). This rests on one retrospective study.",
      "chirurgie+systemisch|systemisch": "A meta-analysis of 9 retrospective studies found better survival when surgery was added to systemic therapy, also in matched cohorts (Sun et al., Front Surg 2021). A case-control study found no difference after resection and/or ablation: median 50 versus 45 months (Sadot et al., Ann Surg 2016). Randomised data are lacking and operated patients are highly selected.",
      "tare+systemisch|systemisch": "After propensity score matching, median survival was 67.1 versus 38.0 months in those who received radioembolisation, but that group was younger and received 8.6 versus 5.2 treatment lines (Bryce et al., JVIR 2024). This rests on one study; a treatment effect has not been shown.",
-     "tare|tace": "In US health records, median survival was 36 months after radioembolisation versus 25 months after chemoembolisation (p=0.04), with more adverse events after chemoembolisation (J Clin Interv Radiol ISVIR 2025). A smaller study found 12.9 versus 4.6 months (p=0.2349) and adverse events in 44% versus 71% (p=0.02) (Chang et al., Anticancer Res 2018). Both are retrospective, without data on tumour burden."
+     "tare|tace": "In US health records, median survival was 36 months after radioembolisation versus 25 months after chemoembolisation (p=0.04), with more adverse events after chemoembolisation (J Clin Interv Radiol ISVIR 2025). A smaller study found 12.9 versus 4.6 months (p=0.2349) and adverse events in 44% versus 71% (p=0.02) (Chang et al., Anticancer Res 2018). Both are retrospective, without data on tumour burden.",
+     "tace+systemisch|systemisch": "In one retrospective study, 3-year survival was 47.6% with chemoembolisation alongside chemotherapy versus 7.4% without (p=0.027) (Duan et al., J Cancer Res Clin Oncol 2011); selection may explain the difference."
     },
     "vgl_res": {
      "doi.org/10.1016/j.breast.2025.103876": "At most 3 metastases of at most 3 cm: median survival <span class=\"irplus\">65.5 versus 40.4 months</span> (HR 0.48); larger or more lesions 45.2 versus 29 months (p=0.084).",
@@ -49739,7 +49777,8 @@
      "doi.org/10.1016/j.jvir.2024.08.019": "Median survival 67.1 versus 38.0 months after matching (p=0.001), but the radioembolisation group was younger and received 8.6 versus 5.2 treatment lines.",
      "doi.org/10.1055/s-0045-1812484": "Median survival <span class=\"irplus\">36 versus 25 months</span> (p=0.04) after radioembolisation versus chemoembolisation, with more adverse events after chemoembolisation; tumour burden unknown.",
      "doi.org/10.1097/sla.0000000000001371": "No survival difference after resection and/or ablation versus medical therapy: median 50 versus 45 months, 5-year survival 38% versus 39%; the surgical group had a lower tumour burden.",
-     "doi.org/10.21873/anticanres.12563": "Median survival 12.9 versus 4.6 months after radioembolisation versus chemoembolisation (p=0.2349, not significant); all-grade adverse events <span class=\"irplus\">44% versus 71%</span> (p=0.02)."
+     "doi.org/10.21873/anticanres.12563": "Median survival 12.9 versus 4.6 months after radioembolisation versus chemoembolisation (p=0.2349, not significant); all-grade adverse events <span class=\"irplus\">44% versus 71%</span> (p=0.02).",
+     "doi.org/10.1007/s00432-011-1008-y": "3-year survival <span class=\"irplus\">47.6% versus 7.4%</span> (p=0.027) with TACE added to chemotherapy; not randomised."
     },
     "res_groepen": [
      {
@@ -49834,7 +49873,13 @@
         "b": "Meta-analysis of 26 non-randomised studies (Aarts et al., Cardiovasc Intervent Radiol 2021)"
        }
       ],
-      "vgl_sam": {}
+      "vgl_sam": {
+       "tace+systemisch|systemisch": {
+        "k": "Longer survival with chemoembolisation alongside chemotherapy in one retrospective study.",
+        "o": "At 3 years 47.6% versus 7.4% (p=0.027); response 59.1% versus 34.9% (Duan et al., J Cancer Res Clin Oncol 2011).",
+        "n": "Not randomised (44 versus 43 patients) and the choice of TACE is not described; selection may explain the difference."
+       }
+      }
      },
      {
       "id": "alg",
@@ -49870,7 +49915,8 @@
      "doi.org/10.1016/j.jvir.2024.08.019": "tare",
      "doi.org/10.1055/s-0045-1812484": "tare",
      "doi.org/10.1097/sla.0000000000001371": "beperkt",
-     "doi.org/10.21873/anticanres.12563": "tare"
+     "doi.org/10.21873/anticanres.12563": "tare",
+     "doi.org/10.1007/s00432-011-1008-y": "tace"
     }
    }
   },
@@ -60696,6 +60742,10 @@
    "Yu L",
    "Yang B",
    "Xie H"
+  ],
+  "doi.org/10.1007/s00432-011-1008-y": [
+   "Duan XF",
+   "Li Q"
   ]
  },
  "instituten": {
