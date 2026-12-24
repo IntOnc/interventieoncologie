@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "niet_herleid": 120,
+  "niet_herleid": 117,
   "bron_onbekend": 11,
-  "geverifieerd": 68,
-  "geen_abstract": 18,
+  "geverifieerd": 67,
+  "geen_abstract": 22,
   "zonder_getal": 2
  },
  "records": [
@@ -97,11 +97,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "cb0388297e",
+   "id": "1c553949e6",
    "kaart": "crc-ablatie",
    "regel": 2,
-   "tekst_nl": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was 30 maanden met versus 48 maanden zonder restweefsel (p=0,009). Een gematcht cohort (104 tegen 104, percutane RFA) vond daarentegen geen verschil: lokale tumorprogressie na 5 jaar 18,9% versus 15,5% perivasculair tegen niet-perivasculair (p=0,567; Jiang et al., Front Oncol 2020).",
-   "tekst_en": "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was 30 months with versus 48 months without residual tumour (p=0.009). A matched cohort (104 versus 104, percutaneous RFA), however, found no difference: 5-year local tumour progression 18.9% versus 15.5% perivascular versus non-perivascular (p=0.567; Jiang et al., Front Oncol 2020).",
+   "tekst_nl": "In een prospectieve multicenterstudie (200 patiënten, 410 tumoren) voorspelden perivasculaire ligging (OR 6,673) en een tumorgrootte ≥20 mm (OR 3,925) restweefsel na RFA; de mediane totale overleving was 30 maanden met versus 48 maanden zonder restweefsel (p=0,009; Lu 2025). Een gematcht cohort (104 tegen 104, percutane RFA) vond daarentegen geen verschil: lokale tumorprogressie na 5 jaar 18,9% versus 15,5% perivasculair tegen niet-perivasculair (p=0,567; Jiang et al., Front Oncol 2020).",
+   "tekst_en": "In a prospective multicentre study (200 patients, 410 tumours), perivascular location (OR 6.673) and tumour size ≥20 mm (OR 3.925) predicted residual tumour after RFA; median overall survival was 30 months with versus 48 months without residual tumour (p=0.009; Lu 2025). A matched cohort (104 versus 104, percutaneous RFA), however, found no difference: 5-year local tumour progression 18.9% versus 15.5% perivascular versus non-perivascular (p=0.567; Jiang et al., Front Oncol 2020).",
    "soort": "lokale_controle",
    "tijdstip": [
     "30 maanden",
@@ -1709,14 +1709,15 @@
    "status": "geverifieerd"
   },
   {
-   "id": "cae3764051",
+   "id": "d245fb5e50",
    "kaart": "cca-arterieel",
    "regel": 3,
-   "tekst_nl": "TACE en TARE: mediane overleving 14,2 en 13,5 maanden in een indirecte meta-analyse van 31 studies (Mosconi et al., CVIR 2021); binnen TACE respons 51,2% na DEB-TACE tegen 29,4% na cTACE, zonder aangetoond overlevingsverschil (He et al., J Cancer Res Clin Oncol 2023).",
-   "tekst_en": "TACE and TARE: median survival 14.2 and 13.5 months in an indirect meta-analysis of 31 studies (Mosconi et al., CVIR 2021); within TACE response 51.2% after DEB-TACE versus 29.4% after cTACE, without a demonstrated survival difference (He et al., J Cancer Res Clin Oncol 2023).",
+   "tekst_nl": "TACE en TARE: mediane overleving 14,2 en 13,5 maanden in een indirecte meta-analyse van 31 studies (Mosconi et al., CVIR 2021); binnen TACE respons 51,2% na DEB-TACE tegen 29,4% na cTACE, zonder aangetoond overlevingsverschil (He et al., J Cancer Res Clin Oncol 2023); gerandomiseerd (40 patiënten) progressievrije overleving 8,0 tegen 3,0 maanden na DEB-TACE (p=0,042) (Wang et al., Front Bioeng Biotechnol 2023).",
+   "tekst_en": "TACE and TARE: median survival 14.2 and 13.5 months in an indirect meta-analysis of 31 studies (Mosconi et al., CVIR 2021); within TACE response 51.2% after DEB-TACE versus 29.4% after cTACE, without a demonstrated survival difference (He et al., J Cancer Res Clin Oncol 2023); randomised (40 patients) progression-free survival 8.0 versus 3.0 months after DEB-TACE (p=0.042) (Wang et al., Front Bioeng Biotechnol 2023).",
    "soort": "overleving",
    "tijdstip": [
-    "13,5 maanden"
+    "13,5 maanden",
+    "3,0 maanden"
    ],
    "kerngetallen": [],
    "getallen": [
@@ -1724,21 +1725,21 @@
     "13.5",
     "31",
     "51.2",
-    "29.4"
+    "29.4",
+    "40",
+    "8",
+    "3",
+    "0042"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s00270-021-02800-w",
-    "url": "https://doi.org/10.1007/s00270-021-02800-w",
-    "titel": "Transarterial Chemoembolization and Radioembolization for Unresectable Intrahepatic Cholangiocarcinoma-a Systemic Review and Meta-Analysis",
+    "sleutel": "doi.org/10.3389/fbioe.2022.1112500",
+    "url": "https://doi.org/10.3389/fbioe.2022.1112500",
+    "titel": "DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a prospective clinical study",
     "lijst": "core",
-    "opzet": "meta",
-    "n": 1695
+    "opzet": "rct",
+    "n": 40
    },
-   "niet_in_abstract": [
-    "29.4",
-    "51.2"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "e3cd873118",
@@ -2094,11 +2095,11 @@
    "status": "geverifieerd"
   },
   {
-   "id": "f16ba76446",
+   "id": "f3aee4625f",
    "kaart": "bc-cryo",
    "regel": 5,
-   "tekst_nl": "Veiligheid en beeldvorming: geen ernstige apparaatgerelateerde bijwerkingen in ICE3 en geen ernstige bijwerkingen in FROST; lichte complicaties bij 6,3% (Ward et al., AJR 2024). MRI sluit restziekte het best uit (negatief voorspellende waarde 93,0%, echografie 9,3%; Sanvido et al., Breast Cancer Res 2026).",
-   "tekst_en": "Safety and imaging: no serious device-related adverse events in ICE3 and no serious adverse events in FROST; minor complications in 6.3% (Ward et al., AJR 2024). MRI best excludes residual disease (negative predictive value 93.0%, ultrasound 9.3%; Sanvido et al., Breast Cancer Res 2026).",
+   "tekst_nl": "Veiligheid en beeldvorming: geen ernstige apparaatgerelateerde bijwerkingen in ICE3 en geen ernstige bijwerkingen in FROST; lichte complicaties bij 6,3% (Ward et al., AJR 2024). MRI sloot restziekte beter uit dan echografie en mammografie (negatief voorspellende waarde 93,0%, echografie 9,3%; Sanvido et al., Breast Cancer Res 2026).",
+   "tekst_en": "Safety and imaging: no serious device-related adverse events in ICE3 and no serious adverse events in FROST; minor complications in 6.3% (Ward et al., AJR 2024). MRI excluded residual disease better than ultrasound and mammography (negative predictive value 93.0%, ultrasound 9.3%; Sanvido et al., Breast Cancer Res 2026).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -3792,11 +3793,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "f809865c06",
+   "id": "13164f232f",
    "kaart": "bot-ablatie",
    "regel": 4,
-   "tekst_nl": "Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024).",
-   "tekst_en": "Local control in oligometastases: pooled 65% per lesion (95% CI 51 to 78%; 17 single-arm studies, I² 89.3%) after curative-intent ablation (Leporace et al., Radiol Med 2024).",
+   "tekst_nl": "Lokale controle bij oligometastasen: gepoold 65% per laesie (95% BI 51 tot 78%; 17 eenarmige studies, I² 89,3%) na curatief bedoelde ablatie (Leporace et al., Radiol Med 2024); na cryoablatie van botmetastasen van niercelcarcinoom 82% per laesie en 96% (24 van 25) bij hooguit 5 metastasen (40 patiënten, retrospectief; Gardner et al., J Bone Joint Surg Am 2017).",
+   "tekst_en": "Local control in oligometastases: pooled 65% per lesion (95% CI 51 to 78%; 17 single-arm studies, I² 89.3%) after curative-intent ablation (Leporace et al., Radiol Med 2024); after cryoablation of bone metastases from renal cell carcinoma 82% per lesion and 96% (24 of 25) with at most 5 metastases (40 patients, retrospective; Gardner et al., J Bone Joint Surg Am 2017).",
    "soort": "lokale_controle",
    "tijdstip": [],
    "kerngetallen": [
@@ -3808,25 +3809,29 @@
     "51",
     "78",
     "17",
-    "89.3"
+    "89.3",
+    "82",
+    "96",
+    "24",
+    "25",
+    "5"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1007/s11547-024-01780-4",
-    "url": "https://doi.org/10.1007/s11547-024-01780-4",
-    "titel": "Magnetic resonance-guided focused ultrasound versus percutaneous thermal ablation in local control of bone oligometastases: a systematic review and meta-analysis",
+    "sleutel": "doi.org/10.2106/jbjs.16.01182",
+    "url": "https://doi.org/10.2106/jbjs.16.01182",
+    "titel": "Cryoablation of Bone Metastases from Renal Cell Carcinoma for Local Tumor Control",
     "lijst": "latest",
-    "opzet": "meta",
-    "n": null
+    "opzet": "retro",
+    "n": 40
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
-   "id": "cc6a60317e",
+   "id": "cd9e93f0ad",
    "kaart": "bot-ablatie",
    "regel": 5,
-   "tekst_nl": "Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; Stokes et al., CVIR Oncology 2025).",
-   "tekst_en": "Safety: serious adverse events in 4.6% (3 of 65) in MOTION, including one frostbite injury that led to amputation; with thermoprotection complications in 4% after cryoablation and 3.4% after RFA (364 ablations; Stokes et al., CVIR Oncology 2025).",
+   "tekst_nl": "Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; Stokes et al., CVIR Oncology 2025); majeure complicaties 2,3% na RFA (217 tumoren) en 2,5% na cryoablatie (320 tumoren), vooral secundaire fractuur (Cazzato et al., Radiology 2020; Auloge et al., Radiology 2019).",
+   "tekst_en": "Safety: serious adverse events in 4.6% (3 of 65) in MOTION, including one frostbite injury that led to amputation; with thermoprotection complications in 4% after cryoablation and 3.4% after RFA (364 ablations; Stokes et al., CVIR Oncology 2025); major complications 2.3% after RFA (217 tumours) and 2.5% after cryoablation (320 tumours), mostly secondary fracture (Cazzato et al., Radiology 2020; Auloge et al., Radiology 2019).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [
@@ -3837,20 +3842,22 @@
     "3",
     "65",
     "4",
-    "3.4"
+    "3.4",
+    "364",
+    "2.3",
+    "217",
+    "2.5",
+    "320"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s44343-025-00014-2",
-    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
-    "titel": "Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided ablation of musculoskeletal tumors",
+    "sleutel": "doi.org/10.1148/radiol.2020191905",
+    "url": "https://doi.org/10.1148/radiol.2020191905",
+    "titel": "Complications Following Percutaneous Image-guided Radiofrequency Ablation of Bone Tumors: A 10-year Dual-Center Experience",
     "lijst": "latest",
     "opzet": "retro",
-    "n": 229
+    "n": 169
    },
-   "niet_in_abstract": [
-    "4.6"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "25ce64cb9e",
@@ -5342,40 +5349,40 @@
    "status": "niet_herleid"
   },
   {
-   "id": "8d84455572",
+   "id": "bf25a049b7",
    "kaart": "bc-lever",
    "regel": 2,
-   "tekst_nl": "Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van hetzelfde centrum (Eichler et al., Eur J Radiol 2013) en 7 maanden in twee onafhankelijke centra (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017).",
-   "tekst_en": "Transarterial chemotherapy: median survival 18.5 months in a non-randomised series (208 patients; Vogl et al., Eur Radiol 2010), but 10.2 months in the prospective phase 2 study from the same centre (Eichler et al., Eur J Radiol 2013) and 7 months in two independent centres (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017).",
+   "tekst_nl": "Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van hetzelfde centrum (Eichler et al., Eur J Radiol 2013) en 7 maanden in twee onafhankelijke centra (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017); in het grootste cohort met intra-arterieel mitomycine-C 7,8 maanden (176 patiënten; Aarts et al., Breast Cancer Res Treat 2019).",
+   "tekst_en": "Transarterial chemotherapy: median survival 18.5 months in a non-randomised series (208 patients; Vogl et al., Eur Radiol 2010), but 10.2 months in the prospective phase 2 study from the same centre (Eichler et al., Eur J Radiol 2013) and 7 months in two independent centres (Maes et al., Breast Cancer Res Treat 2008; Tewes et al., J Cancer Res Clin Oncol 2017); in the largest cohort with intra-arterial mitomycin C 7.8 months (176 patients; Aarts et al., Breast Cancer Res Treat 2019).",
    "soort": "overleving",
    "tijdstip": [
     "18,5 maanden",
     "10,2 maanden",
-    "7 maanden"
+    "7 maanden",
+    "7,8 maanden"
    ],
    "kerngetallen": [
     "10.2",
-    "7"
+    "7",
+    "7.8"
    ],
    "getallen": [
     "18.5",
     "208",
     "10.2",
     "2",
-    "7"
+    "7",
+    "7.8"
    ],
    "bron": {
-    "sleutel": "link.springer.com/article/10.1007/s10549-007-9707-4",
-    "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
-    "titel": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of breast cancer",
-    "lijst": "core",
+    "sleutel": "doi.org/10.1007/s10549-019-05254-4",
+    "url": "https://doi.org/10.1007/s10549-019-05254-4",
+    "titel": "Intra-arterial Mitomycin C infusion in a large cohort of advanced liver metastatic breast cancer patients: safety, efficacy and factors influencing survival",
+    "lijst": "latest",
     "opzet": "retro",
-    "n": 30
+    "n": 176
    },
-   "niet_in_abstract": [
-    "10.2"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "97678e8fb5",
@@ -5470,11 +5477,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "ba7033f8f5",
+   "id": "c04e435c56",
    "kaart": "biopsie",
    "regel": 0,
-   "tekst_nl": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters, cytologie 57% tegen 91% voor biopten (van Putten et al., Nature Medicine 2026); een protocol van tien passages bracht de geschiktheid van 69% naar 92% (Hoang et al., CVIR 2018).",
-   "tekst_en": "Molecular profiling: pooled 89.5% adequate in non-small cell lung cancer (Marinelli et al., Eur J Radiol 2026); whole genome sequencing succeeded in 89% of 888 samples, cytology 57% versus 91% for biopsies (van Putten et al., Nature Medicine 2026); a ten-pass protocol raised adequacy from 69% to 92% (Hoang et al., CVIR 2018).",
+   "tekst_nl": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters (van Putten et al., Nature Medicine 2026); een protocol van tien passages bracht de geschiktheid van 69% naar 92% (Hoang et al., CVIR 2018).",
+   "tekst_en": "Molecular profiling: pooled 89.5% adequate in non-small cell lung cancer (Marinelli et al., Eur J Radiol 2026); whole genome sequencing succeeded in 89% of 888 samples (van Putten et al., Nature Medicine 2026); a ten-pass protocol raised adequacy from 69% to 92% (Hoang et al., CVIR 2018).",
    "soort": "overig",
    "tijdstip": [],
    "kerngetallen": [],
@@ -5482,8 +5489,6 @@
     "89.5",
     "89",
     "888",
-    "57",
-    "91",
     "69",
     "92"
    ],
@@ -5496,27 +5501,26 @@
     "n": null
    },
    "niet_in_abstract": [
-    "57",
     "888",
     "89",
-    "89.5",
-    "91"
+    "89.5"
    ],
    "status": "niet_herleid"
   },
   {
-   "id": "27ee9b42d3",
+   "id": "b143b9079d",
    "kaart": "biopsie",
    "regel": 1,
-   "tekst_nl": "Long: diagnostisch bij 94,1% van 827 coaxiale biopsieën, pneumothorax 20,7%, zonder verband met het aantal cores (Kim et al., Radiology 2024); majeure complicaties 5,7% in een meta-analyse (Heerink et al., Eur Radiol 2017).",
-   "tekst_en": "Lung: diagnostic in 94.1% of 827 coaxial biopsies, pneumothorax 20.7%, with no association with core number (Kim et al., Radiology 2024); major complications 5.7% in a meta-analysis (Heerink et al., Eur Radiol 2017).",
+   "tekst_nl": "Long: niet-diagnostisch gepoold 6,8% van 35.059 biopsieën (Chae et al., Sci Rep 2019); pneumothorax 20,7% bij 827 coaxiale biopsieën, zonder verband met het aantal cores (Kim et al., Radiology 2024); majeure complicaties 5,7% in een meta-analyse (Heerink et al., Eur Radiol 2017).",
+   "tekst_en": "Lung: non-diagnostic in a pooled 6.8% of 35,059 biopsies (Chae et al., Sci Rep 2019); pneumothorax 20.7% in 827 coaxial biopsies, with no association with core number (Kim et al., Radiology 2024); major complications 5.7% in a meta-analysis (Heerink et al., Eur Radiol 2017).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
-    "94.1",
-    "827",
+    "6.8",
+    "35059",
     "20.7",
+    "827",
     "5.7"
    ],
    "bron": {
@@ -5529,8 +5533,9 @@
    },
    "niet_in_abstract": [
     "20.7",
-    "827",
-    "94.1"
+    "35059",
+    "6.8",
+    "827"
    ],
    "status": "niet_herleid"
   },
@@ -5556,8 +5561,8 @@
     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323695",
     "titel": "Complications of image-guided liver biopsies: Results of a nationwide database analysis",
     "lijst": "core",
-    "opzet": null,
-    "n": null
+    "opzet": "retro",
+    "n": 12117
    },
    "niet_in_abstract": [
     "93",
@@ -6550,15 +6555,18 @@
    "status": "geverifieerd"
   },
   {
-   "id": "d4d94fb195",
+   "id": "a9d411f728",
    "kaart": "bot-consolidatie",
    "regel": 5,
-   "tekst_nl": "Veiligheid: complicaties bij 2,8% na schroeffixatie van het bekken (Goker et al., J Bone Joint Surg Am 2025); na cement in het bekken longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%, allen zonder klachten (Park et al., Ann Surg Oncol 2021); cementlekkage buiten het bot bij 27,78%, zonder klinische gevolgen (Liu et al., Cardiovasc Intervent Radiol 2019).",
-   "tekst_en": "Safety: complications in 2.8% after pelvic screw fixation (Goker et al., J Bone Joint Surg Am 2025); after pelvic cement, pulmonary cement embolism in 11% and bone cement implantation syndrome in 10%, all asymptomatic (Park et al., Ann Surg Oncol 2021); extraosseous cement leakage in 27.78%, without clinical consequences (Liu et al., Cardiovasc Intervent Radiol 2019).",
+   "tekst_nl": "Veiligheid: majeure complicaties na 3,5% van 662 percutane osteosyntheses, 88,1% in het bekken en ook buiten de oncologie (multicentrisch; Felicia et al., Diagn Interv Imaging 2026); complicaties bij 2,8% na schroeffixatie van het bekken (Goker et al., J Bone Joint Surg Am 2025); na cement in het bekken longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%, allen zonder klachten (Park et al., Ann Surg Oncol 2021); cementlekkage buiten het bot bij 27,78%, zonder klinische gevolgen (Liu et al., Cardiovasc Intervent Radiol 2019).",
+   "tekst_en": "Safety: major complications after 3.5% of 662 percutaneous osteosyntheses, 88.1% in the pelvis and including non-oncological indications (multicentre; Felicia et al., Diagn Interv Imaging 2026); complications in 2.8% after pelvic screw fixation (Goker et al., J Bone Joint Surg Am 2025); after pelvic cement, pulmonary cement embolism in 11% and bone cement implantation syndrome in 10%, all asymptomatic (Park et al., Ann Surg Oncol 2021); extraosseous cement leakage in 27.78%, without clinical consequences (Liu et al., Cardiovasc Intervent Radiol 2019).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
    "getallen": [
+    "3.5",
+    "662",
+    "88.1",
     "2.8",
     "11",
     "10",
@@ -6574,7 +6582,10 @@
    },
    "niet_in_abstract": [
     "10",
-    "2.8"
+    "2.8",
+    "3.5",
+    "662",
+    "88.1"
    ],
    "status": "niet_herleid"
   },

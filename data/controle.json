@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2009,
-  "nl_en_verschil": 22,
-  "publicaties": 1142,
-  "getallen_samenvatting": 11866,
-  "niet_herleid_samenvatting": 907,
-  "zonder_abstract": 115,
+  "paren": 2039,
+  "nl_en_verschil": 23,
+  "publicaties": 1168,
+  "getallen_samenvatting": 11851,
+  "niet_herleid_samenvatting": 890,
+  "zonder_abstract": 141,
   "regels": 219,
-  "regels_niet_herleid": 120,
+  "regels_niet_herleid": 117,
   "regels_bron_onbekend": 11,
-  "regels_geverifieerd": 68,
-  "regels_geen_abstract": 18,
+  "regels_geverifieerd": 67,
+  "regels_geen_abstract": 22,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -158,7 +158,7 @@
    "soort": "regel_getal",
    "kaart": "crc-ablatie",
    "veld": "results[2]",
-   "id": "cb0388297e",
+   "id": "1c553949e6",
    "bron": "Ten-Year Outcomes of Percutaneous Radiofrequency Ablation for Colorectal Cancer Liver Meta",
    "url": "https://doi.org/10.3389/fonc.2020.553556",
    "niet_in_abstract": [
@@ -1454,19 +1454,6 @@
   {
    "soort": "regel_getal",
    "kaart": "cca-arterieel",
-   "veld": "results[3]",
-   "id": "cae3764051",
-   "bron": "Transarterial Chemoembolization and Radioembolization for Unresectable Intrahepatic Cholan",
-   "url": "https://doi.org/10.1007/s00270-021-02800-w",
-   "niet_in_abstract": [
-    "29.4",
-    "51.2"
-   ],
-   "tekst": "TACE en TARE: mediane overleving 14,2 en 13,5 maanden in een indirecte meta-analyse van 31 studies (Mosconi et al., CVIR 2021); binnen TACE respons 51,2% na DEB-TACE tegen 29,4% na cTACE, zonder aange"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "cca-arterieel",
    "veld": "results[4]",
    "id": "e3cd873118",
    "bron": "Radioembolization Plus Chemotherapy for First-line Treatment of Locally Advanced Intrahepa",
@@ -1695,13 +1682,13 @@
    "soort": "regel_getal",
    "kaart": "bc-cryo",
    "veld": "results[5]",
-   "id": "f16ba76446",
+   "id": "f3aee4625f",
    "bron": "Cryoablation for early-stage invasive breast cancer: pathologic and imaging outcomes from ",
    "url": "https://doi.org/10.1186/s13058-026-02302-y",
    "niet_in_abstract": [
     "6.3"
    ],
-   "tekst": "Veiligheid en beeldvorming: geen ernstige apparaatgerelateerde bijwerkingen in ICE3 en geen ernstige bijwerkingen in FROST; lichte complicaties bij 6,3% (Ward et al., AJR 2024). MRI sluit restziekte h"
+   "tekst": "Veiligheid en beeldvorming: geen ernstige apparaatgerelateerde bijwerkingen in ICE3 en geen ernstige bijwerkingen in FROST; lichte complicaties bij 6,3% (Ward et al., AJR 2024). MRI sloot restziekte b"
   },
   {
    "soort": "samenvatting_getal",
@@ -2409,18 +2396,6 @@
     "54"
    ],
    "tekst": "Per techniek: gemiddelde pijnreductie 49% na RFA, 54% na cryoablatie en 48% na microwave, bijwerkingen 4,9%, 9,6% en 48,9% (54 studies, niet gepoold; Yao et al., J Vasc Interv Radiol 2024); cryoablati"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "bot-ablatie",
-   "veld": "results[5]",
-   "id": "cc6a60317e",
-   "bron": "Too close for comfort? Assessing the impact of thermoprotective techniques in image-guided",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2",
-   "niet_in_abstract": [
-    "4.6"
-   ],
-   "tekst": "Veiligheid: ernstige bijwerkingen bij 4,6% (3 van 65) in MOTION, waaronder één vrieswond die tot amputatie leidde; met thermoprotectie complicaties bij 4% na cryoablatie en 3,4% na RFA (364 ablaties; "
   },
   {
    "soort": "samenvatting_getal",
@@ -3393,56 +3368,9 @@
     "13",
     "18.5",
     "208",
-    "43",
-    "44"
+    "43"
    ],
    "van": 10
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "bc-lever",
-   "veld": "core[7]",
-   "titel": "Transarterial radioembolization for liver metastases of non-colorectal origin: safety and ",
-   "url": "https://link.springer.com/article/10.1007/s44343-026-00039-1",
-   "niet_in_abstract": [
-    "3.5",
-    "5.3",
-    "7.4",
-    "95"
-   ],
-   "van": 23
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "bc-lever",
-   "veld": "core[8]",
-   "titel": "Survival Benefit of Surgical Treatment Added Into Systemic Treatment for Isolated Breast C",
-   "url": "https://doi.org/10.3389/fsurg.2021.751906",
-   "niet_in_abstract": [
-    "0.42",
-    "0.46",
-    "0.49",
-    "0.5",
-    "0.6",
-    "7778",
-    "95"
-   ],
-   "van": 7
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "bc-lever",
-   "veld": "latest[4]",
-   "titel": "Nab-paclitaxel in conventional trans arterial chemoembolization for breast cancer liver me",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00006-2",
-   "niet_in_abstract": [
-    "30.8",
-    "32",
-    "54.2",
-    "59",
-    "60.6"
-   ],
-   "van": 25
   },
   {
    "soort": "regel_getal",
@@ -3468,18 +3396,6 @@
     "10.7"
    ],
    "tekst": "Radio-embolisatie: mediane overleving 10,7 maanden in het prospectieve CIRT-register (47 patiënten; Arnold et al., CVIR Oncology 2026) en 9,8 maanden in een meta-analyse van 412 patiënten (Liu et al.,"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "bc-lever",
-   "veld": "results[2]",
-   "id": "8d84455572",
-   "bron": "Intra-hepatic Mitomycin C bolus infusion in the treatment of extensive liver metastases of",
-   "url": "https://link.springer.com/article/10.1007/s10549-007-9707-4",
-   "niet_in_abstract": [
-    "10.2"
-   ],
-   "tekst": "Trans-arteriële chemotherapie: mediane overleving 18,5 maanden in een niet-gerandomiseerde serie (208 patiënten; Vogl et al., Eur Radiol 2010), maar 10,2 maanden in de prospectieve fase 2-studie van h"
   },
   {
    "soort": "regel_getal",
@@ -3598,31 +3514,30 @@
    "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[0]",
-   "id": "ba7033f8f5",
+   "id": "c04e435c56",
    "bron": "Determining the Optimal Number of Core Needle Biopsy Passes for Molecular Diagnostics",
    "url": "https://link.springer.com/article/10.1007/s00270-017-1861-4",
    "niet_in_abstract": [
-    "57",
     "888",
     "89",
-    "89.5",
-    "91"
+    "89.5"
    ],
-   "tekst": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters, cytologie 57% tegen"
+   "tekst": "Moleculaire diagnostiek: gepoold 89,5% geschikt bij niet-kleincellig longcarcinoom (Marinelli et al., Eur J Radiol 2026); whole genome sequencing geslaagd bij 89% van 888 monsters (van Putten et al., "
   },
   {
    "soort": "regel_getal",
    "kaart": "biopsie",
    "veld": "results[1]",
-   "id": "27ee9b42d3",
+   "id": "b143b9079d",
    "bron": "Complication rates of CT-guided transthoracic lung biopsy: meta-analysis",
    "url": "https://link.springer.com/article/10.1007/s00330-016-4357-8",
    "niet_in_abstract": [
     "20.7",
-    "827",
-    "94.1"
+    "35059",
+    "6.8",
+    "827"
    ],
-   "tekst": "Long: diagnostisch bij 94,1% van 827 coaxiale biopsieën, pneumothorax 20,7%, zonder verband met het aantal cores (Kim et al., Radiology 2024); majeure complicaties 5,7% in een meta-analyse (Heerink et"
+   "tekst": "Long: niet-diagnostisch gepoold 6,8% van 35.059 biopsieën (Chae et al., Sci Rep 2019); pneumothorax 20,7% bij 827 coaxiale biopsieën, zonder verband met het aantal cores (Kim et al., Radiology 2024); "
   },
   {
    "soort": "regel_getal",
@@ -3966,6 +3881,15 @@
    "tekst": "Ter vergelijking, stereotactische radiotherapie bij longmetastasen (meta-analyse, 533 patiënten): lokale controle 91% na 2 jaar, toxiciteit graad 3 tot 5 0,1% (Singh et al., J Radiosurg SBRT 2025); me"
   },
   {
+   "soort": "nl_en_getal",
+   "kaart": "bot-consolidatie",
+   "veld": "latest[10]",
+   "alleen_nl": [],
+   "alleen_en": [
+    "1"
+   ]
+  },
+  {
    "soort": "samenvatting_getal",
    "kaart": "bot-consolidatie",
    "veld": "latest[5]",
@@ -4028,14 +3952,17 @@
    "soort": "regel_getal",
    "kaart": "bot-consolidatie",
    "veld": "results[5]",
-   "id": "d4d94fb195",
+   "id": "a9d411f728",
    "bron": "Application of Percutaneous Osteoplasty in Treating Pelvic Bone Metastases: Efficacy and S",
    "url": "https://doi.org/10.1007/s00270-019-02320-8",
    "niet_in_abstract": [
     "10",
-    "2.8"
+    "2.8",
+    "3.5",
+    "662",
+    "88.1"
    ],
-   "tekst": "Veiligheid: complicaties bij 2,8% na schroeffixatie van het bekken (Goker et al., J Bone Joint Surg Am 2025); na cement in het bekken longcementembolie bij 11% en botcementimplantatiesyndroom bij 10%,"
+   "tekst": "Veiligheid: majeure complicaties na 3,5% van 662 percutane osteosyntheses, 88,1% in het bekken en ook buiten de oncologie (multicentrisch; Felicia et al., Diagn Interv Imaging 2026); complicaties bij "
   },
   {
    "soort": "nl_en_getal",

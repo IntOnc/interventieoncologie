@@ -3,22 +3,28 @@
  "uitleg": "Geleerd uit pipeline/gezien.json. De ophaalronde weegt tijdschriften met minstens 15 besluiten: nooit opgenomen telt zwaar af, vaak opgenomen telt op. schrap_kandidaten: bladen die de verkenningsronde kan voorstellen om te schrappen.",
  "tijdschrift": {
   "2234-943X": {
-   "naam": "Frontiers in Oncology",
+   "naam": "Front Oncol",
    "opgenomen": 2,
-   "beoordeeld": 62,
+   "beoordeeld": 76,
    "aandeel": 0.03
   },
   "1051-0443": {
    "naam": "Journal of Vascular and Interventional Radiology",
-   "opgenomen": 18,
-   "beoordeeld": 57,
-   "aandeel": 0.32
+   "opgenomen": 19,
+   "beoordeeld": 61,
+   "aandeel": 0.31
   },
   "2072-6694": {
-   "naam": "Cancers",
+   "naam": "Cancers (Basel)",
    "opgenomen": 5,
-   "beoordeeld": 48,
-   "aandeel": 0.1
+   "beoordeeld": 53,
+   "aandeel": 0.09
+  },
+  "0732-183X": {
+   "naam": "Journal of Clinical Oncology",
+   "opgenomen": 2,
+   "beoordeeld": 46,
+   "aandeel": 0.04
   },
   "2253-5969": {
    "naam": "Journal of Hepatocellular Carcinoma",
@@ -26,23 +32,17 @@
    "beoordeeld": 42,
    "aandeel": 0.05
   },
-  "0732-183X": {
-   "naam": "Journal of Clinical Oncology",
-   "opgenomen": 2,
-   "beoordeeld": 40,
-   "aandeel": 0.05
-  },
   "1432-086X": {
-   "naam": "CardioVascular and Interventional Radiology",
+   "naam": "Cardiovasc Intervent Radiol",
    "opgenomen": 13,
-   "beoordeeld": 36,
-   "aandeel": 0.36
+   "beoordeeld": 38,
+   "aandeel": 0.34
   },
   "2168-8184": {
    "naam": "Cureus",
-   "opgenomen": 1,
-   "beoordeeld": 24,
-   "aandeel": 0.04
+   "opgenomen": 2,
+   "beoordeeld": 29,
+   "aandeel": 0.07
   },
   "1664-3224": {
    "naam": "Front Immunol",
@@ -62,29 +62,35 @@
    "beoordeeld": 18,
    "aandeel": 0.0
   },
+  "1068-9265": {
+   "naam": "Annals of Surgical Oncology",
+   "opgenomen": 4,
+   "beoordeeld": 16,
+   "aandeel": 0.25
+  },
+  "0360-3016": {
+   "naam": "International Journal of Radiation Oncology*Biology*Physics",
+   "opgenomen": 0,
+   "beoordeeld": 15,
+   "aandeel": 0.0
+  },
+  "2296-858X": {
+   "naam": "Front Med (Lausanne)",
+   "opgenomen": 0,
+   "beoordeeld": 14,
+   "aandeel": 0.0
+  },
   "0033-8419": {
    "naam": "Radiology",
    "opgenomen": 7,
    "beoordeeld": 14,
    "aandeel": 0.5
   },
-  "1068-9265": {
-   "naam": "Annals of Surgical Oncology",
-   "opgenomen": 4,
+  "2077-0383": {
+   "naam": "Journal of Clinical Medicine",
+   "opgenomen": 1,
    "beoordeeld": 13,
-   "aandeel": 0.31
-  },
-  "2296-858X": {
-   "naam": "Front Med (Lausanne)",
-   "opgenomen": 0,
-   "beoordeeld": 13,
-   "aandeel": 0.0
-  },
-  "0360-3016": {
-   "naam": "International Journal of Radiation Oncology*Biology*Physics",
-   "opgenomen": 0,
-   "beoordeeld": 13,
-   "aandeel": 0.0
+   "aandeel": 0.08
   },
   "2235-1795": {
    "naam": "Liver Cancer",
@@ -92,11 +98,17 @@
    "beoordeeld": 12,
    "aandeel": 0.42
   },
-  "2077-0383": {
-   "naam": "J Clin Med",
-   "opgenomen": 1,
+  "2075-4418": {
+   "naam": "Diagnostics (Basel)",
+   "opgenomen": 0,
    "beoordeeld": 12,
-   "aandeel": 0.08
+   "aandeel": 0.0
+  },
+  "1471-2407": {
+   "naam": "BMC Cancer",
+   "opgenomen": 0,
+   "beoordeeld": 11,
+   "aandeel": 0.0
   },
   "0265-6736": {
    "naam": "International Journal of Hyperthermia",
@@ -104,29 +116,41 @@
    "beoordeeld": 11,
    "aandeel": 0.18
   },
-  "1471-2407": {
-   "naam": "BMC Cancer",
-   "opgenomen": 0,
-   "beoordeeld": 10,
-   "aandeel": 0.0
-  },
   "3059-2003": {
    "naam": "CVIR Oncology",
-   "opgenomen": 1,
-   "beoordeeld": 10,
-   "aandeel": 0.1
+   "opgenomen": 2,
+   "beoordeeld": 11,
+   "aandeel": 0.18
   },
-  "2075-4418": {
-   "naam": "Diagnostics",
+  "1718-7729": {
+   "naam": "Curr Oncol",
    "opgenomen": 0,
-   "beoordeeld": 10,
+   "beoordeeld": 11,
    "aandeel": 0.0
+  },
+  "1305-3825": {
+   "naam": "Diagnostic and Interventional Radiology",
+   "opgenomen": 1,
+   "beoordeeld": 11,
+   "aandeel": 0.09
   },
   "1536-5964": {
    "naam": "Medicine (Baltimore)",
    "opgenomen": 0,
-   "beoordeeld": 9,
+   "beoordeeld": 10,
    "aandeel": 0.0
+  },
+  "1998-4138": {
+   "naam": "J Cancer Res Ther",
+   "opgenomen": 0,
+   "beoordeeld": 10,
+   "aandeel": 0.0
+  },
+  "1432-1084": {
+   "naam": "European Radiology",
+   "opgenomen": 2,
+   "beoordeeld": 9,
+   "aandeel": 0.22
   },
   "2078-6891": {
    "naam": "J Gastrointest Oncol",
@@ -134,17 +158,11 @@
    "beoordeeld": 9,
    "aandeel": 0.11
   },
-  "1998-4138": {
-   "naam": "J Cancer Res Ther",
-   "opgenomen": 0,
+  "0748-7983": {
+   "naam": "European Journal of Surgical Oncology",
+   "opgenomen": 3,
    "beoordeeld": 9,
-   "aandeel": 0.0
-  },
-  "1718-7729": {
-   "naam": "Curr Oncol",
-   "opgenomen": 0,
-   "beoordeeld": 9,
-   "aandeel": 0.0
+   "aandeel": 0.33
   },
   "0720-048X": {
    "naam": "European Journal of Radiology",
@@ -158,8 +176,8 @@
    "beoordeeld": 8,
    "aandeel": 0.12
   },
-  "1432-1084": {
-   "naam": "European Radiology",
+  "1826-6983": {
+   "naam": "Radiol Med",
    "opgenomen": 1,
    "beoordeeld": 8,
    "aandeel": 0.12
@@ -170,26 +188,50 @@
    "beoordeeld": 8,
    "aandeel": 0.25
   },
+  "2456-4869": {
+   "naam": "Journal of Clinical Interventional Radiology ISVIR",
+   "opgenomen": 0,
+   "beoordeeld": 8,
+   "aandeel": 0.0
+  },
+  "1930-0433": {
+   "naam": "Radiol Case Rep",
+   "opgenomen": 0,
+   "beoordeeld": 8,
+   "aandeel": 0.0
+  },
   "2366-0058": {
    "naam": "Abdom Radiol (NY)",
    "opgenomen": 0,
    "beoordeeld": 7,
    "aandeel": 0.0
   },
-  "1826-6983": {
-   "naam": "Radiol Med",
-   "opgenomen": 1,
+  "2631-6129": {
+   "naam": "J Breast Imaging",
+   "opgenomen": 0,
    "beoordeeld": 7,
-   "aandeel": 0.14
+   "aandeel": 0.0
   },
-  "0748-7983": {
-   "naam": "European Journal of Surgical Oncology",
+  "1619-7089": {
+   "naam": "Eur J Nucl Med Mol Imaging",
    "opgenomen": 3,
    "beoordeeld": 7,
    "aandeel": 0.43
   },
   "1471-230X": {
    "naam": "BMC Gastroenterol",
+   "opgenomen": 0,
+   "beoordeeld": 6,
+   "aandeel": 0.0
+  },
+  "2589-5559": {
+   "naam": "JHEP Rep",
+   "opgenomen": 1,
+   "beoordeeld": 6,
+   "aandeel": 0.17
+  },
+  "1792-1082": {
+   "naam": "Oncol Lett",
    "opgenomen": 0,
    "beoordeeld": 6,
    "aandeel": 0.0
@@ -202,6 +244,12 @@
   },
   "2223-4292": {
    "naam": "Quant Imaging Med Surg",
+   "opgenomen": 0,
+   "beoordeeld": 6,
+   "aandeel": 0.0
+  },
+  "2509-9280": {
+   "naam": "Eur Radiol Exp",
    "opgenomen": 0,
    "beoordeeld": 6,
    "aandeel": 0.0
@@ -224,14 +272,44 @@
    "beoordeeld": 6,
    "aandeel": 0.0
   },
-  "1930-0433": {
-   "naam": "Radiol Case Rep",
+  "2296-875X": {
+   "naam": "Front Surg",
+   "opgenomen": 1,
+   "beoordeeld": 6,
+   "aandeel": 0.17
+  },
+  "1365-229X": {
+   "naam": "Clin Radiol",
+   "opgenomen": 0,
+   "beoordeeld": 6,
+   "aandeel": 0.0
+  },
+  "2076-3271": {
+   "naam": "Med Sci (Basel)",
+   "opgenomen": 0,
+   "beoordeeld": 6,
+   "aandeel": 0.0
+  },
+  "1534-4681": {
+   "naam": "Ann Surg Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 6,
+   "aandeel": 0.0
+  },
+  "2045-2322": {
+   "naam": "Sci Rep",
    "opgenomen": 0,
    "beoordeeld": 6,
    "aandeel": 0.0
   },
   "0169-5002": {
    "naam": "Lung Cancer",
+   "opgenomen": 0,
+   "beoordeeld": 6,
+   "aandeel": 0.0
+  },
+  "0903-1936": {
+   "naam": "European Respiratory Journal",
    "opgenomen": 0,
    "beoordeeld": 6,
    "aandeel": 0.0
@@ -248,8 +326,26 @@
    "beoordeeld": 5,
    "aandeel": 0.2
   },
+  "2045-7634": {
+   "naam": "Cancer Med",
+   "opgenomen": 0,
+   "beoordeeld": 5,
+   "aandeel": 0.0
+  },
   "1433-8726": {
    "naam": "World J Urol",
+   "opgenomen": 1,
+   "beoordeeld": 5,
+   "aandeel": 0.2
+  },
+  "1477-7819": {
+   "naam": "World J Surg Oncol",
+   "opgenomen": 1,
+   "beoordeeld": 5,
+   "aandeel": 0.2
+  },
+  "1471-2342": {
+   "naam": "BMC Med Imaging",
    "opgenomen": 1,
    "beoordeeld": 5,
    "aandeel": 0.2
@@ -260,20 +356,14 @@
    "beoordeeld": 5,
    "aandeel": 0.2
   },
-  "2589-5559": {
-   "naam": "JHEP Rep",
-   "opgenomen": 1,
+  "2005-8330": {
+   "naam": "Korean J Radiol",
+   "opgenomen": 3,
    "beoordeeld": 5,
-   "aandeel": 0.2
+   "aandeel": 0.6
   },
-  "1792-1082": {
-   "naam": "Oncol Lett",
-   "opgenomen": 0,
-   "beoordeeld": 5,
-   "aandeel": 0.0
-  },
-  "2509-9280": {
-   "naam": "Eur Radiol Exp",
+  "1941-6636": {
+   "naam": "J Gastrointest Cancer",
    "opgenomen": 0,
    "beoordeeld": 5,
    "aandeel": 0.0
@@ -314,32 +404,26 @@
    "beoordeeld": 5,
    "aandeel": 0.6
   },
-  "2296-875X": {
-   "naam": "Front Surg",
-   "opgenomen": 1,
-   "beoordeeld": 5,
-   "aandeel": 0.2
-  },
-  "1619-7089": {
-   "naam": "Eur J Nucl Med Mol Imaging",
+  "1532-7361": {
+   "naam": "Surgery",
    "opgenomen": 3,
    "beoordeeld": 5,
    "aandeel": 0.6
   },
-  "2456-4869": {
-   "naam": "Journal of Clinical Interventional Radiology ISVIR",
-   "opgenomen": 0,
+  "1754-9477": {
+   "naam": "Journal of Medical Imaging and Radiation Oncology",
+   "opgenomen": 2,
    "beoordeeld": 5,
-   "aandeel": 0.0
+   "aandeel": 0.4
   },
-  "1305-3825": {
-   "naam": "Diagnostic and Interventional Radiology",
+  "0007-1285": {
+   "naam": "British Journal of Radiology",
    "opgenomen": 1,
    "beoordeeld": 5,
    "aandeel": 0.2
   },
-  "0007-1285": {
-   "naam": "British Journal of Radiology",
+  "1873-4499": {
+   "naam": "Clin Imaging",
    "opgenomen": 1,
    "beoordeeld": 5,
    "aandeel": 0.2
@@ -352,18 +436,6 @@
   },
   "1757-790X": {
    "naam": "BMJ Case Rep",
-   "opgenomen": 0,
-   "beoordeeld": 5,
-   "aandeel": 0.0
-  },
-  "2045-2322": {
-   "naam": "Sci Rep",
-   "opgenomen": 0,
-   "beoordeeld": 5,
-   "aandeel": 0.0
-  },
-  "0903-1936": {
-   "naam": "European Respiratory Journal",
    "opgenomen": 0,
    "beoordeeld": 5,
    "aandeel": 0.0
@@ -386,23 +458,17 @@
    "beoordeeld": 4,
    "aandeel": 0.25
   },
-  "2045-7634": {
-   "naam": "Cancer Med",
-   "opgenomen": 0,
-   "beoordeeld": 4,
-   "aandeel": 0.0
-  },
   "1938-0682": {
    "naam": "Clin Genitourin Cancer",
    "opgenomen": 0,
    "beoordeeld": 4,
    "aandeel": 0.0
   },
-  "1477-7819": {
-   "naam": "World J Surg Oncol",
-   "opgenomen": 1,
+  "1432-2323": {
+   "naam": "World J Surg",
+   "opgenomen": 0,
    "beoordeeld": 4,
-   "aandeel": 0.25
+   "aandeel": 0.0
   },
   "2589-5370": {
    "naam": "EClinicalMedicine",
@@ -415,18 +481,6 @@
    "opgenomen": 1,
    "beoordeeld": 4,
    "aandeel": 0.25
-  },
-  "2005-8330": {
-   "naam": "Korean J Radiol",
-   "opgenomen": 3,
-   "beoordeeld": 4,
-   "aandeel": 0.75
-  },
-  "1941-6636": {
-   "naam": "J Gastrointest Cancer",
-   "opgenomen": 0,
-   "beoordeeld": 4,
-   "aandeel": 0.0
   },
   "2730-6011": {
    "naam": "Discov Oncol",
@@ -446,6 +500,12 @@
    "beoordeeld": 4,
    "aandeel": 0.0
   },
+  "1471-2482": {
+   "naam": "BMC Surg",
+   "opgenomen": 0,
+   "beoordeeld": 4,
+   "aandeel": 0.0
+  },
   "1932-6203": {
    "naam": "PLoS One",
    "opgenomen": 0,
@@ -458,17 +518,17 @@
    "beoordeeld": 4,
    "aandeel": 0.0
   },
-  "1532-7361": {
-   "naam": "Surgery",
-   "opgenomen": 3,
-   "beoordeeld": 4,
-   "aandeel": 0.75
-  },
   "2304-3873": {
    "naam": "Chin Clin Oncol",
    "opgenomen": 0,
    "beoordeeld": 4,
    "aandeel": 0.0
+  },
+  "2049-0801": {
+   "naam": "Ann Med Surg (Lond)",
+   "opgenomen": 1,
+   "beoordeeld": 4,
+   "aandeel": 0.25
   },
   "2044-6055": {
    "naam": "BMJ Open",
@@ -476,29 +536,11 @@
    "beoordeeld": 4,
    "aandeel": 0.25
   },
-  "2076-3271": {
-   "naam": "Med Sci (Basel)",
+  "2041-1723": {
+   "naam": "Nat Commun",
    "opgenomen": 0,
    "beoordeeld": 4,
    "aandeel": 0.0
-  },
-  "1754-9477": {
-   "naam": "Journal of Medical Imaging and Radiation Oncology",
-   "opgenomen": 2,
-   "beoordeeld": 4,
-   "aandeel": 0.5
-  },
-  "1534-4681": {
-   "naam": "Ann Surg Oncol",
-   "opgenomen": 0,
-   "beoordeeld": 4,
-   "aandeel": 0.0
-  },
-  "1873-4499": {
-   "naam": "Clin Imaging",
-   "opgenomen": 1,
-   "beoordeeld": 4,
-   "aandeel": 0.25
   },
   "2772-9478": {
    "naam": "ILIVER",
@@ -524,12 +566,6 @@
    "beoordeeld": 3,
    "aandeel": 0.0
   },
-  "1471-2342": {
-   "naam": "BMC Med Imaging",
-   "opgenomen": 1,
-   "beoordeeld": 3,
-   "aandeel": 0.33
-  },
   "1386-6346": {
    "naam": "Hepatol Res",
    "opgenomen": 0,
@@ -548,6 +584,12 @@
    "beoordeeld": 3,
    "aandeel": 0.0
   },
+  "2688-2663": {
+   "naam": "MedComm (2020)",
+   "opgenomen": 0,
+   "beoordeeld": 3,
+   "aandeel": 0.0
+  },
   "2508-5859": {
    "naam": "Ann Hepatobiliary Pancreat Surg",
    "opgenomen": 0,
@@ -560,17 +602,23 @@
    "beoordeeld": 3,
    "aandeel": 0.33
   },
+  "1432-0851": {
+   "naam": "Cancer Immunol Immunother",
+   "opgenomen": 0,
+   "beoordeeld": 3,
+   "aandeel": 0.0
+  },
   "2520-8934": {
    "naam": "CVIR Endovascular",
    "opgenomen": 0,
    "beoordeeld": 3,
    "aandeel": 0.0
   },
-  "1471-2482": {
-   "naam": "BMC Surg",
-   "opgenomen": 0,
+  "1879-0852": {
+   "naam": "Eur J Cancer",
+   "opgenomen": 2,
    "beoordeeld": 3,
-   "aandeel": 0.0
+   "aandeel": 0.67
   },
   "1423-0399": {
    "naam": "Urol Int",
@@ -580,6 +628,12 @@
   },
   "0739-9529": {
    "naam": "Seminars in Interventional Radiology",
+   "opgenomen": 0,
+   "beoordeeld": 3,
+   "aandeel": 0.0
+  },
+  "1573-7217": {
+   "naam": "Breast Cancer Res Treat",
    "opgenomen": 0,
    "beoordeeld": 3,
    "aandeel": 0.0
@@ -632,23 +686,11 @@
    "beoordeeld": 3,
    "aandeel": 0.33
   },
-  "1365-229X": {
-   "naam": "Clin Radiol",
-   "opgenomen": 0,
-   "beoordeeld": 3,
-   "aandeel": 0.0
-  },
   "2589-0042": {
    "naam": "iScience",
    "opgenomen": 0,
    "beoordeeld": 3,
    "aandeel": 0.0
-  },
-  "2049-0801": {
-   "naam": "Ann Med Surg (Lond)",
-   "opgenomen": 1,
-   "beoordeeld": 3,
-   "aandeel": 0.33
   },
   "1873-4626": {
    "naam": "J Gastrointest Surg",
@@ -670,6 +712,12 @@
   },
   "2673-8740": {
    "naam": "Front Radiol",
+   "opgenomen": 1,
+   "beoordeeld": 3,
+   "aandeel": 0.33
+  },
+  "1938-0666": {
+   "naam": "Clin Breast Cancer",
    "opgenomen": 1,
    "beoordeeld": 3,
    "aandeel": 0.33
@@ -746,6 +794,12 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "1943-8141": {
+   "naam": "Am J Transl Res",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
   "0253-3766": {
    "naam": "Zhonghua Zhong Liu Za Zhi",
    "opgenomen": 0,
@@ -764,12 +818,6 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
-  "1432-2323": {
-   "naam": "World J Surg",
-   "opgenomen": 0,
-   "beoordeeld": 2,
-   "aandeel": 0.0
-  },
   "0004-0614": {
    "naam": "Arch Esp Urol",
    "opgenomen": 0,
@@ -781,6 +829,12 @@
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
+  },
+  "1940-5480": {
+   "naam": "J Am Acad Orthop Surg",
+   "opgenomen": 1,
+   "beoordeeld": 2,
+   "aandeel": 0.5
   },
   "1873-4286": {
    "naam": "Curr Pharm Des",
@@ -826,12 +880,6 @@
   },
   "1648-9144": {
    "naam": "Medicina (Kaunas)",
-   "opgenomen": 0,
-   "beoordeeld": 2,
-   "aandeel": 0.0
-  },
-  "2688-2663": {
-   "naam": "MedComm (2020)",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -890,12 +938,6 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
-  "1432-0851": {
-   "naam": "Cancer Immunol Immunother",
-   "opgenomen": 0,
-   "beoordeeld": 2,
-   "aandeel": 0.0
-  },
   "1433-2981": {
    "naam": "Clin Oncol (R Coll Radiol)",
    "opgenomen": 0,
@@ -914,8 +956,8 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
-  "1879-0852": {
-   "naam": "Eur J Cancer",
+  "1465-542X": {
+   "naam": "Breast Cancer Res",
    "opgenomen": 1,
    "beoordeeld": 2,
    "aandeel": 0.5
@@ -925,12 +967,6 @@
    "opgenomen": 1,
    "beoordeeld": 2,
    "aandeel": 0.5
-  },
-  "1573-7217": {
-   "naam": "Breast Cancer Res Treat",
-   "opgenomen": 0,
-   "beoordeeld": 2,
-   "aandeel": 0.0
   },
   "2191-219X": {
    "naam": "EJNMMI Res",
@@ -1034,6 +1070,12 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "1543-8392": {
+   "naam": "Mol Pharm",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
   "1745-6215": {
    "naam": "Trials",
    "opgenomen": 0,
@@ -1082,11 +1124,11 @@
    "beoordeeld": 2,
    "aandeel": 0.5
   },
-  "1938-0666": {
-   "naam": "Clin Breast Cancer",
-   "opgenomen": 1,
+  "2312-8852": {
+   "naam": "Exp Oncol",
+   "opgenomen": 0,
    "beoordeeld": 2,
-   "aandeel": 0.5
+   "aandeel": 0.0
   },
   "2352-0477": {
    "naam": "Eur J Radiol Open",
@@ -1130,6 +1172,18 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "1527-1323": {
+   "naam": "Radiographics",
+   "opgenomen": 1,
+   "beoordeeld": 2,
+   "aandeel": 0.5
+  },
+  "2211-5684": {
+   "naam": "Diagn Interv Imaging",
+   "opgenomen": 1,
+   "beoordeeld": 2,
+   "aandeel": 0.5
+  },
   "1747-4132": {
    "naam": "Expert Rev Gastroenterol Hepatol",
    "opgenomen": 0,
@@ -1148,14 +1202,14 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
-  "1879-0003": {
-   "naam": "Int J Biol Macromol",
+  "1555-3906": {
+   "naam": "Oncol Res",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
   },
-  "2041-1723": {
-   "naam": "Nat Commun",
+  "1879-0003": {
+   "naam": "Int J Biol Macromol",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -1178,6 +1232,12 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "1465-3621": {
+   "naam": "Jpn J Clin Oncol",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
   "2950-3930": {
    "naam": "Fr J Urol",
    "opgenomen": 0,
@@ -1192,6 +1252,24 @@
   },
   "1557-900X": {
    "naam": "J Endourol",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "1752-1947": {
+   "naam": "J Med Case Rep",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "1361-6560": {
+   "naam": "Phys Med Biol",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "2369-1999": {
+   "naam": "JMIR Cancer",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -1214,6 +1292,12 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "1949-8470": {
+   "naam": "World J Radiol",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
   "1759-7714": {
    "naam": "Thorac Cancer",
    "opgenomen": 0,
@@ -1226,8 +1310,38 @@
    "beoordeeld": 2,
    "aandeel": 0.0
   },
+  "2173-5107": {
+   "naam": "Radiologia (Engl Ed)",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
   "1558-8238": {
    "naam": "J Clin Invest",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "2767-9764": {
+   "naam": "Cancer Res Commun",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "2313-433X": {
+   "naam": "J Imaging",
+   "opgenomen": 0,
+   "beoordeeld": 2,
+   "aandeel": 0.0
+  },
+  "1879-3320": {
+   "naam": "Surg Oncol",
+   "opgenomen": 1,
+   "beoordeeld": 2,
+   "aandeel": 0.5
+  },
+  "1422-0067": {
+   "naam": "Int J Mol Sci",
    "opgenomen": 0,
    "beoordeeld": 2,
    "aandeel": 0.0
@@ -1286,12 +1400,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "2631-6129": {
-   "naam": "J Breast Imaging",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "1524-4040": {
    "naam": "Neurosurgery",
    "opgenomen": 0,
@@ -1306,12 +1414,6 @@
   },
   "1663-9812": {
    "naam": "Front Pharmacol",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "1943-8141": {
-   "naam": "Am J Transl Res",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -1333,12 +1435,6 @@
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
-  },
-  "1940-5480": {
-   "naam": "J Am Acad Orthop Surg",
-   "opgenomen": 1,
-   "beoordeeld": 1,
-   "aandeel": 1.0
   },
   "0529-5815": {
    "naam": "Zhonghua Wai Ke Za Zhi",
@@ -1498,12 +1594,6 @@
   },
   "2666-7762": {
    "naam": "Lancet Reg Health Eur",
-   "opgenomen": 1,
-   "beoordeeld": 1,
-   "aandeel": 1.0
-  },
-  "1465-542X": {
-   "naam": "Breast Cancer Res",
    "opgenomen": 1,
    "beoordeeld": 1,
    "aandeel": 1.0
@@ -1886,12 +1976,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "1543-8392": {
-   "naam": "Mol Pharm",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "1754-9485": {
    "naam": "J Med Imaging Radiat Oncol",
    "opgenomen": 0,
@@ -2050,12 +2134,6 @@
   },
   "1869-4101": {
    "naam": "Insights Imaging",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2312-8852": {
-   "naam": "Exp Oncol",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -2236,18 +2314,6 @@
   },
   "1759-4782": {
    "naam": "Nat Rev Clin Oncol",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "1527-1323": {
-   "naam": "Radiographics",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2211-5684": {
-   "naam": "Diagn Interv Imaging",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -2438,12 +2504,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "1555-3906": {
-   "naam": "Oncol Res",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "2058-7716": {
    "naam": "Cell Death Discov",
    "opgenomen": 0,
@@ -2504,12 +2564,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "1465-3621": {
-   "naam": "Jpn J Clin Oncol",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "2724-6442": {
    "naam": "Minerva Urol Nephrol",
    "opgenomen": 0,
@@ -2534,20 +2588,8 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "1752-1947": {
-   "naam": "J Med Case Rep",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "1756-1833": {
    "naam": "BMJ",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "1361-6560": {
-   "naam": "Phys Med Biol",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -2590,12 +2632,6 @@
   },
   "1488-2361": {
    "naam": "Can Assoc Radiol J",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2369-1999": {
-   "naam": "JMIR Cancer",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -2750,12 +2786,6 @@
    "beoordeeld": 1,
    "aandeel": 0.0
   },
-  "1949-8470": {
-   "naam": "World J Radiol",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
   "1090-2392": {
    "naam": "Cryobiology",
    "opgenomen": 0,
@@ -2782,12 +2812,6 @@
   },
   "0012-3692": {
    "naam": "CHEST",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2173-5107": {
-   "naam": "Radiologia (Engl Ed)",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -2830,12 +2854,6 @@
   },
   "1529-2916": {
    "naam": "Nat Immunol",
-   "opgenomen": 0,
-   "beoordeeld": 1,
-   "aandeel": 0.0
-  },
-  "2767-9764": {
-   "naam": "Cancer Res Commun",
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
@@ -2983,28 +3001,370 @@
    "opgenomen": 0,
    "beoordeeld": 1,
    "aandeel": 0.0
+  },
+  "1559-0283": {
+   "naam": "Cell Biochem Biophys",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1555-8576": {
+   "naam": "Cancer Biol Ther",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1305-3612": {
+   "naam": "Diagn Interv Radiol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1578-1747": {
+   "naam": "Rev Esp Geriatr Gerontol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2228-5814": {
+   "naam": "Cell J",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0740-2570": {
+   "naam": "Semin Diagn Pathol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2066-8279": {
+   "naam": "Rom J Morphol Embryol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2198-7793": {
+   "naam": "Surg Case Rep",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2639-5274": {
+   "naam": "Research (Wash D C)",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2053-8855": {
+   "naam": "Oxf Med Case Reports",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2638-6100": {
+   "naam": "Radiol Artif Intell",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1438-8782": {
+   "naam": "Ultraschall Med",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1556-8342": {
+   "naam": "Breastfeed Med",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2473-4209": {
+   "naam": "Med Phys",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2008-2231": {
+   "naam": "Daru",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2075-0528": {
+   "naam": "Sultan Qaboos Univ Med J",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1399-3062": {
+   "naam": "Transpl Infect Dis",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2949-7892": {
+   "naam": "CHEST Pulm",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1933-0715": {
+   "naam": "J Neurosurg Pediatr",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1535-6302": {
+   "naam": "Curr Probl Diagn Radiol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1527-9995": {
+   "naam": "Urology",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1746-1596": {
+   "naam": "Diagn Pathol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1558-5069": {
+   "naam": "Thorac Surg Clin",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2296-2360": {
+   "naam": "Front Pediatr",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1873-4898": {
+   "naam": "J Pediatr Urol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2364-1746": {
+   "naam": "Pulm Ther",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2757-7392": {
+   "naam": "Hepatol Forum",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1532-818X": {
+   "naam": "Am J Otolaryngol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1464-522X": {
+   "naam": "J Med Eng Technol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1179-1411": {
+   "naam": "Int J Womens Health",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1738-3536": {
+   "naam": "Tuberc Respir Dis (Seoul)",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2213-2945": {
+   "naam": "J Am Soc Cytopathol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2054-2577": {
+   "naam": "Neurooncol Pract",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1687-8337": {
+   "naam": "Int J Endocrinol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1938-2650": {
+   "naam": "Acta Cytol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1439-0981": {
+   "naam": "Oper Orthop Traumatol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1863-2521": {
+   "naam": "J Child Orthop",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2196-5404": {
+   "naam": "Nano Converg",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0019-5707": {
+   "naam": "Indian J Tuberc",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1471-2431": {
+   "naam": "BMC Pediatr",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1178-6965": {
+   "naam": "J Asthma Allergy",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1557-8275": {
+   "naam": "Radiol Clin North Am",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2571-841X": {
+   "naam": "Reports (MDPI)",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2076-2615": {
+   "naam": "Animals (Basel)",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2079-7737": {
+   "naam": "Biology (Basel)",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0929-6441": {
+   "naam": "J Med Ultrasound",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1558-2531": {
+   "naam": "IEEE Trans Biomed Eng",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1528-1132": {
+   "naam": "Clin Orthop Relat Res",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2378-8038": {
+   "naam": "Laryngoscope Investig Otolaryngol",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2055-2076": {
+   "naam": "Digit Health",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1778-7254": {
+   "naam": "Joint Bone Spine",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2651-5032": {
+   "naam": "Turk Neurosurg",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "0942-0940": {
+   "naam": "Acta Neurochir (Wien)",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "2160-3251": {
+   "naam": "JBJS Case Connect",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1881-784X": {
+   "naam": "Drug Discov Ther",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1538-7445": {
+   "naam": "Cancer Res",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
+  },
+  "1549-490X": {
+   "naam": "Oncologist",
+   "opgenomen": 0,
+   "beoordeeld": 1,
+   "aandeel": 0.0
   }
  },
  "groep": {
   "pubmed": {
-   "opgenomen": 78,
-   "beoordeeld": 843,
+   "opgenomen": 83,
+   "beoordeeld": 973,
    "aandeel": 0.09
   },
   "groep_b": {
-   "opgenomen": 45,
-   "beoordeeld": 284,
-   "aandeel": 0.16
+   "opgenomen": 46,
+   "beoordeeld": 301,
+   "aandeel": 0.15
   },
   "mega": {
    "opgenomen": 8,
-   "beoordeeld": 132,
-   "aandeel": 0.06
+   "beoordeeld": 154,
+   "aandeel": 0.05
   },
   "groep_a": {
-   "opgenomen": 35,
-   "beoordeeld": 131,
-   "aandeel": 0.27
+   "opgenomen": 37,
+   "beoordeeld": 147,
+   "aandeel": 0.25
   },
   "overig": {
    "opgenomen": 3,
@@ -3014,52 +3374,57 @@
  },
  "route": {
   "pubmed": {
-   "opgenomen": 161,
-   "beoordeeld": 1211,
-   "aandeel": 0.13
+   "opgenomen": 168,
+   "beoordeeld": 1371,
+   "aandeel": 0.12
   },
   "tijdschrift": {
-   "opgenomen": 84,
-   "beoordeeld": 477,
-   "aandeel": 0.18
+   "opgenomen": 87,
+   "beoordeeld": 518,
+   "aandeel": 0.17
   },
   "auteur": {
    "opgenomen": 22,
-   "beoordeeld": 63,
-   "aandeel": 0.35
+   "beoordeeld": 64,
+   "aandeel": 0.34
   },
   "terug": {
+   "opgenomen": 5,
+   "beoordeeld": 12,
+   "aandeel": 0.42
+  },
+  "vooruit": {
    "opgenomen": 1,
    "beoordeeld": 2,
    "aandeel": 0.5
   }
  },
  "afwijsredenen": {
+  "case report": 112,
   "buiten ir: radiojodium bij schildklierca": 104,
-  "case report": 81,
   "prognostisch model of beeldvorming, geen": 41,
   "geen kaart: preoperatieve embolisatie va": 36,
   "buiten de kaart (geen percutane ablatie ": 35,
   "buiten ir: radiojodium": 34,
   "congresabstract (eenarmig of retrospecti": 32,
-  "buiten ir": 29,
+  "buiten ir": 30,
   "geen kaart: radiojodium bij schildklierc": 27,
+  "buiten ir: geen beeldgeleide behandeling": 27,
+  "buiten ir: chirurgische reconstructie of": 27,
   "diermodel of preklinisch (ex vivo, in vi": 25,
   "narratieve review": 23,
+  "buiten kaart: geen oncologische interven": 21,
   "zwak bewijs: kleine eenarmige of technis": 20,
   "narratieve review, geen primaire data; g": 19,
   "geen klinische uitkomst (basaal of diere": 19,
   "zwak bewijs: retrospectieve of eenarmige": 19,
   "buiten ir: chirurgie of beleid bij schil": 18,
   "geen getallen: congresabstract zonder ab": 17,
+  "geen kaart: thermale ablatie (rfa, micro": 17,
   "buiten kaart: mammabiopsie (borstradiolo": 16,
+  "buiten ir: diagnostiek, pathologie of ch": 15,
   "buiten ir: ovariele ablatie of suppressi": 13,
-  "geen kaart: eus-geleide ablatie van panc": 13,
-  "geen kaart: tace met irinotecan-microsfe": 12,
-  "zwak bewijs: retrospectief single-center": 10,
-  "geen kaart: tace bij colorectale leverme": 10,
-  "geen kaart: bronchiale arteriele chemo-e": 9,
-  "buiten ir: chirurgie, beeldvorming of be": 9
+  "geen kaart: eus-geleide ablatie van panc": 13
  },
  "schrap_kandidaten": [
   {
@@ -3074,6 +3439,13 @@
    "naam": "Annals of Oncology",
    "opgenomen": 0,
    "beoordeeld": 18,
+   "aandeel": 0.0
+  },
+  {
+   "issn": "0360-3016",
+   "naam": "International Journal of Radiation Oncology*Biology*Physics",
+   "opgenomen": 0,
+   "beoordeeld": 15,
    "aandeel": 0.0
   }
  ]
