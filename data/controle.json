@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2001,
+  "paren": 2003,
   "nl_en_verschil": 22,
-  "publicaties": 1134,
+  "publicaties": 1136,
   "getallen_samenvatting": 11866,
   "niet_herleid_samenvatting": 907,
-  "zonder_abstract": 107,
+  "zonder_abstract": 109,
   "regels": 219,
   "regels_niet_herleid": 120,
   "regels_bron_onbekend": 11,
-  "regels_geverifieerd": 69,
-  "regels_geen_abstract": 17,
+  "regels_geverifieerd": 68,
+  "regels_geen_abstract": 18,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -3029,18 +3029,21 @@
    "soort": "regel_getal",
    "kaart": "tumorbloeding",
    "veld": "results[0]",
-   "id": "f4581604bd",
+   "id": "17dbcace4a",
    "bron": "The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:",
    "url": "https://doi.org/10.21037/cdt-24-157",
    "niet_in_abstract": [
+    "11.1",
     "126",
     "13.9",
     "25.4",
+    "58",
+    "60",
     "77",
     "97.6",
     "98.4"
    ],
-   "tekst": "Hemoptoë bij longtumoren: technisch succes 98,4% en klinisch succes 97,6% bij 126 patiënten met longkanker, met 25,4% nieuwe hemoptoë, mediaan na 13,9 maanden (Li et al., Diagn Interv Radiol 2026); in"
+   "tekst": "Hemoptoë bij longtumoren: technisch succes 98,4% en klinisch succes 97,6% bij 126 patiënten met longkanker, met 25,4% nieuwe hemoptoë, mediaan na 13,9 maanden (Li et al., Diagn Interv Radiol 2026); bi"
   },
   {
    "soort": "regel_getal",

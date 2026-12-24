@@ -4,8 +4,8 @@
  "samenvatting": {
   "niet_herleid": 120,
   "bron_onbekend": 11,
-  "geverifieerd": 69,
-  "geen_abstract": 17,
+  "geverifieerd": 68,
+  "geen_abstract": 18,
   "zonder_getal": 2
  },
  "records": [
@@ -4725,11 +4725,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "f4581604bd",
+   "id": "17dbcace4a",
    "kaart": "tumorbloeding",
    "regel": 0,
-   "tekst_nl": "Hemoptoë bij longtumoren: technisch succes 98,4% en klinisch succes 97,6% bij 126 patiënten met longkanker, met 25,4% nieuwe hemoptoë, mediaan na 13,9 maanden (Li et al., Diagn Interv Radiol 2026); in een kleine zuiver maligne serie 77% technisch succes (Mehta et al., J Thorac Dis 2015). Het klinisch succes is lager dan bij benigne oorzaken (Tao et al., Cardiovasc Diagn Ther 2024).",
-   "tekst_en": "Haemoptysis from lung tumours: technical success 98.4% and clinical success 97.6% in 126 patients with lung cancer, with 25.4% recurrent haemoptysis, at a median of 13.9 months (Li et al., Diagn Interv Radiol 2026); in a small purely malignant series 77% technical success (Mehta et al., J Thorac Dis 2015). Clinical success is lower than in benign causes (Tao et al., Cardiovasc Diagn Ther 2024).",
+   "tekst_nl": "Hemoptoë bij longtumoren: technisch succes 98,4% en klinisch succes 97,6% bij 126 patiënten met longkanker, met 25,4% nieuwe hemoptoë, mediaan na 13,9 maanden (Li et al., Diagn Interv Radiol 2026); bij ingroei in de arteria pulmonalis kwam de hemoptoë binnen een maand terug bij 60,0% tegen 11,1% zonder (58 patiënten, retrospectief; Zi et al., Eur J Radiol Open 2025); in een kleine zuiver maligne serie 77% technisch succes (Mehta et al., J Thorac Dis 2015). Het klinisch succes is lager dan bij benigne oorzaken (Tao et al., Cardiovasc Diagn Ther 2024).",
+   "tekst_en": "Haemoptysis from lung tumours: technical success 98.4% and clinical success 97.6% in 126 patients with lung cancer, with 25.4% recurrent haemoptysis, at a median of 13.9 months (Li et al., Diagn Interv Radiol 2026); with pulmonary artery invasion haemoptysis recurred within one month in 60.0% versus 11.1% without (58 patients, retrospective; Zi et al., Eur J Radiol Open 2025); in a small purely malignant series 77% technical success (Mehta et al., J Thorac Dis 2015). Clinical success is lower than in benign causes (Tao et al., Cardiovasc Diagn Ther 2024).",
    "soort": "pijn",
    "tijdstip": [
     "13,9 maanden"
@@ -4741,6 +4741,9 @@
     "126",
     "25.4",
     "13.9",
+    "60",
+    "11.1",
+    "58",
     "77"
    ],
    "bron": {
@@ -4752,9 +4755,12 @@
     "n": 6032
    },
    "niet_in_abstract": [
+    "11.1",
     "126",
     "13.9",
     "25.4",
+    "58",
+    "60",
     "77",
     "97.6",
     "98.4"
@@ -5896,35 +5902,39 @@
    "status": "geverifieerd"
   },
   {
-   "id": "6c52294724",
+   "id": "7ff298cdc8",
    "kaart": "lymfe-interventies",
    "regel": 2,
-   "tekst_nl": "Chyleuze ascites na oncologische chirurgie: intranodale lymfangiografie technisch geslaagd bij 98%, embolisatie bij 92%; klinisch succes 56% (22 van 39) (Aly et al., J Vasc Interv Radiol 2024).",
-   "tekst_en": "Chylous ascites after oncological surgery: intranodal lymphangiography technically successful in 98%, embolisation in 92%; clinical success 56% (22 of 39) (Aly et al., J Vasc Interv Radiol 2024).",
+   "tekst_nl": "Chyleuze ascites na oncologische chirurgie: intranodale lymfangiografie technisch geslaagd bij 98%, embolisatie bij 92%; klinisch succes 56% (22 van 39) (Aly et al., J Vasc Interv Radiol 2024). Bij een lymflek na radicale cystectomie klinisch succes van embolisatie bij 62,2% (28 van 45), minder bij een productie boven 1000 mL per dag (Shin et al., PLOS ONE 2024).",
+   "tekst_en": "Chylous ascites after oncological surgery: intranodal lymphangiography technically successful in 98%, embolisation in 92%; clinical success 56% (22 of 39) (Aly et al., J Vasc Interv Radiol 2024). For lymphatic leakage after radical cystectomy clinical success of embolisation in 62.2% (28 of 45), less with output above 1000 mL per day (Shin et al., PLOS ONE 2024).",
    "soort": "pijn",
    "tijdstip": [],
    "kerngetallen": [
     "98",
     "92",
-    "56"
+    "56",
+    "62.2"
    ],
    "getallen": [
     "98",
     "92",
     "56",
     "22",
-    "39"
+    "39",
+    "62.2",
+    "28",
+    "45",
+    "1000"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1016/j.jvir.2024.02.015",
-    "url": "https://doi.org/10.1016/j.jvir.2024.02.015",
-    "titel": "Intranodal Lymphangiography and Embolization for Management of Iatrogenic Chylous Ascites after Oncological Surgery",
+    "sleutel": "doi.org/10.1371/journal.pone.0305240",
+    "url": "https://doi.org/10.1371/journal.pone.0305240",
+    "titel": "Lymphatic embolization for early post-operative lymphatic leakage after radical cystectomy for bladder cancer",
     "lijst": "latest",
-    "opzet": "serie",
-    "n": 39
+    "opzet": "retro",
+    "n": 45
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "231f31f1f9",
