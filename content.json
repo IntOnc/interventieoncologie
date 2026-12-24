@@ -16255,6 +16255,25 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Impact of neo-adjuvant Sorafenib treatment on liver transplantation in HCC patients - a prospective, randomized, double-blind, phase III trial",
+      "BMC Cancer · 2015",
+      "https://doi.org/10.1186/s12885-015-1373-z",
+      "<b>Opzet:</b> dubbelblinde gerandomiseerde trial (vier Duitse centra; door de auteurs als fase III aangeduid) bij 50 patiënten met HCC op de wachtlijst voor levertransplantatie: TACE met sorafenib (24) of met placebo (26), tot progressie volgens mRECIST of transplantatie. Primair eindpunt: tijd tot progressie. <b>Resultaten:</b> mediane behandelduur 125 dagen met sorafenib tegen 171 dagen met placebo; progressie bij zeven patiënten in elke groep; tijd tot progressie HR 1,106 (95%-BI 0,387 tot 3,162). Objectieve respons, ziektecontrole, progressievrije overleving en tijd tot transplantatie waren vergelijkbaar. Bijwerkingen bij 96% tegen 92%; ernstige behandelingsgerelateerde bijwerkingen bij 50% met sorafenib tegen 16% met placebo. <b>Betekenis:</b> sorafenib bij TACE als brug naar transplantatie gaf geen betere tumorcontrole en wel vaker ernstige bijwerkingen; de auteurs noemen het veiligheidsprofiel toch vergelijkbaar. Een kleine trial met 14 progressies, dus een breed betrouwbaarheidsinterval.",
+      201501,
+      "Hoffmann et al.",
+      {
+       "d": "rct",
+       "n": 50,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C",
+       "vs": [
+        "tace+systemisch",
+        "tace"
+       ]
+      }
      ]
     ],
     "ongoing": [
@@ -16432,7 +16451,8 @@
      "doi.org/10.1001/archsurg.133.2.183": "Adjuvant lipiodol-cisplatine intra-arterieel plus epirubicine intraveneus: vaker recidief (23 van 30 tegen 17 van 36; p=0,01) en 3-jaars ziektevrije overleving 18% tegen 48% (p=0,04).",
      "doi.org/10.1111/jgh.13727": "Na TACE voor transplantatie geen langere totale overleving (HR 1,05; p=0,83), een kortere ziektevrije overleving (HR 1,66; p=0,04) en meer vaatcomplicaties (RR 2,01; p=0,005).",
      "doi.org/10.1016/j.jhep.2016.01.012": "SPACE (fase II): sorafenib bij DEB-TACE verlengde de tijd tot progressie niet (169 tegen 166 dagen; HR 0,797; p=0,072); totale overleving HR 0,898 (p=0,29).",
-     "doi.org/10.1080/00365521.2016.1216588": "Over vijf Aziatische RCT's (430 patiënten) geen langere totale overleving met preoperatieve TACE (HR 1,25; 95%-BI 0,92 tot 1,68); bij tumoren groter dan 5 cm meer postoperatieve morbiditeit (OR 1,90)."
+     "doi.org/10.1080/00365521.2016.1216588": "Over vijf Aziatische RCT's (430 patiënten) geen langere totale overleving met preoperatieve TACE (HR 1,25; 95%-BI 0,92 tot 1,68); bij tumoren groter dan 5 cm meer postoperatieve morbiditeit (OR 1,90).",
+     "doi.org/10.1186/s12885-015-1373-z": "Als brug naar transplantatie: tijd tot progressie niet langer met sorafenib bij TACE (HR 1,106; 95%-BI 0,387 tot 3,162); ernstige behandelingsgerelateerde bijwerkingen 50% tegen 16%."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -16479,7 +16499,7 @@
         "p": "HR 0,69 over vijf fase 3-trials met immuuntherapie (Trovato et al., ESMO Gastrointest Oncol 2026); 14,6 tegen 10,0 maanden in LEAP-012 (Lancet 2025).",
         "o": "Niet significant langer: HR 0,88 (95%-BI 0,78 tot 1,00; Trovato et al., ESMO Gastrointest Oncol 2026); in EMERALD-3 39,5 tegen 34,7 maanden (HR 0,84; p=0,18), in EMERALD-1 29,9 tegen 33,3 maanden (HR 1,10) en in LEAP-012 HR 0,98 (beide congresabstracts 2026), in TACTICS met sorafenib 36,2 tegen 30,8 maanden (HR 0,861; p=0,40; Kudo et al., Liver Cancer 2022). Over tien RCT's met allerlei middelen wel HR 0,83 (Liu et al., Liver Cancer 2026).",
         "b": "Meer graad 3 tot 4 bijwerkingen met de combinatie (RR 2,49; Trovato et al., ESMO Gastrointest Oncol 2026); graad 3 of hoger 71% tegen 32% in LEAP-012.",
-        "n": "Vijf fase 3-trials met immuuntherapie; TACE-2 (Meyer et al., Lancet Gastroenterol Hepatol 2017), SPACE met DEB-TACE (fase II; Lencioni et al., J Hepatol 2016) en ORIENTAL waren negatief."
+        "n": "Vijf fase 3-trials met immuuntherapie; TACE-2 (Meyer et al., Lancet Gastroenterol Hepatol 2017), SPACE met DEB-TACE (fase II; Lencioni et al., J Hepatol 2016), ORIENTAL en, als brug naar transplantatie, een dubbelblinde trial met 50 patiënten (Hoffmann et al., BMC Cancer 2015) waren negatief."
        },
        "ablatie+tace|tace": {
         "k": "<span class=\"irplus\">Langere overleving met RFA na TACE</span> dan met TACE alleen, in een fase 3-RCT.",
@@ -16717,7 +16737,8 @@
      "doi.org/10.1097/tp.0000000000001936": "chir",
      "doi.org/10.1111/j.1349-7006.1996.tb03160.x": "chir",
      "doi.org/10.1001/archsurg.133.2.183": "chir",
-     "doi.org/10.1111/jgh.13727": "chir"
+     "doi.org/10.1111/jgh.13727": "chir",
+     "doi.org/10.1186/s12885-015-1373-z": "b"
     }
    },
    "en": {
@@ -18608,6 +18629,25 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Impact of neo-adjuvant Sorafenib treatment on liver transplantation in HCC patients - a prospective, randomized, double-blind, phase III trial",
+      "BMC Cancer · 2015",
+      "https://doi.org/10.1186/s12885-015-1373-z",
+      "<b>Design:</b> double-blind randomised trial (four German centres; labelled phase III by the authors) in 50 patients with HCC on the waiting list for liver transplantation: TACE with sorafenib (24) or with placebo (26), until progression by mRECIST or transplantation. Primary end point: time to progression. <b>Results:</b> median treatment duration 125 days with sorafenib versus 171 days with placebo; progression in seven patients in each group; time to progression HR 1.106 (95% CI 0.387 to 3.162). Objective response, disease control, progression-free survival and time to transplantation were comparable. Adverse events in 96% versus 92%; severe treatment-related adverse events in 50% with sorafenib versus 16% with placebo. <b>Meaning:</b> sorafenib added to TACE as a bridge to transplantation did not improve tumour control and caused more severe adverse events; the authors nevertheless call the safety profile similar. A small trial with 14 progression events, hence a wide confidence interval.",
+      201501,
+      "Hoffmann et al.",
+      {
+       "d": "rct",
+       "n": 50,
+       "mc": 1,
+       "cmp": 1,
+       "t": "C",
+       "vs": [
+        "tace+systemisch",
+        "tace"
+       ]
+      }
      ]
     ],
     "ongoing": [
@@ -18785,7 +18825,8 @@
      "doi.org/10.1001/archsurg.133.2.183": "Adjuvant intra-arterial lipiodol-cisplatin plus intravenous epirubicin: more recurrence (23 of 30 versus 17 of 36; p=0.01) and 3-year disease-free survival 18% versus 48% (p=0.04).",
      "doi.org/10.1111/jgh.13727": "After TACE before transplantation no longer overall survival (HR 1.05; p=0.83), shorter disease-free survival (HR 1.66; p=0.04) and more vascular complications (RR 2.01; p=0.005).",
      "doi.org/10.1016/j.jhep.2016.01.012": "SPACE (phase II): sorafenib with DEB-TACE did not prolong time to progression (169 versus 166 days; HR 0.797; p=0.072); overall survival HR 0.898 (p=0.29).",
-     "doi.org/10.1080/00365521.2016.1216588": "Across five Asian RCTs (430 patients) no longer overall survival with preoperative TACE (HR 1.25; 95% CI 0.92 to 1.68); with tumours larger than 5 cm more postoperative morbidity (OR 1.90)."
+     "doi.org/10.1080/00365521.2016.1216588": "Across five Asian RCTs (430 patients) no longer overall survival with preoperative TACE (HR 1.25; 95% CI 0.92 to 1.68); with tumours larger than 5 cm more postoperative morbidity (OR 1.90).",
+     "doi.org/10.1186/s12885-015-1373-z": "As a bridge to transplantation: time to progression not longer with sorafenib added to TACE (HR 1.106; 95% CI 0.387 to 3.162); severe treatment-related adverse events 50% versus 16%."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -18832,7 +18873,7 @@
         "p": "HR 0.69 across five phase 3 trials with immunotherapy (Trovato et al., ESMO Gastrointest Oncol 2026); 14.6 versus 10.0 months in LEAP-012 (Lancet 2025).",
         "o": "Not significantly longer: HR 0.88 (95% CI 0.78 to 1.00; Trovato et al., ESMO Gastrointest Oncol 2026); in EMERALD-3 39.5 versus 34.7 months (HR 0.84; p=0.18), in EMERALD-1 29.9 versus 33.3 months (HR 1.10) and in LEAP-012 HR 0.98 (both congress abstracts 2026), in TACTICS with sorafenib 36.2 versus 30.8 months (HR 0.861; p=0.40; Kudo et al., Liver Cancer 2022). Across ten RCTs with various agents HR 0.83 (Liu et al., Liver Cancer 2026).",
         "b": "More grade 3 to 4 adverse events with the combination (RR 2.49; Trovato et al., ESMO Gastrointest Oncol 2026); grade 3 or higher 71% versus 32% in LEAP-012.",
-        "n": "Five phase 3 trials with immunotherapy; TACE-2 (Meyer et al., Lancet Gastroenterol Hepatol 2017), SPACE with DEB-TACE (phase II; Lencioni et al., J Hepatol 2016) and ORIENTAL were negative."
+        "n": "Five phase 3 trials with immunotherapy; TACE-2 (Meyer et al., Lancet Gastroenterol Hepatol 2017), SPACE with DEB-TACE (phase II; Lencioni et al., J Hepatol 2016), ORIENTAL and, as a bridge to transplantation, a double-blind trial in 50 patients (Hoffmann et al., BMC Cancer 2015) were negative."
        },
        "ablatie+tace|tace": {
         "k": "<span class=\"irplus\">Longer survival with RFA after TACE</span> than with TACE alone, in a phase 3 RCT.",
@@ -19070,7 +19111,8 @@
      "doi.org/10.1097/tp.0000000000001936": "chir",
      "doi.org/10.1111/j.1349-7006.1996.tb03160.x": "chir",
      "doi.org/10.1001/archsurg.133.2.183": "chir",
-     "doi.org/10.1111/jgh.13727": "chir"
+     "doi.org/10.1111/jgh.13727": "chir",
+     "doi.org/10.1186/s12885-015-1373-z": "b"
     }
    }
   },
