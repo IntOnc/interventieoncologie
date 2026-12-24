@@ -11970,6 +11970,34 @@
        "cmp": 1,
        "t": "A"
       }
+     ],
+     [
+      "Recurrent hepatocellular carcinoma treated with sequential transcatheter arterial chemoembolization and RF ablation versus RF ablation alone: a prospective randomized trial",
+      "Radiology · 2011",
+      "https://doi.org/10.1148/radiol.11110637",
+      "<b>Opzet:</b> prospectieve gerandomiseerde trial (2002 tot 2006) bij 139 patiënten met een recidief HCC tot 5 cm: TACE gevolgd door RFA (69) tegen RFA alleen (70). Wegens meerdere vergelijkingen (Bonferroni) gold p<0,0083 als significant. <b>Resultaten:</b> overleving na 1, 3 en 5 jaar 94%, 69% en 46% met de combinatie tegen 82%, 47% en 36% met RFA alleen (p=0,037); recidiefvrije overleving 80%, 45% en 40% tegen 64%, 18% en 18% (p=0,005). Bij tumoren van 3,1 tot 5,0 cm een betere overleving (p=0,002) en recidiefvrije overleving (p<0,001) met de combinatie, bij 3,0 cm of kleiner niet (p=0,478 en p=0,204); betere overleving ook bij een recidief binnen 1 jaar (p=0,004), niet daarna (p=0,421). <b>Betekenis:</b> de winst in recidiefvrije overleving haalt de eigen drempel, die in totale overleving niet (p=0,037). Het voordeel beperkt zich tot tumoren boven 3 cm, zoals in de RCT bij een eerste HCC tot 7 cm (Peng et al., J Clin Oncol 2013). Subgroepen zijn klein en het abstract noemt geen complicaties.",
+      201101,
+      "Peng et al.",
+      {
+       "d": "rct",
+       "n": 139,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Effect of vitamin K2 on the recurrence of hepatocellular carcinoma",
+      "Hepatology · 2011",
+      "https://doi.org/10.1002/hep.24430",
+      "<b>Opzet:</b> dubbelblinde, placebogecontroleerde gerandomiseerde trial bij patiënten na curatieve ablatie of resectie van HCC: placebo, vitamine K2 45 mg of 90 mg per dag; primair eindpunt ziektevrije overleving, controle met CT of MRI elke 12 weken. <b>Resultaten:</b> ziektevrije overleving beoordeeld bij 548 patiënten (181 placebo, 182 en 185 vitamine K2); recidief of overlijden bij 58, 52 en 76 patiënten. Bij de tweede tussentijdse analyse geen effect van vitamine K2 (HR 1,150; 95% BI 0,843 tot 1,570; eenzijdig p=0,811), waarna de studie in maart 2007 stopte. <b>Betekenis:</b> een negatieve, goed opgezette adjuvante trial na ablatie of resectie, in lijn met STORM en IMbrave050 op deze pagina. Het abstract splitst niet uit naar ablatie of resectie en geeft geen follow-upduur.",
+      201101,
+      "Yoshida et al.",
+      {
+       "d": "rct",
+       "n": 548,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -12158,7 +12186,7 @@
         "o": "4-jaarsoverleving 61,8% tegen 45,0% (HR 0,525; p=0,002) bij HCC tot 7 cm (Peng et al., J Clin Oncol 2013), na 7 jaar 36,4% tegen 19,4% (HR 0,55; Zhang et al., JAMA Netw Open 2021); 3-jaarsoverleving 69,6% tegen 54,3% met microwave alleen bij 3 tot 5 cm (p=0,02; Zaitoun et al., Int J Hyperthermia 2021); 5-jaarsoverleving 61,7% tegen 44,7% met TACE plus RFA of microwave bij HCC tot 7 cm (HR 0,526; Yi et al., Chin J Cancer Res 2014); netwerkmeta-analyse van RCT's HR 0,52 (Kim et al., Clin Mol Hepatol 2023). Meta-analyse van 36 studies: 5-jaarsoverleving OR 1,90, geen verschil bij HCC tot 3 cm (Li et al., Cancer Med 2021).",
         "p": "Recidiefvrije overleving HR 0,575 (Peng et al., J Clin Oncol 2013); recidief na 12 maanden 22,47% tegen 51,1% (Zaitoun et al., Int J Hyperthermia 2021).",
         "b": "Geen toename van toxiciteit (Li et al., Cancer Med 2021); geen behandelgerelateerde sterfte (Peng et al., J Clin Oncol 2013).",
-        "n": "Drie RCT's met verschillende populaties; Peng en Yi includeerden tumoren tot 7 cm, elk in één centrum."
+        "n": "Drie RCT's met verschillende populaties; Peng en Yi includeerden tumoren tot 7 cm, elk in één centrum. Een RCT bij een recidief tot 5 cm (139 patiënten) gaf hetzelfde beeld: langere overleving alleen bij 3,1 tot 5 cm (p=0,002), niet tot 3 cm (p=0,478; Peng et al., Radiology 2011)."
        }
       }
      },
@@ -12332,7 +12360,9 @@
      "doi.org/10.1002/bjs.9539": "klein",
      "doi.org/10.3978/j.issn.1000-9604.2014.02.09": "groot",
      "doi.org/10.1016/j.jhep.2012.05.007": "klein",
-     "doi.org/10.1016/j.jhep.2013.03.009": "klein"
+     "doi.org/10.1016/j.jhep.2013.03.009": "klein",
+     "doi.org/10.1148/radiol.11110637": "groot",
+     "doi.org/10.1002/hep.24430": "klein"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Recidiefvrije overleving mediaan 3,0 jaar na RFA tegen 3,5 jaar na resectie (HR 0,92; p=0,58); <span class=\"irplus\">opname mediaan 10 tegen 17 dagen</span>.",
@@ -12417,7 +12447,9 @@
      "doi.org/10.1002/bjs.9539": "Eén HCC tot 3 cm (389 patiënten, prospectief, niet gerandomiseerd): <span class=\"irplus\">betere kwaliteit van leven na RFA</span> op elk meetmoment tot 3 jaar, overleving niet verschillend.",
      "doi.org/10.3978/j.issn.1000-9604.2014.02.09": "Tot 7 cm (94 patiënten, één centrum): 5-jaarsoverleving 61,7% met TACE plus RFA of microwave tegen 44,7% met ablatie alleen (HR 0,526; p=0,002).",
      "doi.org/10.1016/j.jhep.2012.05.007": "Tumoren kleiner dan 4 cm, hoogstens twee (84 tegen 84): 3-jaarsoverleving 67,2% na RFA tegen 74,8% (p=0,342), recidiefvrije overleving 49,6% tegen 61,1% (p=0,122).",
-     "doi.org/10.1016/j.jhep.2013.03.009": "Eén HCC tot 3 cm, Child-Pugh A, 15 Italiaanse centra (298 tegen 246): 4-jaarsoverleving 66,2% tegen 74,4% (p=0,353), ook na matching niet verschillend; lokale tumorprogressie 20,5% na RFA."
+     "doi.org/10.1016/j.jhep.2013.03.009": "Eén HCC tot 3 cm, Child-Pugh A, 15 Italiaanse centra (298 tegen 246): 4-jaarsoverleving 66,2% tegen 74,4% (p=0,353), ook na matching niet verschillend; lokale tumorprogressie 20,5% na RFA.",
+     "doi.org/10.1148/radiol.11110637": "Recidief tot 5 cm: 5-jaarsoverleving 46% tegen 36% (p=0,037, boven de eigen drempel 0,0083), recidiefvrij 40% tegen 18% (p=0,005); winst alleen bij 3,1 tot 5 cm.",
+     "doi.org/10.1002/hep.24430": "Vitamine K2 na ablatie of resectie (548 patiënten, dubbelblind, placebo): geen effect op ziektevrije overleving (HR 1,150; 95% BI 0,843 tot 1,570); bij een tussentijdse analyse gestopt."
     }
    },
    "en": {
@@ -14131,6 +14163,34 @@
        "cmp": 1,
        "t": "A"
       }
+     ],
+     [
+      "Recurrent hepatocellular carcinoma treated with sequential transcatheter arterial chemoembolization and RF ablation versus RF ablation alone: a prospective randomized trial",
+      "Radiology · 2011",
+      "https://doi.org/10.1148/radiol.11110637",
+      "<b>Design:</b> prospective randomised trial (2002 to 2006) of 139 patients with recurrent HCC up to 5 cm: TACE followed by RFA (69) versus RFA alone (70). Because of multiple comparisons (Bonferroni), p<0.0083 was considered significant. <b>Results:</b> survival at 1, 3 and 5 years 94%, 69% and 46% with the combination versus 82%, 47% and 36% with RFA alone (p=0.037); recurrence-free survival 80%, 45% and 40% versus 64%, 18% and 18% (p=0.005). For tumours of 3.1 to 5.0 cm better overall survival (p=0.002) and recurrence-free survival (p<0.001) with the combination, not for 3.0 cm or smaller (p=0.478 and p=0.204); better survival also with recurrence within 1 year (p=0.004), not later (p=0.421). <b>Meaning:</b> the gain in recurrence-free survival meets the trial's own threshold, the gain in overall survival does not (p=0.037). The benefit is confined to tumours above 3 cm, as in the RCT in first HCC up to 7 cm (Peng et al., J Clin Oncol 2013). Subgroups are small and the abstract reports no complications.",
+      201101,
+      "Peng et al.",
+      {
+       "d": "rct",
+       "n": 139,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Effect of vitamin K2 on the recurrence of hepatocellular carcinoma",
+      "Hepatology · 2011",
+      "https://doi.org/10.1002/hep.24430",
+      "<b>Design:</b> double-blind, placebo-controlled randomised trial in patients after curative ablation or resection of HCC: placebo, vitamin K2 45 mg or 90 mg per day; primary endpoint disease-free survival, with CT or MRI every 12 weeks. <b>Results:</b> disease-free survival assessed in 548 patients (181 placebo, 182 and 185 vitamin K2); recurrence or death in 58, 52 and 76 patients. At the second interim analysis vitamin K2 had no effect (HR 1.150; 95% CI 0.843 to 1.570; one-sided p=0.811), and the study was stopped in March 2007. <b>Meaning:</b> a negative, well-designed adjuvant trial after ablation or resection, in line with STORM and IMbrave050 on this page. The abstract does not separate ablation from resection and gives no follow-up duration.",
+      201101,
+      "Yoshida et al.",
+      {
+       "d": "rct",
+       "n": 548,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -14319,7 +14379,7 @@
         "o": "4-year survival 61.8% versus 45.0% (HR 0.525; p=0.002) for HCC up to 7 cm (Peng et al., J Clin Oncol 2013), after 7 years 36.4% versus 19.4% (HR 0.55; Zhang et al., JAMA Netw Open 2021); 3-year survival 69.6% versus 54.3% with microwave alone for 3 to 5 cm (p=0.02; Zaitoun et al., Int J Hyperthermia 2021); 5-year survival 61.7% versus 44.7% with TACE plus RFA or microwave for HCC up to 7 cm (HR 0.526; Yi et al., Chin J Cancer Res 2014); network meta-analysis of RCTs HR 0.52 (Kim et al., Clin Mol Hepatol 2023). Meta-analysis of 36 studies: 5-year survival OR 1.90, no difference for HCC up to 3 cm (Li et al., Cancer Med 2021).",
         "p": "Recurrence-free survival HR 0.575 (Peng et al., J Clin Oncol 2013); recurrence at 12 months 22.47% versus 51.1% (Zaitoun et al., Int J Hyperthermia 2021).",
         "b": "No increase in toxicity (Li et al., Cancer Med 2021); no treatment-related deaths (Peng et al., J Clin Oncol 2013).",
-        "n": "Three RCTs with different populations; Peng and Yi included tumours up to 7 cm, each at a single centre."
+        "n": "Three RCTs with different populations; Peng and Yi included tumours up to 7 cm, each at a single centre. An RCT in recurrence up to 5 cm (139 patients) showed the same pattern: longer survival only at 3.1 to 5 cm (p=0.002), not up to 3 cm (p=0.478; Peng et al., Radiology 2011)."
        }
       }
      },
@@ -14493,7 +14553,9 @@
      "doi.org/10.1002/bjs.9539": "klein",
      "doi.org/10.3978/j.issn.1000-9604.2014.02.09": "groot",
      "doi.org/10.1016/j.jhep.2012.05.007": "klein",
-     "doi.org/10.1016/j.jhep.2013.03.009": "klein"
+     "doi.org/10.1016/j.jhep.2013.03.009": "klein",
+     "doi.org/10.1148/radiol.11110637": "groot",
+     "doi.org/10.1002/hep.24430": "klein"
     },
     "vgl_res": {
      "karger.com/lic/article/11/3/209/824965": "Median recurrence-free survival 3.0 years after RFA versus 3.5 years after resection (HR 0.92; p=0.58); <span class=\"irplus\">median stay 10 versus 17 days</span>.",
@@ -14578,7 +14640,9 @@
      "doi.org/10.1002/bjs.9539": "Single HCC up to 3 cm (389 patients, prospective, not randomised): <span class=\"irplus\">better quality of life after RFA</span> at every time point up to 3 years, survival not different.",
      "doi.org/10.3978/j.issn.1000-9604.2014.02.09": "Up to 7 cm (94 patients, single centre): 5-year survival 61.7% with TACE plus RFA or microwave versus 44.7% with ablation alone (HR 0.526; p=0.002).",
      "doi.org/10.1016/j.jhep.2012.05.007": "Tumours smaller than 4 cm, at most two (84 versus 84): 3-year survival 67.2% after RFA versus 74.8% (p=0.342), recurrence-free survival 49.6% versus 61.1% (p=0.122).",
-     "doi.org/10.1016/j.jhep.2013.03.009": "Single HCC up to 3 cm, Child-Pugh A, 15 Italian centres (298 versus 246): 4-year survival 66.2% versus 74.4% (p=0.353), also not different after matching; local tumour progression 20.5% after RFA."
+     "doi.org/10.1016/j.jhep.2013.03.009": "Single HCC up to 3 cm, Child-Pugh A, 15 Italian centres (298 versus 246): 4-year survival 66.2% versus 74.4% (p=0.353), also not different after matching; local tumour progression 20.5% after RFA.",
+     "doi.org/10.1148/radiol.11110637": "Recurrence up to 5 cm: 5-year survival 46% versus 36% (p=0.037, above its own threshold of 0.0083), recurrence-free 40% versus 18% (p=0.005); benefit only at 3.1 to 5 cm.",
+     "doi.org/10.1002/hep.24430": "Vitamin K2 after ablation or resection (548 patients, double blind, placebo): no effect on disease-free survival (HR 1.150; 95% CI 0.843 to 1.570); stopped at an interim analysis."
     }
    }
   },
