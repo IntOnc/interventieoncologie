@@ -2,24 +2,24 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 622,
+  "totaal": 612,
   "per_prioriteit": {
    "1": 5,
-   "2": 437,
-   "3": 180
+   "2": 432,
+   "3": 175
   },
   "per_soort": {
    "kandidaat": 149,
    "nieuwe_publicatie": 203,
    "richtlijn_gewijzigd": 1,
-   "getal_herleiden": 208,
+   "getal_herleiden": 200,
    "nl_en_verschil": 9,
    "trial_status": 1,
-   "belasting_invullen": 35,
+   "belasting_invullen": 34,
    "bron_koppelen": 9,
    "getal_toevoegen": 2,
    "link_kapot": 2,
-   "verouderd": 3
+   "verouderd": 2
   }
  },
  "taken": [
@@ -87,56 +87,6 @@
    "wat": "Richtlijn lijkt herzien: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up (AUA Guideline) (nu: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow Up (2021) - American Urological Association). Controleer versie, aanbeveling en de positieregel.",
    "url": "https://www.auanet.org/guidelines-and-quality/guidelines/renal-mass-and-localized-renal-cancer-evaluation-management-and-follow-up",
    "steunt_op": []
-  },
-  {
-   "id": "87daac2349",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bc-cryo",
-   "wat": "Resultaatregel: ['6.3'] staat niet in het abstract van 'Cryoablation for early-stage invasive breast cancer: pathologic and imaging outcomes from '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
-   "url": "https://doi.org/10.1186/s13058-026-02302-y",
-   "uitkomst": "f3aee4625f"
-  },
-  {
-   "id": "7ec0d4349e",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bot-consolidatie",
-   "wat": "Resultaatregel: ['10', '2.8', '3.5', '662', '88.1'] staat niet in het abstract van 'Application of Percutaneous Osteoplasty in Treating Pelvic Bone Metastases: Efficacy and S'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
-   "url": "https://doi.org/10.1007/s00270-019-02320-8",
-   "uitkomst": "a9d411f728"
-  },
-  {
-   "id": "1082d39de2",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ablatie",
-   "wat": "Resultaatregel: ['30', '48'] staat niet in het abstract van 'Ten-Year Outcomes of Percutaneous Radiofrequency Ablation for Colorectal Cancer Liver Meta'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.3389/fonc.2020.553556",
-   "uitkomst": "1c553949e6"
-  },
-  {
-   "id": "48133e244a",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ire",
-   "wat": "Resultaatregel: ['2.7'] staat niet in het abstract van 'Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1007/s00270-026-04617-x",
-   "uitkomst": "82a0a7e167"
-  },
-  {
-   "id": "0f912965d6",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ire",
-   "wat": "Resultaatregel: ['40'] staat niet in het abstract van 'Irreversible Electroporation for Colorectal Liver Metastases: Long-term Outcomes from a Tr'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1007/s00270-026-04617-x",
-   "uitkomst": "1be5cbe7ba"
   },
   {
    "id": "db12d614b3",
@@ -4738,13 +4688,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "9074eafb73",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "conduit-enkelj",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "57564e3360",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -5175,40 +5118,13 @@
    "url": "https://doi.org/10.1016/j.jvir.2016.11.038"
   },
   {
-   "id": "6ff39374e6",
+   "id": "b0e6c99f00",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "conduit-enkelj",
-   "wat": "Samenvatting van 'Retrograde transileal conduit stent placement for obstructed uropathy: success of primary ': ['0012', '0022', '0023', '0032', '24'] (van 16) niet in het abstract.",
+   "wat": "Samenvatting van 'Retrograde transileal conduit stent placement for obstructed uropathy: success of primary ': ['0012', '0022', '0023', '0032'] (van 15) niet in het abstract.",
    "veld": "core[2]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/"
-  },
-  {
-   "id": "63ccc6cc6e",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "conduit-enkelj",
-   "wat": "Samenvatting van 'Treating benign ureteroenteric strictures: 27-year experience comparing endourological tec': ['0.17', '0.36', '0.74', '26.7', '36.4', '42.2'] (van 33) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://link.springer.com/article/10.1007/s00345-018-2475-4"
-  },
-  {
-   "id": "3c6f9778e6",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "conduit-enkelj",
-   "wat": "Samenvatting van 'Robotic-assisted ureteroenteric reimplantation for ureteroenteric stricture after radical ': ['0032', '0110', '0840', '0895', '0950', '16', '42.4', '95'] (van 27) niet in het abstract.",
-   "veld": "latest[2]",
-   "url": "https://link.springer.com/article/10.1007/s11701-025-02502-2"
-  },
-  {
-   "id": "d83ae91e46",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "conduit-enkelj",
-   "wat": "Samenvatting van 'Case report. Endo-ureterale ballonkatheter bij urinelekkage en ureterstricturen na urinede': ['12', '15', '18', '20'] (van 4) niet in het abstract.",
-   "veld": "latest[3]",
-   "url": "https://link.springer.com/article/10.1007/s13629-017-0173-4"
   },
   {
    "id": "ffe07dd0a5",
@@ -6204,13 +6120,6 @@
    "kaart": "neurolyse",
    "wat": "Link werkt niet (404): Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines",
    "url": "https://www.esmo.org/guidelines/guidelines-by-topic/esmo-supportive-and-palliative-care-clinical-practice-guidelines"
-  },
-  {
-   "id": "ef188857bd",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "conduit-enkelj",
-   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
   },
   {
    "id": "6082804ca7",
