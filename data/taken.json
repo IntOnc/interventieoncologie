@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 585,
+  "totaal": 562,
   "per_prioriteit": {
    "1": 5,
-   "2": 415,
-   "3": 165
+   "2": 403,
+   "3": 154
   },
   "per_soort": {
-   "kandidaat": 146,
-   "nieuwe_publicatie": 197,
+   "kandidaat": 143,
+   "nieuwe_publicatie": 188,
    "richtlijn_gewijzigd": 1,
-   "getal_herleiden": 187,
+   "getal_herleiden": 177,
    "nl_en_verschil": 9,
    "trial_status": 1,
-   "belasting_invullen": 31,
+   "belasting_invullen": 30,
    "bron_koppelen": 8,
    "getal_toevoegen": 2,
    "link_kapot": 2,
@@ -779,30 +779,6 @@
    "kaart": "bot-ablatie",
    "wat": "Treatment of Bone Metastases with Microwave Thermal Ablation (Journal of Vascular and Interventional Radiology, 2012): verbonden met 7 site-publicaties.",
    "doi": "10.1016/j.jvir.2012.10.009"
-  },
-  {
-   "id": "805cdca41c",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "cca-biliair",
-   "wat": "Plastic or metal stents for malignant stricture of the common bile duct? Results of a randomized prospective study (Gastrointestinal Endoscopy, 2003): verbonden met 6 site-publicaties.",
-   "doi": "10.1067/mge.2003.66"
-  },
-  {
-   "id": "3dc0d82e5b",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "cca-biliair",
-   "wat": "RANDOMISED TRIAL OF ENDOSCOPIC VERSUS PERCUTANEOUS STENT INSERTION IN MALIGNANT OBSTRUCTIVE JAUNDICE (The Lancet, 1987): verbonden met 5 site-publicaties.",
-   "doi": "10.1016/s0140-6736(87)92733-4"
-  },
-  {
-   "id": "807f664761",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "cca-biliair",
-   "wat": "Analysis of Endoscopic Radiofrequency Ablation of Biliary Malignant Strictures in Pancreatic Cancer Suggests Potential Survival Benefit (Digestive Diseases and Sciences, 2015): verbonden met 12 site-publicaties.",
-   "doi": "10.1007/s10620-015-3731-8"
   },
   {
    "id": "46bb3808fc",
@@ -2253,106 +2229,6 @@
     "Efficacy of microwave ablation for intrahepatic cholangiocarcinoma: a ",
     "Intrahepatic Cholangiocarcinoma and Thermal Ablation: Long-term Result"
    ],
-   "lijkt_op": null
-  },
-  {
-   "id": "90b006f23d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Tools and Techniques of Endoscopic Radiofrequency Ablation in Pancreaticobiliary Diseases: A Narrative Review. (J Gastrointest Cancer): gerandomiseerd of meta-analyse.",
-   "doi": "10.1007/s12029-026-01536-5",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "f92fd06813",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Endobiliary radiofrequency ablation for malignant biliary obstruction due to perihilar cholangiocarcinoma (RACCOON): study protocol for a randomised controlled trial (Trials): gerandomiseerd of meta-analyse.",
-   "doi": "10.1186/s13063-026-10070-5",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "b66c677bbf",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Percutaneous Transhepatic Endobiliary Microwave Ablation Before Stenting for Malignant Obstructive Jaundice: Evidence Synthesis and Preliminary Technical Experience. (Medicina (Kaunas)): citeert 4 publicaties van de site.",
-   "doi": "10.3390/medicina62040611",
-   "raakt": [
-    "Improving biliary stent patency for malignant obstructive jaundice usi",
-    "Local palliative therapies for unresectable malignant biliary obstruct",
-    "Percutaneous Intraductal Radiofrequency Ablation Combined with Biliary",
-    "Efficacy and safety of endoscopic radiofrequency ablation for unresect"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "22ab705353",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Primary Percutaneous Stenting above the Ampulla versus Endoscopic Drainage for Unresectable Malignant Hilar Biliary Obstruction (TESLA RCT): A Multicenter Randomized Controlled Trial (HPB): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.hpb.2026.08.277",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "9bd0cc3056",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Commentary on Outcomes of Suprapapillary Versus Transpapillary Biliary Stent Placement for Palliation of Malignant Hilar Biliary Obstruction (CardioVascular and Interventional Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1007/s00270-026-04513-4",
-   "raakt": [
-    "Outcomes of Suprapapillary Versus Transpapillary Biliary Stent Placeme"
-   ],
-   "lijkt_op": {
-    "publicatie": "link.springer.com/article/10.1007/s00270-026-04461-z",
-    "gelijkenis": 0.476
-   }
-  },
-  {
-   "id": "68c3f1400b",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Cholangiocarcinoma with Radiofrequency Ablation or Photodynamic Therapy (CARP) study: study protocol for a multi-center, randomized, controlled trial comparing endobiliary radiofrequency ablation and photodynamic therapy in patients with advanced perihilar cholangiocarcinomas. (BMC Gastroenterol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1186/s12876-026-05557-z",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "adf5890d0f",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Self-expandable metallic versus plastic biliary stents in malignant biliary obstruction: A systematic review and meta-analysis. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.e16248",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "c889ea1b7c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Clinical Outcomes and Complications of Endoscopic Biliary Stenting for Malignant Distal Biliary Obstruction in Pancreatic Cancer: A Systematic Review (Journal of Clinical Medicine): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/jcm15083126",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "9a962ecaec",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-biliair",
-   "wat": "Feasibility of a Fully Covered Self-Expandable Metal Stent with a Central Waist and a Long Removal String for Management of Malignant Distal Biliary Obstruction: A Multicenter Prospective Pilot Study (Journal of Clinical Medicine): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/jcm15145612",
-   "raakt": [],
    "lijkt_op": null
   },
   {
@@ -4491,13 +4367,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "4784974bb1",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "cca-biliair",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "57564e3360",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -4807,96 +4676,6 @@
    "wat": "Samenvatting van 'Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable in': ['15.2', '16.3', '6.1'] (van 6) niet in het abstract.",
    "veld": "latest[3]",
    "url": "https://doi.org/10.1080/17474124.2022.2021067"
-  },
-  {
-   "id": "ee79e13ca9",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Impact of endobiliary radiofrequency ablation on biliary drainage in patients with maligna': ['0.18', '0.6', '0.72', '0389', '86'] (van 15) niet in het abstract.",
-   "veld": "core[6]",
-   "url": "https://doi.org/10.1016/j.gie.2022.05.022"
-  },
-  {
-   "id": "defc6c64c5",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Endoscopic radiofrequency ablation plus plastic stent placement versus stent placement alo': ['0351', '0488', '0678', '161'] (van 8) niet in het abstract.",
-   "veld": "core[10]",
-   "url": "https://doi.org/10.1016/j.gie.2020.12.016"
-  },
-  {
-   "id": "bb85aad8ae",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'No Advantage of Expanded Polytetrafluoroethylene and Fluorinated Ethylene Propylene-Covere': ['0.1', '0.2', '0.5', '0.6', '0.7'] (van 19) niet in het abstract.",
-   "veld": "core[12]",
-   "url": "https://doi.org/10.1016/j.jvir.2019.07.013"
-  },
-  {
-   "id": "720f1d1b3e",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Similar Efficacies of Endoscopic Ultrasound-guided Transmural and Percutaneous Drainage fo': ['0.02', '0022', '66'] (van 14) niet in het abstract.",
-   "veld": "core[13]",
-   "url": "https://doi.org/10.1016/j.cgh.2015.12.032"
-  },
-  {
-   "id": "de2592425d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Percutaneous self-expanding metal stents versus endoscopic polyethylene endoprostheses for': ['0.02', '0.03', '0.09', '0.29', '0.83'] (van 19) niet in het abstract.",
-   "veld": "core[16]",
-   "url": "https://doi.org/10.1148/radiol.2243011517"
-  },
-  {
-   "id": "fe1b487d0b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Percutaneous transhepatic cholangioscopy for complex biliary lesions: multicenter real-wor': ['13', '19.8'] (van 18) niet in het abstract.",
-   "veld": "latest[3]",
-   "url": "https://link.springer.com/article/10.1007/s44343-026-00045-3"
-  },
-  {
-   "id": "129bd67793",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Endoscopic Versus Percutaneous Preoperative Biliary Drainage in Patients With Klatskin Tum': ['0.00001', '0.0001', '0.0004', '0.06', '0.16', '0010'] (van 19) niet in het abstract.",
-   "veld": "latest[12]",
-   "url": "https://doi.org/10.1177/1553350620911291"
-  },
-  {
-   "id": "f4bf6c2ed0",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Verification of the oncologic inferiority of percutaneous biliary drainage to endoscopic d': ['0011', '0018', '0019', '0413'] (van 10) niet in het abstract.",
-   "veld": "latest[14]",
-   "url": "https://doi.org/10.1016/j.surg.2016.08.008"
-  },
-  {
-   "id": "d7eb8b20d0",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Comparing Outcomes Following Endoscopic Ultrasound-Guided Biliary Drainage Versus Percutan': ['0.02', '0.24', '0.71'] (van 17) niet in het abstract.",
-   "veld": "latest[15]",
-   "url": "https://doi.org/10.1089/lap.2021.0587"
-  },
-  {
-   "id": "57cff87db4",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-biliair",
-   "wat": "Samenvatting van 'Comparative Study of Percutaneous Transhepatic Biliary Stent Placement with or without Iod': ['27', '28'] (van 10) niet in het abstract.",
-   "veld": "latest[17]",
-   "url": "https://doi.org/10.1016/j.jvir.2016.11.038"
   },
   {
    "id": "b0e6c99f00",
