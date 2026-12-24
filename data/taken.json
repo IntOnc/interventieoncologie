@@ -2,24 +2,24 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 605,
+  "totaal": 594,
   "per_prioriteit": {
    "1": 5,
-   "2": 426,
-   "3": 174
+   "2": 417,
+   "3": 172
   },
   "per_soort": {
-   "kandidaat": 147,
-   "nieuwe_publicatie": 201,
+   "kandidaat": 146,
+   "nieuwe_publicatie": 198,
    "richtlijn_gewijzigd": 1,
-   "getal_herleiden": 198,
+   "getal_herleiden": 193,
    "nl_en_verschil": 9,
    "trial_status": 1,
-   "belasting_invullen": 33,
+   "belasting_invullen": 32,
    "bron_koppelen": 9,
    "getal_toevoegen": 2,
    "link_kapot": 2,
-   "verouderd": 2
+   "verouderd": 1
   }
  },
  "taken": [
@@ -107,56 +107,6 @@
    "veld": "results[4]",
    "url": "https://doi.org/10.1007/s00259-026-07933-z",
    "uitkomst": "4e49f94620"
-  },
-  {
-   "id": "21ed820bac",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['50', '73', '78', '84.5', '86'] staat niet in het abstract van 'Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
-   "uitkomst": "7835d5a80a"
-  },
-  {
-   "id": "0087a2a871",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['87.5', '96.7'] staat niet in het abstract van 'Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1007/s00270-022-03091-5",
-   "uitkomst": "c90a034eb0"
-  },
-  {
-   "id": "d80c8093b8",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['22', '4.2'] staat niet in het abstract van 'Sporadic Desmoid Tumours: Systematic Review with Reflection on the Role of Cryoablation'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1007/s00270-022-03091-5",
-   "uitkomst": "1b980f8a01"
-  },
-  {
-   "id": "3471b064d9",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "desmoid-cryo",
-   "wat": "Resultaatregel: ['25'] staat niet in het abstract van 'Prognostic Factors for Local Recurrence after Cryoablation of Desmoid Tumors'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37182669/",
-   "uitkomst": "006d009d53"
-  },
-  {
-   "id": "4910013de7",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ect",
-   "wat": "Resultaatregel: ['70', '85', '987'] staat niet in het abstract van 'Electrochemotherapy for the palliative management of cutaneous metastases: A systematic re'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1016/j.ejso.2019.07.003",
-   "uitkomst": "c6cfd7222c"
   },
   {
    "id": "4e8387c8e5",
@@ -1103,14 +1053,6 @@
    "kaart": "ect",
    "wat": "Electrochemotherapy for disseminated superficial metastases from malignant melanoma (British journal of surgery, 2012): verbonden met 7 site-publicaties.",
    "doi": "10.1002/bjs.8749"
-  },
-  {
-   "id": "1ade77767b",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "ect-wervel",
-   "wat": "Interventional radiology in bone metastases: Current concepts and perspectives (Joint Bone Spine, 2026): verbonden met 8 site-publicaties.",
-   "doi": "10.1016/j.jbspin.2026.106076"
   },
   {
    "id": "ea27f86459",
@@ -2628,53 +2570,6 @@
    "doi": "10.3390/curroncol33060344",
    "raakt": [
     "Impact of electrochemotherapy in metastatic cutaneous melanoma: a cont"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "6b0c0996f4",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect-wervel",
-   "wat": "Interventional radiology in bone metastases: Current concepts and perspectives. (Joint Bone Spine): citeert 7 publicaties van de site.",
-   "doi": "10.1016/j.jbspin.2026.106076",
-   "raakt": [
-    "Cryoablation for Palliation of Painful Bone Metastases: The MOTION Mul",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Phase II Tr",
-    "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
-    "Percutaneous Fixation with Internal Cemented Screws for Iliac Lytic Bo",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Narrative R"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "6e78f6d689",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect-wervel",
-   "wat": "Feasibility of bone-targeted electrochemotherapy for palliation of bone tumors in dogs and cats. (J Am Vet Med Assoc): citeert 4 publicaties van de site.",
-   "doi": "10.2460/javma.26.06.0439",
-   "raakt": [
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Systematic ",
-    "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
-    "Electrochemotherapy of spinal metastasis using transpedicular approach"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "1a2437dff6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect-wervel",
-   "wat": "Locoregional Treatment of Bone Metastases in a Lung Cancer Patient: A Case Report Using Multiple Techniques: Electrochemotherapy, Cryoablation, and Cementoplasty. (Reports (MDPI)): citeert 7 publicaties van de site.",
-   "doi": "10.3390/reports9020172",
-   "raakt": [
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Phase II Tr",
-    "Operating procedures for electrochemotherapy in bone metastases: Resul",
-    "Percutaneous Image-Guided Electrochemotherapy of Spine Metastases: Ini",
-    "Electrochemotherapy in metastatic epidural spinal cord compression: a "
    ],
    "lijkt_op": null
   },
@@ -4651,13 +4546,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "00a20fbade",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "ect-wervel",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "c6f77717f9",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -6055,13 +5943,6 @@
    "soort": "verouderd",
    "kaart": "ect",
    "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
-  },
-  {
-   "id": "14ea2e1ecc",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "ect-wervel",
-   "wat": "Nieuwste publicatie is 15 maanden oud (202509)."
   }
  ]
 }
