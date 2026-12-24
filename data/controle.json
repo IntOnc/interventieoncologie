@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2067,
+  "paren": 2072,
   "nl_en_verschil": 24,
-  "publicaties": 1196,
-  "getallen_samenvatting": 11907,
-  "niet_herleid_samenvatting": 874,
-  "zonder_abstract": 162,
+  "publicaties": 1201,
+  "getallen_samenvatting": 11905,
+  "niet_herleid_samenvatting": 872,
+  "zonder_abstract": 167,
   "regels": 219,
   "regels_niet_herleid": 117,
   "regels_bron_onbekend": 11,
@@ -3639,19 +3639,6 @@
    "van": 21
   },
   {
-   "soort": "samenvatting_getal",
-   "kaart": "gastrostomie",
-   "veld": "latest[0]",
-   "titel": "Short- and Long-Term Outcomes and Catheter Durability After Venting Percutaneous Transesop",
-   "url": "https://journals.sagepub.com/doi/10.1177/08465371261437627",
-   "niet_in_abstract": [
-    "100",
-    "41",
-    "91.1"
-   ],
-   "van": 11
-  },
-  {
    "soort": "regel_zonder_bron",
    "kaart": "gastrostomie",
    "veld": "results[1]",
@@ -3662,14 +3649,13 @@
    "soort": "regel_getal",
    "kaart": "gastrostomie",
    "veld": "results[3]",
-   "id": "db80be147a",
-   "bron": "Palliative Venting Gastrostomy in Patients with Malignant Bowel Obstruction and Ascites",
-   "url": "https://link.springer.com/article/10.1245/s10434-012-2643-5",
+   "id": "33745673cd",
+   "bron": "Palliative gastrostomy in the setting of voluminous ascites",
+   "url": "https://doi.org/10.1089/jpm.2013.0397",
    "niet_in_abstract": [
-    "68",
-    "69"
+    "94.8"
    ],
-   "tekst": "Ascites: primair technisch succes 72% en secundair 77,4%, complicaties 13,9% (majeur 9,7%) en mediane overleving 28,5 dagen (Shaw et al., Ann Surg Oncol 2013); na drainage van volumineuze ascites func"
+   "tekst": "Ascites: primair technisch succes 72% en secundair 77,4%, complicaties 13,9% (majeur 9,7%) en mediane overleving 28,5 dagen (Shaw et al., Ann Surg Oncol 2013); later 94,8% (182 van 192; Litwin et al.,"
   },
   {
    "soort": "regel_getal",
