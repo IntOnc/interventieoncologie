@@ -3,6 +3,46 @@
  "regels": [
   {
    "datum": "2026-12-24",
+   "kaart": "vertebroplastiek",
+   "kort": "Vertebroplastiek",
+   "type": "tekst",
+   "wat": "Cementaugmentatie (vertebroplastiek / kyfoplastiek) bij wervelmetastasen",
+   "velden": [
+    "crit"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Is balloon kyphoplasty safe and effective for cancer-related vertebral compression fractures with posterior vertebral body wall defects?",
+     "bron": "https://doi.org/10.1002/jso.24222"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Pijnlijke wervelmetastase of myeloomlokalisatie met mechanische, axiale pijn door inzakking van het wervellichaam die niet reageert op gangbare pijnstillers (richtlijn Wervelmetastasen 2026). • Stabiele fractuur met minder dan 80% hoogteverlies en een intacte achterwand, zonder stenose of neurologische uitval: daar oordeelde NASS cementaugmentatie het vaakst passend (Cho et al., Spine J 2025). Een achterwandfractuur is volgens de Deense richtlijn geen contra-indicatie, wel een reden om het cement extra voorzichtig in te spuiten (Rousing et al., Eur Spine J 2020). • Bespreking in een MDO met radiotherapie en chirurgie, ook over de volgorde: bestraling vóór de cementaugmentatie ging samen met minder locoregionaal recidief (Jomy et al., J Neurosurg Spine 2026).",
+      "en": "Painful vertebral metastasis or myeloma lesion with mechanical, axial pain from vertebral body collapse that does not respond to standard analgesics (Spinal Metastases guideline 2026). • Stable fracture with less than 80% height loss and an intact posterior wall, without stenosis or neurological deficit: where NASS most often rated cement augmentation appropriate (Cho et al., Spine J 2025). According to the Danish guideline a posterior wall fracture is not a contraindication, but a reason to inject the cement with extra care (Rousing et al., Eur Spine J 2020). • Discussion in an MDT with radiotherapy and surgery, including the sequence: radiotherapy before cement augmentation was associated with less locoregional recurrence (Jomy et al., J Neurosurg Spine 2026)."
+     },
+     "nieuw": {
+      "nl": "Pijnlijke wervelmetastase of myeloomlokalisatie met mechanische, axiale pijn door inzakking van het wervellichaam die niet reageert op gangbare pijnstillers (richtlijn Wervelmetastasen 2026). • Stabiele fractuur met minder dan 80% hoogteverlies en een intacte achterwand, zonder stenose of neurologische uitval: daar oordeelde NASS cementaugmentatie het vaakst passend (Cho et al., Spine J 2025). Een achterwandfractuur is volgens de Deense richtlijn geen contra-indicatie, wel een reden om het cement extra voorzichtig in te spuiten (Rousing et al., Eur Spine J 2020). In een retrospectieve serie van 158 patiënten daalde de pijn na ballonkyfoplastiek met en zonder achterwanddefect vergelijkbaar (van 7,5 naar 3,6 en van 7,3 naar 3,3), met meer cementlekkage bij een defect (31% versus 20%) (Molloy et al., J Surg Oncol 2016). • Bespreking in een MDO met radiotherapie en chirurgie, ook over de volgorde: bestraling vóór de cementaugmentatie ging samen met minder locoregionaal recidief (Jomy et al., J Neurosurg Spine 2026).",
+      "en": "Painful vertebral metastasis or myeloma lesion with mechanical, axial pain from vertebral body collapse that does not respond to standard analgesics (Spinal Metastases guideline 2026). • Stable fracture with less than 80% height loss and an intact posterior wall, without stenosis or neurological deficit: where NASS most often rated cement augmentation appropriate (Cho et al., Spine J 2025). According to the Danish guideline a posterior wall fracture is not a contraindication, but a reason to inject the cement with extra care (Rousing et al., Eur Spine J 2020). In a retrospective series of 158 patients, pain after balloon kyphoplasty fell similarly with and without a posterior wall defect (from 7.5 to 3.6 and from 7.3 to 3.3), with more cement leakage when a defect was present (31% versus 20%) (Molloy et al., J Surg Oncol 2016). • Discussion in an MDT with radiotherapy and surgery, including the sequence: radiotherapy before cement augmentation was associated with less locoregional recurrence (Jomy et al., J Neurosurg Spine 2026)."
+     }
+    }
+   ],
+   "reden": "Archiefronde 2026-12-24, grensgevallen 2008-2016: 60 beoordeeld, kyfoplastiek bij achterwanddefect (Molloy 2016) op vertebroplastiek, geschiktheidsregel achterwand aangevuld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "vertebroplastiek",
+   "kort": "Vertebroplastiek",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Is balloon kyphoplasty safe and effective for cancer-related vertebral compression fractures with posterior vertebral body wall defects?",
+   "bron": "https://doi.org/10.1002/jso.24222",
+   "reden": "Archiefronde 2026-12-24, grensgevallen 2008-2016: 60 beoordeeld, kyfoplastiek bij achterwanddefect (Molloy 2016) op vertebroplastiek, geschiktheidsregel achterwand aangevuld (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
    "kaart": "hcc-ablatie",
    "kort": "Ablatie HCC",
    "type": "toegevoegd",
@@ -7253,26 +7293,6 @@
      }
     }
    ],
-   "reden": "Archiefronde hcc-tare (run 4, werker 4): 40 items uit 2023 tot 2021 beoordeeld, 6 opgenomen (RASER, meta-analyse RCT Lemieux, SARAH kwaliteit van leven, netwerkmeta Vogel, kosten-utiliteit SARAH, HEPAR Primary), 3 tekstwijzigingen in beide talen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Safety and Efficacy of 166Ho Radioembolization in Hepatocellular Carcinoma: The HEPAR Primary Study",
-   "bron": "https://doi.org/10.2967/jnumed.122.263823",
-   "reden": "Archiefronde hcc-tare (run 4, werker 4): 40 items uit 2023 tot 2021 beoordeeld, 6 opgenomen (RASER, meta-analyse RCT Lemieux, SARAH kwaliteit van leven, netwerkmeta Vogel, kosten-utiliteit SARAH, HEPAR Primary), 3 tekstwijzigingen in beide talen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Cost-Utility Analysis of Transarterial Radioembolization With Yttrium-90 Resin Microspheres Compared With Sorafenib in Locally Advanced and Inoperable Hepatocellular Carcinoma",
-   "bron": "https://doi.org/10.1016/j.clinthera.2021.04.018",
    "reden": "Archiefronde hcc-tare (run 4, werker 4): 40 items uit 2023 tot 2021 beoordeeld, 6 opgenomen (RASER, meta-analyse RCT Lemieux, SARAH kwaliteit van leven, netwerkmeta Vogel, kosten-utiliteit SARAH, HEPAR Primary), 3 tekstwijzigingen in beide talen (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
