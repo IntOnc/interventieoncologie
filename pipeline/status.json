@@ -40,48 +40,48 @@
    "venster_tot": "2026-12-31",
    "bekeken": 320,
    "beoordeeld": 320,
-   "opgenomen": 13,
-   "gezien_archief": 122,
-   "afgewezen": 185,
+   "opgenomen": 16,
+   "gezien_archief": 134,
+   "afgewezen": 168,
    "uitgesteld": 0,
-   "wacht_op_index": 0,
-   "tekstwijzigingen": 9,
-   "open_niveau_A": 961,
+   "wacht_op_index": 1,
+   "tekstwijzigingen": 15,
+   "open_niveau_A": 865,
    "open_niveau_A_per_kaart": {
-    "hcc-tace": 598,
-    "hcc-ablatie": 363
+    "hcc-tace": 541,
+    "hcc-ablatie": 324
    },
-   "open_grensgevallen": 13235,
+   "open_grensgevallen": 12927,
    "werkers": [
     {
      "werker": 1,
-     "kaart": "hcc-tace (2018, 2017, 2016 af; 11 uit 2015)",
+     "kaart": "hcc-tace (40 uit 2015; 2015 nog deels open)",
      "beoordeeld": 40,
-     "opgenomen": 1,
-     "gezien_archief": 26,
-     "afgewezen": 13,
+     "opgenomen": 2,
+     "gezien_archief": 21,
+     "afgewezen": 17,
      "uitgesteld": 0,
      "wacht_op_index": 0,
-     "tekstwijzigingen": 2
+     "tekstwijzigingen": 1
     },
     {
      "werker": 2,
-     "kaart": "hcc-ablatie (40 uit 2013, 7 open in 2013)",
+     "kaart": "hcc-ablatie (2013 en 33 uit 2012)",
      "beoordeeld": 40,
-     "opgenomen": 1,
-     "gezien_archief": 17,
-     "afgewezen": 22,
+     "opgenomen": 2,
+     "gezien_archief": 16,
+     "afgewezen": 20,
      "uitgesteld": 0,
-     "wacht_op_index": 0,
-     "tekstwijzigingen": 0
+     "wacht_op_index": 1,
+     "tekstwijzigingen": 1
     },
     {
      "werker": 3,
      "kaart": "grensgevallen 2022-2026",
      "beoordeeld": 60,
-     "opgenomen": 2,
-     "gezien_archief": 18,
-     "afgewezen": 40,
+     "opgenomen": 4,
+     "gezien_archief": 34,
+     "afgewezen": 22,
      "uitgesteld": 0,
      "wacht_op_index": 0,
      "tekstwijzigingen": 4
@@ -90,37 +90,37 @@
      "werker": 4,
      "kaart": "grensgevallen 2017-2021",
      "beoordeeld": 60,
-     "opgenomen": 3,
-     "gezien_archief": 18,
-     "afgewezen": 39,
+     "opgenomen": 4,
+     "gezien_archief": 20,
+     "afgewezen": 36,
      "uitgesteld": 0,
      "wacht_op_index": 0,
-     "tekstwijzigingen": 0
+     "tekstwijzigingen": 4
     },
     {
      "werker": 5,
      "kaart": "grensgevallen 2008-2016",
      "beoordeeld": 60,
-     "opgenomen": 3,
-     "gezien_archief": 22,
-     "afgewezen": 35,
+     "opgenomen": 2,
+     "gezien_archief": 26,
+     "afgewezen": 32,
      "uitgesteld": 0,
      "wacht_op_index": 0,
-     "tekstwijzigingen": 1
+     "tekstwijzigingen": 2
     },
     {
      "werker": 6,
      "kaart": "grensgevallen 1996-2007",
      "beoordeeld": 60,
-     "opgenomen": 3,
-     "gezien_archief": 21,
-     "afgewezen": 36,
+     "opgenomen": 2,
+     "gezien_archief": 17,
+     "afgewezen": 41,
      "uitgesteld": 0,
      "wacht_op_index": 0,
-     "tekstwijzigingen": 2
+     "tekstwijzigingen": 3
     }
    ],
-   "toelichting": "Zes werkers parallel (run 06:00). Geen conflicten; enkele pushes eerst geweigerd door gelijktijdige commits en daarna geslaagd. Signalering: Moore JVIR 2015 (cryoablatie NSCLC) PFS en recidief in abstract strijdig, nalezen in volledige tekst; long-ablatie KRAS-regel staat in results maar niet in res_groepen."
+   "toelichting": "Zes werkers parallel (run 07:00). Geen conflicten; meerdere pushes eerst geweigerd door gelijktijdige commits en daarna geslaagd. Crossref, OpenAlex en PubMed niet bereikbaar (proxy 403): bij de 16 opnames ontbreken volledige auteurs, instituten en publicatiemaand (sorteersleutel JJJJ01). Sahara CVIR 2012 (RCT TACE, doi 10.1007/s00270-012-0352-x) bewust open gelaten voor hcc-tace. Werker 5 trok een dubbele opname (McMenomy JVIR 2013) terug na samenvoegen. Signalering: vgl_sam tace+chirurgie|chirurgie op hcc-tace te lang, inkorten; long-ablatie definitie majeure complicaties (drain) uiteenlopend; grens.json bevat dubbele records onder twee jaren (epub/druk); open_grensgevallen nu uniek geteld op doi/pmid."
   },
   "paginamodel": {
    "datum": "2026-12-20",
