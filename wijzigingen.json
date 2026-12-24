@@ -3,6 +3,110 @@
  "regels": [
   {
    "datum": "2026-12-24",
+   "kaart": "gastrostomie",
+   "kort": "Gastrostomie",
+   "type": "tekst",
+   "wat": "Percutane radiologische gastrostomie bij kankerpatiënten",
+   "velden": [
+    "crit",
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Percutaneous endoscopic versus radiologic gastrostomy for enteral feeding: a retrospective analysis on outcomes and complications",
+     "bron": "https://doi.org/10.1055/a-0953-1524"
+    },
+    {
+     "wat": "Early initiation of enteral feeding in cancer patients after outpatient percutaneous fluoroscopy-guided gastrostomy catheter placement",
+     "bron": "https://doi.org/10.1016/j.jvir.2013.11.033"
+    },
+    {
+     "wat": "Push versus pull gastrostomy in cancer patients: A single center retrospective analysis of complications and technical success rates",
+     "bron": "https://doi.org/10.1016/j.diii.2018.04.005"
+    },
+    {
+     "wat": "Safety and efficacy of percutaneous transabdominal and transesophageal decompression gastric catheters for palliation of malignant bowel obstruction",
+     "bron": "https://doi.org/10.1007/s00261-021-03115-7"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Voeding bij hoofd-hals- of oesofaguscarcinoom, vooral als de tumor endoscopische passage verhindert; bij oesofaguscarcinoom lukte plaatsing bij 96,3% (Tessier et al., Surg Endosc 2012). • Ontlasting bij maligne darmobstructie zonder chirurgische optie, om misselijkheid en braken te verlichten en een neusmaagsonde te vermijden (Thampy et al., J Palliat Care 2020). • Ascites is geen absolute contra-indicatie als die vooraf wordt gedraineerd; het primaire technisch succes was dan 72% (Shaw et al., Ann Surg Oncol 2013). Zonder venster door de buikwand: de transoesofageale route (Páez-Carpio et al., Can Assoc Radiol J 2026).",
+      "en": "Feeding in head and neck or oesophageal cancer, especially when the tumour prevents endoscopic passage; in oesophageal cancer placement succeeded in 96.3% (Tessier et al., Surg Endosc 2012). • Venting in malignant bowel obstruction without a surgical option, to relieve nausea and vomiting and avoid a nasogastric tube (Thampy et al., J Palliat Care 2020). • Ascites is not an absolute contraindication if drained beforehand; primary technical success was then 72% (Shaw et al., Ann Surg Oncol 2013). Without a window through the abdominal wall: the transoesophageal route (Páez-Carpio et al., Can Assoc Radiol J 2026)."
+     },
+     "nieuw": {
+      "nl": "Voeding bij hoofd-hals- of oesofaguscarcinoom, vooral als de tumor endoscopische passage verhindert; bij oesofaguscarcinoom lukte plaatsing bij 96,3% (Tessier et al., Surg Endosc 2012). • Ontlasting bij maligne darmobstructie zonder chirurgische optie, om misselijkheid en braken te verlichten en een neusmaagsonde te vermijden (Thampy et al., J Palliat Care 2020). • Ascites is geen absolute contra-indicatie als die vooraf wordt gedraineerd; het technisch succes was dan 72% tot 94,8% (Shaw et al., Ann Surg Oncol 2013; Litwin et al., Abdom Radiol 2021). Zonder venster door de buikwand: de transoesofageale route (Páez-Carpio et al., Can Assoc Radiol J 2026).",
+      "en": "Feeding in head and neck or oesophageal cancer, especially when the tumour prevents endoscopic passage; in oesophageal cancer placement succeeded in 96.3% (Tessier et al., Surg Endosc 2012). • Venting in malignant bowel obstruction without a surgical option, to relieve nausea and vomiting and avoid a nasogastric tube (Thampy et al., J Palliat Care 2020). • Ascites is not an absolute contraindication if drained beforehand; technical success was then 72% to 94.8% (Shaw et al., Ann Surg Oncol 2013; Litwin et al., Abdom Radiol 2021). Without a window through the abdominal wall: the transoesophageal route (Páez-Carpio et al., Can Assoc Radiol J 2026)."
+     }
+    },
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Oesofaguscarcinoom: radiologische plaatsing lukte bij 259 van 269 patiënten (96,3%), met majeure morbiditeit 3,8% en geen aan de gastrostomie gerelateerde sterfte binnen 60 dagen (Tessier et al., Surg Endosc 2012). • Stomametastasen bij tumoren van de bovenste lucht- en voedselweg: gepoold 0,5% (95% BI 0,4-0,7) over 121 studies, 0,29% na de push- tegen 0,56% na de pull-techniek (Gastrointest Endosc 2020). • Ontlasting bij maligne darmobstructie: plaatsing geslaagd bij de eerste poging bij 91% en minder misselijkheid en braken bij 92% (25 studies, 1194 patiënten; Thampy et al., J Palliat Care 2020). • Ascites: primair technisch succes 72% en secundair 77,4%, complicaties 13,9% (majeur 9,7%) en mediane overleving 28,5 dagen (Shaw et al., Ann Surg Oncol 2013); na drainage van volumineuze ascites functioneerde de sonde bij 68 van 69 patiënten (J Palliat Med 2014). • Transoesofageale route (PTEG): technisch succes 47 van 47 en klinisch succes binnen 72 uur bij 90,9% (Páez-Carpio et al., Can Assoc Radiol J 2026); in een prospectieve fase II-studie effectief bij 30 van 33 (JVIR 2013). • Techniek: gastropexie verlengde de ingreep (11,4 tegen 6,79 minuten) zonder verschil in pijn, met minor complicaties 20% tegen 31% (p=0,330; Patel et al., Cardiovasc Intervent Radiol 2021). Een pigtailsonde gaf minder sedatie en doorlichting dan een perorale sonde (Bernstein et al., JVIR 2015).",
+      "en": "Oesophageal cancer: radiological placement succeeded in 259 of 269 patients (96.3%), with major morbidity 3.8% and no gastrostomy-related mortality within 60 days (Tessier et al., Surg Endosc 2012). • Stomal metastasis in upper aerodigestive tract tumours: pooled 0.5% (95% CI 0.4-0.7) across 121 studies, 0.29% after the push versus 0.56% after the pull technique (Gastrointest Endosc 2020). • Venting in malignant bowel obstruction: successful placement at first attempt in 91% and less nausea and vomiting in 92% (25 studies, 1194 patients; Thampy et al., J Palliat Care 2020). • Ascites: primary technical success 72% and secondary 77.4%, complications 13.9% (major 9.7%) and median survival 28.5 days (Shaw et al., Ann Surg Oncol 2013); after drainage of voluminous ascites the tube functioned in 68 of 69 patients (J Palliat Med 2014). • Transoesophageal route (PTEG): technical success 47 of 47 and clinical success within 72 hours in 90.9% (Páez-Carpio et al., Can Assoc Radiol J 2026); in a prospective phase II study effective in 30 of 33 (JVIR 2013). • Technique: gastropexy lengthened the procedure (11.4 versus 6.79 minutes) without a difference in pain, with minor complications 20% versus 31% (p=0.330; Patel et al., Cardiovasc Intervent Radiol 2021). A pigtail tube needed less sedation and fluoroscopy than a peroral tube (Bernstein et al., JVIR 2015)."
+     },
+     "nieuw": {
+      "nl": "Oesofaguscarcinoom: radiologische plaatsing lukte bij 259 van 269 patiënten (96,3%), met majeure morbiditeit 3,8% en geen aan de gastrostomie gerelateerde sterfte binnen 60 dagen (Tessier et al., Surg Endosc 2012). • Stomametastasen bij tumoren van de bovenste lucht- en voedselweg: gepoold 0,5% (95% BI 0,4-0,7) over 121 studies, 0,29% na de push- tegen 0,56% na de pull-techniek (Gastrointest Endosc 2020). • Ontlasting bij maligne darmobstructie: plaatsing geslaagd bij de eerste poging bij 91% en minder misselijkheid en braken bij 92% (25 studies, 1194 patiënten; Thampy et al., J Palliat Care 2020). • Ascites: primair technisch succes 72% en secundair 77,4%, complicaties 13,9% (majeur 9,7%) en mediane overleving 28,5 dagen (Shaw et al., Ann Surg Oncol 2013); later 94,8% (182 van 192; Litwin et al., Abdom Radiol 2021); na drainage van volumineuze ascites functioneerde de sonde bij 68 van 69 patiënten (O'Connor et al., J Palliat Med 2014). • Transoesofageale route (PTEG): technisch succes 47 van 47 en klinisch succes binnen 72 uur bij 90,9% (Páez-Carpio et al., Can Assoc Radiol J 2026); in een prospectieve fase II-studie effectief bij 30 van 33 (JVIR 2013). • Techniek: gastropexie verlengde de ingreep (11,4 tegen 6,79 minuten) zonder verschil in pijn, met minor complicaties 20% tegen 31% (p=0,330; Patel et al., Cardiovasc Intervent Radiol 2021). Een pigtailsonde gaf minder sedatie en doorlichting dan een perorale sonde (Bernstein et al., JVIR 2015).",
+      "en": "Oesophageal cancer: radiological placement succeeded in 259 of 269 patients (96.3%), with major morbidity 3.8% and no gastrostomy-related mortality within 60 days (Tessier et al., Surg Endosc 2012). • Stomal metastasis in upper aerodigestive tract tumours: pooled 0.5% (95% CI 0.4-0.7) across 121 studies, 0.29% after the push versus 0.56% after the pull technique (Gastrointest Endosc 2020). • Venting in malignant bowel obstruction: successful placement at first attempt in 91% and less nausea and vomiting in 92% (25 studies, 1194 patients; Thampy et al., J Palliat Care 2020). • Ascites: primary technical success 72% and secondary 77.4%, complications 13.9% (major 9.7%) and median survival 28.5 days (Shaw et al., Ann Surg Oncol 2013); later 94.8% (182 of 192; Litwin et al., Abdom Radiol 2021); after drainage of voluminous ascites the tube functioned in 68 of 69 patients (O'Connor et al., J Palliat Med 2014). • Transoesophageal route (PTEG): technical success 47 of 47 and clinical success within 72 hours in 90.9% (Páez-Carpio et al., Can Assoc Radiol J 2026); in a prospective phase II study effective in 30 of 33 (JVIR 2013). • Technique: gastropexy lengthened the procedure (11.4 versus 6.79 minutes) without a difference in pain, with minor complications 20% versus 31% (p=0.330; Patel et al., Cardiovasc Intervent Radiol 2021). A pigtail tube needed less sedation and fluoroscopy than a peroral tube (Bernstein et al., JVIR 2015)."
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24 (tweede run), gastrostomie: vijf publicaties (Strijbos 2019, Sabir 2014, Currie 2018, Litwin 2021, Nakama 2024), technisch succes bij ascites bijgewerkt, voordelen en vgl_res gecureerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "gastrostomie",
+   "kort": "Gastrostomie",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Patient characteristics and procedural and safety outcomes of percutaneous transesophageal gastro-tubing: A nationwide database study in Japan",
+   "bron": "https://doi.org/10.1016/j.surg.2023.09.035",
+   "reden": "Kaartenronde 2026-12-24 (tweede run), gastrostomie: vijf publicaties (Strijbos 2019, Sabir 2014, Currie 2018, Litwin 2021, Nakama 2024), technisch succes bij ascites bijgewerkt, voordelen en vgl_res gecureerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "gastrostomie",
+   "kort": "Gastrostomie",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Safety and efficacy of percutaneous transabdominal and transesophageal decompression gastric catheters for palliation of malignant bowel obstruction",
+   "bron": "https://doi.org/10.1007/s00261-021-03115-7",
+   "reden": "Kaartenronde 2026-12-24 (tweede run), gastrostomie: vijf publicaties (Strijbos 2019, Sabir 2014, Currie 2018, Litwin 2021, Nakama 2024), technisch succes bij ascites bijgewerkt, voordelen en vgl_res gecureerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "gastrostomie",
+   "kort": "Gastrostomie",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Push versus pull gastrostomy in cancer patients: A single center retrospective analysis of complications and technical success rates",
+   "bron": "https://doi.org/10.1016/j.diii.2018.04.005",
+   "reden": "Kaartenronde 2026-12-24 (tweede run), gastrostomie: vijf publicaties (Strijbos 2019, Sabir 2014, Currie 2018, Litwin 2021, Nakama 2024), technisch succes bij ascites bijgewerkt, voordelen en vgl_res gecureerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "gastrostomie",
+   "kort": "Gastrostomie",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Early initiation of enteral feeding in cancer patients after outpatient percutaneous fluoroscopy-guided gastrostomy catheter placement",
+   "bron": "https://doi.org/10.1016/j.jvir.2013.11.033",
+   "reden": "Kaartenronde 2026-12-24 (tweede run), gastrostomie: vijf publicaties (Strijbos 2019, Sabir 2014, Currie 2018, Litwin 2021, Nakama 2024), technisch succes bij ascites bijgewerkt, voordelen en vgl_res gecureerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "gastrostomie",
+   "kort": "Gastrostomie",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Percutaneous endoscopic versus radiologic gastrostomy for enteral feeding: a retrospective analysis on outcomes and complications",
+   "bron": "https://doi.org/10.1055/a-0953-1524",
+   "reden": "Kaartenronde 2026-12-24 (tweede run), gastrostomie: vijf publicaties (Strijbos 2019, Sabir 2014, Currie 2018, Litwin 2021, Nakama 2024), technisch succes bij ascites bijgewerkt, voordelen en vgl_res gecureerd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
    "kaart": "ect-wervel",
    "kort": "ECT wervel",
    "type": "tekst",
@@ -7226,99 +7330,6 @@
     }
    ],
    "reden": "Archiefronde effusie-drainage en thyroid-ablatie (run 4, werker 5): 40 items beoordeeld, 4 opgenomen (meta-analyse ATS van 5 RCT's getunnelde katheter tegen pleurodese, RCT ASAP drainagefrequentie, prospectief kwaliteit van leven peritoneale katheter, MWA tegen resectie bij solitair T1N0M0 Radiology 2022), 5 tekstwijzigingen in results en lim, bewijskracht AMPLE gecorrigeerd (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "thyroid-ablatie",
-   "kort": "Ablatie schildklier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Microwave Ablation versus Surgical Resection for Solitary T1N0M0 Papillary Thyroid Carcinoma",
-   "bron": "https://pubs.rsna.org/doi/10.1148/radiol.212313",
-   "reden": "Archiefronde effusie-drainage en thyroid-ablatie (run 4, werker 5): 40 items beoordeeld, 4 opgenomen (meta-analyse ATS van 5 RCT's getunnelde katheter tegen pleurodese, RCT ASAP drainagefrequentie, prospectief kwaliteit van leven peritoneale katheter, MWA tegen resectie bij solitair T1N0M0 Radiology 2022), 5 tekstwijzigingen in results en lim, bewijskracht AMPLE gecorrigeerd (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "tekst",
-   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
-   "velden": [
-    "results",
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab for high-risk hepatocellular carcinoma",
-     "bron": "https://doi.org/10.1016/j.jhep.2026.01.006"
-    },
-    {
-     "wat": "Ablative and non-surgical therapies for early and very early hepatocellular carcinoma: a systematic review and network meta-analysis",
-     "bron": "https://doi.org/10.3310/gk5221"
-    },
-    {
-     "wat": "Loco-regional therapies competing with radiofrequency ablation in potential indications for hepatocellular carcinoma: a network meta-analysis",
-     "bron": "https://doi.org/10.3350/cmh.2023.0131"
-    },
-    {
-     "wat": "Current use of percutaneous image-guided tumor ablation for the therapy of liver tumors: lessons learned from the registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (DeGIR) 2018-2022",
-     "bron": "https://doi.org/10.1007/s00330-023-10412-w"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Boven 3 cm en bij meerdere tumoren neemt lokaal recidief toe; dan resectie, TACE of een gecombineerde behandeling overwegen. • Perivasculaire of subcapsulaire ligging en het heat-sink-effect verlagen de effectiviteit. • HCC recidiveert vaak elders in de (cirrotische) lever; ablatie behandelt de lokale laesie, niet de onderliggende leverziekte. • Slechte visualisatie of een onbereikbare ligging kan ablatie ongeschikt maken. • Bij gedecompenseerde cirrose is levertransplantatie vaak passender.",
-      "en": "Above 3 cm and with multiple tumours local recurrence rises; consider resection, TACE or a combined treatment. • Perivascular or subcapsular location and the heat-sink effect reduce efficacy. • HCC often recurs elsewhere in the (cirrhotic) liver; ablation treats the local lesion, not the underlying liver disease. • Poor visualisation or an inaccessible location can make ablation unsuitable. • With decompensated cirrhosis, liver transplantation is often more appropriate."
-     },
-     "nieuw": {
-      "nl": "Boven 3 cm en bij meerdere tumoren neemt lokaal recidief toe; dan resectie, TACE of een gecombineerde behandeling overwegen. • Perivasculaire of subcapsulaire ligging en het heat-sink-effect verlagen de effectiviteit. • HCC recidiveert vaak elders in de (cirrotische) lever; ablatie behandelt de lokale laesie, niet de onderliggende leverziekte. Een adjuvante behandeling waarvan bewezen is dat ze dat recidief vermindert, ontbreekt: sorafenib verbeterde de recidiefvrije overleving niet (STORM) en het aanvankelijke voordeel van atezolizumab plus bevacizumab bleef bij langere follow-up niet behouden (IMbrave050). • Slechte visualisatie of een onbereikbare ligging kan ablatie ongeschikt maken. • Bij gedecompenseerde cirrose is levertransplantatie vaak passender.",
-      "en": "Above 3 cm and with multiple tumours local recurrence rises; consider resection, TACE or a combined treatment. • Perivascular or subcapsular location and the heat-sink effect reduce efficacy. • HCC often recurs elsewhere in the (cirrhotic) liver; ablation treats the local lesion, not the underlying liver disease. No adjuvant treatment has been shown to reduce that recurrence: sorafenib did not improve recurrence-free survival (STORM) and the initial benefit of atezolizumab plus bevacizumab was not sustained with longer follow-up (IMbrave050). • Poor visualisation or an inaccessible location can make ablation unsuitable. • With decompensated cirrhosis, liver transplantation is often more appropriate."
-     }
-    }
-   ],
-   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Comparison of Surgical Resection and Radiofrequency Ablation in Elderly Patients with Hepatocellular Carcinoma",
-   "bron": "https://doi.org/10.1007/s10620-023-08245-0",
-   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Current use of percutaneous image-guided tumor ablation for the therapy of liver tumors: lessons learned from the registry of the German Society for Interventional Radiology and Minimally Invasive Therapy (DeGIR) 2018-2022",
-   "bron": "https://doi.org/10.1007/s00330-023-10412-w",
-   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Loco-regional therapies competing with radiofrequency ablation in potential indications for hepatocellular carcinoma: a network meta-analysis",
-   "bron": "https://doi.org/10.3350/cmh.2023.0131",
-   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Ablative and non-surgical therapies for early and very early hepatocellular carcinoma: a systematic review and network meta-analysis",
-   "bron": "https://doi.org/10.3310/gk5221",
-   "reden": "Archief hcc-ablatie (r4w2): 41 items beoordeeld; IMbrave050-update, NIHR- en RCT-netwerkmeta's, DeGIR-register en Koreaans ouderencohort opgenomen; lim en veiligheidsregel bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
