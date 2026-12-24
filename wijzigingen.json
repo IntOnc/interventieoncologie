@@ -3,6 +3,46 @@
  "regels": [
   {
    "datum": "2026-12-24",
+   "kaart": "conduit-enkelj",
+   "kort": "Enkel-J Bricker",
+   "type": "tekst",
+   "wat": "Enkel-J via het conduit bij uretero-enterale strictuur na Bricker-deviatie",
+   "velden": [
+    "crit"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Radiological management of patients with urinary obstruction following urinary diversion procedures: technical factors, complications, long-term management and outcome. Experience with 378 procedures",
+     "bron": "https://doi.org/10.1111/j.1440-1673.2008.01953.x"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "crit",
+     "oud": {
+      "nl": "Uretero-enterale strictuur na cystectomie met ileumconduit, met hydronefrose en creatininestijging, pijn of urosepsis (Alago et al., AJR 2008). • Geen kandidaat voor reïmplantatie of geen wens daartoe, of als eerste stap bij een eerste episode obstructie op de anastomose (Tapping et al., JVIR 2014). • Voorkeur boven een blijvende nefrostomie: het uiteinde komt uit in de stomazak, zonder externe flankzak; de patiënt houdt wel een katheter met periodieke wissels.",
+      "en": "Ureteroenteric stricture after cystectomy with ileal conduit, with hydronephrosis and rising creatinine, pain or urosepsis (Alago et al., AJR 2008). • Not a candidate for reimplantation or not wishing it, or as a first step at a first episode of obstruction at the anastomosis (Tapping et al., JVIR 2014). • Preferred over a permanent nephrostomy: the hub exits into the stoma bag, without an external flank bag; the patient does keep a catheter with periodic exchanges."
+     },
+     "nieuw": {
+      "nl": "Uretero-enterale strictuur na cystectomie met ileumconduit, met hydronefrose en creatininestijging, pijn of urosepsis (Alago et al., AJR 2008). • Geen kandidaat voor reïmplantatie of geen wens daartoe, of als eerste stap bij een eerste episode obstructie op de anastomose (Tapping et al., JVIR 2014). • Alternatief voor een blijvende nefrostomie: het uiteinde komt uit in de stomazak, zonder externe flankzak (CIRSE-standaard, Ryan et al. 2026); de patiënt houdt wel een katheter met periodieke wissels. Een vergelijkende studie ontbreekt.",
+      "en": "Ureteroenteric stricture after cystectomy with ileal conduit, with hydronephrosis and rising creatinine, pain or urosepsis (Alago et al., AJR 2008). • Not a candidate for reimplantation or not wishing it, or as a first step at a first episode of obstruction at the anastomosis (Tapping et al., JVIR 2014). • An alternative to a permanent nephrostomy: the hub exits into the stoma bag, without an external flank bag (CIRSE standard, Ryan et al. 2026); the patient does keep a catheter with periodic exchanges. A comparative study is lacking."
+     }
+    }
+   ],
+   "reden": "Kaartenronde 2026-12-24 (tweede run), conduit-enkelj: Maher et al. 2008 toegevoegd (poliklinische zorg), samenvattingen teruggebracht tot het abstract, crit afgezwakt, belastingprofiel en taken"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "conduit-enkelj",
+   "kort": "Enkel-J Bricker",
+   "type": "toegevoegd",
+   "lijst": "core",
+   "wat": "Radiological management of patients with urinary obstruction following urinary diversion procedures: technical factors, complications, long-term management and outcome. Experience with 378 procedures",
+   "bron": "https://doi.org/10.1111/j.1440-1673.2008.01953.x",
+   "reden": "Kaartenronde 2026-12-24 (tweede run), conduit-enkelj: Maher et al. 2008 toegevoegd (poliklinische zorg), samenvattingen teruggebracht tot het abstract, crit afgezwakt, belastingprofiel en taken"
+  },
+  {
+   "datum": "2026-12-24",
    "kaart": "bot-ablatie",
    "kort": "Ablatie bot",
    "type": "toegevoegd",
@@ -7290,26 +7330,6 @@
    "lijst": "latest",
    "wat": "Percutaneous tumor ablation versus image guided robotic-assisted partial nephrectomy for cT1b renal cell carcinoma: a comparative matched-pair analysis (UroCCR 80)",
    "bron": "https://doi.org/10.23736/s2724-6051.23.05274-6",
-   "reden": "Archiefronde rcc-ablatie: 40 items 2021-2023 beoordeeld, 6 opgenomen (cT1a-register, cT1a/cT1b-meta-analyse, cT1b UroCCR, solitaire nier, cryo tegen hitte-ablatie, kwaliteit van leven); vgl_sam, sterk en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Thermal Ablation Versus Partial Nephrectomy for cT1 Renal Mass in a Solitary Kidney: A Matched Cohort Comparative Analysis",
-   "bron": "https://doi.org/10.1245/s10434-023-14646-2",
-   "reden": "Archiefronde rcc-ablatie: 40 items 2021-2023 beoordeeld, 6 opgenomen (cT1a-register, cT1a/cT1b-meta-analyse, cT1b UroCCR, solitaire nier, cryo tegen hitte-ablatie, kwaliteit van leven); vgl_sam, sterk en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "rcc-ablatie",
-   "kort": "Ablatie nier",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "A Comparison of Percutaneous Ablation Therapy to Partial Nephrectomy for cT1a Renal Cancers: Results from the Canadian Kidney Cancer Information System",
-   "bron": "https://doi.org/10.1097/ju.0000000000002798",
    "reden": "Archiefronde rcc-ablatie: 40 items 2021-2023 beoordeeld, 6 opgenomen (cT1a-register, cT1a/cT1b-meta-analyse, cT1b UroCCR, solitaire nier, cryo tegen hitte-ablatie, kwaliteit van leven); vgl_sam, sterk en lim bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
