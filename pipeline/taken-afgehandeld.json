@@ -1178,5 +1178,60 @@
   "id": "ba906e6b53",
   "datum": "2026-12-24",
   "reden": "belasting.json effusie-drainage: opname 'dagbehandeling' (Cancer 1999: 'can be placed and managed on an outpatient basis') en herhaalbaar 'ja' (Machnik et al.: 49 patiënten kregen 57 katheters, met meer late complicaties na vervanging). Verdoving en herstel bewust leeg: geen abstract op de pagina noemt het type verdoving of een hersteltermijn."
+ },
+ {
+  "id": "21ed820bac",
+  "datum": "2026-12-24",
+  "reden": "Regel klopt: de getallen staan letterlijk in de abstracts van de andere bronnen die de regel noemt (data/bronnen/abstracts.json). Kurtz et al. (CRYODESMO-01, Eur J Cancer 2021, 10.1016/j.ejca.2020.10.035): '50 pts were enrolled', 'The rate of non-progressing disease at +12 months was 86% [confidence level (CI) 95% 73-94%]', 'median tumour largest diameter was 89 mm'. Vora et al. (PLOS One 2021, 10.1371/journal.pone.0261657): 'progression free survival rate at 1 year was 84.5% ... and 78.0% at 3 years'. De koppeling pakte alleen de laatste bron (Bouhamama et al.), wiens 89%, 74% en 68% ook letterlijk in diens abstract staan."
+ },
+ {
+  "id": "0087a2a871",
+  "datum": "2026-12-24",
+  "reden": "Regel klopt: 87,5% staat letterlijk in het abstract van Vora et al. (PLOS One 2021, 10.1371/journal.pone.0261657): 'decrease in visual analogue scale (VAS) > = 3 for those with VAS > = 3 before treatment for 2 studies was 87.5%'; 96,7% in het abstract van Auloge et al. (Int J Clin Oncol 2021, 10.1007/s10147-021-01887-y): 'Pain reduction was obtained for 96.7%'. De 40 tot 66,7% van Cazzato et al. (de gekoppelde bron) staat in diens abstract."
+ },
+ {
+  "id": "d80c8093b8",
+  "datum": "2026-12-24",
+  "reden": "Regel klopt: 4,2% staat letterlijk in het abstract van Vora et al. (PLOS One 2021, 10.1371/journal.pone.0261657): 'pooled proportion of major and minor complications was 4.2%'; 22% in het abstract van Kurtz et al. (Eur J Cancer 2021, 10.1016/j.ejca.2020.10.035): 'grade 3-4 in 22% and no Grade 5 toxicity'. De 13,3 tot 30% en 2,4 tot 6,7% van Cazzato et al. staan in diens abstract."
+ },
+ {
+  "id": "3471b064d9",
+  "datum": "2026-12-24",
+  "reden": "Regel klopt: '25' (leeftijd 25 jaar of jonger) staat letterlijk in het abstract van Mandel et al. (Ann Surg Oncol 2022, PMID 34269943, data/bronnen/abstracts.json): 'tumor size > 5 cm, age ≤ 25 years, or locally recurrent disease'. HR 7,307 staat in het abstract van Bouhamama et al. (PMID 37182669), de gekoppelde bron."
+ },
+ {
+  "id": "4910013de7",
+  "datum": "2026-12-24",
+  "reden": "Regel klopt: 85%, 70% en 987 staan letterlijk in het abstract van Clover et al. (InspECT, Eur J Cancer 2020, 10.1016/j.ejca.2020.06.020, data/bronnen/abstracts.json): 'Nine hundred eighty-seven patients', 'The overall response (OR) rate was 85% (complete response [CR]: 70%'. De gekoppelde bron Morley et al. (Eur J Surg Oncol 2019) levert de 82,2%, 46,6% en 29 studies, die in diens abstract staan."
+ },
+ {
+  "id": "00a20fbade",
+  "datum": "2026-12-24",
+  "reden": "belasting.json ect-wervel: herhaalbaar 'ja' met letterlijke bron (Campanacci et al., Eur J Surg Oncol 2021: 'two ECT sessions in 3 patients', botmetastasen in het algemeen). Opname, verdoving en herstel bewust leeg: geen abstract in de repo noemt ze voor de wervel; algehele anesthesie staat volgens de pagina in de volledige tekst van Deschamps et al., Br J Radiol 2025, maar die pagina kon deze ronde niet worden geopend (WebFetch geweigerd)."
+ },
+ {
+  "id": "14ea2e1ecc",
+  "datum": "2026-12-24",
+  "reden": "Bewust zo gelaten: geen nieuwere klinische studie naar ECT van de wervel gevonden in nieuw.json, kandidaten.json, het archief en WebSearch (alleen diermodellen, een methodeprotocol in J Vis Exp 2026 en overzichten, alle beoordeeld in gezien.json). Cornelis et al. (CVIR 2019) toegevoegd; nieuwste sorteersleutel blijft 202509."
+ },
+ {
+  "id": "1ade77767b",
+  "datum": "2026-12-24",
+  "reden": "Joint Bone Spine 2026 (10.1016/j.jbspin.2026.106076) is vandaag al afgewezen in gezien.json (breed narratief overzicht zonder eigen data); voor ect-wervel geen reden om af te wijken: de pagina heeft al twee overzichtsartikelen over ECT (Br J Radiol 2025, Cardiovasc Intervent Radiol 2025)."
+ },
+ {
+  "id": "6b0c0996f4",
+  "datum": "2026-12-24",
+  "reden": "Zelfde publicatie als taak 1ade77767b (Joint Bone Spine 2026): afgewezen als breed narratief overzicht zonder eigen data."
+ },
+ {
+  "id": "6e78f6d689",
+  "datum": "2026-12-24",
+  "reden": "J Am Vet Med Assoc 2026 (10.2460/javma.26.06.0439) afgewezen in gezien.json: veterinair narratief overzicht met 4 dieren, geen patiënten."
+ },
+ {
+  "id": "1a2437dff6",
+  "datum": "2026-12-24",
+  "reden": "Reports (MDPI) 2026 (10.3390/reports9020172) staat al in gezien.json als afgewezen (case report)."
  }
 ]
