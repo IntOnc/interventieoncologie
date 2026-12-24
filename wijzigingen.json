@@ -3,6 +3,60 @@
  "regels": [
   {
    "datum": "2026-12-24",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "tekst",
+   "wat": "Trans-arteriële chemo-embolisatie (TACE) bij HCC",
+   "velden": [
+    "results"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Transarterial chemoembolization for hepatocellular carcinoma with portal vein tumor thrombus: a meta-analysis",
+     "bron": "https://doi.org/10.1186/1471-230x-13-60"
+    },
+    {
+     "wat": "Comparison of local control in transcatheter arterial chemoembolization of hepatocellular carcinoma ≤6 cm with or without intraprocedural monitoring of the embolized area using cone-beam computed tomography",
+     "bron": "https://doi.org/10.1007/s00270-013-0667-2"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "results",
+     "oud": {
+      "nl": "Overleving: in een systematische review van 101 studies met lipiodol-TACE was de mediane overleving 19,4 maanden en de 5-jaarsoverleving 32,4%, met een sterfte van 0,6% (Lencioni et al., Hepatology 2016). Na superselectieve conventionele TACE was de 5-jaarsoverleving 55,6% (95%-BI 41,6 tot 68,8%) in een meta-analyse van zes geselecteerde observationele cohorten (790 patiënten) zonder vergelijkingsarm (Okumura et al., CVIR 2026). • DEB-TACE of conventionele TACE: objectieve respons 52% versus 44% (p=0,11; PRECISION V, gerandomiseerd, 212 patiënten; Lammer et al., CVIR 2010); 2-jaarsoverleving 56,8% versus 55,4% (p=0,949; PRECISION ITALIA; Golfieri et al., Br J Cancer 2014); bij selectieve TACE vaker complete respons na conventionele TACE (75,2% versus 27,6%; 200 patiënten; Ikeda et al., Liver Cancer 2022). • Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). • Techniek en selectiviteit: alleen retrospectief onderzocht; TACE volgens vooraf vastgelegde technische criteria gaf vaker objectieve respons na de eerste sessie (59,4% versus 47,0%) en een langere totale overleving (HR 0,792; 3059 patiënten; Jiang et al., Liver Cancer 2026); bij HCC kleiner dan 3 cm vaker lokale tumorprogressie na subsegmentale dan na segmentale TACE (38% versus 7,5%; 89 pat…",
+      "en": "Survival: in a systematic review of 101 studies of lipiodol TACE median survival was 19.4 months and 5-year survival 32.4%, with mortality of 0.6% (Lencioni et al., Hepatology 2016). After superselective conventional TACE, 5-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of six selected observational cohorts (790 patients) without a comparison arm (Okumura et al., CVIR 2026). • DEB-TACE or conventional TACE: objective response 52% versus 44% (p=0.11; PRECISION V, randomised, 212 patients; Lammer et al., CVIR 2010); 2-year survival 56.8% versus 55.4% (p=0.949; PRECISION ITALIA; Golfieri et al., Br J Cancer 2014); in selective TACE more complete responses after conventional TACE (75.2% versus 27.6%; 200 patients; Ikeda et al., Liver Cancer 2022). • Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). • Technique and selectivity: studied only retrospectively; TACE meeting predefined technical criteria gave objective response after the first session more often (59.4% versus 47.0%) and longer overall survival (HR 0.792; 3059 patients; Jiang et al., Liver Cancer 2026); for HCC smaller than 3 cm more local tumour progression after subsegmental than after segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 202…"
+     },
+     "nieuw": {
+      "nl": "Overleving: in een systematische review van 101 studies met lipiodol-TACE was de mediane overleving 19,4 maanden en de 5-jaarsoverleving 32,4%, met een sterfte van 0,6% (Lencioni et al., Hepatology 2016). Na superselectieve conventionele TACE was de 5-jaarsoverleving 55,6% (95%-BI 41,6 tot 68,8%) in een meta-analyse van zes geselecteerde observationele cohorten (790 patiënten) zonder vergelijkingsarm (Okumura et al., CVIR 2026). • DEB-TACE of conventionele TACE: objectieve respons 52% versus 44% (p=0,11; PRECISION V, gerandomiseerd, 212 patiënten; Lammer et al., CVIR 2010); 2-jaarsoverleving 56,8% versus 55,4% (p=0,949; PRECISION ITALIA; Golfieri et al., Br J Cancer 2014); bij selectieve TACE vaker complete respons na conventionele TACE (75,2% versus 27,6%; 200 patiënten; Ikeda et al., Liver Cancer 2022). • Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). • Techniek en selectiviteit: alleen niet-gerandomiseerd onderzocht; met controle van het geëmboliseerde gebied met cone-beam-CT minder lokaal recidief na 3 jaar (30,6% versus 48%; p=0,0217; 207 tumoren tot 6 cm; Miyayama et al., CVIR 2014); TACE volgens vooraf vastgelegde technische criteria gaf vaker objectieve respons na de eerste sessie (59,4% versus 47,0%) en een langere totale overleving …",
+      "en": "Survival: in a systematic review of 101 studies of lipiodol TACE median survival was 19.4 months and 5-year survival 32.4%, with mortality of 0.6% (Lencioni et al., Hepatology 2016). After superselective conventional TACE, 5-year survival was 55.6% (95% CI 41.6 to 68.8%) in a meta-analysis of six selected observational cohorts (790 patients) without a comparison arm (Okumura et al., CVIR 2026). • DEB-TACE or conventional TACE: objective response 52% versus 44% (p=0.11; PRECISION V, randomised, 212 patients; Lammer et al., CVIR 2010); 2-year survival 56.8% versus 55.4% (p=0.949; PRECISION ITALIA; Golfieri et al., Br J Cancer 2014); in selective TACE more complete responses after conventional TACE (75.2% versus 27.6%; 200 patients; Ikeda et al., Liver Cancer 2022). • Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). • Technique and selectivity: studied only non-randomised; with cone-beam CT monitoring of the embolised area less local recurrence at 3 years (30.6% versus 48%; p=0.0217; 207 tumours up to 6 cm; Miyayama et al., CVIR 2014); TACE meeting predefined technical criteria gave objective response after the first session more often (59.4% versus 47.0%) and longer overall survival (HR 0.792; 3059 patients; Jiang et al., Liver Cancer 2026); for HC…"
+     }
+    }
+   ],
+   "reden": "Archiefronde 2026-12-24, hcc-tace: 40 items 2015 tot 2013 beoordeeld, 2 opgenomen (Xue 2013 portatrombus, Miyayama 2014 cone-beam-CT) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Comparison of local control in transcatheter arterial chemoembolization of hepatocellular carcinoma ≤6 cm with or without intraprocedural monitoring of the embolized area using cone-beam computed tomography",
+   "bron": "https://doi.org/10.1007/s00270-013-0667-2",
+   "reden": "Archiefronde 2026-12-24, hcc-tace: 40 items 2015 tot 2013 beoordeeld, 2 opgenomen (Xue 2013 portatrombus, Miyayama 2014 cone-beam-CT) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transarterial chemoembolization for hepatocellular carcinoma with portal vein tumor thrombus: a meta-analysis",
+   "bron": "https://doi.org/10.1186/1471-230x-13-60",
+   "reden": "Archiefronde 2026-12-24, hcc-tace: 40 items 2015 tot 2013 beoordeeld, 2 opgenomen (Xue 2013 portatrombus, Miyayama 2014 cone-beam-CT) (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
    "kaart": "pve",
    "kort": "PVE",
    "type": "toegevoegd",
@@ -7220,36 +7274,6 @@
    "wat": "Effect of Yttrium-90 transarterial radioembolization in patients with non-surgical hepatocellular carcinoma: A systematic review and meta-analysis",
    "bron": "https://doi.org/10.1371/journal.pone.0247958",
    "reden": "Archiefronde hcc-tare (run 4, werker 4): 40 items uit 2023 tot 2021 beoordeeld, 6 opgenomen (RASER, meta-analyse RCT Lemieux, SARAH kwaliteit van leven, netwerkmeta Vogel, kosten-utiliteit SARAH, HEPAR Primary), 3 tekstwijzigingen in beide talen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tare",
-   "kort": "TARE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Radiation segmentectomy for curative intent of unresectable very early to early stage hepatocellular carcinoma (RASER): a single-centre, single-arm study",
-   "bron": "https://doi.org/10.1016/S2468-1253(22)00091-7",
-   "reden": "Archiefronde hcc-tare (run 4, werker 4): 40 items uit 2023 tot 2021 beoordeeld, 6 opgenomen (RASER, meta-analyse RCT Lemieux, SARAH kwaliteit van leven, netwerkmeta Vogel, kosten-utiliteit SARAH, HEPAR Primary), 3 tekstwijzigingen in beide talen (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Immune checkpoint inhibitors and anti-vascular endothelial growth factor antibody/tyrosine kinase inhibitors with or without transarterial chemoembolization as first-line treatment for advanced hepatocellular carcinoma (CHANCE2201): a target trial emulation study",
-   "bron": "https://doi.org/10.1016/j.eclinm.2024.102622",
-   "reden": "Archiefronde hcc-tace (ronde 4, werker 1): 40 items uit 2024 beoordeeld; vier publicaties opgenomen (fase 3-trial radiotherapie na TACE, gerandomiseerde trial neoadjuvante TACE, adjuvante TACE tegen radiotherapie, CHANCE2201) en vier vergelijkingssamenvattingen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Radiotherapy is superior to transarterial chemoembolization as adjuvant therapy after narrow-margin hepatectomy in patients with hepatocellular carcinoma: A single-center prospective randomized study",
-   "bron": "https://doi.org/10.1007/s00423-024-03249-4",
-   "reden": "Archiefronde hcc-tace (ronde 4, werker 1): 40 items uit 2024 beoordeeld; vier publicaties opgenomen (fase 3-trial radiotherapie na TACE, gerandomiseerde trial neoadjuvante TACE, adjuvante TACE tegen radiotherapie, CHANCE2201) en vier vergelijkingssamenvattingen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
