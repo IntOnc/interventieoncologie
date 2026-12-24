@@ -3,6 +3,66 @@
  "regels": [
   {
    "datum": "2026-12-24",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "tekst",
+   "wat": "Vena porta-embolisatie (PVE)",
+   "velden": [
+    "lim"
+   ],
+   "naaraanleiding": [
+    {
+     "wat": "Colorectal liver metastases growth in the embolized and non-embolized liver after portal vein embolization: influence of initial response to induction chemotherapy",
+     "bron": "https://doi.org/10.1245/s10434-014-3700-z"
+    }
+   ],
+   "diff": [
+    {
+     "veld": "lim",
+     "oud": {
+      "nl": "Bij 24% volgt geen resectie, door onvoldoende groei, tumorprogressie of extrahepatische ziekte (Huang et al., J Cancer 2021). • Tumorgroei in de wachttijd: bij colorectale metastasen progredieerde zonder chemotherapie ongeveer een derde van de laesies, met chemotherapie 18,9% (Fischer et al., JAMA Surg 2013). • Cirrose remt de groei (van Lienden et al., Cardiovasc Intervent Radiol 2013); bij behoefte aan snelle, sterke groei komen dubbele-vene-embolisatie (volgens de NL-richtlijn bij voorkeur in studieverband) of ALPPS in beeld.",
+      "en": "In 24% no resection follows, because of insufficient growth, tumour progression or extrahepatic disease (Huang et al., J Cancer 2021). • Tumour growth while waiting: in colorectal metastases about one third of lesions progressed without chemotherapy, 18.9% with chemotherapy (Fischer et al., JAMA Surg 2013). • Cirrhosis impairs growth (van Lienden et al., Cardiovasc Intervent Radiol 2013); when fast, strong growth is needed, double vein embolization (according to the Dutch guideline preferably within a study) or ALPPS come into view."
+     },
+     "nieuw": {
+      "nl": "Bij 24% volgt geen resectie, door onvoldoende groei, tumorprogressie of extrahepatische ziekte (Huang et al., J Cancer 2021). • Tumorgroei in de wachttijd: bij colorectale metastasen progredieerde zonder chemotherapie ongeveer een derde van de laesies, met chemotherapie 18,9% (Fischer et al., JAMA Surg 2013). Na inductiechemotherapie nam het tumorvolume toe bij 69% van de patiënten, ook in de niet-geëmboliseerde lever, vooral bij een trage respons op die chemotherapie (Pommier et al., Ann Surg Oncol 2014). • Cirrose remt de groei (van Lienden et al., Cardiovasc Intervent Radiol 2013); bij behoefte aan snelle, sterke groei komen dubbele-vene-embolisatie (volgens de NL-richtlijn bij voorkeur in studieverband) of ALPPS in beeld.",
+      "en": "In 24% no resection follows, because of insufficient growth, tumour progression or extrahepatic disease (Huang et al., J Cancer 2021). • Tumour growth while waiting: in colorectal metastases about one third of lesions progressed without chemotherapy, 18.9% with chemotherapy (Fischer et al., JAMA Surg 2013). After induction chemotherapy, tumour volume increased in 69% of patients, also in the non-embolized liver, mainly with a slow response to that chemotherapy (Pommier et al., Ann Surg Oncol 2014). • Cirrhosis impairs growth (van Lienden et al., Cardiovasc Intervent Radiol 2013); when fast, strong growth is needed, double vein embolization (according to the Dutch guideline preferably within a study) or ALPPS come into view."
+     }
+    }
+   ],
+   "reden": "Archiefronde 2026-12-24 06:00 werker 5: grensgevallen 2008-2016 (60 beoordeeld, 2014-2015); opgenomen: tumorgroei na vena porta-embolisatie (Pommier, Ann Surg Oncol 2014, pve, met aanvulling Minder geschikt) en cementlekkage en epidurale uitbreiding bij vertebroplastiek (Corcos, Spine 2014; Sun, J Surg Oncol 2014); 22 gezien_archief, 35 afgewezen; populatie vastgelegd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "pve",
+   "kort": "PVE",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Colorectal liver metastases growth in the embolized and non-embolized liver after portal vein embolization: influence of initial response to induction chemotherapy",
+   "bron": "https://doi.org/10.1245/s10434-014-3700-z",
+   "reden": "Archiefronde 2026-12-24 06:00 werker 5: grensgevallen 2008-2016 (60 beoordeeld, 2014-2015); opgenomen: tumorgroei na vena porta-embolisatie (Pommier, Ann Surg Oncol 2014, pve, met aanvulling Minder geschikt) en cementlekkage en epidurale uitbreiding bij vertebroplastiek (Corcos, Spine 2014; Sun, J Surg Oncol 2014); 22 gezien_archief, 35 afgewezen; populatie vastgelegd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "vertebroplastiek",
+   "kort": "Vertebroplastiek",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Percutaneous vertebroplasty for painful spinal metastasis with epidural encroachment",
+   "bron": "https://doi.org/10.1002/jso.23608",
+   "reden": "Archiefronde 2026-12-24 06:00 werker 5: grensgevallen 2008-2016 (60 beoordeeld, 2014-2015); opgenomen: tumorgroei na vena porta-embolisatie (Pommier, Ann Surg Oncol 2014, pve, met aanvulling Minder geschikt) en cementlekkage en epidurale uitbreiding bij vertebroplastiek (Corcos, Spine 2014; Sun, J Surg Oncol 2014); 22 gezien_archief, 35 afgewezen; populatie vastgelegd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
+   "kaart": "vertebroplastiek",
+   "kort": "Vertebroplastiek",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Cement leakage in percutaneous vertebroplasty for spinal metastases: a retrospective evaluation of incidence and risk factors",
+   "bron": "https://doi.org/10.1097/brs.0000000000000134",
+   "reden": "Archiefronde 2026-12-24 06:00 werker 5: grensgevallen 2008-2016 (60 beoordeeld, 2014-2015); opgenomen: tumorgroei na vena porta-embolisatie (Pommier, Ann Surg Oncol 2014, pve, met aanvulling Minder geschikt) en cementlekkage en epidurale uitbreiding bij vertebroplastiek (Corcos, Spine 2014; Sun, J Surg Oncol 2014); 22 gezien_archief, 35 afgewezen; populatie vastgelegd (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-24",
    "kaart": "lymfe-interventies",
    "kort": "Chyluslekkage",
    "type": "tekst",
@@ -7401,66 +7461,6 @@
    ],
    "diff": [],
    "reden": "Archief hcc-ablatie (werker 2): 40 items 2025/2024 beoordeeld, drie studies over ligging (perivasculair, subcapsulair IRE tegen RFA, peribiliair) opgenomen met resultaatregel (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Radiofrequency ablation for peribiliary hepatocellular carcinoma: propensity score matching analysis",
-   "bron": "https://doi.org/10.1186/s13244-025-01919-5",
-   "reden": "Archief hcc-ablatie (werker 2): 40 items 2025/2024 beoordeeld, drie studies over ligging (perivasculair, subcapsulair IRE tegen RFA, peribiliair) opgenomen met resultaatregel (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Irreversible Electroporation vs. Radiofrequency Ablation for Subcapsular Hepatocellular Carcinoma: A Propensity Score Analysis",
-   "bron": "https://doi.org/10.1016/j.acra.2025.03.013",
-   "reden": "Archief hcc-ablatie (werker 2): 40 items 2025/2024 beoordeeld, drie studies over ligging (perivasculair, subcapsulair IRE tegen RFA, peribiliair) opgenomen met resultaatregel (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Percutaneous Radiofrequency Ablation of Perivascular versus Nonperivascular Hepatocellular Carcinomas ≤3 cm: Local Tumor Progression and Survival in an Inverse Probability of Treatment Weighting Analysis",
-   "bron": "https://doi.org/10.1016/j.jvir.2025.107958",
-   "reden": "Archief hcc-ablatie (werker 2): 40 items 2025/2024 beoordeeld, drie studies over ligging (perivasculair, subcapsulair IRE tegen RFA, peribiliair) opgenomen met resultaatregel (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "ire-pancreas",
-   "kort": "IRE pancreas",
-   "type": "tekst",
-   "wat": "Irreversibele elektroporatie (IRE) bij lokaal gevorderd pancreascarcinoom",
-   "velden": [
-    "lim"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Open radiofrequency ablation as upfront treatment for locally advanced pancreatic cancer: Requiem from a randomized controlled trial",
-     "bron": "https://doi.org/10.1016/j.pan.2021.06.005"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "lim",
-     "oud": {
-      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
-      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
-     },
-     "nieuw": {
-      "nl": "Hoge morbiditeit: majeure complicaties bij een groot deel van de patiënten en een reëel mortaliteitsrisico. • Geen gerandomiseerde bevestiging van winst: in CROSSFIRE (68 patiënten) was IRE niet beter dan SBRT; verder overwegend fase II en cohorten. Ook een RCT met open RFA als eerste behandeling (100 patiënten) vond geen overlevingswinst tegenover chemoradiotherapie: mediaan 14,2 tegen 18,1 maanden (p=0,639) (Pancreatology 2021). • Technisch veeleisend: algehele anesthesie, spierrelaxatie en ECG-synchronisatie nodig. • Alleen voor geselecteerde, niet-gemetastaseerde LAPC na inductiechemotherapie. • IRE behandelt de lokale tumor; systemische therapie blijft de basis.",
-      "en": "High morbidity: major complications in a large proportion of patients and a real mortality risk. • No randomised confirmation of benefit: in CROSSFIRE (68 patients) IRE was not superior to SBRT; otherwise mostly phase II and cohorts. A randomised trial of upfront open RFA (100 patients) also found no survival benefit over chemoradiotherapy: median 14.2 versus 18.1 months (p=0.639) (Pancreatology 2021). • Technically demanding: general anaesthesia, muscle relaxation and ECG synchronisation required. • Only for selected, non-metastatic LAPC after induction chemotherapy. • IRE treats the local tumour; systemic therapy remains the basis."
-     }
-    }
-   ],
-   "reden": "Archiefronde grensgevallen (werker 6): 59 grensgevallen beoordeeld; RCT open RFA bij LAPC toegevoegd aan IRE-pancreas en SC.24-achtige RCT SBRT tegen conventionele radiotherapie als vergelijkingsarm bij wervelablatie, met lim en alts bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
