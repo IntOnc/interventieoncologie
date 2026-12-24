@@ -2,20 +2,20 @@
  "bijgewerkt": "2026-12-24",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 562,
+  "totaal": 548,
   "per_prioriteit": {
    "1": 5,
-   "2": 403,
-   "3": 154
+   "2": 392,
+   "3": 151
   },
   "per_soort": {
-   "kandidaat": 143,
-   "nieuwe_publicatie": 188,
+   "kandidaat": 140,
+   "nieuwe_publicatie": 182,
    "richtlijn_gewijzigd": 1,
-   "getal_herleiden": 177,
+   "getal_herleiden": 173,
    "nl_en_verschil": 9,
    "trial_status": 1,
-   "belasting_invullen": 30,
+   "belasting_invullen": 29,
    "bron_koppelen": 8,
    "getal_toevoegen": 2,
    "link_kapot": 2,
@@ -87,26 +87,6 @@
    "wat": "Richtlijn lijkt herzien: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up (AUA Guideline) (nu: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow Up (2021) - American Urological Association). Controleer versie, aanbeveling en de positieregel.",
    "url": "https://www.auanet.org/guidelines-and-quality/guidelines/renal-mass-and-localized-renal-cancer-evaluation-management-and-follow-up",
    "steunt_op": []
-  },
-  {
-   "id": "db12d614b3",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel: ['9'] staat niet in het abstract van 'Post-hoc analysis of adverse events during the EPOCH trial: reconsidering dosimetry'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1007/s00259-026-07948-6",
-   "uitkomst": "47fd602054"
-  },
-  {
-   "id": "64eba0f134",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "crc-tare",
-   "wat": "Resultaatregel: ['40', '60'] staat niet in het abstract van 'Tumor absorbed dose and outcomes after Y-90 glass radioembolization for colorectal liver m'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1007/s00259-026-07933-z",
-   "uitkomst": "4e49f94620"
   },
   {
    "id": "4e8387c8e5",
@@ -947,30 +927,6 @@
    "kaart": "crc-ablatie",
    "wat": "Margin Size is an Independent Predictor of Local Tumor Progression After Ablation of Colon Cancer Liver Metastases (CardioVascular and Interventional Radiology, 2012): verbonden met 21 site-publicaties.",
    "doi": "10.1007/s00270-012-0377-1"
-  },
-  {
-   "id": "100d063f45",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "crc-tare",
-   "wat": "Clinical and dosimetric considerations for yttrium-90 glass microspheres radioembolization of intrahepatic cholangiocarcinoma, metastatic colorectal carcinoma, and metastatic neuroendocrine carcinoma: recommendations from an international multidisciplinary working group (European Journal of Nuclear Medicine and Molecular Imaging, 2025): verbonden met 8 site-publicaties.",
-   "doi": "10.1007/s00259-025-07229-8"
-  },
-  {
-   "id": "1d2a50044a",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "crc-tare",
-   "wat": "90Y Radioembolization of Colorectal Hepatic Metastases Using Glass Microspheres: Safety and Survival Outcomes from a 531-Patient Multicenter Study (Journal of Nuclear Medicine, 2015): verbonden met 6 site-publicaties.",
-   "doi": "10.2967/jnumed.115.166082"
-  },
-  {
-   "id": "ffdd76c684",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "crc-tare",
-   "wat": "EANM procedure guideline for the treatment of liver cancer and liver metastases with intra-arterial radioactive compounds (European Journal of Nuclear Medicine and Molecular Imaging, 2022): verbonden met 9 site-publicaties.",
-   "doi": "10.1007/s00259-021-05600-z"
   },
   {
    "id": "2dec635041",
@@ -2254,88 +2210,6 @@
    "doi": "10.1080/02656736.2026.2777063",
    "raakt": [
     "Thermal ablation versus surgical resection of small-size colorectal li"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "5ae0c5f02b",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Screening the advantageous population for liver cancer undergoing yttrium-90 microsphere selective internal radiation therapy. (Liver Res): citeert 16 publicaties van de site.",
-   "doi": "10.1016/j.livres.2025.12.002",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "9a4499e010",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "823P Phase II randomized study of FOLFOX6m plus monoclonal antibody (mAb) with or without transarterial chemo-embolization (TACE) with irinotecan-loaded microspheres (LifePearl) in liver-only metastatic colorectal cancer (mCRC): A GEMCAD study (GEMCAD-1802; NCT04595266) (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.08.1010",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "0e6b262c10",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Technetium-99m macroaggregated albumin scan before yttrium-90 radioembolization: what to look for and why it matters. (Nucl Med Commun): citeert 3 publicaties van de site.",
-   "doi": "10.1097/mnm.0000000000002261",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
-    "First-line selective internal radiotherapy plus chemotherapy versus ch"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "cb86f6685e",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Yttrium-90 radioembolization treatment of metastatic thyroid carcinoma to the liver: a 3-case series. (JCEM Case Rep): citeert 3 publicaties van de site.",
-   "doi": "10.1210/jcemcr/luag060",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "First-line selective internal radiotherapy plus chemotherapy versus ch",
-    "Radiation Segmentectomy for the Treatment of Hepatocellular Carcinoma:"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "846c99689d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Feasibility study of streamlining radioembolization with yttrium-90 resin microspheres without lung shunt fraction measurement for colorectal liver metastasis < 7 cm. (Jpn J Radiol): citeert 3 publicaties van de site.",
-   "doi": "10.1007/s11604-026-01984-w",
-   "raakt": [
-    "First-line selective internal radiotherapy plus chemotherapy versus ch",
-    "Survival and Toxicities after 90Y Transarterial Radioembolization of M",
-    "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "1e28bcfe45",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-tare",
-   "wat": "Hydrogel-based tumor embolization and synergistic therapeutic strategies. (Bioact Mater): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.bioactmat.2025.12.031",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A",
-    "Transarterial Embolization for the Management of Emergent Hemoptysis i"
    ],
    "lijkt_op": null
   },
@@ -4374,13 +4248,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "7578ef64cb",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "crc-tare",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "4f13efe71e",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -4712,24 +4579,6 @@
    "wat": "Samenvatting van 'First-line selective internal radiotherapy plus chemotherapy versus chemotherapy alone in ': ['0.0001', '0.0012', '0.43', '0.51', '0.61', '0.62', '0.67', '0.9', '0.96', '1.04', '1.19', '1103', '16', '17', '22.6', '23.3', '43.3', '63', '72'] (van 23) niet in het abstract.",
    "veld": "core[1]",
    "url": "https://doi.org/10.1016/S1470-2045(17)30457-6"
-  },
-  {
-   "id": "90b4f3713a",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "crc-tare",
-   "wat": "Samenvatting van 'Effect of Primary Tumor Side on Survival Outcomes in Untreated Patients With Metastatic Co': ['0264', '0810'] (van 15) niet in het abstract.",
-   "veld": "core[6]",
-   "url": "https://doi.org/10.1016/j.clcc.2018.06.001"
-  },
-  {
-   "id": "be67c0167f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "crc-tare",
-   "wat": "Samenvatting van 'Tumor absorbed dose and outcomes after Y-90 glass radioembolization for colorectal liver m': ['0107', '0663', '0943', '78'] (van 15) niet in het abstract.",
-   "veld": "latest[11]",
-   "url": "https://doi.org/10.1007/s00259-026-07933-z"
   },
   {
    "id": "4ed51ce8ad",
