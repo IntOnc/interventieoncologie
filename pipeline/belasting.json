@@ -263,7 +263,7 @@
    },
    "herhaalbaar": {
     "waarde": "ja",
-    "toelichting": "\"Median number of IAT sessions was 2 (range 1-8)\"",
+    "toelichting": "\"Median number of IAT sessions was 2 (range 1-8)\" (Hyder et al.); TACE: \"The median number of sessions per patient was 2.5 (range 1-17 sessions) in the TACE group\" (Park et al., Clin Radiol 2011)",
     "bron": "https://doi.org/10.1245/s10434-013-3127-y"
    }
   },
@@ -306,9 +306,9 @@
     "bron": null
    },
    "herhaalbaar": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "ja",
+    "toelichting": "\"5 patients with tumors > 3 cm required a redo cryoablation\" en \"7 patients (20%) experienced local recurrences that were treated with redo cryoablation\" (Pusceddu et al., BioMed Res Int 2017)",
+    "bron": "https://doi.org/10.1155/2017/3839012"
    }
   },
   "wervel-ablatie": {
@@ -511,14 +511,14 @@
   },
   "bot-ablatie": {
    "opname": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "1 nacht",
+    "toelichting": "MOTION, tabel 3: totale opnameduur mediaan 26,6 uur (\"Median 26.6 (19.4-45.8)\", in uren)",
+    "bron": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101"
    },
    "verdoving": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "wisselend",
+    "toelichting": "MOTION, tabel 3: \"General 39 (60)\", \"Conscious 25 (39)\", \"Local only 1 (1.5)\"",
+    "bron": "https://pubs.rsna.org/doi/full/10.1148/rycan.2021200101"
    },
    "herstel": {
     "waarde": null,
@@ -731,9 +731,9 @@
   },
   "biopsie": {
    "opname": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "dagbehandeling",
+    "toelichting": "\"Biopsy was performed in an outpatient setting in 87.6% of the cases.\" (392 patiënten, weke delen)",
+    "bron": "https://doi.org/10.3390/cancers13225659"
    },
    "verdoving": {
     "waarde": null,
@@ -746,9 +746,9 @@
     "bron": null
    },
    "herhaalbaar": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "ja",
+    "toelichting": "\"non-diagnostic rate on first (8%) and second biopsy attempt (9%)\" (nierbiopsie, 21 cohorten)",
+    "bron": "https://doi.org/10.1111/bju.70045"
    }
   },
   "gastrostomie": {
