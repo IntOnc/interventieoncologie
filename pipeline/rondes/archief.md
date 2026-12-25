@@ -81,6 +81,10 @@ regel toe te voegen (redactiegids, "Cureren: behapbaar blijven"). De literatuur 
        `gemeenschappelijk.md` §4 tot en met §7, met cijfers in de resultaatregel.
      - `gezien_archief`: degelijk, maar voegt niets toe aan wat er al staat (reden: welke
        publicatie op de kaart hetzelfde al beter laat zien).
+       Controleer met een script dat elke publicatie die je in die reden noemt werkelijk in `core`
+       of `latest` van die kaart staat (zelfde opzet: een meta-analyse is geen RCT). Staat er voor die
+       vraag nog geen meta-analyse op de kaart, dan is de beste meta-analyse met getallen `opgenomen`,
+       niet `gezien_archief` (steekproef 2026-12-25: DEB-TACE tegen cTACE).
      - `afgewezen`: methodologisch te zwak, verkeerde populatie of interventie (reden).
    - Leg elk besluit vast in `gezien.json` met `"bron": "archief"`.
 3. **Grensgevallen**: beoordeel daarna tot 20 items uit `grens.json` (eerst

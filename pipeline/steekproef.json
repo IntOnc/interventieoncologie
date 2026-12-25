@@ -113,5 +113,205 @@
   "signalen": [
    "De oude link naar de startpagina van de HCC-richtlijn staat nog op vijf andere plekken in content.json en werkt niet meer"
   ]
+ },
+ {
+  "datum": "2026-12-25",
+  "items": [
+   {
+    "kaart": "pve",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1016/j.jvir.2025.08.033",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "net-embolisatie",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1016/j.jtocrr.2026.100989",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "wervel-ablatie",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.3390/healthcare13233101",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "pve",
+    "veld": "res_groepen[tech].vgl_sam[pve|tare]",
+    "bron": "doi.org/10.1002/hep.26947; doi.org/10.1016/j.surg.2020.12.012; doi.org/10.1016/j.surg.2026.110614",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "vertebroplastiek",
+    "veld": "results[3]",
+    "bron": "doi.org/10.1016/j.jbo.2026.100802; doi.org/10.1148/rycan.240122; doi.org/10.1007/s00330-019-06525-w; doi.org/10.1016/j.crad.2010.09.011",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "net-embolisatie",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1245/aso.2006.03.071",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "conduit-enkelj",
+    "veld": "res_groepen[alg].regels[2]",
+    "bron": "pubmed.ncbi.nlm.nih.gov/24698196",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "vgl_res",
+    "bron": "pubmed.ncbi.nlm.nih.gov/29503247",
+    "oordeel": "klein",
+    "wat": "lokale tumorprogressie per laesie zonder die vermelding; aangevuld met per laesie en noemers (nl+en)"
+   },
+   {
+    "kaart": "net-embolisatie",
+    "veld": "res_groepen[tae].regels[3]",
+    "bron": "doi.org/10.1007/s11605-007-0235-7",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "vgl_res (irplus)",
+    "bron": "doi.org/10.1111/liv.70802",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "net-embolisatie",
+    "veld": "latest",
+    "bron": "doi.org/10.1245/aso.2006.03.071",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "pve",
+    "veld": "latest",
+    "bron": "doi.org/10.1093/bjs/znaf198",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tare",
+    "veld": "latest",
+    "bron": "doi.org/10.1038/s41598-026-54466-4",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "latest",
+    "bron": "doi.org/10.1097/hc9.0000000000000184",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "rcc-ablatie",
+    "veld": "latest",
+    "bron": "doi.org/10.3390/cancers18020334",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "thyroid-ablatie",
+    "veld": "guides",
+    "bron": "doi.org/10.1016/j.eprac.2026.05.037",
+    "oordeel": "klopt",
+    "wat": "gelezen tegen het PubMed-abstract in data/archief/grens.json"
+   },
+   {
+    "kaart": "crc-ablatie",
+    "veld": "guides",
+    "bron": "doi.org/10.3390/cancers12071779",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "ect",
+    "veld": "gl_kort",
+    "bron": "pmc.ncbi.nlm.nih.gov/articles/pmc7618628",
+    "oordeel": "niet_te_controleren",
+    "wat": "ESMO-richtlijn via WebFetch niet bereikbaar, niet in de bestanden"
+   },
+   {
+    "kaart": "vertebroplastiek",
+    "veld": "ongoing NCT04242589",
+    "bron": "data/bronnen/trials.json",
+    "oordeel": "klein",
+    "wat": "status en inclusie kloppen; de rij had twee samenvattingen (twee rondes over elkaar heen), de oude verwijderd (nl+en)"
+   },
+   {
+    "kaart": "haic-hcc",
+    "veld": "ongoing NCT05198609",
+    "bron": "data/bronnen/trials.json",
+    "oordeel": "klein",
+    "wat": "status, inclusie en data kloppen; label interventiestudie vervangen door fase 3 (nl+en)"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien archief",
+    "bron": "pmid:25550897",
+    "oordeel": "klopt",
+    "wat": "besluit terecht (geen effectmaten), maar de reden noemde Facciorusso 2016 en een meta-analyse Int J Surg 2024 als op de pagina; geen van beide stond er (Int J Surg 2024 is een RCT)"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "afgewezen archief",
+    "bron": "doi.org/10.33546/bnj.2140",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "gezien archief",
+    "bron": "doi.org/10.1159/000521665",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien archief (vervolg)",
+    "bron": "doi.org/10.1016/j.dld.2016.02.005",
+    "oordeel": "inhoudelijk",
+    "wat": "onterecht gezien_archief: geen enkele meta-analyse DEB-TACE tegen cTACE op de pagina; alsnog opgenomen"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "core (samenvatting, vervolg)",
+    "bron": "pubmed.ncbi.nlm.nih.gov/29503247",
+    "oordeel": "inhoudelijk",
+    "wat": "conclusie \"non-inferieur\" niet gedragen door de bron (superioriteitstrial, niet effectiever); herschreven met kanttekening per protocol en financiering (nl+en)"
+   }
+  ],
+  "gecontroleerd": 25,
+  "klopt": 19,
+  "klein": 3,
+  "inhoudelijk": 2,
+  "niet_te_controleren": 1,
+  "selectie": [
+   {
+    "kaart": "hcc-tace",
+    "selectie": "bijgesteld",
+    "wat": "DEB-TACE-regel noemde alleen losse RCT's; meta-analyse Facciorusso (HR 0,86; p=0,10) toegevoegd"
+   },
+   {
+    "kaart": "ire-pancreas",
+    "selectie": "bijgesteld",
+    "wat": "PELICAN-RCT (RFA bovenop chemotherapie, HR 1,07) viel zonder vgl_pop in de groep Veiligheid zonder vergelijkingsblok; gekoppeld aan lapc, vgl_res geschreven en opgenomen in conclusie k, o, b en n (die zei: alleen niet-gerandomiseerd)"
+   },
+   {
+    "kaart": "wervel-embolisatie",
+    "selectie": "eerlijk",
+    "wat": "ongunstige meta-analyse Daher 2026 en gematcht cohort Pierik zichtbaar in bl en vgl_sam"
+   }
+  ],
+  "patroon": "archiefronde (hcc-tace): twee redenen voor gezien_archief verwezen naar een meta-analyse die niet op de pagina stond; werkwijze in rondes/archief.md aangescherpt",
+  "aanpassingen": [
+   "hcc-ablatie: vgl_res Vietti Violi per laesie; samenvatting conclusie en tijdschriftnaam (nl+en)",
+   "hcc-tace: Facciorusso DLD 2016 in latest en DEB-regel (nl+en)",
+   "ire-pancreas: PELICAN in vgl_sam, vgl_res en vgl_pop (nl+en)",
+   "vertebroplastiek: dubbele samenvatting NCT04242589 verwijderd (nl+en)",
+   "haic-hcc: fase 3 in label NCT05198609 (nl+en)",
+   "rondes/archief.md: controle op genoemde publicaties bij gezien_archief"
+  ],
+  "signalen": [
+   "ESMO-melanoomrichtlijn (PMC7618628) niet bereikbaar via WebFetch; ect gl_kort niet gecontroleerd",
+   "wervel-embolisatie: Al-Mistarehi (Spine J 2025) heeft n=14199 zonder abstract en een samenvatting zonder getallen",
+   "journaalveld met afkorting bij oudere rijen (bijvoorbeeld J Vasc Interv Radiol bij Tapping 2014)"
+  ],
+  "trend": "foutpercentage 21% tegen 15% op 2026-12-19 (enige eerdere run); per soort: klein 3 (label/opmaak, vgl_res), inhoudelijk 2 (samenvatting uit juli 2026; archiefbesluit 2026-12-20). Per ronde: archiefronde 1 van 4 archiefbesluiten onterecht, de 3 kleine fouten zijn opmaak en labels (vgl_res zonder per laesie, dubbele trialsamenvatting, trialfase)."
  }
 ]
