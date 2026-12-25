@@ -2,19 +2,18 @@
  "bijgewerkt": "2026-12-25",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 554,
+  "totaal": 529,
   "per_prioriteit": {
-   "1": 29,
-   "2": 364,
+   "1": 1,
+   "2": 367,
    "3": 161
   },
   "per_soort": {
-   "kandidaat": 140,
-   "nieuwe_publicatie": 149,
    "richtlijn_gewijzigd": 1,
-   "trial_resultaat": 23,
    "getal_herleiden": 188,
-   "nl_en_verschil": 10,
+   "kandidaat": 139,
+   "nieuwe_publicatie": 145,
+   "nl_en_verschil": 13,
    "trial_status": 1,
    "belasting_invullen": 29,
    "bron_koppelen": 8,
@@ -25,78 +24,6 @@
  },
  "taken": [
   {
-   "id": "445dabb4ab",
-   "prioriteit": 1,
-   "soort": "kandidaat",
-   "kaart": "crc-ablatie",
-   "wat": "Resectability and Ablatability Criteria for the Treatment of Liver Only Colorectal Metastases: Multidisciplinary Consensus Document from the COLLISION Trial Group (Cancers, 2020): verbonden met 10 site-publicaties, noemt NCT04081168.",
-   "doi": "10.3390/cancers12071779"
-  },
-  {
-   "id": "6b078fc18d",
-   "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Evolution and Evidence of Postoperative TACE-Based Adjuvant Strategies After R0 Resection of Hepatocellular Carcinoma: From TACE Monotherapy to Combination Strategies (Journal of Hepatocellular Carcinoma): citeert 7 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.2147/jhc.s667140",
-   "raakt": [
-    "Adjuvant Transarterial Chemoembolization for HBV-Related Hepatocellula",
-    "Adjuvant transcatheter arterial chemoembolization after curative resec",
-    "A systematic review and meta-analysis of adjuvant transarterial chemoe",
-    "Adjuvant Transarterial Chemoembolization With Sorafenib for Portal Vei",
-    "Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab f"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "02e87cab5c",
-   "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "histotripsie",
-   "wat": "Histotripsy for primary and metastatic liver tumors: A systematic review and single-arm meta-analysis of early efficacy and safety (Asian Journal of Surgery): citeert 7 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.asjsur.2026.10.079",
-   "raakt": [
-    "First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasi",
-    "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary an",
-    "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary an",
-    "Prospective analysis on the outcomes of histotripsy for primary and me",
-    "Local Tumor Control of Liver Tumors After Histotripsy: A Preliminary N"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "e5de54dd6c",
-   "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "long-ablatie",
-   "wat": "Percutaneous Cryoablation for Pulmonary Malignancy: Expanding the Therapeutic Landscape Toward a Long-Term Oncological Strategy in Selected Patients (Current Oncology): citeert 7 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/curroncol33120728",
-   "raakt": [
-    "Survival Rates after Thermal Ablation versus Stereotactic Radiation Th",
-    "Lung Ablation Outcomes for Inoperable Stage IA Non-Small Cell Lung Can",
-    "Ablation plus immunotherapy versus immunotherapy alone in patients of ",
-    "Outcomes following microwave ablation of 669 primary and metastatic lu",
-    "Response to radiofrequency ablation of pulmonary tumours: a prospectiv"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "fe42e4059c",
-   "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "rcc-ablatie",
-   "wat": "Percutaneous and Laparoscopic Cryoablation Versus Partial Nephrectomy for Clinical T1b Renal Tumors: A Systematic Review and Meta-Analysis. (Cureus): citeert 13 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.7759/cureus.120021",
-   "raakt": [
-    "Percutaneous Cryoablation for Stage 1 Renal Cell Carcinoma: Outcomes f",
-    "Differential efficacy of ablation therapy versus partial nephrectomy b",
-    "A multicenter comparative matched-pair analysis of percutaneous tumor ",
-    "Outcomes After Cryoablation Versus Partial Nephrectomy for Sporadic Re",
-    "Thermal Ablation Modalities That Best Compete with Partial Nephrectomy"
-   ],
-   "lijkt_op": null
-  },
-  {
    "id": "76ec234582",
    "prioriteit": 1,
    "soort": "richtlijn_gewijzigd",
@@ -104,213 +31,6 @@
    "wat": "Richtlijn lijkt herzien: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up (AUA Guideline) (nu: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow Up (2021) - American Urological Association). Controleer versie, aanbeveling en de positieregel.",
    "url": "https://www.auanet.org/guidelines-and-quality/guidelines/renal-mass-and-localized-renal-cancer-evaluation-management-and-follow-up",
    "steunt_op": []
-  },
-  {
-   "id": "761f995d40",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "bc-lever",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for selected gastrointestinal liver metastases: Current evidence, patient selection and responsible adoption",
-   "nct": "NCT06486454",
-   "doi": "10.4292/wjgpt.126397"
-  },
-  {
-   "id": "dd60c2303d",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "cca-biliair",
-   "wat": "NCT05546372 (RACCOON): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Update on Locoregional Therapies for Cholangiocellular Carcinoma",
-   "nct": "NCT05546372",
-   "doi": "10.3390/cancers15082368"
-  },
-  {
-   "id": "08381d9bf1",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "cca-biliair",
-   "wat": "NCT05551299 (CARP): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Recent Progress in Photothermal, Photodynamic and Sonodynamic Cancer Therapy: Through the cGAS-STING Pathway to Efficacy-Enhancing Strategies",
-   "nct": "NCT05551299",
-   "doi": "10.3390/molecules29153704"
-  },
-  {
-   "id": "f18dd52679",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "histotripsie",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for selected gastrointestinal liver metastases: Current evidence, patient selection and responsible adoption",
-   "nct": "NCT06486454",
-   "doi": "10.4292/wjgpt.126397"
-  },
-  {
-   "id": "0becd91cbb",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:cca-biliair",
-   "wat": "NCT05563870 (COMBO-RFA): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Update on Locoregional Therapies for Cholangiocellular Carcinoma",
-   "nct": "NCT05563870",
-   "doi": "10.3390/cancers15082368"
-  },
-  {
-   "id": "07a7701e7b",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-ablatie",
-   "wat": "NCT02435953 (TORCH): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: The combination of transcatheter arterial chemoembolisation (TACE) and thermal ablation versus TACE alone for hepatocellular carcinoma",
-   "nct": "NCT02435953",
-   "doi": "10.1002/14651858.cd013345"
-  },
-  {
-   "id": "68e2381d7c",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Potential predictive biomarkers in antitumor immunotherapy: navigating the future of antitumor treatment and immune checkpoint inhibitor efficacy",
-   "nct": "NCT04522544",
-   "doi": "10.3389/fonc.2024.1483454"
-  },
-  {
-   "id": "9255af3d4f",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: AADN score predicts overall and progression-free survival in triple therapy for hepatocellular carcinoma",
-   "nct": "NCT03778957",
-   "doi": "10.3748/wjg.v32.i13.116481"
-  },
-  {
-   "id": "febb0e2f29",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT01918683 (TACE With or Without SBRT as Bridging Therapy for Pre-transplant HCC Patients): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: The Combination of Stereotactic Body Radiation Therapy and Immunotherapy in Primary Liver Tumors",
-   "nct": "NCT01918683",
-   "doi": "10.1155/2019/4304817"
-  },
-  {
-   "id": "5be53dc79d",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT06114082 (IDADOX): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Transarterial Chemoembolization Using Idarubicin Versus Doxorubicin Chemoemulsion in Patients with Hepatocellular Carcinoma (IDADOX): Protocol for a Randomized, Non-inferiority, Double-Blind Trial",
-   "nct": "NCT06114082",
-   "doi": "10.1007/s00270-023-03621-9"
-  },
-  {
-   "id": "b591da895d",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT04712643 (A Study of TACE Combined With Atezolizumab Plus Bevacizumab or TACE Alone in Patients With Untreated Heaptocellular Carcionma): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Sequential Use of Systemic Therapy With Locoregional Therapy for Hepatocellular Carcinoma in Japan: Analyses of Real‐World Data Based on a Health Claims Database",
-   "nct": "NCT04712643",
-   "doi": "10.1002/cam4.71787"
-  },
-  {
-   "id": "ad0fe1ccaa",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT06900543 (CHEERS): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Global Advances in Hepatocellular Carcinoma Research and Therapy in 2025",
-   "nct": "NCT06900543",
-   "doi": "10.1002/cai2.70059"
-  },
-  {
-   "id": "59f83c7c96",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT05016245 (MANDARIN (S6371)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: An overview of current phase 3 radiopharmaceutical therapy clinical trials",
-   "nct": "NCT05016245",
-   "doi": "10.3389/fmed.2025.1549676"
-  },
-  {
-   "id": "116b3df65a",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT02435953 (TORCH): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: The combination of transcatheter arterial chemoembolisation (TACE) and thermal ablation versus TACE alone for hepatocellular carcinoma",
-   "nct": "NCT02435953",
-   "doi": "10.1002/14651858.cd013345"
-  },
-  {
-   "id": "615e1e0b8a",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT05301842 (EMERALD-3): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Impact of Child Pugh B Stage for the Treatment of Advanced HCC",
-   "nct": "NCT05301842",
-   "doi": "10.2147/jhc.s579537"
-  },
-  {
-   "id": "d80ac7d929",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT05701488 (SIRT With Tremelimumab and Durvalumab for Resectable HCC): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Exploring potential predictive biomarkers through historical perspectives on the evolution of systemic therapies into the emergence of neoadjuvant therapy for the treatment of hepatocellular carcinoma",
-   "nct": "NCT05701488",
-   "doi": "10.3389/fonc.2024.1429919"
-  },
-  {
-   "id": "949e077596",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Potential predictive biomarkers in antitumor immunotherapy: navigating the future of antitumor treatment and immune checkpoint inhibitor efficacy",
-   "nct": "NCT04522544",
-   "doi": "10.3389/fonc.2024.1483454"
-  },
-  {
-   "id": "e6c1375cd6",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT05377034 (STRATUM): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Immunotherapy in liver cancer: overcoming the tolerogenic liver microenvironment",
-   "nct": "NCT05377034",
-   "doi": "10.3389/fimmu.2024.1460282"
-  },
-  {
-   "id": "c2f4c2fc19",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT06900543 (CHEERS): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Global Advances in Hepatocellular Carcinoma Research and Therapy in 2025",
-   "nct": "NCT06900543",
-   "doi": "10.1002/cai2.70059"
-  },
-  {
-   "id": "a47b242db6",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT05016245 (MANDARIN (S6371)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: An overview of current phase 3 radiopharmaceutical therapy clinical trials",
-   "nct": "NCT05016245",
-   "doi": "10.3389/fmed.2025.1549676"
-  },
-  {
-   "id": "ad79cae853",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:leverperfusie",
-   "wat": "NCT04283890 (CHOPIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Functions and clinical implications of the liver microenvironment in hepatic uveal melanoma metastases",
-   "nct": "NCT04283890",
-   "doi": "10.1007/s10555-025-10298-8"
-  },
-  {
-   "id": "ea628983ea",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:wervel-ablatie",
-   "wat": "NCT04375891 (Radiation Therapy Alone Versus Radiation Therapy Plus Radiofrequency Ablation (RFA)/Vertebral Augmentation): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Radiation therapy alone versus radiation therapy plus radiofrequency ablation/vertebral augmentation for spine metastasis: study protocol for a randomized controlled trial",
-   "nct": "NCT04375891",
-   "doi": "10.1186/s13063-020-04895-x"
-  },
-  {
-   "id": "55a4453fe8",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "rcc-ablatie",
-   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Large animal model of chronic venous occlusion: a pilot study to assess composition and sensitivity to histotripsy",
-   "nct": "NCT05820087",
-   "doi": "10.1038/s41598-026-74217-9"
   },
   {
    "id": "ea3b76f9b4",
@@ -3943,28 +3663,44 @@
    "veld": "latest[1]"
   },
   {
-   "id": "01145a51d7",
+   "id": "bf5e064319",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "latest[21]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[21]"
+   "kaart": "hcc-ablatie",
+   "wat": "latest[24]: getallen verschillen tussen NL [] en EN ['5'].",
+   "veld": "latest[24]"
   },
   {
-   "id": "0f2a654cc4",
+   "id": "5881f63e98",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "latest[120]: getallen verschillen tussen NL ['40'] en EN [].",
-   "veld": "latest[120]"
+   "kaart": "hcc-ablatie",
+   "wat": "latest[25]: getallen verschillen tussen NL [] en EN ['2'].",
+   "veld": "latest[25]"
   },
   {
-   "id": "d17e0ba225",
+   "id": "3cd1421b8e",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "hcc-tace",
-   "wat": "latest[127]: getallen verschillen tussen NL [] en EN ['3'].",
-   "veld": "latest[127]"
+   "wat": "latest[23]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[23]"
+  },
+  {
+   "id": "7e7f3d2ae7",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[122]: getallen verschillen tussen NL ['40'] en EN [].",
+   "veld": "latest[122]"
+  },
+  {
+   "id": "be1632bbbb",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[129]: getallen verschillen tussen NL [] en EN ['3'].",
+   "veld": "latest[129]"
   },
   {
    "id": "82f01472d7",
@@ -3991,12 +3727,20 @@
    "veld": "latest[2]"
   },
   {
-   "id": "8ea40356ba",
+   "id": "65a519e16d",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
    "kaart": "rcc-ablatie",
-   "wat": "latest[39]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[39]"
+   "wat": "latest[40]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[40]"
+  },
+  {
+   "id": "aefc1f247d",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "rcc-ablatie",
+   "wat": "latest[41]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[41]"
   },
   {
    "id": "908cdc65e3",
@@ -4558,7 +4302,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for ': ['3.6', '47'] (van 19) niet in het abstract.",
-   "veld": "latest[5]",
+   "veld": "latest[6]",
    "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y"
   },
   {
@@ -4567,7 +4311,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'The Safety Standards for Liver Percutaneous Thermal Ablation: A Meta-Analysis of Adverse E': ['0.41', '0.85', '49'] (van 17) niet in het abstract.",
-   "veld": "latest[9]",
+   "veld": "latest[10]",
    "url": "https://doi.org/10.1148/radiol.251517"
   },
   {
@@ -4576,7 +4320,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Transarterial Chemoembolization with Radiofrequency Ablation versus Surgical Resection for': ['0.01', '0.26', '0.78'] (van 21) niet in het abstract.",
-   "veld": "latest[17]",
+   "veld": "latest[18]",
    "url": "https://doi.org/10.1148/radiol.241096"
   },
   {
@@ -4585,7 +4329,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Locoregional Therapies for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis': ['11576', '40'] (van 7) niet in het abstract.",
-   "veld": "latest[29]",
+   "veld": "latest[30]",
    "url": "https://doi.org/10.1001/jamanetworkopen.2024.47995"
   },
   {
@@ -4594,7 +4338,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Radiofrequency Ablation Versus Repeat Hepatectomy for Recurrent Hepatocellular Carcinoma: ': ['0.18', '0.79', '0.93', '30'] (van 14) niet in het abstract.",
-   "veld": "latest[42]",
+   "veld": "latest[43]",
    "url": "https://doi.org/10.1007/s00268-022-06691-x"
   },
   {
@@ -4603,7 +4347,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Efficacy and safety of percutaneous cryoablation for elderly patients with small hepatocel': ['0039', '0309', '0331', '0735', '0886'] (van 21) niet in het abstract.",
-   "veld": "latest[44]",
+   "veld": "latest[45]",
    "url": "https://doi.org/10.1111/liv.15169"
   },
   {
@@ -4612,7 +4356,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Long-term Outcomes of Patients with Hepatocellular Carcinoma Who Underwent Microwave Ablat': ['0162', '0678'] (van 17) niet in het abstract.",
-   "veld": "latest[46]",
+   "veld": "latest[47]",
    "url": "https://doi.org/10.1016/j.jvir.2022.12.466"
   },
   {
@@ -4621,7 +4365,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Hyperthermia ablation combined with transarterial chemoembolization versus monotherapy for': ['1.46', '1.96', '2.46', '36', '6.37'] (van 10) niet in het abstract.",
-   "veld": "latest[49]",
+   "veld": "latest[50]",
    "url": "https://doi.org/10.1002/cam4.4350"
   },
   {
@@ -4630,7 +4374,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Long-term Effects of Repeat Hepatectomy vs Percutaneous Radiofrequency Ablation Among Pati': ['0.04', '0.09', '0.17'] (van 26) niet in het abstract.",
-   "veld": "latest[59]",
+   "veld": "latest[60]",
    "url": "https://doi.org/10.1001/jamaoncol.2019.4477"
   },
   {
@@ -4639,7 +4383,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Chemoembolization Combined with Radiofrequency Ablation for Medium-Sized Hepatocellular Ca': ['0.01', '0022'] (van 15) niet in het abstract.",
-   "veld": "latest[69]",
+   "veld": "latest[70]",
    "url": "https://doi.org/10.1016/j.jvir.2019.06.006"
   },
   {
@@ -4648,7 +4392,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Radiofrequency Ablation Following Downstaging of Hepatocellular Carcinoma by Using Transar': ['0.39', '0.73', '0.74'] (van 15) niet in het abstract.",
-   "veld": "latest[70]",
+   "veld": "latest[71]",
    "url": "https://doi.org/10.1148/radiol.2019181991"
   },
   {
@@ -4657,7 +4401,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'A prospective randomized study comparing radiofrequency ablation and hepatic resection for': ['103', '15', '1948', '217', '24', '46', '68'] (van 21) niet in het abstract.",
-   "veld": "latest[72]",
+   "veld": "latest[73]",
    "url": "https://doi.org/10.4174/astr.2018.94.2.74"
   },
   {
@@ -4666,7 +4410,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Randomized clinical trial of hepatic resection versus radiofrequency ablation for early-st': ['18.6', '31.9', '33.6', '41.5', '41.8', '46.6', '47.6', '50.9', '66.4', '66.5', '70.6', '71.3', '74.1', '80.6', '81.7', '82.3', '94.5', '95.4'] (van 23) niet in het abstract.",
-   "veld": "latest[76]",
+   "veld": "latest[77]",
    "url": "https://doi.org/10.1002/bjs.10677"
   },
   {
@@ -4675,7 +4419,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Randomized clinical trial of chemoembolization plus radiofrequency ablation versus partial': ['1.9', '200', '35.5', '44.9', '45.7', '48.4', '61.9', '67.2', '68.2', '83.7'] (van 18) niet in het abstract.",
-   "veld": "latest[81]",
+   "veld": "latest[82]",
    "url": "https://doi.org/10.1002/bjs.10061"
   },
   {
@@ -4684,7 +4428,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Radiofrequency ablation as an alternative to hepatic resection for single small hepatocell': ['25.1', '37.5', '39.4', '60.6', '61.2', '82.1', '87.6'] (van 15) niet in het abstract.",
-   "veld": "latest[87]",
+   "veld": "latest[88]",
    "url": "https://doi.org/10.1002/bjs.9960"
   },
   {
@@ -4693,7 +4437,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Small Hepatocellular Carcinoma: Radiofrequency Ablation versus Nonanatomic Resection--Prop': ['0093', '0194'] (van 16) niet in het abstract.",
-   "veld": "latest[88]",
+   "veld": "latest[89]",
    "url": "https://doi.org/10.1148/radiol.15141483"
   },
   {
@@ -4702,7 +4446,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
    "wat": "Samenvatting van 'Outcomes After Stereotactic Body Radiotherapy or Radiofrequency Ablation for Hepatocellula': ['0.14', '0.31', '0025', '0617'] (van 23) niet in het abstract.",
-   "veld": "latest[91]",
+   "veld": "latest[92]",
    "url": "https://doi.org/10.1200/jco.2015.61.4925"
   },
   {
@@ -4711,7 +4455,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Comparison of the Effectiveness of Transarterial Bland Embolization and Transarterial Chem': ['0517', '504'] (van 16) niet in het abstract.",
-   "veld": "latest[45]",
+   "veld": "latest[47]",
    "url": "https://doi.org/10.1016/j.jvir.2025.06.014"
   },
   {
@@ -4720,7 +4464,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Liver transplantation in hepatocellular carcinoma after tumour downstaging (XXL): a random': ['0.07', '0.11', '0.2', '0.32', '0.57', '0.92', '18.3', '31.2', '76.8', '77.5'] (van 21) niet in het abstract.",
-   "veld": "latest[53]",
+   "veld": "latest[55]",
    "url": "https://doi.org/10.1016/s1470-2045(20)30224-2"
   },
   {
@@ -4729,7 +4473,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Randomized Trial of Hepatic Artery Embolization for Hepatocellular Carcinoma Using Doxorub': ['0.11', '0.48', '0.64'] (van 17) niet in het abstract.",
-   "veld": "latest[78]",
+   "veld": "latest[80]",
    "url": "https://doi.org/10.1200/JCO.2015.64.0821"
   },
   {
@@ -4738,7 +4482,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Lipiodol-Based Balloon-Occluded Transcatheter Arterial Chemoembolization Can Be a Curative': ['0013', '100'] (van 20) niet in het abstract.",
-   "veld": "latest[97]",
+   "veld": "latest[99]",
    "url": "https://doi.org/10.1016/j.jvir.2026.108826"
   },
   {
@@ -4747,7 +4491,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Postoperative adjuvant chemotherapy after curative resection of hepatocellular carcinoma: ': ['0.01', '0.03', '0.04', '23', '66'] (van 19) niet in het abstract.",
-   "veld": "latest[109]",
+   "veld": "latest[111]",
    "url": "https://doi.org/10.1001/archsurg.133.2.183"
   },
   {
@@ -4756,7 +4500,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Hepatocellular Carcinoma: A Phase II Randomized Controlled Double-Blind Trial of Transarte': ['0049', '0195', '32'] (van 20) niet in het abstract.",
-   "veld": "latest[120]",
+   "veld": "latest[122]",
    "url": "https://doi.org/10.1148/radiol.2015142140"
   },
   {
@@ -5017,7 +4761,7 @@
    "soort": "getal_herleiden",
    "kaart": "prostaat-ablatie",
    "wat": "Samenvatting van 'Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for': ['0083', '0481'] (van 9) niet in het abstract.",
-   "veld": "latest[2]",
+   "veld": "latest[3]",
    "url": "https://doi.org/10.1016/j.clgc.2025.102490"
   },
   {
@@ -5026,7 +4770,7 @@
    "soort": "getal_herleiden",
    "kaart": "prostaat-ablatie",
    "wat": "Samenvatting van 'Focal Laser Ablation Versus Radical Prostatectomy for Localized Prostate Cancer: Survival ': ['0.0016', '0.79'] (van 15) niet in het abstract.",
-   "veld": "latest[4]",
+   "veld": "latest[5]",
    "url": "https://doi.org/10.1016/j.clgc.2019.08.008"
   },
   {
@@ -5071,7 +4815,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Limitations of Available Studies Prevent Reliable Comparison Between Tumour Ablation and P': ['26'] (van 2) niet in het abstract.",
-   "veld": "latest[16]",
+   "veld": "latest[18]",
    "url": "https://doi.org/10.1016/j.euo.2020.02.001"
   },
   {
@@ -5080,7 +4824,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Percutaneous Microwave Ablation versus Laparoscopic Partial Nephrectomy for cT1a Renal Cel': ['0.24', '0049'] (van 25) niet in het abstract.",
-   "veld": "latest[17]",
+   "veld": "latest[19]",
    "url": "https://doi.org/10.1148/radiol.2020190919"
   },
   {
@@ -5089,7 +4833,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Ablation versus Resection for Stage 1A Renal Cell Carcinoma: National Variation in Clinica': ['51248', '56065'] (van 11) niet in het abstract.",
-   "veld": "latest[23]",
+   "veld": "latest[25]",
    "url": "https://doi.org/10.1148/radiol.2018172960"
   },
   {
@@ -5098,7 +4842,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Population-based assessment of cancer-specific mortality after local tumour ablation or ob': ['1307', '1860'] (van 16) niet in het abstract.",
-   "veld": "latest[27]",
+   "veld": "latest[29]",
    "url": "https://doi.org/10.1111/bju.13326"
   },
   {
@@ -5107,7 +4851,7 @@
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
    "wat": "Samenvatting van 'Ablation and Surgery Show Comparable Long-term Outcomes for T1a Renal Cell Carcinoma: A Da': ['0.02', '0.4'] (van 18) niet in het abstract.",
-   "veld": "latest[56]",
+   "veld": "latest[58]",
    "url": "https://doi.org/10.1148/radiol.251485"
   },
   {
