@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-25",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2109,
-  "nl_en_verschil": 25,
-  "publicaties": 1234,
-  "getallen_samenvatting": 13001,
-  "niet_herleid_samenvatting": 910,
-  "zonder_abstract": 113,
+  "paren": 2145,
+  "nl_en_verschil": 23,
+  "publicaties": 1269,
+  "getallen_samenvatting": 13044,
+  "niet_herleid_samenvatting": 891,
+  "zonder_abstract": 143,
   "regels": 219,
-  "regels_niet_herleid": 122,
+  "regels_niet_herleid": 121,
   "regels_bron_onbekend": 11,
   "regels_geverifieerd": 66,
-  "regels_geen_abstract": 18,
+  "regels_geen_abstract": 19,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -236,30 +236,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "vertebroplastiek",
-   "veld": "core[4]",
-   "titel": "Balloon kyphoplasty in malignant spinal fractures: a systematic review and meta-analysis",
-   "url": "https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-8-12",
-   "niet_in_abstract": [
-    "306",
-    "741"
-   ],
-   "van": 3
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "vertebroplastiek",
-   "veld": "latest[13]",
-   "titel": "Pain Relief and Safety of Microwave Ablation Combined with Percutaneous Vertebroplasty for",
-   "url": "https://doi.org/10.1055/s-0042-1758121",
-   "niet_in_abstract": [
-    "67",
-    "70"
-   ],
-   "van": 8
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "vertebroplastiek",
    "veld": "latest[18]",
    "titel": "Safety and efficacy of percutaneous vertebroplasty in malignancy: a systematic review",
    "url": "https://doi.org/10.1016/j.crad.2010.09.011",
@@ -272,28 +248,8 @@
   {
    "soort": "regel_getal",
    "kaart": "vertebroplastiek",
-   "veld": "results[0]",
-   "id": "7d97ec0625",
-   "bron": "Phase I/II clinical study of percutaneous vertebroplasty (PVP) as palliation for painful m",
-   "url": "https://doi.org/10.1093/annonc/mdp242",
-   "niet_in_abstract": [
-    "115",
-    "17.73",
-    "2.96",
-    "34.73",
-    "3426",
-    "66.02",
-    "7.05",
-    "7.48",
-    "74.68"
-   ],
-   "tekst": "Pijn en functie: in een systematische review (3426 patiënten, overwegend niet-gerandomiseerd) daalde de pijnscore bij de eerste controle van 7,48 naar 3,00 na vertebroplastiek en van 7,05 naar 2,96 na"
-  },
-  {
-   "soort": "regel_getal",
-   "kaart": "vertebroplastiek",
    "veld": "results[3]",
-   "id": "32ae5b3ef1",
+   "id": "fa879ebe8c",
    "bron": "Safety and efficacy of percutaneous vertebroplasty in malignancy: a systematic review",
    "url": "https://doi.org/10.1016/j.crad.2010.09.011",
    "niet_in_abstract": [
@@ -534,24 +490,6 @@
    "alleen_en": []
   },
   {
-   "soort": "nl_en_getal",
-   "kaart": "hcc-ablatie",
-   "veld": "latest[24]",
-   "alleen_nl": [],
-   "alleen_en": [
-    "5"
-   ]
-  },
-  {
-   "soort": "nl_en_getal",
-   "kaart": "hcc-ablatie",
-   "veld": "latest[25]",
-   "alleen_nl": [],
-   "alleen_en": [
-    "2"
-   ]
-  },
-  {
    "soort": "samenvatting_getal",
    "kaart": "hcc-ablatie",
    "veld": "core[2]",
@@ -600,8 +538,7 @@
    "niet_in_abstract": [
     "0014",
     "0190",
-    "0830",
-    "19"
+    "0830"
    ],
    "van": 21
   },
@@ -620,18 +557,6 @@
     "668"
    ],
    "van": 22
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-ablatie",
-   "veld": "latest[6]",
-   "titel": "Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for ",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y",
-   "niet_in_abstract": [
-    "3.6",
-    "47"
-   ],
-   "van": 19
   },
   {
    "soort": "samenvatting_getal",
@@ -764,23 +689,6 @@
     "0.74"
    ],
    "van": 15
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-ablatie",
-   "veld": "latest[73]",
-   "titel": "A prospective randomized study comparing radiofrequency ablation and hepatic resection for",
-   "url": "https://doi.org/10.4174/astr.2018.94.2.74",
-   "niet_in_abstract": [
-    "103",
-    "15",
-    "1948",
-    "217",
-    "24",
-    "46",
-    "68"
-   ],
-   "van": 21
   },
   {
    "soort": "samenvatting_getal",
@@ -1177,15 +1085,6 @@
    "tekst": "Leverabces en nierschade: gepoolde incidentie van leverabces 0,54% over 32 overwegend observationele studies, met een abcesgerelateerde sterfte van 7,73% (Wang et al., Quant Imaging Med Surg 2025); ac"
   },
   {
-   "soort": "nl_en_getal",
-   "kaart": "hcc-tare",
-   "veld": "latest[44]",
-   "alleen_nl": [
-    "7"
-   ],
-   "alleen_en": []
-  },
-  {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
    "veld": "core[9]",
@@ -1193,14 +1092,13 @@
    "url": "https://doi.org/10.1016/S1470-2045(17)30683-6",
    "niet_in_abstract": [
     "0.18",
-    "0042",
-    "11.6",
-    "40.7",
+    "0.94",
+    "1.15",
+    "1.41",
     "459",
-    "63",
     "9.9"
    ],
-   "van": 8
+   "van": 17
   },
   {
    "soort": "samenvatting_getal",
@@ -1251,31 +1149,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[15]",
-   "titel": "Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit",
-   "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5",
-   "niet_in_abstract": [
-    "14",
-    "16.1",
-    "18.3"
-   ],
-   "van": 15
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-tare",
-   "veld": "latest[33]",
-   "titel": "Safety and Efficacy of 166Ho Radioembolization in Hepatocellular Carcinoma: The HEPAR Prim",
-   "url": "https://doi.org/10.2967/jnumed.122.263823",
-   "niet_in_abstract": [
-    "31",
-    "87"
-   ],
-   "van": 12
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "hcc-tare",
    "veld": "latest[36]",
    "titel": "Radioembolisation with Y90-resin microspheres followed by nivolumab for advanced hepatocel",
    "url": "https://doi.org/10.1016/S2468-1253(21)00305-8",
@@ -1298,6 +1171,19 @@
     "35"
    ],
    "van": 20
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tare",
+   "veld": "latest[55]",
+   "titel": "Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carc",
+   "url": "https://doi.org/10.1007/s00259-020-04976-8",
+   "niet_in_abstract": [
+    "28",
+    "30",
+    "34"
+   ],
+   "van": 16
   },
   {
    "soort": "regel_getal",
@@ -1349,28 +1235,14 @@
    "tekst": "Met immuuncheckpointremmers: gepoolde objectieve respons 58,08% en bijwerkingen van graad 3 tot 4 bij 16,17%, zonder vergelijkingsarm (7 studies, 184 patiënten; Mariussi et al., Dig Dis Sci 2025); in "
   },
   {
-   "soort": "samenvatting_getal",
+   "soort": "nl_en_getal",
    "kaart": "pve",
-   "veld": "latest[0]",
-   "titel": "Future liver remnant hypertrophy and postoperative outcomes: segmental versus main right p",
-   "url": "https://cvirendovasc.springeropen.com/articles/10.1186/s42155-025-00537-y",
-   "niet_in_abstract": [
-    "25.3",
-    "71"
-   ],
-   "van": 9
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "pve",
-   "veld": "latest[3]",
-   "titel": "Liver regeneration after portal and hepatic vein embolization improves overall survival co",
-   "url": "https://doi.org/10.1093/bjs/znae087",
-   "niet_in_abstract": [
-    "2.5",
-    "3.5"
-   ],
-   "van": 9
+   "veld": "latest[33]",
+   "alleen_nl": [],
+   "alleen_en": [
+    "1",
+    "1"
+   ]
   },
   {
    "soort": "samenvatting_getal",
@@ -1765,19 +1637,6 @@
     "0.92"
    ],
    "van": 10
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "wervel-ablatie",
-   "veld": "latest[5]",
-   "titel": "Microwave ablation combined with cementoplasty under real-time temperature monitoring in t",
-   "url": "https://link.springer.com/article/10.1186/s12891-022-05999-y",
-   "niet_in_abstract": [
-    "178.5",
-    "24",
-    "43.9"
-   ],
-   "van": 9
   },
   {
    "soort": "samenvatting_getal",

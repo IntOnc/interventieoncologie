@@ -2,19 +2,17 @@
  "bijgewerkt": "2026-12-25",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 528,
+  "totaal": 404,
   "per_prioriteit": {
-   "1": 1,
-   "2": 366,
-   "3": 161
+   "2": 288,
+   "3": 116
   },
   "per_soort": {
-   "richtlijn_gewijzigd": 1,
-   "getal_herleiden": 188,
-   "kandidaat": 139,
-   "nieuwe_publicatie": 145,
-   "nl_en_verschil": 13,
-   "belasting_invullen": 29,
+   "getal_herleiden": 122,
+   "kandidaat": 120,
+   "nieuwe_publicatie": 115,
+   "nl_en_verschil": 11,
+   "belasting_invullen": 23,
    "bron_koppelen": 8,
    "getal_toevoegen": 2,
    "link_kapot": 2,
@@ -22,15 +20,6 @@
   }
  },
  "taken": [
-  {
-   "id": "76ec234582",
-   "prioriteit": 1,
-   "soort": "richtlijn_gewijzigd",
-   "kaart": "rcc-ablatie",
-   "wat": "Richtlijn lijkt herzien: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up (AUA Guideline) (nu: Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow Up (2021) - American Urological Association). Controleer versie, aanbeveling en de positieregel.",
-   "url": "https://www.auanet.org/guidelines-and-quality/guidelines/renal-mass-and-localized-renal-cancer-evaluation-management-and-follow-up",
-   "steunt_op": []
-  },
   {
    "id": "ea3b76f9b4",
    "prioriteit": 2,
@@ -152,36 +141,6 @@
    "uitkomst": "33745673cd"
   },
   {
-   "id": "c3c7506ada",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel: ['12.9', '28.6'] staat niet in het abstract van 'Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y",
-   "uitkomst": "b9e6a21be5"
-  },
-  {
-   "id": "6c6baf3770",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel: ['6'] staat niet in het abstract van 'Proton beam radiotherapy vs. radiofrequency ablation for recurrent hepatocellular carcinom'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.jhep.2020.09.026",
-   "uitkomst": "d2c75cac19"
-  },
-  {
-   "id": "7149c61c05",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Resultaatregel: ['58.1'] staat niet in het abstract van 'Radiofrequency Ablation Following Downstaging of Hepatocellular Carcinoma by Using Transar'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1148/radiol.2019181991",
-   "uitkomst": "5aac6801ed"
-  },
-  {
    "id": "f236652db4",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -210,56 +169,6 @@
    "veld": "results[4]",
    "url": "https://doi.org/10.1007/s00330-017-4893-x",
    "uitkomst": "54af8b898f"
-  },
-  {
-   "id": "28f87c3ede",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Resultaatregel: ['88'] staat niet in het abstract van 'Radiation segmentectomy for curative intent of unresectable very early to early stage hepa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1016/S2468-1253(22)00091-7",
-   "uitkomst": "ca9185f513"
-  },
-  {
-   "id": "072508d9de",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Resultaatregel: ['36'] staat niet in het abstract van 'A global evaluation of advanced dosimetry in transarterial radioembolization of hepatocell'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1007/s00259-022-05774-0",
-   "uitkomst": "4175135c0c"
-  },
-  {
-   "id": "a305c25f90",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Resultaatregel: ['21.8'] staat niet in het abstract van 'Effectiveness and safety of selective internal radiation therapy using yttrium-90 glass mi'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.eclinm.2026.103884",
-   "uitkomst": "0f24877918"
-  },
-  {
-   "id": "73a73b7a8d",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Resultaatregel: ['30.6', '58.08'] staat niet in het abstract van 'Radioembolisation with Y90-resin microspheres followed by nivolumab for advanced hepatocel'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1016/S2468-1253(21)00305-8",
-   "uitkomst": "c9fea81a01"
-  },
-  {
-   "id": "7aa353ca3c",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "histotripsie",
-   "wat": "Resultaatregel: ['6.2'] staat niet in het abstract van 'Histotripsy for neuroendocrine liver metastases: Early single-institution outcomes and saf'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1016/j.surg.2026.110084",
-   "uitkomst": "6fb7b00122"
   },
   {
    "id": "5bdbdd8f5c",
@@ -322,16 +231,6 @@
    "uitkomst": "2ca246a911"
   },
   {
-   "id": "8e28802067",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Resultaatregel: ['15', '25'] staat niet in het abstract van 'Lung Adenocarcinoma: Predictive Value of KRAS Mutation Status in Assessing Local Recurrenc'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1148/radiol.2016160003",
-   "uitkomst": "c9c12c44d1"
-  },
-  {
    "id": "590e57eabc",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -340,16 +239,6 @@
    "veld": "results[2]",
    "url": "https://doi.org/10.1371/journal.pone.0305240",
    "uitkomst": "7ff298cdc8"
-  },
-  {
-   "id": "c04fd7b379",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel: ['55'] staat niet in het abstract van 'Thoracic duct embolization in treating postoperative chylothorax: does bail-out retrograde'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1007/s00330-021-08145-9",
-   "uitkomst": "739a4524ac"
   },
   {
    "id": "128dfab7ac",
@@ -402,16 +291,6 @@
    "uitkomst": "25e1f8d7a9"
   },
   {
-   "id": "d7b43d2047",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "net-embolisatie",
-   "wat": "Resultaatregel: ['33'] staat niet in het abstract van 'Radioembolization with 90Y Resin Microspheres of Neuroendocrine Liver Metastases: Internat'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30603975/",
-   "uitkomst": "e3e54ed742"
-  },
-  {
    "id": "2530a5bf45",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -452,16 +331,6 @@
    "uitkomst": "afd81f93ef"
   },
   {
-   "id": "19e3c73536",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel: ['16', '18'] staat niet in het abstract van 'Splanchnic denervation for refractory upper abdominal cancer pain: a systematic review and'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
-   "url": "https://doi.org/10.3344/kjp.26106",
-   "uitkomst": "f62193f75a"
-  },
-  {
    "id": "31034b4bba",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -480,46 +349,6 @@
    "veld": "results[2]",
    "url": "https://doi.org/10.1016/j.eururo.2026.05.007",
    "uitkomst": "9e7ec8bddb"
-  },
-  {
-   "id": "00d02fdcd4",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Resultaatregel: ['2335', '76'] staat niet in het abstract van 'Systematic Reviews and Meta-Analyses of Portal Vein Embolization, Associated Liver Partiti'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1007/s11912-021-01075-1",
-   "uitkomst": "9ea3d78d25"
-  },
-  {
-   "id": "9c74f17a85",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Resultaatregel: ['37.9'] staat niet in het abstract van 'BestFLR Trial: Liver Regeneration at CT before Major Hepatectomies for Liver Cancer-A Rand'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1148/radiol.2021204055",
-   "uitkomst": "fcfa4967ab"
-  },
-  {
-   "id": "6f3e147acc",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Resultaatregel: ['2.8', '6.1'] staat niet in het abstract van 'Analysis of the efficacy of portal vein embolization for patients with extensive liver mal'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.jamcollsurg.2013.03.004",
-   "uitkomst": "bd6c4c3d1e"
-  },
-  {
-   "id": "1397548536",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Resultaatregel: ['22', '43', '86', '90', '96'] staat niet in het abstract van 'Liver regeneration after portal and hepatic vein embolization improves overall survival co'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1093/bjs/znae087",
-   "uitkomst": "169d0b3676"
   },
   {
    "id": "38fa939e22",
@@ -542,26 +371,6 @@
    "uitkomst": "0b75df60d0"
   },
   {
-   "id": "e42fd17922",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Resultaatregel: ['2.27', '3.36'] staat niet in het abstract van 'Multicenter study of thermal ablation versus partial thyroidectomy for paratracheal papill'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://link.springer.com/article/10.1007/s00330-024-11326-x",
-   "uitkomst": "da8adf00fa"
-  },
-  {
-   "id": "a203eb6723",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Resultaatregel: ['58.4', '87.6'] staat niet in het abstract van 'Ultrasonography-Guided Thermal Ablation for Cervical Lymph Node Metastasis of Recurrent Pa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.3389/fendo.2022.907195",
-   "uitkomst": "8d106195ba"
-  },
-  {
    "id": "fd0824f74b",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -572,16 +381,6 @@
    "uitkomst": "17dbcace4a"
   },
   {
-   "id": "e832779c5c",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel: ['201', '80.9', '99'] staat niet in het abstract van 'Trans-arterial embolization of renal cell carcinoma: a systematic review and meta-analysis'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1007/s00261-022-03502-8",
-   "uitkomst": "a22bd32d0f"
-  },
-  {
    "id": "e47f31f0bb",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -590,16 +389,6 @@
    "veld": "results[3]",
    "url": "https://doi.org/10.1111/liv.70332",
    "uitkomst": "cbd93625c7"
-  },
-  {
-   "id": "81c6de5320",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel: ['20.7', '7.5'] staat niet in het abstract van 'The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
-   "url": "https://doi.org/10.21037/cdt-24-157",
-   "uitkomst": "fee2e8b78f"
   },
   {
    "id": "7ce9a3c508",
@@ -632,16 +421,6 @@
    "uitkomst": "4e009532f1"
   },
   {
-   "id": "6d50224c99",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel: ['56.5'] staat niet in het abstract van 'Antibiotic prophylaxis in percutaneous nephrostomy placements and replacements for maligna'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.3389/fradi.2026.1787168",
-   "uitkomst": "13f383b049"
-  },
-  {
    "id": "7c62df4f77",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -652,74 +431,14 @@
    "uitkomst": "67f6ddea32"
   },
   {
-   "id": "0defa3f293",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "vertebroplastiek",
-   "wat": "Resultaatregel: ['115', '17.73', '2.96', '34.73', '3426', '66.02', '7.05', '7.48', '74.68'] staat niet in het abstract van 'Phase I/II clinical study of percutaneous vertebroplasty (PVP) as palliation for painful m'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1093/annonc/mdp242",
-   "uitkomst": "7d97ec0625"
-  },
-  {
-   "id": "5750a9ce12",
+   "id": "37055a4ec3",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "vertebroplastiek",
    "wat": "Resultaatregel: ['3.41'] staat niet in het abstract van 'Safety and efficacy of percutaneous vertebroplasty in malignancy: a systematic review'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[3]",
    "url": "https://doi.org/10.1016/j.crad.2010.09.011",
-   "uitkomst": "32ae5b3ef1"
-  },
-  {
-   "id": "ed9525379b",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel: ['4.82'] staat niet in het abstract van 'Multicenter Prospective Clinical Series Evaluating Radiofrequency Ablation in the Treatmen'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://link.springer.com/article/10.1007/s00270-016-1400-8",
-   "uitkomst": "e6eb0bbe21"
-  },
-  {
-   "id": "55af53954f",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel: ['5.03'] staat niet in het abstract van 'Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in tw'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
-   "uitkomst": "532a4974ec"
-  },
-  {
-   "id": "3e372653ca",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel: ['12', '22'] staat niet in het abstract van 'Percutaneous image-guided cryoablation of spinal metastases: over 10-year experience in tw'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://link.springer.com/article/10.1007/s00330-021-08477-6",
-   "uitkomst": "becf6ab6f5"
-  },
-  {
-   "id": "dc3de935c7",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Resultaatregel: ['27.8', '30'] staat niet in het abstract van 'Percutaneous image-guided cryoablation of spinal metastases: A systematic review'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1016/j.jocn.2021.11.008",
-   "uitkomst": "fc5ed38f7a"
-  },
-  {
-   "id": "16123898b8",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-embolisatie",
-   "wat": "Resultaatregel: ['0.01', '0.03', '126'] staat niet in het abstract van 'The role of preoperative transarterial embolization in spinal tumors: a large single-cente'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23218826/",
-   "uitkomst": "5a78cab9bd"
+   "uitkomst": "fa879ebe8c"
   },
   {
    "id": "0f99e59e68",
@@ -1458,110 +1177,6 @@
    "doi": "10.1093/jnci/djs464"
   },
   {
-   "id": "a024030969",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Optimizing Yttrium-90 Radioembolization Dosimetry for Hepatocellular Carcinoma: A Korean Perspective (Korean Journal of Radiology, 2025): verbonden met 9 site-publicaties.",
-   "doi": "10.3348/kjr.2025.0308"
-  },
-  {
-   "id": "133131bb65",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Expert consensus on clinical trials for use of systemic therapy in patients with hepatocellular carcinoma undergoing surgical and locoregional therapies (Gut, 2026): verbonden met 5 site-publicaties.",
-   "doi": "10.1136/gutjnl-2026-339505"
-  },
-  {
-   "id": "3a7e138c45",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Interventional oncology: A primer for clinicians on the role of ablation and embolization for solid tumors (CA: A Cancer Journal for Clinicians, 2025): verbonden met 32 site-publicaties.",
-   "doi": "10.3322/caac.70051"
-  },
-  {
-   "id": "044bc0384a",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Long-term outcomes of Yttrium-90 transarterial radioembolization for patients with hepatocellular carcinoma (European Journal of Nuclear Medicine and Molecular Imaging, 2025): verbonden met 7 site-publicaties.",
-   "doi": "10.1007/s00259-025-07185-3"
-  },
-  {
-   "id": "7646e52e8f",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Histopathologic outcomes of hepatocellular carcinoma treated with transarterial radioembolization with yttrium-90 resin microspheres (European Journal of Nuclear Medicine and Molecular Imaging, 2025): verbonden met 7 site-publicaties.",
-   "doi": "10.1007/s00259-025-07471-0"
-  },
-  {
-   "id": "bb737964ff",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Yttrium-90 glass microsphere radioembolization as frontline treatment for hepatocellular carcinoma with localized portal vein invasion (European Radiology, 2025): verbonden met 11 site-publicaties.",
-   "doi": "10.1007/s00330-025-11882-w"
-  },
-  {
-   "id": "5cb4b774d5",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Hydrogel-based tumor embolization and synergistic therapeutic strategies (Bioactive Materials, 2025): verbonden met 6 site-publicaties.",
-   "doi": "10.1016/j.bioactmat.2025.12.031"
-  },
-  {
-   "id": "fc59a7d831",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Yttrium-90 combination therapies in hepatocellular carcinoma: current evidence and future directions (Hepatoma Research, 2026): verbonden met 6 site-publicaties.",
-   "doi": "10.20517/2394-5079.2025.70"
-  },
-  {
-   "id": "b21cc190fc",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Evolution of embolization microspheres from physical occlusion to theranostic modulation in hepatocellular carcinoma treatment (EngMedicine, 2026): verbonden met 9 site-publicaties.",
-   "doi": "10.1016/j.engmed.2026.100136"
-  },
-  {
-   "id": "00446192cd",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carcinoma: confirmatory multicenter analysis in 45 explants (European Journal of Nuclear Medicine and Molecular Imaging, 2020): verbonden met 13 site-publicaties.",
-   "doi": "10.1007/s00259-020-04976-8"
-  },
-  {
-   "id": "4ff679430a",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "International recommendations for personalised selective internal radiation therapy of primary and metastatic liver diseases with yttrium-90 resin microspheres (European Journal of Nuclear Medicine and Molecular Imaging, 2021): verbonden met 10 site-publicaties.",
-   "doi": "10.1007/s00259-020-05163-5"
-  },
-  {
-   "id": "7e563b5d30",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Immune activation underlies a sustained clinical response to Yttrium-90 radioembolisation in hepatocellular carcinoma (Gut, 2018): verbonden met 7 site-publicaties.",
-   "doi": "10.1136/gutjnl-2017-315485"
-  },
-  {
-   "id": "88f65c0a3d",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "hcc-tare",
-   "wat": "Increased Quality of Life Among Hepatocellular Carcinoma Patients Treated With Radioembolization, Compared With Chemoembolization (Clinical Gastroenterology and Hepatology, 2013): verbonden met 10 site-publicaties.",
-   "doi": "10.1016/j.cgh.2013.04.028"
-  },
-  {
    "id": "012b27bed5",
    "prioriteit": 2,
    "soort": "kandidaat",
@@ -1626,52 +1241,12 @@
    "doi": "10.1371/journal.pone.0033223"
   },
   {
-   "id": "17e2f3750a",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "net-embolisatie",
-   "wat": "Phase II Study of Chemoembolization With Drug-Eluting Beads in Patients With Hepatic Neuroendocrine Metastases: High Incidence of Biliary Injury (CardioVascular and Interventional Radiology, 2012): verbonden met 6 site-publicaties.",
-   "doi": "10.1007/s00270-012-0424-y"
-  },
-  {
-   "id": "404876d148",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "net-embolisatie",
-   "wat": "Role of Interventional Oncology in the Management of Neuroendocrine Tumors: 2026 Update (Current Oncology Reports, 2026): verbonden met 5 site-publicaties.",
-   "doi": "10.1007/s11912-026-01822-2"
-  },
-  {
-   "id": "39d2c71274",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "net-embolisatie",
-   "wat": "Transarterial embolization (TAE) is equally effective and slightly safer than transarterial chemoembolization (TACE) to manage liver metastases in neuroendocrine tumors (Endocrine, 2014): verbonden met 9 site-publicaties.",
-   "doi": "10.1007/s12020-013-0130-9"
-  },
-  {
-   "id": "ec68fe1ddb",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "net-embolisatie",
-   "wat": "Role of hepatic intra-arterial therapies in metastatic neuroendocrine tumours (NET): guidelines from the NET-Liver-Metastases Consensus Conference (HPB, 2014): verbonden met 9 site-publicaties.",
-   "doi": "10.1111/hpb.12326"
-  },
-  {
    "id": "b42c984fc4",
    "prioriteit": 2,
    "soort": "kandidaat",
    "kaart": "neurolyse",
    "wat": "Three Posterior Percutaneous Celiac Plexus Block Techniques A Prospective, Randomized Study in 61 Patients with Pancreatic Cancer Pain (Anesthesiology, 1992): verbonden met 6 site-publicaties.",
    "doi": "10.1097/00000542-199204000-00008"
-  },
-  {
-   "id": "342f830550",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "pve",
-   "wat": "Kinetic Growth Rate after Portal Vein Embolization Predicts Posthepatectomy Outcomes: Toward Zero Liver-Related Mortality in Patients with Colorectal Liver Metastases and Small Future Liver Remnant (Journal of the American College of Surgeons, 2012): verbonden met 7 site-publicaties.",
-   "doi": "10.1016/j.jamcollsurg.2012.10.018"
   },
   {
    "id": "e624416bf4",
@@ -1808,14 +1383,6 @@
    "kaart": "vcs-stent",
    "wat": "Steroids, Radiotherapy, Chemotherapy and Stents for Superior Vena Caval Obstruction in Carcinoma of the Bronchus: a Systematic Review (Clinical Oncology, 2002): verbonden met 7 site-publicaties.",
    "doi": "10.1053/clon.2002.0095"
-  },
-  {
-   "id": "66249f1ef4",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "wervel-ablatie",
-   "wat": "Percutaneous image-guided cryoablation: current applications and results in the oncologic field (Medical Oncology, 2016): verbonden met 7 site-publicaties.",
-   "doi": "10.1007/s12032-016-0848-3"
   },
   {
    "id": "519d1ef6ed",
@@ -2493,279 +2060,6 @@
    }
   },
   {
-   "id": "9cd40b86b0",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Personalized Radioembolization Dosimetry and Radiation Segmentectomy as Curative-Intent HCC Therapies: From DOSISPHERE-01 to Modern RADSEGTM Approach. (Cancer Control): citeert 12 publicaties van de site.",
-   "doi": "10.1177/10732748261520578",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "Survival after yttrium-90 resin microsphere radioembolization of hepat",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Radiation segmentectomy for curative intent of unresectable very early"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "bde956b934",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Serum Albumin and Albumin-Bilirubin Grade for Survival after Radioembolization of Child-Pugh A5 Hepatocellular Carcinoma (Research Square): citeert 6 publicaties van de site.",
-   "doi": "10.21203/rs.3.rs-12059598/v1",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "Survival after yttrium-90 resin microsphere radioembolization of hepat",
-    "Transarterial radioembolization versus atezolizumab-bevacizumab for th",
-    "Transarterial Radioembolization Versus Chemoembolization for Unresecta"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "a891aa3d44",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Evidence Supporting the Shift Toward Radioembolization as the Primary Bridging Therapy for Liver Transplant Candidates With Hepatocellular Carcinoma in the United States (American Journal of Roentgenology): citeert 3 publicaties van de site.",
-   "doi": "10.2214/ajr.26.35001",
-   "raakt": [
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Yttrium-90 radioembolization is associated with a lower risk of liver "
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "18e67fe8d6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Targeting HCC With SBRT: Practical Strategies and Immunologic Synergies. (Am J Clin Oncol): citeert 4 publicaties van de site.",
-   "doi": "10.1097/coc.0000000000001342",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "90ad9f829d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Radiation segmentectomy for hepatocellular carcinoma: redefining the limits of curative-intent therapy. (Br J Radiol): citeert 4 publicaties van de site.",
-   "doi": "10.1093/bjr/tqag155",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "58e13a59c3",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "A retrospective study on the outcomes of yttrium-90 radiation segmentectomy with resin microspheres compared to microwave ablation for early primary hepatocellular carcinoma. (J Gastrointest Oncol): citeert 4 publicaties van de site.",
-   "doi": "10.21037/jgo-2026-0208",
-   "raakt": [
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "A prospective randomized trial comparing percutaneous local ablative t",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "e6de37124d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Recent developments and prospects in locoregional therapy of hepatocellular carcinoma. (Abdom Radiol (NY)): citeert 4 publicaties van de site.",
-   "doi": "10.1007/s00261-025-05367-z",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "5213fc3282",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Machine learning models classifiers enable a strong prediction of radioembolization-induced liver disease, and define a new bilirubin threshold for selection of patients. (Eur J Nucl Med Mol Imaging): citeert 4 publicaties van de site.",
-   "doi": "10.1007/s00259-026-07803-8",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Impact of combined selective internal radiation therapy and sorafenib "
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "7123739b95",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Utility of Yttrium-90 Radioembolization for the Treatment of Fibrolamellar Hepatocellular Carcinoma: A Tertiary Cancer Center Experience (Journal of Hepatocellular Carcinoma): citeert 3 publicaties van de site.",
-   "doi": "10.2147/jhc.s546213",
-   "raakt": [
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "6092d58464",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Prognostic Value of Liver Function and Tumor Burden Scores in Patients with HCC After Transarterial Radioembolization - Retrospective Single Center Analysis. (J Gastrointest Cancer): citeert 3 publicaties van de site.",
-   "doi": "10.1007/s12029-026-01572-1",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "Impact of combined selective internal radiation therapy and sorafenib "
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "b04a4496e8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "A novel approach to radioembolization treatment planning using a hybrid [99mTc]Tc-MAA contrast enhanced SPECT/CT. (Eur J Nucl Med Mol Imaging): citeert 3 publicaties van de site.",
-   "doi": "10.1007/s00259-026-08027-6",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "A global evaluation of advanced dosimetry in transarterial radioemboli",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "817d5f260a",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Radiobiological comparison of holmium-166 and yttrium-90 for hepatocellular carcinoma treatment in vitro. (Nucl Med Commun): citeert 3 publicaties van de site.",
-   "doi": "10.1097/mnm.0000000000002190",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "Personalised versus standard dosimetry approach of selective internal "
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "36e8d73199",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Radioembolization Practice in North America Versus Europe: Results from a Global Survey. (Curr Oncol): citeert 3 publicaties van de site.",
-   "doi": "10.3390/curroncol33050285",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "A global evaluation of advanced dosimetry in transarterial radioemboli",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "1c8a15af14",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Single-system outcomes after adopting yttrium-90 radioembolization with personalized dosimetry as the primary treatment approach for unresectable, solitary hepatocellular carcinoma. (ESMO Gastrointest Oncol): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.esmogo.2026.100309",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "A global evaluation of advanced dosimetry in transarterial radioemboli",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "855d109c56",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Yttrium-90 radioembolization as an in vivo immune modulator: clinical evidence and pharmacologic implications. (Front Pharmacol): citeert 3 publicaties van de site.",
-   "doi": "10.3389/fphar.2026.1770097",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "A Phase I/IIa Trial of Yttrium-90 Radioembolization in Combination wit"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "0fd255a363",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Role of Liver Function in the Multiparametric Assessment of Hepatocellular Carcinoma. (Medicina (Kaunas)): citeert 3 publicaties van de site.",
-   "doi": "10.3390/medicina62010138",
-   "raakt": [
-    "Radioembolization for Hepatocellular Carcinoma Using Yttrium-90 Micros",
-    "A global evaluation of advanced dosimetry in transarterial radioemboli",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "e6753859dd",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Epithelial-Mesenchymal Transition and Stress Adaptations Underlie Yttrium-90 Resistance in Liver Cancer Cell Lines. (Cancer Res Commun): citeert 3 publicaties van de site.",
-   "doi": "10.1158/2767-9764.crc-25-0627",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "A global evaluation of advanced dosimetry in transarterial radioemboli",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "bb17b8c747",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Phase I/II, first-in-human study of yttrium-90 carbon microspheres in patients with unresectable hepatocellular carcinoma: Safety and early efficacy profiles. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.4169",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "bfb3c52508",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Yttrium-90 Radioembolization Through Parasitized Extra-Hepatic Arteries in Hepatocellular Carcinoma: A Comprehensive Review. (Curr Oncol): citeert 6 publicaties van de site.",
-   "doi": "10.3390/curroncol33110706",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Y90 Radioembolization Significantly Prolongs Time to Progression Compa",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Advances and Emerging Techniques in Y-90 Radioembolization for Hepatoc",
-    "Yttrium-90 Radioembolization for the Treatment of Solitary, Unresectab"
-   ],
-   "lijkt_op": null
-  },
-  {
    "id": "f2a5c60659",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2947,48 +2241,6 @@
    "wat": "Study Protocol of OLIGOPELVIS 2-GETUG P12: A Randomized Phase 3 Study Comparing Intermittent Androgen-deprivation Therapy with or Without Salvage High-dose Intensity-modulated Radiotherapy to Oligorecurrent Pelvic and Para-aortic Lymph Nodes in Patients with Biochemically Relapsing Prostate Cancer. (Eur Urol Oncol): gerandomiseerd of meta-analyse.",
    "doi": "10.1016/j.euo.2026.04.009",
    "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "4dc4233893",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "net-embolisatie",
-   "wat": "Role of Interventional Oncology in the Management of Neuroendocrine Tumors: 2026 Update. (Curr Oncol Rep): citeert 4 publicaties van de site.",
-   "doi": "10.1007/s11912-026-01822-2",
-   "raakt": [
-    "90Y Radioembolization in the Treatment of Neuroendocrine Neoplasms: Re",
-    "Hepatic arterial embolization and chemoembolization for the treatment ",
-    "Long-term outcomes following 90Y Radioembolization of neuroendocrine l",
-    "Trans-arterial embolization versus chemoembolization for neuroendocrin"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "60a7a7dbd5",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "net-embolisatie",
-   "wat": "Yttrium-90 radioembolization for neuroendocrine liver metastases: baseline vascularity predicts cytoreduction efficacy. (PLoS One): citeert 4 publicaties van de site.",
-   "doi": "10.1371/journal.pone.0352018",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "90Y Radioembolization in the Treatment of Neuroendocrine Neoplasms: Re",
-    "Liver-Directed Therapy for Neuroendocrine Tumor Metastases in the Era ",
-    "Long-term outcomes following 90Y Radioembolization of neuroendocrine l"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "21765909ae",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "net-embolisatie",
-   "wat": "Hepatic arterial embolization procedures in neuroendocrine tumors with carcinoid heart disease: a retrospective single-center study on safety and feasibility. (Endocr Relat Cancer): gerandomiseerd of meta-analyse.",
-   "doi": "10.1530/erc-26-0128",
-   "raakt": [
-    "Transarterial Chemoembolization vs Radioembolization for Neuroendocrin"
-   ],
    "lijkt_op": null
   },
   {
@@ -3325,104 +2577,6 @@
    "lijkt_op": null
   },
   {
-   "id": "0321399409",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "Factors influencing future liver remnant hypertrophy after portal vein embolization: a mini review. (Front Surg): citeert 5 publicaties van de site.",
-   "doi": "10.3389/fsurg.2026.1979361",
-   "raakt": [
-    "Liver regeneration after portal and hepatic vein embolization improves",
-    "ALPPS Versus Portal Vein Embolization for Hepatitis-related Hepatocell",
-    "Portal Vein Embolization is Associated with Reduced Liver Failure and ",
-    "Preoperative Portal Vein Embolization for Liver Resection: An updated ",
-    "Predictive Factors for Hypertrophy of the Future Liver Remnant After P"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "d7319afa3d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "Research advances in dual-conversion therapy for hepatocellular carcinoma. (Crit Rev Oncol Hematol): citeert 5 publicaties van de site.",
-   "doi": "10.1016/j.critrevonc.2026.105404",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "6f94d5e2d1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "Compensatory Hypertrophy and Changes of Liver Function After Sequential Transarterial Chemoembolization, Stereotactic Body Radiation Therapy, and Immunotherapy (START-FIT) in Unresectable Hepatocellular Carcinoma (International Journal of Radiation Oncology*Biology*Physics): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.ijrobp.2025.12.019",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "Impact of combined selective internal radiation therapy and sorafenib ",
-    "Predictive Factors for Hypertrophy of the Future Liver Remnant After P"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "fa2fde7e78",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "The Modern Continuum of Care for Colorectal Liver Metastases: A Comprehensive Review. (Am Surg): citeert 4 publicaties van de site.",
-   "doi": "10.1177/00031348261504348",
-   "raakt": [
-    "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Thermal ablation versus surgical resection of small-size colorectal li",
-    "First-line selective internal radiotherapy plus chemotherapy versus ch",
-    "Radioembolization With Chemotherapy for Colorectal Liver Metastases: A"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "f468f95249",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "Enhancing future liver remnant hypertrophy: innovative preoperative strategies and emerging technologies. (Transl Gastroenterol Hepatol): gerandomiseerd of meta-analyse.",
-   "doi": "10.21037/tgh-2025-151",
-   "raakt": [
-    "Predictive Factors for Hypertrophy of the Future Liver Remnant After P"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "7084310c2c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "Beyond Unresectability in Hepatopancreatobiliary Cancer: A Constraint-Based Surgical Decision Algorithm Integrating Transplant Techniques. (Cancers (Basel)): citeert 4 publicaties van de site.",
-   "doi": "10.3390/cancers18223666",
-   "raakt": [
-    "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Thermal ablation versus surgical resection of small-size colorectal li",
-    "ALPPS Improves Resectability Compared With Conventional Two-stage Hepa",
-    "Liver regeneration after portal and hepatic vein embolization improves"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "c5cc825b48",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "pve",
-   "wat": "The International Collaborative DRAGON-2 and DRAGON-PLC Randomized Controlled Trials: Combined Portal and Hepatic Vein Embolization versus Portal Vein Embolization in Patients with Liver Malignancies and an Insufficient Future Liver Remnant (HPB): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.hpb.2026.08.486",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "505535a6c3",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -3588,16 +2742,6 @@
    }
   },
   {
-   "id": "bcdd86ceec",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "vertebroplastiek",
-   "wat": "SPINAL: study protocol for a multicenter non-inferiority trial evaluating reduce vertebral irradiation volumes in palliative radiotherapy for spinal bone metastases on analgesic efficacy. (BMC Cancer): gerandomiseerd of meta-analyse.",
-   "doi": "10.1186/s12885-026-16053-8",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "d8a01e0e4e",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -3662,22 +2806,6 @@
    "veld": "latest[1]"
   },
   {
-   "id": "bf5e064319",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-ablatie",
-   "wat": "latest[24]: getallen verschillen tussen NL [] en EN ['5'].",
-   "veld": "latest[24]"
-  },
-  {
-   "id": "5881f63e98",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-ablatie",
-   "wat": "latest[25]: getallen verschillen tussen NL [] en EN ['2'].",
-   "veld": "latest[25]"
-  },
-  {
    "id": "3cd1421b8e",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -3702,14 +2830,6 @@
    "veld": "latest[129]"
   },
   {
-   "id": "82f01472d7",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tare",
-   "wat": "latest[44]: getallen verschillen tussen NL ['7'] en EN [].",
-   "veld": "latest[44]"
-  },
-  {
    "id": "3b70205dc0",
    "prioriteit": 2,
    "soort": "nl_en_verschil",
@@ -3724,6 +2844,14 @@
    "kaart": "lymfocele",
    "wat": "latest[2]: getallen verschillen tussen NL ['3'] en EN [].",
    "veld": "latest[2]"
+  },
+  {
+   "id": "401f6b6e5e",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "pve",
+   "wat": "latest[33]: getallen verschillen tussen NL [] en EN ['1', '1'].",
+   "veld": "latest[33]"
   },
   {
    "id": "65a519e16d",
@@ -3805,24 +2933,10 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "583b6de75d",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "hcc-ablatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "175225019f",
    "prioriteit": 3,
    "soort": "belasting_invullen",
    "kaart": "hcc-tace",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "8ecd7392e9",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "hcc-tare",
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
@@ -3861,13 +2975,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "8f587b9e7a",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "net-embolisatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "25663d5baf",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -3879,13 +2986,6 @@
    "prioriteit": 3,
    "soort": "belasting_invullen",
    "kaart": "prostaat-ablatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "31d7fdbddd",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "pve",
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
@@ -3921,20 +3021,6 @@
    "prioriteit": 3,
    "soort": "belasting_invullen",
    "kaart": "vcs-stent",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "24f5814f8f",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "vertebroplastiek",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "25c58e955d",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "wervel-ablatie",
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
@@ -4243,202 +3329,13 @@
    "url": "https://journals.sagepub.com/doi/full/10.1177/14574969231156354"
   },
   {
-   "id": "080caf000e",
+   "id": "6d37bce29e",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Efficacy of microwave ablation versus radiofrequency ablation for the treatment of hepatoc': ['0.27', '0.66', '1.62', '3.94'] (van 12) niet in het abstract.",
-   "veld": "core[2]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29503247/"
-  },
-  {
-   "id": "5eba631b25",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Adjuvant sorafenib for hepatocellular carcinoma after resection or ablation (STORM): a pha': ['1134', '33.3', '33.7'] (van 14) niet in het abstract.",
-   "veld": "core[6]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26361969/"
-  },
-  {
-   "id": "a75e931624",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Surgery Versus Ablation for Hepatocellular Carcinoma: A Randomized Controlled Trial (SURF-': ['0.08', '0.77', '0.84'] (van 17) niet in het abstract.",
-   "veld": "core[8]",
-   "url": "https://doi.org/10.1200/JCO-24-02030"
-  },
-  {
-   "id": "ec867ba016",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Recurrent Small Hepatoce': ['0014', '0190', '0830', '19'] (van 21) niet in het abstract.",
+   "wat": "Samenvatting van 'Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Recurrent Small Hepatoce': ['0014', '0190', '0830'] (van 21) niet in het abstract.",
    "veld": "core[9]",
    "url": "https://doi.org/10.1200/JCO-24-01532"
-  },
-  {
-   "id": "937aa7222e",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab for high-risk hepatoc': ['13', '134', '26', '334', '41', '668'] (van 22) niet in het abstract.",
-   "veld": "core[10]",
-   "url": "https://doi.org/10.1016/j.jhep.2026.01.006"
-  },
-  {
-   "id": "920938eccc",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Irreversible electroporation as a definitive treatment for early-stage HCC unsuitable for ': ['3.6', '47'] (van 19) niet in het abstract.",
-   "veld": "latest[6]",
-   "url": "https://link.springer.com/article/10.1007/s44343-025-00018-y"
-  },
-  {
-   "id": "5951bf2244",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'The Safety Standards for Liver Percutaneous Thermal Ablation: A Meta-Analysis of Adverse E': ['0.41', '0.85', '49'] (van 17) niet in het abstract.",
-   "veld": "latest[10]",
-   "url": "https://doi.org/10.1148/radiol.251517"
-  },
-  {
-   "id": "c87162d82f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Transarterial Chemoembolization with Radiofrequency Ablation versus Surgical Resection for': ['0.01', '0.26', '0.78'] (van 21) niet in het abstract.",
-   "veld": "latest[18]",
-   "url": "https://doi.org/10.1148/radiol.241096"
-  },
-  {
-   "id": "6188c3803d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Locoregional Therapies for Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis': ['11576', '40'] (van 7) niet in het abstract.",
-   "veld": "latest[30]",
-   "url": "https://doi.org/10.1001/jamanetworkopen.2024.47995"
-  },
-  {
-   "id": "fa92934bc6",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency Ablation Versus Repeat Hepatectomy for Recurrent Hepatocellular Carcinoma: ': ['0.18', '0.79', '0.93', '30'] (van 14) niet in het abstract.",
-   "veld": "latest[43]",
-   "url": "https://doi.org/10.1007/s00268-022-06691-x"
-  },
-  {
-   "id": "f9a48eb6b3",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Efficacy and safety of percutaneous cryoablation for elderly patients with small hepatocel': ['0039', '0309', '0331', '0735', '0886'] (van 21) niet in het abstract.",
-   "veld": "latest[45]",
-   "url": "https://doi.org/10.1111/liv.15169"
-  },
-  {
-   "id": "dafd72dc6b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Long-term Outcomes of Patients with Hepatocellular Carcinoma Who Underwent Microwave Ablat': ['0162', '0678'] (van 17) niet in het abstract.",
-   "veld": "latest[47]",
-   "url": "https://doi.org/10.1016/j.jvir.2022.12.466"
-  },
-  {
-   "id": "9f2a2a65ef",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Hyperthermia ablation combined with transarterial chemoembolization versus monotherapy for': ['1.46', '1.96', '2.46', '36', '6.37'] (van 10) niet in het abstract.",
-   "veld": "latest[50]",
-   "url": "https://doi.org/10.1002/cam4.4350"
-  },
-  {
-   "id": "459367060d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Long-term Effects of Repeat Hepatectomy vs Percutaneous Radiofrequency Ablation Among Pati': ['0.04', '0.09', '0.17'] (van 26) niet in het abstract.",
-   "veld": "latest[60]",
-   "url": "https://doi.org/10.1001/jamaoncol.2019.4477"
-  },
-  {
-   "id": "60d62bbfb9",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Chemoembolization Combined with Radiofrequency Ablation for Medium-Sized Hepatocellular Ca': ['0.01', '0022'] (van 15) niet in het abstract.",
-   "veld": "latest[70]",
-   "url": "https://doi.org/10.1016/j.jvir.2019.06.006"
-  },
-  {
-   "id": "940beb25a1",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency Ablation Following Downstaging of Hepatocellular Carcinoma by Using Transar': ['0.39', '0.73', '0.74'] (van 15) niet in het abstract.",
-   "veld": "latest[71]",
-   "url": "https://doi.org/10.1148/radiol.2019181991"
-  },
-  {
-   "id": "d8250d6953",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'A prospective randomized study comparing radiofrequency ablation and hepatic resection for': ['103', '15', '1948', '217', '24', '46', '68'] (van 21) niet in het abstract.",
-   "veld": "latest[73]",
-   "url": "https://doi.org/10.4174/astr.2018.94.2.74"
-  },
-  {
-   "id": "d755fc84ee",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Randomized clinical trial of hepatic resection versus radiofrequency ablation for early-st': ['18.6', '31.9', '33.6', '41.5', '41.8', '46.6', '47.6', '50.9', '66.4', '66.5', '70.6', '71.3', '74.1', '80.6', '81.7', '82.3', '94.5', '95.4'] (van 23) niet in het abstract.",
-   "veld": "latest[77]",
-   "url": "https://doi.org/10.1002/bjs.10677"
-  },
-  {
-   "id": "dc7dff4f4b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Randomized clinical trial of chemoembolization plus radiofrequency ablation versus partial': ['1.9', '200', '35.5', '44.9', '45.7', '48.4', '61.9', '67.2', '68.2', '83.7'] (van 18) niet in het abstract.",
-   "veld": "latest[82]",
-   "url": "https://doi.org/10.1002/bjs.10061"
-  },
-  {
-   "id": "66df33ff5f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency ablation as an alternative to hepatic resection for single small hepatocell': ['25.1', '37.5', '39.4', '60.6', '61.2', '82.1', '87.6'] (van 15) niet in het abstract.",
-   "veld": "latest[88]",
-   "url": "https://doi.org/10.1002/bjs.9960"
-  },
-  {
-   "id": "ad3275d6c4",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Small Hepatocellular Carcinoma: Radiofrequency Ablation versus Nonanatomic Resection--Prop': ['0093', '0194'] (van 16) niet in het abstract.",
-   "veld": "latest[89]",
-   "url": "https://doi.org/10.1148/radiol.15141483"
-  },
-  {
-   "id": "6f184151ba",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Outcomes After Stereotactic Body Radiotherapy or Radiofrequency Ablation for Hepatocellula': ['0.14', '0.31', '0025', '0617'] (van 23) niet in het abstract.",
-   "veld": "latest[92]",
-   "url": "https://doi.org/10.1200/jco.2015.61.4925"
   },
   {
    "id": "849469d236",
@@ -4495,76 +3392,22 @@
    "url": "https://doi.org/10.1148/radiol.2015142140"
   },
   {
-   "id": "82eacec49d",
+   "id": "a75c3cf835",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Efficacy and safety of selective internal radiotherapy with yttrium-90 resin microspheres ': ['0.18', '0042', '11.6', '40.7', '459', '63', '9.9'] (van 8) niet in het abstract.",
+   "wat": "Samenvatting van 'Efficacy and safety of selective internal radiotherapy with yttrium-90 resin microspheres ': ['0.18', '0.94', '1.15', '1.41', '459', '9.9'] (van 17) niet in het abstract.",
    "veld": "core[9]",
    "url": "https://doi.org/10.1016/S1470-2045(17)30683-6"
   },
   {
-   "id": "d4d93d2a1c",
+   "id": "8f6df98e39",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Radiation Segmentectomy versus Combined Chemoembolization plus Microwave Ablation: Histopa': ['0141', '0484'] (van 15) niet in het abstract.",
-   "veld": "latest[1]",
-   "url": "https://doi.org/10.1016/j.jvir.2026.108926"
-  },
-  {
-   "id": "600758b4bd",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Microbubble-based Radiosensitization of Hepatocellular Carcinoma: Evaluation of Safety and': ['0.01', '0.03'] (van 15) niet in het abstract.",
-   "veld": "latest[9]",
-   "url": "https://doi.org/10.1148/radiol.250083"
-  },
-  {
-   "id": "b885379f9d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Effectiveness and safety of selective internal radiation therapy using yttrium-90 glass mi': ['13.3', '16.8', '18.9', '19.7', '20.1', '21.1', '21.8', '23.3', '30.7', '35.3', '5.8', '57.9'] (van 19) niet in het abstract.",
-   "veld": "latest[11]",
-   "url": "https://doi.org/10.1016/j.eclinm.2026.103884"
-  },
-  {
-   "id": "899c5f72ee",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Hepatocellular carcinoma patients treated with TARE monotherapy or combination therapy wit': ['14', '16.1', '18.3'] (van 15) niet in het abstract.",
-   "veld": "latest[15]",
-   "url": "https://link.springer.com/article/10.1007/s44343-026-00035-5"
-  },
-  {
-   "id": "8e72f2236f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Safety and Efficacy of 166Ho Radioembolization in Hepatocellular Carcinoma: The HEPAR Prim': ['31', '87'] (van 12) niet in het abstract.",
-   "veld": "latest[33]",
-   "url": "https://doi.org/10.2967/jnumed.122.263823"
-  },
-  {
-   "id": "47d54f5af2",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Radioembolisation with Y90-resin microspheres followed by nivolumab for advanced hepatocel': ['10', '16.4', '30.6', '48.1'] (van 12) niet in het abstract.",
-   "veld": "latest[36]",
-   "url": "https://doi.org/10.1016/S2468-1253(21)00305-8"
-  },
-  {
-   "id": "17e022721f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Yttrium-90 radioembolization for intermediate-advanced hepatocellular carcinoma: a phase 2': ['17', '35'] (van 20) niet in het abstract.",
-   "veld": "latest[46]",
-   "url": "https://doi.org/10.1002/hep.26014"
+   "wat": "Samenvatting van 'Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carc': ['28', '30', '34'] (van 16) niet in het abstract.",
+   "veld": "latest[55]",
+   "url": "https://doi.org/10.1007/s00259-020-04976-8"
   },
   {
    "id": "cdcdc1b217",
@@ -4684,24 +3527,6 @@
    "url": "https://link.springer.com/article/10.1007/s00270-026-04371-0"
   },
   {
-   "id": "85f8866729",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "net-embolisatie",
-   "wat": "Samenvatting van 'Trans-arterial embolization versus chemoembolization for neuroendocrine liver metastases: ': ['10.7', '29.3'] (van 10) niet in het abstract.",
-   "veld": "latest[6]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/39271375/"
-  },
-  {
-   "id": "9ea75e2f01",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "net-embolisatie",
-   "wat": "Samenvatting van 'Surgical liver debulking and bland embolization for controlling liver metastases in patien': ['0.03', '0.04', '0.31'] (van 26) niet in het abstract.",
-   "veld": "latest[13]",
-   "url": "https://doi.org/10.1016/j.surg.2026.110594"
-  },
-  {
    "id": "97fa4a8d34",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -4763,42 +3588,6 @@
    "wat": "Samenvatting van 'Focal Laser Ablation Versus Radical Prostatectomy for Localized Prostate Cancer: Survival ': ['0.0016', '0.79'] (van 15) niet in het abstract.",
    "veld": "latest[5]",
    "url": "https://doi.org/10.1016/j.clgc.2019.08.008"
-  },
-  {
-   "id": "34a8dd2c08",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Samenvatting van 'Future liver remnant hypertrophy and postoperative outcomes: segmental versus main right p': ['25.3', '71'] (van 9) niet in het abstract.",
-   "veld": "latest[0]",
-   "url": "https://cvirendovasc.springeropen.com/articles/10.1186/s42155-025-00537-y"
-  },
-  {
-   "id": "bbade1856f",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Samenvatting van 'Liver regeneration after portal and hepatic vein embolization improves overall survival co': ['2.5', '3.5'] (van 9) niet in het abstract.",
-   "veld": "latest[3]",
-   "url": "https://doi.org/10.1093/bjs/znae087"
-  },
-  {
-   "id": "68bf7a0bb2",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Samenvatting van 'ALPPS VS PVE VS LVD: selecting the optimal liver hypertrophy method for patients with live': ['0.21', '0.93', '1.23', '1.75', '1.99', '2.22', '3.24', '58.57'] (van 19) niet in het abstract.",
-   "veld": "latest[4]",
-   "url": "https://doi.org/10.1016/j.hpb.2026.04.464"
-  },
-  {
-   "id": "30de974351",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "pve",
-   "wat": "Samenvatting van 'Chemotherapy after portal vein embolization to protect against tumor growth during liver h': ['0.03', '208'] (van 5) niet in het abstract.",
-   "veld": "latest[20]",
-   "url": "https://doi.org/10.1001/jamasurg.2013.2126"
   },
   {
    "id": "49b5ef24a2",
@@ -4997,60 +3786,6 @@
    "wat": "Samenvatting van 'Malignant Superior Vena Cava Syndrome: A Comparative Cohort Study of Treatment with Covere': ['0038', '0549', '0674'] (van 15) niet in het abstract.",
    "veld": "core[7]",
    "url": "https://doi.org/10.1148/radiol.12120517"
-  },
-  {
-   "id": "1e69f46daf",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "vertebroplastiek",
-   "wat": "Samenvatting van 'Balloon kyphoplasty in malignant spinal fractures: a systematic review and meta-analysis': ['306', '741'] (van 3) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-8-12"
-  },
-  {
-   "id": "ad21b337d4",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "vertebroplastiek",
-   "wat": "Samenvatting van 'Pain Relief and Safety of Microwave Ablation Combined with Percutaneous Vertebroplasty for': ['67', '70'] (van 8) niet in het abstract.",
-   "veld": "latest[13]",
-   "url": "https://doi.org/10.1055/s-0042-1758121"
-  },
-  {
-   "id": "40dcae0e5a",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "vertebroplastiek",
-   "wat": "Samenvatting van 'Safety and efficacy of percutaneous vertebroplasty in malignancy: a systematic review': ['30', '987'] (van 5) niet in het abstract.",
-   "veld": "latest[18]",
-   "url": "https://doi.org/10.1016/j.crad.2010.09.011"
-  },
-  {
-   "id": "f591df505b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Samenvatting van 'Radiation therapy alone versus radiation therapy plus radiofrequency ablation/vertebral au': ['0.77', '0.92'] (van 10) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://doi.org/10.1093/neuonc/noaf231"
-  },
-  {
-   "id": "59dd4403b5",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Samenvatting van 'Microwave ablation combined with cementoplasty under real-time temperature monitoring in t': ['178.5', '24', '43.9'] (van 9) niet in het abstract.",
-   "veld": "latest[5]",
-   "url": "https://link.springer.com/article/10.1186/s12891-022-05999-y"
-  },
-  {
-   "id": "cf57b50eb6",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Samenvatting van 'Stereotactic body radiotherapy versus conventional external beam radiotherapy in patients ': ['0.0002', '1.14', '1.33', '1.55', '6.7'] (van 17) niet in het abstract.",
-   "veld": "latest[8]",
-   "url": "https://doi.org/10.1016/s1470-2045(21)00196-0"
   },
   {
    "id": "87808cd05d",
