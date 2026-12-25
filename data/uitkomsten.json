@@ -4,8 +4,8 @@
  "samenvatting": {
   "niet_herleid": 122,
   "bron_onbekend": 11,
-  "geverifieerd": 67,
-  "geen_abstract": 17,
+  "geverifieerd": 66,
+  "geen_abstract": 18,
   "zonder_getal": 2
  },
  "records": [
@@ -1037,13 +1037,16 @@
    "status": "niet_herleid"
   },
   {
-   "id": "be9ae7c52b",
+   "id": "856a114dc5",
    "kaart": "hcc-tace",
    "regel": 2,
-   "tekst_nl": "Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025).",
-   "tekst_en": "Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025).",
+   "tekst_nl": "Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). Bij zeer groot HCC (mediaan 10,9 cm) gaf een driedubbel regime een langere mediane overleving dan epirubicine alleen (10,5 tegen 5,9 maanden; p<0,001; 365 patiënten); zonder sponsembolisatie was de overleving niet significant korter (10,1 tegen 10,5 maanden; p=0,20; Shi et al., J Natl Cancer Inst 2012).",
+   "tekst_en": "Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). In very large HCC (median 10.9 cm) a triple-drug regimen gave a longer median survival than epirubicin alone (10.5 versus 5.9 months; p<0.001; 365 patients); without sponge embolisation survival was not significantly shorter (10.1 versus 10.5 months; p=0.20; Shi et al., J Natl Cancer Inst 2012).",
    "soort": "overleving",
-   "tijdstip": [],
+   "tijdstip": [
+    "5,9 maanden",
+    "10,5 maanden"
+   ],
    "kerngetallen": [
     "0.9"
    ],
@@ -1052,18 +1055,22 @@
     "0.22",
     "455",
     "1.01",
-    "247"
+    "247",
+    "10.9",
+    "10.5",
+    "5.9",
+    "0001",
+    "365"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1159/000552229",
-    "url": "https://doi.org/10.1159/000552229",
-    "titel": "Transarterial Chemoembolization plus Systemic Therapy versus Transarterial Chemoembolization alone for Unresectable, Nonmetastatic Hepatocellular Carcinoma: Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
+    "sleutel": "doi.org/10.1093/jnci/djs464",
+    "url": "https://doi.org/10.1093/jnci/djs464",
+    "titel": "Roles played by chemolipiodolization and embolization in chemoembolization for hepatocellular carcinoma: single-blind, randomized trial",
     "lijst": "latest",
-    "opzet": "meta_rct",
-    "n": 2296
+    "opzet": "rct",
+    "n": 365
    },
-   "niet_in_abstract": [],
-   "status": "geverifieerd"
+   "status": "geen_abstract"
   },
   {
    "id": "eff995968f",
