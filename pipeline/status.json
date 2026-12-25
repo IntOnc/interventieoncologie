@@ -1,145 +1,145 @@
 {
-  "toelichting": "Per ronde de laatste run. Wordt door elke ronde bijgewerkt en door de bewakingstaak gelezen.",
-  "rondes": {
-    "dagelijks": {
-      "datum": "2026-12-25",
-      "geslaagd": true,
-      "venster_van": "2026-12-20",
-      "venster_tot": "2026-12-25",
-      "bekeken": 110,
-      "opgenomen": 7,
-      "tekstwijzigingen": 0,
-      "toelichting": "Verslag 2026-12-24 (5499 open, achterstandsgrens 20/12). Alle 110 items die sinds 2026-12-20 nieuw in nieuw.json kwamen beoordeeld; ESMO-congresabstracts zonder tekst blijven staan. 28 prio 1-taken afgehandeld (23 trialsignalen zonder nieuwe resultatenpublicatie, 4 nieuwe publicaties, 1 kandidaat). Opgenomen: hcc-tace (target trial emulation adjuvante TACE, 10-jaarsoverleving na cTACE), rcc-ablatie (meta-analyse cryoablatie tegen partiele nefrectomie cT1b, cryoablatie naar PADUA), hcc-ablatie (MWA 3 tot 5 cm), prostaat-ablatie (partiele klierablatie tegen prostatectomie, gematcht), crc-ablatie (COLLISION-consensus in guides). 10 items wacht_op_index (JVIR online first zonder DOI, histotripsie-meta-analyse, COMBO-RFA-congresabstract, Merkelcel-ECT). Open: richtlijntaak AUA (paginatitel nog 2021, gelijk aan de pagina; auanet.org via WebFetch niet bereikbaar). Let op: resultaten NCT03457948 gepost op ClinicalTrials.gov (net-embolisatie, lopende studie). Gmail: geen Formspree-meldingen in de laatste 4 dagen."
+ "toelichting": "Per ronde de laatste run. Wordt door elke ronde bijgewerkt en door de bewakingstaak gelezen.",
+ "rondes": {
+  "dagelijks": {
+   "datum": "2026-12-25",
+   "geslaagd": true,
+   "venster_van": "2026-12-20",
+   "venster_tot": "2026-12-25",
+   "bekeken": 110,
+   "opgenomen": 7,
+   "tekstwijzigingen": 0,
+   "toelichting": "Verslag 2026-12-24 (5499 open, achterstandsgrens 20/12). Alle 110 items die sinds 2026-12-20 nieuw in nieuw.json kwamen beoordeeld; ESMO-congresabstracts zonder tekst blijven staan. 28 prio 1-taken afgehandeld (23 trialsignalen zonder nieuwe resultatenpublicatie, 4 nieuwe publicaties, 1 kandidaat). Opgenomen: hcc-tace (target trial emulation adjuvante TACE, 10-jaarsoverleving na cTACE), rcc-ablatie (meta-analyse cryoablatie tegen partiele nefrectomie cT1b, cryoablatie naar PADUA), hcc-ablatie (MWA 3 tot 5 cm), prostaat-ablatie (partiele klierablatie tegen prostatectomie, gematcht), crc-ablatie (COLLISION-consensus in guides). 10 items wacht_op_index (JVIR online first zonder DOI, histotripsie-meta-analyse, COMBO-RFA-congresabstract, Merkelcel-ECT). Open: richtlijntaak AUA (paginatitel nog 2021, gelijk aan de pagina; auanet.org via WebFetch niet bereikbaar). Let op: resultaten NCT03457948 gepost op ClinicalTrials.gov (net-embolisatie, lopende studie). Gmail: geen Formspree-meldingen in de laatste 4 dagen."
+  },
+  "studies": {
+   "datum": "2026-12-25",
+   "geslaagd": true,
+   "venster_van": "2026-12-18",
+   "venster_tot": "2026-12-25",
+   "bekeken": 81,
+   "opgenomen": 0,
+   "tekstwijzigingen": 6,
+   "toelichting": "trials.json (81 NCT) vergeleken met de ongoing-regels. Zes statusregels bijgewerkt (sarcoom-lokaal NCT03548428, net-embolisatie NCT03457948 Completed met geposte resultaten maar zonder artikel, vertebroplastiek NCT04242589, ect NCT06647342, thyroid-ablatie NCT04623801, cca-ablatie NCT06304766 Unknown). Open voor volgende ronde: cca-biliair NCT05546372 en NCT05551299 (registerstatus nog niet op kaart), desmoid-cryo NCT06113094 en crc-ablatie NCT04081168 (Unknown), prostaat-ablatie NCT06223295, histotripsie NCT06486454 updatedatum. Twee items naar verwacht.json (LEAP-012 OS ESMO 2026, EMERALD-1 OS ESMO GI 2026). WebSearch werkte; AuntMinnieEurope-pagina over cryoablatie bij mammacarcinoom boven 70 niet leesbaar (PROVENANCE_REQUIRED)."
+  },
+  "richtlijnen": {
+   "datum": "2026-12-18",
+   "geslaagd": false,
+   "venster_van": "2025-01-01",
+   "venster_tot": "2026-12-18",
+   "bekeken": 40,
+   "opgenomen": 2,
+   "tekstwijzigingen": 1,
+   "toelichting": "Guides per kaart nagelopen; CIRSE-lijst, ESMO (OpenAlex), Richtlijnendatabase, AUA. bc-lever: ESMO MBC 2026 + pos g. pve: CIRSE-link gecorrigeerd. Niet bereikbaar: nice.org.uk (IPG-lijst, IPG672), volledige tekst EASL HCC 2025 en ESMO HCC 2025, Springer-pagina CIRSE biliair; NCCN-versies niet gecontroleerd. Volgende ronde: EASL/ESMO HCC-standpunten en NICE."
+  },
+  "archief": {
+   "datum": "2026-12-25",
+   "geslaagd": true,
+   "klaar": false,
+   "kaart": "hcc-tace + grensgevallen 2026",
+   "venster_van": "1996-01-01",
+   "venster_tot": "2026-12-31",
+   "bekeken": 80,
+   "beoordeeld": 80,
+   "opgenomen": 7,
+   "gezien_archief": 20,
+   "afgewezen": 52,
+   "uitgesteld": 1,
+   "wacht_op_index": 0,
+   "tekstwijzigingen": 6,
+   "open_niveau_A": 630,
+   "open_niveau_A_per_kaart": {
+    "hcc-tace": 390,
+    "hcc-ablatie": 240
+   },
+   "open_grensgevallen": 13502,
+   "werkers": [
+    {
+     "werker": 1,
+     "kaart": "hcc-tace (21 uit 2013, 19 uit 2012)",
+     "beoordeeld": 40,
+     "opgenomen": 6,
+     "gezien_archief": 20,
+     "afgewezen": 14,
+     "tekstwijzigingen": 5
     },
-    "studies": {
-      "datum": "2026-12-25",
-      "geslaagd": true,
-      "venster_van": "2026-12-18",
-      "venster_tot": "2026-12-25",
-      "bekeken": 81,
-      "opgenomen": 0,
-      "tekstwijzigingen": 6,
-      "toelichting": "trials.json (81 NCT) vergeleken met de ongoing-regels. Zes statusregels bijgewerkt (sarcoom-lokaal NCT03548428, net-embolisatie NCT03457948 Completed met geposte resultaten maar zonder artikel, vertebroplastiek NCT04242589, ect NCT06647342, thyroid-ablatie NCT04623801, cca-ablatie NCT06304766 Unknown). Open voor volgende ronde: cca-biliair NCT05546372 en NCT05551299 (registerstatus nog niet op kaart), desmoid-cryo NCT06113094 en crc-ablatie NCT04081168 (Unknown), prostaat-ablatie NCT06223295, histotripsie NCT06486454 updatedatum. Twee items naar verwacht.json (LEAP-012 OS ESMO 2026, EMERALD-1 OS ESMO GI 2026). WebSearch werkte; AuntMinnieEurope-pagina over cryoablatie bij mammacarcinoom boven 70 niet leesbaar (PROVENANCE_REQUIRED)."
-    },
-    "richtlijnen": {
-      "datum": "2026-12-18",
-      "geslaagd": false,
-      "venster_van": "2025-01-01",
-      "venster_tot": "2026-12-18",
-      "bekeken": 40,
-      "opgenomen": 2,
-      "tekstwijzigingen": 1,
-      "toelichting": "Guides per kaart nagelopen; CIRSE-lijst, ESMO (OpenAlex), Richtlijnendatabase, AUA. bc-lever: ESMO MBC 2026 + pos g. pve: CIRSE-link gecorrigeerd. Niet bereikbaar: nice.org.uk (IPG-lijst, IPG672), volledige tekst EASL HCC 2025 en ESMO HCC 2025, Springer-pagina CIRSE biliair; NCCN-versies niet gecontroleerd. Volgende ronde: EASL/ESMO HCC-standpunten en NICE."
-    },
-    "archief": {
-      "datum": "2026-12-25",
-      "geslaagd": true,
-      "klaar": false,
-      "kaart": "hcc-tace + grensgevallen 2026",
-      "venster_van": "1996-01-01",
-      "venster_tot": "2026-12-31",
-      "bekeken": 80,
-      "beoordeeld": 80,
-      "opgenomen": 7,
-      "gezien_archief": 20,
-      "afgewezen": 52,
-      "uitgesteld": 1,
-      "wacht_op_index": 0,
-      "tekstwijzigingen": 6,
-      "open_niveau_A": 630,
-      "open_niveau_A_per_kaart": {
-        "hcc-tace": 390,
-        "hcc-ablatie": 240
-      },
-      "open_grensgevallen": 13502,
-      "werkers": [
-        {
-          "werker": 1,
-          "kaart": "hcc-tace (21 uit 2013, 19 uit 2012)",
-          "beoordeeld": 40,
-          "opgenomen": 6,
-          "gezien_archief": 20,
-          "afgewezen": 14,
-          "tekstwijzigingen": 5
-        },
-        {
-          "werker": 2,
-          "kaart": "grensgevallen 2026",
-          "beoordeeld": 40,
-          "opgenomen": 1,
-          "gezien_archief": 0,
-          "afgewezen": 38,
-          "uitgesteld": 1,
-          "tekstwijzigingen": 1
-        }
-      ],
-      "toelichting": "Run 2026-12-24 09:00 met zes werkers; elke werker publiceerde zelf met veilig_publiceren.py, zonder conflicten (werkers 1, 2, 4 en 5 na herhaalde pogingen door gelijktijdige pushes). Coordinator corrigeerde pmid 26998079 van afgewezen naar gezien_archief (vertebroplastiek). Crossref en OpenAlex weigerden via de proxy (403); auteurs en instituten van nieuwe publicaties niet aangevuld, verwerkt met de bestanden."
-    },
-    "paginamodel": {
-      "datum": "2026-12-20",
-      "geslaagd": true,
-      "venster_van": "2026-12-20",
-      "venster_tot": "2026-12-20",
-      "bekeken": 2,
-      "opgenomen": 0,
-      "tekstwijzigingen": 31,
-      "toelichting": "Inhaalslag paginamodel (ronde per kaart, 02:37): twee werkers parallel. crc-ire en lymfocele naar status af met opzet2 (lay 2) in nl en en; crc-ire met vgl_sam ire|rfa (kleine RCT, ongunstig), lymfocele met Moussa (ongecorrigeerd) als vgl_res met kanttekening. Geen omvangoverschrijding op beide pagina's. Alle 41 pagina's af en in opzet 2: klaar op true. Richtlijnendatabase en CIRSE (Springer) niet te openen via WebFetch; gl_kort crc-ire volgt het bestaande standpunt. Nog over een omvanggrens (al af): crc-ablatie, hcc-tace, hcc-ablatie, hcc-tare, cca-biliair, long-ablatie, biopsie, gastrostomie."
-    },
-    "verkenning": {
-      "datum": "2026-12-19",
-      "geslaagd": true,
-      "venster_van": "2025-12-19",
-      "venster_tot": "2026-12-19",
-      "bekeken": 92,
-      "opgenomen": 0,
-      "tekstwijzigingen": 0,
-      "laatste_kaarten": [
-        "crc-ablatie",
-        "net-embolisatie",
-        "vertebroplastiek",
-        "wervel-ablatie",
-        "wervel-embolisatie",
-        "rcc-ablatie"
-      ],
-      "nieuwe_tijdschriften": [
-        "Endoscopy",
-        "Pain Physician",
-        "Gastrointestinal Endoscopy"
-      ],
-      "conceptkaarten": [
-        "prostaat-ablatie"
-      ],
-      "toelichting": "Eerste verkenning. Drie bladen toegevoegd aan groep B (Endoscopy, Pain Physician, Gastrointestinal Endoscopy) en de PubMed-zoekvraag aangevuld. Vijf weesclusters en zeven splitsingssignalen beoordeeld; conceptpagina prostaat-ablatie geschreven (niet live). data/kandidaten.json en data/tijdschriften-kandidaten.json bestaan niet, OpenAlex is vanuit de sessie niet bereikbaar: sneeuwbal per kaart en referenties van reviews niet nagelopen. EAU-tekst alleen via samenvatting gelezen."
-    },
-    "steekproef": {
-      "datum": "2026-12-19",
-      "geslaagd": true,
-      "venster_van": "2026-12-18",
-      "venster_tot": "2026-12-19",
-      "bekeken": 13,
-      "opgenomen": 1,
-      "tekstwijzigingen": 2,
-      "toelichting": "Steekproef 10 items plus 3 archiefbesluiten: 11 klopt, 2 kleine fouten hersteld (biopsie richtlijnregel HCC, crc-tare ontbrekende bronrij Lam 2013). Selectie eerlijk op vertebroplastiek, histotripsie, rcc-ablatie. Doi.org, PLOS, ClinicalTrials.gov en de oude richtlijnlink waren via WebFetch niet bereikbaar; abstracts gelezen uit data/archief/screening."
-    },
-    "paginamodel_extra": {
-      "datum": "2026-12-19",
-      "geslaagd": true,
-      "venster_van": "2026-12-19",
-      "venster_tot": "2026-12-19",
-      "bekeken": 1,
-      "opgenomen": 1,
-      "tekstwijzigingen": 1,
-      "toelichting": "Extra run 22:50 op verzoek van Kenneth, alleen lymfe-interventies, zonder werkers (de reguliere run van 22:37 schrijft onder paginamodel). Alle stappen plus stap 5: lay 2 in nl en en, status af, voordelen en opzet2 true, omvang.py zonder overschrijding. Vergelijking lymfembolisatie|chirurgie (Shigeno, gematcht, ongunstig) met vgl_sam; modaliteit lymfembolisatie toegevoegd aan vergelijkingen.py. Jeon et al., Thorac Cancer 2021 opgenomen voor Kracht van IR. Geen richtlijnen op de pagina. Crossref en OpenAlex niet bereikbaar (proxy); Jeon nagelezen op PMC."
-    },
-    "kaarten": {
-      "datum": "2026-12-24",
-      "geslaagd": true,
-      "venster_van": "2026-12-19",
-      "venster_tot": "2026-12-24",
-      "bekeken": 507,
-      "opgenomen": 19,
-      "tekstwijzigingen": 32,
-      "toelichting": "Tweede run van vandaag, zes pagina's door zes werkers: cca-biliair (5 opgenomen plus 2 lopende studies, 6 tekstwijzigingen; omvang weer binnen de grens), conduit-enkelj (1, 5), crc-tare (4, 6), ect-wervel (1, 3; omvang weer binnen de grens), effusie-drainage (3, 6; TACTIC), gastrostomie (5, 6; omvang weer binnen de grens). Tien getal_herleiden-taken op andere kaarten (bc-cryo, bot-consolidatie, crc-ablatie, crc-ire, desmoid-cryo, ect) afgehandeld: getallen stonden in het abstract van een andere bron op dezelfde regel (koppeling in slim.py neemt alleen de laatste bron). Archief niveau A op alle zes pagina's compleet. Crossref, OpenAlex en PubTator via curl door de proxy geweigerd, meerdere WebFetch-pogingen geweigerd; nieuwe publicaties daardoor zonder volledige auteurslijst. Open: FOXFIRE-getallen (crc-tare), Wang 2020 en Machnik (effusie-drainage), Sundbom 2023 (gastrostomie) niet in abstract; TESLA-RCT (cca-biliair) wacht_op_index."
+    {
+     "werker": 2,
+     "kaart": "grensgevallen 2026",
+     "beoordeeld": 40,
+     "opgenomen": 1,
+     "gezien_archief": 0,
+     "afgewezen": 38,
+     "uitgesteld": 1,
+     "tekstwijzigingen": 1
     }
+   ],
+   "toelichting": "Run 2026-12-24 09:00 met zes werkers; elke werker publiceerde zelf met veilig_publiceren.py, zonder conflicten (werkers 1, 2, 4 en 5 na herhaalde pogingen door gelijktijdige pushes). Coordinator corrigeerde pmid 26998079 van afgewezen naar gezien_archief (vertebroplastiek). Crossref en OpenAlex weigerden via de proxy (403); auteurs en instituten van nieuwe publicaties niet aangevuld, verwerkt met de bestanden."
+  },
+  "paginamodel": {
+   "datum": "2026-12-20",
+   "geslaagd": true,
+   "venster_van": "2026-12-20",
+   "venster_tot": "2026-12-20",
+   "bekeken": 2,
+   "opgenomen": 0,
+   "tekstwijzigingen": 31,
+   "toelichting": "Inhaalslag paginamodel (ronde per kaart, 02:37): twee werkers parallel. crc-ire en lymfocele naar status af met opzet2 (lay 2) in nl en en; crc-ire met vgl_sam ire|rfa (kleine RCT, ongunstig), lymfocele met Moussa (ongecorrigeerd) als vgl_res met kanttekening. Geen omvangoverschrijding op beide pagina's. Alle 41 pagina's af en in opzet 2: klaar op true. Richtlijnendatabase en CIRSE (Springer) niet te openen via WebFetch; gl_kort crc-ire volgt het bestaande standpunt. Nog over een omvanggrens (al af): crc-ablatie, hcc-tace, hcc-ablatie, hcc-tare, cca-biliair, long-ablatie, biopsie, gastrostomie."
+  },
+  "verkenning": {
+   "datum": "2026-12-19",
+   "geslaagd": true,
+   "venster_van": "2025-12-19",
+   "venster_tot": "2026-12-19",
+   "bekeken": 92,
+   "opgenomen": 0,
+   "tekstwijzigingen": 0,
+   "laatste_kaarten": [
+    "crc-ablatie",
+    "net-embolisatie",
+    "vertebroplastiek",
+    "wervel-ablatie",
+    "wervel-embolisatie",
+    "rcc-ablatie"
+   ],
+   "nieuwe_tijdschriften": [
+    "Endoscopy",
+    "Pain Physician",
+    "Gastrointestinal Endoscopy"
+   ],
+   "conceptkaarten": [
+    "prostaat-ablatie"
+   ],
+   "toelichting": "Eerste verkenning. Drie bladen toegevoegd aan groep B (Endoscopy, Pain Physician, Gastrointestinal Endoscopy) en de PubMed-zoekvraag aangevuld. Vijf weesclusters en zeven splitsingssignalen beoordeeld; conceptpagina prostaat-ablatie geschreven (niet live). data/kandidaten.json en data/tijdschriften-kandidaten.json bestaan niet, OpenAlex is vanuit de sessie niet bereikbaar: sneeuwbal per kaart en referenties van reviews niet nagelopen. EAU-tekst alleen via samenvatting gelezen."
+  },
+  "steekproef": {
+   "datum": "2026-12-19",
+   "geslaagd": true,
+   "venster_van": "2026-12-18",
+   "venster_tot": "2026-12-19",
+   "bekeken": 13,
+   "opgenomen": 1,
+   "tekstwijzigingen": 2,
+   "toelichting": "Steekproef 10 items plus 3 archiefbesluiten: 11 klopt, 2 kleine fouten hersteld (biopsie richtlijnregel HCC, crc-tare ontbrekende bronrij Lam 2013). Selectie eerlijk op vertebroplastiek, histotripsie, rcc-ablatie. Doi.org, PLOS, ClinicalTrials.gov en de oude richtlijnlink waren via WebFetch niet bereikbaar; abstracts gelezen uit data/archief/screening."
+  },
+  "paginamodel_extra": {
+   "datum": "2026-12-19",
+   "geslaagd": true,
+   "venster_van": "2026-12-19",
+   "venster_tot": "2026-12-19",
+   "bekeken": 1,
+   "opgenomen": 1,
+   "tekstwijzigingen": 1,
+   "toelichting": "Extra run 22:50 op verzoek van Kenneth, alleen lymfe-interventies, zonder werkers (de reguliere run van 22:37 schrijft onder paginamodel). Alle stappen plus stap 5: lay 2 in nl en en, status af, voordelen en opzet2 true, omvang.py zonder overschrijding. Vergelijking lymfembolisatie|chirurgie (Shigeno, gematcht, ongunstig) met vgl_sam; modaliteit lymfembolisatie toegevoegd aan vergelijkingen.py. Jeon et al., Thorac Cancer 2021 opgenomen voor Kracht van IR. Geen richtlijnen op de pagina. Crossref en OpenAlex niet bereikbaar (proxy); Jeon nagelezen op PMC."
+  },
+  "kaarten": {
+   "datum": "2026-12-25",
+   "geslaagd": true,
+   "venster_van": "2026-12-19",
+   "venster_tot": "2026-12-25",
+   "bekeken": 759,
+   "opgenomen": 36,
+   "tekstwijzigingen": 33,
+   "toelichting": "Zuinige run, zes pagina's door zes werkers: net-embolisatie (8 opgenomen, 6 tekstwijzigingen), vertebroplastiek (3, 5), wervel-ablatie (10, 6; bl: drie kleine RCT's in plaats van 'de enige'), hcc-ablatie (3, 5; archief niveau A compleet, 233 besluiten), hcc-tare (6, 6; nieuwe vergelijking tare|chirurgie), pve (6, 5). Ruim 130 taken afgehandeld, waaronder tien getal_herleiden op andere kaarten en de AUA-richtlijntaak (rcc-ablatie, geen nieuwe versie). Crossref en OpenAlex door de proxy geweigerd (403): nieuwe publicaties zonder volledige auteurs- en instituutlijst, sorteersleutels deels alleen jaar. Signalering: EASL HCC staat op 2018 terwijl een abstract een EASL-richtlijn 2025 noemt (hcc-tare, hcc-ablatie, hcc-tace, pve), niet zelf gelezen; BCLC- en ENETS-links onbereikbaar; recall vertebroplastiek 0,84."
   }
+ }
 }
