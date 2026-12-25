@@ -2,14 +2,14 @@
   "toelichting": "Per ronde de laatste run. Wordt door elke ronde bijgewerkt en door de bewakingstaak gelezen.",
   "rondes": {
     "dagelijks": {
-      "datum": "2026-12-20",
+      "datum": "2026-12-25",
       "geslaagd": true,
-      "venster_van": "2026-11-20",
-      "venster_tot": "2026-12-20",
-      "bekeken": 34,
-      "opgenomen": 10,
+      "venster_van": "2026-12-20",
+      "venster_tot": "2026-12-25",
+      "bekeken": 110,
+      "opgenomen": 7,
       "tekstwijzigingen": 0,
-      "toelichting": "Tweede dagelijkse run op 2026-12-20, zelfde ophaaldata (verslag 2026-12-19, 6665 open, achterstandsgrens 20/12); eerdere run vandaag nam 11 op. Geen prio 1-taken; drie nl_en_verschil-taken afgehandeld (geen echt verschil). Opgenomen in latest: hcc-tare (GI-bijwerkingen radiatiesegmentectomie linkerkwab; radiatiesegmentectomie tegen TACE plus MWA op explantaat; TARE-downstaging bij PVTT naar transplantatie), hcc-tace (precisie-TACE, 3059 patienten), desmoid-cryo (voorspellers na cryoablatie, 75 patienten), thyroid-ablatie (LAITA, RFA bij 251 patienten), crc-ablatie (OPTABLATE), vcs-stent (Japans landelijk, 301 patienten), net-embolisatie (TARE tegen TAE bij longcarcinoid), rcc-ablatie (RFA T1a, 10 jaar). ORCHESTRA bleek al op crc-ablatie te staan. Portastent bij maligne obstructie (Nederlands, 54 patienten) als nieuwe_kaart gemarkeerd. Geen tekstwijzigingen. Gmail: alleen een correctiemelding (niet aangeraakt). data/kandidaten.json ontbreekt nog; fouten ophaalronde: 1 OpenAlex-pagina en NCT07404605."
+      "toelichting": "Verslag 2026-12-24 (5499 open, achterstandsgrens 20/12). Alle 110 items die sinds 2026-12-20 nieuw in nieuw.json kwamen beoordeeld; ESMO-congresabstracts zonder tekst blijven staan. 28 prio 1-taken afgehandeld (23 trialsignalen zonder nieuwe resultatenpublicatie, 4 nieuwe publicaties, 1 kandidaat). Opgenomen: hcc-tace (target trial emulation adjuvante TACE, 10-jaarsoverleving na cTACE), rcc-ablatie (meta-analyse cryoablatie tegen partiele nefrectomie cT1b, cryoablatie naar PADUA), hcc-ablatie (MWA 3 tot 5 cm), prostaat-ablatie (partiele klierablatie tegen prostatectomie, gematcht), crc-ablatie (COLLISION-consensus in guides). 10 items wacht_op_index (JVIR online first zonder DOI, histotripsie-meta-analyse, COMBO-RFA-congresabstract, Merkelcel-ECT). Open: richtlijntaak AUA (paginatitel nog 2021, gelijk aan de pagina; auanet.org via WebFetch niet bereikbaar). Let op: resultaten NCT03457948 gepost op ClinicalTrials.gov (net-embolisatie, lopende studie). Gmail: geen Formspree-meldingen in de laatste 4 dagen."
     },
     "studies": {
       "datum": "2026-12-18",
