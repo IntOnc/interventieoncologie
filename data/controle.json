@@ -5,14 +5,14 @@
   "paren": 2145,
   "nl_en_verschil": 23,
   "publicaties": 1269,
-  "getallen_samenvatting": 13044,
-  "niet_herleid_samenvatting": 891,
-  "zonder_abstract": 143,
+  "getallen_samenvatting": 13505,
+  "niet_herleid_samenvatting": 908,
+  "zonder_abstract": 103,
   "regels": 219,
-  "regels_niet_herleid": 121,
+  "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
   "regels_geverifieerd": 66,
-  "regels_geen_abstract": 19,
+  "regels_geen_abstract": 17,
   "regels_zonder_getal": 2
  },
  "bevindingen": [
@@ -244,6 +244,32 @@
     "987"
    ],
    "van": 5
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "vertebroplastiek",
+   "veld": "results[0]",
+   "id": "4dfaa1a649",
+   "bron": "Percutaneous vertebroplasty for patients with metastatic compression fractures of the thor",
+   "url": "https://doi.org/10.1016/j.spinee.2015.11.033",
+   "niet_in_abstract": [
+    "115",
+    "17.73",
+    "2.96",
+    "33",
+    "34.73",
+    "3426",
+    "54",
+    "638",
+    "66.02",
+    "7.05",
+    "7.48",
+    "74.68",
+    "81",
+    "83",
+    "95"
+   ],
+   "tekst": "Pijn en functie: in een systematische review (3426 patiënten, overwegend niet-gerandomiseerd) daalde de pijnscore bij de eerste controle van 7,48 naar 3,00 na vertebroplastiek en van 7,05 naar 2,96 na"
   },
   {
    "soort": "regel_getal",
@@ -1047,6 +1073,18 @@
    "van": 20
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tace",
+   "veld": "latest[132]",
+   "titel": "Transarterial chemoembolization plus sorafenib: a sequential therapeutic scheme for HCV-re",
+   "url": "https://doi.org/10.1634/theoncologist.2011-0313",
+   "niet_in_abstract": [
+    "23",
+    "62"
+   ],
+   "van": 13
+  },
+  {
    "soort": "regel_getal",
    "kaart": "hcc-tace",
    "veld": "results[1]",
@@ -1058,6 +1096,18 @@
     "52"
    ],
    "tekst": "DEB-TACE of conventionele TACE: objectieve respons 52% versus 44% (p=0,11; PRECISION V, gerandomiseerd, 212 patiënten; Lammer et al., CVIR 2010); 2-jaarsoverleving 56,8% versus 55,4% (p=0,949; PRECISI"
+  },
+  {
+   "soort": "regel_getal",
+   "kaart": "hcc-tace",
+   "veld": "results[2]",
+   "id": "856a114dc5",
+   "bron": "Roles played by chemolipiodolization and embolization in chemoembolization for hepatocellu",
+   "url": "https://doi.org/10.1093/jnci/djs464",
+   "niet_in_abstract": [
+    "0.9"
+   ],
+   "tekst": "Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiën"
   },
   {
    "soort": "regel_getal",
@@ -1171,6 +1221,30 @@
     "35"
    ],
    "van": 20
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tare",
+   "veld": "latest[51]",
+   "titel": "Predictors and outcomes of hepatic decompensation following transarterial locoregional the",
+   "url": "https://doi.org/10.1038/s41598-026-54466-4",
+   "niet_in_abstract": [
+    "1.11",
+    "312"
+   ],
+   "van": 20
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tare",
+   "veld": "latest[54]",
+   "titel": "Same-Day versus Multiday Planning/Treatment Radioembolization with Yttrium-90 Resin Micros",
+   "url": "https://doi.org/10.1016/j.jvir.2025.08.028",
+   "niet_in_abstract": [
+    "0312",
+    "0776"
+   ],
+   "van": 16
   },
   {
    "soort": "samenvatting_getal",
@@ -1637,6 +1711,18 @@
     "0.92"
    ],
    "van": 10
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "wervel-ablatie",
+   "veld": "core[5]",
+   "titel": "Radiofrequency Ablation for the Palliative Treatment of Bone Metastases: Outcomes from the",
+   "url": "https://doi.org/10.1016/j.jvir.2020.07.014",
+   "niet_in_abstract": [
+    "100",
+    "87"
+   ],
+   "van": 8
   },
   {
    "soort": "samenvatting_getal",

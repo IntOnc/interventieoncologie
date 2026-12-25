@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-25",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "niet_herleid": 121,
+  "niet_herleid": 123,
   "bron_onbekend": 11,
   "geverifieerd": 66,
-  "geen_abstract": 19,
+  "geen_abstract": 17,
   "zonder_getal": 2
  },
  "records": [
@@ -325,7 +325,24 @@
     "opzet": "retro",
     "n": 342
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "115",
+    "17.73",
+    "2.96",
+    "33",
+    "34.73",
+    "3426",
+    "54",
+    "638",
+    "66.02",
+    "7.05",
+    "7.48",
+    "74.68",
+    "81",
+    "83",
+    "95"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "fcad7e30df",
@@ -1067,7 +1084,10 @@
     "opzet": "rct",
     "n": 365
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0.9"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "eff995968f",
