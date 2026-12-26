@@ -824,9 +824,9 @@
     "bron": null
    },
    "verdoving": {
-    "waarde": null,
-    "toelichting": "",
-    "bron": null
+    "waarde": "wisselend",
+    "toelichting": "RFA: \"Treatment was performed under general anesthesia/conscious sedation\"; cryoablatie in een andere serie: \"All cryoablation procedures were performed under local anesthesia.\"",
+    "bron": "https://doi.org/10.1007/s00270-013-0644-9"
    },
    "herstel": {
     "waarde": null,
@@ -903,6 +903,28 @@
     "waarde": "ja",
     "toelichting": "\"Two patients ... received repeat treatment between POD30 and POD90, both converted to complete response.\"",
     "bron": "https://doi.org/10.1200/op-25-00550"
+   }
+  },
+  "prostaat-ablatie": {
+   "opname": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "verdoving": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herstel": {
+    "waarde": null,
+    "toelichting": "",
+    "bron": null
+   },
+   "herhaalbaar": {
+    "waarde": "ja",
+    "toelichting": "\"Ten-yr local retreatment and radical treatment were 33% (95% CI = 30-37%) and 30% (95% CI = 27-34%), respectively\" (HEAT en ICE, protocol met twee focale sessies)",
+    "bron": "https://doi.org/10.1016/j.eururo.2026.05.007"
    }
   }
  }
