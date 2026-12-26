@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-26",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2149,
+  "paren": 2157,
   "nl_en_verschil": 23,
-  "publicaties": 1273,
-  "getallen_samenvatting": 13524,
-  "niet_herleid_samenvatting": 908,
-  "zonder_abstract": 106,
+  "publicaties": 1279,
+  "getallen_samenvatting": 13570,
+  "niet_herleid_samenvatting": 910,
+  "zonder_abstract": 110,
   "regels": 219,
   "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
@@ -1085,6 +1085,18 @@
    "van": 13
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tace",
+   "veld": "latest[139]",
+   "titel": "Systematic review of randomized trials for unresectable hepatocellular carcinoma: Chemoemb",
+   "url": "https://doi.org/10.1053/jhep.2003.50047",
+   "niet_in_abstract": [
+    "0.13",
+    "0017"
+   ],
+   "van": 25
+  },
+  {
    "soort": "regel_getal",
    "kaart": "hcc-tace",
    "veld": "results[1]",
@@ -1560,7 +1572,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "cca-biliair",
-   "veld": "latest[12]",
+   "veld": "latest[13]",
    "titel": "Endoscopic Versus Percutaneous Preoperative Biliary Drainage in Patients With Klatskin Tum",
    "url": "https://doi.org/10.1177/1553350620911291",
    "niet_in_abstract": [
@@ -1576,7 +1588,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "cca-biliair",
-   "veld": "latest[14]",
+   "veld": "latest[15]",
    "titel": "Verification of the oncologic inferiority of percutaneous biliary drainage to endoscopic d",
    "url": "https://doi.org/10.1016/j.surg.2016.08.008",
    "niet_in_abstract": [
@@ -1590,7 +1602,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "cca-biliair",
-   "veld": "latest[15]",
+   "veld": "latest[16]",
    "titel": "Comparing Outcomes Following Endoscopic Ultrasound-Guided Biliary Drainage Versus Percutan",
    "url": "https://doi.org/10.1089/lap.2021.0587",
    "niet_in_abstract": [
@@ -1603,7 +1615,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "cca-biliair",
-   "veld": "latest[17]",
+   "veld": "latest[18]",
    "titel": "Comparative Study of Percutaneous Transhepatic Biliary Stent Placement with or without Iod",
    "url": "https://doi.org/10.1016/j.jvir.2016.11.038",
    "niet_in_abstract": [
@@ -3545,7 +3557,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "biopsie",
-   "veld": "latest[12]",
+   "veld": "latest[13]",
    "titel": "Recurrence Risk Following Percutaneous Transthoracic Needle Biopsy in Patients Undergoing ",
    "url": "https://doi.org/10.1148/radiol.250415",
    "niet_in_abstract": [
@@ -3559,7 +3571,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "biopsie",
-   "veld": "latest[14]",
+   "veld": "latest[15]",
    "titel": "Performance of percutaneous core biopsy in predicting renal tumour pathology: a systematic",
    "url": "https://doi.org/10.1111/bju.70045",
    "niet_in_abstract": [
@@ -3573,7 +3585,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "biopsie",
-   "veld": "latest[25]",
+   "veld": "latest[26]",
    "titel": "A meta-analysis supports core needle biopsy by radiologists for better histological diagno",
    "url": "https://doi.org/10.1097/md.0000000000011567",
    "niet_in_abstract": [
@@ -4213,7 +4225,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "prostaat-ablatie",
-   "veld": "latest[3]",
+   "veld": "latest[4]",
    "titel": "Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for",
    "url": "https://doi.org/10.1016/j.clgc.2025.102490",
    "niet_in_abstract": [
@@ -4225,7 +4237,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "prostaat-ablatie",
-   "veld": "latest[5]",
+   "veld": "latest[6]",
    "titel": "Focal Laser Ablation Versus Radical Prostatectomy for Localized Prostate Cancer: Survival ",
    "url": "https://doi.org/10.1016/j.clgc.2019.08.008",
    "niet_in_abstract": [

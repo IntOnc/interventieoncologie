@@ -2,16 +2,15 @@
  "bijgewerkt": "2026-12-26",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 396,
+  "totaal": 393,
   "per_prioriteit": {
-   "1": 5,
+   "1": 1,
    "2": 271,
-   "3": 120
+   "3": 121
   },
   "per_soort": {
    "nieuwe_publicatie": 97,
-   "trial_resultaat": 4,
-   "getal_herleiden": 128,
+   "getal_herleiden": 129,
    "kandidaat": 120,
    "nl_en_verschil": 11,
    "belasting_invullen": 23,
@@ -36,42 +35,6 @@
     "Neurolytic Splanchnic Nerve Block and Pain Relief, Survival, and Quali"
    ],
    "lijkt_op": null
-  },
-  {
-   "id": "3df5bc26c4",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "bc-lever",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for Liver Malignancies: A Systematic Review of the Existing Literature",
-   "nct": "NCT06486454",
-   "doi": "10.1007/s12029-026-01632-6"
-  },
-  {
-   "id": "c191bc4ded",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "hcc-tace",
-   "wat": "NCT04246177 (Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: None",
-   "nct": "NCT04246177",
-   "doi": null
-  },
-  {
-   "id": "a53b6b9ce7",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "histotripsie",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for Liver Malignancies: A Systematic Review of the Existing Literature",
-   "nct": "NCT06486454",
-   "doi": "10.1007/s12029-026-01632-6"
-  },
-  {
-   "id": "4421cf6555",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "rcc-ablatie",
-   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Characterization of Bubble Cloud Formation and Tissue Ablation Using a High-Frequency Endoscopic Histotripsy System",
-   "nct": "NCT05820087",
-   "doi": "10.1016/j.ultrasmedbio.2026.07.025"
   },
   {
    "id": "ea3b76f9b4",
@@ -3242,6 +3205,15 @@
    "url": "https://doi.org/10.1634/theoncologist.2011-0313"
   },
   {
+   "id": "f45965f8e7",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Systematic review of randomized trials for unresectable hepatocellular carcinoma: Chemoemb': ['0.13', '0017'] (van 25) niet in het abstract.",
+   "veld": "latest[139]",
+   "url": "https://doi.org/10.1053/jhep.2003.50047"
+  },
+  {
    "id": "a75c3cf835",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -3445,7 +3417,7 @@
    "soort": "getal_herleiden",
    "kaart": "prostaat-ablatie",
    "wat": "Samenvatting van 'Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for': ['0083', '0481'] (van 9) niet in het abstract.",
-   "veld": "latest[3]",
+   "veld": "latest[4]",
    "url": "https://doi.org/10.1016/j.clgc.2025.102490"
   },
   {
@@ -3454,7 +3426,7 @@
    "soort": "getal_herleiden",
    "kaart": "prostaat-ablatie",
    "wat": "Samenvatting van 'Focal Laser Ablation Versus Radical Prostatectomy for Localized Prostate Cancer: Survival ': ['0.0016', '0.79'] (van 15) niet in het abstract.",
-   "veld": "latest[5]",
+   "veld": "latest[6]",
    "url": "https://doi.org/10.1016/j.clgc.2019.08.008"
   },
   {
