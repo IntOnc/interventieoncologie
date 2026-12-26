@@ -2,14 +2,15 @@
  "bijgewerkt": "2026-12-26",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 373,
+  "totaal": 332,
   "per_prioriteit": {
-   "1": 1,
-   "2": 262,
+   "1": 5,
+   "2": 217,
    "3": 110
   },
   "per_soort": {
-   "nieuwe_publicatie": 94,
+   "nieuwe_publicatie": 49,
+   "trial_resultaat": 4,
    "getal_herleiden": 115,
    "kandidaat": 119,
    "nl_en_verschil": 12,
@@ -22,19 +23,56 @@
  },
  "taken": [
   {
-   "id": "9ce97b3836",
+   "id": "b8c5dd13c9",
    "prioriteit": 1,
    "soort": "nieuwe_publicatie",
-   "kaart": "neurolyse",
-   "wat": "Guidelines for Computed Tomography-guided Splanchnic Nerve Block: Japanese Society of Interventional Radiology Clinical Practice Guidelines 2026: English Version. (Interv Radiol (Higashimatsuyama)): citeert 4 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.22575/interventionalradiology.2026-0090",
+   "kaart": "histotripsie",
+   "wat": "Emerging therapies using ultrasound waves: the clinical promise of histotripsy and sonoporation. (Med Ultrason): citeert 12 publicaties van de site, gerandomiseerd of meta-analyse.",
+   "doi": "10.11152/mu-4680",
    "raakt": [
-    "Randomized, double-blind, controlled trial of early endoscopic ultraso",
-    "Effect of neurolytic celiac plexus block on pain relief, quality of li",
-    "Celiac plexus block for pancreatic cancer pain in adults",
-    "Neurolytic Splanchnic Nerve Block and Pain Relief, Survival, and Quali"
+    "First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasi",
+    "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary an",
+    "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary an",
+    "Prospective analysis on the outcomes of histotripsy for primary and me",
+    "Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice"
    ],
    "lijkt_op": null
+  },
+  {
+   "id": "26509f597e",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-lever",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy Outcomes for Primary and Metastatic Hepatic Disease",
+   "nct": "NCT06486454",
+   "doi": "10.3390/cancers18182931"
+  },
+  {
+   "id": "c38c1079a9",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "hcc-tace",
+   "wat": "NCT04246177 (Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Resistance to immune checkpoint inhibitors in hepatocellular carcinoma: mechanisms and combination strategies to overcome it",
+   "nct": "NCT04246177",
+   "doi": "10.20517/2394-5079.2025.74"
+  },
+  {
+   "id": "5b7ba3d84d",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "histotripsie",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy Outcomes for Primary and Metastatic Hepatic Disease",
+   "nct": "NCT06486454",
+   "doi": "10.3390/cancers18182931"
+  },
+  {
+   "id": "ef4f58e71a",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "rcc-ablatie",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for Renal Tumours: A narrative review of preclinical and early clinical evidence",
+   "nct": "NCT05820087",
+   "doi": "10.1177/17562872261485822"
   },
   {
    "id": "ea3b76f9b4",
@@ -1378,23 +1416,8 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "pubmed.ncbi.nlm.nih.gov/35830244",
-    "gelijkenis": 0.483
+    "gelijkenis": 0.484
    }
-  },
-  {
-   "id": "b5f4c869f1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "cca-arterieel",
-   "wat": "Systemic treatment of advanced biliary tract cancers: moving from 'all-comers' to precision medicine. (Best Pract Res Clin Gastroenterol): citeert 4 publicaties van de site.",
-   "doi": "10.1016/j.bpg.2026.102114",
-   "raakt": [
-    "Assessment of Hepatic Arterial Infusion of Floxuridine in Combination ",
-    "Radioembolization Plus Chemotherapy for First-line Treatment of Locall",
-    "Selective Internal Radiation Therapy with Yttrium-90 Resin Microsphere",
-    "First-line chemotherapy with selective internal radiation therapy for "
-   ],
-   "lijkt_op": null
   },
   {
    "id": "dc95101af0",
@@ -1496,28 +1519,22 @@
    "lijkt_op": null
   },
   {
-   "id": "041288e8e8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Efficacy and Safety of Hepatic Arterial Infusion Chemotherapy Combined With Donafenib and Anti-PD-1 as Conversion Therapy for Unresectable Hepatocellular Carcinoma: A Prospective Observational Cohort Study. (MedComm (2020)): citeert 7 publicaties van de site.",
-   "doi": "10.1002/mco2.71244",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Sorafenib Plus Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil,",
-    "Hepatic Arterial Infusion of Oxaliplatin, Fluorouracil, and Leucovorin",
-    "Arterial Chemotherapy of Oxaliplatin Plus Fluorouracil Versus Sorafeni"
-   ],
-   "lijkt_op": null
-  },
-  {
    "id": "c612435375",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "haic-hcc",
    "wat": "Transarterial Therapies Combined with Immune Checkpoint Inhibitor-Based Regimens for Unresectable Hepatocellular Carcinoma: An Evidence-Stratified, Phenotype-Matched Narrative Review (Journal of Hepatocellular Carcinoma): gerandomiseerd of meta-analyse.",
    "doi": "10.2147/jhc.s642925",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "4da88a2692",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "haic-hcc",
+   "wat": "Hepatic artery infusion chemotherapy combined with camrelizumab and apatinib as conversion therapy for initial unresectable hepatocellular carcinoma: A single-arm, phase 2 trial. (Surgery): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.surg.2026.110746",
    "raakt": [],
    "lijkt_op": null
   },
@@ -1712,16 +1729,6 @@
    "lijkt_op": null
   },
   {
-   "id": "9095c6edfb",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "LBA48 Liver function trajectory and post-progression outcomes in the phase 3 EMERALD-3 study of tremelimumab (T) + durvalumab (D) ± lenvatinib (L) + transarterial chemoembolisation (TACE) in participants (pts) with embolisation-eligible hepatocellular carcinoma (eeHCC) (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.10.041",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "ad75a4a3d8",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1840,40 +1847,8 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "link.springer.com/article/10.1245/s10434-026-20226-x",
-    "gelijkenis": 0.583
+    "gelijkenis": 0.584
    }
-  },
-  {
-   "id": "328fa59988",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tare",
-   "wat": "Stability of holmium microspheres during ultrasound-triggered microbubble destruction: Implications for transarterial radioembolization. (Ultrasonics): citeert 5 publicaties van de site.",
-   "doi": "10.1016/j.ultras.2026.108423",
-   "raakt": [
-    "Efficacy and safety of selective internal radiotherapy with yttrium-90",
-    "SIRveNIB: Selective Internal Radiation Therapy Versus Sorafenib in Asi",
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Relationship of Tumor Radiation-absorbed Dose to Survival and Response",
-    "Microbubble-based Radiosensitization of Hepatocellular Carcinoma: Eval"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "bd89a4cced",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Novel Combination of Irreversible Electroporation and Allogenic Chimeric Antigen Receptor T-Cell Therapy Synergizes Therapeutic Outcomes in a Preclinical Human Pancreatic Cancer Mouse Model. (Research (Wash D C)): citeert 5 publicaties van de site.",
-   "doi": "10.34133/research.1105",
-   "raakt": [
-    "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu",
-    "Comparison of Survival Between Irreversible Electroporation Followed b",
-    "Optimizing Patient Selection for Irreversible Electroporation of Local"
-   ],
-   "lijkt_op": null
   },
   {
    "id": "675094b56a",
@@ -1944,7 +1919,7 @@
     "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
    ],
    "lijkt_op": {
-    "publicatie": "pubmed.ncbi.nlm.nih.gov/42425450",
+    "publicatie": "pmc.ncbi.nlm.nih.gov/articles/pmc8793779",
     "gelijkenis": 0.61
    }
   },
@@ -1964,68 +1939,12 @@
    "lijkt_op": null
   },
   {
-   "id": "bfc36deb70",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "leverperfusie",
-   "wat": "Immunoembolization in liver-predominant metastatic uveal melanoma: a single-center retrospective analysis. (Front Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.1752725",
-   "raakt": [
-    "Efficacy and Safety of the Melphalan/Hepatic Delivery System in Patien",
-    "Isolated Hepatic Perfusion With Melphalan for Patients With Isolated U"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "47fb593cf1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "leverperfusie",
-   "wat": "Phase 2 sequential treatment of percutaneous hepatic perfusion with melphalan/hepatic delivery system followed by tebentafusp in the treatment of metastatic uveal melanoma. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.tps9605",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "0792656e69",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "leverperfusie",
-   "wat": "Using liver-directed therapies as backbone for combination-treatments in metastatic uveal melanoma (ESMO Rare Cancers): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.esmorc.2026.100548",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "7602dc8a09",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "leverperfusie",
-   "wat": "2102P Sequential isolated hepatic perfusion and immune checkpoint inhibitors in the first-line treatment of metastatic uveal melanoma: Observational study results (Annals of Oncology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.annonc.2026.08.2393",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "mdpi.com/2072-6694/13/18/4726",
-    "gelijkenis": 0.459
-   }
-  },
-  {
    "id": "7e9a234407",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "lymfocele",
    "wat": "Catheter-directed sclerotherapy versus laparoscopic surgery for ovarian endometrioma: changes in ovarian reserve and quality of life (Frontiers in Endocrinology): gerandomiseerd of meta-analyse.",
    "doi": "10.3389/fendo.2026.1969164",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "9569cdecf5",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "lymfocele",
-   "wat": "Study Protocol of OLIGOPELVIS 2-GETUG P12: A Randomized Phase 3 Study Comparing Intermittent Androgen-deprivation Therapy with or Without Salvage High-dose Intensity-modulated Radiotherapy to Oligorecurrent Pelvic and Para-aortic Lymph Nodes in Patients with Biochemically Relapsing Prostate Cancer. (Eur Urol Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.euo.2026.04.009",
    "raakt": [],
    "lijkt_op": null
   },
@@ -2089,403 +2008,6 @@
     "Neurolytic celiac plexus block for treatment of cancer pain: a meta-an"
    ],
    "lijkt_op": null
-  },
-  {
-   "id": "952db2fd6b",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Ablative radiotherapy in castration‐resistant prostate cancer (BJU International): gerandomiseerd of meta-analyse.",
-   "doi": "10.1111/bju.70368",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "dbb60356d7",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Abstract No. 50 Randomized Controlled Trial of MRI-Guided Transurethral Ultrasound Ablation (TULSA) Versus Robotic Prostatectomy for Intermediate-Risk Prostate Cancer: Ablation Parameters and Initial Perioperative Outcomes (Journal of Vascular and Interventional Radiology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.jvir.2026.108057",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "e881a32a75",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "[Image-Guided Irreversible Electroporation for the Treatment of Localized Prostate Cancer]. (Aktuelle Urol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1055/a-2821-6685",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "4ba53f2d69",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Illuminating the future: energy-based focal therapies for prostate cancer. (Clin Transl Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1007/s12094-026-04610-3",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "c3c9389d7c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Biochemical Recurrence Irradiation or Observation (BRIO) in patients with prostate cancer: protocol for a randomised control trial. (BJU Int): gerandomiseerd of meta-analyse.",
-   "doi": "10.1111/bju.70305",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "fbbd0793f3",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Re-Evaluating the Role of Locoregional Therapy in Metastatic Prostate Cancer: A Review of Current Evidence and Evolving Clinical Approaches. (Urol Clin North Am): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.ucl.2026.02.002",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "bc6bbffc5c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Abstract No. 44 Oncologic and Functional Outcomes Following MRI-Guided Transurethral Ultrasound Ablation for Localized Prostate Cancer: A Systematic Review and Meta-Analysis (Journal of Vascular and Interventional Radiology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.jvir.2026.108051",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "df8d8e724f",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Proton therapy ± short-term androgen deprivation for intermediate-risk prostate cancer: PCG GU003 phase 3 randomized clinical trial. (Radiother Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.radonc.2026.111881",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "94c08e5127",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Hypofractionated Radiation Therapy for Localized Prostate Cancer: An ASTRO Clinical Practice Guideline. (Pract Radiat Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.prro.2026.09.017",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "1e1478fe19",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Optimizing prostate cancer treatment with MR-guided focused ultrasound: the role of expanded ablation-to-lesion volume ratio (European Radiology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1007/s00330-025-12217-5",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "8e2a9021bd",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "LBA4 Darolutamide with androgen deprivation therapy (ADT) and definitive or salvage locoregional radiation therapy (RT) for localised, very high-risk prostate cancer: Interim analysis of an international, placebo-controlled, randomised phase 3 trial (DASL-HiCaP; ANZUP1801) (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.10.047",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "593267716f",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Clinical and Histologic Outcomes After Focal Ablation of Prostate Cancer. (JAMA Netw Open): gerandomiseerd of meta-analyse.",
-   "doi": "10.1001/jamanetworkopen.2026.48259",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "feb3a12109",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Oncological efficacy, functional outcomes and safety of MR-guided ultrasound ablation (MRgFUS/TULSA) for localized prostate cancer: a scoping review. (Radiol Med): gerandomiseerd of meta-analyse.",
-   "doi": "10.1007/s11547-026-02214-z",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "ed0f9feafc",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Daily adaptive 1.5 T MR-Linac image-guided re-irradiation for prostate cancer: an international retrospective experience. (Clin Transl Radiat Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.ctro.2026.101287",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "7b0061672f",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Water Vapor Therapy for the Management of Prostate Cancer: The VAPOR 2 Study Initial Results of Ablative Efficacy and Toxicity. (J Urol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1097/ju.0000000000005156",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "913f62bc74",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Parameters Predicting Recurrence after Focal Therapy for Prostate Cancer: Insights from a Multicenter Surveillance Database. (Urol Int): gerandomiseerd of meta-analyse.",
-   "doi": "10.1159/000551632",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "8cb6f6a5ac",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "External validation of the cancer of the prostate risk assessment score to predict treatment failure after high-intensity focused ultrasound. (Prostate Int): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.prnil.2025.09.002",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "227cddb88d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Re: Alexander Light, Max Peters, Archana Gopalakrishnan, et al. Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries. Eur Urol. In press. https://doi.org/10.1016/j.eururo.2026.05.007 (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.eururo.2026.09.034",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.48
-   }
-  },
-  {
-   "id": "8825569cc6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Re: Light A, Peters M, Gopalakrishnan A, et al. Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries. Eur Urol. In press. 2026;90:479–490 (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.eururo.2026.07.038",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.537
-   }
-  },
-  {
-   "id": "637cc96765",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Re: Alexander Light, Max Peters, Archana Gopalakrishnan, et al. Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries. Eur Urol. In press. http://dx.doi.org/10.1016/j.eururo.2026.05.007 (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.eururo.2026.08.024",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.488
-   }
-  },
-  {
-   "id": "64f81929d9",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Re: Alexander Light, Max Peters, Archana Gopalakrishnan, et al. Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic Prostate Cancer in the United Kingdom: An Updated Analysis of 3477 Patients from the Prospective HEAT and ICE Registries. Eur Urol. In press. http://dx.doi.org/10.1016/j.eururo.2026.05.007 (European Urology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.eururo.2026.09.020",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1016/j.eururo.2026.05.007",
-    "gelijkenis": 0.488
-   }
-  },
-  {
-   "id": "6fa6b949df",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Prostate Cancer Treatment: Cryoablation in Context (Cancers): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/cancers18132025",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "06ece71239",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "KLS-3021, a multifunctional oncolytic virus, demonstrates potent early-intervention efficacy in preclinical models of prostate-confined and locally advanced prostate cancer. (Front Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.1765625",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "fc50902042",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Synergy of Unsupervised Deep Learning and Radiomics in Precise Prostate Cancer Risk Profiling. (Cancers (Basel)): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/cancers18233795",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "505535a6c3",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "sarcoom-lokaal",
-   "wat": "CT-guided microwave ablation for large inoperable pulmonary metastases from sarcoma: a case series (British Journal of Radiology): citeert 4 publicaties van de site.",
-   "doi": "10.1093/bjr/tqag088",
-   "raakt": [
-    "Outcome after Radiofrequency Ablation of Sarcoma Lung Metastases",
-    "Comparison of Percutaneous Image-Guided Microwave Ablation and Cryoabl",
-    "Response to radiofrequency ablation of pulmonary tumours: a prospectiv",
-    "Radiofrequency ablation is a valid treatment option for lung metastase"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "198fdf776d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "sarcoom-lokaal",
-   "wat": "Association of Prior Local Therapy with Outcomes Within Systemic Therapy Regimen Cohorts in Advanced Soft Tissue Sarcoma: A Retrospective Cohort Study. (Cancers (Basel)): citeert 3 publicaties van de site.",
-   "doi": "10.3390/cancers18172806",
-   "raakt": [
-    "Stereotactic Body Radiotherapy vs. Metastasectomy for Soft Tissue and ",
-    "Pulmonary metastasectomy in soft tissue sarcomas: a systematic review",
-    "Unraveling the role of local ablative therapies for patients with meta"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "91b8013460",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "CLERAD-PROBE: Dosimetric analysis of I-124 PET–guided remnant radioiodine ablation in differentiated thyroid carcinoma. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.3068",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "a22b4b4ca8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Thyroid Cancer in the Modern Era: From Molecular Landscape and Multimodal Diagnostics to Integrative Traditional Chinese Medicine-A Comprehensive Review. (Cancer Manag Res): gerandomiseerd of meta-analyse.",
-   "doi": "10.2147/cmar.s635801",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "87ea371a79",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Thermal field management in thyroid ablation for papillary thyroid carcinoma: Advancing precision and patient-centered care. (World J Radiol): gerandomiseerd of meta-analyse.",
-   "doi": "10.4329/wjr.v17.i12.114211",
-   "raakt": [
-    "Thermal Ablation for Papillary Thyroid Carcinoma"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "0d17f532f1",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Active Surveillance for Locoregional Recurrent Differentiated Thyroid Cancer: A Systematic Review and Meta-Analysis (Thyroid®): gerandomiseerd of meta-analyse.",
-   "doi": "10.1177/10507256251412323",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "c42ddc5cf6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Feasibility and Short-Term Outcomes of Radiofrequency Ablation for Low-Risk Papillary Thyroid Carcinoma in an Outpatient Endocrinology Setting in the USA. (Clin Med Insights Endocrinol Diabetes): gerandomiseerd of meta-analyse.",
-   "doi": "10.1177/11795514261483362",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "82c2b21bfd",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "[Current status and controversies of thyroid stimulating hormone suppression therapy in low-risk differentiated thyroid carcinoma]. (Zhonghua Yi Xue Za Zhi): gerandomiseerd of meta-analyse.",
-   "doi": "10.3760/cma.j.cn112137-20251014-02639",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "cbc27d926e",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Letter to the Editor: Microwave ablation versus surgical resection for unifocal T1aN0M0 papillary thyroid carcinoma—a 10-year follow-up study (European Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1007/s00330-026-12963-0",
-   "raakt": [
-    "Long-Term Outcomes and Risk Factors of Radiofrequency Ablation for T1N",
-    "Microwave ablation versus surgical resection for unifocal T1aN0M0 papi"
-   ],
-   "lijkt_op": {
-    "publicatie": "link.springer.com/article/10.1007/s00330-026-12724-z",
-    "gelijkenis": 0.455
-   }
-  },
-  {
-   "id": "28fb3198c5",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "tumorbloeding",
-   "wat": "Imipenem/Cilastatin Sodium as Reabsorbable Embolic Agent in Acute Lower Gastrointestinal Bleeding: A Multicentric Prospective Study. (Diagnostics (Basel)): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/diagnostics16152334",
-   "raakt": [
-    "Embolization for acute nonvariceal bleeding of upper and lower gastroi"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "1cd3c26a5d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "tumorbloeding",
-   "wat": "Pre-stenting Bronchial Artery Embolization for Bronchial Hemorrhagic Tumor. (Intern Med): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.2169/internalmedicine.6172-25",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "nature.com/articles/s41598-022-10972-9",
-    "gelijkenis": 0.456
-   }
-  },
-  {
-   "id": "684732cfd7",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "vcs-stent",
-   "wat": "Abstract No. 19 Should Transarterial Chemoembolization Be Applied with Systemic Therapy for Hepatocellular Carcinoma with Hepatic Vein And/or Inferior Vena Cava Tumor Thrombus (CHANCE2505)?: A Multicenter Study (Journal of Vascular and Interventional Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.jvir.2026.108023",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "doi.org/10.1097/js9.0000000000004144",
-    "gelijkenis": 0.539
-   }
   },
   {
    "id": "22c3af7962",
