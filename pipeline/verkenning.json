@@ -115,10 +115,10 @@
   "techniek": "",
   "status": "signaal",
   "bewijs": [],
-  "toelichting": "Groeiend (meta-analyses 2026), maar endoscopisch; percutane ablatie van pancreas-NET heeft te weinig eigen bewijs. Volgende ronde opnieuw bekijken.",
+  "toelichting": "Groeiend (meta-analyses 2026), maar endoscopisch; percutane ablatie van pancreas-NET heeft te weinig eigen bewijs. Volgende ronde opnieuw bekijken. 2026-12-26: weescluster ABL pancreas (412 publicaties, 30 RCT of meta-analyse) bestaat nog steeds vooral uit EUS-RFA; blijft signaal.",
   "type": "wees",
   "eerst_gezien": "2026-12-19",
-  "bijgewerkt": "2026-12-19"
+  "bijgewerkt": "2026-12-26"
  },
  {
   "onderwerp": "Preoperatieve embolisatie van meningeomen",
@@ -148,11 +148,11 @@
   "techniek": "TACE naast TARE",
   "status": "afgewezen",
   "bewijs": [],
-  "toelichting": "Twee varianten van arteriele leverbehandeling bij dezelfde patienten, onderling vergeleken; samen houden.",
+  "toelichting": "Twee varianten van arteriele leverbehandeling bij dezelfde patienten, onderling vergeleken; samen houden. 2026-12-26 opnieuw bekeken in splitsing.json: aantallen vrijwel gelijk, oordeel ongewijzigd.",
   "type": "splitsing",
   "pagina": "net-embolisatie",
   "eerst_gezien": "2026-12-19",
-  "bijgewerkt": "2026-12-19"
+  "bijgewerkt": "2026-12-26"
  },
  {
   "onderwerp": "Splitsingssignaal hcc-tace: HAIC opkomend",
@@ -160,11 +160,11 @@
   "techniek": "HAIC opkomend",
   "status": "afgewezen",
   "bewijs": [],
-  "toelichting": "Al gedekt door de eigen pagina haic-hcc.",
+  "toelichting": "Al gedekt door de eigen pagina haic-hcc. 2026-12-26 opnieuw bekeken in splitsing.json: aantallen vrijwel gelijk, oordeel ongewijzigd.",
   "type": "opkomend",
   "pagina": "hcc-tace",
   "eerst_gezien": "2026-12-19",
-  "bijgewerkt": "2026-12-19"
+  "bijgewerkt": "2026-12-26"
  },
  {
   "onderwerp": "Splitsingssignaal hcc-tare: blande embolisatie opkomend",
@@ -196,11 +196,11 @@
   "techniek": "TACE naast TARE",
   "status": "afgewezen",
   "bewijs": [],
-  "toelichting": "Dezelfde patienten en onderling vergeleken; samen houden.",
+  "toelichting": "Dezelfde patienten en onderling vergeleken; samen houden. 2026-12-26 opnieuw bekeken in splitsing.json: aantallen vrijwel gelijk, oordeel ongewijzigd.",
   "type": "splitsing",
   "pagina": "cca-arterieel",
   "eerst_gezien": "2026-12-19",
-  "bijgewerkt": "2026-12-19"
+  "bijgewerkt": "2026-12-26"
  },
  {
   "onderwerp": "Splitsingssignaal cca-biliair: endobiliaire RFA naast drainage en stent",
@@ -208,11 +208,11 @@
   "techniek": "endobiliaire RFA naast drainage en stent",
   "status": "afgewezen",
   "bewijs": [],
-  "toelichting": "Endobiliaire RFA is een aanvulling op stenting bij dezelfde patienten; de pagina dekt beide al.",
+  "toelichting": "Endobiliaire RFA is een aanvulling op stenting bij dezelfde patienten; de pagina dekt beide al. 2026-12-26 opnieuw bekeken in splitsing.json: aantallen vrijwel gelijk, oordeel ongewijzigd.",
   "type": "splitsing",
   "pagina": "cca-biliair",
   "eerst_gezien": "2026-12-19",
-  "bijgewerkt": "2026-12-19"
+  "bijgewerkt": "2026-12-26"
  },
  {
   "onderwerp": "Splitsingssignaal bc-lever: TARE naast thermische ablatie",
@@ -220,10 +220,126 @@
   "techniek": "TARE naast thermische ablatie",
   "status": "signaal",
   "bewijs": [],
-  "toelichting": "Andere patienten (diffuse tegenover oligometastatische ziekte), maar zonder gerandomiseerd bewijs is splitsen nu geen winst voor de lezer. Opnieuw bekijken als een van beide eigen sterk bewijs krijgt.",
+  "toelichting": "Andere patienten (diffuse tegenover oligometastatische ziekte), maar zonder gerandomiseerd bewijs is splitsen nu geen winst voor de lezer. Opnieuw bekijken als een van beide eigen sterk bewijs krijgt. 2026-12-26 opnieuw bekeken in splitsing.json: aantallen vrijwel gelijk, oordeel ongewijzigd.",
   "type": "splitsing",
   "pagina": "bc-lever",
   "eerst_gezien": "2026-12-19",
-  "bijgewerkt": "2026-12-19"
+  "bijgewerkt": "2026-12-26"
+ },
+ {
+  "onderwerp": "Chemo-embolisatie met irinotecan (DEBIRI, irinotecan-TACE) bij colorectale levermetastasen",
+  "orgaan": "LIVER",
+  "techniek": "TACE",
+  "status": "concept",
+  "type": "onderwerp",
+  "bewijs": [
+   {
+    "titel": "Intra-arterial Infusion of Irinotecan-loaded Drug-eluting Beads (DEBIRI) versus Intravenous Therapy (FOLFIRI) for Hepatic Metastases from Colorectal Cancer: Final Results of a Phase III Study",
+    "doi": null,
+    "pmid": "22493375",
+    "opzet": "rct3",
+    "n": 74
+   },
+   {
+    "titel": "Randomized controlled trial of irinotecan drug-eluting beads with simultaneous FOLFOX and bevacizumab for patients with unresectable colorectal liver-limited metastasis",
+    "doi": "10.1002/cncr.29534",
+    "opzet": "rct",
+    "n": 70
+   },
+   {
+    "titel": "Transarterial chemoembolisation with irinotecan (irinotecan-TACE) as salvage or post-inductive therapy for colorectal cancer liver metastases: effectiveness results from the CIREL study",
+    "doi": "10.1016/j.esmoop.2025.104292",
+    "opzet": "prosp",
+    "n": 152
+   },
+   {
+    "titel": "Intra-arterial hepatic beads loaded with irinotecan (DEBIRI) with mFOLFOX6 in unresectable liver metastases from colorectal cancer: a Phase 2 study",
+    "doi": "10.1038/s41416-020-0917-4",
+    "opzet": "prosp",
+    "n": 58
+   }
+  ],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Terugkerend in gezien.json (17 afwijzingen 'geen kaart: DEBIRI' of irinotecan-TACE). Twee gerandomiseerde trials en een prospectief Europees CIRSE-register van 152 patienten; geen kaart dekt chemo-embolisatie bij colorectale levermetastasen (crc-tare is radio-embolisatie). Conceptpagina pipeline/conceptkaarten/crc-tace.json, niet live.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Bronchiale arteriele chemo-embolisatie (BACE) bij niet-kleincellig longcarcinoom",
+  "orgaan": "LONG",
+  "techniek": "TACE",
+  "status": "signaal",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "19 afwijzingen 'geen kaart: bronchiale arteriele chemo-embolisatie' in gezien.json, vrijwel alle uit China, retrospectief en in combinatie met anlotinib of PD-1-remmers. Geen zelf geverifieerde RCT of meta-analyse; opnieuw bekijken bij een gerandomiseerde trial buiten China.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Thermale ablatie (RFA, MWA) van vroeg mammacarcinoom naast cryoablatie",
+  "orgaan": "BREAST",
+  "techniek": "RFA",
+  "status": "signaal",
+  "type": "opkomend",
+  "pagina": "bc-cryo",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "17 afwijzingen 'geen kaart: thermale ablatie van mammacarcinoom, geen cryoablatie'; vooral Japanse RFA-studies (RAFAELO, PO-RAFAELO) en kleine pilots. Eerst als alinea op bc-cryo overwegen (welke ablatievorm voor welke patient); geen eigen pagina zolang er geen gepubliceerde vergelijking of fase 3-uitkomst is.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Preoperatieve nierarterie-embolisatie voor nefrectomie",
+  "orgaan": "KIDNEY",
+  "techniek": "EMBO",
+  "status": "afgewezen",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Ondersteunende ingreep voor de chirurg zonder oncologische eindpunten; de bestaande meta-analyse meet bloedverlies in SMD en een oudere studie vond geen overlevingswinst. Hoort hooguit als zin bij tumorbloeding of rcc-ablatie, niet als eigen pagina.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Weescluster BRACHY gynaecologisch",
+  "status": "afgewezen",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Brachytherapie bij cervixcarcinoom is radiotherapie, geen IR; buiten scope.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Weescluster EMBO overig",
+  "status": "afgewezen",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Mengcluster: juveniel nasofarynxangiofibroom, glomus caroticum-tumor, middle meningeal artery, myxoom. Grotendeels benigne hoofd-hals of neurointerventie; valt samen met het meningeoomsignaal onder de scopevraag neuro-IR aan Kenneth.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Weescluster ABL melanoom/huid",
+  "status": "afgewezen",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Dermatologische ablatie (ziekte van Bowen, extramammaire Paget) en preklinische sonodynamische therapie; buiten IR.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Weescluster MWA overig",
+  "status": "afgewezen",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Ruis: microgolfextractie in levensmiddelen- en plantchemie, geen ablatie.",
+  "eerst_gezien": "2026-12-26"
+ },
+ {
+  "onderwerp": "Weescluster BIOP prostaat",
+  "status": "afgewezen",
+  "type": "wees",
+  "bewijs": [],
+  "bijgewerkt": "2026-12-26",
+  "toelichting": "Transperineale en MRI-geleide prostaatbiopsie is urologische diagnostiek; TULSA-publicaties in dit cluster horen bij prostaat-ablatie (live).",
+  "eerst_gezien": "2026-12-26"
  }
 ]

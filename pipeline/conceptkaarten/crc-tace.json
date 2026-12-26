@@ -1,0 +1,296 @@
+{
+ "status": "concept",
+ "aangemaakt": "2026-12-26",
+ "bron": "verkenning",
+ "nieuwe_taxonomie": {},
+ "index": {
+  "id": "crc-tace",
+  "organ": "LIVER",
+  "dis": [
+   "CRC"
+  ],
+  "tech": [
+   "TACE"
+  ],
+  "dot": "var(--grade-low)",
+  "sub": {
+   "nl": "chemo-embolisatie met irinotecan (DEBIRI) · leverbeperkt of leverdominant",
+   "en": "irinotecan chemoembolisation (DEBIRI) · liver-limited or liver-dominant"
+  },
+  "kw": {
+   "nl": "tace chemo-embolisatie debiri irinotecan drug-eluting beads lifepearl colorectaal levermetastasen cirel salvage folfox folfiri",
+   "en": "tace chemoembolisation chemoembolization debiri irinotecan drug-eluting beads lifepearl colorectal liver metastases cirel salvage folfox folfiri"
+  },
+  "kort": {
+   "nl": "TACE CRLM",
+   "en": "TACE CRLM"
+  }
+ },
+ "cards": {
+  "nl": {
+   "crumb": "Interventieoncologie · Lever",
+   "title": "Chemo-embolisatie met irinotecan bij colorectale levermetastasen",
+   "proc": "Behandeling: transarteriele chemo-embolisatie met irinotecan-beladen microsferen (DEBIRI, irinotecan-TACE)",
+   "grade": "Bewijs: laag (twee kleine RCT's, een prospectief Europees register en fase 2-studies; geen fase 3-trial tegen de huidige systemische standaard)",
+   "date": "Concept: 26 dec 2026 · v0.1",
+   "bl": "Chemo-embolisatie met irinotecan (DEBIRI) is een arteriele leverbehandeling voor niet-resectabele, leverbeperkte of leverdominante colorectale levermetastasen, als salvage of naast systemische chemotherapie. Een kleine fase 3-trial gaf tegen FOLFIRI een mediane overleving van 22 versus 15 maanden (74 patienten).\n\nNaast FOLFOX met bevacizumab gaf DEBIRI in een RCT van 70 patienten meer respons na 2 maanden (78% versus 54%; p=0,02) en vaker downsizing naar resectie (35% versus 16%; p=0,05). Het Europese CIREL-register (152 patienten, 20 centra) beschrijft het gebruik in de praktijk.",
+   "crit": [
+    "<b>Niet-resectabele colorectale levermetastasen</b>, leverbeperkt of leverdominant, niet geschikt voor resectie of thermale ablatie.",
+    "Als <b>salvage</b> na systemische lijnen, of na inductiechemotherapie als consolidatie (de twee indicaties in CIREL).",
+    "Behouden leverfunctie en een open, toegankelijke arteriele aanvoer; bespreking in een MDO met de medisch oncoloog.",
+    "Extrahepatische ziekte weegt mee: de overleving na een leverbehandeling hangt vooral af van de ziekte buiten de lever."
+   ],
+   "results": [
+    "DEBIRI tegen FOLFIRI (fase 3, 74 patienten, Fiorentini et al., Anticancer Research 2012): mediane overleving <b>22 versus 15 maanden</b> (95% BI 21 tot 23 versus 12 tot 18).",
+    "FOLFOX met bevacizumab met of zonder DEBIRI (RCT, 70 patienten, Martin et al., Cancer 2015): respons na 2 maanden <b>78% versus 54%</b> (p=0,02), downsizing naar resectie <b>35% versus 16%</b> (p=0,05), mediane progressievrije overleving <b>15,3 versus 7,6 maanden</b>, graad 3 of 4 bijwerkingen <b>54% versus 46%</b>.",
+    "CIREL (prospectief register, 152 patienten, 20 centra in 11 landen, Arnold et al., ESMO Open 2025): overleving per indicatie (salvage tegen consolidatie) nog niet in twee bronnen geverifieerd; zie open punten."
+   ],
+   "lim": [
+    "Beide RCT's zijn klein (74 en 70 patienten); de fase 3-trial vergeleek met FOLFIRI alleen, niet met de huidige combinaties met biologicals.",
+    "In de RCT van Martin had de DEBIRI-arm bij aanvang vaker extrahepatische ziekte (56% versus 32%; p=0,02), wat de vergelijking kleurt.",
+    "Geen gerandomiseerde vergelijking met radio-embolisatie, HAI-pomp of stereotactische radiotherapie.",
+    "Microsferen en dosering verschillen tussen studies (DC Bead, LifePearl, grootte van de partikels), zodat resultaten niet zonder meer overdraagbaar zijn."
+   ],
+   "alts": [
+    [
+     "Systemische chemotherapie",
+     "Standaard bij niet-resectabele ziekte; DEBIRI komt erbij of erna, niet in plaats van."
+    ],
+    [
+     "Radio-embolisatie (TARE)",
+     "Arteriele alternatief met meer gerandomiseerd bewijs, maar zonder overlevingswinst in fase 3-trials; zie crc-tare."
+    ],
+    [
+     "Resectie of thermale ablatie",
+     "Eerste keus als de metastasen lokaal te behandelen zijn; zie crc-ablatie."
+    ],
+    [
+     "Hepatische arteriele infusie (HAI) met pomp",
+     "Arteriele chemotherapie in gespecialiseerde centra; ander bewijs en andere logistiek."
+    ]
+   ],
+   "guides": [],
+   "core": [
+    [
+     "Intra-arterial Infusion of Irinotecan-loaded Drug-eluting Beads (DEBIRI) versus Intravenous Therapy (FOLFIRI) for Hepatic Metastases from Colorectal Cancer: Final Results of a Phase III Study",
+     "Anticancer Research · 2012",
+     "https://ar.iiarjournals.org/content/32/4/1387",
+     "<b>Opzet:</b> multicentrische gerandomiseerde fase 3-trial bij 74 patienten met levermetastasen van colorectaal carcinoom: DEBIRI (36) tegen intraveneus FOLFIRI (38). <b>Resultaten:</b> mediane overleving 22 maanden (95% BI 21 tot 23) met DEBIRI tegen 15 maanden (95% BI 12 tot 18) met FOLFIRI. <b>Conclusie:</b> de auteurs vinden DEBIRI superieur voor overleving, progressievrije overleving en kwaliteit van leven. Kanttekening: kleine trial en een controle-arm zonder biologicals.",
+     201204,
+     "Fiorentini et al.",
+     {
+      "d": "rct3",
+      "n": 74,
+      "mc": 1,
+      "cmp": 1,
+      "t": "C"
+     }
+    ],
+    [
+     "Randomized controlled trial of irinotecan drug-eluting beads with simultaneous FOLFOX and bevacizumab for patients with unresectable colorectal liver-limited metastasis",
+     "Cancer · 2015",
+     "https://pesquisa.bvsalud.org/sms/resource/pt/mdl-26149602",
+     "<b>Opzet:</b> gerandomiseerde trial, intention-to-treat 70 patienten met niet-resectabele, leverbeperkte colorectale metastasen: mFOLFOX met bevacizumab met of zonder DEBIRI; primair eindpunt respons. <b>Resultaten:</b> respons na 2 maanden 78% versus 54% (p=0,02), downsizing naar resectie 35% versus 16% (p=0,05), mediane progressievrije overleving 15,3 versus 7,6 maanden; graad 3 of 4 bijwerkingen 54% versus 46%. <b>Conclusie:</b> veilig, met meer respons en langere progressievrije overleving. Kanttekening: de DEBIRI-arm had vaker extrahepatische ziekte (56% versus 32%; p=0,02).",
+     201510,
+     "Martin et al.",
+     {
+      "d": "rct",
+      "n": 70,
+      "mc": 1,
+      "cmp": 1,
+      "t": "C"
+     }
+    ]
+   ],
+   "latest": [
+    [
+     "Transarterial chemoembolisation with irinotecan (irinotecan-TACE) as salvage or post-inductive therapy for colorectal cancer liver metastases: effectiveness results from the CIREL study",
+     "ESMO Open · 2025",
+     "https://rcastoragev2.blob.core.windows.net/fbc475102c23fcbf409567714365d7e8/main.PMC11872576.pdf",
+     "<b>Opzet:</b> CIREL, prospectief observationeel register van CIRSE met 152 patienten uit 20 centra in 11 Europese landen, irinotecan-TACE als salvage of als consolidatie na inductiechemotherapie. <b>Resultaten:</b> overleving en progressievrije overleving per indicatie; getallen nog te bevestigen in het volledige artikel. <b>Conclusie:</b> de auteurs zien ruimte om irinotecan-TACE verder in systemische behandelpaden in te passen.",
+     202502,
+     "Arnold et al.",
+     {
+      "d": "prosp",
+      "n": 152,
+      "mc": 1,
+      "t": "C"
+     }
+    ],
+    [
+     "Safety, Feasibility and Technical Considerations from a Prospective, Observational Study-CIREL: Irinotecan-TACE for CRLM in 152 Patients",
+     "Journal of Clinical Medicine · 2022",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9604674",
+     "<b>Opzet:</b> veiligheids- en techniekanalyse van het CIREL-register (152 patienten). <b>Resultaten:</b> bijwerkingen hingen samen met de leverbetrokkenheid, bilobaire ziekte en de grootte van de microsferen. <b>Conclusie:</b> LP-irinotecan-TACE werd goed verdragen, met een hoog aandeel voltooide behandelplannen.",
+     202210,
+     "Helmberger et al.",
+     {
+      "d": "prosp",
+      "n": 152,
+      "mc": 1,
+      "t": "C"
+     }
+    ],
+    [
+     "Intra-arterial hepatic beads loaded with irinotecan (DEBIRI) with mFOLFOX6 in unresectable liver metastases from colorectal cancer: a Phase 2 study",
+     "British Journal of Cancer · 2020",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7435188",
+     "<b>Opzet:</b> eenarmige multicentrische fase 2-studie (FFCD 1201) van DEBIRI met mFOLFOX6 als eerste lijn bij niet-resectabele levermetastasen, 58 patienten geincludeerd. <b>Resultaten:</b> nog te bevestigen in een tweede bron. <b>Conclusie:</b> eerstelijnscombinatie haalbaar; plaats naast systemische standaard onduidelijk.",
+     202006,
+     "Pernot et al.",
+     {
+      "d": "prosp",
+      "n": 58,
+      "mc": 1,
+      "t": "C"
+     }
+    ]
+   ],
+   "ongoing": [],
+   "editorial": "Conceptpagina van de verkenningsronde, 26 dec 2026. Niet live; wacht op akkoord van Kenneth Hergaarden."
+  },
+  "en": {
+   "crumb": "Interventional oncology · Liver",
+   "title": "Irinotecan chemoembolisation for colorectal liver metastases",
+   "proc": "Treatment: transarterial chemoembolisation with irinotecan-loaded microspheres (DEBIRI, irinotecan-TACE)",
+   "grade": "Evidence: low (two small RCTs, a prospective European registry and phase 2 studies; no phase 3 trial against current systemic standard)",
+   "date": "Draft: 26 Dec 2026 · v0.1",
+   "bl": "Irinotecan chemoembolisation (DEBIRI) is an arterial liver treatment for unresectable, liver-limited or liver-dominant colorectal liver metastases, as salvage or alongside systemic chemotherapy. A small phase 3 trial gave a median survival of 22 versus 15 months against FOLFIRI (74 patients).\n\nAdded to FOLFOX with bevacizumab, DEBIRI gave more response at 2 months (78% versus 54%; p=0.02) and more downsizing to resection (35% versus 16%; p=0.05) in an RCT of 70 patients. The European CIREL registry (152 patients, 20 centres) describes real-world use.",
+   "crit": [
+    "<b>Unresectable colorectal liver metastases</b>, liver-limited or liver-dominant, not suitable for resection or thermal ablation.",
+    "As <b>salvage</b> after systemic lines, or as consolidation after induction chemotherapy (the two indications in CIREL).",
+    "Preserved liver function and patent, accessible arterial supply; discussion in an MDT with the medical oncologist.",
+    "Extrahepatic disease matters: survival after a liver-directed treatment depends mainly on disease outside the liver."
+   ],
+   "results": [
+    "DEBIRI versus FOLFIRI (phase 3, 74 patients, Fiorentini et al., Anticancer Research 2012): median survival <b>22 versus 15 months</b> (95% CI 21 to 23 versus 12 to 18).",
+    "FOLFOX with bevacizumab with or without DEBIRI (RCT, 70 patients, Martin et al., Cancer 2015): response at 2 months <b>78% versus 54%</b> (p=0.02), downsizing to resection <b>35% versus 16%</b> (p=0.05), median progression-free survival <b>15.3 versus 7.6 months</b>, grade 3 or 4 adverse events <b>54% versus 46%</b>.",
+    "CIREL (prospective registry, 152 patients, 20 centres in 11 countries, Arnold et al., ESMO Open 2025): survival by indication (salvage versus consolidation) not yet verified in two sources; see open points."
+   ],
+   "lim": [
+    "Both RCTs are small (74 and 70 patients); the phase 3 trial compared with FOLFIRI alone, not with current combinations with biologicals.",
+    "In the Martin RCT the DEBIRI arm more often had extrahepatic disease at baseline (56% versus 32%; p=0.02), which colours the comparison.",
+    "No randomised comparison with radioembolisation, HAI pump or stereotactic radiotherapy.",
+    "Microspheres and dosing differ between studies (DC Bead, LifePearl, particle size), so results do not transfer automatically."
+   ],
+   "alts": [
+    [
+     "Systemic chemotherapy",
+     "Standard in unresectable disease; DEBIRI is added to it or follows it, not a replacement."
+    ],
+    [
+     "Radioembolisation (TARE)",
+     "Arterial alternative with more randomised evidence, but without survival benefit in phase 3 trials; see crc-tare."
+    ],
+    [
+     "Resection or thermal ablation",
+     "First choice when metastases are locally treatable; see crc-ablatie."
+    ],
+    [
+     "Hepatic arterial infusion (HAI) pump",
+     "Arterial chemotherapy in specialised centres; different evidence and logistics."
+    ]
+   ],
+   "guides": [],
+   "core": [
+    [
+     "Intra-arterial Infusion of Irinotecan-loaded Drug-eluting Beads (DEBIRI) versus Intravenous Therapy (FOLFIRI) for Hepatic Metastases from Colorectal Cancer: Final Results of a Phase III Study",
+     "Anticancer Research · 2012",
+     "https://ar.iiarjournals.org/content/32/4/1387",
+     "<b>Design:</b> multicentre randomised phase 3 trial in 74 patients with colorectal liver metastases: DEBIRI (36) versus intravenous FOLFIRI (38). <b>Results:</b> median survival 22 months (95% CI 21 to 23) with DEBIRI versus 15 months (95% CI 12 to 18) with FOLFIRI. <b>Conclusion:</b> the authors find DEBIRI superior for survival, progression-free survival and quality of life. Caveat: small trial and a control arm without biologicals.",
+     201204,
+     "Fiorentini et al.",
+     {
+      "d": "rct3",
+      "n": 74,
+      "mc": 1,
+      "cmp": 1,
+      "t": "C"
+     }
+    ],
+    [
+     "Randomized controlled trial of irinotecan drug-eluting beads with simultaneous FOLFOX and bevacizumab for patients with unresectable colorectal liver-limited metastasis",
+     "Cancer · 2015",
+     "https://pesquisa.bvsalud.org/sms/resource/pt/mdl-26149602",
+     "<b>Design:</b> randomised trial, intention-to-treat 70 patients with unresectable, liver-limited colorectal metastases: mFOLFOX with bevacizumab with or without DEBIRI; primary endpoint response. <b>Results:</b> response at 2 months 78% versus 54% (p=0.02), downsizing to resection 35% versus 16% (p=0.05), median progression-free survival 15.3 versus 7.6 months; grade 3 or 4 adverse events 54% versus 46%. <b>Conclusion:</b> safe, with more response and longer progression-free survival. Caveat: the DEBIRI arm more often had extrahepatic disease (56% versus 32%; p=0.02).",
+     201510,
+     "Martin et al.",
+     {
+      "d": "rct",
+      "n": 70,
+      "mc": 1,
+      "cmp": 1,
+      "t": "C"
+     }
+    ]
+   ],
+   "latest": [
+    [
+     "Transarterial chemoembolisation with irinotecan (irinotecan-TACE) as salvage or post-inductive therapy for colorectal cancer liver metastases: effectiveness results from the CIREL study",
+     "ESMO Open · 2025",
+     "https://rcastoragev2.blob.core.windows.net/fbc475102c23fcbf409567714365d7e8/main.PMC11872576.pdf",
+     "<b>Design:</b> CIREL, prospective observational CIRSE registry of 152 patients from 20 centres in 11 European countries, irinotecan-TACE as salvage or as consolidation after induction chemotherapy. <b>Results:</b> survival and progression-free survival by indication; figures still to be confirmed in the full article. <b>Conclusion:</b> the authors see room to integrate irinotecan-TACE further into systemic treatment pathways.",
+     202502,
+     "Arnold et al.",
+     {
+      "d": "prosp",
+      "n": 152,
+      "mc": 1,
+      "t": "C"
+     }
+    ],
+    [
+     "Safety, Feasibility and Technical Considerations from a Prospective, Observational Study-CIREL: Irinotecan-TACE for CRLM in 152 Patients",
+     "Journal of Clinical Medicine · 2022",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9604674",
+     "<b>Design:</b> safety and technical analysis of the CIREL registry (152 patients). <b>Results:</b> adverse events were associated with liver involvement, bilobar disease and microsphere size. <b>Conclusion:</b> LP-irinotecan TACE was well tolerated, with a high proportion of completed treatment plans.",
+     202210,
+     "Helmberger et al.",
+     {
+      "d": "prosp",
+      "n": 152,
+      "mc": 1,
+      "t": "C"
+     }
+    ],
+    [
+     "Intra-arterial hepatic beads loaded with irinotecan (DEBIRI) with mFOLFOX6 in unresectable liver metastases from colorectal cancer: a Phase 2 study",
+     "British Journal of Cancer · 2020",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7435188",
+     "<b>Design:</b> single-arm multicentre phase 2 study (FFCD 1201) of DEBIRI with mFOLFOX6 as first line in unresectable liver metastases, 58 patients included. <b>Results:</b> to be confirmed in a second source. <b>Conclusion:</b> first-line combination feasible; place next to systemic standard unclear.",
+     202006,
+     "Pernot et al.",
+     {
+      "d": "prosp",
+      "n": 58,
+      "mc": 1,
+      "t": "C"
+     }
+    ]
+   ],
+   "ongoing": [],
+   "editorial": "Draft page from the exploration round, 26 Dec 2026. Not live; awaiting approval by Kenneth Hergaarden."
+  }
+ },
+ "pos": {
+  "nl": {
+   "g": "Plaats in de Nederlandse richtlijn, ESMO en de CIRSE Standards of Practice (2021) nog na te lezen voordat de pagina live gaat.",
+   "l": "Niet-resectabele, leverbeperkte of leverdominante colorectale levermetastasen, als salvage of als consolidatie na inductiechemotherapie.",
+   "v": "Tegen FOLFIRI: mediane overleving 22 versus 15 maanden (fase 3, 74 patienten). Naast FOLFOX met bevacizumab: respons 78% versus 54% (p=0,02) en downsizing naar resectie 35% versus 16% (p=0,05) bij 70 patienten."
+  },
+  "en": {
+   "g": "Position in the Dutch guideline, ESMO and the CIRSE Standards of Practice (2021) still to be checked before the page goes live.",
+   "l": "Unresectable, liver-limited or liver-dominant colorectal liver metastases, as salvage or as consolidation after induction chemotherapy.",
+   "v": "Versus FOLFIRI: median survival 22 versus 15 months (phase 3, 74 patients). Added to FOLFOX with bevacizumab: response 78% versus 54% (p=0.02) and downsizing to resection 35% versus 16% (p=0.05) in 70 patients."
+  }
+ },
+ "open_punten": [
+  "p-waarden van de fase 3-trial van Fiorentini (overleving, progressievrije overleving) en de erratum van november 2013 (ar.iiarjournals.org/content/33/11/5211.1) nalezen; nu alleen de medianen met BI opgenomen, die letterlijk op de artikelpagina staan.",
+  "CIREL (ESMO Open 2025): mediane overleving en progressievrije overleving per indicatie bevestigen in het volledige artikel; de Terumo-samenvatting gaf andere getallen dan de PDF-samenvatting.",
+  "FFCD 1201 (British Journal of Cancer 2020): primair eindpunt (9-maands progressievrije overleving) en responspercentage in een tweede bron bevestigen.",
+  "Richtlijnen: Nederlandse richtlijn colorectaal carcinoom, ESMO mCRC en CIRSE Standards of Practice on Hepatic TACE (Lucatelli et al., CVIR 2021) op hun standpunt over irinotecan-TACE nalezen; guides is nu leeg.",
+  "URL van Martin et al. vervangen door https://doi.org/10.1002/cncr.29534 na controle.",
+  "Lopende trials zoeken (ClinicalTrials.gov) en in ongoing en verwacht.json zetten.",
+  "Beslissen of DSM-TACE en cTACE bij colorectale metastasen (o.a. RCT Eur Radiol 2021, 31 patienten) op deze pagina horen."
+ ]
+}

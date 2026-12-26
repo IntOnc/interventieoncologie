@@ -199,8 +199,12 @@ Groep B, filter streng:
     0013-726X Endoscopy (groep B, 2026-12-19): herhaaldelijk gemiste vergelijkende studies over EUS- tegen percutane galwegdrainage en endobiliaire RFA.
     1533-3159 Pain Physician (groep B, 2026-12-19): herhaaldelijk gemiste studies over coeliacus- en splanchnicusneurolyse en ablatie met cement bij wervelmetastasen.
     0016-5107 Gastrointestinal Endoscopy (groep B, 2026-12-19): herhaaldelijk gemiste studies over endoscopische galweg- en galblaasdrainage als vergelijkingsarm.
+    0033-8362 La radiologia medica (groep B, 2026-12-26): veel Italiaanse IR-oncologie (TACE, longablatie, schildklierablatie) die we alleen via PubMed vingen.
+    0009-9260 Clinical Radiology (groep B, 2026-12-26): Britse IR-oncologie over biopsie, drainage, nefrostomie en ablatie, en de IO1-UK-dienstverlening.
+    1867-1071 Japanese Journal of Radiology (groep B, 2026-12-26): Japanse studies over cTACE, radio-embolisatie en PVE.
 
 PubMed-zoekvraag op 2026-12-19 aangevuld met: biliary drainage, nephrostomy, gastrostomy, celiac/coeliac plexus, splanchnic nerve, pleural catheter, core needle biopsy, focal therapy.
+PubMed-zoekvraag op 2026-12-26 aangevuld met: hepatic arterial infusion, yttrium-90, thoracic duct, lymphangiography, chemosaturation.
 
 ## 3b. Takenlijst eerst
 
