@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-26",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2157,
-  "nl_en_verschil": 23,
-  "publicaties": 1279,
-  "getallen_samenvatting": 13570,
-  "niet_herleid_samenvatting": 910,
-  "zonder_abstract": 110,
+  "paren": 2166,
+  "nl_en_verschil": 24,
+  "publicaties": 1287,
+  "getallen_samenvatting": 13597,
+  "niet_herleid_samenvatting": 912,
+  "zonder_abstract": 116,
   "regels": 219,
   "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
@@ -2584,6 +2584,18 @@
    "van": 12
   },
   {
+   "soort": "samenvatting_getal",
+   "kaart": "thyroid-ablatie",
+   "veld": "latest[30]",
+   "titel": "Efficacy and Safety of Thermal Ablation for Treatment of Solitary T1N0M0 Papillary Thyroid",
+   "url": "https://doi.org/10.1148/radiol.2021202735",
+   "niet_in_abstract": [
+    "0.02",
+    "0.54"
+   ],
+   "van": 17
+  },
+  {
    "soort": "regel_zonder_bron",
    "kaart": "thyroid-ablatie",
    "veld": "results[0]",
@@ -4197,6 +4209,15 @@
     "41.1"
    ],
    "van": 12
+  },
+  {
+   "soort": "nl_en_getal",
+   "kaart": "prostaat-ablatie",
+   "veld": "latest[11]",
+   "alleen_nl": [
+    "5"
+   ],
+   "alleen_en": []
   },
   {
    "soort": "samenvatting_getal",

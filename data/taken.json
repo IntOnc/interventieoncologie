@@ -2,21 +2,21 @@
  "bijgewerkt": "2026-12-26",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 393,
+  "totaal": 373,
   "per_prioriteit": {
    "1": 1,
-   "2": 271,
-   "3": 121
+   "2": 262,
+   "3": 110
   },
   "per_soort": {
-   "nieuwe_publicatie": 97,
-   "getal_herleiden": 129,
-   "kandidaat": 120,
-   "nl_en_verschil": 11,
-   "belasting_invullen": 23,
+   "nieuwe_publicatie": 94,
+   "getal_herleiden": 115,
+   "kandidaat": 119,
+   "nl_en_verschil": 12,
+   "belasting_invullen": 21,
    "bron_koppelen": 8,
    "getal_toevoegen": 2,
-   "link_kapot": 2,
+   "link_kapot": 1,
    "verouderd": 1
   }
  },
@@ -227,36 +227,6 @@
    "uitkomst": "cf0c2afcbd"
   },
   {
-   "id": "351b2121fe",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "leverperfusie",
-   "wat": "Resultaatregel: ['36.3'] staat niet in het abstract van 'Percutaneous Hepatic Perfusion with Melphalan in Patients with Unresectable Ocular Melanom'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1245/s10434-020-08741-x",
-   "uitkomst": "d56b93588c"
-  },
-  {
-   "id": "8c59e0b40e",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "leverperfusie",
-   "wat": "Resultaatregel: ['20.5'] staat niet in het abstract van 'Overall survival after treatment for metastatic uveal melanoma: a systematic review and me'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1097/CMR.0000000000000575",
-   "uitkomst": "6878b3986d"
-  },
-  {
-   "id": "4d8da7dd8a",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "leverperfusie",
-   "wat": "Resultaatregel: ['51.2'] staat niet in het abstract van 'Predictive Parameters in Patients Undergoing Percutaneous Hepatic Perfusion with Melphalan'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://link.springer.com/article/10.1007/s00270-022-03225-9",
-   "uitkomst": "2ca246a911"
-  },
-  {
    "id": "590e57eabc",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -355,36 +325,6 @@
    "veld": "results[3]",
    "url": "https://doi.org/10.1097/MPA.0000000000001992",
    "uitkomst": "afd81f93ef"
-  },
-  {
-   "id": "31034b4bba",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "prostaat-ablatie",
-   "wat": "Resultaatregel: ['3.3', '30', '33'] staat niet in het abstract van 'Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cance'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1001/jamaoncol.2025.6448",
-   "uitkomst": "24ddeaefd0"
-  },
-  {
-   "id": "b7161eac51",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "prostaat-ablatie",
-   "wat": "Resultaatregel: ['0.15', '92', '923', '99'] staat niet in het abstract van 'Oncological Outcomes Following Focal HIFU and Cryotherapy for Treatment of Nonmetastatic P'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.eururo.2026.05.007",
-   "uitkomst": "9e7ec8bddb"
-  },
-  {
-   "id": "38fa939e22",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "sarcoom-lokaal",
-   "wat": "Resultaatregel: ['80', '83'] staat niet in het abstract van 'Results of a single-center experience with resection and ablation for sarcoma metastatic t'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1001/archsurg.141.6.537",
-   "uitkomst": "5cd780ffb7"
   },
   {
    "id": "f49ddc1980",
@@ -1357,14 +1297,6 @@
    "doi": "10.1016/j.jvir.2014.09.005"
   },
   {
-   "id": "487d3fbb4b",
-   "prioriteit": 2,
-   "soort": "kandidaat",
-   "kaart": "thyroid-ablatie",
-   "wat": "2024 International Expert Consensus on US-guided Thermal Ablation for T1N0M0 Papillary Thyroid Cancer (Radiology, 2025): verbonden met 10 site-publicaties.",
-   "doi": "10.1148/radiol.240347"
-  },
-  {
    "id": "8dc5f35284",
    "prioriteit": 2,
    "soort": "kandidaat",
@@ -2259,16 +2191,6 @@
    "lijkt_op": null
   },
   {
-   "id": "900ecf3029",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Multi‐centre outcomes of cooled focal laser ablation using ProFocal ® for localised prostate cancer (BJU International): gerandomiseerd of meta-analyse.",
-   "doi": "10.1111/bju.70603",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "8e2a9021bd",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2450,16 +2372,6 @@
    "lijkt_op": null
   },
   {
-   "id": "50a6ded26d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "thyroid-ablatie",
-   "wat": "Ablative Technologies for Thyroid Nodules: A Health Technology Assessment. (Ont Health Technol Assess Ser): gerandomiseerd of meta-analyse.",
-   "doi": null,
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "91b8013460",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -2536,16 +2448,6 @@
     "publicatie": "link.springer.com/article/10.1007/s00330-026-12724-z",
     "gelijkenis": 0.455
    }
-  },
-  {
-   "id": "78899b8d12",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "tumorbloeding",
-   "wat": "SELECTIVE BRONCHIAL ARTERY CHEMOINFUSION IN NSCLC: CURRENT STATE OF REGIONAL THERAPY AND ITS ROLE IN MULTIMODAL APPROACHES. (Georgian Med News): gerandomiseerd of meta-analyse.",
-   "doi": null,
-   "raakt": [],
-   "lijkt_op": null
   },
   {
    "id": "28fb3198c5",
@@ -2648,6 +2550,14 @@
    "kaart": "lymfocele",
    "wat": "latest[2]: getallen verschillen tussen NL ['3'] en EN [].",
    "veld": "latest[2]"
+  },
+  {
+   "id": "d95ff68bfb",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "prostaat-ablatie",
+   "wat": "latest[11]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[11]"
   },
   {
    "id": "401f6b6e5e",
@@ -2783,20 +2693,6 @@
    "prioriteit": 3,
    "soort": "belasting_invullen",
    "kaart": "neurolyse",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "2172361cd8",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "prostaat-ablatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "348b6f6d04",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "sarcoom-lokaal",
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
@@ -3403,33 +3299,6 @@
    "url": "https://doi.org/10.1007/s11255-026-05466-w"
   },
   {
-   "id": "b58918dfde",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "prostaat-ablatie",
-   "wat": "Samenvatting van 'Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cance': ['0.15', '0.72'] (van 16) niet in het abstract.",
-   "veld": "core[1]",
-   "url": "https://doi.org/10.1001/jamaoncol.2025.6448"
-  },
-  {
-   "id": "65af663987",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "prostaat-ablatie",
-   "wat": "Samenvatting van 'Comparison of the Oncologic Outcomes of Cryoablation, Laser Ablation, and Hyperthermia for': ['0083', '0481'] (van 9) niet in het abstract.",
-   "veld": "latest[4]",
-   "url": "https://doi.org/10.1016/j.clgc.2025.102490"
-  },
-  {
-   "id": "bc665642a9",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "prostaat-ablatie",
-   "wat": "Samenvatting van 'Focal Laser Ablation Versus Radical Prostatectomy for Localized Prostate Cancer: Survival ': ['0.0016', '0.79'] (van 15) niet in het abstract.",
-   "veld": "latest[6]",
-   "url": "https://doi.org/10.1016/j.clgc.2019.08.008"
-  },
-  {
    "id": "49b5ef24a2",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -3493,24 +3362,6 @@
    "url": "https://pubs.rsna.org/doi/10.1148/radiol.220661"
   },
   {
-   "id": "fe5cda322b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Microwave Ablation Versus Thyroid Lobectomy for Solitary cT1aN0M0 Papillary Thyroid Carcin': ['0.01', '0.08'] (van 9) niet in het abstract.",
-   "veld": "latest[10]",
-   "url": "https://doi.org/10.1016/j.mayocpiqo.2026.100696"
-  },
-  {
-   "id": "19aac6f1bf",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Thermal Ablation Versus Thyroid Lobectomy for Subcapsular Papillary Thyroid Microcarcinoma': ['0.01', '0.66', '0.97'] (van 12) niet in het abstract.",
-   "veld": "latest[11]",
-   "url": "https://doi.org/10.1016/j.eprac.2026.02.004"
-  },
-  {
    "id": "841b76dd15",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -3520,31 +3371,13 @@
    "url": "https://doi.org/10.1080/02656736.2026.2639806"
   },
   {
-   "id": "3db0924f8e",
+   "id": "6c1b579245",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Thermal ablation vs surgical resection for ultrasound-detected T2N0M0 papillary thyroid ca': ['0.37', '0.59'] (van 12) niet in het abstract.",
-   "veld": "latest[15]",
-   "url": "https://doi.org/10.1093/oncolo/oyaf170"
-  },
-  {
-   "id": "431e17bfe6",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Microwave Ablation versus Surgical Resection for Solitary T1N0M0 Papillary Thyroid Carcino': ['0.03', '0.72', '0.75', '0.89', '0.97'] (van 18) niet in het abstract.",
-   "veld": "latest[22]",
-   "url": "https://pubs.rsna.org/doi/10.1148/radiol.212313"
-  },
-  {
-   "id": "3aecf1e782",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Efficacy and Safety of Radiofrequency Ablation for Treatment of Locally Recurrent Thyroid ': ['0083', '0681', '0812'] (van 12) niet in het abstract.",
-   "veld": "latest[25]",
-   "url": "https://doi.org/10.1148/radiol.15140079"
+   "wat": "Samenvatting van 'Efficacy and Safety of Thermal Ablation for Treatment of Solitary T1N0M0 Papillary Thyroid': ['0.02', '0.54'] (van 17) niet in het abstract.",
+   "veld": "latest[30]",
+   "url": "https://doi.org/10.1148/radiol.2021202735"
   },
   {
    "id": "8f8b8903d7",
@@ -3619,15 +3452,6 @@
    "url": "https://link.springer.com/article/10.1007/s00270-022-03178-z"
   },
   {
-   "id": "f3be66cd0a",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "vcs-stent",
-   "wat": "Samenvatting van 'Malignant Superior Vena Cava Syndrome: A Comparative Cohort Study of Treatment with Covere': ['0038', '0549', '0674'] (van 15) niet in het abstract.",
-   "veld": "core[7]",
-   "url": "https://doi.org/10.1148/radiol.12120517"
-  },
-  {
    "id": "ccf3c29d8b",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -3678,14 +3502,6 @@
    "kaart": "wervel-embolisatie",
    "wat": "Resultaatregel zonder getal: Pijn: na embolisatie vóór chirurgie en SBRT daalden de pijnscores direct (p<0,001; 47 patiënten, Damante et al., Neurosurgery 2023).",
    "veld": "results[2]"
-  },
-  {
-   "id": "9f13dbdcb0",
-   "prioriteit": 3,
-   "soort": "link_kapot",
-   "kaart": "leverperfusie",
-   "wat": "Link werkt niet (404): Standpunt Percutane leverperfusie met melfalan bij leverdominante, niet-resectabele metastasen van een uveamelanoom",
-   "url": "https://www.zorginstituutnederland.nl/documenten/2019/02/12/standpunt-percutane-leverperfusie-met-melfalan-bij-leverdominante-niet-resectabele-mestastasen-van-een-uveamelanoom"
   },
   {
    "id": "a147771c3e",
