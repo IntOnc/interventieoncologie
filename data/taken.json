@@ -2,17 +2,18 @@
  "bijgewerkt": "2026-12-27",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 314,
+  "totaal": 291,
   "per_prioriteit": {
-   "2": 204,
-   "3": 110
+   "2": 197,
+   "3": 94
   },
   "per_soort": {
-   "getal_herleiden": 114,
+   "getal_herleiden": 91,
    "kandidaat": 119,
    "nieuwe_publicatie": 48,
+   "nl_en_verschil": 1,
    "belasting_invullen": 21,
-   "bron_koppelen": 8,
+   "bron_koppelen": 7,
    "getal_toevoegen": 2,
    "link_kapot": 1,
    "verouderd": 1
@@ -140,74 +141,14 @@
    "uitkomst": "33745673cd"
   },
   {
-   "id": "f236652db4",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel: ['44', '52'] staat niet in het abstract van 'Conventional or Drug-Eluting Beads? Randomized Controlled Study of Chemoembolization for H'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1159/000525500",
-   "uitkomst": "a50811e6ee"
-  },
-  {
-   "id": "c95bcd581f",
+   "id": "67ae2e6da8",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Resultaatregel: ['47', '59.4'] staat niet in het abstract van 'Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[3]",
    "url": "https://doi.org/10.1007/s11547-025-02167-9",
-   "uitkomst": "eff995968f"
-  },
-  {
-   "id": "4ba4749643",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel: ['0.54'] staat niet in het abstract van 'Risk of acute kidney injury after transarterial chemoembolisation in hepatocellular carcin'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.1007/s00330-017-4893-x",
-   "uitkomst": "54af8b898f"
-  },
-  {
-   "id": "5bdbdd8f5c",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ire-pancreas",
-   "wat": "Resultaatregel: ['10'] staat niet in het abstract van 'Survival After Irreversible Electroporation in Unresectable Locally Advanced Pancreatic Ca'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1016/j.jss.2026.08.030",
-   "uitkomst": "010a0bca2e"
-  },
-  {
-   "id": "5a87b1f9be",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ire-pancreas",
-   "wat": "Resultaatregel: ['46'] staat niet in het abstract van 'A prospective, multi-institution assessment of irreversible electroporation for treatment '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1016/j.hpb.2018.12.004",
-   "uitkomst": "3a05ccd893"
-  },
-  {
-   "id": "aedbb87cf7",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ire-pancreas",
-   "wat": "Resultaatregel: ['29', '50'] staat niet in het abstract van 'Complications of Percutaneous Irreversible Electroporation for Pancreatic Cancer: A System'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1055/s-0045-1801889",
-   "uitkomst": "cf0c2afcbd"
-  },
-  {
-   "id": "590e57eabc",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfe-interventies",
-   "wat": "Resultaatregel: ['56', '92', '98'] staat niet in het abstract van 'Lymphatic embolization for early post-operative lymphatic leakage after radical cystectomy'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1371/journal.pone.0305240",
-   "uitkomst": "7ff298cdc8"
+   "uitkomst": "a9dfa66838"
   },
   {
    "id": "128dfab7ac",
@@ -330,34 +271,14 @@
    "uitkomst": "cbd93625c7"
   },
   {
-   "id": "7ce9a3c508",
+   "id": "71e71beb2a",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel: ['100', '80'] staat niet in het abstract van 'Antegrade double-J stent placement for the treatment of malignant obstructive uropathy: A '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1016/j.amsu.2021.102726",
-   "uitkomst": "909bed400d"
-  },
-  {
-   "id": "ad8bae6ccd",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel: ['202', '30', '34.7'] staat niet in het abstract van 'Retrograde pyelography predicts retrograde ureteral stenting failure and reduces unnecessa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['202', '34.7'] staat niet in het abstract van 'Retrograde pyelography predicts retrograde ureteral stenting failure and reduces unnecessa'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[1]",
    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0184965",
-   "uitkomst": "fa366be4ce"
-  },
-  {
-   "id": "c66bdccece",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel: ['11.7', '30.8', '5.6', '82'] staat niet in het abstract van 'Clinical outcomes and prognostic factors associated with internal ureteral stent placement'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1007/s00520-020-05413-0",
-   "uitkomst": "4e009532f1"
+   "uitkomst": "01e07b1a40"
   },
   {
    "id": "7c62df4f77",
@@ -1945,6 +1866,14 @@
    "lijkt_op": null
   },
   {
+   "id": "68b2f17039",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "crc-ablatie",
+   "wat": "latest[51]: getallen verschillen tussen NL ['2'] en EN [].",
+   "veld": "latest[51]"
+  },
+  {
    "id": "8ddada13eb",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -2148,14 +2077,6 @@
    "veld": "results[2]"
   },
   {
-   "id": "88e39a15a8",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "urineweg-drainage",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Ernstige complicaties: septische shock bij nefrostomie voor pyonefrose 7 tot 9%, niet-doelorgaanpunctie 0,1 tot 0,2% en overlijden binnen 30 dagen 0,192% (CIRSE",
-   "veld": "results[5]"
-  },
-  {
    "id": "01fefcb18d",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2300,24 +2221,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/"
   },
   {
-   "id": "ffe07dd0a5",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ablatie",
-   "wat": "Samenvatting van 'Local Treatment of Unresectable Colorectal Liver Metastases: Results of a Randomized Phase': ['0.01', '16.8', '40004', '9.9'] (van 18) niet in het abstract.",
-   "veld": "core[2]",
-   "url": "https://doi.org/10.1093/jnci/djx015"
-  },
-  {
-   "id": "81679123d1",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "crc-ablatie",
-   "wat": "Samenvatting van '3D Quantitative Ablation Margins for Prediction of Ablation Site Recurrence After Stereota': ['10', '95'] (van 14) niet in het abstract.",
-   "veld": "latest[15]",
-   "url": "https://doi.org/10.3389/fonc.2021.757167"
-  },
-  {
    "id": "9d1454c149",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2399,76 +2302,22 @@
    "url": "https://doi.org/10.1200/JCO-24-01532"
   },
   {
-   "id": "849469d236",
+   "id": "cc150016b0",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Comparison of the Effectiveness of Transarterial Bland Embolization and Transarterial Chem': ['0517', '504'] (van 16) niet in het abstract.",
-   "veld": "latest[47]",
-   "url": "https://doi.org/10.1016/j.jvir.2025.06.014"
+   "wat": "Samenvatting van 'Prospective Cohort Study of Transarterial Chemoembolization for Unresectable Hepatocellula': ['0.0001', '0.5'] (van 9) niet in het abstract.",
+   "veld": "latest[145]",
+   "url": "https://doi.org/10.1053/j.gastro.2006.05.021"
   },
   {
-   "id": "05e1bfbde5",
+   "id": "d5423c7418",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Liver transplantation in hepatocellular carcinoma after tumour downstaging (XXL): a random': ['0.07', '0.11', '0.2', '0.32', '0.57', '0.92', '18.3', '31.2', '76.8', '77.5'] (van 21) niet in het abstract.",
-   "veld": "latest[55]",
-   "url": "https://doi.org/10.1016/s1470-2045(20)30224-2"
-  },
-  {
-   "id": "69f8a75719",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Randomized Trial of Hepatic Artery Embolization for Hepatocellular Carcinoma Using Doxorub': ['0.11', '0.48', '0.64'] (van 17) niet in het abstract.",
-   "veld": "latest[80]",
-   "url": "https://doi.org/10.1200/JCO.2015.64.0821"
-  },
-  {
-   "id": "67676986bc",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Lipiodol-Based Balloon-Occluded Transcatheter Arterial Chemoembolization Can Be a Curative': ['0013', '100'] (van 20) niet in het abstract.",
-   "veld": "latest[99]",
-   "url": "https://doi.org/10.1016/j.jvir.2026.108826"
-  },
-  {
-   "id": "14e6c86f43",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Postoperative adjuvant chemotherapy after curative resection of hepatocellular carcinoma: ': ['0.01', '0.03', '0.04', '23', '66'] (van 19) niet in het abstract.",
-   "veld": "latest[111]",
-   "url": "https://doi.org/10.1001/archsurg.133.2.183"
-  },
-  {
-   "id": "823839b920",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Hepatocellular Carcinoma: A Phase II Randomized Controlled Double-Blind Trial of Transarte': ['0049', '0195', '32'] (van 20) niet in het abstract.",
-   "veld": "latest[123]",
-   "url": "https://doi.org/10.1148/radiol.2015142140"
-  },
-  {
-   "id": "0e8300b292",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Transarterial chemoembolization plus sorafenib: a sequential therapeutic scheme for HCV-re': ['23', '62'] (van 13) niet in het abstract.",
-   "veld": "latest[133]",
-   "url": "https://doi.org/10.1634/theoncologist.2011-0313"
-  },
-  {
-   "id": "f45965f8e7",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Samenvatting van 'Systematic review of randomized trials for unresectable hepatocellular carcinoma: Chemoemb': ['0.13', '0017'] (van 25) niet in het abstract.",
-   "veld": "latest[139]",
-   "url": "https://doi.org/10.1053/jhep.2003.50047"
+   "wat": "Samenvatting van 'Transarterial embolization versus symptomatic treatment in patients with advanced hepatoce': ['55', '80', '82'] (van 7) niet in het abstract.",
+   "veld": "latest[146]",
+   "url": "https://doi.org/10.1002/hep.510270617"
   },
   {
    "id": "a75c3cf835",
@@ -2505,33 +2354,6 @@
    "wat": "Samenvatting van 'Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carc': ['28', '30', '34'] (van 16) niet in het abstract.",
    "veld": "latest[55]",
    "url": "https://doi.org/10.1007/s00259-020-04976-8"
-  },
-  {
-   "id": "cdcdc1b217",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "ire-pancreas",
-   "wat": "Samenvatting van 'MRI-guided stereotactic ablative body radiotherapy versus CT-guided percutaneous irreversi': ['0.21', '0.35', '0.8', '0.84', '1.39', '10.9', '12.1', '12.5', '16.1', '19.4', '2.3'] (van 21) niet in het abstract.",
-   "veld": "core[0]",
-   "url": "https://doi.org/10.1016/s2468-1253(24)00017-7"
-  },
-  {
-   "id": "f522502789",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "ire-pancreas",
-   "wat": "Samenvatting van 'Irreversible electroporation in locally advanced pancreatic cancer: potential improved ove': ['200', '49'] (van 15) niet in het abstract.",
-   "veld": "core[7]",
-   "url": "https://doi.org/10.1245/s10434-012-2736-1"
-  },
-  {
-   "id": "8edad9413b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "ire-pancreas",
-   "wat": "Samenvatting van 'Radiofrequency Ablation and Chemotherapy vs Chemotherapy Only in Locally Advanced Pancreat': ['0.47', '0.64'] (van 21) niet in het abstract.",
-   "veld": "core[8]",
-   "url": "https://doi.org/10.1001/jamanetworkopen.2026.3861"
   },
   {
    "id": "a2f6cd93a7",
@@ -2766,42 +2588,6 @@
    "wat": "Samenvatting van 'Endovascular Management of Post-Irradiated Carotid Blowout Syndrome in Patients with Lower': ['0.27', '0.59', '0.61', '0.84', '59'] (van 16) niet in het abstract.",
    "veld": "latest[17]",
    "url": "https://doi.org/10.1016/j.ejvs.2023.12.036"
-  },
-  {
-   "id": "7beb5be145",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Samenvatting van 'Predicting the failure of retrograde ureteral stent insertion for managing malignant urete': ['30', '34.7', '66.7', '70', '87.5'] (van 9) niet in het abstract.",
-   "veld": "core[2]",
-   "url": "https://www.spandidos-publications.com/10.3892/ol.2015.3961"
-  },
-  {
-   "id": "e740fe09ed",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Samenvatting van 'Retrograde Ureteral Stents Versus Percutaneous Nephrostomy in the Management of Malignant ': ['0.00001', '0.0004', '0.48', '0.93', '0.94', '18'] (van 9) niet in het abstract.",
-   "veld": "core[6]",
-   "url": "https://doi.org/10.1016/j.urology.2024.05.042"
-  },
-  {
-   "id": "527cf78376",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Samenvatting van 'Outcomes of nephrostomy and double J stent in malignant ureteral obstruction in the Palest': ['27.4', '3.2', '33', '4.8', '50', '6.5', '75'] (van 13) niet in het abstract.",
-   "veld": "latest[1]",
-   "url": "https://link.springer.com/article/10.1186/s12894-024-01640-3"
-  },
-  {
-   "id": "fde208a5b9",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "urineweg-drainage",
-   "wat": "Samenvatting van 'Quality of life with tandem ureteral stents compared to percutaneous nephrostomy for malig': ['74', '84'] (van 5) niet in het abstract.",
-   "veld": "latest[7]",
-   "url": "https://doi.org/10.1007/s00520-022-07354-2"
   },
   {
    "id": "a2c711a3c6",
