@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-27",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "niet_herleid": 122,
+  "niet_herleid": 123,
   "bron_onbekend": 11,
   "geverifieerd": 66,
-  "geen_abstract": 18,
+  "geen_abstract": 17,
   "zonder_getal": 2
  },
  "records": [
@@ -1082,7 +1082,10 @@
     "opzet": "prosp",
     "n": 11030
    },
-   "status": "geen_abstract"
+   "niet_in_abstract": [
+    "0.9"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "a9dfa66838",

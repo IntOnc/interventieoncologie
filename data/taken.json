@@ -2,24 +2,71 @@
  "bijgewerkt": "2026-12-27",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 291,
+  "totaal": 271,
   "per_prioriteit": {
-   "2": 197,
-   "3": 94
+   "1": 5,
+   "2": 170,
+   "3": 96
   },
   "per_soort": {
-   "getal_herleiden": 91,
+   "teruggetrokken": 1,
+   "trial_resultaat": 4,
+   "getal_herleiden": 92,
    "kandidaat": 119,
-   "nieuwe_publicatie": 48,
+   "nieuwe_publicatie": 20,
    "nl_en_verschil": 1,
    "belasting_invullen": 21,
    "bron_koppelen": 7,
    "getal_toevoegen": 2,
-   "link_kapot": 1,
+   "link_kapot": 3,
    "verouderd": 1
   }
  },
  "taken": [
+  {
+   "id": "238dd9d848",
+   "prioriteit": 1,
+   "soort": "teruggetrokken",
+   "kaart": null,
+   "wat": "Teruggetrokken publicatie op de site: Chemoembolization Combined With Radiofrequency Ablation for Patients With Hepatocellular Carcinoma Larger Than 3 cm: A Randomized Controlled Trial",
+   "doi": "10.1001/jama.299.14.1669"
+  },
+  {
+   "id": "5367b52974",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-lever",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: A Prospective Pilot Trial of Multimodality Local Therapy Incorporating Histotripsy for Metastatic Pancreatic Ductal Adenocarcinoma",
+   "nct": "NCT06486454",
+   "doi": "10.1016/j.ijrobp.2026.06.891"
+  },
+  {
+   "id": "a82a1b9d8c",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "histotripsie",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: A Prospective Pilot Trial of Multimodality Local Therapy Incorporating Histotripsy for Metastatic Pancreatic Ductal Adenocarcinoma",
+   "nct": "NCT06486454",
+   "doi": "10.1016/j.ijrobp.2026.06.891"
+  },
+  {
+   "id": "4d0242130f",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Global Advances in Hepatocellular Carcinoma Research and Therapy in 2025",
+   "nct": "NCT03778957",
+   "doi": "10.1002/cai2.70059"
+  },
+  {
+   "id": "84b0370440",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "rcc-ablatie",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Investigation of High Pulse Repetition Frequency Single-Cycle Histotripsy for Rapid Tissue Ablation",
+   "nct": "NCT05820087",
+   "doi": "10.1016/j.ultrasmedbio.2026.08.023"
+  },
   {
    "id": "ea3b76f9b4",
    "prioriteit": 2,
@@ -139,6 +186,16 @@
    "veld": "results[3]",
    "url": "https://doi.org/10.1089/jpm.2013.0397",
    "uitkomst": "33745673cd"
+  },
+  {
+   "id": "54f7a8e976",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Resultaatregel: ['0.9'] staat niet in het abstract van 'Overall survival after transarterial lipiodol infusion chemotherapy with or without emboli'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://doi.org/10.2214/ajr.09.3308",
+   "uitkomst": "197a0cec59"
   },
   {
    "id": "67ae2e6da8",
@@ -1272,22 +1329,8 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "pubmed.ncbi.nlm.nih.gov/35830244",
-    "gelijkenis": 0.484
+    "gelijkenis": 0.485
    }
-  },
-  {
-   "id": "dc95101af0",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "crc-ablatie",
-   "wat": "To Ablate or Not to Ablate: The Colorectal Liver Metastasis Question (Radiology): citeert 3 publicaties van de site.",
-   "doi": "10.1148/radiol.261067",
-   "raakt": [
-    "Local Treatment of Unresectable Colorectal Liver Metastases: Results o",
-    "Comparative outcomes of combined thermal ablation and liver resection ",
-    "Sequencing Ablation and Systemic Therapy in Colorectal Liver Oligometa"
-   ],
-   "lijkt_op": null
   },
   {
    "id": "b9c072234e",
@@ -1334,6 +1377,19 @@
    "lijkt_op": null
   },
   {
+   "id": "bc2b4edf86",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "desmoid-cryo",
+   "wat": "Abstract No. 321 Cryoablation for Desmoid Tumors: A Single-Center Evaluation of Current Treatment Paradigms (Journal of Vascular and Interventional Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
+   "doi": "10.1016/j.jvir.2026.108349",
+   "raakt": [],
+   "lijkt_op": {
+    "publicatie": "pubmed.ncbi.nlm.nih.gov/37182669",
+    "gelijkenis": 0.455
+   }
+  },
+  {
    "id": "22920efbd3",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1375,6 +1431,20 @@
    "lijkt_op": null
   },
   {
+   "id": "a2702fa2f7",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "ect",
+   "wat": "Combining electrochemotherapy, gene electrotransfer, and immunotherapy in solid tumors: a systematic review of preclinical and clinical evidence (Journal for ImmunoTherapy of Cancer): citeert 3 publicaties van de site.",
+   "doi": "10.1136/jitc-2026-016274",
+   "raakt": [
+    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
+    "Antitumor effectiveness of electrochemotherapy: a systematic review an",
+    "Electrochemotherapy in the Treatment of Bone Metastases: A Narrative R"
+   ],
+   "lijkt_op": null
+  },
+  {
    "id": "c612435375",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1382,30 +1452,6 @@
    "wat": "Transarterial Therapies Combined with Immune Checkpoint Inhibitor-Based Regimens for Unresectable Hepatocellular Carcinoma: An Evidence-Stratified, Phenotype-Matched Narrative Review (Journal of Hepatocellular Carcinoma): gerandomiseerd of meta-analyse.",
    "doi": "10.2147/jhc.s642925",
    "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "4da88a2692",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Hepatic artery infusion chemotherapy combined with camrelizumab and apatinib as conversion therapy for initial unresectable hepatocellular carcinoma: A single-arm, phase 2 trial. (Surgery): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.surg.2026.110746",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "2707f992d7",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Multi-Target Tyrosine Kinase Inhibitors as Adjuvant Therapy for Hepatocellular Carcinoma Patients Who Achieve Complete Response After Transarterial Chemoembolization: A Real-World Study (Journal of Hepatocellular Carcinoma): citeert 3 publicaties van de site.",
-   "doi": "10.2147/jhc.s628536",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Adjuvant sorafenib for hepatocellular carcinoma after resection or abl",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
    "lijkt_op": null
   },
   {
@@ -1423,32 +1469,22 @@
    "lijkt_op": null
   },
   {
-   "id": "9db0bc3980",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Efficacy and safety of transarterial chemoembolization (TACE) plus sorafenib vs TACE alone in the treatment of non-resectable hepatocellular carcinoma: A systematic review and meta-analysis. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.e16213",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "1a593b3d7c",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "1744eP Postoperative adjuvant TACE plus tyrosine kinase inhibitors and/or immune checkpoint inhibitors versus TACE alone for high-risk hepatocellular carcinoma after R0 resection: A systematic review and meta-analysis (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.08.2035",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "f73be68bfb",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
    "kaart": "haic-hcc",
    "wat": "1745eP Comparative efficacy and safety of HAIC, TACE and Y90 in unresectable hepatocellular carcinoma: A systematic review and network meta-analysis (Annals of Oncology): gerandomiseerd of meta-analyse.",
    "doi": "10.1016/j.annonc.2026.08.2036",
+   "raakt": [],
+   "lijkt_op": null
+  },
+  {
+   "id": "bac33f7fba",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "haic-hcc",
+   "wat": "468eP Efficacy of transarterial chemoembolization with and without apatinib in patients with unresectable hepatocellular carcinoma: A systematic review and meta-analysis (Annals of Oncology): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.annonc.2025.10.294",
    "raakt": [],
    "lijkt_op": null
   },
@@ -1460,338 +1496,6 @@
    "wat": "Comparative study of triple intravenous chemotherapy versus dual chemotherapy combined with hepatic arterial infusion in patients with liver metastases from colorectal cancer (Frontiers in Oncology): gerandomiseerd of meta-analyse.",
    "doi": "10.3389/fonc.2026.1794578",
    "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "61cbdcaba8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Efficacy and safety of transarterial chemoembolization combined with sintilimab and bevacizumab in hepatocellular carcinoma (Frontiers in Oncology): citeert 3 publicaties van de site.",
-   "doi": "10.3389/fonc.2025.1739249",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Sorafenib in combination with transarterial chemoembolisation in patie"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "b4e10025f9",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "CT Radiomics-based Machine Learning to Identify Intratumoral Fibrosis and Underlying Angiogenesis in Hepatocellular Carcinoma. (Radiology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1148/radiol.250736",
-   "raakt": [
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "89038db645",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Hepatocellular Carcinoma Guidelines: Convergence, Divergence and Clinical Implications. (Liver Int): citeert 3 publicaties van de site.",
-   "doi": "10.1111/liv.70989",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "b91700fe90",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Functionalized biomaterial platforms for interventional embolization therapy of hepatocellular carcinoma. (Bioact Mater): citeert 4 publicaties van de site.",
-   "doi": "10.1016/j.bioactmat.2026.09.004",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "Arterial embolisation or chemoembolisation versus symptomatic treatmen"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "c361e57980",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Transforming the treatment landscape for unresectable hepatocellular carcinoma: A perspective on transarterial chemoembolization-anchored triple-combination therapy. (Hepatobiliary Pancreat Dis Int): citeert 4 publicaties van de site.",
-   "doi": "10.1016/j.hbpd.2026.07.011",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "9a891fe6a2",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Evaluating the effectiveness and safety of adjuvant transcatheter arterial chemoembolisation (TACE) after curative resection for Barcelona Clinic Liver Cancer (BCLC) stage 0-B hepatocellular carcinoma: protocol for a target trial emulation study. (BMJ Open): gerandomiseerd of meta-analyse.",
-   "doi": "10.1136/bmjopen-2026-117956",
-   "raakt": [
-    "Adjuvant sorafenib for hepatocellular carcinoma after resection or abl"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "78734e682d",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Review of systemic therapy in HCC with an approach to response assessment in clinical practice. (Abdom Radiol (NY)): citeert 4 publicaties van de site.",
-   "doi": "10.1007/s00261-026-05571-5",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Impact of combined selective internal radiation therapy and sorafenib ",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "2e6d6668d6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Neoadjuvant transarterial chemoembolization, camrelizumab, and apatinib for centrally located hepatocellular carcinoma (NEO-CENTACT): study protocol for a phase II trial. (J Gastrointest Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.21037/jgo-2026-0841",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "a734f67398",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Performance of artificial intelligence in predicting hepatocellular carcinoma recurrence after thermal ablation: A systematic review. (World J Hepatol): gerandomiseerd of meta-analyse.",
-   "doi": "10.4254/wjh.v17.i12.111425",
-   "raakt": [
-    "Radiofrequency Ablation With or Without Transcatheter Arterial Chemoem"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "ad75a4a3d8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Bibliometric and visual analysis: A comprehensive tracking of global research trends on ablation and tumor immune microenvironment from 2016 to 2025. (Transl Oncol): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.tranon.2026.102855",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "0a67e2bc47",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Interpretable LASSO-Cox model: Hsp90α/albumin ratio predicts hepatocellular carcinoma prognosis. (Transl Cancer Res): citeert 3 publicaties van de site.",
-   "doi": "10.21037/tcr-2025-1391",
-   "raakt": [
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "90Y Radioembolization versus Drug-eluting Bead Chemoembolization for U",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "b9547cc52b",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Survival Benefit of Atezolizumab plus Bevacizumab with Transcatheter Arterial Chemoembolization for Unresectable Hepatocellular Carcinoma: A Multicenter Retrospective Study (Liver Cancer): gerandomiseerd of meta-analyse.",
-   "doi": "10.1159/lic/admag030",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "55685d1932",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Artificial intelligence in transarterial chemoembolization for hepatocellular carcinoma: from treatment response prediction to refractoriness assessment (Frontiers in Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.1822689",
-   "raakt": [
-    "Prospective randomized study of doxorubicin-eluting-bead embolization ",
-    "Arterial embolisation or chemoembolisation versus symptomatic treatmen"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "4954a8cc3e",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "1700eP Outcomes by baseline tumor burden using 6-and-12 scores and up-to-7 criteria in TALENTACE: Phase 3 study of on-demand TACE combined with atezolizumab+bevacizumab or on-demand TACE alone in patients with systemically untreated, unresectable HCC (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.08.1991",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "7fa055accb",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Fatty Acid Degradation (FAD) Subtype-Informed Treatment Allocation in Unresectable Hepatocellular Carcinoma (FAD-HCC-01): Protocol for a Prospective Multicentre Proof-of-Concept Study. (J Hepatocell Carcinoma): gerandomiseerd of meta-analyse.",
-   "doi": "10.2147/jhc.s608436",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "9c56503f31",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Efficacy and safety of TACE combined with immune checkpoint inhibitors and VEGF inhibitors in hepatocellular carcinoma: A systematic review and meta-analysis. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.16_suppl.e16300",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "31301bb9ec",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "Immunotherapy-Based Conversion to Curative-Intent Treatment in Hepatocellular Carcinoma: A Multidisciplinary Framework. (Cancers (Basel)): citeert 3 publicaties van de site.",
-   "doi": "10.3390/cancers18142234",
-   "raakt": [
-    "Personalised versus standard dosimetry approach of selective internal ",
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "2dd02de942",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "AAT score based on pretreatment indicators predicts outcomes in unresectable HCC patients treated with TACE, Sintilimab, and Bevacizumab (Frontiers in Oncology): citeert 3 publicaties van de site.",
-   "doi": "10.3389/fonc.2026.1867932",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "64741d3b53",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "hcc-tace",
-   "wat": "ASO Visual Abstract: Prognostic Benefit of Sequential Locoregional Interventions During First-Line Systemic Therapy for Hepatocellular Carcinoma: Insights from Interaction Analysis of Lenvatinib and Atezolizumab/Bevacizumab (Annals of Surgical Oncology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1245/s10434-026-20328-6",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "link.springer.com/article/10.1245/s10434-026-20226-x",
-    "gelijkenis": 0.584
-   }
-  },
-  {
-   "id": "675094b56a",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Locoregional and Injectable Interventional Therapies for Locally Advanced Pancreatic Cancer: A Narrative Review with Perspectives on Oligometastatic Disease (Journal of Clinical Interventional Radiology ISVIR): citeert 3 publicaties van de site.",
-   "doi": "10.1055/s-0046-1824533",
-   "raakt": [
-    "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "5e72de7dfb",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "A window-of-opportunity trial testing single-dose neoadjuvant hepatic arterial floxuridine and oxaliplatin for patients with localized pancreatic cancer: analysis of safety, feasibility, and interim oncologic outcomes (HPB): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.hpb.2026.10.013",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "1cb5aa1db9",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Surgery versus Stereotactic Ablative Radiotherapy in Patients with Locally Advanced Pancreatic Cancer with Favourable Biological Response to Induction Chemotherapy (PREOPANC-4): Protocol for an International Randomized Trial (HPB): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.hpb.2026.08.420",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "058a50d051",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Anti-PD-1 blockade reverses low-intensity electric stimulation-driven pancreatic cancer progression. (Front Immunol): citeert 3 publicaties van de site.",
-   "doi": "10.3389/fimmu.2026.1793161",
-   "raakt": [
-    "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Single-Institution Experience with Irreversible Electroporation for T4",
-    "Comparison of Survival Between Irreversible Electroporation Followed b"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "9042d823c6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "IRREVERSIBLE ELECTROPORATION TO NIVOLUMAB IN METASTATIC PANCREATIC CANCER: A MULTICENTER PHASE II TRIAL HIGHLIGHTING FEASIBILITY CHALLENGES (HPB): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.hpb.2026.04.326",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "4a8bff461b",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Irreversible electroporation for locally advanced pancreatic cancer in an HIV-positive patient. (Hepatobiliary Pancreat Dis Int): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.hbpd.2026.01.007",
-   "raakt": [
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
-   ],
-   "lijkt_op": {
-    "publicatie": "pmc.ncbi.nlm.nih.gov/articles/pmc8793779",
-    "gelijkenis": 0.61
-   }
-  },
-  {
-   "id": "1f5f7b44f6",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ire-pancreas",
-   "wat": "Case Report: Late repeat pancreatic irreversible electroporation in the long-term multidisciplinary management of unresectable pancreatic ductal adenocarcinoma (Frontiers in Oncology): citeert 4 publicaties van de site.",
-   "doi": "10.3389/fonc.2026.1944908",
-   "raakt": [
-    "Treatment of 200 Locally Advanced (Stage III) Pancreatic Adenocarcinom",
-    "Ablation of Locally Advanced Pancreatic Cancer with Percutaneous Irrev",
-    "Single-Institution Experience with Irreversible Electroporation for T4",
-    "Percutaneous Irreversible Electroporation in Locally Advanced and Recu"
-   ],
    "lijkt_op": null
   },
   {
@@ -2651,12 +2355,28 @@
    "veld": "results[2]"
   },
   {
+   "id": "dfce6b203e",
+   "prioriteit": 3,
+   "soort": "link_kapot",
+   "kaart": "ire-pancreas",
+   "wat": "Link werkt niet (404): Pancreatic cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+   "url": "https://www.esmo.org/guidelines/gastrointestinal-cancers/pancreatic-cancer"
+  },
+  {
    "id": "a147771c3e",
    "prioriteit": 3,
    "soort": "link_kapot",
    "kaart": "neurolyse",
    "wat": "Link werkt niet (404): Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines",
    "url": "https://www.esmo.org/guidelines/guidelines-by-topic/esmo-supportive-and-palliative-care-clinical-practice-guidelines"
+  },
+  {
+   "id": "766dc64377",
+   "prioriteit": 3,
+   "soort": "link_kapot",
+   "kaart": "urineweg-drainage",
+   "wat": "Link werkt niet (404): Nephrostomy tube versus double J ureteral stent in patients with malignant ureteric obstruction. A systematic review and meta-analysis of comparative studies",
+   "url": "https://doi.org/10.1590/S1677-5538.IBJU.2022.0225"
   },
   {
    "id": "6082804ca7",
