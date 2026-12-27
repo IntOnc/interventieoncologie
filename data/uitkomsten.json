@@ -2,10 +2,10 @@
  "bijgewerkt": "2026-12-27",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "niet_herleid": 123,
+  "niet_herleid": 122,
   "bron_onbekend": 11,
   "geverifieerd": 66,
-  "geen_abstract": 17,
+  "geen_abstract": 18,
   "zonder_getal": 2
  },
  "records": [
@@ -1051,15 +1051,16 @@
    "status": "niet_herleid"
   },
   {
-   "id": "856a114dc5",
+   "id": "8ac1f2954d",
    "kaart": "hcc-tace",
    "regel": 2,
-   "tekst_nl": "Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). Bij zeer groot HCC (mediaan 10,9 cm) gaf een driedubbel regime een langere mediane overleving dan epirubicine alleen (10,5 tegen 5,9 maanden; p<0,001; 365 patiënten); zonder sponsembolisatie was de overleving niet significant korter (10,1 tegen 10,5 maanden; p=0,20; Shi et al., J Natl Cancer Inst 2012).",
-   "tekst_en": "Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). In very large HCC (median 10.9 cm) a triple-drug regimen gave a longer median survival than epirubicin alone (10.5 versus 5.9 months; p<0.001; 365 patients); without sponge embolisation survival was not significantly shorter (10.1 versus 10.5 months; p=0.20; Shi et al., J Natl Cancer Inst 2012).",
+   "tekst_nl": "Cytostaticum: geen verschil in totale overleving tussen cisplatine en epirubicine (HR 0,90; p=0,22; 455 patiënten; Aramaki et al., Eur J Cancer 2021) of miriplatine en epirubicine (HR 1,01; 247 patiënten; Ikeda et al., J Gastroenterol 2017); kleinere RCT's wijzen op winst met idarubicine (Liu et al., Radiology 2025) en een watervrije cisplatinesuspensie (Yu et al., Radiology 2025). Bij zeer groot HCC (mediaan 10,9 cm) gaf een driedubbel regime een langere mediane overleving dan epirubicine alleen (10,5 tegen 5,9 maanden; p<0,001; 365 patiënten); zonder sponsembolisatie was de overleving niet significant korter (10,1 tegen 10,5 maanden; p=0,20; Shi et al., J Natl Cancer Inst 2012). In een niet-gerandomiseerde propensity-score-analyse (1699 gematchte paren) was de overleving juist langer na TACE dan na infusie zonder embolisatie (HR 0,70; 95%-BI 0,63 tot 0,76; mediaan 2,74 tegen 1,98 jaar; Takayasu et al., AJR 2010).",
+   "tekst_en": "Cytotoxic agent: no difference in overall survival between cisplatin and epirubicin (HR 0.90; p=0.22; 455 patients; Aramaki et al., Eur J Cancer 2021) or miriplatin and epirubicin (HR 1.01; 247 patients; Ikeda et al., J Gastroenterol 2017); smaller RCTs point to benefit with idarubicin (Liu et al., Radiology 2025) and an anhydrous cisplatin suspension (Yu et al., Radiology 2025). In very large HCC (median 10.9 cm) a triple-drug regimen gave a longer median survival than epirubicin alone (10.5 versus 5.9 months; p<0.001; 365 patients); without sponge embolisation survival was not significantly shorter (10.1 versus 10.5 months; p=0.20; Shi et al., J Natl Cancer Inst 2012). In a non-randomised propensity score analysis (1699 matched pairs), however, survival was longer after TACE than after infusion without embolisation (HR 0.70; 95% CI 0.63 to 0.76; median 2.74 versus 1.98 years; Takayasu et al., AJR 2010).",
    "soort": "overleving",
    "tijdstip": [
     "5,9 maanden",
-    "10,5 maanden"
+    "10,5 maanden",
+    "1,98 jaar"
    ],
    "kerngetallen": [
     "0.9"
@@ -1074,20 +1075,21 @@
     "10.5",
     "5.9",
     "0001",
-    "365"
+    "365",
+    "10.1",
+    "10.5",
+    "0.2",
+    "1699"
    ],
    "bron": {
-    "sleutel": "doi.org/10.1093/jnci/djs464",
-    "url": "https://doi.org/10.1093/jnci/djs464",
-    "titel": "Roles played by chemolipiodolization and embolization in chemoembolization for hepatocellular carcinoma: single-blind, randomized trial",
+    "sleutel": "doi.org/10.2214/ajr.09.3308",
+    "url": "https://doi.org/10.2214/ajr.09.3308",
+    "titel": "Overall survival after transarterial lipiodol infusion chemotherapy with or without embolization for unresectable hepatocellular carcinoma: propensity score analysis",
     "lijst": "latest",
-    "opzet": "rct",
-    "n": 365
+    "opzet": "prosp",
+    "n": 11030
    },
-   "niet_in_abstract": [
-    "0.9"
-   ],
-   "status": "niet_herleid"
+   "status": "geen_abstract"
   },
   {
    "id": "eff995968f",
