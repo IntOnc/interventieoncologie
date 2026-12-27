@@ -2,18 +2,15 @@
  "bijgewerkt": "2026-12-27",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 331,
+  "totaal": 314,
   "per_prioriteit": {
-   "1": 5,
-   "2": 216,
+   "2": 204,
    "3": 110
   },
   "per_soort": {
-   "nieuwe_publicatie": 49,
-   "trial_resultaat": 4,
    "getal_herleiden": 114,
    "kandidaat": 119,
-   "nl_en_verschil": 12,
+   "nieuwe_publicatie": 48,
    "belasting_invullen": 21,
    "bron_koppelen": 8,
    "getal_toevoegen": 2,
@@ -22,58 +19,6 @@
   }
  },
  "taken": [
-  {
-   "id": "b8c5dd13c9",
-   "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "histotripsie",
-   "wat": "Emerging therapies using ultrasound waves: the clinical promise of histotripsy and sonoporation. (Med Ultrason): citeert 12 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.11152/mu-4680",
-   "raakt": [
-    "First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasi",
-    "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary an",
-    "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary an",
-    "Prospective analysis on the outcomes of histotripsy for primary and me",
-    "Early Outcomes of Histotripsy for Liver Tumors in US Clinical Practice"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "26509f597e",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "bc-lever",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy Outcomes for Primary and Metastatic Hepatic Disease",
-   "nct": "NCT06486454",
-   "doi": "10.3390/cancers18182931"
-  },
-  {
-   "id": "c38c1079a9",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "hcc-tace",
-   "wat": "NCT04246177 (Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Resistance to immune checkpoint inhibitors in hepatocellular carcinoma: mechanisms and combination strategies to overcome it",
-   "nct": "NCT04246177",
-   "doi": "10.20517/2394-5079.2025.74"
-  },
-  {
-   "id": "5b7ba3d84d",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "histotripsie",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy Outcomes for Primary and Metastatic Hepatic Disease",
-   "nct": "NCT06486454",
-   "doi": "10.3390/cancers18182931"
-  },
-  {
-   "id": "ef4f58e71a",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "rcc-ablatie",
-   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for Renal Tumours: A narrative review of preclinical and early clinical evidence",
-   "nct": "NCT05820087",
-   "doi": "10.1177/17562872261485822"
-  },
   {
    "id": "ea3b76f9b4",
    "prioriteit": 2,
@@ -1998,102 +1943,6 @@
     "Neurolytic celiac plexus block for treatment of cancer pain: a meta-an"
    ],
    "lijkt_op": null
-  },
-  {
-   "id": "22c3af7962",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "bot-consolidatie",
-   "wat": "latest[10]: getallen verschillen tussen NL [] en EN ['1'].",
-   "veld": "latest[10]"
-  },
-  {
-   "id": "50d0779832",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "crc-ablatie",
-   "wat": "latest[20]: getallen verschillen tussen NL ['2'] en EN [].",
-   "veld": "latest[20]"
-  },
-  {
-   "id": "b7054a8d5c",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "desmoid-cryo",
-   "wat": "latest[1]: getallen verschillen tussen NL [] en EN ['10'].",
-   "veld": "latest[1]"
-  },
-  {
-   "id": "3cd1421b8e",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "latest[23]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[23]"
-  },
-  {
-   "id": "11a2813cbb",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "latest[123]: getallen verschillen tussen NL ['40'] en EN [].",
-   "veld": "latest[123]"
-  },
-  {
-   "id": "ccc3f3d556",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "hcc-tace",
-   "wat": "latest[130]: getallen verschillen tussen NL [] en EN ['3'].",
-   "veld": "latest[130]"
-  },
-  {
-   "id": "3b70205dc0",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "histotripsie",
-   "wat": "latest[8]: getallen verschillen tussen NL [] en EN ['1'].",
-   "veld": "latest[8]"
-  },
-  {
-   "id": "9f571d4409",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "lymfocele",
-   "wat": "latest[2]: getallen verschillen tussen NL ['3'] en EN [].",
-   "veld": "latest[2]"
-  },
-  {
-   "id": "d95ff68bfb",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "prostaat-ablatie",
-   "wat": "latest[11]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[11]"
-  },
-  {
-   "id": "401f6b6e5e",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "pve",
-   "wat": "latest[33]: getallen verschillen tussen NL [] en EN ['1', '1'].",
-   "veld": "latest[33]"
-  },
-  {
-   "id": "65a519e16d",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "rcc-ablatie",
-   "wat": "latest[40]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[40]"
-  },
-  {
-   "id": "aefc1f247d",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "rcc-ablatie",
-   "wat": "latest[41]: getallen verschillen tussen NL ['5'] en EN [].",
-   "veld": "latest[41]"
   },
   {
    "id": "8ddada13eb",
