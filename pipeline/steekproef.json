@@ -313,5 +313,121 @@
    "journaalveld met afkorting bij oudere rijen (bijvoorbeeld J Vasc Interv Radiol bij Tapping 2014)"
   ],
   "trend": "foutpercentage 21% tegen 15% op 2026-12-19 (enige eerdere run); per soort: klein 3 (label/opmaak, vgl_res), inhoudelijk 2 (samenvatting uit juli 2026; archiefbesluit 2026-12-20). Per ronde: archiefronde 1 van 4 archiefbesluiten onterecht, de 3 kleine fouten zijn opmaak en labels (vgl_res zonder per laesie, dubbele trialsamenvatting, trialfase)."
+ },
+ {
+  "datum": "2026-12-28",
+  "items": [
+   {
+    "kaart": "hcc-tace",
+    "veld": "res_groepen[gev].vgl_sam[tace|hai]",
+    "bron": "doi.org/10.1016/j.jncc.2026.04.002",
+    "oordeel": "klein"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1016/j.jhep.2009.09.004",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "rcc-ablatie",
+    "veld": "results[2] (Borgbjerg, marge)",
+    "bron": "doi.org/10.1016/j.jvir.2026.108905",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "bot-consolidatie",
+    "veld": "res_groepen[bekken].vgl_sam[cement|chirurgie]",
+    "bron": "doi.org/10.5435/jaaos-d-25-00569",
+    "oordeel": "klein"
+   },
+   {
+    "kaart": "rcc-ablatie",
+    "veld": "res_groepen[alg].regels[1]",
+    "bron": "doi.org/10.1016/j.jvir.2026.108905#regel",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "haic-hcc",
+    "veld": "latest (samenvatting)",
+    "bron": "doi.org/10.1007/s00535-026-02406-4",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "latest (samenvatting)",
+    "bron": "doi.org/10.1200/jco.21.00608",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "gl_kort",
+    "bron": "doi.org/10.1016/j.hpb.2026.08.2009",
+    "oordeel": "niet_te_controleren"
+   },
+   {
+    "kaart": "haic-hcc",
+    "veld": "vgl_res (irplus)",
+    "bron": "doi.org/10.1007/s00535-026-02406-4#groen",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "desmoid-cryo",
+    "veld": "ongoing",
+    "bron": "NCT05949099",
+    "oordeel": "klein"
+   },
+   {
+    "kaart": "vertebroplastiek",
+    "veld": "gezien.json archief (gezien_archief)",
+    "bron": "pmid:21927049",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "gezien.json archief (afgewezen)",
+    "bron": "doi.org/10.1007/s11605-007-0276-y",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "gezien.json archief (gezien_archief)",
+    "bron": "doi.org/10.1245/aso.2005.06.011",
+    "oordeel": "klopt"
+   }
+  ],
+  "gecontroleerd": 13,
+  "klopt": 9,
+  "klein": 3,
+  "inhoudelijk": 0,
+  "niet_te_controleren": 1,
+  "selectie": [
+   {
+    "kaart": "haic-hcc",
+    "selectie": "eerlijk",
+    "wat": "negatieve SILIUS-trial, adjuvant zonder OS-winst, Si-meta-analyse (HR 1,32 na TACE-falen) en meer toxiciteit zichtbaar"
+   },
+   {
+    "kaart": "prostaat-ablatie",
+    "selectie": "bijgesteld",
+    "wat": "gematchte vergelijking cryo/IRE tegen prostatectomie (Domínguez Argomedo, J Robot Surg 2026; faalvrij 5 jaar 80% tegen 87,9%, HR 1,78) had geen vgl_pop en was onzichtbaar; gekoppeld aan primair en opgenomen in h van ablatie|chirurgie"
+   },
+   {
+    "kaart": "neurolyse",
+    "selectie": "eerlijk",
+    "wat": "geen winst in kwaliteit van leven, kortere overleving (Dong, Levy, Zylberberg) en Kanno zonder effect zichtbaar"
+   }
+  ],
+  "patroon": "kleine labelfouten: rondes laten interne pipelinetaal in zichtbare tekst staan ('uit het abstract'); geen patroon over meerdere rondes, geen aanpassing werkwijze",
+  "aanpassingen": [
+   "hcc-tace: noot tace|hai noemt drie studies correct, interne formulering verwijderd (nl+en)",
+   "bot-consolidatie: armen benoemd bij MCID 43,8% tegen 57,1% (nl+en)",
+   "desmoid-cryo: registratie-update NCT05949099 naar 10 september 2026 (nl+en)",
+   "prostaat-ablatie: Domínguez Argomedo 2026 in vgl_pop en vgl_sam h (nl+en)"
+  ],
+  "signalen": [
+   "IHPBA 2026 (doi 10.1016/j.hpb.2026.08.2009): uitgeverspagina en PubMed via WebFetch niet bereikbaar; gl_kort hcc-ablatie ('resectie eerste keus ... tot 3 laesies van ≤3 cm') niet gecontroleerd, opvallende formulering, nalezen in volgende steekproef",
+   "neurolyse: Matsumoto et al., Abdom Radiol 2022 (systematische review met pooling) heeft bewijskracht null"
+  ]
  }
 ]
