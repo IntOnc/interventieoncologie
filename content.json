@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-12-27",
+ "bijgewerkt": "2026-12-28",
  "site": {
   "nl": {
    "h1": "Evidence in oncologische interventieradiologie",
@@ -17768,6 +17768,35 @@
        "cmp": 1,
        "t": "A"
       }
+     ],
+     [
+      "Transarterial chemotherapy alone versus transarterial chemoembolization for hepatocellular carcinoma: a randomized phase III trial",
+      "Journal of Hepatology · 2009",
+      "https://doi.org/10.1016/j.jhep.2009.09.004",
+      "<b>Opzet:</b> multicentrische open-label gerandomiseerde fase 3-trial bij patiënten met nieuw gediagnosticeerd niet-resectabel HCC: zinostatine stimalamer in de leverslagader met gelatinespons (TACE; 79 patiënten) of zonder spons (infusie, TAI; 82 patiënten); herhaald bij nieuwe of teruggegroeide tumoren; doel was het effect van toevoegen van embolisatie op de overleving. <b>Resultaten:</b> de groepen waren bij aanvang vergelijkbaar; bij de analyse waren 51 patiënten in de TACE-groep en 58 in de TAI-groep overleden; mediane totale overleving 646 dagen na TACE tegen 679 dagen na infusie (p=0,383). <b>Betekenis:</b> bij niet-resectabel HCC verlengde embolisatie bovenop infusie van hetzelfde middel de overleving niet. Het abstract noemt geen hazard ratio, betrouwbaarheidsinterval, bijwerkingen of berekende power, dus een klein verschil is niet uit te sluiten. Dit staat tegenover het niet-gerandomiseerde cohort van Takayasu et al. (AJR 2010) op deze pagina, waar TACE wel een langere overleving gaf dan infusie.",
+      200912,
+      "Okusaka et al.",
+      {
+       "d": "rct3",
+       "n": 161,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Transcatheter arterial chemoembolization vs. chemoinfusion for unresectable hepatocellular carcinoma in patients with major portal vein thrombosis",
+      "Alimentary Pharmacology & Therapeutics · 2009",
+      "https://doi.org/10.1111/j.1365-2036.2009.04016.x",
+      "<b>Opzet:</b> vergelijkend niet-gerandomiseerd cohort (2005 tot 2007) bij 110 patiënten met niet-resectabel HCC en trombose van de hoofdstam van de vena porta: TACE (49) tegen transarteriële chemo-infusie zonder embolisatie (TACI; 61); correctie met multivariabele Cox-analyse en propensity-matching (27 paren). <b>Resultaten:</b> morbiditeit 6,1% na TACE tegen 6,5% na TACI; mediane overleving 14,9 tegen 4,4 maanden (p<0,001); de kans op overlijden was hoger na TACI in de Cox-analyse (OR 3,09; p<0,001) en in de gematchte paren (OR 2,27; p=0,024). <b>Betekenis:</b> TACE lijkt bij hoofdstamtrombose veilig uitvoerbaar en hangt samen met een langere overleving dan infusie zonder embolisatie. Waarom patiënten TACE of TACI kregen en hun leverfunctie bij aanvang staan niet in het abstract; de matching beslaat 54 van de 110 patiënten. De gerandomiseerde trial van Okusaka et al. op deze pagina vond bij niet-resectabel HCC in het algemeen geen overlevingswinst van embolisatie.",
+      200906,
+      "Kim et al.",
+      {
+       "d": "retro",
+       "n": 110,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -17848,7 +17877,7 @@
      "ablatie+tace|tace": "RFA na TACE: 88,6 tegen 35,1 maanden overleving (TORCH, HR 0,50).",
      "ablatie+tace|ablatie": "TACE met RFA beter dan RFA alleen bij HCC kleiner dan 7 cm (HR 0,525; één RCT).",
      "tace|radiotherapie": "Radiotherapie: betere lokale controle (HR 0,16), gelijke totale overleving (Kuehnle et al.).",
-     "tace|hai": "FOLFOX-HAIC verlengde de overleving bij groot HCC (HR 0,58; Li et al.; Chinese trials).",
+     "tace|hai": "FOLFOX-HAIC verlengde de overleving bij groot HCC (HR 0,58; Li et al.; Chinese trials). Embolisatie bovenop infusie van hetzelfde middel gaf geen langere overleving in een RCT (646 tegen 679 dagen; Okusaka et al.); bij hoofdstamtrombose wel in een gecorrigeerd cohort (14,9 tegen 4,4 maanden; Kim et al.).",
      "hai+tace|tace": "Bij HCC groter dan 10 cm langer met HAIC erbij (26,8 tegen 20,4 maanden); niet gerandomiseerd.",
      "tace+radiotherapie|tace": "Twee recente RCT's: geen langere overleving, meer levertoxiciteit in TACERTE; oudere RCT's met hoog risico op bias: RR 0,80.",
      "tace|chirurgie": "Langere overleving na resectie (HR 0,52; niet gerandomiseerd) en na downstaging na transplantatie (XXL).",
@@ -17957,7 +17986,9 @@
      "doi.org/10.1002/14651858.cd004787.pub2": "Negen RCT's, 645 patiënten: HR 0,88 (95%-BI 0,71 tot 1,10) voor TACE of TAE tegen controle bij trials met laag risico op selectiebias; geen firm bewijs vóór of tegen.",
      "doi.org/10.1016/j.ejca.2011.05.007": "Fase 3, 458 patiënten met respons op TACE: tijd tot progressie 5,4 met sorafenib tegen 3,7 maanden met placebo (HR 0,87; p=0,252); totale overleving HR 1,06 (p=0,790).",
      "doi.org/10.2214/ajr.09.3308": "Niet-resectabel HCC, 11.030 patiënten: HR 0,70 voor TACE tegenover infusie zonder embolisatie (1699 gematchte paren; 95%-BI 0,63 tot 0,76); mediane overleving 2,74 tegen 1,98 jaar; niet gerandomiseerd.",
-     "doi.org/10.1016/j.ejca.2010.06.015": "Groter niet-resectabel HCC (RCT, 89 patiënten): totale overleving na 3 jaar 31,8% met TACE en HIFU tegen 2,8% met TACE alleen (p<0,01); klein, HIFU geen standaardablatie."
+     "doi.org/10.1016/j.ejca.2010.06.015": "Groter niet-resectabel HCC (RCT, 89 patiënten): totale overleving na 3 jaar 31,8% met TACE en HIFU tegen 2,8% met TACE alleen (p<0,01); klein, HIFU geen standaardablatie.",
+     "doi.org/10.1016/j.jhep.2009.09.004": "TACE tegen infusie zonder embolisatie (zelfde middel; 161 patiënten, gerandomiseerd): mediane totale overleving 646 tegen 679 dagen (p=0,383); embolisatie gaf geen winst.",
+     "doi.org/10.1111/j.1365-2036.2009.04016.x": "Hoofdstamtrombose (110 patiënten): mediane overleving 14,9 na TACE tegen 4,4 maanden na infusie zonder embolisatie (p<0,001; 27 gematchte paren OR 2,27); niet gerandomiseerd."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -18063,9 +18094,9 @@
        },
        "tace|hai": {
         "k": "FOLFOX-HAIC gaf een langere overleving dan TACE bij groot of gevorderd HCC, in twee Chinese RCT's.",
-        "o": "Bij HCC van 7 cm of groter 23,1 tegen 16,1 maanden (HR 0,58; Li et al., J Clin Oncol 2022); bij gevorderd HCC met sorafenib 15,7 tegen 11,2 maanden (Lai et al., J National Cancer Center 2026).",
+        "o": "Bij HCC van 7 cm of groter 23,1 tegen 16,1 maanden (HR 0,58; Li et al., J Clin Oncol 2022); bij gevorderd HCC met sorafenib 15,7 tegen 11,2 maanden (Lai et al., J National Cancer Center 2026). Infusie met zinostatine stimalamer zonder embolisatie gaf een gelijke mediane totale overleving als TACE: 679 tegen 646 dagen (161 patiënten; p=0,383; Okusaka et al., J Hepatol 2009).",
         "b": "Minder ernstige bijwerkingen na HAIC: 19% tegen 30% (Li et al., J Clin Oncol 2022).",
-        "n": "Beide trials komen uit China."
+        "n": "Beide trials komen uit China. De infusie-RCT uit het abstract gebruikte geen FOLFOX, en het cohort bij hoofdstamtrombose (Kim et al., 2009) is niet gerandomiseerd."
        },
        "hai+tace|tace": {
         "k": "Bij HCC groter dan 10 cm langere overleving met HAIC erbij dan met TACE alleen; niet gerandomiseerd.",
@@ -18264,7 +18295,9 @@
      "doi.org/10.1016/j.ejca.2011.05.007": "b",
      "doi.org/10.1148/radiol.11110552": "alg",
      "doi.org/10.2214/ajr.09.3308": "alg",
-     "doi.org/10.1016/j.ejca.2010.06.015": "b"
+     "doi.org/10.1016/j.ejca.2010.06.015": "b",
+     "doi.org/10.1016/j.jhep.2009.09.004": "alg",
+     "doi.org/10.1111/j.1365-2036.2009.04016.x": "gev"
     }
    },
    "en": {
@@ -20574,6 +20607,35 @@
        "cmp": 1,
        "t": "A"
       }
+     ],
+     [
+      "Transarterial chemotherapy alone versus transarterial chemoembolization for hepatocellular carcinoma: a randomized phase III trial",
+      "Journal of Hepatology · 2009",
+      "https://doi.org/10.1016/j.jhep.2009.09.004",
+      "<b>Design:</b> multicentre open-label randomised phase 3 trial in patients with newly diagnosed unresectable HCC: zinostatin stimalamer into the hepatic artery with gelatin sponge (TACE; 79 patients) or without sponge (infusion, TAI; 82 patients), repeated for new or regrowing tumours; the aim was to assess the effect of adding embolisation on survival. <b>Results:</b> the groups were comparable at baseline; at analysis 51 patients in the TACE group and 58 in the TAI group had died; median overall survival 646 days after TACE versus 679 days after infusion (p=0.383). <b>Meaning:</b> in unresectable HCC, adding embolisation to infusion of the same drug did not prolong survival. The abstract gives no hazard ratio, confidence interval, adverse events or calculated power, so a small difference cannot be excluded. This contrasts with the non-randomised cohort of Takayasu et al. (AJR 2010) on this page, where TACE did give longer survival than infusion.",
+      200912,
+      "Okusaka et al.",
+      {
+       "d": "rct3",
+       "n": 161,
+       "mc": 1,
+       "cmp": 1,
+       "t": "A"
+      }
+     ],
+     [
+      "Transcatheter arterial chemoembolization vs. chemoinfusion for unresectable hepatocellular carcinoma in patients with major portal vein thrombosis",
+      "Alimentary Pharmacology & Therapeutics · 2009",
+      "https://doi.org/10.1111/j.1365-2036.2009.04016.x",
+      "<b>Design:</b> comparative non-randomised cohort (2005 to 2007) of 110 patients with unresectable HCC and main portal vein thrombosis: TACE (49) versus transarterial chemoinfusion without embolisation (TACI; 61); adjusted with multivariable Cox analysis and propensity matching (27 pairs). <b>Results:</b> morbidity 6.1% after TACE versus 6.5% after TACI; median survival 14.9 versus 4.4 months (p<0.001); the probability of death was higher after TACI in the Cox analysis (OR 3.09; p<0.001) and in the matched pairs (OR 2.27; p=0.024). <b>Meaning:</b> TACE appears safely feasible with main portal vein thrombosis and is associated with longer survival than infusion without embolisation. Why patients received TACE or TACI and their baseline liver function are not given in the abstract; the matching covers 54 of the 110 patients. The randomised trial of Okusaka et al. on this page found no survival gain from embolisation in unresectable HCC in general.",
+      200906,
+      "Kim et al.",
+      {
+       "d": "retro",
+       "n": 110,
+       "cmp": 1,
+       "t": "C"
+      }
      ]
     ],
     "ongoing": [
@@ -20654,7 +20716,7 @@
      "ablatie+tace|tace": "RFA after TACE: 88.6 versus 35.1 months survival (TORCH, HR 0.50).",
      "ablatie+tace|ablatie": "TACE with RFA better than RFA alone in HCC smaller than 7 cm (HR 0.525; one RCT).",
      "tace|radiotherapie": "Radiotherapy: better local control (HR 0.16), equal overall survival (Kuehnle et al.).",
-     "tace|hai": "FOLFOX-HAIC prolonged survival in large HCC (HR 0.58; Li et al.; Chinese trials).",
+     "tace|hai": "FOLFOX-HAIC prolonged survival in large HCC (HR 0.58; Li et al.; Chinese trials). Embolisation added to infusion of the same drug gave no longer survival in an RCT (646 versus 679 days; Okusaka et al.); with main portal vein thrombosis it did in an adjusted cohort (14.9 versus 4.4 months; Kim et al.).",
      "hai+tace|tace": "In HCC larger than 10 cm longer with added HAIC (26.8 versus 20.4 months); not randomised.",
      "tace+radiotherapie|tace": "Two recent RCTs: no longer survival, more liver toxicity in TACERTE; older RCTs at high risk of bias: RR 0.80.",
      "tace|chirurgie": "Longer survival after resection (HR 0.52; non-randomised) and after downstaging with transplantation (XXL).",
@@ -20763,7 +20825,9 @@
      "doi.org/10.1002/14651858.cd004787.pub2": "Nine RCTs, 645 patients: HR 0.88 (95% CI 0.71 to 1.10) for TACE or TAE versus control in trials with low risk of selection bias; no firm evidence for or against.",
      "doi.org/10.1016/j.ejca.2011.05.007": "Phase 3, 458 patients responding to TACE: time to progression 5.4 with sorafenib versus 3.7 months with placebo (HR 0.87; p=0.252); overall survival HR 1.06 (p=0.790).",
      "doi.org/10.2214/ajr.09.3308": "Unresectable HCC, 11,030 patients: HR 0.70 for TACE versus infusion without embolisation (1699 matched pairs; 95% CI 0.63 to 0.76); median survival 2.74 versus 1.98 years; not randomised.",
-     "doi.org/10.1016/j.ejca.2010.06.015": "Larger unresectable HCC (RCT, 89 patients): 3-year overall survival 31.8% with TACE and HIFU versus 2.8% with TACE alone (p<0.01); small, HIFU is not standard ablation."
+     "doi.org/10.1016/j.ejca.2010.06.015": "Larger unresectable HCC (RCT, 89 patients): 3-year overall survival 31.8% with TACE and HIFU versus 2.8% with TACE alone (p<0.01); small, HIFU is not standard ablation.",
+     "doi.org/10.1016/j.jhep.2009.09.004": "TACE versus infusion without embolisation (same drug; 161 patients, randomised): median overall survival 646 versus 679 days (p=0.383); embolisation gave no gain.",
+     "doi.org/10.1111/j.1365-2036.2009.04016.x": "Main portal vein thrombosis (110 patients): median survival 14.9 months after TACE versus 4.4 after infusion without embolisation (p<0.001; 27 matched pairs OR 2.27); non-randomised."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -20869,9 +20933,9 @@
        },
        "tace|hai": {
         "k": "FOLFOX-HAIC gave longer survival than TACE in large or advanced HCC, in two Chinese RCTs.",
-        "o": "In HCC of 7 cm or more 23.1 versus 16.1 months (HR 0.58; Li et al., J Clin Oncol 2022); in advanced HCC with sorafenib 15.7 versus 11.2 months (Lai et al., J National Cancer Center 2026).",
+        "o": "In HCC of 7 cm or more 23.1 versus 16.1 months (HR 0.58; Li et al., J Clin Oncol 2022); in advanced HCC with sorafenib 15.7 versus 11.2 months (Lai et al., J National Cancer Center 2026). Infusion with zinostatin stimalamer without embolisation gave a similar median overall survival to TACE: 679 versus 646 days (161 patients; p=0.383; Okusaka et al., J Hepatol 2009).",
         "b": "Fewer serious adverse events after HAIC: 19% versus 30% (Li et al., J Clin Oncol 2022).",
-        "n": "Both trials are from China."
+        "n": "Both trials are from China. The infusion RCT in the abstract did not use FOLFOX, and the cohort with main portal vein thrombosis (Kim et al., 2009) is non-randomised."
        },
        "hai+tace|tace": {
         "k": "In HCC larger than 10 cm longer survival with added HAIC than with TACE alone; not randomised.",
@@ -21070,7 +21134,9 @@
      "doi.org/10.1016/j.ejca.2011.05.007": "b",
      "doi.org/10.1148/radiol.11110552": "alg",
      "doi.org/10.2214/ajr.09.3308": "alg",
-     "doi.org/10.1016/j.ejca.2010.06.015": "b"
+     "doi.org/10.1016/j.ejca.2010.06.015": "b",
+     "doi.org/10.1016/j.jhep.2009.09.004": "alg",
+     "doi.org/10.1111/j.1365-2036.2009.04016.x": "gev"
     }
    }
   },
