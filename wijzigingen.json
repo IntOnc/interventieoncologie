@@ -2,6 +2,86 @@
  "bijgewerkt": "2026-12-28",
  "regels": [
   {
+   "datum": "2026-12-28",
+   "kaart": "prostaat-ablatie",
+   "kort": "Ablatie prostaat",
+   "type": "richtlijn",
+   "lijst": "guides",
+   "wat": "Local and locoregional prostate cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+   "bron": "https://doi.org/10.1016/j.annonc.2025.12.009",
+   "reden": "Weekronde richtlijnen: EAU 2026 en ESMO 2026 bij prostaatablatie, IHPBA 2026 bij HCC, drie kapotte richtlijnlinks hersteld"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "neurolyse",
+   "kort": "Coeliacusneurolyse",
+   "type": "richtlijn",
+   "lijst": "guides",
+   "wat": "Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines",
+   "bron": "https://esmo.org/guidelines/supportive-and-palliative-care/cancer-pain",
+   "reden": "Weekronde richtlijnen: EAU 2026 en ESMO 2026 bij prostaatablatie, IHPBA 2026 bij HCC, drie kapotte richtlijnlinks hersteld"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "ire-pancreas",
+   "kort": "IRE pancreas",
+   "type": "richtlijn",
+   "lijst": "guides",
+   "wat": "Pancreatic cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+   "bron": "https://doi.org/10.1016/j.annonc.2023.08.009",
+   "reden": "Weekronde richtlijnen: EAU 2026 en ESMO 2026 bij prostaatablatie, IHPBA 2026 bij HCC, drie kapotte richtlijnlinks hersteld"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "richtlijn",
+   "lijst": "guides",
+   "wat": "IHPBA 2026 global guideline for the management of hepatocellular carcinoma in resource-constrained healthcare settings",
+   "bron": "https://doi.org/10.1016/j.hpb.2026.08.2009",
+   "reden": "Weekronde richtlijnen: EAU 2026 en ESMO 2026 bij prostaatablatie, IHPBA 2026 bij HCC, drie kapotte richtlijnlinks hersteld"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "hcc-ablatie",
+   "kort": "Ablatie HCC",
+   "type": "richtlijn",
+   "lijst": "guides",
+   "wat": "IHPBA 2026 global guideline for the management of hepatocellular carcinoma in resource-constrained healthcare settings",
+   "bron": "https://doi.org/10.1016/j.hpb.2026.08.2009",
+   "reden": "Weekronde richtlijnen: EAU 2026 en ESMO 2026 bij prostaatablatie, IHPBA 2026 bij HCC, drie kapotte richtlijnlinks hersteld"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "ect",
+   "kort": "ECT cutaan",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Combining electrochemotherapy, gene electrotransfer, and immunotherapy in solid tumors: a systematic review of preclinical and clinical evidence",
+   "bron": "https://doi.org/10.1136/jitc-2026-016274",
+   "reden": "Dagelijkse scan 2026-12-28: teruggetrokken RCT (Cheng et al., JAMA 2008) van hcc-ablatie gehaald; systematische review ECT met immunotherapie op ect; besluiten in gezien.json en status"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transcatheter arterial chemoembolization vs. chemoinfusion for unresectable hepatocellular carcinoma in patients with major portal vein thrombosis",
+   "bron": "https://doi.org/10.1111/j.1365-2036.2009.04016.x",
+   "reden": "Archiefronde hcc-ablatie en hcc-tace (niveau A, 2008 tot 2013): 40 beoordeeld, 2 opgenomen (TACE tegen infusie zonder embolisatie), vgl_sam en res_groepen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
+   "datum": "2026-12-28",
+   "kaart": "hcc-tace",
+   "kort": "TACE HCC",
+   "type": "toegevoegd",
+   "lijst": "latest",
+   "wat": "Transarterial chemotherapy alone versus transarterial chemoembolization for hepatocellular carcinoma: a randomized phase III trial",
+   "bron": "https://doi.org/10.1016/j.jhep.2009.09.004",
+   "reden": "Archiefronde hcc-ablatie en hcc-tace (niveau A, 2008 tot 2013): 40 beoordeeld, 2 opgenomen (TACE tegen infusie zonder embolisatie), vgl_sam en res_groepen bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
+  },
+  {
    "datum": "2026-12-27",
    "kaart": "histotripsie",
    "kort": "Histotripsie",
@@ -6996,118 +7076,6 @@
     }
    ],
    "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Comparison of surgical resection and transcatheter arterial chemoembolization for large hepatocellular carcinoma: a systematic review and meta-analysis",
-   "bron": "https://doi.org/10.1016/j.aohep.2022.100890",
-   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Transradial versus transfemoral access without closure device for transarterial chemoembolization in patients with hepatocellular carcinoma: a randomized trial",
-   "bron": "https://doi.org/10.1007/s00330-022-09038-1",
-   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Stereotactic Radiotherapy after Incomplete Transarterial (Chemo-) Embolization (TAE\\TACE) versus Exclusive TAE or TACE for Treatment of Inoperable HCC: A Phase III Trial (NCT02323360)",
-   "bron": "https://doi.org/10.3390/curroncol29110692",
-   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-tace",
-   "kort": "TACE HCC",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Conventional or Drug-Eluting Beads? Randomized Controlled Study of Chemoembolization for Hepatocellular Carcinoma: JIVROSG-1302",
-   "bron": "https://doi.org/10.1159/000525500",
-   "reden": "Archiefronde hcc-tace (werker 1): 40 items uit 2023 en 2022 beoordeeld; opgenomen JIVROSG-1302 (selectieve DEB-TACE tegen cTACE), SBRT tegen herhaalde TACE (Comito), transradiale tegen transfemorale toegang en meta-analyse resectie tegen TACE bij groot HCC (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Two-stage hepatectomy versus 1-stage resection combined with radiofrequency for bilobar colorectal metastases: a case-matched analysis of surgical and oncological outcomes",
-   "bron": "https://doi.org/10.1097/sla.0000000000000976",
-   "reden": "Archiefronde crc-ablatie (werker 4): 40 archiefitems 2021 tot 2013 beoordeeld, meta-analyse resectie met of zonder RFA (Am Surg 2018) en 1-fase-resectie met RFA tegen 2-fasen-hepatectomie (Faitot, Ann Surg 2014) opgenomen in de literatuur (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "crc-ablatie",
-   "kort": "Ablatie CRLM",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Meta-Analysis of Long-Term Outcomes in Patients with Colorectal Liver Metastases Undergoing Hepatectomy with or without Radiofrequency Ablation",
-   "bron": "https://doi.org/10.1177/000313481808401237",
-   "reden": "Archiefronde crc-ablatie (werker 4): 40 archiefitems 2021 tot 2013 beoordeeld, meta-analyse resectie met of zonder RFA (Am Surg 2018) en 1-fase-resectie met RFA tegen 2-fasen-hepatectomie (Faitot, Ann Surg 2014) opgenomen in de literatuur (samengevoegd met gelijktijdige wijzigingen)"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "bc-cryo",
-   "kort": "Cryo mamma",
-   "type": "toegevoegd",
-   "lijst": "latest",
-   "wat": "Cryoablation of Primary Breast Cancer in Patients with Metastatic Disease: Considerations Arising from a Single-Centre Data Analysis",
-   "bron": "https://doi.org/10.1155/2017/3839012",
-   "reden": "Archiefronde grensgevallen (werker 6): 60 items uit 2017 en 2016 beoordeeld; cryoablatie van de primaire tumor bij mammacarcinoom stadium IV toegevoegd aan bc-cryo"
-  },
-  {
-   "datum": "2026-12-19",
-   "kaart": "hcc-ablatie",
-   "kort": "Ablatie HCC",
-   "type": "tekst",
-   "wat": "Thermale ablatie bij hepatocellulair carcinoom",
-   "velden": [
-    "results"
-   ],
-   "naaraanleiding": [
-    {
-     "wat": "Percutaneous microwave ablation versus radiofrequency ablation of hepatocellular carcinoma: a meta-analysis of randomized controlled trials",
-     "bron": "https://doi.org/10.1007/s00261-021-03080-1"
-    },
-    {
-     "wat": "Combined therapy with conventional trans-arterial chemoembolization (cTACE) and microwave ablation (MWA) for hepatocellular carcinoma >3-<5 cm",
-     "bron": "https://doi.org/10.1080/02656736.2021.1887941"
-    },
-    {
-     "wat": "Hyperthermia ablation combined with transarterial chemoembolization versus monotherapy for hepatocellular carcinoma: A systematic review and meta-analysis",
-     "bron": "https://doi.org/10.1002/cam4.4350"
-    },
-    {
-     "wat": "Liver resection versus radiofrequency ablation for recurrent hepatocellular carcinoma: a systematic review and meta-analysis",
-     "bron": "https://doi.org/10.1080/02656736.2021.1933218"
-    }
-   ],
-   "diff": [
-    {
-     "veld": "results",
-     "oud": {
-      "nl": "Tegenover resectie bij kleine HCC (gerandomiseerde SURF-trial, 302 patienten, hoogstens drie tumoren van maximaal 3 cm): 5-jaarsoverleving 70,4% na RFA tegen 74,6% na resectie (HR 0,96; gecorrigeerde p=0,84) en 5-jaars recidiefvrije overleving 42,7% tegen 42,9%, met ernstige bijwerkingen bij geen enkele patient na RFA tegen 3,3% na resectie (Kawaguchi et al., J Clin Oncol 2025; eerdere rapportage Takayama et al., Liver Cancer 2022). • Microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave tegen RFA: in een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bij een deel van de patienten technisch niet uitvoerbaar (Jung et al., J Clin Oncol 2026). Bij een klein recidief (één tumor tot 5 cm; gerandomiseerde trial, 166 patiënten) gaf SBRT een betere…",
-      "en": "Against resection for small HCC (randomised SURF trial, 302 patients, at most three tumours of up to 3 cm): 5-year overall survival 70.4% after RFA versus 74.6% after resection (HR 0.96; adjusted p=0.84) and 5-year recurrence-free survival 42.7% versus 42.9%, with serious adverse events in no patient after RFA versus 3.3% after resection (Kawaguchi et al., J Clin Oncol 2025; earlier report Takayama et al., Liver Cancer 2022). • Microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). • Microwave versus RFA: in a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of the patients (Jung et al., J Clin Oncol 2026). For a small recurrence (single tumour up to 5 cm; randomised trial, 166 patients) SBRT gave better local progression-free survival than RFA (2 y…"
-     },
-     "nieuw": {
-      "nl": "Tegenover resectie bij kleine HCC (gerandomiseerde SURF-trial, 302 patienten, hoogstens drie tumoren van maximaal 3 cm): 5-jaarsoverleving 70,4% na RFA tegen 74,6% na resectie (HR 0,96; gecorrigeerde p=0,84) en 5-jaars recidiefvrije overleving 42,7% tegen 42,9%, met ernstige bijwerkingen bij geen enkele patient na RFA tegen 3,3% na resectie (Kawaguchi et al., J Clin Oncol 2025; eerdere rapportage Takayama et al., Liver Cancer 2022). • Microwave tegen RFA: microwave-ablatie non-inferieur aan RFA in lokale controle (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). In een meta-analyse van 38 studies (8347 patienten, waarvan 7 gerandomiseerde trials) minder lokale tumorprogressie na microwave (RR 0,67; 95% BI 0,54 tot 0,83; in de gerandomiseerde trials RR 0,55), zonder verschil in overleving of complicaties (Ortiz et al., Cureus 2026); een eerdere meta-analyse van vijf gerandomiseerde trials (844 patiënten) vond geen verschil in volledige ablatie, 3-jaarsoverleving of recidiefvrije overleving (Yu et al., Abdom Radiol 2021). • Multibipolaire RFA tegen single-needle microwave: in een retrospectieve Franse studie (362 patienten, gewogen analyse) cumulatieve lokale tumorprogressie 11,4% tegen 25,2% en technische effectiviteit 94,1% tegen 87,5% (p=0,01), met gelijke majeure complicaties (9,5% tegen 7,5%; p=0,59) en 5-jaarsoverleving (p=0,33) (Bahloul et al., World J Gastroenterol 2026). • Tegenover stereotactische radiotherapie (SBRT) bij klein HCC was SBRT in een gerandomiseerde fase III-trial (STEREO) non-inferieur aan RFA voor lokale progressievrije overleving; RFA was bi…",
-      "en": "Against resection for small HCC (randomised SURF trial, 302 patients, at most three tumours of up to 3 cm): 5-year overall survival 70.4% after RFA versus 74.6% after resection (HR 0.96; adjusted p=0.84) and 5-year recurrence-free survival 42.7% versus 42.9%, with serious adverse events in no patient after RFA versus 3.3% after resection (Kawaguchi et al., J Clin Oncol 2025; earlier report Takayama et al., Liver Cancer 2022). • Microwave versus RFA: microwave ablation non-inferior to RFA in local control (Vietti Violi et al., Lancet Gastroenterol Hepatol 2018). In a meta-analysis of 38 studies (8347 patients, 7 of them randomised trials) less local tumour progression after microwave (RR 0.67; 95% CI 0.54 to 0.83; in the randomised trials RR 0.55), without a difference in survival or complications (Ortiz et al., Cureus 2026); an earlier meta-analysis of five randomised trials (844 patients) found no difference in complete ablation, 3-year overall survival or recurrence-free survival (Yu et al., Abdom Radiol 2021). • Multibipolar RFA versus single-needle microwave: in a retrospective French study (362 patients, weighted analysis) cumulative local tumour progression 11.4% versus 25.2% and technique efficacy 94.1% versus 87.5% (p=0.01), with similar major complications (9.5% versus 7.5%; p=0.59) and 5-year survival (p=0.33) (Bahloul et al., World J Gastroenterol 2026). • Against stereotactic body radiotherapy (SBRT) for small HCC, SBRT was noninferior to RFA for local progression-free survival in a randomised phase III trial (STEREO); RFA was technically infeasible in part of t…"
-     }
-    }
-   ],
-   "reden": "Archief hcc-ablatie: 40 items 2022/2021 beoordeeld, 6 opgenomen (Yu, Zaitoun, Li, Yang, Zheng, Charalel), 5 resultaatregels bijgewerkt (samengevoegd met gelijktijdige wijzigingen)"
   }
  ]
 }
