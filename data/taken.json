@@ -2,79 +2,22 @@
  "bijgewerkt": "2026-12-28",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 302,
+  "totaal": 294,
   "per_prioriteit": {
-   "1": 6,
-   "2": 200,
-   "3": 96
+   "2": 199,
+   "3": 95
   },
   "per_soort": {
-   "kandidaat": 150,
-   "teruggetrokken": 1,
-   "trial_resultaat": 4,
    "getal_herleiden": 92,
+   "kandidaat": 149,
    "nieuwe_publicatie": 20,
-   "nl_en_verschil": 1,
    "belasting_invullen": 21,
    "bron_koppelen": 7,
    "getal_toevoegen": 2,
-   "link_kapot": 3,
-   "verouderd": 1
+   "link_kapot": 3
   }
  },
  "taken": [
-  {
-   "id": "b54e472475",
-   "prioriteit": 1,
-   "soort": "kandidaat",
-   "kaart": "cca-arterieel",
-   "wat": "Update on Locoregional Therapies for Cholangiocellular Carcinoma (Cancers, 2023): verbonden met 0 site-publicaties, noemt NCT05286814, NCT05422690, NCT05546372, NCT05655949.",
-   "doi": "10.3390/cancers15082368"
-  },
-  {
-   "id": "238dd9d848",
-   "prioriteit": 1,
-   "soort": "teruggetrokken",
-   "kaart": null,
-   "wat": "Teruggetrokken publicatie op de site: Chemoembolization Combined With Radiofrequency Ablation for Patients With Hepatocellular Carcinoma Larger Than 3 cm: A Randomized Controlled Trial",
-   "doi": "10.1001/jama.299.14.1669"
-  },
-  {
-   "id": "5367b52974",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "bc-lever",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: A Prospective Pilot Trial of Multimodality Local Therapy Incorporating Histotripsy for Metastatic Pancreatic Ductal Adenocarcinoma",
-   "nct": "NCT06486454",
-   "doi": "10.1016/j.ijrobp.2026.06.891"
-  },
-  {
-   "id": "a82a1b9d8c",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "histotripsie",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: A Prospective Pilot Trial of Multimodality Local Therapy Incorporating Histotripsy for Metastatic Pancreatic Ductal Adenocarcinoma",
-   "nct": "NCT06486454",
-   "doi": "10.1016/j.ijrobp.2026.06.891"
-  },
-  {
-   "id": "4d0242130f",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Global Advances in Hepatocellular Carcinoma Research and Therapy in 2025",
-   "nct": "NCT03778957",
-   "doi": "10.1002/cai2.70059"
-  },
-  {
-   "id": "84b0370440",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "rcc-ablatie",
-   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Investigation of High Pulse Repetition Frequency Single-Cycle Histotripsy for Rapid Tissue Ablation",
-   "nct": "NCT05820087",
-   "doi": "10.1016/j.ultrasmedbio.2026.08.023"
-  },
   {
    "id": "ea3b76f9b4",
    "prioriteit": 2,
@@ -1818,14 +1761,6 @@
    "lijkt_op": null
   },
   {
-   "id": "68b2f17039",
-   "prioriteit": 2,
-   "soort": "nl_en_verschil",
-   "kaart": "crc-ablatie",
-   "wat": "latest[51]: getallen verschillen tussen NL ['2'] en EN [].",
-   "veld": "latest[51]"
-  },
-  {
    "id": "8ddada13eb",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -2625,13 +2560,6 @@
    "kaart": "urineweg-drainage",
    "wat": "Link werkt niet (404): Nephrostomy tube versus double J ureteral stent in patients with malignant ureteric obstruction. A systematic review and meta-analysis of comparative studies",
    "url": "https://doi.org/10.1590/S1677-5538.IBJU.2022.0225"
-  },
-  {
-   "id": "6082804ca7",
-   "prioriteit": 3,
-   "soort": "verouderd",
-   "kaart": "ect",
-   "wat": "Nieuwste publicatie is 23 maanden oud (202501)."
   }
  ]
 }
