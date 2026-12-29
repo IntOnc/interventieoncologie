@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-28",
+ "bijgewerkt": "2026-12-29",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2184,
+  "paren": 2216,
   "nl_en_verschil": 25,
-  "publicaties": 1302,
-  "getallen_samenvatting": 13902,
-  "niet_herleid_samenvatting": 907,
-  "zonder_abstract": 106,
+  "publicaties": 1334,
+  "getallen_samenvatting": 14109,
+  "niet_herleid_samenvatting": 919,
+  "zonder_abstract": 121,
   "regels": 219,
   "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
@@ -304,7 +304,7 @@
   {
    "soort": "nl_en_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[40]",
+   "veld": "latest[43]",
    "alleen_nl": [
     "5"
    ],
@@ -313,7 +313,7 @@
   {
    "soort": "nl_en_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[41]",
+   "veld": "latest[44]",
    "alleen_nl": [
     "5"
    ],
@@ -322,7 +322,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[18]",
+   "veld": "latest[21]",
    "titel": "Limitations of Available Studies Prevent Reliable Comparison Between Tumour Ablation and P",
    "url": "https://doi.org/10.1016/j.euo.2020.02.001",
    "niet_in_abstract": [
@@ -333,7 +333,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[19]",
+   "veld": "latest[22]",
    "titel": "Percutaneous Microwave Ablation versus Laparoscopic Partial Nephrectomy for cT1a Renal Cel",
    "url": "https://doi.org/10.1148/radiol.2020190919",
    "niet_in_abstract": [
@@ -345,7 +345,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[25]",
+   "veld": "latest[28]",
    "titel": "Ablation versus Resection for Stage 1A Renal Cell Carcinoma: National Variation in Clinica",
    "url": "https://doi.org/10.1148/radiol.2018172960",
    "niet_in_abstract": [
@@ -357,7 +357,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[29]",
+   "veld": "latest[32]",
    "titel": "Population-based assessment of cancer-specific mortality after local tumour ablation or ob",
    "url": "https://doi.org/10.1111/bju.13326",
    "niet_in_abstract": [
@@ -369,7 +369,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[38]",
+   "veld": "latest[41]",
    "titel": "Percutaneous Ablation of T1 Renal Masses: Comparative Local Control and Complications afte",
    "url": "https://doi.org/10.3390/diagnostics13193059",
    "niet_in_abstract": [
@@ -383,7 +383,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[44]",
+   "veld": "latest[47]",
    "titel": "Partial Nephrectomy versus Percutaneous Cryoablation of Small Renal Cell Carcinomas: A Com",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35842025/",
    "niet_in_abstract": [
@@ -396,7 +396,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[48]",
+   "veld": "latest[51]",
    "titel": "Thermal Ablation Modalities That Best Compete with Partial Nephrectomy for T1A and T1B Ren",
    "url": "https://doi.org/10.1016/j.jvir.2025.05.032",
    "niet_in_abstract": [
@@ -412,7 +412,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "rcc-ablatie",
-   "veld": "latest[58]",
+   "veld": "latest[61]",
    "titel": "Ablation and Surgery Show Comparable Long-term Outcomes for T1a Renal Cell Carcinoma: A Da",
    "url": "https://doi.org/10.1148/radiol.251485",
    "niet_in_abstract": [
@@ -420,6 +420,22 @@
     "0.4"
    ],
    "van": 18
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "rcc-ablatie",
+   "veld": "latest[72]",
+   "titel": "5-year outcomes after stereotactic ablative body radiotherapy for primary renal cell carci",
+   "url": "https://doi.org/10.1016/S1470-2045(22)00656-8",
+   "niet_in_abstract": [
+    "1.73",
+    "14.2",
+    "2.8",
+    "5.5",
+    "73.6",
+    "9.5"
+   ],
+   "van": 12
   },
   {
    "soort": "regel_getal",
@@ -443,7 +459,7 @@
   {
    "soort": "nl_en_getal",
    "kaart": "desmoid-cryo",
-   "veld": "latest[1]",
+   "veld": "latest[2]",
    "alleen_nl": [],
    "alleen_en": [
     "10"
@@ -856,7 +872,7 @@
   {
    "soort": "nl_en_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[23]",
+   "veld": "latest[25]",
    "alleen_nl": [
     "5"
    ],
@@ -865,7 +881,7 @@
   {
    "soort": "nl_en_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[123]",
+   "veld": "latest[125]",
    "alleen_nl": [
     "40"
    ],
@@ -874,7 +890,7 @@
   {
    "soort": "nl_en_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[130]",
+   "veld": "latest[132]",
    "alleen_nl": [],
    "alleen_en": [
     "3"
@@ -895,7 +911,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[8]",
+   "veld": "latest[10]",
    "titel": "Durvalumab with or without bevacizumab with transarterial chemoembolisation in hepatocellu",
    "url": "https://doi.org/10.1016/S0140-6736(24)02551-0",
    "niet_in_abstract": [
@@ -907,7 +923,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[12]",
+   "veld": "latest[14]",
    "titel": "Durvalumab and tremelimumab, with or without lenvatinib, combined with transarterial chemo",
    "url": "https://doi.org/10.1016/S1470-2045(26)00278-0",
    "niet_in_abstract": [
@@ -924,7 +940,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[13]",
+   "veld": "latest[15]",
    "titel": "On-demand transarterial chemoembolisation combined with atezolizumab and bevacizumab in pa",
    "url": "https://doi.org/10.1016/S2468-1253(26)00212-8",
    "niet_in_abstract": [
@@ -942,7 +958,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[16]",
+   "veld": "latest[18]",
    "titel": "Arterial chemoembolisation with cisplatin versus epirubicin for hepatocellular carcinoma (",
    "url": "https://doi.org/10.1016/j.ejca.2021.08.027",
    "niet_in_abstract": [
@@ -962,7 +978,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[17]",
+   "veld": "latest[19]",
    "titel": "Orantinib versus placebo combined with transcatheter arterial chemoembolisation in patient",
    "url": "https://doi.org/10.1016/S2468-1253(17)30290-X",
    "niet_in_abstract": [
@@ -975,7 +991,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[35]",
+   "veld": "latest[37]",
    "titel": "Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he",
    "url": "https://doi.org/10.1007/s11547-025-02167-9",
    "niet_in_abstract": [
@@ -987,7 +1003,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[36]",
+   "veld": "latest[38]",
    "titel": "Extent of Embolization as an Independent Prognostic Factor in Superselective Conventional ",
    "url": "https://doi.org/10.2147/jhc.s573705",
    "niet_in_abstract": [
@@ -999,7 +1015,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[55]",
+   "veld": "latest[57]",
    "titel": "Liver transplantation in hepatocellular carcinoma after tumour downstaging (XXL): a random",
    "url": "https://doi.org/10.1016/s1470-2045(20)30224-2",
    "niet_in_abstract": [
@@ -1019,7 +1035,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[80]",
+   "veld": "latest[82]",
    "titel": "Randomized Trial of Hepatic Artery Embolization for Hepatocellular Carcinoma Using Doxorub",
    "url": "https://doi.org/10.1200/JCO.2015.64.0821",
    "niet_in_abstract": [
@@ -1032,7 +1048,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[99]",
+   "veld": "latest[101]",
    "titel": "Lipiodol-Based Balloon-Occluded Transcatheter Arterial Chemoembolization Can Be a Curative",
    "url": "https://doi.org/10.1016/j.jvir.2026.108826",
    "niet_in_abstract": [
@@ -1044,7 +1060,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[111]",
+   "veld": "latest[113]",
    "titel": "Postoperative adjuvant chemotherapy after curative resection of hepatocellular carcinoma: ",
    "url": "https://doi.org/10.1001/archsurg.133.2.183",
    "niet_in_abstract": [
@@ -1059,7 +1075,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[123]",
+   "veld": "latest[125]",
    "titel": "Hepatocellular Carcinoma: A Phase II Randomized Controlled Double-Blind Trial of Transarte",
    "url": "https://doi.org/10.1148/radiol.2015142140",
    "niet_in_abstract": [
@@ -1072,7 +1088,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[133]",
+   "veld": "latest[135]",
    "titel": "Transarterial chemoembolization plus sorafenib: a sequential therapeutic scheme for HCV-re",
    "url": "https://doi.org/10.1634/theoncologist.2011-0313",
    "niet_in_abstract": [
@@ -1084,7 +1100,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[139]",
+   "veld": "latest[141]",
    "titel": "Systematic review of randomized trials for unresectable hepatocellular carcinoma: Chemoemb",
    "url": "https://doi.org/10.1053/jhep.2003.50047",
    "niet_in_abstract": [
@@ -1096,7 +1112,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[145]",
+   "veld": "latest[147]",
    "titel": "Prospective Cohort Study of Transarterial Chemoembolization for Unresectable Hepatocellula",
    "url": "https://doi.org/10.1053/j.gastro.2006.05.021",
    "niet_in_abstract": [
@@ -1108,7 +1124,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tace",
-   "veld": "latest[146]",
+   "veld": "latest[148]",
    "titel": "Transarterial embolization versus symptomatic treatment in patients with advanced hepatoce",
    "url": "https://doi.org/10.1002/hep.510270617",
    "niet_in_abstract": [
@@ -1117,6 +1133,20 @@
     "82"
    ],
    "van": 7
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "hcc-tace",
+   "veld": "latest[151]",
+   "titel": "Multicentre randomised phase III trial comparing Tamoxifen alone or with Transarterial Lip",
+   "url": "https://doi.org/10.1016/j.ejca.2008.01.004",
+   "niet_in_abstract": [
+    "0.58",
+    "0.68",
+    "0.7",
+    "123"
+   ],
+   "van": 11
   },
   {
    "soort": "regel_getal",
@@ -1147,14 +1177,14 @@
    "soort": "regel_getal",
    "kaart": "hcc-tace",
    "veld": "results[3]",
-   "id": "a9dfa66838",
+   "id": "c138b4b05f",
    "bron": "Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he",
    "url": "https://doi.org/10.1007/s11547-025-02167-9",
    "niet_in_abstract": [
     "47",
     "59.4"
    ],
-   "tekst": "Techniek en selectiviteit: alleen niet-gerandomiseerd onderzocht; met cone-beam-CT-controle van het geëmboliseerde gebied minder lokaal recidief na 3 jaar (30,6% versus 48%; p=0,0217; 207 tumoren; Miy"
+   "tekst": "Techniek en selectiviteit: vooral niet-gerandomiseerd onderzocht; in één RCT (197 patiënten) gaf een nonionisch oplosmiddel van de epirubicine-lipiodol-emulsie vaker graad 1 lipiodolretentie (55% tege"
   },
   {
    "soort": "regel_getal",
@@ -2531,7 +2561,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[10]",
+   "veld": "latest[11]",
    "titel": "Microwave Ablation Versus Thyroid Lobectomy for Solitary cT1aN0M0 Papillary Thyroid Carcin",
    "url": "https://doi.org/10.1016/j.mayocpiqo.2026.100696",
    "niet_in_abstract": [
@@ -2543,7 +2573,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[11]",
+   "veld": "latest[12]",
    "titel": "Thermal Ablation Versus Thyroid Lobectomy for Subcapsular Papillary Thyroid Microcarcinoma",
    "url": "https://doi.org/10.1016/j.eprac.2026.02.004",
    "niet_in_abstract": [
@@ -2556,7 +2586,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[12]",
+   "veld": "latest[13]",
    "titel": "Retrospective multicenter study of thermal ablation outcomes in subcapsular versus intrapa",
    "url": "https://doi.org/10.1080/02656736.2026.2639806",
    "niet_in_abstract": [
@@ -2568,7 +2598,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[15]",
+   "veld": "latest[16]",
    "titel": "Thermal ablation vs surgical resection for ultrasound-detected T2N0M0 papillary thyroid ca",
    "url": "https://doi.org/10.1093/oncolo/oyaf170",
    "niet_in_abstract": [
@@ -2580,7 +2610,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[22]",
+   "veld": "latest[23]",
    "titel": "Microwave Ablation versus Surgical Resection for Solitary T1N0M0 Papillary Thyroid Carcino",
    "url": "https://pubs.rsna.org/doi/10.1148/radiol.212313",
    "niet_in_abstract": [
@@ -2595,7 +2625,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[25]",
+   "veld": "latest[26]",
    "titel": "Efficacy and Safety of Radiofrequency Ablation for Treatment of Locally Recurrent Thyroid ",
    "url": "https://doi.org/10.1148/radiol.15140079",
    "niet_in_abstract": [
@@ -2608,7 +2638,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "thyroid-ablatie",
-   "veld": "latest[30]",
+   "veld": "latest[31]",
    "titel": "Efficacy and Safety of Thermal Ablation for Treatment of Solitary T1N0M0 Papillary Thyroid",
    "url": "https://doi.org/10.1148/radiol.2021202735",
    "niet_in_abstract": [
@@ -2966,13 +2996,10 @@
    "titel": "Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in ",
    "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/",
    "niet_in_abstract": [
-    "0.01",
-    "0.1",
     "0.26",
-    "0.46",
-    "0.93"
+    "0.46"
    ],
-   "van": 8
+   "van": 6
   },
   {
    "soort": "samenvatting_getal",
@@ -3835,18 +3862,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "lymfocele",
-   "veld": "core[1]",
-   "titel": "Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade",
-   "url": "https://doi.org/10.1186/s42155-022-00332-z",
-   "niet_in_abstract": [
-    "13",
-    "15"
-   ],
-   "van": 9
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "lymfocele",
    "veld": "core[2]",
    "titel": "Percutaneous Sclerotherapy of Postoperative Lymphoceles: A Systematic Review and Meta-anal",
    "url": "https://link.springer.com/article/10.1007/s00270-026-04371-0",
@@ -3873,11 +3888,10 @@
    "soort": "regel_getal",
    "kaart": "lymfocele",
    "veld": "results[1]",
-   "id": "3b20d6c6b0",
+   "id": "b9bc7765b5",
    "bron": "Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade",
    "url": "https://doi.org/10.1186/s42155-022-00332-z",
    "niet_in_abstract": [
-    "15",
     "335",
     "6.7",
     "97.4"
@@ -3917,10 +3931,11 @@
    "soort": "regel_getal",
    "kaart": "lymfocele",
    "veld": "results[4]",
-   "id": "25e1f8d7a9",
+   "id": "5eb3ef909a",
    "bron": "A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic a",
    "url": "https://doi.org/10.4274/dir.2023.232135",
    "niet_in_abstract": [
+    "10",
     "12.2",
     "16",
     "26"
@@ -4198,6 +4213,18 @@
     "41.1"
    ],
    "van": 12
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "haic-hcc",
+   "veld": "latest[1]",
+   "titel": "Randomized, prospective, comparative study on the effects and safety of sorafenib vs. hepa",
+   "url": "https://doi.org/10.1007/s00280-018-3638-0",
+   "niet_in_abstract": [
+    "29",
+    "7.2"
+   ],
+   "van": 16
   },
   {
    "soort": "nl_en_getal",

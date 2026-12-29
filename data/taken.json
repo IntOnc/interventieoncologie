@@ -1,23 +1,62 @@
 {
- "bijgewerkt": "2026-12-28",
+ "bijgewerkt": "2026-12-29",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 294,
+  "totaal": 263,
   "per_prioriteit": {
-   "2": 199,
-   "3": 95
+   "1": 4,
+   "2": 179,
+   "3": 80
   },
   "per_soort": {
-   "getal_herleiden": 92,
+   "trial_resultaat": 4,
+   "getal_herleiden": 67,
    "kandidaat": 149,
-   "nieuwe_publicatie": 20,
+   "nieuwe_publicatie": 5,
+   "nl_en_verschil": 6,
    "belasting_invullen": 21,
    "bron_koppelen": 7,
    "getal_toevoegen": 2,
-   "link_kapot": 3
+   "link_kapot": 2
   }
  },
  "taken": [
+  {
+   "id": "4a2a16ecfe",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-lever",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Where does histotripsy fit into hepatocellular carcinoma care?",
+   "nct": "NCT06486454",
+   "doi": "10.1002/cncr.70547"
+  },
+  {
+   "id": "0b51e84c38",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "histotripsie",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Where does histotripsy fit into hepatocellular carcinoma care?",
+   "nct": "NCT06486454",
+   "doi": "10.1002/cncr.70547"
+  },
+  {
+   "id": "a30f7b165f",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Phase II Single-Arm Study of Durvalumab and Bevacizumab Following Transarterial Radioembolisation in Unresectable Hepatocellular Carcinoma (EMERALD-Y90): Interim Safety Analysis with Contextualisation Using an External Comparator Arm",
+   "nct": "NCT03778957",
+   "doi": "10.3390/cancers18223598"
+  },
+  {
+   "id": "cace018449",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "rcc-ablatie",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy-induced vascular remodeling in the tumor microenvironment enhances local and off-target intratumoral drug delivery",
+   "nct": "NCT05820087",
+   "doi": "10.64898/2026.09.18.752667"
+  },
   {
    "id": "ea3b76f9b4",
    "prioriteit": 2,
@@ -57,46 +96,6 @@
    "veld": "results[3]",
    "url": "https://doi.org/10.3389/fbioe.2022.1112500",
    "uitkomst": "d245fb5e50"
-  },
-  {
-   "id": "4e8387c8e5",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ect",
-   "wat": "Resultaatregel: ['27', '48', '77.6'] staat niet in het abstract van 'Randomized controlled study of electrochemotherapy in the local treatment of skin metastas'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.2310/7750.2006.00037",
-   "uitkomst": "e24777222c"
-  },
-  {
-   "id": "137b2da87a",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ect",
-   "wat": "Resultaatregel: ['46.2', '74.6'] staat niet in het abstract van 'Prospective multicentre study of patients with cutaneous metastases from breast cancer tre'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://link.springer.com/article/10.1007/s10585-025-10350-5",
-   "uitkomst": "161bb9019b"
-  },
-  {
-   "id": "7e8ff869d6",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ect",
-   "wat": "Resultaatregel: ['63', '85'] staat niet in het abstract van 'European Research on Electrochemotherapy in Head and Neck Cancer (EURECA) project: Results'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1016/j.ejca.2016.05.001",
-   "uitkomst": "5c643f9030"
-  },
-  {
-   "id": "bd2704d5ec",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "ect",
-   "wat": "Resultaatregel: ['7.8'] staat niet in het abstract van 'Electrochemotherapy treatment of locally advanced and metastatic soft tissue sarcomas: res'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[5]",
-   "url": "https://doi.org/10.1007/s00268-013-2321-1",
-   "uitkomst": "87fd4a2d63"
   },
   {
    "id": "85fefcb845",
@@ -149,104 +148,34 @@
    "uitkomst": "197a0cec59"
   },
   {
-   "id": "67ae2e6da8",
+   "id": "a4c59b84a5",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Resultaatregel: ['47', '59.4'] staat niet in het abstract van 'Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[3]",
    "url": "https://doi.org/10.1007/s11547-025-02167-9",
-   "uitkomst": "a9dfa66838"
+   "uitkomst": "c138b4b05f"
   },
   {
-   "id": "128dfab7ac",
+   "id": "f2042e9b0d",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['46', '64'] staat niet in het abstract van 'Management of Postoperative Lymphoceles After Lymphadenectomy: Percutaneous Catheter Drain'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.1007/s00270-012-0375-3",
-   "uitkomst": "044896958d"
-  },
-  {
-   "id": "af1e3af534",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['15', '335', '6.7', '97.4'] staat niet in het abstract van 'Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['335', '6.7', '97.4'] staat niet in het abstract van 'Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[1]",
    "url": "https://doi.org/10.1186/s42155-022-00332-z",
-   "uitkomst": "3b20d6c6b0"
+   "uitkomst": "b9bc7765b5"
   },
   {
-   "id": "8c2abfbcaf",
+   "id": "847c5d40c8",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['34', '43', '45', '84', '96'] staat niet in het abstract van 'Therapeutic lymphangiography with ethiodized oil for the management of lymphoceles and chy'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1016/j.diii.2023.05.003",
-   "uitkomst": "bf5a5e5dd7"
-  },
-  {
-   "id": "44ba26fa23",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['13', '83'] staat niet in het abstract van 'Comparative Analysis of Minimally Invasive Therapeutic Strategies for Post-Surgical Pelvic'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.3390/jcm15041346",
-   "uitkomst": "ee7a162397"
-  },
-  {
-   "id": "0c745d6951",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['12.2', '16', '26'] staat niet in het abstract van 'A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['10', '12.2', '16', '26'] staat niet in het abstract van 'A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[4]",
    "url": "https://doi.org/10.4274/dir.2023.232135",
-   "uitkomst": "25e1f8d7a9"
-  },
-  {
-   "id": "2530a5bf45",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel: ['0.58', '0034', '10', '12', '14', '40'] staat niet in het abstract van 'Celiac plexus block for pancreatic cancer pain in adults'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21412903/",
-   "uitkomst": "c5f7853618"
-  },
-  {
-   "id": "40dd92a6d3",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel: ['2.31', '3.36', '3.87', '30', '6.72', '90'] staat niet in het abstract van 'Efficacy of neurolytic celiac plexus block in varying locations of pancreatic cancer: infl'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1097/00000542-200002000-00014",
-   "uitkomst": "0c742004db"
-  },
-  {
-   "id": "69e83795a6",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel: ['0.00001'] staat niet in het abstract van 'Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/",
-   "uitkomst": "5349f198ac"
-  },
-  {
-   "id": "196a214af1",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Resultaatregel: ['0.26', '0036', '1.03', '1.56'] staat niet in het abstract van 'Celiac Plexus Neurolysis Is Associated With Decreased Survival in Patients With Pancreatic'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1097/MPA.0000000000001992",
-   "uitkomst": "afd81f93ef"
+   "uitkomst": "5eb3ef909a"
   },
   {
    "id": "f49ddc1980",
@@ -1520,38 +1449,8 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "pubmed.ncbi.nlm.nih.gov/35830244",
-    "gelijkenis": 0.485
+    "gelijkenis": 0.484
    }
-  },
-  {
-   "id": "b9c072234e",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "desmoid-cryo",
-   "wat": "Cryoablation of Malignancies and Aggressive Benign Diseases in Children: Proceedings from the Society of Interventional Radiology Foundation Research Consensus Panel (Journal of Vascular and Interventional Radiology): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.jvir.2026.109000",
-   "raakt": [
-    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
-    "Cryoablation in Extra-Abdominal Desmoid Tumors: A 10-Year Experience i",
-    "Percutaneous cryoablation for the treatment of extra-abdominal desmoid"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "6d42a2a5a4",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "desmoid-cryo",
-   "wat": "Image-Guided Ablative Options for Desmoid Fibromatosis: Contemporary Evidence and Guideline Integration. (Curr Treat Options Oncol): citeert 6 publicaties van de site.",
-   "doi": "10.1007/s11864-026-01422-z",
-   "raakt": [
-    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
-    "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and",
-    "Cryoablation in Extra-Abdominal Desmoid Tumors: A 10-Year Experience i",
-    "Percutaneous cryoablation for the treatment of extra-abdominal desmoid",
-    "Percutaneous Cryoablation Provides Disease Control for Extra-Abdominal"
-   ],
-   "lijkt_op": null
   },
   {
    "id": "9879fad198",
@@ -1595,101 +1494,6 @@
    "lijkt_op": null
   },
   {
-   "id": "f77dcf7c45",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect",
-   "wat": "Electrochemotherapy for cutaneous tumors combined with tumor irradiation before or after treatment: feasibility, safety, and effectiveness. (Radiol Oncol): citeert 4 publicaties van de site.",
-   "doi": "10.2478/raon-2026-0051",
-   "raakt": [
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Phase II Tr",
-    "Electrochemotherapy in metastatic epidural spinal cord compression: a ",
-    "Electrochemotherapy Is Effective in the Treatment of Bone Metastases"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "bc86f990c8",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect",
-   "wat": "The Evolving Role of Intralesional Therapy in In-Transit Melanoma. (Curr Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.3390/curroncol33060344",
-   "raakt": [
-    "Impact of electrochemotherapy in metastatic cutaneous melanoma: a cont"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "a2702fa2f7",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "ect",
-   "wat": "Combining electrochemotherapy, gene electrotransfer, and immunotherapy in solid tumors: a systematic review of preclinical and clinical evidence (Journal for ImmunoTherapy of Cancer): citeert 3 publicaties van de site.",
-   "doi": "10.1136/jitc-2026-016274",
-   "raakt": [
-    "Electrochemotherapy - An easy, highly effective and safe treatment of ",
-    "Antitumor effectiveness of electrochemotherapy: a systematic review an",
-    "Electrochemotherapy in the Treatment of Bone Metastases: A Narrative R"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "c612435375",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Transarterial Therapies Combined with Immune Checkpoint Inhibitor-Based Regimens for Unresectable Hepatocellular Carcinoma: An Evidence-Stratified, Phenotype-Matched Narrative Review (Journal of Hepatocellular Carcinoma): gerandomiseerd of meta-analyse.",
-   "doi": "10.2147/jhc.s642925",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "f8d256839b",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Durvalumab and bevacizumab plus transarterial chemoembolization in unresectable hepatocellular carcinoma: a new paradigm? (Transl Gastroenterol Hepatol): citeert 3 publicaties van de site.",
-   "doi": "10.21037/tgh-25-34",
-   "raakt": [
-    "Durvalumab with or without bevacizumab with transarterial chemoembolis",
-    "Transarterial chemoembolisation combined with lenvatinib plus pembroli",
-    "Randomised, multicentre prospective trial of transarterial chemoemboli"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "f73be68bfb",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "1745eP Comparative efficacy and safety of HAIC, TACE and Y90 in unresectable hepatocellular carcinoma: A systematic review and network meta-analysis (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2026.08.2036",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "bac33f7fba",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "468eP Efficacy of transarterial chemoembolization with and without apatinib in patients with unresectable hepatocellular carcinoma: A systematic review and meta-analysis (Annals of Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.annonc.2025.10.294",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
-   "id": "b0c1459ee2",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Comparative study of triple intravenous chemotherapy versus dual chemotherapy combined with hepatic arterial infusion in patients with liver metastases from colorectal cancer (Frontiers in Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.1794578",
-   "raakt": [],
-   "lijkt_op": null
-  },
-  {
    "id": "7e9a234407",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
@@ -1700,65 +1504,52 @@
    "lijkt_op": null
   },
   {
-   "id": "5d5670b4f2",
+   "id": "c514b795f3",
    "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "neurolyse",
-   "wat": "Decoding Pancreatic Cancer Pain: From Tumor-Nerve Crosstalk to Targeted Analgesic Strategies. (Int J Med Sci): citeert 5 publicaties van de site.",
-   "doi": "10.7150/ijms.134090",
-   "raakt": [
-    "Randomized, double-blind, controlled trial of early endoscopic ultraso",
-    "Effect of neurolytic celiac plexus block on pain relief, quality of li",
-    "Celiac plexus block for pancreatic cancer pain in adults",
-    "Systematic review and meta-analysis of celiac plexus neurolysis for ab",
-    "Computed tomography-guided single celiac plexus neurolysis analgesic e"
-   ],
-   "lijkt_op": null
+   "soort": "nl_en_verschil",
+   "kaart": "desmoid-cryo",
+   "wat": "latest[2]: getallen verschillen tussen NL [] en EN ['10'].",
+   "veld": "latest[2]"
   },
   {
-   "id": "0b69972670",
+   "id": "305b4b628f",
    "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "neurolyse",
-   "wat": "Long-term efficacy of celiac plexus radiosurgery for pancreatic cancer pain: An international phase II trial. (Journal of Clinical Oncology): gerandomiseerd of meta-analyse.",
-   "doi": "10.1200/jco.2026.44.2_suppl.714",
-   "raakt": [],
-   "lijkt_op": null
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[25]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[25]"
   },
   {
-   "id": "56e8fd7c99",
+   "id": "6f42df831a",
    "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "neurolyse",
-   "wat": "Early Evaluation of Thermal Radiofrequency vs. Chemical Neurolysis for T2 and T3 Sympathectomy in Post-Mastectomy Pain Syndrome Using Oximetry-Based Perfusion Index Assessment. (Pain Physician): gerandomiseerd of meta-analyse.",
-   "doi": null,
-   "raakt": [],
-   "lijkt_op": null
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[125]: getallen verschillen tussen NL ['40'] en EN [].",
+   "veld": "latest[125]"
   },
   {
-   "id": "0d670f4952",
+   "id": "cf3af20e41",
    "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "neurolyse",
-   "wat": "Computed Tomography-Guided Celiac Plexus Block and Neurolysis: Technical Outcomes and Complications. (Pain Physician): gerandomiseerd of meta-analyse.",
-   "doi": null,
-   "raakt": [],
-   "lijkt_op": null
+   "soort": "nl_en_verschil",
+   "kaart": "hcc-tace",
+   "wat": "latest[132]: getallen verschillen tussen NL [] en EN ['3'].",
+   "veld": "latest[132]"
   },
   {
-   "id": "01e04da241",
+   "id": "7d1fd74f6f",
    "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "neurolyse",
-   "wat": "Interventional Pain Procedures: A Narrative Review Focusing on Safety and Complications. Part 3 - Sympathetic and Ganglion-Targeted Techniques. (J Pain Res): citeert 4 publicaties van de site.",
-   "doi": "10.2147/jpr.s632320",
-   "raakt": [
-    "CT-guided Celiac Plexus Neurolysis: A Review of Anatomy, Indications, ",
-    "Effect of neurolytic celiac plexus block on pain relief, quality of li",
-    "Celiac plexus block for pancreatic cancer pain in adults",
-    "Neurolytic celiac plexus block for treatment of cancer pain: a meta-an"
-   ],
-   "lijkt_op": null
+   "soort": "nl_en_verschil",
+   "kaart": "rcc-ablatie",
+   "wat": "latest[43]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[43]"
+  },
+  {
+   "id": "e9cffa0720",
+   "prioriteit": 2,
+   "soort": "nl_en_verschil",
+   "kaart": "rcc-ablatie",
+   "wat": "latest[44]: getallen verschillen tussen NL ['5'] en EN [].",
+   "veld": "latest[44]"
   },
   {
    "id": "8ddada13eb",
@@ -1964,15 +1755,6 @@
    "veld": "results[2]"
   },
   {
-   "id": "01fefcb18d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "adrenal-ablatie",
-   "wat": "Samenvatting van 'Percutaneous Image Guided Cryoablation of Adrenal Metastases From Renal Cell Carcinoma: A ': ['25', '46'] (van 26) niet in het abstract.",
-   "veld": "latest[0]",
-   "url": "https://doi.org/10.1016/j.urology.2023.10.001"
-  },
-  {
    "id": "64fc96084a",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2007,15 +1789,6 @@
    "wat": "Samenvatting van 'Complications of image-guided liver biopsies: Results of a nationwide database analysis': ['0.33', '37.2', '62.8', '98'] (van 15) niet in het abstract.",
    "veld": "core[6]",
    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323695"
-  },
-  {
-   "id": "5bb90edbb1",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "biopsie",
-   "wat": "Samenvatting van 'Optimising CT-guided biopsies of sclerotic bone lesions in cancer patients': ['48', '74', '87'] (van 14) niet in het abstract.",
-   "veld": "core[7]",
-   "url": "https://link.springer.com/article/10.1007/s00330-022-09011-y"
   },
   {
    "id": "59c09f9174",
@@ -2072,15 +1845,6 @@
    "url": "https://doi.org/10.1016/j.jvir.2012.06.027"
   },
   {
-   "id": "e4b4d512a6",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-ablatie",
-   "wat": "Samenvatting van 'Addition of thermal ablation to systemic chemotherapy for the treatment of unresectable in': ['15.2', '16.3', '6.1'] (van 6) niet in het abstract.",
-   "veld": "latest[3]",
-   "url": "https://doi.org/10.1080/17474124.2022.2021067"
-  },
-  {
    "id": "088e53d932",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2124,15 +1888,6 @@
    "wat": "Samenvatting van 'Cryotherapy in extra-abdominal desmoid tumors: A systematic review and meta-analysis': ['214', '234'] (van 7) niet in het abstract.",
    "veld": "core[1]",
    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261657"
-  },
-  {
-   "id": "9a5d8d27e7",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "ect",
-   "wat": "Samenvatting van 'Electrochemotherapy in the treatment of cutaneous malignancy: Outcomes and subgroup analys': ['28', '987'] (van 18) niet in het abstract.",
-   "veld": "core[5]",
-   "url": "https://doi.org/10.1016/j.ejca.2020.06.020"
   },
   {
    "id": "8c588e540a",
@@ -2180,6 +1935,15 @@
    "url": "https://journals.sagepub.com/doi/full/10.1177/14574969231156354"
   },
   {
+   "id": "3edacbcd73",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "haic-hcc",
+   "wat": "Samenvatting van 'Randomized, prospective, comparative study on the effects and safety of sorafenib vs. hepa': ['29', '7.2'] (van 16) niet in het abstract.",
+   "veld": "latest[1]",
+   "url": "https://doi.org/10.1007/s00280-018-3638-0"
+  },
+  {
    "id": "6d37bce29e",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2194,7 +1958,7 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Prospective Cohort Study of Transarterial Chemoembolization for Unresectable Hepatocellula': ['0.0001', '0.5'] (van 9) niet in het abstract.",
-   "veld": "latest[145]",
+   "veld": "latest[147]",
    "url": "https://doi.org/10.1053/j.gastro.2006.05.021"
   },
   {
@@ -2203,8 +1967,17 @@
    "soort": "getal_herleiden",
    "kaart": "hcc-tace",
    "wat": "Samenvatting van 'Transarterial embolization versus symptomatic treatment in patients with advanced hepatoce': ['55', '80', '82'] (van 7) niet in het abstract.",
-   "veld": "latest[146]",
+   "veld": "latest[148]",
    "url": "https://doi.org/10.1002/hep.510270617"
+  },
+  {
+   "id": "86ecb3dfe5",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Multicentre randomised phase III trial comparing Tamoxifen alone or with Transarterial Lip': ['0.58', '0.68', '0.7', '123'] (van 11) niet in het abstract.",
+   "veld": "latest[151]",
+   "url": "https://doi.org/10.1016/j.ejca.2008.01.004"
   },
   {
    "id": "a75c3cf835",
@@ -2297,33 +2070,6 @@
    "url": "https://link.springer.com/article/10.1007/s00432-025-06291-x"
   },
   {
-   "id": "ee2efc8fcc",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "long-ablatie",
-   "wat": "Samenvatting van 'Renal cell carcinoma lung metastases treated by radiofrequency ablation integrated with sy': ['100', '13'] (van 14) niet in het abstract.",
-   "veld": "latest[44]",
-   "url": "https://doi.org/10.1186/s12885-019-6345-2"
-  },
-  {
-   "id": "18e6e90137",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Samenvatting van 'Management of Postoperative Lymphoceles After Lymphadenectomy: Percutaneous Catheter Drain': ['46', '64'] (van 10) niet in het abstract.",
-   "veld": "core[0]",
-   "url": "https://doi.org/10.1007/s00270-012-0375-3"
-  },
-  {
-   "id": "4cf984fa0b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Samenvatting van 'Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade': ['13', '15'] (van 9) niet in het abstract.",
-   "veld": "core[1]",
-   "url": "https://doi.org/10.1186/s42155-022-00332-z"
-  },
-  {
    "id": "48867e55c3",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2333,31 +2079,13 @@
    "url": "https://link.springer.com/article/10.1007/s00270-026-04371-0"
   },
   {
-   "id": "97fa4a8d34",
+   "id": "2afbee5c2d",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "neurolyse",
-   "wat": "Samenvatting van 'Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in ': ['0.01', '0.1', '0.26', '0.46', '0.93'] (van 8) niet in het abstract.",
+   "wat": "Samenvatting van 'Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in ': ['0.26', '0.46'] (van 6) niet in het abstract.",
    "veld": "core[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/"
-  },
-  {
-   "id": "7f1eac45e0",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Samenvatting van 'Randomized, double-blind, controlled trial of early endoscopic ultrasound-guided celiac pl': ['0.01', '96'] (van 3) niet in het abstract.",
-   "veld": "core[4]",
-   "url": "https://doi.org/10.1200/JCO.2010.32.2750"
-  },
-  {
-   "id": "0a392ecc0c",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "neurolyse",
-   "wat": "Samenvatting van 'Pulsed radiofrequency of S2-4 nerve roots vs ganglion impar neurolysis for severe perineal': ['40'] (van 2) niet in het abstract.",
-   "veld": "latest[11]",
-   "url": "https://doi.org/10.1097/pr9.0000000000001393"
   },
   {
    "id": "fb653be2a3",
@@ -2369,49 +2097,13 @@
    "url": "https://doi.org/10.1007/s11255-026-05466-w"
   },
   {
-   "id": "49b5ef24a2",
+   "id": "b930640f63",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Limitations of Available Studies Prevent Reliable Comparison Between Tumour Ablation and P': ['26'] (van 2) niet in het abstract.",
-   "veld": "latest[18]",
-   "url": "https://doi.org/10.1016/j.euo.2020.02.001"
-  },
-  {
-   "id": "b148a0ad26",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Percutaneous Microwave Ablation versus Laparoscopic Partial Nephrectomy for cT1a Renal Cel': ['0.24', '0049'] (van 25) niet in het abstract.",
-   "veld": "latest[19]",
-   "url": "https://doi.org/10.1148/radiol.2020190919"
-  },
-  {
-   "id": "58e8fb6f49",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Ablation versus Resection for Stage 1A Renal Cell Carcinoma: National Variation in Clinica': ['51248', '56065'] (van 11) niet in het abstract.",
-   "veld": "latest[25]",
-   "url": "https://doi.org/10.1148/radiol.2018172960"
-  },
-  {
-   "id": "adb97d01e0",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Population-based assessment of cancer-specific mortality after local tumour ablation or ob': ['1307', '1860'] (van 16) niet in het abstract.",
-   "veld": "latest[29]",
-   "url": "https://doi.org/10.1111/bju.13326"
-  },
-  {
-   "id": "19f9af73bf",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "rcc-ablatie",
-   "wat": "Samenvatting van 'Ablation and Surgery Show Comparable Long-term Outcomes for T1a Renal Cell Carcinoma: A Da': ['0.02', '0.4'] (van 18) niet in het abstract.",
-   "veld": "latest[58]",
-   "url": "https://doi.org/10.1148/radiol.251485"
+   "wat": "Samenvatting van '5-year outcomes after stereotactic ablative body radiotherapy for primary renal cell carci': ['1.73', '14.2', '2.8', '5.5', '73.6', '9.5'] (van 12) niet in het abstract.",
+   "veld": "latest[72]",
+   "url": "https://doi.org/10.1016/S1470-2045(22)00656-8"
   },
   {
    "id": "77e974f408",
@@ -2437,7 +2129,7 @@
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Samenvatting van 'Retrospective multicenter study of thermal ablation outcomes in subcapsular versus intrapa': ['3.36', '95'] (van 19) niet in het abstract.",
-   "veld": "latest[12]",
+   "veld": "latest[13]",
    "url": "https://doi.org/10.1080/02656736.2026.2639806"
   },
   {
@@ -2446,7 +2138,7 @@
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
    "wat": "Samenvatting van 'Efficacy and Safety of Thermal Ablation for Treatment of Solitary T1N0M0 Papillary Thyroid': ['0.02', '0.54'] (van 17) niet in het abstract.",
-   "veld": "latest[30]",
+   "veld": "latest[31]",
    "url": "https://doi.org/10.1148/radiol.2021202735"
   },
   {
@@ -2495,33 +2187,6 @@
    "url": "https://doi.org/10.1016/j.jvir.2020.07.014"
   },
   {
-   "id": "87808cd05d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-embolisatie",
-   "wat": "Samenvatting van 'The role of preoperative transarterial embolization in spinal tumors: a large single-cente': ['0.28', '0.64'] (van 8) niet in het abstract.",
-   "veld": "core[2]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23218826/"
-  },
-  {
-   "id": "01db0baa94",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-embolisatie",
-   "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases: single-blind, random': ['0031', '0041', '0270'] (van 12) niet in het abstract.",
-   "veld": "core[3]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25636672/"
-  },
-  {
-   "id": "9642a8005c",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-embolisatie",
-   "wat": "Samenvatting van 'Preoperative embolization in surgical treatment of spinal metastases originating from non-': ['0.32', '441'] (van 7) niet in het abstract.",
-   "veld": "latest[2]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35263662/"
-  },
-  {
    "id": "15f644411e",
    "prioriteit": 3,
    "soort": "getal_toevoegen",
@@ -2544,14 +2209,6 @@
    "kaart": "ire-pancreas",
    "wat": "Link werkt niet (404): Pancreatic cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
    "url": "https://www.esmo.org/guidelines/gastrointestinal-cancers/pancreatic-cancer"
-  },
-  {
-   "id": "a147771c3e",
-   "prioriteit": 3,
-   "soort": "link_kapot",
-   "kaart": "neurolyse",
-   "wat": "Link werkt niet (404): Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines",
-   "url": "https://www.esmo.org/guidelines/guidelines-by-topic/esmo-supportive-and-palliative-care-clinical-practice-guidelines"
   },
   {
    "id": "766dc64377",

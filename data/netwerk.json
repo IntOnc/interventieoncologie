@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28",
+ "bijgewerkt": "2026-12-29",
  "uitleg": "publicaties: per publicatie de kaarten, welke site-publicaties zij citeert en door welke zij geciteerd wordt, en welke resultaatregels (data/uitkomsten.json) erop steunen. gewicht = hoe dragend een publicatie is voor de site. richtlijnen: op welke site-publicaties een richtlijn steunt. trials: kaarten en publicaties per NCT.",
  "publicaties": {
   "doi.org/10.1016/s1470-2045(24)00660-0": {
@@ -3301,6 +3301,51 @@
    "regels": [],
    "gewicht": 0
   },
+  "doi.org/10.1148/radiol.2018180249": {
+   "titel": "Image-guided Cryoablation for Sporadic Renal Cell Carcinoma: Three- and 5-year Outcomes in 220 Patients with Biopsy-proven Renal Cell Carcinoma",
+   "kaarten": [
+    "rcc-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1148/radiol.2018180249",
+   "openalex": "W2887426221",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1016/j.eururo.2012.01.001": {
+   "titel": "Radiofrequency Ablation Versus Partial Nephrectomy in Patients with Solitary Clinical T1a Renal Cell Carcinoma: Comparable Oncologic Outcomes at a Minimum of 5 Years of Follow-Up",
+   "kaarten": [
+    "rcc-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/j.eururo.2012.01.001",
+   "openalex": "W2110681626",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1016/j.eururo.2016.08.039": {
+   "titel": "Cryoablation versus Partial Nephrectomy for Clinical T1b Renal Tumors: A Matched Group Comparative Analysis",
+   "kaarten": [
+    "rcc-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/j.eururo.2016.08.039",
+   "openalex": "W2515253554",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "doi.org/10.7759/cureus.120021": {
    "titel": "Percutaneous and Laparoscopic Cryoablation Versus Partial Nephrectomy for Clinical T1b Renal Tumors: A Systematic Review and Meta-Analysis",
    "kaarten": [
@@ -4326,7 +4371,7 @@
    ],
    "geciteerd_door": [],
    "regels": [
-    "567ccc9c63"
+    "510d5d4258"
    ],
    "gewicht": 2
   },
@@ -4364,7 +4409,7 @@
    ],
    "geciteerd_door": [],
    "regels": [
-    "3eab04f8f9"
+    "fe8c8fbe31"
    ],
    "gewicht": 2
   },
@@ -4694,6 +4739,21 @@
    "regels": [],
    "gewicht": 5
   },
+  "doi.org/10.1016/s1470-2045(22)00656-8": {
+   "titel": "5-year outcomes after stereotactic ablative body radiotherapy for primary renal cell carcinoma: an individual patient data meta-analysis from IROCK (the International Radiosurgery Consortium of the Kidney)",
+   "kaarten": [
+    "rcc-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/s1470-2045(22)00656-8",
+   "openalex": "W4309412449",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "clinicaltrials.gov/study/nct05820087": {
    "titel": "HOPE4KIDNEY: The HistoSonics Edison System for Treatment of Primary Solid Renal Tumors Using Histotripsy",
    "kaarten": [
@@ -4865,6 +4925,21 @@
    "regels": [],
    "gewicht": 0
   },
+  "doi.org/10.2214/ajr.15.14391": {
+   "titel": "Percutaneous Cryoablation of Extraabdominal Desmoid Tumors: A 10-Year Experience",
+   "kaarten": [
+    "desmoid-cryo"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.2214/ajr.15.14391",
+   "openalex": "W2316386130",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "doi.org/10.1016/j.ejso.2026.111456": {
    "titel": "Determinants of morbidity and local control after cryoablation of sporadic extra-abdominal desmoid tumors",
    "kaarten": [
@@ -5022,6 +5097,81 @@
     "link.springer.com/article/10.1007/s00270-024-03845-3",
     "doi.org/10.1016/j.ejso.2026.111456"
    ],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/s00270-019-02323-5": {
+   "titel": "Local Control and Analgesic Efficacy of Percutaneous Cryoablation for Desmoid Tumors",
+   "kaarten": [
+    "desmoid-cryo"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00270-019-02323-5",
+   "openalex": "W2970279243",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1186/s13244-023-01580-w": {
+   "titel": "Economic evaluation of percutaneous cryoablation vs conventional surgery in extra-abdominal desmoid tumours in the Spanish healthcare system",
+   "kaarten": [
+    "desmoid-cryo"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1186/s13244-023-01580-w",
+   "openalex": "W4390655879",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/s00330-024-11319-w": {
+   "titel": "MRI features that predict progression of residual disease after ablation of extra-abdominal desmoid fibromatosis",
+   "kaarten": [
+    "desmoid-cryo"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00330-024-11319-w",
+   "openalex": "W4406665106",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1186/s41747-026-00767-2": {
+   "titel": "Radiologic response assessment in patients with desmoid-type fibromatosis treated with percutaneous cryoablation",
+   "kaarten": [
+    "desmoid-cryo"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1186/s41747-026-00767-2",
+   "openalex": "W7166842834",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1080/02656736.2026.2662962": {
+   "titel": "Noninvasive treatment strategy for abdominal wall desmoid tumors applying high-intensity focused ultrasound",
+   "kaarten": [
+    "desmoid-cryo"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1080/02656736.2026.2662962",
+   "openalex": "W7196990796",
+   "citeert": [],
    "geciteerd_door": [],
    "regels": [],
    "gewicht": 0
@@ -8307,6 +8457,36 @@
    "regels": [],
    "gewicht": 16
   },
+  "doi.org/10.1002/1097-0142(19941101)74:9<2449::aid-cncr2820740910>3.0.co;2-4": {
+   "titel": "Transcatheter arterial embolization with or without cisplatin treatment of hepatocellular carcinoma. A randomized controlled study",
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1002/1097-0142(19941101)74:9<2449::aid-cncr2820740910>3.0.co;2-4",
+   "openalex": "W1984614270",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/bf00687096": {
+   "titel": "Prospective and randomized clinical trial for the treatment of hepatocellular carcinoma - a comparison of lipiodol-transcatheter arterial embolization with and without Adriamycin (first cooperative study)",
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/bf00687096",
+   "openalex": "W2012394155",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "doi.org/10.4251/wjgo.126990": {
    "titel": "Registry-ascertained ten-year survival in patients with hepatocellular carcinoma initially treated with conventional transarterial chemoembolization",
    "kaarten": [
@@ -9123,7 +9303,7 @@
     "doi.org/10.1007/s00270-026-04688-w"
    ],
    "regels": [
-    "a9dfa66838"
+    "c138b4b05f"
    ],
    "gewicht": 3
   },
@@ -11662,6 +11842,36 @@
    ],
    "doi": "10.1111/j.1365-2036.2009.04016.x",
    "openalex": "W2056399527",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1016/j.ejca.2008.01.004": {
+   "titel": "Multicentre randomised phase III trial comparing Tamoxifen alone or with Transarterial Lipiodol Chemoembolisation for unresectable hepatocellular carcinoma in cirrhotic patients (Fédération Francophone de Cancérologie Digestive 9402)",
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/j.ejca.2008.01.004",
+   "openalex": "W2115253754",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1016/j.jvir.2007.10.021": {
+   "titel": "Ionic versus nonionic contrast media solvents used with an epirubicin-based agent for transarterial chemoembolization of hepatocellular carcinoma",
+   "kaarten": [
+    "hcc-tace"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/j.jvir.2007.10.021",
+   "openalex": "W2048422409",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -17277,6 +17487,66 @@
    "regels": [],
    "gewicht": 1
   },
+  "doi.org/10.1227/neu.0000000000003898": {
+   "titel": "Preoperative Arterial Embolization of Spine Metastases Not Associated With Improved Local Control or Overall Survival in Patients Receiving Surgery Followed by Stereotactic Body Radiation Therapy",
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1227/neu.0000000000003898",
+   "openalex": "W7124147613",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/s00586-016-4494-4": {
+   "titel": "The role of preoperative vascular embolization in surgery for metastatic spinal tumours",
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00586-016-4494-4",
+   "openalex": "W2294821221",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1097/brs.0b013e3182a46576": {
+   "titel": "Optimal Schedule of Preoperative Embolization for Spinal Metastasis Surgery",
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1097/brs.0b013e3182a46576",
+   "openalex": "W2024573959",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.3340/jkns.2018.0073": {
+   "titel": "Clinical Significance of Preoperative Embolization for Non-Hypervascular Metastatic Spine Tumors",
+   "kaarten": [
+    "wervel-embolisatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.3340/jkns.2018.0073",
+   "openalex": "W2907512507",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "clinicaltrials.gov": {
    "titel": "Geen geregistreerde lopende studie gevonden",
    "kaarten": [
@@ -18729,6 +18999,66 @@
    ],
    "doi": "10.18632/oncotarget.18083",
    "openalex": "W2617480983",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.21873/anticanres.15959": {
+   "titel": "Comparison of Microwave and Radiofrequency Ablation in the Treatment of Pulmonary Metastasis of Colorectal Cancer",
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.21873/anticanres.15959",
+   "openalex": "W4292800957",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1093/ejcts/ezaf312": {
+   "titel": "Safety of Percutaneous Thermal Ablation of Lung Tumours in Pulmonary Hypertension",
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1093/ejcts/ezaf312",
+   "openalex": "W4414493268",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1016/j.jvir.2016.10.030": {
+   "titel": "Microwave Ablation for Lung Neoplasms: A Retrospective Analysis of Long-Term Results",
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/j.jvir.2016.10.030",
+   "openalex": "W2170999585",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/s11604-016-0601-z": {
+   "titel": "Radiofrequency ablation of pulmonary metastases from sarcoma: single-center retrospective evaluation of 46 patients",
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s11604-016-0601-z",
+   "openalex": "W2553969982",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -21055,6 +21385,36 @@
    "regels": [],
    "gewicht": 1
   },
+  "doi.org/10.1007/s00270-019-02300-y": {
+   "titel": "Peri-tumoral Metallic Implants Reduce the Efficacy of Irreversible Electroporation for the Ablation of Colorectal Liver Metastases",
+   "kaarten": [
+    "crc-ire"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00270-019-02300-y",
+   "openalex": "W2966467412",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1016/j.ejso.2024.108508": {
+   "titel": "Change in tissue resistance after irreversible electroporation in liver tumors as an indicator of treatment success - A multi-center analysis with long term follow-up",
+   "kaarten": [
+    "crc-ire"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1016/j.ejso.2024.108508",
+   "openalex": "W4399929152",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "clinicaltrials.gov/study/nct06185556": {
    "titel": "COLDFIRE-III: Efficacy of Irreversible Electroporation and Stereotactic Body Radiotherapy for Perivascular and Peribiliary Colorectal Liver Metastases",
    "kaarten": [
@@ -22092,6 +22452,21 @@
    ],
    "doi": "10.3389/fendo.2026.1852967/full",
    "openalex": "W7164323694",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.3389/fendo.2025.1614005": {
+   "titel": "Optimizing extended ablation margins in papillary thyroid carcinoma using digital pathology",
+   "kaarten": [
+    "thyroid-ablatie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.3389/fendo.2025.1614005",
+   "openalex": "W4413378905",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -23213,7 +23588,7 @@
     "core"
    ],
    "doi": null,
-   "openalex": null,
+   "openalex": "W4293514876",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -27341,6 +27716,51 @@
    "regels": [],
    "gewicht": 0
   },
+  "doi.org/10.1007/s00330-020-07038-7": {
+   "titel": "Comparison of a coaxial versus non-coaxial liver biopsy technique in an oncological setting: diagnostic yield, complications and seeding risk",
+   "kaarten": [
+    "biopsie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00330-020-07038-7",
+   "openalex": "W3042887844",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1200/jop.2014.001891": {
+   "titel": "Trends in use and safety of image-guided transthoracic needle biopsies in patients with cancer",
+   "kaarten": [
+    "biopsie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1200/jop.2014.001891",
+   "openalex": "W2110985262",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.3109/0284186x.2015.1093657": {
+   "titel": "Seeding after ultrasound-guided percutaneous biopsy of liver metastases in patients with colorectal or breast cancer",
+   "kaarten": [
+    "biopsie"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.3109/0284186x.2015.1093657",
+   "openalex": "W2213722226",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "clinicaltrials.gov/study/nct07649629": {
    "titel": "INNOVA-LUNG: Impact of Liquid Biopsy on the Therapeutic Pathway for Advanced Lung Adenocarcinoma",
    "kaarten": [
@@ -28217,7 +28637,7 @@
     "link.springer.com/article/10.1007/s00270-026-04371-0"
    ],
    "regels": [
-    "3b20d6c6b0"
+    "b9bc7765b5"
    ],
    "gewicht": 3
   },
@@ -28256,7 +28676,7 @@
     "doi.org/10.3390/jcm15041346"
    ],
    "regels": [
-    "25e1f8d7a9"
+    "5eb3ef909a"
    ],
    "gewicht": 3
   },
@@ -28311,6 +28731,21 @@
     "ee7a162397"
    ],
    "gewicht": 2
+  },
+  "doi.org/10.1111/1754-9485.70221": {
+   "titel": "Factors Associated With Escalation to Additional Treatment After Percutaneous Catheter Drainage of Symptomatic Pelvic and Inguinal Lymphoceles Following Oncologic Surgery",
+   "kaarten": [
+    "lymfocele"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1111/1754-9485.70221",
+   "openalex": "W7225747825",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
   },
   "doi.org/10.1016/j.ctro.2025.101097": {
    "titel": "Stereotactic Body Radiotherapy vs. Metastasectomy for Soft Tissue and Bone Sarcoma Lung Metastases: A Systematic Review analyzing Safety and Efficacy",
@@ -29692,6 +30127,36 @@
    "regels": [],
    "gewicht": 0
   },
+  "doi.org/10.1093/annonc/mdw323": {
+   "titel": "Sorafenib plus hepatic arterial infusion chemotherapy with cisplatin versus sorafenib for advanced hepatocellular carcinoma: randomized phase II trial",
+   "kaarten": [
+    "haic-hcc"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1093/annonc/mdw323",
+   "openalex": "W2512061943",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/s00280-018-3638-0": {
+   "titel": "Randomized, prospective, comparative study on the effects and safety of sorafenib vs. hepatic arterial infusion chemotherapy in patients with advanced hepatocellular carcinoma with portal vein tumor thrombosis",
+   "kaarten": [
+    "haic-hcc"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00280-018-3638-0",
+   "openalex": "W2839856130",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
   "doi.org/10.1002/mco2.71244": {
    "titel": "Efficacy and Safety of Hepatic Arterial Infusion Chemotherapy Combined With Donafenib and Anti-PD-1 as Conversion Therapy for Unresectable Hepatocellular Carcinoma: A Prospective Observational Cohort Study",
    "kaarten": [
@@ -29799,6 +30264,21 @@
    ],
    "doi": "10.1016/j.surg.2026.110746",
    "openalex": "W7242000496",
+   "citeert": [],
+   "geciteerd_door": [],
+   "regels": [],
+   "gewicht": 0
+  },
+  "doi.org/10.1007/s00535-026-02406-4": {
+   "titel": "Lenvatinib plus hepatic arterial infusion chemotherapy of oxaliplatin, fluorouracil, and leucovorin versus lenvatinib alone for advanced hepatocellular carcinoma: a multicenter retrospective cohort study",
+   "kaarten": [
+    "haic-hcc"
+   ],
+   "lijsten": [
+    "latest"
+   ],
+   "doi": "10.1007/s00535-026-02406-4",
+   "openalex": "W7153019337",
    "citeert": [],
    "geciteerd_door": [],
    "regels": [],
@@ -30759,6 +31239,7 @@
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
+    "10.3390/cancers18223598",
     "10.1002/cai2.70059",
     "10.3748/wjg.v32.i13.116481",
     "10.3389/fradi.2026.1763042",
@@ -30767,8 +31248,7 @@
     "10.1016/j.annonc.2026.05.226",
     "10.1016/j.esmogo.2026.100371",
     "10.3389/fonc.2026.1927223",
-    "10.1080/20450923.2026.2736861",
-    "10.1136/jitc-2026-sitc2026.0026"
+    "10.1080/20450923.2026.2736861"
    ]
   },
   "NCT05655949": {
@@ -30947,6 +31427,7 @@
    ],
    "status": "ACTIVE_NOT_RECRUITING",
    "publicaties": [
+    "10.64898/2026.09.18.752667",
     "10.1016/j.ultrasmedbio.2026.08.023",
     "10.1177/17562872261485822",
     "10.1016/j.ultrasmedbio.2026.07.025",
@@ -30955,8 +31436,7 @@
     "10.1093/bjr/tqag047",
     "10.1038/s41598-026-42319-z",
     "10.3390/cancers18081249",
-    "10.1080/02656736.2026.2685123",
-    "10.31435/ijitss.3(51).2026.5954"
+    "10.1080/02656736.2026.2685123"
    ]
   },
   "NCT06647342": {
@@ -31499,6 +31979,7 @@
    ],
    "status": "RECRUITING",
    "publicaties": [
+    "10.1002/cncr.70547",
     "10.1016/j.ijrobp.2026.06.891",
     "10.3390/cancers18182931",
     "10.1007/s12029-026-01632-6",
@@ -31507,8 +31988,7 @@
     "10.3390/biomedicines13092182",
     "10.3390/cancers17183072",
     "10.1200/op-25-00550",
-    "10.1093/bjr/tqag047",
-    "10.1016/j.eclinm.2026.103926"
+    "10.1093/bjr/tqag047"
    ]
   },
   "NCT06304766": {

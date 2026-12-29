@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28",
+ "bijgewerkt": "2026-12-29",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
   "niet_herleid": 123,
@@ -522,11 +522,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "567ccc9c63",
+   "id": "510d5d4258",
    "kaart": "rcc-ablatie",
    "regel": 2,
-   "tekst_nl": "Marge bij cryoablatie (cT1a, 575 biopsie-bewezen tumoren, minimaal 12 maanden follow-up): lokaal falen bij 3,0%; de minimale ijsbolmarge was 0,4 versus 7,1 mm bij falen tegen lokale controle (p88,2% en specificiteit 94,1%. Alle falen binnen de ablatiezone trad op bij een marge onder 5 mm (retrospectief, gematchte analyse; Borgbjerg et al., JVIR 2026).",
-   "tekst_en": "Margin in cryoablation (cT1a, 575 biopsy-proven tumours, at least 12 months of follow-up): local failure in 3.0%; the minimal iceball margin was 0.4 versus 7.1 mm in failure versus local control (p88.2% and specificity 94.1%. All in-zone failures occurred with a margin below 5 mm (retrospective, matched analysis; Borgbjerg et al., JVIR 2026).",
+   "tekst_nl": "Marge bij cryoablatie (cT1a, 575 biopsie-bewezen tumoren, minimaal 12 maanden follow-up): lokaal falen bij 3,0%; de minimale ijsbolmarge was 0,4 versus 7,1 mm bij falen tegen lokale controle (p88,2% en specificiteit 94,1% (retrospectief, gematchte analyse; Borgbjerg et al., JVIR 2026).",
+   "tekst_en": "Margin in cryoablation (cT1a, 575 biopsy-proven tumours, at least 12 months of follow-up): local failure in 3.0%; the minimal iceball margin was 0.4 versus 7.1 mm in failure versus local control (p88.2% and specificity 94.1% (retrospective, matched analysis; Borgbjerg et al., JVIR 2026).",
    "soort": "lokale_controle",
    "tijdstip": [
     "12 maanden"
@@ -544,8 +544,7 @@
     "3",
     "0.4",
     "7.1",
-    "94.1",
-    "5"
+    "94.1"
    ],
    "bron": {
     "sleutel": "doi.org/10.1016/j.jvir.2026.108905",
@@ -619,20 +618,16 @@
    "status": "geverifieerd"
   },
   {
-   "id": "3eab04f8f9",
+   "id": "fe8c8fbe31",
    "kaart": "rcc-ablatie",
    "regel": 5,
-   "tekst_nl": "Antibioticaprofylaxe bij percutane thermale ablatie van T1a-niercelcarcinoom (895 patienten, vijf centra, IPTW): infecties 1,8% versus 3,7% zonder profylaxe (p0,4% versus 1,1% (niet significant), maar met profylaxe langere opname (5,1 versus 3,4 dagen) en meer acute nierschade (10,1% versus 5,5%). De auteurs achten routinematige profylaxe niet nodig (retrospectief; Cai et al., Int J Surg 2025).",
-   "tekst_en": "Antibiotic prophylaxis in percutaneous thermal ablation of T1a renal cell carcinoma (895 patients, five centres, IPTW): infections 1.8% versus 3.7% without prophylaxis (p0.4% versus 1.1% (not significant), but with prophylaxis longer stay (5.1 versus 3.4 days) and more acute kidney injury (10.1% versus 5.5%). The authors consider routine prophylaxis unnecessary (retrospective; Cai et al., Int J Surg 2025).",
-   "soort": "opname",
-   "tijdstip": [
-    "3,4 dagen"
-   ],
+   "tekst_nl": "Antibioticaprofylaxe bij thermale ablatie van T1a (895 patiënten, vijf centra, IPTW): infecties 1,8% versus 3,7% zonder (p10,1% versus 5,5%); de auteurs achten routinematige profylaxe niet nodig (retrospectief; Cai et al., Int J Surg 2025).",
+   "tekst_en": "Antibiotic prophylaxis in thermal ablation of T1a (895 patients, five centres, IPTW): infections 1.8% versus 3.7% without (p10.1% versus 5.5%); the authors consider routine prophylaxis unnecessary (retrospective; Cai et al., Int J Surg 2025).",
+   "soort": "overig",
+   "tijdstip": [],
    "kerngetallen": [
     "1.8",
     "3.7",
-    "0.4",
-    "1.1",
     "10.1",
     "5.5"
    ],
@@ -640,10 +635,6 @@
     "895",
     "1.8",
     "3.7",
-    "1.1",
-    "5.1",
-    "3.4",
-    "10.1",
     "5.5"
    ],
    "bron": {
@@ -1088,11 +1079,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "a9dfa66838",
+   "id": "c138b4b05f",
    "kaart": "hcc-tace",
    "regel": 3,
-   "tekst_nl": "Techniek en selectiviteit: alleen niet-gerandomiseerd onderzocht; met cone-beam-CT-controle van het geëmboliseerde gebied minder lokaal recidief na 3 jaar (30,6% versus 48%; p=0,0217; 207 tumoren; Miyayama et al., CVIR 2014); TACE volgens vooraf vastgelegde technische criteria vaker objectieve respons na de eerste sessie (59,4% versus 47,0%) en langere overleving (HR 0,792; 3059 patiënten; Jiang et al., Liver Cancer 2026); bij HCC kleiner dan 3 cm meer lokale tumorprogressie na subsegmentale dan segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026).",
-   "tekst_en": "Technique and selectivity: studied only non-randomised; with cone-beam CT control of the embolised area less local recurrence at 3 years (30.6% versus 48%; p=0.0217; 207 tumours; Miyayama et al., CVIR 2014); TACE meeting predefined technical criteria more often objective response after the first session (59.4% versus 47.0%) and longer survival (HR 0.792; 3059 patients; Jiang et al., Liver Cancer 2026); in HCC smaller than 3 cm more local tumour progression after subsegmental than segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026).",
+   "tekst_nl": "Techniek en selectiviteit: vooral niet-gerandomiseerd onderzocht; in één RCT (197 patiënten) gaf een nonionisch oplosmiddel van de epirubicine-lipiodol-emulsie vaker graad 1 lipiodolretentie (55% tegen 41%; p=0,02) zonder verschil in overleving (p=0,94; Tzeng et al., JVIR 2008); met cone-beam-CT-controle van het geëmboliseerde gebied minder lokaal recidief na 3 jaar (30,6% versus 48%; p=0,0217; 207 tumoren; Miyayama et al., CVIR 2014); TACE volgens vooraf vastgelegde technische criteria vaker objectieve respons na de eerste sessie (59,4% versus 47,0%) en langere overleving (HR 0,792; 3059 patiënten; Jiang et al., Liver Cancer 2026); bij HCC kleiner dan 3 cm meer lokale tumorprogressie na subsegmentale dan segmentale TACE (38% versus 7,5%; 89 patiënten; Fronda et al., La Radiologia Medica 2026).",
+   "tekst_en": "Technique and selectivity: studied mostly non-randomised; in one RCT (197 patients) a nonionic solvent for the epirubicin-lipiodol emulsion more often gave grade 1 lipiodol retention (55% versus 41%; p=0.02) without a difference in survival (p=0.94; Tzeng et al., JVIR 2008); with cone-beam CT control of the embolised area less local recurrence at 3 years (30.6% versus 48%; p=0.0217; 207 tumours; Miyayama et al., CVIR 2014); TACE meeting predefined technical criteria more often objective response after the first session (59.4% versus 47.0%) and longer survival (HR 0.792; 3059 patients; Jiang et al., Liver Cancer 2026); in HCC smaller than 3 cm more local tumour progression after subsegmental than segmental TACE (38% versus 7.5%; 89 patients; Fronda et al., La Radiologia Medica 2026).",
    "soort": "lokale_controle",
    "tijdstip": [
     "3 jaar"
@@ -1102,6 +1093,12 @@
     "47"
    ],
    "getallen": [
+    "197",
+    "1",
+    "55",
+    "41",
+    "0.02",
+    "0.94",
     "3",
     "30.6",
     "48",
@@ -6097,11 +6094,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "3b20d6c6b0",
+   "id": "b9bc7765b5",
    "kaart": "lymfocele",
    "regel": 1,
-   "tekst_nl": "Sclerotherapie: met ethanol klinisch succes 97,4% en recidief 6,7% (meta-analyse van 16 niet-vergelijkende studies, 335 lymfoceles; Lippi et al., Cardiovasc Intervent Radiol 2026); met OK-432 klinisch succes 93% (15 van 16), zonder recidief na gemiddeld 17 maanden (Kashiwagi et al., CVIR Endovasc 2022).",
-   "tekst_en": "Sclerotherapy: with ethanol clinical success 97.4% and recurrence 6.7% (meta-analysis of 16 non-comparative studies, 335 lymphoceles; Lippi et al., Cardiovasc Intervent Radiol 2026); with OK-432 clinical success 93% (15 of 16), no recurrence at a mean 17 months (Kashiwagi et al., CVIR Endovasc 2022).",
+   "tekst_nl": "Sclerotherapie: met ethanol klinisch succes 97,4% en recidief 6,7% (meta-analyse van 16 niet-vergelijkende studies, 335 lymfoceles; Lippi et al., Cardiovasc Intervent Radiol 2026); met OK-432 klinisch succes 93% bij 16 patiënten, zonder recidief na gemiddeld 17 maanden (Kashiwagi et al., CVIR Endovasc 2022).",
+   "tekst_en": "Sclerotherapy: with ethanol clinical success 97.4% and recurrence 6.7% (meta-analysis of 16 non-comparative studies, 335 lymphoceles; Lippi et al., Cardiovasc Intervent Radiol 2026); with OK-432 clinical success 93% in 16 patients, no recurrence at a mean 17 months (Kashiwagi et al., CVIR Endovasc 2022).",
    "soort": "lokale_controle",
    "tijdstip": [
     "17 maanden"
@@ -6113,7 +6110,6 @@
     "16",
     "335",
     "93",
-    "15",
     "16",
     "17"
    ],
@@ -6126,7 +6122,6 @@
     "n": 16
    },
    "niet_in_abstract": [
-    "15",
     "335",
     "6.7",
     "97.4"
@@ -6200,11 +6195,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "25e1f8d7a9",
+   "id": "5eb3ef909a",
    "kaart": "lymfocele",
    "regel": 4,
-   "tekst_nl": "Veiligheid: milde complicaties na sclerotherapie 12,2% (Lippi et al., Cardiovasc Intervent Radiol 2026); één dunnedarmfistel na OK-432 (1 van 16; Kashiwagi et al., CVIR Endovasc 2022); na embolisatie lichte tot matige complicaties bij 26% tegen 11% na sclerotherapie, niet significant, geen ernstige (Moussa et al., Diagn Interv Radiol 2023).",
-   "tekst_en": "Safety: minor complications after sclerotherapy 12.2% (Lippi et al., Cardiovasc Intervent Radiol 2026); one small-bowel fistula after OK-432 (1 of 16; Kashiwagi et al., CVIR Endovasc 2022); after embolisation mild to moderate complications in 26% versus 11% after sclerotherapy, not significant, none major (Moussa et al., Diagn Interv Radiol 2023).",
+   "tekst_nl": "Veiligheid: milde complicaties na sclerotherapie 12,2% (Lippi et al., Cardiovasc Intervent Radiol 2026); één dunnedarmfistel na OK-432 (1 van 16; Kashiwagi et al., CVIR Endovasc 2022); na embolisatie lichte tot matige complicaties bij 26% tegen 10% na sclerotherapie, niet significant, geen ernstige (Moussa et al., Diagn Interv Radiol 2023).",
+   "tekst_en": "Safety: minor complications after sclerotherapy 12.2% (Lippi et al., Cardiovasc Intervent Radiol 2026); one small-bowel fistula after OK-432 (1 of 16; Kashiwagi et al., CVIR Endovasc 2022); after embolisation mild to moderate complications in 26% versus 10% after sclerotherapy, not significant, none major (Moussa et al., Diagn Interv Radiol 2023).",
    "soort": "veiligheid",
    "tijdstip": [],
    "kerngetallen": [],
@@ -6213,7 +6208,7 @@
     "1",
     "16",
     "26",
-    "11"
+    "10"
    ],
    "bron": {
     "sleutel": "doi.org/10.4274/dir.2023.232135",
@@ -6224,6 +6219,7 @@
     "n": 46
    },
    "niet_in_abstract": [
+    "10",
     "12.2",
     "16",
     "26"
