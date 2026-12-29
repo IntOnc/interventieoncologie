@@ -2,17 +2,17 @@
  "bijgewerkt": "2026-12-29",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 263,
+  "totaal": 265,
   "per_prioriteit": {
-   "1": 4,
-   "2": 179,
-   "3": 80
+   "1": 7,
+   "2": 176,
+   "3": 82
   },
   "per_soort": {
-   "trial_resultaat": 4,
-   "getal_herleiden": 67,
+   "nieuwe_publicatie": 4,
+   "trial_resultaat": 5,
+   "getal_herleiden": 69,
    "kandidaat": 149,
-   "nieuwe_publicatie": 5,
    "nl_en_verschil": 6,
    "belasting_invullen": 21,
    "bron_koppelen": 7,
@@ -22,40 +22,79 @@
  },
  "taken": [
   {
-   "id": "4a2a16ecfe",
+   "id": "777e8eec88",
+   "prioriteit": 1,
+   "soort": "nieuwe_publicatie",
+   "kaart": "adrenal-ablatie",
+   "wat": "Local Control and Major Complications After Adrenalectomy, Stereotactic Radiotherapy and Percutaneous Thermal Ablation for Adrenal Metastases: A Systematic Review With Modality-Specific Meta-Analyses. (Cureus): citeert 10 publicaties van de site, gerandomiseerd of meta-analyse.",
+   "doi": "10.7759/cureus.121725",
+   "raakt": [
+    "Local Control and Survival after Image-Guided Percutaneous Ablation of",
+    "Unresectable Adrenal Metastases: Clinical Outcomes of Radiofrequency A",
+    "Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerati",
+    "Percutaneous cryoablation of adrenal metastases: technical feasibility",
+    "Treatment outcomes of percutaneous radiofrequency ablation versus adre"
+   ],
+   "lijkt_op": null
+  },
+  {
+   "id": "28f93bb43a",
+   "prioriteit": 1,
+   "soort": "nieuwe_publicatie",
+   "kaart": "haic-hcc",
+   "wat": "Comparative efficacy of lenvatinib-based combination therapies in patients with BCLC stage C hepatocellular carcinoma: a network meta-analysis. (Front Oncol): citeert 3 publicaties van de site, gerandomiseerd of meta-analyse.",
+   "doi": "10.3389/fonc.2026.2011653",
+   "raakt": [
+    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
+    "Locoregional Therapies for Hepatocellular Carcinoma: A Systematic Revi",
+    "Lenvatinib plus hepatic arterial infusion chemotherapy of oxaliplatin,"
+   ],
+   "lijkt_op": null
+  },
+  {
+   "id": "d15c8d80da",
    "prioriteit": 1,
    "soort": "trial_resultaat",
    "kaart": "bc-lever",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Where does histotripsy fit into hepatocellular carcinoma care?",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for liver tumours: a systematic review and meta-analysis of current clinical evidence",
    "nct": "NCT06486454",
-   "doi": "10.1002/cncr.70547"
+   "doi": "10.1016/j.eclinm.2026.103926"
   },
   {
-   "id": "0b51e84c38",
+   "id": "5580666c04",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-ablatie",
+   "wat": "NCT04081168 (COLLISION-XL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Precision oncology: The role of minimally-invasive ablation therapy in the management of solid organ tumors",
+   "nct": "NCT04081168",
+   "doi": "10.4329/wjr.v17.i1.98618"
+  },
+  {
+   "id": "e273290061",
    "prioriteit": 1,
    "soort": "trial_resultaat",
    "kaart": "histotripsie",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Where does histotripsy fit into hepatocellular carcinoma care?",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for liver tumours: a systematic review and meta-analysis of current clinical evidence",
    "nct": "NCT06486454",
-   "doi": "10.1002/cncr.70547"
+   "doi": "10.1016/j.eclinm.2026.103926"
   },
   {
-   "id": "a30f7b165f",
+   "id": "a89df730cc",
    "prioriteit": 1,
    "soort": "trial_resultaat",
    "kaart": "radar:hcc-tace",
-   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Phase II Single-Arm Study of Durvalumab and Bevacizumab Following Transarterial Radioembolisation in Unresectable Hepatocellular Carcinoma (EMERALD-Y90): Interim Safety Analysis with Contextualisation Using an External Comparator Arm",
+   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Multi-trial evaluation of genome-wide ctDNA methylation profiling for detection and classification of hepatobiliary cancers",
    "nct": "NCT03778957",
-   "doi": "10.3390/cancers18223598"
+   "doi": "10.1136/jitc-2026-sitc2026.0026"
   },
   {
-   "id": "cace018449",
+   "id": "087cb9e716",
    "prioriteit": 1,
    "soort": "trial_resultaat",
    "kaart": "rcc-ablatie",
-   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy-induced vascular remodeling in the tumor microenvironment enhances local and off-target intratumoral drug delivery",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: HISTOTRIPSY: CURRENT STATUS, CLINICAL APPLICATIONS, AND FUTURE PERSPECTIVES: A NARRATIVE REVIEW",
    "nct": "NCT05820087",
-   "doi": "10.64898/2026.09.18.752667"
+   "doi": "10.31435/ijitss.3(51).2026.5954"
   },
   {
    "id": "ea3b76f9b4",
@@ -1449,57 +1488,16 @@
    "raakt": [],
    "lijkt_op": {
     "publicatie": "pubmed.ncbi.nlm.nih.gov/35830244",
-    "gelijkenis": 0.484
+    "gelijkenis": 0.483
    }
   },
   {
-   "id": "9879fad198",
+   "id": "90ed5e4ed1",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
-   "kaart": "desmoid-cryo",
-   "wat": "Desmoid Tumors-Biology-Driven Management and Treatment Selection. (Am Soc Clin Oncol Educ Book): citeert 3 publicaties van de site.",
-   "doi": "10.1200/edbk-26-520026",
-   "raakt": [
-    "Cryotherapy in extra-abdominal desmoid tumors: A systematic review and",
-    "Percutaneous cryoablation for the treatment of extra-abdominal desmoid",
-    "Efficacy and safety of different thermal ablative therapies for desmoi"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "bc2b4edf86",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "desmoid-cryo",
-   "wat": "Abstract No. 321 Cryoablation for Desmoid Tumors: A Single-Center Evaluation of Current Treatment Paradigms (Journal of Vascular and Interventional Radiology): lijkt sterk op een publicatie die al op de site staat (zelfde cohort of update?).",
-   "doi": "10.1016/j.jvir.2026.108349",
-   "raakt": [],
-   "lijkt_op": {
-    "publicatie": "pubmed.ncbi.nlm.nih.gov/37182669",
-    "gelijkenis": 0.455
-   }
-  },
-  {
-   "id": "22920efbd3",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "desmoid-cryo",
-   "wat": "MRI-guided cryoablation for recurrent pediatric hand desmoid tumor: A longitudinal case report. (Radiol Case Rep): citeert 3 publicaties van de site.",
-   "doi": "10.1016/j.radcr.2026.09.019",
-   "raakt": [
-    "Percutaneous cryoablation for advanced and refractory extra-abdominal ",
-    "Prognostic Factors for Local Recurrence after Cryoablation of Desmoid ",
-    "Percutaneous cryoablation for the treatment of extra-abdominal desmoid"
-   ],
-   "lijkt_op": null
-  },
-  {
-   "id": "7e9a234407",
-   "prioriteit": 2,
-   "soort": "nieuwe_publicatie",
-   "kaart": "lymfocele",
-   "wat": "Catheter-directed sclerotherapy versus laparoscopic surgery for ovarian endometrioma: changes in ovarian reserve and quality of life (Frontiers in Endocrinology): gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fendo.2026.1969164",
+   "kaart": "prostaat-ablatie",
+   "wat": "Patient-reported quality of life after proton beam therapy with or without short-term androgen deprivation in intermediate-risk prostate cancer: results from the PCG GU003 randomized trial. (Clin Transl Radiat Oncol): gerandomiseerd of meta-analyse.",
+   "doi": "10.1016/j.ctro.2026.101385",
    "raakt": [],
    "lijkt_op": null
   },
@@ -1980,6 +1978,15 @@
    "url": "https://doi.org/10.1016/j.ejca.2008.01.004"
   },
   {
+   "id": "91d01c0ef6",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Ionic versus nonionic contrast media solvents used with an epirubicin-based agent for tran': ['0.02', '0.94', '197', '37', '48'] (van 16) niet in het abstract.",
+   "veld": "latest[152]",
+   "url": "https://doi.org/10.1016/j.jvir.2007.10.021"
+  },
+  {
    "id": "a75c3cf835",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -2185,6 +2192,15 @@
    "wat": "Samenvatting van 'Radiofrequency Ablation for the Palliative Treatment of Bone Metastases: Outcomes from the': ['100', '87'] (van 8) niet in het abstract.",
    "veld": "core[5]",
    "url": "https://doi.org/10.1016/j.jvir.2020.07.014"
+  },
+  {
+   "id": "d6f498e8eb",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "wervel-embolisatie",
+   "wat": "Samenvatting van 'Preoperative Arterial Embolization of Spine Metastases Not Associated With Improved Local ': ['0.7', '0.8'] (van 12) niet in het abstract.",
+   "veld": "latest[11]",
+   "url": "https://doi.org/10.1227/neu.0000000000003898"
   },
   {
    "id": "15f644411e",
