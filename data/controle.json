@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-30",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2220,
-  "nl_en_verschil": 25,
-  "publicaties": 1338,
-  "getallen_samenvatting": 14301,
-  "niet_herleid_samenvatting": 929,
-  "zonder_abstract": 107,
+  "paren": 2227,
+  "nl_en_verschil": 28,
+  "publicaties": 1345,
+  "getallen_samenvatting": 14366,
+  "niet_herleid_samenvatting": 933,
+  "zonder_abstract": 108,
   "regels": 219,
   "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
@@ -1941,6 +1941,15 @@
    "tekst": "Embolisatiegraad: een completere embolisatie ging samen met minder bloedverlies, zowel bij angiografisch hypervasculaire (p=0,01) als niet-hypervasculaire tumoren (p=0,03) (126 patiënten; Huang et al."
   },
   {
+   "soort": "nl_en_getal",
+   "kaart": "adrenal-ablatie",
+   "veld": "latest[7]",
+   "alleen_nl": [
+    "1"
+   ],
+   "alleen_en": []
+  },
+  {
    "soort": "samenvatting_getal",
    "kaart": "adrenal-ablatie",
    "veld": "latest[0]",
@@ -2204,6 +2213,24 @@
    "alleen_en": []
   },
   {
+   "soort": "nl_en_getal",
+   "kaart": "ect",
+   "veld": "latest[12]",
+   "alleen_nl": [
+    "1"
+   ],
+   "alleen_en": []
+  },
+  {
+   "soort": "nl_en_getal",
+   "kaart": "ect",
+   "veld": "latest[13]",
+   "alleen_nl": [
+    "2"
+   ],
+   "alleen_en": []
+  },
+  {
    "soort": "samenvatting_getal",
    "kaart": "ect",
    "veld": "core[5]",
@@ -2214,6 +2241,19 @@
     "987"
    ],
    "van": 18
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "ect",
+   "veld": "latest[13]",
+   "titel": "Electrochemotherapy for disseminated superficial metastases from malignant melanoma",
+   "url": "https://doi.org/10.1002/bjs.8749",
+   "niet_in_abstract": [
+    "0.23",
+    "0.38",
+    "85"
+   ],
+   "van": 9
   },
   {
    "soort": "regel_getal",
