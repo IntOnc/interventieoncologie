@@ -2,12 +2,12 @@
  "bijgewerkt": "2026-12-30",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2227,
+  "paren": 2232,
   "nl_en_verschil": 28,
-  "publicaties": 1345,
-  "getallen_samenvatting": 14366,
-  "niet_herleid_samenvatting": 933,
-  "zonder_abstract": 108,
+  "publicaties": 1350,
+  "getallen_samenvatting": 14376,
+  "niet_herleid_samenvatting": 935,
+  "zonder_abstract": 112,
   "regels": 219,
   "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
@@ -3844,6 +3844,18 @@
     "0014"
    ],
    "van": 21
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "gastrostomie",
+   "veld": "latest[5]",
+   "titel": "Percutaneous Gastrostomy with Fluoroscopic Guidance: Single-Center Experience in 500 Conse",
+   "url": "https://doi.org/10.1148/radiology.210.3.r99mr40651",
+   "niet_in_abstract": [
+    "500",
+    "508"
+   ],
+   "van": 10
   },
   {
    "soort": "regel_zonder_bron",

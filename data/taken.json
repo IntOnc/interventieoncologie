@@ -2,15 +2,15 @@
  "bijgewerkt": "2026-12-30",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 258,
+  "totaal": 250,
   "per_prioriteit": {
    "1": 2,
-   "2": 173,
-   "3": 83
+   "2": 170,
+   "3": 78
   },
   "per_soort": {
    "nieuwe_publicatie": 4,
-   "getal_herleiden": 70,
+   "getal_herleiden": 62,
    "kandidaat": 149,
    "nl_en_verschil": 3,
    "belasting_invullen": 21,
@@ -49,26 +49,6 @@
     "Lenvatinib plus hepatic arterial infusion chemotherapy of oxaliplatin,"
    ],
    "lijkt_op": null
-  },
-  {
-   "id": "ea3b76f9b4",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bc-lever",
-   "wat": "Resultaatregel: ['10.2', '7'] staat niet in het abstract van 'Intra-arterial Mitomycin C infusion in a large cohort of advanced liver metastatic breast '. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.1007/s10549-019-05254-4",
-   "uitkomst": "bf25a049b7"
-  },
-  {
-   "id": "21a3008d57",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "bot-ablatie",
-   "wat": "Resultaatregel: ['65'] staat niet in het abstract van 'Cryoablation of Bone Metastases from Renal Cell Carcinoma for Local Tumor Control'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.2106/jbjs.16.01182",
-   "uitkomst": "13164f232f"
   },
   {
    "id": "23d0f1fb76",
@@ -119,16 +99,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1017/S1478951519000051",
    "uitkomst": "257858742f"
-  },
-  {
-   "id": "4a473bf8a6",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "gastrostomie",
-   "wat": "Resultaatregel: ['94.8'] staat niet in het abstract van 'Palliative gastrostomy in the setting of voluminous ascites'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1089/jpm.2013.0397",
-   "uitkomst": "33745673cd"
   },
   {
    "id": "54f7a8e976",
@@ -1683,15 +1653,6 @@
    "veld": "results[2]"
   },
   {
-   "id": "64fc96084a",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bc-lever",
-   "wat": "Samenvatting van 'Transarterial chemoembolisation (TACE) with gemcitabine: phase II study in patients with l': ['13', '18.5', '208', '43'] (van 10) niet in het abstract.",
-   "veld": "core[3]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24055389/"
-  },
-  {
    "id": "3ced4c4529",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1737,42 +1698,6 @@
    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2"
   },
   {
-   "id": "5ef679f5fc",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-ablatie",
-   "wat": "Samenvatting van 'Percutaneous Ablation versus Radiotherapy for Pain Related to Bone and Soft Tissue Maligna': ['0.11', '0019', '0046'] (van 20) niet in het abstract.",
-   "veld": "latest[8]",
-   "url": "https://doi.org/10.1016/j.jvir.2025.01.045"
-  },
-  {
-   "id": "377d7d2979",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-ablatie",
-   "wat": "Samenvatting van 'Complications Following Percutaneous Image-guided Radiofrequency Ablation of Bone Tumors: ': ['0.02', '0.03'] (van 17) niet in het abstract.",
-   "veld": "latest[9]",
-   "url": "https://doi.org/10.1148/radiol.2020191905"
-  },
-  {
-   "id": "30f0134ab2",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-consolidatie",
-   "wat": "Samenvatting van 'Percutaneous Cementation for Improvement of Pain and Function for Osteolytic Pelvic Metast': ['12', '14'] (van 17) niet in het abstract.",
-   "veld": "latest[8]",
-   "url": "https://doi.org/10.5435/jaaos-d-23-00969"
-  },
-  {
-   "id": "a693453f2d",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "bot-consolidatie",
-   "wat": "Samenvatting van 'Cementoplasty of metastases of the proximal femur: is it a safe palliative option?': ['0.0005', '0.0009'] (van 9) niet in het abstract.",
-   "veld": "latest[10]",
-   "url": "https://doi.org/10.1016/j.jvir.2012.06.027"
-  },
-  {
    "id": "088e53d932",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1789,15 +1714,6 @@
    "wat": "Samenvatting van 'DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a': ['0018', '0042', '0047', '0280', '40'] (van 17) niet in het abstract.",
    "veld": "core[13]",
    "url": "https://doi.org/10.3389/fbioe.2022.1112500"
-  },
-  {
-   "id": "b0e6c99f00",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "conduit-enkelj",
-   "wat": "Samenvatting van 'Retrograde transileal conduit stent placement for obstructed uropathy: success of primary ': ['0012', '0022', '0023', '0032'] (van 15) niet in het abstract.",
-   "veld": "core[2]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24698196/"
   },
   {
    "id": "9d1454c149",
@@ -1870,6 +1786,15 @@
    "wat": "Samenvatting van 'A randomized trial comparing percutaneous endoscopic gastrostomy (PEG) and radiologically ': ['12', '13', '14.5', '25', '27', '29', '40', '53', '55'] (van 20) niet in het abstract.",
    "veld": "core[2]",
    "url": "https://journals.sagepub.com/doi/full/10.1177/14574969231156354"
+  },
+  {
+   "id": "b906fd011d",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "gastrostomie",
+   "wat": "Samenvatting van 'Percutaneous Gastrostomy with Fluoroscopic Guidance: Single-Center Experience in 500 Conse': ['500', '508'] (van 10) niet in het abstract.",
+   "veld": "latest[5]",
+   "url": "https://doi.org/10.1148/radiology.210.3.r99mr40651"
   },
   {
    "id": "3edacbcd73",
