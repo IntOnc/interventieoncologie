@@ -429,5 +429,123 @@
    "IHPBA 2026 (doi 10.1016/j.hpb.2026.08.2009): uitgeverspagina en PubMed via WebFetch niet bereikbaar; gl_kort hcc-ablatie ('resectie eerste keus ... tot 3 laesies van ≤3 cm') niet gecontroleerd, opvallende formulering, nalezen in volgende steekproef",
    "neurolyse: Matsumoto et al., Abdom Radiol 2022 (systematische review met pooling) heeft bewijskracht null"
   ]
+ },
+ {
+  "datum": "2026-12-30",
+  "items": [
+   {
+    "kaart": "bc-lever",
+    "veld": "bl (Zou, mediane overleving 65,5 tegen 40,4 maanden)",
+    "bron": "doi.org/10.1016/j.breast.2025.103876",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.3348/kjr.2006.7.4.257",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1016/j.ejso.2005.11.003",
+    "oordeel": "klein"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1111/j.1440-1746.2004.03414.x",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "ect",
+    "veld": "results[2] (Ferioli, Russano)",
+    "bron": "doi.org/10.1007/s10585-020-10063-x; link.springer.com/article/10.1007/s10585-025-10350-5",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "latest samenvatting",
+    "bron": "doi.org/10.3348/kjr.2006.7.4.257",
+    "oordeel": "klein"
+   },
+   {
+    "kaart": "crc-tare",
+    "veld": "latest samenvatting",
+    "bron": "doi.org/10.1007/s00270-011-0234-7",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "thyroid-ablatie",
+    "veld": "gl_kort",
+    "bron": "etj.bioscientifica.com/view/journals/etj/10/3/etj516469.xml",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tare",
+    "veld": "vgl_res (irplus, TRACE)",
+    "bron": "doi.org/10.1148/radiol.211806",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "effusie-drainage",
+    "veld": "ongoing",
+    "bron": "clinicaltrials.gov/study/nct06184321",
+    "oordeel": "klein"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "gezien.json archief (afgewezen)",
+    "bron": "pmid:24019044",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien.json archief (afgewezen)",
+    "bron": "pmid:17416007",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien.json archief (gezien_archief)",
+    "bron": "doi.org/10.1097/01.cad.0000127330.21686.26",
+    "oordeel": "klopt"
+   }
+  ],
+  "gecontroleerd": 13,
+  "klopt": 10,
+  "klein": 3,
+  "inhoudelijk": 0,
+  "niet_te_controleren": 0,
+  "selectie": [
+   {
+    "kaart": "long-ablatie",
+    "selectie": "eerlijk",
+    "wat": "ongunstige vergelijkingen met chirurgie (Wu NCDB HR 1,906; Li meta-analyse HR 1,23 en lokaal recidief 25,4% tegen 5,0%), minder lokale progressie na SBRT en meer heropnames (Uhlig) zichtbaar; PulMiCC in res_noot"
+   },
+   {
+    "kaart": "cca-ablatie",
+    "selectie": "eerlijk",
+    "wat": "SEER-analyse met slechtere overleving na RFA (Xiang) zichtbaar in bl, lim en k; beide gunstige cohorten uit één samenwerkingsverband benoemd in res_noot"
+   },
+   {
+    "kaart": "bc-cryo",
+    "selectie": "eerlijk",
+    "wat": "recidief 18,2% buiten de trialcriteria (Ward), selectie in het gematchte cohort en ontbreken van een RCT zichtbaar in bl, lim, sterk en res_noot"
+   }
+  ],
+  "patroon": "twee kleine fouten in werk van de archiefronde hcc-tace (2004 tot 2006): een niet-significant verschil zonder die vermelding in vgl_res en een onvolledig weergegeven multivariate analyse; geen inhoudelijke fout, geen aanpassing van de werkwijze",
+  "aanpassingen": [
+   "hcc-tace: vgl_res TACO tegen TACP, respons evenmin significant (nl+en)",
+   "hcc-tace: samenvatting Korean J Radiol 2006 met multivariate uitkomst en extra collateralen bij herhaalde TACE (nl+en)",
+   "effusie-drainage: registratie-update NCT06184321 naar 17 december 2026 (nl+en)",
+   "bc-lever: samenvatting Zou et al. 2025 aangevuld met p-waarden, de niet-significante subgroep >3 cm of >3 laesies (HR 0,67; p=0,084) en een kanttekening (nl+en; buiten de steekproef gevonden)"
+  ],
+  "signalen": [
+   "ClinicalTrials.gov weigert WebFetch (robots); opzet van NCT06184321 alleen tegen trials.json gecontroleerd (status, inclusie, fase, einddatum)",
+   "ETA/CIRSE 2021: aanbevelingen letterlijk nagelezen, maar de tabel met graden van aanbeveling werd niet weergegeven; 'zwakke aanbeveling, matige bewijskracht' niet nagelezen",
+   "ect: eerste auteur Russano niet op het record gecontroleerd (Springer en PubMed gaven geen auteurslijst; geen auteurs in content.json)",
+   "bc-lever bl: getallen kloppen, maar de tweede alinea leunt op één retrospectief cohort; de zin noemt dat selectie kan meespelen"
+  ]
  }
 ]
