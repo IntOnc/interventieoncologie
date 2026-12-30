@@ -2,16 +2,17 @@
  "bijgewerkt": "2026-12-30",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 250,
+  "totaal": 255,
   "per_prioriteit": {
-   "1": 2,
+   "1": 5,
    "2": 170,
-   "3": 78
+   "3": 80
   },
   "per_soort": {
-   "nieuwe_publicatie": 4,
-   "getal_herleiden": 62,
+   "trial_resultaat": 5,
+   "getal_herleiden": 64,
    "kandidaat": 149,
+   "nieuwe_publicatie": 2,
    "nl_en_verschil": 3,
    "belasting_invullen": 21,
    "bron_koppelen": 7,
@@ -21,34 +22,49 @@
  },
  "taken": [
   {
-   "id": "777e8eec88",
+   "id": "4b14d93940",
    "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "adrenal-ablatie",
-   "wat": "Local Control and Major Complications After Adrenalectomy, Stereotactic Radiotherapy and Percutaneous Thermal Ablation for Adrenal Metastases: A Systematic Review With Modality-Specific Meta-Analyses. (Cureus): citeert 10 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.7759/cureus.121725",
-   "raakt": [
-    "Local Control and Survival after Image-Guided Percutaneous Ablation of",
-    "Unresectable Adrenal Metastases: Clinical Outcomes of Radiofrequency A",
-    "Percutaneous Image-guided Adrenal Cryoablation: Procedural Considerati",
-    "Percutaneous cryoablation of adrenal metastases: technical feasibility",
-    "Treatment outcomes of percutaneous radiofrequency ablation versus adre"
-   ],
-   "lijkt_op": null
+   "soort": "trial_resultaat",
+   "kaart": "bc-lever",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Early adoption of image-guided histotripsy therapy in interventional oncology: challenges and opportunities in the United Kingdom",
+   "nct": "NCT06486454",
+   "doi": "10.1093/bjr/tqag047"
   },
   {
-   "id": "28f93bb43a",
+   "id": "c5bae63432",
    "prioriteit": 1,
-   "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Comparative efficacy of lenvatinib-based combination therapies in patients with BCLC stage C hepatocellular carcinoma: a network meta-analysis. (Front Oncol): citeert 3 publicaties van de site, gerandomiseerd of meta-analyse.",
-   "doi": "10.3389/fonc.2026.2011653",
-   "raakt": [
-    "Lenvatinib Combined With Transarterial Chemoembolization as First-Line",
-    "Locoregional Therapies for Hepatocellular Carcinoma: A Systematic Revi",
-    "Lenvatinib plus hepatic arterial infusion chemotherapy of oxaliplatin,"
-   ],
-   "lijkt_op": null
+   "soort": "trial_resultaat",
+   "kaart": "crc-ablatie",
+   "wat": "NCT04081168 (COLLISION-XL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Treatment of oligometastatic disease in colorectal cancer: from molecular biology to multimodal strategies",
+   "nct": "NCT04081168",
+   "doi": "10.3389/or.2026.1932297"
+  },
+  {
+   "id": "4b3b56dcf7",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "histotripsie",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Early adoption of image-guided histotripsy therapy in interventional oncology: challenges and opportunities in the United Kingdom",
+   "nct": "NCT06486454",
+   "doi": "10.1093/bjr/tqag047"
+  },
+  {
+   "id": "049ecbe2d2",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Treatment patterns and outcomes in US patients with unresectable HCC treated with embolization",
+   "nct": "NCT03778957",
+   "doi": "10.1080/20450923.2026.2736861"
+  },
+  {
+   "id": "0b620d2d6a",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "rcc-ablatie",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy for renal cell carcinoma: from animal studies to clinical application",
+   "nct": "NCT05820087",
+   "doi": "10.1080/02656736.2026.2685123"
   },
   {
    "id": "23d0f1fb76",
@@ -1416,12 +1432,12 @@
    }
   },
   {
-   "id": "90ed5e4ed1",
+   "id": "c7c6665c1b",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
-   "kaart": "prostaat-ablatie",
-   "wat": "Patient-reported quality of life after proton beam therapy with or without short-term androgen deprivation in intermediate-risk prostate cancer: results from the PCG GU003 randomized trial. (Clin Transl Radiat Oncol): gerandomiseerd of meta-analyse.",
-   "doi": "10.1016/j.ctro.2026.101385",
+   "kaart": "bc-cryo",
+   "wat": "Patient-reported Outcomes After Cryoablation vs. Lumpectomy for Early Luminal A Breast Cancer: A Prospective Study. (In Vivo): gerandomiseerd of meta-analyse.",
+   "doi": "10.21873/invivo.14577",
    "raakt": [],
    "lijkt_op": null
   },
@@ -1653,6 +1669,15 @@
    "veld": "results[2]"
   },
   {
+   "id": "37fb89f15e",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "bc-lever",
+   "wat": "Samenvatting van 'Long-term outcomes and prognostic analysis of percutaneous radiofrequency ablation in live': ['0017', '35'] (van 21) niet in het abstract.",
+   "veld": "latest[17]",
+   "url": "https://doi.org/10.1080/02656736.2018.1488279"
+  },
+  {
    "id": "3ced4c4529",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1849,6 +1874,15 @@
    "wat": "Samenvatting van 'Ionic versus nonionic contrast media solvents used with an epirubicin-based agent for tran': ['0.02', '0.94', '197', '37', '48'] (van 16) niet in het abstract.",
    "veld": "latest[152]",
    "url": "https://doi.org/10.1016/j.jvir.2007.10.021"
+  },
+  {
+   "id": "cf4d981cdc",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Long-term oral branched chain amino acids in patients undergoing chemoembolization for hep': ['41', '84'] (van 12) niet in het abstract.",
+   "veld": "latest[156]",
+   "url": "https://doi.org/10.1111/j.1365-2036.2004.01920.x"
   },
   {
    "id": "a75c3cf835",
