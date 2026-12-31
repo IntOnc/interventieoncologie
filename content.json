@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-12-30",
+ "bijgewerkt": "2026-12-31",
  "site": {
   "nl": {
    "h1": "Evidence in oncologische interventieradiologie",
@@ -18243,6 +18243,34 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Chemoembolization of hepatocellular carcinoma: results of a metaanalysis.",
+      "American Journal of Clinical Oncology · 2003",
+      "https://doi.org/10.1097/01.coc.0000020588.20717.bb",
+      "<b>Opzet:</b> meta-analyse (Peto-methode, intention-to-treat) van gerandomiseerde trials die TACE vergelijken met ondersteunende zorg bij niet-resectabel HCC; MEDLARS-zoekopdracht 1970 tot 2002; van 1.100 treffers voldeden vier trials aan de inclusiecriteria, samen 268 patiënten; primair eindpunt het aandeel patiënten in leven na 3 en 6 maanden. <b>Resultaten:</b> de odds ratio voor overleving na 3 maanden was 1,31 (95%-BI 0,66 tot 2,58) en na 6 maanden 0,91 (95%-BI 0,49 tot 1,68); beide niet significant, dus geen overlevingsvoordeel van embolisatie tegenover ondersteunende zorg. <b>Betekenis:</b> een negatieve poolinganalyse, in tegenspraak met de meta-analyse in Hepatology 2003 en de Lancet-trial uit 2002 elders op deze pagina. De auteurs noemen de gegevens uit de trials van slechte kwaliteit en de aantallen te klein voor een betrouwbare conclusie; de eindpunten na 3 en 6 maanden zijn bovendien kort voor een effect op overleving. ",
+      200308,
+      "Geschwind et al.",
+      {
+       "d": "meta_rct",
+       "n": 268,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Therapeutic efficacy of transcatheter arterial chemoembolization as compared with hepatic resection in hepatocellular carcinoma patients with compensated liver function in a hepatitis B virus-endemic area: a prospective cohort study.",
+      "Journal of Clinical Oncology · 2002",
+      "https://doi.org/10.1200/jco.2002.02.013",
+      "<b>Opzet:</b> prospectief cohort in een HBV-endemisch gebied (inclusie januari 1993 tot december 1994) bij 182 patiënten met operabel HCC (Child-Pugh A, UICC T1-3N0M0): na een eerste TACE met lipiodol-CT kregen 91 patiënten een resectie en 91, die de operatie weigerden, herhaalde TACE; gestratificeerd naar tumorstadium (UICC en CLIP) en lipiodolretentie; mediane follow-up 83 maanden. <b>Resultaten:</b> op 31 december 2000 waren 48 patiënten uit de resectiegroep en 68 uit de TACE-groep overleden. De overleving was na resectie significant hoger bij UICC T1-2N0M0 (p=0,0058) en CLIP 0 (p=0,0027), maar niet bij UICC T3N0M0 (p=0,7512) of CLIP 1-2 (p=0,5366); bij UICC T1-2N0M0 met compacte lipiodolretentie was het verschil niet significant (p=0,0596). <b>Betekenis:</b> resectie gaf bij vroeg HCC een betere overleving; TACE gaf bij uitgebreidere tumoren en goede leverfunctie een vergelijkbare overleving. Niet gerandomiseerd: de TACE-groep bestond uit patiënten die de operatie weigerden, de stratificatie corrigeert niet voor alle verschillen, hazard ratio's en percentages ontbreken in het abstract en de subgroepanalyses zijn niet gecorrigeerd voor meervoudig toetsen.",
+      200211,
+      "Lee et al.",
+      {
+       "d": "prosp",
+       "n": 182,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -18441,7 +18469,9 @@
      "doi.org/10.1016/j.ejso.2005.11.003": "Gevorderd HCC (RCT fase II, 74 patiënten): totale overleving 60 tegen 69 weken met zetmeelmicrosferen tegen perfusie zonder embolisatie (niet significant); partiële respons 26% tegen 9%, evenmin significant.",
      "doi.org/10.1111/j.1440-1746.2004.03414.x": "HCC met complete necrose na TACE (RCT, 68 patiënten): recidief na 24 maanden 66% met extra angiografie en chemo-embolisatie tegen 67% met alleen CT-controle (p=0,92); 79% bijwerkingen in de interventiegroep.",
      "doi.org/10.3348/kjr.2006.7.4.257": "HCC (prospectieve serie, 479 patiënten): extrahepatische collateralen bij 17% bij de eerste presentatie; vaker bij tumoren van 5 cm of groter (p<0,01).",
-     "doi.org/10.1111/j.1365-2036.2004.01920.x": "HCC met TACE (RCT, 84 patiënten): morbiditeit 17,1% met vertakte-ketenaminozuren tegen 37,2% zonder (p=0,039); geen verschil in overleving."
+     "doi.org/10.1111/j.1365-2036.2004.01920.x": "HCC met TACE (RCT, 84 patiënten): morbiditeit 17,1% met vertakte-ketenaminozuren tegen 37,2% zonder (p=0,039); geen verschil in overleving.",
+     "doi.org/10.1097/01.coc.0000020588.20717.bb": "Meta-analyse van vier RCT's (268 patiënten): geen verschil in overleving na 3 en 6 maanden (OR 1,31 en 0,91; beide niet significant); auteurs noemen de trialdata van slechte kwaliteit.",
+     "doi.org/10.1200/jco.2002.02.013": "Prospectief cohort (182 patiënten, Child-Pugh A): resectie beter bij UICC T1-2 (p=0,0058) en CLIP 0 (p=0,0027); geen verschil bij UICC T3 (p=0,7512) of CLIP 1-2 (p=0,5366); niet gerandomiseerd."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -18467,12 +18497,12 @@
       "vgl_sam": {
        "tace|conservatief": {
         "k": "<span class=\"irplus\">Langere overleving</span> dan symptomatische behandeling in een kleine RCT; de FFCD 9402-trial, met tamoxifen als controle, vond geen verschil.",
-        "o": "Na 2 jaar 63% tegen 27% (HR 0,47; p=0,025; Llovet et al., Lancet 2002); in de Cochrane-meta-analyse van negen RCT's (645 patiënten) bij de trials met laag risico op selectiebias HR 0,88 (95%-BI 0,71 tot 1,10; Oliveri et al., Cochrane Database Syst Rev 2011). In FFCD 9402 (138 patiënten, tamoxifen als controle) was de 2-jaarsoverleving 25% met TACE tegen 22% (p=0,68; Doffoël et al., Eur J Cancer 2008).",
+        "o": "Na 2 jaar 63% tegen 27% (HR 0,47; p=0,025; Llovet et al., Lancet 2002); in de Cochrane-meta-analyse van negen RCT's (645 patiënten) bij de trials met laag risico op selectiebias HR 0,88 (95%-BI 0,71 tot 1,10; Oliveri et al., Cochrane Database Syst Rev 2011). In FFCD 9402 (138 patiënten, tamoxifen als controle) was de 2-jaarsoverleving 25% met TACE tegen 22% (p=0,68; Doffoël et al., Eur J Cancer 2008). Een eerdere meta-analyse van vier RCT's (268 patiënten) vond geen verschil in overleving na 3 en 6 maanden (OR 1,31 en 0,91; Geschwind et al., Am J Clin Oncol 2003).",
         "n": "Eén kleine RCT (112 patiënten), vroegtijdig gestopt, met streng geselecteerde patiënten. De Cochrane-review vond geen vaststaand bewijs vóór of tegen TACE of TAE: alle negen trials hadden risico's op bias en drie werden vroegtijdig gestopt."
        },
        "tace|chirurgie": {
         "k": "Langere overleving na resectie dan na TACE bij BCLC B en bij hooguit drie haarden, in één RCT en in niet-gerandomiseerde studies.",
-        "o": "Gerandomiseerd, buiten de Milaan-criteria: 3-jaarsoverleving 51,5% na resectie tegen 18,1% na TACE (HR 0,434; Yin et al., J Hepatol 2014); HR 0,52 over negen studies (3355 patiënten; I² 79%), in vijf gematchte studies HR 0,45 (Bogdanovic et al., Int J Surg 2023); bij hooguit drie haarden en Child-Pugh A 5-jaarsoverleving 60,0% tegen 41,6% in 1089 gematchte paren (Fukami et al., Ann Surg 2020); bij BCLC B retrospectief 3-jaarsoverleving 59% tegen 29% (257 tegen 135 patiënten; p<0,001; vergelijkbaar in een propensity-scoremodel; Zhong et al., PLoS One 2013).",
+        "o": "Gerandomiseerd, buiten de Milaan-criteria: 3-jaarsoverleving 51,5% na resectie tegen 18,1% na TACE (HR 0,434; Yin et al., J Hepatol 2014); HR 0,52 over negen studies (3355 patiënten; I² 79%), in vijf gematchte studies HR 0,45 (Bogdanovic et al., Int J Surg 2023); bij hooguit drie haarden en Child-Pugh A 5-jaarsoverleving 60,0% tegen 41,6% in 1089 gematchte paren (Fukami et al., Ann Surg 2020); bij BCLC B retrospectief 3-jaarsoverleving 59% tegen 29% (257 tegen 135 patiënten; p<0,001; vergelijkbaar in een propensity-scoremodel; Zhong et al., PLoS One 2013); in een prospectief cohort (182 patiënten met operabel HCC; de TACE-groep weigerde operatie) was resectie beter bij UICC T1-2 (p=0,0058) maar was de overleving gelijk bij UICC T3 (p=0,7512; Lee et al., J Clin Oncol 2002).",
         "n": "Eén RCT uit één Chinees centrum (173 resectabele patiënten, conventionele TACE); in de niet-gerandomiseerde studies kreeg resectie vermoedelijk de fittere patiënten.",
         "b": "Sterfte binnen 90 dagen gelijk: 3,7% na resectie tegen 3,4% na TACE (zeven studies, 1730 patiënten; Labgaa et al., Liver Cancer 2020); complicaties wel vaker na resectie dan na TACE (28% tegen 18,5%; p=0,04; Zhong et al., PLoS One 2013)."
        },
@@ -18756,7 +18786,9 @@
      "doi.org/10.1016/j.ejso.2005.11.003": "gev",
      "doi.org/10.1111/j.1440-1746.2004.03414.x": "alg",
      "doi.org/10.3348/kjr.2006.7.4.257": "alg",
-     "doi.org/10.1111/j.1365-2036.2004.01920.x": "alg"
+     "doi.org/10.1111/j.1365-2036.2004.01920.x": "alg",
+     "doi.org/10.1097/01.coc.0000020588.20717.bb": "b",
+     "doi.org/10.1200/jco.2002.02.013": "b"
     }
    },
    "en": {
@@ -21215,6 +21247,34 @@
        "cmp": 1,
        "t": "C"
       }
+     ],
+     [
+      "Chemoembolization of hepatocellular carcinoma: results of a metaanalysis.",
+      "American Journal of Clinical Oncology · 2003",
+      "https://doi.org/10.1097/01.coc.0000020588.20717.bb",
+      "<b>Design:</b> meta-analysis (Peto method, intention to treat) of randomised trials comparing TACE with supportive care in unresectable HCC; MEDLARS search 1970 to 2002; of 1,100 citations four trials met the inclusion criteria, 268 patients in total; primary outcome the proportion of patients alive at 3 and 6 months. <b>Results:</b> the odds ratio for survival at 3 months was 1.31 (95% CI 0.66 to 2.58) and at 6 months 0.91 (95% CI 0.49 to 1.68); both not significant, so no survival advantage of embolisation over supportive care. <b>Meaning:</b> a negative pooled analysis, contradicting the 2003 meta-analysis in Hepatology and the 2002 Lancet trial elsewhere on this page. The authors call the trial data of poor quality and the numbers too small for a reliable conclusion; the 3 and 6 month end points are also short for an effect on survival. ",
+      200308,
+      "Geschwind et al.",
+      {
+       "d": "meta_rct",
+       "n": 268,
+       "cmp": 1,
+       "t": "C"
+      }
+     ],
+     [
+      "Therapeutic efficacy of transcatheter arterial chemoembolization as compared with hepatic resection in hepatocellular carcinoma patients with compensated liver function in a hepatitis B virus-endemic area: a prospective cohort study.",
+      "Journal of Clinical Oncology · 2002",
+      "https://doi.org/10.1200/jco.2002.02.013",
+      "<b>Design:</b> prospective cohort in a hepatitis B endemic area (enrolment January 1993 to December 1994) of 182 patients with operable HCC (Child-Pugh A, UICC T1-3N0M0): after an initial TACE with lipiodol CT, 91 patients underwent resection and 91, who refused surgery, received repeated TACE; stratified by tumour stage (UICC and CLIP) and lipiodol retention pattern; median follow-up 83 months. <b>Results:</b> on 31 December 2000, 48 patients in the resection group and 68 in the TACE group had died. Survival was significantly higher after resection in UICC T1-2N0M0 (p=0.0058) and CLIP 0 (p=0.0027), but not in UICC T3N0M0 (p=0.7512) or CLIP 1-2 (p=0.5366); in UICC T1-2N0M0 with compact lipiodol retention the difference was not significant (p=0.0596). <b>Meaning:</b> resection gave better survival in early HCC; TACE gave comparable survival in more extensive tumours with good liver function. Not randomised: the TACE group consisted of patients who refused surgery, stratification does not correct for all differences, hazard ratios and percentages are not in the abstract and the subgroup analyses are not corrected for multiple testing.",
+      200211,
+      "Lee et al.",
+      {
+       "d": "prosp",
+       "n": 182,
+       "cmp": 1,
+       "t": "A"
+      }
      ]
     ],
     "ongoing": [
@@ -21413,7 +21473,9 @@
      "doi.org/10.1016/j.ejso.2005.11.003": "Advanced HCC (phase II RCT, 74 patients): overall survival 60 versus 69 weeks with starch microspheres versus perfusion without embolisation (not significant); partial response 26% versus 9%, also not significant.",
      "doi.org/10.1111/j.1440-1746.2004.03414.x": "HCC with complete necrosis after TACE (RCT, 68 patients): recurrence at 24 months 66% with additional angiography and chemoembolisation versus 67% with CT follow-up alone (p=0.92); 79% adverse reactions in the intervention group.",
      "doi.org/10.3348/kjr.2006.7.4.257": "HCC (prospective series, 479 patients): extrahepatic collaterals in 17% at initial presentation; more often in tumours of 5 cm or more (p<0.01).",
-     "doi.org/10.1111/j.1365-2036.2004.01920.x": "HCC with TACE (RCT, 84 patients): morbidity 17.1% with branched chain amino acids versus 37.2% without (p=0.039); no difference in survival."
+     "doi.org/10.1111/j.1365-2036.2004.01920.x": "HCC with TACE (RCT, 84 patients): morbidity 17.1% with branched chain amino acids versus 37.2% without (p=0.039); no difference in survival.",
+     "doi.org/10.1097/01.coc.0000020588.20717.bb": "Meta-analysis of four RCTs (268 patients): no difference in survival at 3 and 6 months (OR 1.31 and 0.91; both not significant); the authors call the trial data of poor quality.",
+     "doi.org/10.1200/jco.2002.02.013": "Prospective cohort (182 patients, Child-Pugh A): resection better in UICC T1-2 (p=0.0058) and CLIP 0 (p=0.0027); no difference in UICC T3 (p=0.7512) or CLIP 1-2 (p=0.5366); not randomised."
     },
     "lay": 2,
     "naam_kort": "TACE",
@@ -21439,12 +21501,12 @@
       "vgl_sam": {
        "tace|conservatief": {
         "k": "<span class=\"irplus\">Longer survival</span> than symptomatic treatment in a small RCT; the FFCD 9402 trial, with tamoxifen as control, found no difference.",
-        "o": "At 2 years 63% versus 27% (HR 0.47; p=0.025; Llovet et al., Lancet 2002); in the Cochrane meta-analysis of nine RCTs (645 patients) HR 0.88 in the trials with low risk of selection bias (95% CI 0.71 to 1.10; Oliveri et al., Cochrane Database Syst Rev 2011). In FFCD 9402 (138 patients, tamoxifen as control) 2-year survival was 25% with TACE versus 22% (p=0.68; Doffoël et al., Eur J Cancer 2008).",
+        "o": "At 2 years 63% versus 27% (HR 0.47; p=0.025; Llovet et al., Lancet 2002); in the Cochrane meta-analysis of nine RCTs (645 patients) HR 0.88 in the trials with low risk of selection bias (95% CI 0.71 to 1.10; Oliveri et al., Cochrane Database Syst Rev 2011). In FFCD 9402 (138 patients, tamoxifen as control) 2-year survival was 25% with TACE versus 22% (p=0.68; Doffoël et al., Eur J Cancer 2008). An earlier meta-analysis of four RCTs (268 patients) found no difference in survival at 3 and 6 months (OR 1.31 and 0.91; Geschwind et al., Am J Clin Oncol 2003).",
         "n": "One small RCT (112 patients), stopped early, in stringently selected patients. The Cochrane review found no firm evidence for or against TACE or TAE: all nine trials carried risks of bias and three were stopped early."
        },
        "tace|chirurgie": {
         "k": "Longer survival after resection than after TACE in BCLC B and with up to three tumours, in one RCT and in non-randomised studies.",
-        "o": "Randomised, beyond the Milan criteria: 3-year survival 51.5% after resection versus 18.1% after TACE (HR 0.434; Yin et al., J Hepatol 2014); HR 0.52 across nine studies (3355 patients; I² 79%), in five matched studies HR 0.45 (Bogdanovic et al., Int J Surg 2023); with up to three tumours and Child-Pugh A 5-year survival 60.0% versus 41.6% in 1089 matched pairs (Fukami et al., Ann Surg 2020); in BCLC B retrospectively 3-year survival 59% versus 29% (257 versus 135 patients; p<0.001; similar in a propensity score model; Zhong et al., PLoS One 2013).",
+        "o": "Randomised, beyond the Milan criteria: 3-year survival 51.5% after resection versus 18.1% after TACE (HR 0.434; Yin et al., J Hepatol 2014); HR 0.52 across nine studies (3355 patients; I² 79%), in five matched studies HR 0.45 (Bogdanovic et al., Int J Surg 2023); with up to three tumours and Child-Pugh A 5-year survival 60.0% versus 41.6% in 1089 matched pairs (Fukami et al., Ann Surg 2020); in BCLC B retrospectively 3-year survival 59% versus 29% (257 versus 135 patients; p<0.001; similar in a propensity score model; Zhong et al., PLoS One 2013); in a prospective cohort (182 patients with operable HCC; the TACE group refused surgery) resection was better in UICC T1-2 (p=0.0058) but survival was similar in UICC T3 (p=0.7512; Lee et al., J Clin Oncol 2002).",
         "n": "One RCT from a single Chinese centre (173 resectable patients, conventional TACE); in the non-randomised studies resection probably went to fitter patients.",
         "b": "Mortality within 90 days similar: 3.7% after resection versus 3.4% after TACE (seven studies, 1730 patients; Labgaa et al., Liver Cancer 2020); complications more frequent after resection than after TACE (28% versus 18.5%; p=0.04; Zhong et al., PLoS One 2013)."
        },
@@ -21728,7 +21790,9 @@
      "doi.org/10.1016/j.ejso.2005.11.003": "gev",
      "doi.org/10.1111/j.1440-1746.2004.03414.x": "alg",
      "doi.org/10.3348/kjr.2006.7.4.257": "alg",
-     "doi.org/10.1111/j.1365-2036.2004.01920.x": "alg"
+     "doi.org/10.1111/j.1365-2036.2004.01920.x": "alg",
+     "doi.org/10.1097/01.coc.0000020588.20717.bb": "b",
+     "doi.org/10.1200/jco.2002.02.013": "b"
     }
    }
   },
