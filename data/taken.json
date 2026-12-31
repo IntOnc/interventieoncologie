@@ -2,13 +2,13 @@
  "bijgewerkt": "2026-12-31",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 246,
+  "totaal": 234,
   "per_prioriteit": {
-   "2": 165,
-   "3": 81
+   "2": 158,
+   "3": 76
   },
   "per_soort": {
-   "getal_herleiden": 65,
+   "getal_herleiden": 53,
    "kandidaat": 149,
    "belasting_invullen": 21,
    "bron_koppelen": 7,
@@ -26,16 +26,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1148/radiol.2020191905",
    "uitkomst": "cd9e93f0ad"
-  },
-  {
-   "id": "9fa632fc02",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "cca-arterieel",
-   "wat": "Resultaatregel: ['0042', '13.5', '14.2', '29.4', '31', '40', '51.2'] staat niet in het abstract van 'DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.3389/fbioe.2022.1112500",
-   "uitkomst": "d245fb5e50"
   },
   {
    "id": "85fefcb845",
@@ -68,46 +58,6 @@
    "uitkomst": "257858742f"
   },
   {
-   "id": "54f7a8e976",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel: ['0.9'] staat niet in het abstract van 'Overall survival after transarterial lipiodol infusion chemotherapy with or without emboli'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[2]",
-   "url": "https://doi.org/10.2214/ajr.09.3308",
-   "uitkomst": "197a0cec59"
-  },
-  {
-   "id": "a4c59b84a5",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tace",
-   "wat": "Resultaatregel: ['47', '59.4'] staat niet in het abstract van 'Segmental versus subsegmental transarterial chemoembolization (TACE) for small (< 3 cm) he'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1007/s11547-025-02167-9",
-   "uitkomst": "c138b4b05f"
-  },
-  {
-   "id": "f2042e9b0d",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['335', '6.7', '97.4'] staat niet in het abstract van 'Percutaneous sclerotherapy with OK-432 for lymphocele after pelvic or para-aortic lymphade'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[1]",
-   "url": "https://doi.org/10.1186/s42155-022-00332-z",
-   "uitkomst": "b9bc7765b5"
-  },
-  {
-   "id": "847c5d40c8",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "lymfocele",
-   "wat": "Resultaatregel: ['10', '12.2', '16', '26'] staat niet in het abstract van 'A comparison of lymphatic embolization and sclerotherapy in the management of iatrogenic a'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[4]",
-   "url": "https://doi.org/10.4274/dir.2023.232135",
-   "uitkomst": "5eb3ef909a"
-  },
-  {
    "id": "f49ddc1980",
    "prioriteit": 2,
    "soort": "getal_herleiden",
@@ -116,16 +66,6 @@
    "veld": "results[5]",
    "url": "https://doi.org/10.1016/j.ctro.2025.101097",
    "uitkomst": "0b75df60d0"
-  },
-  {
-   "id": "fd0824f74b",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "tumorbloeding",
-   "wat": "Resultaatregel: ['11.1', '126', '13.9', '25.4', '58', '60', '77', '97.6', '98.4'] staat niet in het abstract van 'The efficacy, safety, and related factors of bronchial artery embolization for hemoptysis:'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[0]",
-   "url": "https://doi.org/10.21037/cdt-24-157",
-   "uitkomst": "17dbcace4a"
   },
   {
    "id": "e47f31f0bb",
@@ -166,16 +106,6 @@
    "veld": "results[0]",
    "url": "https://doi.org/10.1016/j.spinee.2015.11.033",
    "uitkomst": "4dfaa1a649"
-  },
-  {
-   "id": "37055a4ec3",
-   "prioriteit": 2,
-   "soort": "getal_herleiden",
-   "kaart": "vertebroplastiek",
-   "wat": "Resultaatregel: ['3.41'] staat niet in het abstract van 'Safety and efficacy of percutaneous vertebroplasty in malignancy: a systematic review'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
-   "veld": "results[3]",
-   "url": "https://doi.org/10.1016/j.crad.2010.09.011",
-   "uitkomst": "fa879ebe8c"
   },
   {
    "id": "95f55eab86",
@@ -1636,24 +1566,6 @@
    "url": "https://link.springer.com/article/10.1007/s44343-025-00014-2"
   },
   {
-   "id": "088e53d932",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-arterieel",
-   "wat": "Samenvatting van 'Yttrium-90 Radioembolization Is Cost Effective in Intrahepatic Cholangiocarcinoma: A SEER ': ['0.02', '0029'] (van 18) niet in het abstract.",
-   "veld": "core[12]",
-   "url": "https://doi.org/10.1016/j.jvir.2018.07.033"
-  },
-  {
-   "id": "829d278bb3",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "cca-arterieel",
-   "wat": "Samenvatting van 'DEB-TACE with irinotecan versus C-TACE for unresectable intrahepatic cholangiocarcinoma: a': ['0018', '0042', '0047', '0280', '40'] (van 17) niet in het abstract.",
-   "veld": "core[13]",
-   "url": "https://doi.org/10.3389/fbioe.2022.1112500"
-  },
-  {
    "id": "9d1454c149",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1690,15 +1602,6 @@
    "url": "https://link.springer.com/article/10.1186/s12957-020-01940-6"
   },
   {
-   "id": "811151d3cc",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "effusie-drainage",
-   "wat": "Samenvatting van 'Tunneled pleural catheters for treatment of recurrent malignant pleural effusion following': ['11', '21', '27', '57'] (van 18) niet in het abstract.",
-   "veld": "core[11]",
-   "url": "https://doi.org/10.1016/j.jvir.2010.01.021"
-  },
-  {
    "id": "5c6db7b7aa",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1706,15 +1609,6 @@
    "wat": "Samenvatting van 'Risk factors associated with complications of palliative drainage of ascites with tunneled': ['1.8', '100', '2.2', '21.1', '26.6', '36.4', '42.1', '43', '43.9', '8.8'] (van 13) niet in het abstract.",
    "veld": "latest[2]",
    "url": "https://journals.sagepub.com/doi/10.1177/17562848241310183"
-  },
-  {
-   "id": "a0e6c4681e",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "effusie-drainage",
-   "wat": "Samenvatting van 'Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus m': ['0.26', '19.6'] (van 16) niet in het abstract.",
-   "veld": "latest[6]",
-   "url": "https://doi.org/10.1016/S2213-2600(25)00409-6"
   },
   {
    "id": "100c358ae6",
@@ -1742,15 +1636,6 @@
    "wat": "Samenvatting van 'Randomized, prospective, comparative study on the effects and safety of sorafenib vs. hepa': ['29', '7.2'] (van 16) niet in het abstract.",
    "veld": "latest[1]",
    "url": "https://doi.org/10.1007/s00280-018-3638-0"
-  },
-  {
-   "id": "6d37bce29e",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency Ablation Versus Stereotactic Body Radiotherapy for Recurrent Small Hepatoce': ['0014', '0190', '0830'] (van 21) niet in het abstract.",
-   "veld": "core[9]",
-   "url": "https://doi.org/10.1200/JCO-24-01532"
   },
   {
    "id": "cc150016b0",
