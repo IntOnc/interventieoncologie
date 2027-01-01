@@ -2,12 +2,12 @@
  "bijgewerkt": "2027-01-01",
  "uitleg": "Automatische zelfcontrole. Een getal dat niet in het abstract staat is niet per se fout (het kan uit de volledige tekst komen), maar moet een keer door een ronde zijn bekeken. Afgehandelde bevindingen staan in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "paren": 2248,
+  "paren": 2250,
   "nl_en_verschil": 28,
-  "publicaties": 1366,
-  "getallen_samenvatting": 14696,
+  "publicaties": 1368,
+  "getallen_samenvatting": 14711,
   "niet_herleid_samenvatting": 951,
-  "zonder_abstract": 106,
+  "zonder_abstract": 107,
   "regels": 219,
   "regels_niet_herleid": 123,
   "regels_bron_onbekend": 11,
@@ -196,7 +196,19 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "net-embolisatie",
-   "veld": "latest[6]",
+   "veld": "latest[0]",
+   "titel": "Long-Term Hepatotoxicity of Yttrium-90 Radioembolization as Treatment of Metastatic Neuroe",
+   "url": "https://doi.org/10.1016/j.jvir.2017.05.011",
+   "niet_in_abstract": [
+    "0.0002",
+    "0023"
+   ],
+   "van": 17
+  },
+  {
+   "soort": "samenvatting_getal",
+   "kaart": "net-embolisatie",
+   "veld": "latest[7]",
    "titel": "Trans-arterial embolization versus chemoembolization for neuroendocrine liver metastases: ",
    "url": "https://pubmed.ncbi.nlm.nih.gov/39271375/",
    "niet_in_abstract": [
@@ -208,7 +220,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "net-embolisatie",
-   "veld": "latest[13]",
+   "veld": "latest[14]",
    "titel": "Surgical liver debulking and bland embolization for controlling liver metastases in patien",
    "url": "https://doi.org/10.1016/j.surg.2026.110594",
    "niet_in_abstract": [
@@ -258,23 +270,17 @@
    "soort": "regel_getal",
    "kaart": "vertebroplastiek",
    "veld": "results[0]",
-   "id": "4dfaa1a649",
-   "bron": "Percutaneous vertebroplasty for patients with metastatic compression fractures of the thor",
-   "url": "https://doi.org/10.1016/j.spinee.2015.11.033",
+   "id": "6b212b1e84",
+   "bron": "Safety, Efficacy, and Adjacent-level Fracture Risk Following Vertebral Augmentation and Ra",
+   "url": "https://doi.org/10.1148/rycan.240122",
    "niet_in_abstract": [
-    "115",
-    "17.73",
     "2.96",
     "33",
-    "34.73",
     "3426",
     "54",
-    "638",
-    "66.02",
     "7.05",
     "7.48",
-    "74.68",
-    "81",
+    "70",
     "83",
     "95"
    ],
@@ -1259,7 +1265,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[1]",
+   "veld": "latest[2]",
    "titel": "Radiation Segmentectomy versus Combined Chemoembolization plus Microwave Ablation: Histopa",
    "url": "https://doi.org/10.1016/j.jvir.2026.108926",
    "niet_in_abstract": [
@@ -1271,7 +1277,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[9]",
+   "veld": "latest[10]",
    "titel": "Microbubble-based Radiosensitization of Hepatocellular Carcinoma: Evaluation of Safety and",
    "url": "https://doi.org/10.1148/radiol.250083",
    "niet_in_abstract": [
@@ -1283,7 +1289,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[11]",
+   "veld": "latest[12]",
    "titel": "Effectiveness and safety of selective internal radiation therapy using yttrium-90 glass mi",
    "url": "https://doi.org/10.1016/j.eclinm.2026.103884",
    "niet_in_abstract": [
@@ -1305,7 +1311,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[36]",
+   "veld": "latest[37]",
    "titel": "Radioembolisation with Y90-resin microspheres followed by nivolumab for advanced hepatocel",
    "url": "https://doi.org/10.1016/S2468-1253(21)00305-8",
    "niet_in_abstract": [
@@ -1319,7 +1325,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[46]",
+   "veld": "latest[47]",
    "titel": "Yttrium-90 radioembolization for intermediate-advanced hepatocellular carcinoma: a phase 2",
    "url": "https://doi.org/10.1002/hep.26014",
    "niet_in_abstract": [
@@ -1331,7 +1337,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[51]",
+   "veld": "latest[52]",
    "titel": "Predictors and outcomes of hepatic decompensation following transarterial locoregional the",
    "url": "https://doi.org/10.1038/s41598-026-54466-4",
    "niet_in_abstract": [
@@ -1343,7 +1349,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[54]",
+   "veld": "latest[55]",
    "titel": "Same-Day versus Multiday Planning/Treatment Radioembolization with Yttrium-90 Resin Micros",
    "url": "https://doi.org/10.1016/j.jvir.2025.08.028",
    "niet_in_abstract": [
@@ -1355,7 +1361,7 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "hcc-tare",
-   "veld": "latest[55]",
+   "veld": "latest[56]",
    "titel": "Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carc",
    "url": "https://doi.org/10.1007/s00259-020-04976-8",
    "niet_in_abstract": [
@@ -2646,11 +2652,9 @@
    "niet_in_abstract": [
     "0.18",
     "0.38",
-    "0.82",
-    "0.98",
-    "39"
+    "0.82"
    ],
-   "van": 13
+   "van": 11
   },
   {
    "soort": "samenvatting_getal",

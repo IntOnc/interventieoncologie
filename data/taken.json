@@ -2,17 +2,17 @@
  "bijgewerkt": "2027-01-01",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 236,
+  "totaal": 226,
   "per_prioriteit": {
    "2": 159,
-   "3": 77
+   "3": 67
   },
   "per_soort": {
-   "getal_herleiden": 54,
+   "getal_herleiden": 48,
    "kandidaat": 149,
    "nieuwe_publicatie": 1,
-   "belasting_invullen": 21,
-   "bron_koppelen": 7,
+   "belasting_invullen": 20,
+   "bron_koppelen": 4,
    "getal_toevoegen": 2,
    "link_kapot": 2
   }
@@ -99,14 +99,14 @@
    "uitkomst": "67f6ddea32"
   },
   {
-   "id": "abc5af5f19",
+   "id": "8052e17c27",
    "prioriteit": 2,
    "soort": "getal_herleiden",
    "kaart": "vertebroplastiek",
-   "wat": "Resultaatregel: ['115', '17.73', '2.96', '33', '34.73', '3426', '54', '638', '66.02', '7.05', '7.48', '74.68', '81', '83', '95'] staat niet in het abstract van 'Percutaneous vertebroplasty for patients with metastatic compression fractures of the thor'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "wat": "Resultaatregel: ['2.96', '33', '3426', '54', '7.05', '7.48', '70', '83', '95'] staat niet in het abstract van 'Safety, Efficacy, and Adjacent-level Fracture Risk Following Vertebral Augmentation and Ra'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
    "veld": "results[0]",
-   "url": "https://doi.org/10.1016/j.spinee.2015.11.033",
-   "uitkomst": "4dfaa1a649"
+   "url": "https://doi.org/10.1148/rycan.240122",
+   "uitkomst": "6b212b1e84"
   },
   {
    "id": "95f55eab86",
@@ -1423,13 +1423,6 @@
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
   },
   {
-   "id": "6bb44bacf9",
-   "prioriteit": 3,
-   "soort": "belasting_invullen",
-   "kaart": "thyroid-ablatie",
-   "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
    "id": "896670221b",
    "prioriteit": 3,
    "soort": "belasting_invullen",
@@ -1488,30 +1481,6 @@
    "kaart": "prostaat-ablatie",
    "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol",
    "veld": "results[3]"
-  },
-  {
-   "id": "56307d0a0f",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "thyroid-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Lokale controle: ziektevrije overleving 95,7% na 8 jaar in een RFA-cohort van 1613 patiënten (JAMA Surg 2024) en 93,9% na 10 jaar bij 179 patiënten (JAMA Otolar",
-   "veld": "results[0]"
-  },
-  {
-   "id": "ce5d691394",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "thyroid-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: T1a tegen T1b: complete verdwijning 99,4% tegen 71,4% (JAMA Otolaryngol Head Neck Surg 2024); in een meta-analyse van 9787 tumoren 89,2% tegen 58,8% (Korean J R",
-   "veld": "results[1]"
-  },
-  {
-   "id": "28e6be82cc",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "thyroid-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Kandidaten voor active surveillance: cumulatieve progressie 3,1% na mediaan 30 maanden bij 100 patiënten, prospectief en zonder controlegroep (Thyroid 2024).",
-   "veld": "results[2]"
   },
   {
    "id": "38e4194fdc",
@@ -1703,42 +1672,6 @@
    "url": "https://doi.org/10.1200/jco.2002.02.013"
   },
   {
-   "id": "a75c3cf835",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Efficacy and safety of selective internal radiotherapy with yttrium-90 resin microspheres ': ['0.18', '0.94', '1.15', '1.41', '459', '9.9'] (van 17) niet in het abstract.",
-   "veld": "core[9]",
-   "url": "https://doi.org/10.1016/S1470-2045(17)30683-6"
-  },
-  {
-   "id": "170a9d016b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Predictors and outcomes of hepatic decompensation following transarterial locoregional the': ['1.11', '312'] (van 20) niet in het abstract.",
-   "veld": "latest[51]",
-   "url": "https://doi.org/10.1038/s41598-026-54466-4"
-  },
-  {
-   "id": "ad9728ae9c",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Same-Day versus Multiday Planning/Treatment Radioembolization with Yttrium-90 Resin Micros': ['0312', '0776'] (van 16) niet in het abstract.",
-   "veld": "latest[54]",
-   "url": "https://doi.org/10.1016/j.jvir.2025.08.028"
-  },
-  {
-   "id": "8f6df98e39",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "hcc-tare",
-   "wat": "Samenvatting van 'Correlation of Y90-absorbed radiation dose to pathological necrosis in hepatocellular carc': ['28', '30', '34'] (van 16) niet in het abstract.",
-   "veld": "latest[55]",
-   "url": "https://doi.org/10.1007/s00259-020-04976-8"
-  },
-  {
    "id": "a2f6cd93a7",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1802,6 +1735,15 @@
    "url": "https://link.springer.com/article/10.1007/s00270-026-04371-0"
   },
   {
+   "id": "c8cc1ae73a",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "net-embolisatie",
+   "wat": "Samenvatting van 'Long-Term Hepatotoxicity of Yttrium-90 Radioembolization as Treatment of Metastatic Neuroe': ['0.0002', '0023'] (van 17) niet in het abstract.",
+   "veld": "latest[0]",
+   "url": "https://doi.org/10.1016/j.jvir.2017.05.011"
+  },
+  {
    "id": "2afbee5c2d",
    "prioriteit": 3,
    "soort": "getal_herleiden",
@@ -1838,31 +1780,13 @@
    "url": "https://doi.org/10.1001/archsurg.141.6.537"
   },
   {
-   "id": "da9586fb42",
+   "id": "87a4f3a5de",
    "prioriteit": 3,
    "soort": "getal_herleiden",
    "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Microwave Ablation for Papillary Thyroid Microcarcinoma with and without US-detected Capsu': ['0.18', '0.38', '0.82', '0.98', '39'] (van 13) niet in het abstract.",
+   "wat": "Samenvatting van 'Microwave Ablation for Papillary Thyroid Microcarcinoma with and without US-detected Capsu': ['0.18', '0.38', '0.82'] (van 11) niet in het abstract.",
    "veld": "core[2]",
    "url": "https://pubs.rsna.org/doi/10.1148/radiol.220661"
-  },
-  {
-   "id": "841b76dd15",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Retrospective multicenter study of thermal ablation outcomes in subcapsular versus intrapa': ['3.36', '95'] (van 19) niet in het abstract.",
-   "veld": "latest[13]",
-   "url": "https://doi.org/10.1080/02656736.2026.2639806"
-  },
-  {
-   "id": "6c1b579245",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "thyroid-ablatie",
-   "wat": "Samenvatting van 'Efficacy and Safety of Thermal Ablation for Treatment of Solitary T1N0M0 Papillary Thyroid': ['0.02', '0.54'] (van 17) niet in het abstract.",
-   "veld": "latest[31]",
-   "url": "https://doi.org/10.1148/radiol.2021202735"
   },
   {
    "id": "8f8b8903d7",
@@ -1899,15 +1823,6 @@
    "wat": "Samenvatting van 'Endovascular Stenting in Superior Vena Cava Syndrome: A Systematic Review and Meta-analysi': ['24', '54'] (van 17) niet in het abstract.",
    "veld": "core[0]",
    "url": "https://link.springer.com/article/10.1007/s00270-022-03178-z"
-  },
-  {
-   "id": "ccf3c29d8b",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "wervel-ablatie",
-   "wat": "Samenvatting van 'Radiofrequency Ablation for the Palliative Treatment of Bone Metastases: Outcomes from the': ['100', '87'] (van 8) niet in het abstract.",
-   "veld": "core[5]",
-   "url": "https://doi.org/10.1016/j.jvir.2020.07.014"
   },
   {
    "id": "d6f498e8eb",
