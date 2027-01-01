@@ -2,14 +2,12 @@
  "bijgewerkt": "2027-01-01",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 244,
+  "totaal": 236,
   "per_prioriteit": {
-   "1": 8,
    "2": 159,
    "3": 77
   },
   "per_soort": {
-   "trial_resultaat": 8,
    "getal_herleiden": 54,
    "kandidaat": 149,
    "nieuwe_publicatie": 1,
@@ -20,78 +18,6 @@
   }
  },
  "taken": [
-  {
-   "id": "b86c68915f",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "bc-lever",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Local Tumor Control of Liver Tumors After Histotripsy: A Preliminary National Multicenter Study",
-   "nct": "NCT06486454",
-   "doi": "10.1200/op-25-00550"
-  },
-  {
-   "id": "a35168e36e",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "crc-ablatie",
-   "wat": "NCT04081168 (COLLISION-XL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Comparative efficacy of stereotactic body radiotherapy and percutaneous radiofrequency ablation for oligometastatic liver disease—radiation oncologists’ perspective and practice guideline",
-   "nct": "NCT04081168",
-   "doi": "10.1093/bjr/tqag147"
-  },
-  {
-   "id": "10fd9d72c4",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "histotripsie",
-   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Local Tumor Control of Liver Tumors After Histotripsy: A Preliminary National Multicenter Study",
-   "nct": "NCT06486454",
-   "doi": "10.1200/op-25-00550"
-  },
-  {
-   "id": "629ea278d0",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Benefit and harm of waiting time in liver transplantation for HCC",
-   "nct": "NCT04522544",
-   "doi": "10.1097/hep.0000000000000668"
-  },
-  {
-   "id": "56cb20db41",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tace",
-   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Efficacy of PD-1/PD-L1 inhibitors combined with anti-VEGF/TKIs and TACE in uHCC: a meta-analysis",
-   "nct": "NCT03778957",
-   "doi": "10.3389/fonc.2026.1927223"
-  },
-  {
-   "id": "bc00d5f579",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Benefit and harm of waiting time in liver transplantation for HCC",
-   "nct": "NCT04522544",
-   "doi": "10.1097/hep.0000000000000668"
-  },
-  {
-   "id": "b26a4f63b9",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "radar:hcc-tare",
-   "wat": "NCT05377034 (STRATUM): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Benefit and harm of waiting time in liver transplantation for HCC",
-   "nct": "NCT05377034",
-   "doi": "10.1097/hep.0000000000000668"
-  },
-  {
-   "id": "93e16117bd",
-   "prioriteit": 1,
-   "soort": "trial_resultaat",
-   "kaart": "rcc-ablatie",
-   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy-Initiated Immune Response Synergizes with Chemotherapy in a Neuroblastoma Murine Model",
-   "nct": "NCT05820087",
-   "doi": "10.3390/cancers18081249"
-  },
   {
    "id": "23d0f1fb76",
    "prioriteit": 2,
