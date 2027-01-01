@@ -547,5 +547,185 @@
    "ect: eerste auteur Russano niet op het record gecontroleerd (Springer en PubMed gaven geen auteurslijst; geen auteurs in content.json)",
    "bc-lever bl: getallen kloppen, maar de tweede alinea leunt op één retrospectief cohort; de zin noemt dat selectie kan meespelen"
   ]
+ },
+ {
+  "datum": "2027-01-01",
+  "items": [
+   {
+    "kaart": "wervel-ablatie",
+    "veld": "vgl_sam cement+ablatie|cement (Orgera, Hu, Shaik, Liu)",
+    "bron": "link.springer.com/article/10.1007/s00270-013-0624-0; doi.org/10.1055/s-0042-1758121; doi.org/10.3390/healthcare13233101; doi.org/10.1080/02656736.2023.2241687",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "vertebroplastiek",
+    "veld": "vgl_sam cement+ablatie|cement",
+    "bron": "doi.org/10.1055/s-0042-1758121; doi.org/10.3390/healthcare13233101",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.3748/wjg.v3.i4.231",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "vgl_res",
+    "bron": "doi.org/10.1002/hep.510260511",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "vertebroplastiek",
+    "veld": "vgl_sam cement|conservatief (CAFE, Mattie)",
+    "bron": "thelancet.com/journals/lanonc/article/piis1470-2045(11)70008-0/abstract; pubmed.ncbi.nlm.nih.gov/33958537",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "results[2] (Aramaki, Ikeda, Shi, Takayasu)",
+    "bron": "doi.org/10.1016/j.ejca.2021.08.027; doi.org/10.1007/s00535-017-1374-6; doi.org/10.1093/jnci/djs464; doi.org/10.2214/ajr.09.3308",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "vcs-stent",
+    "veld": "res_groepen[2].regels[2].b",
+    "bron": "doi.org/10.1053/clon.2002.0095",
+    "oordeel": "klein",
+    "wat": "46 studies als geheel niet gerandomiseerd genoemd (2 waren gerandomiseerd) en eerste auteur ontbrak; hersteld met Rowell et al. uit het OpenAlex-record (nl+en)"
+   },
+   {
+    "kaart": "ire-pancreas",
+    "veld": "vgl_res (PELICAN)",
+    "bron": "doi.org/10.1001/jamanetworkopen.2026.3861",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "rcc-ablatie",
+    "veld": "vgl_res (irplus)",
+    "bron": "doi.org/10.1016/j.eururo.2012.01.001",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-ablatie",
+    "veld": "res_groepen ablatie+tace|ablatie n",
+    "bron": "doi.org/10.1148/radiol.11110637; doi.org/10.1002/cncr.25314",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tare",
+    "veld": "latest samenvatting (RESiN)",
+    "bron": "doi.org/10.1016/j.jvir.2021.03.535",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "thyroid-ablatie",
+    "veld": "latest samenvatting",
+    "bron": "doi.org/10.1148/radiol.253992",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "net-embolisatie",
+    "veld": "latest samenvatting",
+    "bron": "doi.org/10.1016/j.jvir.2017.05.011",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "latest samenvatting (Kudo)",
+    "bron": "doi.org/10.1016/j.ejca.2011.05.007",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "gastrostomie",
+    "veld": "latest samenvatting",
+    "bron": "doi.org/10.1148/radiology.210.3.r99mr40651",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "leverperfusie",
+    "veld": "gl_kort en nl_regel (Zorginstituut 2019)",
+    "bron": "zorginstituutnederland.nl/binaries/zinl/documenten/standpunten/2019/02/12/standpunt-percutane-leverperfusie-met-melfalan-bij-leverdominante-niet-resectabele-mestastasen-van-een-uveamelanoom",
+    "oordeel": "klein",
+    "wat": "maandronde verving de dode link (404) alleen in guides; gl_kort-sleutel en link in nl_regel wezen nog naar de oude URL, gelijkgetrokken (nl+en); inhoud niet nagelezen (PDF-URL te lang voor WebFetch)"
+   },
+   {
+    "kaart": "prostaat-ablatie",
+    "veld": "gl_kort (ESMO 2026)",
+    "bron": "doi.org/10.1016/j.annonc.2025.12.009",
+    "oordeel": "niet_te_controleren"
+   },
+   {
+    "kaart": "neurolyse",
+    "veld": "guides en gl_kort (ESMO kankerpijn 2018)",
+    "bron": "esmo.org/guidelines/supportive-and-palliative-care/cancer-pain",
+    "oordeel": "niet_te_controleren"
+   },
+   {
+    "kaart": "wervel-ablatie",
+    "veld": "ongoing NCT07090122",
+    "bron": "data/bronnen/trials.json",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "cca-biliair",
+    "veld": "ongoing NCT05546372 (RACCOON)",
+    "bron": "data/bronnen/trials.json",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien.json archief (gezien_archief)",
+    "bron": "doi.org/10.1097/01.rvi.0000182185.47500.7a",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien.json archief (afgewezen)",
+    "bron": "doi.org/10.1001/archsurg.137.6.653",
+    "oordeel": "klopt"
+   },
+   {
+    "kaart": "hcc-tace",
+    "veld": "gezien.json archief (afgewezen)",
+    "bron": "doi.org/10.1039/d5mh01916h",
+    "oordeel": "klopt"
+   }
+  ],
+  "gecontroleerd": 23,
+  "klopt": 19,
+  "klein": 2,
+  "inhoudelijk": 0,
+  "niet_te_controleren": 2,
+  "selectie": [
+   {
+    "kaart": "wervel-ablatie",
+    "selectie": "eerlijk",
+    "wat": "negatieve RCT Kotecha (RFA met cement bovenop radiotherapie, 48% tegen 50%) zichtbaar in bl, lim, sterk en k; kleine RCT's Hu en Orgera in bl"
+   },
+   {
+    "kaart": "hcc-tare",
+    "selectie": "eerlijk",
+    "wat": "SARAH, SIRveNIB en SORAMIC zonder overlevingswinst in bl, lim en k; meta-analyse Gogna zonder verschil in k; netwerkmeta-analyse Katsanos en kleine pilot-RCT's in n; meer bijwerkingen bovenop sorafenib in sterk"
+   },
+   {
+    "kaart": "net-embolisatie",
+    "selectie": "bijgesteld",
+    "wat": "recentste systematische review (Temperley, CVIR 2026; 15 vergelijkende studies, 1454 patienten) zonder consistent overlevingsvoordeel voor een vorm stond niet in de vergelijking chemo-embolisatie tegen radio-embolisatie, waar alleen de oudere cohort-meta-analyse Ngo (beter na chemo-embolisatie) stond; toegevoegd aan n (nl+en)"
+   }
+  ],
+  "patroon": "geen: twee kleine fouten in werk van verschillende rondes (maandronde 2027-01-01 link half vervangen; kaartenronde 2026-12-26 label zonder eerste auteur); geen aanpassing van de werkwijze",
+  "aanpassingen": [
+   "leverperfusie: gl_kort-sleutel en link in nl_regel naar de nieuwe Zorginstituut-URL uit guides (nl+en)",
+   "vcs-stent: regel Rowell et al. met 2 gerandomiseerde studies en eerste auteur, rij aangevuld met eerste auteur (nl+en)",
+   "net-embolisatie: Temperley 2026 in n van tace|tare (nl+en)"
+  ],
+  "signalen": [
+   "WebFetch kreeg geen toestemming (PROVENANCE_REQUIRED) voor doi.org en thelancet.com en weigerde de lange Zorginstituut-URL; ESMO-prostaat (gl_kort prostaat-ablatie) en ESMO-kankerpijn (neurolyse, alleen de samenvatting op esmo.org bereikbaar) niet nagelezen",
+   "ClinicalTrials.gov niet via WebFetch; NCT07090122 en NCT05546372 alleen tegen trials.json gecontroleerd (status, inclusie, data, protocolpublicatie)",
+   "thyroid-ablatie: rij Radiology 2026 (radiol.253992) heeft een lege string als auteur; eerste auteur ontbreekt",
+   "hcc-tare RESiN (jvir.2021.03.535) en net-embolisatie JVIR 2017 zonder eerste auteur"
+  ],
+  "trend": "week 2026-12-25 tot 2027-01-01 (4 runs): 74 gecontroleerd, 57 klopt, 11 klein, 2 inhoudelijk (beide 2026-12-25), 4 niet te controleren; foutpercentage per run 21%, 23%, 23% en nu 9% (2 van 23). Per soort: kleine fouten vooral labels en koppelingen (vgl_res zonder kwalificatie, trialregistratie, link, eerste auteur); per ronde: archiefronde 4 kleine of inhoudelijke fouten in 12 archiefbesluiten en vgl_res op hcc-tace tot 2026-12-30, deze week 0 van 3 archiefbesluiten fout; maandronde en kaartenronde elk 1 klein. Onterechte archiefafwijzingen deze week: 0 (geen reden om werkers terug te zetten)."
  }
 ]
