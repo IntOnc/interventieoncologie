@@ -1250,8 +1250,8 @@ function litRegel(p,kind){
   // zelfde rij als overal op de site (pubRij); alleen de inhoud van het uitklapdeel is hier vollediger
   const flagTip=lang==='nl'?'Geen kwantitatieve uitkomst gevonden. Stuur de publicatie om de cijfers in te vullen'
                            :'No quantitative outcome found. Send the publication to fill in the figures';
-  const RESSEG=/<b>\s*(?:Resultaten|Results)\s*:?\s*<\/b>([\s\S]*?)(?=<b>|$)/i;
-  const NARRATIEF=/narrative review|overzichtsartikel|Review of Anatomy/i;
+  const RESSEG=/<b>\s*(?:Resultaten|Results)\s*:?\s*<\/b>([\s\S]*?)(?=<b>[^<]*:\s*<\/b>|$)/i;
+  const NARRATIEF=/narrative review|overzichtsartikel|Review of Anatomy|case report|casusbeschrijving/i;
   const full=p[3], plain=full.replace(/<[^>]+>/g,'');
   const resm=full.match(RESSEG);
   const claimtResultaat=!!resm && !/\d/.test(resm[1].replace(/<[^>]+>/g,''));
@@ -2716,7 +2716,7 @@ function studieLabel(p){
 }
 function kernResultaat(sam){
   const h=String(sam||'');
-  const m=h.match(/<b>\s*(?:Resultaten|Results|Uitkomst|Outcome)\s*:?\s*<\/b>([\s\S]*?)(?=<b>|$)/i);
+  const m=h.match(/<b>\s*(?:Resultaten|Results|Uitkomst|Outcome)\s*:?\s*<\/b>([\s\S]*?)(?=<b>[^<]*:\s*<\/b>|$)/i);
   let t=(m?m[1]:h).replace(/<(?!\/?b>)[^>]+>/g,'').trim();
   if(!t) return '';
   const zinnen=t.split(/(?<=[.;])\s+(?=[A-Za-z0-9(<])/);

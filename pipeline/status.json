@@ -138,6 +138,22 @@
    "opgenomen": 2,
    "tekstwijzigingen": 6,
    "toelichting": "Zuinige run zonder extra werkers, zes pagina's: net-embolisatie, vertebroplastiek, wervel-ablatie, hcc-tare, pve, thyroid-ablatie. 72 items beoordeeld (62 sneeuwbalkandidaten, 9 open items uit nieuw.json, 1 kandidaat zonder DOI): 2 opgenomen (RESiN-register HCC, JVIR 2021, op hcc-tare; langetermijnhepatotoxiciteit na radio-embolisatie bij NET, JVIR 2017, op net-embolisatie), 48 afgewezen (vooral kleine of historische series, reviews, buiten kaart, ongecorrigeerde vergelijkingen), 22 wacht_op_index. Tekst: vgl_sam geschreven voor vertebroplastiek (cement tegen conservatief; cement plus ablatie tegen cement) en wervel-ablatie (cement plus ablatie tegen cement), waardoor deze vergelijkingsblokken in de nieuwe opzet zichtbaar worden; vertebroplastiek results[0], results[1], lim[1] en alts[0] ingekort om binnen 900 woorden te blijven (ODI-getallen van Sorensen 2019 eruit: geen abstract in het repo); thyroid-ablatie core[2]: getallen die niet in het abstract staan (complete verdwijning 39%, recidief, kliermetastasen) uit de samenvatting. Vergelijkingscorrecties: pve Yoo 2011 (TACE plus PVE tegen PVE), thyroid Radiology 2015 (RFA tegen heroperatie). 12 taken afgehandeld (notatie of bron op de kaart); open: vertebroplastiek results[0] Sorensen 2019 (abstract niet in het repo). Belasting: thyroid-ablatie opname (dagbehandeling); voor een tweede pagina geen letterlijke bron. Richtlijnen van deze pagina's niet gevolgd in richtlijnen.json. Archief: niveau A op alle zes pagina's afgerond. WebFetch (Crossref) geweigerd: auteurs en instituten van de twee nieuwe publicaties vult de Action."
+  },
+  "maand": {
+   "datum": "2027-01-01",
+   "geslaagd": true,
+   "venster_van": "2026-12-01",
+   "venster_tot": "2027-01-01",
+   "bekeken": 80,
+   "opgenomen": 0,
+   "tekstwijzigingen": 0,
+   "geverifieerd": {
+    "regels": 219,
+    "geverifieerd": 66,
+    "aandeel": 0.301,
+    "vorige_maand": null
+   },
+   "toelichting": "Eerste maandronde. Teruggetrokken artikel (Cheng, JAMA 2008) stond al niet meer op de site. 10 titel_onvindbaar-meldingen nagelopen: alle titels kloppen met PubMed/Europe PMC (verwijzingen zonder DOI); twee tijdschriftnamen voluit gezet. ⚠-signaal: 8 van 11 meldingen waren vals door vetgedrukte getallen in het Resultaten-deel; regex in index.html gerepareerd (ook kernResultaat), casusbeschrijvingen uitgezonderd; 2 terechte meldingen over (Meijerink CVIR 2018, Frühling EJSO 2024: abstract zonder effectgroottes). 17 bewijskrachtvelden en 8 eerste auteurs aangevuld. Dode link Zorginstituut (leverperfusie) vervangen; de andere drie dode links waren al hersteld. Steekproef van 10 getallen: geen afwijking. JAMA en JAMA Network Open aan de bronnenlijst toegevoegd. staleness.json en watchlist.json opnieuw opgebouwd. WebFetch werd geweigerd (toestemming): getal_herleiden-taken (volledige tekst), Crossref-correcties en de acvjournal-verwijzing (vcs-stent) niet gecontroleerd."
   }
  }
 }

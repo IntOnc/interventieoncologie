@@ -203,6 +203,8 @@ Groep B, filter streng:
     0009-9260 Clinical Radiology (groep B, 2026-12-26): Britse IR-oncologie over biopsie, drainage, nefrostomie en ablatie, en de IO1-UK-dienstverlening.
     1867-1071 Japanese Journal of Radiology (groep B, 2026-12-26): Japanse studies over cTACE, radio-embolisatie en PVE.
 
+    0098-7484 JAMA en 2574-3805 JAMA Network Open (groep B, 2027-01-01, maandronde): JAMA staat in klasse A maar ontbrak; de RCT TIME2 over de getunnelde pleurakatheter werd daardoor gemist.
+
 PubMed-zoekvraag op 2026-12-19 aangevuld met: biliary drainage, nephrostomy, gastrostomy, celiac/coeliac plexus, splanchnic nerve, pleural catheter, core needle biopsy, focal therapy.
 PubMed-zoekvraag op 2026-12-26 aangevuld met: hepatic arterial infusion, yttrium-90, thoracic duct, lymphangiography, chemosaturation.
 
