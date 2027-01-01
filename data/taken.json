@@ -2,13 +2,15 @@
  "bijgewerkt": "2027-01-01",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 226,
+  "totaal": 235,
   "per_prioriteit": {
+   "1": 8,
    "2": 159,
-   "3": 67
+   "3": 68
   },
   "per_soort": {
-   "getal_herleiden": 48,
+   "trial_resultaat": 8,
+   "getal_herleiden": 49,
    "kandidaat": 149,
    "nieuwe_publicatie": 1,
    "belasting_invullen": 20,
@@ -18,6 +20,78 @@
   }
  },
  "taken": [
+  {
+   "id": "62073df173",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "bc-lever",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy: Recent Advances, Clinical Applications, and Future Prospects",
+   "nct": "NCT06486454",
+   "doi": "10.3390/cancers17183072"
+  },
+  {
+   "id": "f802226303",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-ablatie",
+   "wat": "NCT04081168 (COLLISION-XL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Immunotherapy in liver metastases: Challenges, emerging evidence, and future directions",
+   "nct": "NCT04081168",
+   "doi": "10.5306/wjco.v17.i3.116093"
+  },
+  {
+   "id": "c8908b6097",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "histotripsie",
+   "wat": "NCT06486454 (Real-world Evaluation of the HistoSonics Edison System for Treatment of Liver Tumors Across Multidisciplinary Users (BOOMBOX: Master Study)): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Histotripsy: Recent Advances, Clinical Applications, and Future Prospects",
+   "nct": "NCT06486454",
+   "doi": "10.3390/cancers17183072"
+  },
+  {
+   "id": "21328ed5f7",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Selective Internal Radiation Therapy for Hepatocellular Malignancies: Existing Evidence and Advances",
+   "nct": "NCT04522544",
+   "doi": "10.25259/ijnm_173_2026"
+  },
+  {
+   "id": "353ee9ab81",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Transarterial chemoembolization (TACE) with or without immune checkpoint inhibitors in unresectable hepatocellular carcinoma: a meta-analysis of randomized clinical trials",
+   "nct": "NCT03778957",
+   "doi": "10.1016/j.esmogo.2026.100371"
+  },
+  {
+   "id": "dc8028c5e5",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tare",
+   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Selective Internal Radiation Therapy for Hepatocellular Malignancies: Existing Evidence and Advances",
+   "nct": "NCT04522544",
+   "doi": "10.25259/ijnm_173_2026"
+  },
+  {
+   "id": "15de303b42",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tare",
+   "wat": "NCT05377034 (STRATUM): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Asia-Pacific Transplant Oncology Symposium 2024: Expert Statements on the Current State and Future Direction of Hepatobiliary Surgical and Transplant Oncology",
+   "nct": "NCT05377034",
+   "doi": "10.1159/lic/admag012"
+  },
+  {
+   "id": "91244adc8a",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "rcc-ablatie",
+   "wat": "NCT05820087 (#HOPE4KIDNEY): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: The first limb-sparing use of histotripsy for canine osteosarcoma",
+   "nct": "NCT05820087",
+   "doi": "10.1038/s41598-026-42319-z"
+  },
   {
    "id": "23d0f1fb76",
    "prioriteit": 2,
@@ -1301,13 +1375,19 @@
    "doi": "10.1007/s00586-016-4494-4"
   },
   {
-   "id": "4c9bdc91cf",
+   "id": "6f2742d6c0",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
-   "kaart": "haic-hcc",
-   "wat": "Survival and Safety of Transarterial Chemoembolization with Camrelizumab and Apatinib for Unresectable Hepatocellular Carcinoma: A Meta-Analysis. (J Vis Exp): gerandomiseerd of meta-analyse.",
-   "doi": "10.3791/75452",
-   "raakt": [],
+   "kaart": "leverperfusie",
+   "wat": "Mobile Health-Based Remote Monitoring of Quality of Life and Recovery Trends in Patients With Metastatic Uveal Melanoma: Ancillary Study of the CHOPIN Randomized Controlled Trial. (J Med Internet Res): citeert 6 publicaties van de site.",
+   "doi": "10.2196/111453",
+   "raakt": [
+    "Overall survival after treatment for metastatic uveal melanoma: a syst",
+    "Percutaneous Hepatic Perfusion with Melphalan in Patients with Unresec",
+    "Results of a Randomized Controlled Multicenter Phase III Trial of Perc",
+    "Survival and Quality of Life After Isolated Hepatic Perfusion With Mel",
+    "Percutaneous hepatic perfusion combined with ipilimumab and nivolumab "
+   ],
    "lijkt_op": null
   },
   {
@@ -1787,6 +1867,15 @@
    "wat": "Samenvatting van 'Microwave Ablation for Papillary Thyroid Microcarcinoma with and without US-detected Capsu': ['0.18', '0.38', '0.82'] (van 11) niet in het abstract.",
    "veld": "core[2]",
    "url": "https://pubs.rsna.org/doi/10.1148/radiol.220661"
+  },
+  {
+   "id": "59214f8941",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "thyroid-ablatie",
+   "wat": "Samenvatting van 'Five-Year Outcomes of Radiofrequency Ablation versus Surgical Resection for Papillary Thyr': ['0.03', '0.24', '0.32', '0.99'] (van 15) niet in het abstract.",
+   "veld": "latest[33]",
+   "url": "https://doi.org/10.1148/radiol.253992"
   },
   {
    "id": "8f8b8903d7",
