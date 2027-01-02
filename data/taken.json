@@ -2,17 +2,16 @@
  "bijgewerkt": "2027-01-02",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 228,
+  "totaal": 225,
   "per_prioriteit": {
-   "2": 160,
-   "3": 68
+   "2": 162,
+   "3": 63
   },
   "per_soort": {
-   "getal_herleiden": 50,
+   "getal_herleiden": 51,
    "kandidaat": 149,
    "nieuwe_publicatie": 1,
    "belasting_invullen": 20,
-   "bron_koppelen": 4,
    "getal_toevoegen": 2,
    "link_kapot": 2
   }
@@ -67,6 +66,26 @@
    "veld": "results[2]",
    "url": "https://doi.org/10.2214/ajr.09.3308",
    "uitkomst": "397b72dc90"
+  },
+  {
+   "id": "db8c192046",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "leverperfusie",
+   "wat": "Resultaatregel: ['22.2', '51.1'] staat niet in het abstract van 'An Open-label, Randomized Study of Melphalan/Hepatic Delivery System Versus Best Alternati'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[2]",
+   "url": "https://link.springer.com/article/10.1245/s10434-025-17231-x",
+   "uitkomst": "d2ab35caca"
+  },
+  {
+   "id": "ef85e306b9",
+   "prioriteit": 2,
+   "soort": "getal_herleiden",
+   "kaart": "prostaat-ablatie",
+   "wat": "Resultaatregel: ['0', '33'] staat niet in het abstract van 'Image-guided Irreversible Electroporation of Localized Prostate Cancer: Functional and Onc'. Controleer in de volledige tekst; klopt het, zet de taak dan in taken-afgehandeld.json met de vindplaats.",
+   "veld": "results[3]",
+   "url": "https://doi.org/10.1148/radiol.2019181987",
+   "uitkomst": "328c6c4de2"
   },
   {
    "id": "f49ddc1980",
@@ -1321,8 +1340,8 @@
     "Overall survival after treatment for metastatic uveal melanoma: a syst",
     "Percutaneous Hepatic Perfusion with Melphalan in Patients with Unresec",
     "Results of a Randomized Controlled Multicenter Phase III Trial of Perc",
-    "Survival and Quality of Life After Isolated Hepatic Perfusion With Mel",
-    "Percutaneous hepatic perfusion combined with ipilimumab and nivolumab "
+    "Quality of Life After Percutaneous Hepatic Perfusion with Melphalan fo",
+    "Survival and Quality of Life After Isolated Hepatic Perfusion With Mel"
    ],
    "lijkt_op": null
   },
@@ -1465,38 +1484,6 @@
    "soort": "belasting_invullen",
    "kaart": "wervel-embolisatie",
    "wat": "Belastingprofiel onvolledig (opname, verdoving, herstel, herhaalbaar): vul in pipeline/belasting.json met een bron per waarde."
-  },
-  {
-   "id": "08d17c9ece",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "leverperfusie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tumorlast: respons 51,1% tegen 22,2% en mediane overleving 26,7 tegen 15,4 maanden bij lage tegen hoge tumorlast (beide p=0,008); bij normaal tegen verhoogd LDH",
-   "veld": "results[2]"
-  },
-  {
-   "id": "1fb583b69f",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "leverperfusie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Herstel: na 21 dagen waren 12 van 15 scores voor kwaliteit van leven terug op het uitgangsniveau; vermoeidheid, fysiek en rolfunctioneren nog niet (24 patiënten",
-   "veld": "results[4]"
-  },
-  {
-   "id": "849d2d6d59",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "prostaat-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (OR 3,45) en e",
-   "veld": "results[0]"
-  },
-  {
-   "id": "63adbb020f",
-   "prioriteit": 3,
-   "soort": "bron_koppelen",
-   "kaart": "prostaat-ablatie",
-   "wat": "Resultaatregel zonder herkenbare bron in de literatuurlijst: Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol",
-   "veld": "results[3]"
   },
   {
    "id": "38e4194fdc",
@@ -1767,15 +1754,6 @@
    "wat": "Samenvatting van 'Effect of neurolytic celiac plexus block on pain relief, quality of life, and survival in ': ['0.26', '0.46'] (van 6) niet in het abstract.",
    "veld": "core[0]",
    "url": "https://pubmed.ncbi.nlm.nih.gov/14996778/"
-  },
-  {
-   "id": "fb653be2a3",
-   "prioriteit": 3,
-   "soort": "getal_herleiden",
-   "kaart": "prostaat-ablatie",
-   "wat": "Samenvatting van 'Focal therapy vs radical prostatectomy for localized prostate cancer: a systematic review,': ['11', '3.45'] (van 17) niet in het abstract.",
-   "veld": "core[0]",
-   "url": "https://doi.org/10.1007/s11255-026-05466-w"
   },
   {
    "id": "b930640f63",

@@ -2,9 +2,9 @@
  "bijgewerkt": "2027-01-02",
  "uitleg": "Elke resultaatregel op een kaart als record. status: geverifieerd (alle kerngetallen staan in het abstract van de bron), niet_herleid, geen_abstract, bron_onbekend, zonder_getal.",
  "samenvatting": {
-  "niet_herleid": 123,
-  "bron_onbekend": 11,
-  "geverifieerd": 66,
+  "niet_herleid": 125,
+  "bron_onbekend": 7,
+  "geverifieerd": 68,
   "geen_abstract": 17,
   "zonder_getal": 2
  },
@@ -5241,11 +5241,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "dc96f85370",
+   "id": "d2ab35caca",
    "kaart": "leverperfusie",
    "regel": 2,
-   "tekst_nl": "Tumorlast: respons 51,1% tegen 22,2% en mediane overleving 26,7 tegen 15,4 maanden bij lage tegen hoge tumorlast (beide p=0,008); bij normaal tegen verhoogd LDH 23,5 tegen 15,3 maanden (p=0,019) (J Cancer Res Clin Oncol 2026).",
-   "tekst_en": "Tumour burden: response 51.1% versus 22.2% and median survival 26.7 versus 15.4 months with low versus high tumour burden (both p=0.008); with normal versus raised LDH 23.5 versus 15.3 months (p=0.019) (J Cancer Res Clin Oncol 2026).",
+   "tekst_nl": "Tumorlast: respons 51,1% tegen 22,2% en mediane overleving 26,7 tegen 15,4 maanden bij lage tegen hoge tumorlast (beide p=0,008); bij normaal tegen verhoogd LDH 23,5 tegen 15,3 maanden (p=0,019) (Zager et al., J Cancer Res Clin Oncol 2026).",
+   "tekst_en": "Tumour burden: response 51.1% versus 22.2% and median survival 26.7 versus 15.4 months with low versus high tumour burden (both p=0.008); with normal versus raised LDH 23.5 versus 15.3 months (p=0.019) (Zager et al., J Cancer Res Clin Oncol 2026).",
    "soort": "overleving",
    "tijdstip": [
     "15,4 maanden",
@@ -5265,7 +5265,19 @@
     "15.3",
     "0019"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1245/s10434-025-17231-x",
+    "url": "https://link.springer.com/article/10.1245/s10434-025-17231-x",
+    "titel": "An Open-label, Randomized Study of Melphalan/Hepatic Delivery System Versus Best Alternative Care in Patients with Unresectable Metastatic Uveal Melanoma",
+    "lijst": "core",
+    "opzet": "rct",
+    "n": 85
+   },
+   "niet_in_abstract": [
+    "22.2",
+    "51.1"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "2ca246a911",
@@ -5299,11 +5311,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "7b9c6178ea",
+   "id": "10aedd355d",
    "kaart": "leverperfusie",
    "regel": 4,
-   "tekst_nl": "Herstel: na 21 dagen waren 12 van 15 scores voor kwaliteit van leven terug op het uitgangsniveau; vermoeidheid, fysiek en rolfunctioneren nog niet (24 patiënten, prospectief; CVIR 2024).",
-   "tekst_en": "Recovery: at 21 days, 12 of 15 quality-of-life scores had returned to baseline; fatigue, physical and role functioning had not (24 patients, prospective; CVIR 2024).",
+   "tekst_nl": "Herstel: na 21 dagen waren 12 van 15 scores voor kwaliteit van leven terug op het uitgangsniveau; vermoeidheid, fysiek en rolfunctioneren nog niet (24 patiënten, prospectief; Tong et al., CVIR 2024).",
+   "tekst_en": "Recovery: at 21 days, 12 of 15 quality-of-life scores had returned to baseline; fatigue, physical and role functioning had not (24 patients, prospective; Tong et al., CVIR 2024).",
    "soort": "pijn",
    "tijdstip": [
     "21 dagen"
@@ -5317,7 +5329,16 @@
     "12",
     "15"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "link.springer.com/article/10.1007/s00270-024-03713-0",
+    "url": "https://link.springer.com/article/10.1007/s00270-024-03713-0",
+    "titel": "Quality of Life After Percutaneous Hepatic Perfusion with Melphalan for Uveal Melanoma Liver Metastases",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 24
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "db774fd30d",
@@ -6903,26 +6924,25 @@
    "status": "geverifieerd"
   },
   {
-   "id": "4b8beab3ee",
+   "id": "269b3f4a20",
    "kaart": "prostaat-ablatie",
    "regel": 0,
-   "tekst_nl": "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (OR 3,45) en erectiele functie (OR 6,43), maar vaker salvagebehandeling (HR 2,05; p=0,002), zonder verschil in totale overleving (Int Urol Nephrol 2026). Cryoablatie gaf in SEER (gematcht, 1942 tegen 5826 patiënten, focaal of hele klier niet vermeld) een lagere kankerspecifieke overleving dan prostatectomie (HR 2,07; 10-jaars 98,1% tegen 99,2%; Front Oncol 2020). Laserablatie gaf in SEER (gematcht, 321 paren) geen verschil in kankerspecifieke mortaliteit (HR 0,82; p=0,79), maar een hogere totale mortaliteit (HR 2,35; p=0,0016), wat bij gelijke kankerspecifieke sterfte door selectie kan komen (Clin Genitourin Cancer 2019).",
-   "tekst_en": "Versus prostatectomy (meta-analysis, 11 observational studies, 8,399 patients, various focal techniques): better continence (OR 3.45) and erectile function (OR 6.43) at 12 months, but more salvage treatment (HR 2.05; p=0.002), with no difference in overall survival (Int Urol Nephrol 2026). In SEER (matched, 1,942 versus 5,826 patients, focal or whole-gland not stated) cryoablation gave lower cancer-specific survival than prostatectomy (HR 2.07; 10-year 98.1% versus 99.2%; Front Oncol 2020). In SEER (matched, 321 pairs) laser ablation gave no difference in cancer-specific mortality (HR 0.82; p=0.79), but higher all-cause mortality (HR 2.35; p=0.0016), which with equal cancer-specific mortality may reflect selection (Clin Genitourin Cancer 2019).",
+   "tekst_nl": "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na de behandeling betere continentie (OR 4,09) en erectiele functie (OR 14,08; beide p<0,00001), maar vaker salvagebehandeling (HR 2,05; p=0,002), zonder verschil in totale overleving (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). Cryoablatie gaf in SEER (gematcht, 1942 tegen 5826 patiënten, focaal of hele klier niet vermeld) een lagere kankerspecifieke overleving dan prostatectomie (HR 2,07; 10-jaars 98,1% tegen 99,2%; Front Oncol 2020). Laserablatie gaf in SEER (gematcht, 321 paren) geen verschil in kankerspecifieke mortaliteit (HR 0,82; p=0,79), maar een hogere totale mortaliteit (HR 2,35; p=0,0016), wat bij gelijke kankerspecifieke sterfte door selectie kan komen (Clin Genitourin Cancer 2019).",
+   "tekst_en": "Versus prostatectomy (meta-analysis, 11 observational studies, 8,399 patients, various focal techniques): better continence (OR 4.09) and erectile function (OR 14.08; both p<0.00001) after treatment, but more salvage treatment (HR 2.05; p=0.002), with no difference in overall survival (Hinojosa-Gonzalez et al., Int Urol Nephrol 2026). In SEER (matched, 1,942 versus 5,826 patients, focal or whole-gland not stated) cryoablation gave lower cancer-specific survival than prostatectomy (HR 2.07; 10-year 98.1% versus 99.2%; Front Oncol 2020). In SEER (matched, 321 pairs) laser ablation gave no difference in cancer-specific mortality (HR 0.82; p=0.79), but higher all-cause mortality (HR 2.35; p=0.0016), which with equal cancer-specific mortality may reflect selection (Clin Genitourin Cancer 2019).",
    "soort": "veiligheid",
    "tijdstip": [
-    "12 maanden",
     "10-jaars"
    ],
    "kerngetallen": [
-    "3.45",
-    "6.43"
+    "4.09",
+    "14.08"
    ],
    "getallen": [
     "11",
     "8399",
-    "12",
-    "3.45",
-    "6.43",
+    "4.09",
+    "14.08",
+    "0.00001",
     "2.05",
     "0002",
     "1942",
@@ -6937,7 +6957,16 @@
     "2.35",
     "0.0016"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1007/s11255-026-05466-w",
+    "url": "https://doi.org/10.1007/s11255-026-05466-w",
+    "titel": "Focal therapy vs radical prostatectomy for localized prostate cancer: a systematic review, meta-analysis, bayesian network, and trial sequential analysis",
+    "lijst": "core",
+    "opzet": "meta",
+    "n": 8399
+   },
+   "niet_in_abstract": [],
+   "status": "geverifieerd"
   },
   {
    "id": "24ddeaefd0",
@@ -7014,11 +7043,11 @@
    "status": "niet_herleid"
   },
   {
-   "id": "aae5416360",
+   "id": "328c6c4de2",
    "kaart": "prostaat-ablatie",
    "regel": 3,
-   "tekst_nl": "Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol 2025). In een prospectieve studie (30 mannen, laesie ≤20 mm) bleven continentie en erectie na 12 maanden gelijk (86,2% en 79,3%, tegen 90% en 83,3% vooraf), met in-field falen bij 17,9% na 6 maanden (Radiology 2019).",
-   "tekst_en": "Focal IRE (systematic review, 29 studies): in-field recurrence 0 to 33% primary and 0 to 10% salvage; Clavien-Dindo III in 1 to 19% (Transl Androl Urol 2025). In a prospective study (30 men, lesion ≤20 mm) continence and erection were unchanged at 12 months (86.2% and 79.3%, versus 90% and 83.3% at baseline), with in-field failure in 17.9% at 6 months (Radiology 2019).",
+   "tekst_nl": "Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Cheng et al., Transl Androl Urol 2025). In een prospectieve studie (30 mannen, laesie ≤20 mm) bleven continentie en erectie na 12 maanden gelijk (86,2% en 79,3%, tegen 90% en 83,3% vooraf), met in-field falen bij 17,9% na 6 maanden (Collettini et al., Radiology 2019).",
+   "tekst_en": "Focal IRE (systematic review, 29 studies): in-field recurrence 0 to 33% primary and 0 to 10% salvage; Clavien-Dindo III in 1 to 19% (Cheng et al., Transl Androl Urol 2025). In a prospective study (30 men, lesion ≤20 mm) continence and erection were unchanged at 12 months (86.2% and 79.3%, versus 90% and 83.3% at baseline), with in-field failure in 17.9% at 6 months (Collettini et al., Radiology 2019).",
    "soort": "lokale_controle",
    "tijdstip": [
     "12 maanden",
@@ -7047,7 +7076,19 @@
     "17.9",
     "6"
    ],
-   "status": "bron_onbekend"
+   "bron": {
+    "sleutel": "doi.org/10.1148/radiol.2019181987",
+    "url": "https://doi.org/10.1148/radiol.2019181987",
+    "titel": "Image-guided Irreversible Electroporation of Localized Prostate Cancer: Functional and Oncologic Outcomes.",
+    "lijst": "latest",
+    "opzet": "prosp",
+    "n": 30
+   },
+   "niet_in_abstract": [
+    "0",
+    "33"
+   ],
+   "status": "niet_herleid"
   },
   {
    "id": "255c937799",

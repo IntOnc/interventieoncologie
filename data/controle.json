@@ -5,13 +5,13 @@
   "paren": 2253,
   "nl_en_verschil": 28,
   "publicaties": 1369,
-  "getallen_samenvatting": 14761,
-  "niet_herleid_samenvatting": 956,
+  "getallen_samenvatting": 14760,
+  "niet_herleid_samenvatting": 955,
   "zonder_abstract": 106,
   "regels": 219,
-  "regels_niet_herleid": 123,
-  "regels_bron_onbekend": 11,
-  "regels_geverifieerd": 66,
+  "regels_niet_herleid": 125,
+  "regels_bron_onbekend": 7,
+  "regels_geverifieerd": 68,
   "regels_geen_abstract": 17,
   "regels_zonder_getal": 2
  },
@@ -3544,11 +3544,17 @@
    "tekst": "Overleving: mediaan 20,5 maanden in FOCUS (Zager et al., Ann Surg Oncol 2024), 20,0 maanden in vier Europese centra (101 patiënten; Tong et al., CVIR 2022) en 19,1 maanden in de LUMC-studie (Meijer et"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "leverperfusie",
    "veld": "results[2]",
-   "id": "dc96f85370",
-   "tekst": "Tumorlast: respons 51,1% tegen 22,2% en mediane overleving 26,7 tegen 15,4 maanden bij lage tegen hoge tumorlast (beide p=0,008); bij normaal tegen verhoogd LDH"
+   "id": "d2ab35caca",
+   "bron": "An Open-label, Randomized Study of Melphalan/Hepatic Delivery System Versus Best Alternati",
+   "url": "https://link.springer.com/article/10.1245/s10434-025-17231-x",
+   "niet_in_abstract": [
+    "22.2",
+    "51.1"
+   ],
+   "tekst": "Tumorlast: respons 51,1% tegen 22,2% en mediane overleving 26,7 tegen 15,4 maanden bij lage tegen hoge tumorlast (beide p=0,008); bij normaal tegen verhoogd LDH 23,5 tegen 15,3 maanden (p=0,019) (Zage"
   },
   {
    "soort": "regel_getal",
@@ -3561,13 +3567,6 @@
     "51.2"
    ],
    "tekst": "Veiligheid: ernstige bijwerkingen bij 51,2%, vooral beenmergsuppressie (gerandomiseerde FOCUS-arm, Ann Surg Oncol 2025); geen behandelingsgerelateerde sterfte in FOCUS en 30-daagse mortaliteit 1,1% in"
-  },
-  {
-   "soort": "regel_zonder_bron",
-   "kaart": "leverperfusie",
-   "veld": "results[4]",
-   "id": "7b9c6178ea",
-   "tekst": "Herstel: na 21 dagen waren 12 van 15 scores voor kwaliteit van leven terug op het uitgangsniveau; vermoeidheid, fysiek en rolfunctioneren nog niet (24 patiënten"
   },
   {
    "soort": "samenvatting_getal",
@@ -4386,18 +4385,6 @@
   {
    "soort": "samenvatting_getal",
    "kaart": "prostaat-ablatie",
-   "veld": "core[0]",
-   "titel": "Focal therapy vs radical prostatectomy for localized prostate cancer: a systematic review,",
-   "url": "https://doi.org/10.1007/s11255-026-05466-w",
-   "niet_in_abstract": [
-    "11",
-    "3.45"
-   ],
-   "van": 17
-  },
-  {
-   "soort": "samenvatting_getal",
-   "kaart": "prostaat-ablatie",
    "veld": "core[1]",
    "titel": "Salvage Focal Therapy vs Radical Prostatectomy for Localized Radiorecurrent Prostate Cance",
    "url": "https://doi.org/10.1001/jamaoncol.2025.6448",
@@ -4432,13 +4419,6 @@
    "van": 15
   },
   {
-   "soort": "regel_zonder_bron",
-   "kaart": "prostaat-ablatie",
-   "veld": "results[0]",
-   "id": "4b8beab3ee",
-   "tekst": "Tegen prostatectomie (meta-analyse, 11 observationele studies, 8399 patiënten, verschillende focale technieken): na 12 maanden betere continentie (OR 3,45) en e"
-  },
-  {
    "soort": "regel_getal",
    "kaart": "prostaat-ablatie",
    "veld": "results[1]",
@@ -4468,11 +4448,17 @@
    "tekst": "Salvage na radiotherapie (HIFU of cryotherapie tegen salvage prostatectomie, gematcht, 923 patiënten): 10-jaars kankerspecifieke overleving 92% tegen 99% (p=0,15), met veel minder complicaties na foca"
   },
   {
-   "soort": "regel_zonder_bron",
+   "soort": "regel_getal",
    "kaart": "prostaat-ablatie",
    "veld": "results[3]",
-   "id": "aae5416360",
-   "tekst": "Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Transl Androl Urol"
+   "id": "328c6c4de2",
+   "bron": "Image-guided Irreversible Electroporation of Localized Prostate Cancer: Functional and Onc",
+   "url": "https://doi.org/10.1148/radiol.2019181987",
+   "niet_in_abstract": [
+    "0",
+    "33"
+   ],
+   "tekst": "Focale IRE (systematische review, 29 studies): in-field recidief 0 tot 33% primair en 0 tot 10% als salvage; Clavien-Dindo III bij 1 tot 19% (Cheng et al., Transl Androl Urol 2025). In een prospectiev"
   },
   {
    "soort": "verouderd",
