@@ -2,21 +2,68 @@
  "bijgewerkt": "2027-01-02",
  "uitleg": "Takenlijst voor de rondes, belangrijkste eerst (prioriteit 1 = vandaag). Een taak verdwijnt vanzelf als de aanleiding weg is. Is een taak bekeken en bewust zo gelaten, zet dan {\"id\",\"datum\",\"reden\"} in pipeline/taken-afgehandeld.json.",
  "samenvatting": {
-  "totaal": 225,
+  "totaal": 232,
   "per_prioriteit": {
-   "2": 162,
-   "3": 63
+   "1": 5,
+   "2": 163,
+   "3": 64
   },
   "per_soort": {
-   "getal_herleiden": 51,
+   "trial_resultaat": 5,
+   "getal_herleiden": 52,
    "kandidaat": 149,
-   "nieuwe_publicatie": 1,
+   "nieuwe_publicatie": 2,
    "belasting_invullen": 20,
    "getal_toevoegen": 2,
    "link_kapot": 2
   }
  },
  "taken": [
+  {
+   "id": "99e9857eb7",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "crc-ablatie",
+   "wat": "NCT04081168 (COLLISION-XL): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Thermal Ablation Versus Surgical Resection for Intermediate-Size (3–5 cm) Colorectal Liver Metastases: Results from the Amsterdam Colorectal Liver Met Registry (AmCORE)",
+   "nct": "NCT04081168",
+   "doi": "10.3390/cancers18061017"
+  },
+  {
+   "id": "7eff5ded35",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Immunomodulatory and antitumor effects of shilajit and glycine: Natural metabolic modulators targeting breast and liver cancer",
+   "nct": "NCT04522544",
+   "doi": "10.5306/wjco.v17.i5.119163"
+  },
+  {
+   "id": "3a12db20bc",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tace",
+   "wat": "NCT03778957 (EMERALD-1): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: 183O Overall survival (OS) in EMERALD-1: A phase III study of durvalumab (D) ± bevacizumab (B) and transarterial chemoembolisation (TACE) in participants (pts) with unresectable embolisation-eligible hepatocellular carcinoma (eeHCC)",
+   "nct": "NCT03778957",
+   "doi": "10.1016/j.annonc.2026.05.226"
+  },
+  {
+   "id": "c21a2c2243",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tare",
+   "wat": "NCT04522544 (IMMUWIN): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Immunomodulatory and antitumor effects of shilajit and glycine: Natural metabolic modulators targeting breast and liver cancer",
+   "nct": "NCT04522544",
+   "doi": "10.5306/wjco.v17.i5.119163"
+  },
+  {
+   "id": "f64bd602b0",
+   "prioriteit": 1,
+   "soort": "trial_resultaat",
+   "kaart": "radar:hcc-tare",
+   "wat": "NCT05377034 (STRATUM): nieuwe publicatie of geposte resultaten. Is dit de resultatenpublicatie? Zo ja: van lopend naar literatuur. Nieuwste: Management of Hepatocellular Carcinoma with Advanced Portal Vein Tumor Thrombus: Current Evidence and Future Perspectives—A Narrative Review",
+   "nct": "NCT05377034",
+   "doi": "10.3390/cancers18152380"
+  },
   {
    "id": "23d0f1fb76",
    "prioriteit": 2,
@@ -1330,18 +1377,28 @@
    "doi": "10.1007/s00586-016-4494-4"
   },
   {
-   "id": "6f2742d6c0",
+   "id": "ae5eb09355",
    "prioriteit": 2,
    "soort": "nieuwe_publicatie",
-   "kaart": "leverperfusie",
-   "wat": "Mobile Health-Based Remote Monitoring of Quality of Life and Recovery Trends in Patients With Metastatic Uveal Melanoma: Ancillary Study of the CHOPIN Randomized Controlled Trial. (J Med Internet Res): citeert 6 publicaties van de site.",
-   "doi": "10.2196/111453",
+   "kaart": "histotripsie",
+   "wat": "Histotripsy therapy elicits distinct anti-tumor immune responses unique from radiotherapy (Cancer Immunology, Immunotherapy): citeert 3 publicaties van de site.",
+   "doi": "10.1007/s00262-026-04630-6",
    "raakt": [
-    "Overall survival after treatment for metastatic uveal melanoma: a syst",
-    "Percutaneous Hepatic Perfusion with Melphalan in Patients with Unresec",
-    "Results of a Randomized Controlled Multicenter Phase III Trial of Perc",
-    "Quality of Life After Percutaneous Hepatic Perfusion with Melphalan fo",
-    "Survival and Quality of Life After Isolated Hepatic Perfusion With Mel"
+    "First-in-man histotripsy of hepatic tumors: the THERESA trial, a feasi",
+    "The #HOPE4LIVER Single-Arm Pivotal Trial for Histotripsy of Primary an",
+    "The #HOPE4LIVER Single-arm Pivotal Trial for Histotripsy of Primary an"
+   ],
+   "lijkt_op": null
+  },
+  {
+   "id": "8e4a664839",
+   "prioriteit": 2,
+   "soort": "nieuwe_publicatie",
+   "kaart": "long-ablatie",
+   "wat": "Multi-omics analysis of the tumor-host interface in cryoablation-treated advanced non-small cell lung cancer: Integrating radiomics and transcriptomics. (J Transl Int Med): gerandomiseerd of meta-analyse.",
+   "doi": "10.1515/jtim-2026-0103",
+   "raakt": [
+    "Association between Three-dimensional Margin Assessment and Local Tumo"
    ],
    "lijkt_op": null
   },
@@ -1673,6 +1730,15 @@
    "wat": "Samenvatting van 'Therapeutic efficacy of transcatheter arterial chemoembolization as compared with hepatic ': ['0.0027', '0.0058', '0.0596', '0.5366', '0.7512'] (van 12) niet in het abstract.",
    "veld": "latest[158]",
    "url": "https://doi.org/10.1200/jco.2002.02.013"
+  },
+  {
+   "id": "147db0f0d2",
+   "prioriteit": 3,
+   "soort": "getal_herleiden",
+   "kaart": "hcc-tace",
+   "wat": "Samenvatting van 'Prospective and randomized trial of lipiodol-transcatheter arterial chemoembolization for ': ['0.0182', '0.2296', '0.4606', '192'] (van 13) niet in het abstract.",
+   "veld": "latest[162]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9151915/"
   },
   {
    "id": "a2f6cd93a7",
