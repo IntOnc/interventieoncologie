@@ -204,6 +204,9 @@ Groep B, filter streng:
     1867-1071 Japanese Journal of Radiology (groep B, 2026-12-26): Japanse studies over cTACE, radio-embolisatie en PVE.
 
     0098-7484 JAMA en 2574-3805 JAMA Network Open (groep B, 2027-01-01, maandronde): JAMA staat in klasse A maar ontbrak; de RCT TIME2 over de getunnelde pleurakatheter werd daardoor gemist.
+    2211-5684 Diagnostic and Interventional Imaging (groep B, 2027-01-02): Franse IR-oncologie; werd al als feed opgehaald maar stond niet in de bronnenlijst.
+    1557-900X Journal of Endourology (groep B, 2027-01-02): ablatie van niertumoren en focale therapie van de prostaat uit de urologie.
+    1386-6346 Hepatology Research (groep B, 2027-01-02): Japanse studies naar TACE en thermische ablatie bij HCC.
 
 PubMed-zoekvraag op 2026-12-19 aangevuld met: biliary drainage, nephrostomy, gastrostomy, celiac/coeliac plexus, splanchnic nerve, pleural catheter, core needle biopsy, focal therapy.
 PubMed-zoekvraag op 2026-12-26 aangevuld met: hepatic arterial infusion, yttrium-90, thoracic duct, lymphangiography, chemosaturation.
