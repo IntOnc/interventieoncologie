@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01",
+ "bijgewerkt": "2027-01-02",
  "uitleg": "Nog niet beoordeelde publicaties, hoogste score eerst. Leg elk besluit vast in pipeline/gezien.json; dan verdwijnt het item hier vanzelf.",
  "items": [
   {
@@ -181,9 +181,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-cryo": 0.029,
-    "tumorbloeding": 0.025,
-    "hcc-tace": 0.022
+    "bc-cryo": 0.028,
+    "tumorbloeding": 0.024,
+    "hcc-tace": 0.021
    },
    "opzet": 11,
    "richtlijn": false,
@@ -470,7 +470,7 @@
    "kaart_scores": {
     "urineweg-drainage": 0.036,
     "histotripsie": 0.036,
-    "tumorbloeding": 0.031
+    "tumorbloeding": 0.03
    },
    "opzet": 10,
    "richtlijn": false,
@@ -549,7 +549,7 @@
    "kaart_scores": {
     "sarcoom-lokaal": 0.026,
     "crc-ablatie": 0.025,
-    "hcc-tace": 0.024
+    "hcc-tace": 0.023
    },
    "opzet": 11,
    "richtlijn": false,
@@ -836,7 +836,7 @@
    "kaarten": [],
    "kaart_scores": {
     "sarcoom-lokaal": 0.04,
-    "hcc-tace": 0.034,
+    "hcc-tace": 0.035,
     "cca-arterieel": 0.025
    },
    "opzet": 9,
@@ -1246,8 +1246,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.04,
-    "thyroid-ablatie": 0.032,
+    "tumorbloeding": 0.041,
+    "thyroid-ablatie": 0.033,
     "histotripsie": 0.025
    },
    "opzet": 9,
@@ -1292,6 +1292,50 @@
     "sarcoom-lokaal": 0.03
    },
    "opzet": 9,
+   "richtlijn": false,
+   "score": 11
+  },
+  {
+   "doi": "10.1515/jtim-2026-0103",
+   "pmid": "43265077",
+   "titel": "Multi-omics analysis of the tumor-host interface in cryoablation-treated advanced non-small cell lung cancer: Integrating radiomics and transcriptomics.",
+   "tijdschrift": "J Transl Int Med",
+   "issn": "2450-131X",
+   "groep": "pubmed",
+   "datum": "2026-12-01",
+   "eerst_gezien": "2027-01-02",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "BACKGROUND AND OBJECTIVES: The ablation margin for cryoablation in advanced non-small cell lung cancer (NSCLC) lacks an objective reference. This study aimed to define a prognostically informative peritumoral range for radiomics evaluation and elucidate its biological phenotypes. METHODS: A machine learning pipeline was developed using a retrospective training cohort (n = 156). A prospective multicenter cohort (n = 100) served as a locked external test set. Radiomics features were extracted from the tumor and peritumoral regions (1-3 mm). Clinical incremental value was evaluated using Cox proportional hazards modeling and decision curve analysis. Exploratory baseline radiogenomic analysis was performed using The Cancer Genome Atlas (TCGA) lung adenocarcinoma (LUAD) cohort. RESULTS: The 2 mm peritumoral region showed the highest prognostic value among the evaluated regions (concordance index [C-index] = 0.690). In the test cohort (8 deaths), the Survival Support Vector Machine model achieved prognostic stratification (log-rank P = 0.025; hazard ratio [HR] = 7.64, 95% confidence interval [CI]: 0.94-62.15) and a C-index of 0.694 (95% bias-corrected and accelerated [BCa] CI: 0.567-0.823). The combined radiomics-clinical model provided incremental prognostic value over the clinical reference model (ΔC-index = +0.047, P = 0.004). Transcriptomic analysis revealed that the high-risk group exhibited stromal hyperactivation, whereas the low-risk group showed an exploratory immunosurveillance profile. CONCLUSIONS: This study suggests that the 2 mm peritumoral region, empirically selected among the ranges evaluated, is informative for prognostic assessment in NSCLC cryoablation. The radiomics signature provides incremental prognostic value beyond established clinical variables, with transcriptomic exploration of the tumor-host interface supporting its potential as a prognostic imaging biomarker.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Li J",
+    "Fang X",
+    "Wang F",
+    "Zhou T"
+   ],
+   "openalex": "W7255410920",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "CN"
+   ],
+   "citeert_site": [
+    "doi.org/10.1148/rycan.250113"
+   ],
+   "kaarten": [
+    "long-ablatie"
+   ],
+   "kaart_scores": {
+    "long-ablatie": 0.061,
+    "biopsie": 0.054,
+    "vcs-stent": 0.03
+   },
+   "opzet": 5,
    "richtlijn": false,
    "score": 11
   },
@@ -1691,7 +1735,7 @@
    "kaart_scores": {
     "ect": 0.044,
     "histotripsie": 0.04,
-    "bot-ablatie": 0.027
+    "bot-ablatie": 0.026
    },
    "opzet": 8,
    "richtlijn": false,
@@ -1903,9 +1947,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "wervel-embolisatie": 0.031,
-    "tumorbloeding": 0.023,
-    "thyroid-ablatie": 0.022
+    "wervel-embolisatie": 0.032,
+    "tumorbloeding": 0.024,
+    "thyroid-ablatie": 0.023
    },
    "opzet": 8,
    "richtlijn": false,
@@ -1988,7 +2032,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.026,
-    "hcc-tace": 0.022,
+    "hcc-tace": 0.021,
     "rcc-ablatie": 0.018
    },
    "opzet": 8,
@@ -2032,49 +2076,45 @@
    "score": 10
   },
   {
-   "doi": "10.2196/111453",
-   "pmid": "43262252",
-   "titel": "Mobile Health-Based Remote Monitoring of Quality of Life and Recovery Trends in Patients With Metastatic Uveal Melanoma: Ancillary Study of the CHOPIN Randomized Controlled Trial.",
-   "tijdschrift": "J Med Internet Res",
-   "issn": "1438-8871",
-   "groep": "pubmed",
-   "datum": "2026-12-31",
-   "eerst_gezien": "2027-01-01",
+   "doi": "10.1007/s00262-026-04630-6",
+   "pmid": null,
+   "titel": "Histotripsy therapy elicits distinct anti-tumor immune responses unique from radiotherapy",
+   "tijdschrift": "Cancer Immunology, Immunotherapy",
+   "issn": "0340-7004",
+   "groep": "overig",
+   "datum": "2026-12-30",
+   "eerst_gezien": "2027-01-02",
    "routes": [
-    "pubmed"
+    "auteur"
    ],
-   "abstract": "BACKGROUND: Mobile health (mHealth) technologies enable remote monitoring and may provide clinical and scientific insights in oncology trials requiring intensive treatment and follow-up. Uveal melanoma (UM) is the most common intraocular malignancy in adults, and up to 50% of patients develop liver metastases associated with a poor prognosis. The Combining Hepatic Percutaneous Perfusion With Ipilimumab Plus Nivolumab in Advanced Uveal Melanoma (CHOPIN) trial evaluated the safety and efficacy of melphalan percutaneous hepatic perfusion (M-PHP) combined with ipilimumab and nivolumab (M-PHP+I/N) versus M-PHP alone in metastatic UM. A subgroup of participants used an mHealth platform to assess feasibility, quality of life (QoL), physical recovery, and associations between digital and clinical outcomes. OBJECTIVE: The primary objective of this ancillary study was to assess the feasibility of using an mHealth platform in patients with metastatic UM undergoing treatment. Secondary and exploratory objectives included assessing QoL, mobility, and recovery trends across the arms and exploring associations between adverse events (AEs) and digital end points. METHODS: The mHealth platform included electronic patient-reported outcomes (ePROs), a smartwatch, and a smart scale. The smartwatch collected heart rate and step count data, while the scale measured body weight. Device monitoring continued for 6 months, with a final QoL assessment at 12 months after enrollment. Clinical outcomes, including AEs, were recorded. Wearable-derived metrics were analyzed using linear mixed-effects models, and QoL data were analyzed using Wilcoxon signed-rank tests with Bonferroni correction. RESULTS: Nineteen patients participated (mean age 63.1, SD 10.2 years; range 39-75 years; 12 male patients). AE grade distribution differed significantly (P=.04), with grade 4 AEs more frequent in the M-PHP+I/N arm than in the M-PHP-only arm (n=6, 75% vs n=2, 18.2%). QoL remained stable over time in both treatment groups, with no significant longitudinal changes. Compliance with the remote monitoring platform was high, averaging 75% for ePROs, 81% for the smartwatch, and 82% for the scale. Wearable data showed gradual recovery in physical activity following treatment. AEs were associated with reduced activity levels and variations in heart rate patterns, indicating potential digital biomarkers. CONCLUSIONS: Monitoring based on mHealth proved feasible and offered valuable complementary insights beyond conventional QoL assessments. The results of this study further support the use of M-PHP+I/N over M-PHP alone, as the improved survival outcomes were achieved without compromising patients' QoL.",
+   "abstract": "Radiotherapy (RT) is a non-invasive approach that uses high-dose radiation to damage tumor cell DNA, leading to cell death. Histotripsy (HT) is the first non-invasive, non-thermal therapy that uses ultrasound pulses to destroy tumor tissue. It is unknown how RT and HT may differentially modulate the tumor immune microenvironment to enable tumor control. Therefore, we directly compared the immune responses following RT and HT in a murine model of pancreatic adenocarcinoma. While both RT and HT treatments induced local tumor control, single-cell RNA sequencing of CD45 + tumor-infiltrating lymphocytes revealed that RT and HT induce distinct immune responses. Within the myeloid compartment, only RT promoted a type I IFN response, while both RT and HT induced a TNF response. Within the T cell compartment, RT promoted the proliferation and type I IFN response of CD8 + T cells, while HT promoted expansion of immunosuppressed CD8 + and CD4 + T cells. Combination of RT or HT with anti-PD-L1 therapy enhanced local tumor control and delayed abscopal tumor growth through distinct mechanisms. Addition of anti-PD-L1 during HT treatment enhanced myeloid antigen presentation and TNF response pathway in myeloid, CD4 + , and CD8 + T cells compared to RT + anti-PD-L1. Furthermore, while RT + anti-PD-L1 promoted the expansion of proliferative CD8 + T cells, HT + anti-PD-L1 promoted the expansion of central memory and early effector CD8 + T cells with an enhanced T cell activation signature. Therefore, this study shows that combination of HT with anti-PD-L1 enhances anti-tumor immune mechanisms unique from RT.",
    "inhaal": false,
-   "pubmed_typen": [
-    "Journal Article",
-    "Randomized Controlled Trial"
-   ],
-   "auteurs": [
-    "Stuijt DG",
-    "Eleftheriou D",
-    "Radanovic I",
-    "Bosch JJ"
-   ],
-   "openalex": "W7255409745",
+   "openalex": "W7225748410",
    "type": "article",
    "citaties": 0,
+   "auteurs": [
+    "Erin A. Holcomb",
+    "Ashley N. Pearson",
+    "Reliza J. McGinnis",
+    "Clifford Suhyun Cho"
+   ],
+   "landen": [
+    "US"
+   ],
    "citeert_site": [
-    "ascopost.com/news/march-2026/metastatic-uveal-melanoma-nivoluma-and-ipilimumab-plus-percutaneous-hepatic-perfusion",
-    "doi.org/10.1097/cmr.0000000000000575",
-    "doi.org/10.1097/sla.0000000000006255",
-    "doi.org/10.1245/s10434-020-08741-x",
-    "link.springer.com/article/10.1007/s00270-024-03713-0",
-    "link.springer.com/article/10.1245/s10434-015-4968-3"
+    "doi.org/10.1080/02656736.2022.2112309",
+    "doi.org/10.1097/sla.0000000000006720",
+    "doi.org/10.1148/radiol.233051"
    ],
    "kaarten": [
-    "leverperfusie"
+    "histotripsie"
    ],
    "kaart_scores": {
-    "leverperfusie": 0.186,
-    "hcc-tare": 0.021,
-    "bc-cryo": 0.021
+    "histotripsie": 0.05,
+    "ect": 0.021,
+    "crc-ire": 0.02
    },
-   "opzet": -4,
+   "opzet": 0,
    "richtlijn": false,
    "score": 10
   },
@@ -2108,7 +2148,7 @@
    "kaarten": [],
    "kaart_scores": {
     "adrenal-ablatie": 0.039,
-    "wervel-embolisatie": 0.037,
+    "wervel-embolisatie": 0.038,
     "rcc-ablatie": 0.033
    },
    "opzet": 9,
@@ -2184,8 +2224,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.03,
-    "bc-lever": 0.027,
+    "hcc-tace": 0.029,
+    "bc-lever": 0.028,
     "hcc-ablatie": 0.026
    },
    "opzet": 9,
@@ -2464,9 +2504,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.027,
-    "vertebroplastiek": 0.02,
-    "lymfe-interventies": 0.019
+    "tumorbloeding": 0.028,
+    "lymfe-interventies": 0.019,
+    "vertebroplastiek": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -2678,9 +2718,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-ablatie": 0.039,
-    "rcc-ablatie": 0.033,
-    "hcc-ablatie": 0.032
+    "crc-ablatie": 0.038,
+    "rcc-ablatie": 0.032,
+    "hcc-ablatie": 0.031
    },
    "opzet": 0,
    "richtlijn": false,
@@ -2954,7 +2994,7 @@
    "kaart_scores": {
     "crc-ablatie": 0.033,
     "crc-ire": 0.029,
-    "bc-lever": 0.017
+    "hcc-tace": 0.017
    },
    "opzet": 3,
    "richtlijn": false,
@@ -3067,7 +3107,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.032,
+    "hcc-tace": 0.031,
     "hcc-tare": 0.027,
     "haic-hcc": 0.025
    },
@@ -3337,7 +3377,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ire-pancreas": 0.027,
+    "ire-pancreas": 0.028,
     "crc-tare": 0.027,
     "hcc-tace": 0.022
    },
@@ -3661,7 +3701,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.026,
-    "cca-arterieel": 0.024,
+    "cca-arterieel": 0.023,
     "bc-lever": 0.022
    },
    "opzet": 6,
@@ -3948,7 +3988,7 @@
    "kaarten": [],
    "kaart_scores": {
     "sarcoom-lokaal": 0.035,
-    "hcc-tace": 0.03,
+    "hcc-tace": 0.029,
     "crc-tare": 0.029
    },
    "opzet": 6,
@@ -4848,8 +4888,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.029,
     "leverperfusie": 0.028,
+    "hcc-tace": 0.028,
     "ect": 0.027
    },
    "opzet": 11,
@@ -4934,7 +4974,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.053,
-    "wervel-embolisatie": 0.032,
+    "wervel-embolisatie": 0.033,
     "histotripsie": 0.03
    },
    "opzet": 0,
@@ -4974,8 +5014,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.054,
-    "biopsie": 0.029,
+    "thyroid-ablatie": 0.053,
+    "biopsie": 0.03,
     "crc-ablatie": 0.028
    },
    "opzet": 5,
@@ -5354,7 +5394,7 @@
    "kaart_scores": {
     "wervel-embolisatie": 0.047,
     "tumorbloeding": 0.039,
-    "thyroid-ablatie": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -6542,9 +6582,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-lever": 0.039,
+    "bc-lever": 0.038,
     "histotripsie": 0.028,
-    "thyroid-ablatie": 0.024
+    "thyroid-ablatie": 0.025
    },
    "opzet": 5,
    "richtlijn": false,
@@ -7659,8 +7699,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ire-pancreas": 0.052,
-    "histotripsie": 0.037,
-    "neurolyse": 0.036
+    "neurolyse": 0.036,
+    "histotripsie": 0.036
    },
    "opzet": 0,
    "richtlijn": false,
@@ -8027,7 +8067,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.052,
+    "net-embolisatie": 0.051,
     "biopsie": 0.03,
     "long-ablatie": 0.02
    },
@@ -8115,53 +8155,9 @@
     "bc-lever"
    ],
    "kaart_scores": {
-    "bc-lever": 0.064,
+    "bc-lever": 0.063,
     "ire-pancreas": 0.047,
     "neurolyse": 0.037
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 6
-  },
-  {
-   "doi": "10.1016/j.ejrad.2026.112657",
-   "pmid": "41576426",
-   "titel": "Radiation segmentectomy for treatment of hepatic oligometastases greater than 3 cm.",
-   "tijdschrift": "Eur J Radiol",
-   "issn": "1872-7727",
-   "groep": "pubmed",
-   "datum": "2026-01-05",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "PURPOSE: The effectiveness of percutaneous thermoablation as curative treatment of hepatic oligometastases greater than 3 cm can be limited by the ability to achieve adequate ablation coverage. Radiation segmentectomy (RS) using yttrium-90 (Y90) microspheres is an established treatment and potentially curative for hepatocellular carcinoma (HCC) up to 8 cm. This study evaluates the safety and effectiveness of RS for secondary liver tumors larger than 3 cm. METHODS: A retrospective review at a single institution was performed from December 2017 to February 2024 to include patients treated with transarterial radioembolization (TARE) for liver metastases using glass Y90 microspheres. RS was defined as a target dose > 200 Gy to no more than two liver segments. The following outcomes were retrieved: overall survival (OS), radiologic response, progression-free survival (PFS), adverse events, and 3-month serum toxicity. RESULTS: A total of 14 patients (mean age: 64.2 ± 18.5, M:F = 5:9) with secondary liver tumors (mean diameter: 4.7 ± 1.4 cm; single hepatic lesion: 57.1 %[8/14]), including 5 colorectal cancer (35.7 %), 2 renal cell carcinoma (14.3 %), 2 uveal melanoma (14.3 %), 2 adenoid cystic carcinoma (14.3 %), 1 pancreatic adenocarcinoma (7.1 %), 1 endometrial carcinoma (7.1 %), and 1 tonsillar adenocarcinoma (7.1 %). The mean segmentectomy dose was 352.6 ± 149.1 Gy. Response rate and disease control rate were 42.9 % (6/14) and 85.7 % (12/14), respectively. The 1-yr and 3-yr target tumor response rates were 51.4 % (95 %CI: 21.9-74.8 %) and 34.2 % (95 %CI: 7.1-64.9 %), respectively, with a median PFS of 16.3 months 95 %CI: 5.4 months-not reached). The 1-yr and 3-yr OS were 80.8 % (95 %CI: 42.4-94.9 %) and 40.4 % (95 %CI: 9.8-70.2 %), respectively, with a median OS of 24.3 months (95 %CI: 8.9-not reached). One patient developed grade 3 thrombocytopenia, requiring holding of systemic treatment (7.1 %). No additional grade 3 or above adverse events occurred. CONCLUSION: Preliminary results suggest that RS is a feasible treatment option for secondary liver tumors > 3 cm with few major adverse events.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Yu Q",
-    "Ahmed A",
-    "Badar W",
-    "Ahmed O"
-   ],
-   "openalex": "W7118167369",
-   "type": "article",
-   "citaties": 2,
-   "landen": [
-    "US"
-   ],
-   "citeert_site": [
-    "doi.org/10.1016/s1470-2045(24)00660-0"
-   ],
-   "kaarten": [
-    "crc-ablatie"
-   ],
-   "kaart_scores": {
-    "hcc-tare": 0.058,
-    "crc-tare": 0.054,
-    "leverperfusie": 0.048
    },
    "opzet": 0,
    "richtlijn": false,
@@ -8196,7 +8192,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.052,
+    "hcc-tace": 0.051,
     "haic-hcc": 0.042,
     "hcc-tare": 0.039
    },
@@ -8696,7 +8692,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.045,
+    "thyroid-ablatie": 0.044,
     "hcc-ablatie": 0.02,
     "pve": 0.017
    },
@@ -9004,7 +9000,7 @@
    },
    "opzet": 0,
    "richtlijn": false,
-   "score": 5.6
+   "score": 5.4
   },
   {
    "doi": "10.1148/radiol.252803",
@@ -9045,7 +9041,7 @@
    },
    "opzet": 0,
    "richtlijn": false,
-   "score": 5.6
+   "score": 5.4
   },
   {
    "doi": "10.1148/radiol.262757",
@@ -9085,7 +9081,7 @@
    },
    "opzet": 0,
    "richtlijn": false,
-   "score": 5.6
+   "score": 5.4
   },
   {
    "doi": "10.1016/j.jvir.2026.108391",
@@ -9893,9 +9889,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.028,
-    "vertebroplastiek": 0.019,
-    "bc-lever": 0.011
+    "tumorbloeding": 0.029,
+    "vertebroplastiek": 0.016,
+    "hcc-tace": 0.012
    },
    "opzet": 0,
    "richtlijn": false,
@@ -10040,7 +10036,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.036,
+    "hcc-tace": 0.037,
     "hcc-tare": 0.019,
     "haic-hcc": 0.019
    },
@@ -10077,7 +10073,7 @@
    "kaart_scores": {
     "hcc-tare": 0.04,
     "crc-tare": 0.023,
-    "hcc-tace": 0.021
+    "hcc-tace": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -10253,7 +10249,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.023,
+    "hcc-tace": 0.024,
     "net-embolisatie": 0.02,
     "histotripsie": 0.017
    },
@@ -10292,7 +10288,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.037,
     "vcs-stent": 0.03,
-    "hcc-tace": 0.018
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -10921,7 +10917,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.017,
+    "hcc-tace": 0.018,
     "lymfe-interventies": 0.015,
     "conduit-enkelj": 0.011
    },
@@ -11330,7 +11326,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-tare": 0.031,
-    "hcc-tare": 0.028,
+    "hcc-tare": 0.027,
     "histotripsie": 0.026
    },
    "opzet": 9,
@@ -11442,8 +11438,8 @@
    ],
    "kaart_scores": {
     "cca-arterieel": 0.071,
-    "hcc-tare": 0.059,
-    "cca-ablatie": 0.057
+    "hcc-tare": 0.058,
+    "cca-ablatie": 0.056
    },
    "opzet": 3,
    "richtlijn": false,
@@ -11640,7 +11636,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "prostaat-ablatie": 0.052,
+    "prostaat-ablatie": 0.051,
     "sarcoom-lokaal": 0.041,
     "rcc-ablatie": 0.031
    },
@@ -11966,7 +11962,7 @@
    "kaart_scores": {
     "lymfocele": 0.049,
     "biopsie": 0.045,
-    "thyroid-ablatie": 0.038
+    "thyroid-ablatie": 0.037
    },
    "opzet": 3,
    "richtlijn": false,
@@ -12004,7 +12000,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "vertebroplastiek": 0.041,
+    "vertebroplastiek": 0.042,
     "bot-consolidatie": 0.041,
     "wervel-embolisatie": 0.035
    },
@@ -12238,7 +12234,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.044,
+    "hcc-tare": 0.043,
     "hcc-tace": 0.043,
     "bc-lever": 0.039
    },
@@ -12282,7 +12278,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.044,
+    "thyroid-ablatie": 0.043,
     "ect": 0.042,
     "prostaat-ablatie": 0.035
    },
@@ -12728,7 +12724,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "wervel-ablatie": 0.043,
+    "wervel-ablatie": 0.044,
     "tumorbloeding": 0.043,
     "urineweg-drainage": 0.031
    },
@@ -13414,7 +13410,7 @@
    "kaart_scores": {
     "crc-tare": 0.032,
     "hcc-tare": 0.022,
-    "hcc-tace": 0.02
+    "hcc-tace": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -13451,7 +13447,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.036,
     "lymfe-interventies": 0.027,
-    "hcc-tace": 0.025
+    "hcc-tace": 0.026
    },
    "opzet": 0,
    "richtlijn": false,
@@ -13487,7 +13483,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.031,
-    "biopsie": 0.027,
+    "biopsie": 0.028,
     "crc-ire": 0.025
    },
    "opzet": 0,
@@ -14324,7 +14320,7 @@
    "kaart_scores": {
     "haic-hcc": 0.04,
     "hcc-tace": 0.032,
-    "hcc-tare": 0.03
+    "hcc-tare": 0.031
    },
    "opzet": 3,
    "richtlijn": false,
@@ -15017,7 +15013,7 @@
    "kaart_scores": {
     "biopsie": 0.04,
     "lymfocele": 0.026,
-    "bc-cryo": 0.02
+    "rcc-ablatie": 0.019
    },
    "opzet": 3,
    "richtlijn": false,
@@ -15137,8 +15133,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.024,
     "ect": 0.024,
+    "tumorbloeding": 0.023,
     "cca-arterieel": 0.019
    },
    "opzet": 3,
@@ -15220,8 +15216,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.03,
-    "tumorbloeding": 0.026,
-    "thyroid-ablatie": 0.026
+    "thyroid-ablatie": 0.027,
+    "tumorbloeding": 0.026
    },
    "opzet": 3,
    "richtlijn": false,
@@ -15344,7 +15340,7 @@
    "kaart_scores": {
     "hcc-tace": 0.024,
     "histotripsie": 0.019,
-    "hcc-tare": 0.014
+    "hcc-tare": 0.015
    },
    "opzet": 3,
    "richtlijn": false,
@@ -15552,7 +15548,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ablatie": 0.03,
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.027,
     "hcc-ablatie": 0.024
    },
    "opzet": 3,
@@ -15593,7 +15589,7 @@
    "kaart_scores": {
     "desmoid-cryo": 0.049,
     "prostaat-ablatie": 0.03,
-    "long-ablatie": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 3,
    "richtlijn": false,
@@ -15711,8 +15707,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.03,
     "pve": 0.03,
+    "thyroid-ablatie": 0.029,
     "tumorbloeding": 0.022
    },
    "opzet": 3,
@@ -16213,8 +16209,8 @@
    "kaarten": [],
    "kaart_scores": {
     "long-ablatie": 0.031,
-    "crc-tare": 0.025,
-    "wervel-ablatie": 0.024
+    "wervel-ablatie": 0.024,
+    "crc-tare": 0.024
    },
    "opzet": 3,
    "richtlijn": false,
@@ -16334,8 +16330,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ire-pancreas": 0.045,
-    "neurolyse": 0.037,
+    "ire-pancreas": 0.046,
+    "neurolyse": 0.036,
     "biopsie": 0.03
    },
    "opzet": 9,
@@ -16661,7 +16657,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.038,
-    "hcc-tace": 0.02,
+    "hcc-tace": 0.019,
     "lymfe-interventies": 0.016
    },
    "opzet": 0,
@@ -16697,7 +16693,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "wervel-ablatie": 0.022,
+    "wervel-ablatie": 0.021,
     "hcc-ablatie": 0.021,
     "tumorbloeding": 0.019
    },
@@ -16886,7 +16882,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.053,
+    "hcc-tace": 0.052,
     "hcc-tare": 0.035,
     "net-embolisatie": 0.034
    },
@@ -16927,9 +16923,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.027,
-    "biopsie": 0.022,
-    "urineweg-drainage": 0.021
+    "ect": 0.028,
+    "hcc-tace": 0.023,
+    "biopsie": 0.023
    },
    "opzet": 3,
    "richtlijn": false,
@@ -17012,7 +17008,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tare": 0.045,
-    "hcc-tace": 0.041,
+    "hcc-tace": 0.04,
     "hcc-ablatie": 0.032
    },
    "opzet": 0,
@@ -17969,7 +17965,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.052,
-    "hcc-tare": 0.044,
+    "hcc-tare": 0.043,
     "hcc-ablatie": 0.038
    },
    "opzet": 2,
@@ -18121,7 +18117,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "leverperfusie": 0.039,
+    "leverperfusie": 0.038,
     "vcs-stent": 0.021,
     "bot-consolidatie": 0.021
    },
@@ -18163,8 +18159,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.045,
-    "wervel-embolisatie": 0.029,
+    "tumorbloeding": 0.044,
+    "wervel-embolisatie": 0.028,
     "rcc-ablatie": 0.024
    },
    "opzet": 0,
@@ -18287,7 +18283,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.045,
     "crc-ablatie": 0.026,
-    "long-ablatie": 0.024
+    "hcc-tare": 0.024
    },
    "opzet": 2,
    "richtlijn": false,
@@ -18484,7 +18480,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.042,
-    "hcc-tare": 0.029,
+    "hcc-tare": 0.03,
     "wervel-ablatie": 0.028
    },
    "opzet": 2,
@@ -18528,8 +18524,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tare": 0.042,
-    "hcc-tace": 0.018,
-    "bc-lever": 0.018
+    "bc-lever": 0.018,
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -18686,8 +18682,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.052,
-    "net-embolisatie": 0.028,
-    "hcc-tare": 0.028
+    "hcc-tare": 0.029,
+    "net-embolisatie": 0.028
    },
    "opzet": 2,
    "richtlijn": false,
@@ -18766,8 +18762,8 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.035,
-    "long-ablatie": 0.027,
-    "thyroid-ablatie": 0.026
+    "thyroid-ablatie": 0.027,
+    "long-ablatie": 0.027
    },
    "opzet": 2,
    "richtlijn": false,
@@ -19081,7 +19077,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.028,
     "lymfe-interventies": 0.022,
-    "rcc-ablatie": 0.02
+    "rcc-ablatie": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -19161,9 +19157,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.027,
-    "histotripsie": 0.014,
-    "hcc-tace": 0.012
+    "net-embolisatie": 0.024,
+    "histotripsie": 0.012,
+    "hcc-tare": 0.011
    },
    "opzet": 0,
    "richtlijn": false,
@@ -19244,7 +19240,7 @@
    "kaarten": [],
    "kaart_scores": {
     "thyroid-ablatie": 0.026,
-    "neurolyse": 0.026,
+    "neurolyse": 0.025,
     "rcc-ablatie": 0.021
    },
    "opzet": 0,
@@ -19651,7 +19647,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.032,
+    "hcc-tace": 0.031,
     "hcc-ablatie": 0.03,
     "prostaat-ablatie": 0.027
    },
@@ -19978,7 +19974,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.043,
     "histotripsie": 0.028,
-    "hcc-tace": 0.025
+    "hcc-tace": 0.026
    },
    "opzet": 2,
    "richtlijn": false,
@@ -20137,7 +20133,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "long-ablatie": 0.036,
+    "long-ablatie": 0.037,
     "biopsie": 0.035,
     "hcc-ablatie": 0.026
    },
@@ -20529,7 +20525,7 @@
    "kaart_scores": {
     "bc-cryo": 0.065,
     "biopsie": 0.023,
-    "long-ablatie": 0.022
+    "histotripsie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -20734,7 +20730,7 @@
    "kaart_scores": {
     "bc-lever": 0.037,
     "cca-arterieel": 0.036,
-    "hcc-tace": 0.035
+    "net-embolisatie": 0.034
    },
    "opzet": 0,
    "richtlijn": false,
@@ -21074,7 +21070,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.042,
     "hcc-tace": 0.041,
-    "hcc-tare": 0.026
+    "hcc-tare": 0.027
    },
    "opzet": 2,
    "richtlijn": false,
@@ -21190,8 +21186,8 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.025,
-    "vertebroplastiek": 0.024,
-    "ect-wervel": 0.024
+    "ect-wervel": 0.024,
+    "vertebroplastiek": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -21233,93 +21229,6 @@
     "bc-lever": 0.017,
     "pve": 0.015,
     "wervel-ablatie": 0.013
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 4
-  },
-  {
-   "doi": "10.1007/s12328-025-02274-0",
-   "pmid": "41489797",
-   "titel": "An intercostal artery aneurysm rupture in a patient with neurofibromatosis type 1-associated gastrointestinal stromal tumor during sunitinib therapy.",
-   "tijdschrift": "Clin J Gastroenterol",
-   "issn": "1865-7265",
-   "groep": "pubmed",
-   "datum": "2026-01-05",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Neurofibromatosis type 1 (NF1) is associated with an increased risk of gastrointestinal stromal tumors (GISTs). Vasculopathy, such as aneurysms, is a recognized complication of NF1; however, it is little known among gastroenterologists. We report a 65-year-old woman with NF1 who developed hemorrhagic shock due to rupture of an intercostal artery aneurysm during sunitinib therapy. The patient underwent distal gastrectomy for duodenal GIST at age 49, but later developed hepatic and peritoneal recurrence. Because of failure of imatinib therapy and multiple transarterial embolization procedures, sunitinib therapy was initiated, stabilizing the disease for nine months. During treatment, she developed acute back pain with severe hypertension (220/106 mmHg) and was immediately admitted, where intravenous nicardipine was administered. Despite initial stabilization, the patient abruptly went into shock the following day. Dynamic computed tomography (CT) revealed a massive right hemothorax, posterior mediastinal hematoma, and contrast extravasation from a right intercostal artery aneurysm. Emergency angiography confirmed rupture of the ninth intercostal artery aneurysm measuring 18 mm. Embolization with microcoils achieved complete hemostasis. The patient recovered without sequelae and was discharged on day 34. Through a literature review, we identified 16 cases of intercostal artery aneurysm rupture in NF1. Of these, 11 were treated with embolization, although two experienced rebleeding. Sunitinib inhibits vascular endothelial growth factor signaling, which can induce hypertension and destabilize vascular integrity. Sunitinib therapy in NF1 patients requires strict blood pressure control. Additionally, pre-treatment vascular screening with CT angiography may be warranted.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Journal Article",
-    "Case Reports"
-   ],
-   "auteurs": [
-    "Kanda T",
-    "Muneoka Y",
-    "Ito K",
-    "Wakai T"
-   ],
-   "openalex": "W7118189539",
-   "type": "article",
-   "citaties": 3,
-   "landen": [
-    "JP"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "tumorbloeding"
-   ],
-   "kaart_scores": {
-    "tumorbloeding": 0.061,
-    "sarcoom-lokaal": 0.046,
-    "hcc-tace": 0.024
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 4
-  },
-  {
-   "doi": "10.1016/j.amjoto.2026.104860",
-   "pmid": "42224886",
-   "titel": "Pseudo-aneurysm of the posterior auricular artery after oncological neck dissection.",
-   "tijdschrift": "Am J Otolaryngol",
-   "issn": "1532-818X",
-   "groep": "pubmed",
-   "datum": "2026-05-27",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Pseudo-aneurysm of the posterior auricular artery after modified radical neck dissection is an extremely rare and potentially life-threatening complication. To our knowledge, this is the first reported case of post-neck dissection pseudoaneurysm presenting with bleeding from the orifice of Stensen's duct. A 46-year-old man underwent right submandibulectomy and modified radical neck dissection for carcinoma ex pleomorphic adenoma with cervical lymph node metastasis. On postoperative day 14, the patient presented with sudden and persistent intraoral bleeding. Examination revealed active bleeding from the orifice of the right Stensen's duct. Routine coagulation tests were within normal limits, and no coagulopathy was identified. Initial management for suspected parotid fistula was ineffective. Contrast-enhanced computed tomography showed a well-defined enhancing lesion in the parotid gland. Digital subtraction angiography confirmed a pseudo-aneurysm arising from the right posterior auricular artery. Successful superselective endovascular embolization was performed using platinum coils. The patient recovered uneventfully and remained free of recurrence or sequelae during 3 years of follow-up. This case emphasizes the importance of early recognition and urgent endovascular management for this rare complication.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Yin X",
-    "Hze-Khoong EP",
-    "Hu L",
-    "Hu L"
-   ],
-   "openalex": "W7162490236",
-   "type": "article",
-   "citaties": 0,
-   "landen": [
-    "CN",
-    "SG"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "tumorbloeding"
-   ],
-   "kaart_scores": {
-    "tumorbloeding": 0.06,
-    "thyroid-ablatie": 0.049,
-    "lymfocele": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -21728,85 +21637,35 @@
    "score": 4
   },
   {
-   "doi": "10.1016/j.aed.2026.08.021",
-   "pmid": "43260976",
-   "titel": "Postoperative Management of Malignant Struma Ovarii: A Case Series.",
-   "tijdschrift": "AACE Endocrinol Diabetes",
-   "issn": "3050-9157",
+   "doi": "10.1016/j.clinre.2026.102998",
+   "pmid": "43265665",
+   "titel": "Adjuvant TACE Plus Lenvatinib and Sintilimab Was Associated with Improved Recurrence-Free Survival in High-Risk Hepatocellular Carcinoma after Curative Resection: A Retrospective Cohort Study.",
+   "tijdschrift": "Clin Res Hepatol Gastroenterol",
+   "issn": "2210-741X",
    "groep": "pubmed",
-   "datum": "2026-09-12",
-   "eerst_gezien": "2027-01-01",
+   "datum": "2027",
+   "eerst_gezien": "2027-01-02",
    "routes": [
     "pubmed"
    ],
-   "abstract": "BACKGROUND: Malignant struma ovarii is a rare form of ovarian teratoma defined by the presence of malignant thyroid tissue. Malignant transformation occurs in only 0.3 to 5% of struma ovarii cases. The objective of this report is to describe 3 patients with pathologically confirmed malignant struma ovarii who were managed using distinct therapeutic approaches. CASE PRESENTATION: The first patient, a 28-year-old woman presented with a 12 cm left ovarian mass and papillary thyroid carcinoma arising in struma ovarii. The second patient, a 43-year-old woman, presented with an invasive encapsulated follicular variant of papillary thyroid carcinoma arising in struma ovarii, with focal angioinvasion, lymphatic invasion, and multiple thyroid nodules. The third patient, a 62 year old woman had papillary thyroid carcinoma, infiltrative follicular variant, arising in struma ovarii, as well as an incidental papillary thyroid microcarcinoma identified on thyroid pathology. DISCUSSION: Management strategies for these patients were individualized based on tumor histology, recurrence risk, and likelihood of metastatic disease. The first patient received conservative management with surveillance alone. The second patient underwent total thyroidectomy followed by long-term surveillance. The third patient, a 62-year-old woman, received the most aggressive management with radioactive iodine ablation. CONCLUSION: Malignant struma ovarii is a rare entity with limited evidence to guide management. These cases highlight variability in presentation and treatment approaches, emphasizing the importance of individualized management and multidisciplinary care.",
-   "inhaal": false,
-   "pubmed_typen": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Regalla S",
-    "Kaval R",
-    "Kaval R"
-   ],
-   "openalex": "W7212368470",
-   "type": "article",
-   "citaties": 0,
-   "landen": [
-    "US"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "thyroid-ablatie"
-   ],
-   "kaart_scores": {
-    "thyroid-ablatie": 0.098,
-    "lymfocele": 0.023,
-    "lymfe-interventies": 0.02
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 4
-  },
-  {
-   "doi": "10.3389/fphar.2026.2006391",
-   "pmid": "43259945",
-   "titel": "PD-1 inhibitor- and TKI-based neoadjuvant multimodal therapy versus upfront hepatectomy followed by adjuvant TACE for resectable hepatocellular carcinoma with portal vein tumor thrombus: a propensity score-matched study.",
-   "tijdschrift": "Front Pharmacol",
-   "issn": "1663-9812",
-   "groep": "pubmed",
-   "datum": "2026-12-16",
-   "eerst_gezien": "2027-01-01",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "OBJECTIVE: The optimal perioperative treatment sequence for resectable hepatocellular carcinoma with portal vein tumor thrombus (HCC-PVTT) remains uncertain. This study compared survival and perioperative outcomes between a neoadjuvant multimodal strategy incorporating a tyrosine kinase inhibitor (TKI) and programmed cell death protein 1 (PD-1) blockade and upfront hepatectomy followed by adjuvant transarterial chemoembolization (TACE). METHODS: We retrospectively analyzed 123 patients with initially resectable HCC-PVTT treated between March 2015 and March 2025. Patients received either a neoadjuvant multimodal treatment strategy (n = 63) or upfront hepatectomy followed by postoperative TACE (n = 60). The primary endpoints were event-free survival (EFS) and overall survival (OS). Propensity score matching (PSM), multivariable Cox regression, overlap weighting, and a 120-day landmark analysis were used to assess the association between treatment strategies and outcomes. RESULTS: PSM yielded 40 pairs. In the matched cohort, median EFS was 14.9 months with neoadjuvant therapy and 4.8 months with upfront hepatectomy followed by postoperative TACE (log-rank P = 0.007). Median OS was not reached in the neoadjuvant group and was 49.1 months in the upfront surgery group (log-rank P < 0.001). In the full cohort, upfront hepatectomy followed by postoperative TACE was associated with higher hazards of EFS events (adjusted hazard ratio [HR], 2.67; 95% confidence interval [CI], 1.46-4.90; P = 0.001) and all-cause death (adjusted HR, 3.95; 95% CI, 1.15-13.55; P = 0.029) than neoadjuvant therapy. The corresponding adjusted HR for all-cause death in the matched cohort was 7.05 (95% CI, 0.73-68.34). Among the 45 patients who underwent resection after neoadjuvant therapy, 40.0% achieved a major pathological response and 24.4% achieved a pathological complete response. CONCLUSION: In patients with initially resectable HCC-PVTT, neoadjuvant multimodal therapy was associated with longer EFS than upfront hepatectomy followed by postoperative TACE. The OS estimates also favored the neoadjuvant strategy. Few deaths and shorter follow-up in the neoadjuvant group limited the precision of the OS comparison, particularly in the adjusted analysis after PSM.",
+   "abstract": "PURPOSE: We compared recurrence-free survival (RFS) after adjuvant transarterial chemoembolization (TACE) plus lenvatinib and sintilimab versus TACE alone in patients with high-risk hepatocellular carcinoma (HCC) after curative resection. We also described symptoms and functioning during combination therapy. METHODS: We screened 1,022 consecutive patients who underwent curative resection for HCC at one center between September 2019 and December 2021. Of 212 eligible high-risk patients, 109 received combination therapy and 103 received TACE alone. RFS was the primary endpoint. We compared survival using the log-rank test and estimated hazard ratios (HRs) for RFS using Cox regression. Secondary endpoints included overall survival (OS), safety, and exploratory patient-reported outcomes (PROs), assessed at months 1, 3, and 6 in the combination group only. RESULTS: Median RFS was 30 months (95% CI, 20.6-39.4) with combination therapy and 17 months (95% CI, 14.0-20.0) with TACE alone (log-rank P = 0.034). The adjusted HR for an RFS event was 0.643 (95% CI, 0.461-0.896, P = 0.009). OS did not differ significantly (log-rank P = 0.137). In the combination group, mean global health status was 75.84 at month 1 and 81.50 at month 6, and mean EORTC QLQ-C30 fatigue scores were 29.15 and 22.63, respectively. Grade 3-4 treatment-related adverse events occurred in 13/109 patients (11.9%) receiving combination therapy and 6/103 (5.8%) receiving TACE alone. CONCLUSION: Combination therapy was associated with longer RFS after adjustment for measured baseline factors. Treatment selection and unmeasured prognostic differences may have influenced this association. Without pretreatment scores or PRO data from the TACE-alone group, changes in symptoms and functioning cannot be attributed to combination therapy.",
    "inhaal": false,
    "pubmed_typen": [
     "Journal Article"
    ],
    "auteurs": [
-    "Jiang S",
-    "Xu S",
-    "Huang B",
-    "Tang Z"
+    "Hou G",
+    "Wang J",
+    "Li W",
+    "Zhou W"
    ],
-   "openalex": "W7252606669",
-   "type": "article",
-   "citaties": 0,
-   "landen": [
-    "CN"
-   ],
-   "citeert_site": [],
    "kaarten": [
-    "hcc-tace",
-    "haic-hcc"
+    "hcc-tace"
    ],
    "kaart_scores": {
-    "hcc-tace": 0.078,
-    "haic-hcc": 0.078,
-    "cca-arterieel": 0.045
+    "hcc-tace": 0.065,
+    "cca-arterieel": 0.049,
+    "haic-hcc": 0.048
    },
    "opzet": 0,
    "richtlijn": false,
@@ -22029,7 +21888,7 @@
    "kaarten": [],
    "kaart_scores": {
     "haic-hcc": 0.035,
-    "hcc-tace": 0.032,
+    "hcc-tace": 0.031,
     "cca-arterieel": 0.02
    },
    "opzet": 3,
@@ -22143,8 +22002,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "haic-hcc": 0.054,
-    "hcc-tace": 0.044,
+    "haic-hcc": 0.053,
+    "hcc-tace": 0.045,
     "hcc-tare": 0.036
    },
    "opzet": 3,
@@ -22219,9 +22078,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "haic-hcc": 0.052,
-    "hcc-tace": 0.051,
-    "hcc-tare": 0.041
+    "haic-hcc": 0.051,
+    "hcc-tace": 0.05,
+    "hcc-tare": 0.042
    },
    "opzet": 3,
    "richtlijn": false,
@@ -22408,7 +22267,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "long-ablatie": 0.045,
+    "long-ablatie": 0.044,
     "sarcoom-lokaal": 0.043,
     "adrenal-ablatie": 0.034
    },
@@ -22482,7 +22341,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.031,
+    "ect": 0.032,
     "ire-pancreas": 0.03,
     "crc-ire": 0.029
    },
@@ -22834,7 +22693,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.042,
+    "hcc-tare": 0.041,
     "hcc-tace": 0.036,
     "haic-hcc": 0.032
    },
@@ -23099,7 +22958,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "sarcoom-lokaal": 0.041,
+    "sarcoom-lokaal": 0.042,
     "crc-ablatie": 0.03,
     "thyroid-ablatie": 0.029
    },
@@ -23242,8 +23101,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.017,
     "cca-biliair": 0.017,
+    "thyroid-ablatie": 0.016,
     "wervel-ablatie": 0.014
    },
    "opzet": 3,
@@ -23392,7 +23251,7 @@
    },
    "opzet": 0,
    "richtlijn": false,
-   "score": 3.6
+   "score": 3.4
   },
   {
    "doi": "10.1148/radiol.261217",
@@ -23422,49 +23281,12 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.022,
-    "hcc-tace": 0.014,
+    "hcc-tace": 0.016,
     "hcc-ablatie": 0.012
    },
    "opzet": 0,
    "richtlijn": false,
-   "score": 3.6
-  },
-  {
-   "doi": "10.1148/radiol.260523",
-   "pmid": null,
-   "titel": "Image-guided, focused ultrasound-mediated CD47 blockade in a diffuse intrinsic pontine glioma mouse model",
-   "tijdschrift": "Radiology",
-   "issn": "0033-8419",
-   "groep": "groep_b",
-   "datum": "2026-12-31",
-   "eerst_gezien": "2027-01-01",
-   "routes": [
-    "tijdschrift"
-   ],
-   "abstract": "Background: Diffuse intrinsic pontine glioma (DIPG) is a uniformly fatal pediatric brain cancer in which the intact blood-brain barrier (BBB) prevents effective drug delivery. Anti-CD47 antibody (aCD47) prolonged survival in preclinical brain cancer models, and microbubble-enabled focused ultrasound (MB-FUS) transiently and safely opens the BBB. Purpose: To assess MB-FUS with systemic radiolabeled aCD47 for regional antibody delivery and antitumor response in DIPG-bearing mice. Materials and Methods: The aCD47 magrolimab was radiolabeled with zirconium-89 (⁸⁹Zr). In vitro, CD47 blockade was assessed in DIPG cells co-cultured with macrophages. Hemispheric delivery of ⁸⁹Zr-aCD47 was assessed by PET in 10 validation mice. In vivo, DIPG-bearing mice received intravenous aCD47 alone (n=4), MB-FUS alone (n=3), or combined MB-FUS with intravenous aCD47 (n=4 allocated, n=2 evaluable after two procedure-related deaths). Therapeutic outcomes were evaluated using bioluminescence imaging and MRI. Hemispheric standardized uptake value was compared with a mixed-effects model. Response proportions were compared with the Fisher exact test. Survival was analyzed with the Kaplan-Meier method. Results: In vitro, CD47 blockade reduced DIPG cell survival in macrophage co-cultures (196 ± 24 vs 7556 ± 297 photons/s at 24 hours; P < .001). Radiolabeling preserved aCD47 binding affinity to CD47 (dissociation constant, 3.43 vs 3.41 nM). In validation mice, mean standardized uptake value was higher in the targeted than untargeted hemisphere (0.31 ± 0.12 vs 0.20 ± 0.07; P = .005). Neither aCD47 alone ( P = .37) nor MB-FUS alone ( P = .76) altered tumor signal. In both evaluable combination-treated mice, bioluminescence signal was absent from 3 weeks and T2 hyperintensity resolved by 3 months after treatment (2/2 vs 0/11 controls; P = .01). Four of 14 mice (29%) died during the combined MB-FUS, antibody, and PET session. Conclusion: MB-FUS-mediated BBB opening combined with systemic aCD47 was followed by an exploratory, durable imaging response in two evaluable DIPG-bearing mice, and ⁸⁹Zr-immunoPET quantified regional antibody delivery.",
-   "inhaal": false,
-   "openalex": "W7255372239",
-   "type": "article",
-   "citaties": 0,
-   "auteurs": [
-    "David Gulisashvili",
-    "Pavlos Anastasiadis",
-    "Guanda Qiao",
-    "Mirosław Janowski"
-   ],
-   "landen": [
-    "US"
-   ],
-   "citeert_site": [],
-   "kaarten": [],
-   "kaart_scores": {
-    "ect": 0.028,
-    "biopsie": 0.023,
-    "hcc-tace": 0.021
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 3.6
+   "score": 3.4
   },
   {
    "doi": "10.1038/s41598-026-48829-0",
@@ -23499,7 +23321,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.05,
-    "long-ablatie": 0.036,
+    "long-ablatie": 0.035,
     "hcc-ablatie": 0.034
    },
    "opzet": 2,
@@ -23623,7 +23445,7 @@
    "kaart_scores": {
     "cca-biliair": 0.031,
     "neurolyse": 0.03,
-    "bc-lever": 0.028
+    "thyroid-ablatie": 0.028
    },
    "opzet": 5,
    "richtlijn": false,
@@ -23706,7 +23528,7 @@
    "kaart_scores": {
     "cca-arterieel": 0.056,
     "hcc-tare": 0.046,
-    "hcc-tace": 0.037
+    "net-embolisatie": 0.036
    },
    "opzet": 0,
    "richtlijn": false,
@@ -24074,7 +23896,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.033,
-    "hcc-tace": 0.032,
+    "hcc-tace": 0.033,
     "pve": 0.031
    },
    "opzet": 0,
@@ -24115,9 +23937,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-ablatie": 0.034,
     "hcc-ablatie": 0.033,
-    "rcc-ablatie": 0.031
+    "crc-ablatie": 0.033,
+    "rcc-ablatie": 0.03
    },
    "opzet": 0,
    "richtlijn": false,
@@ -24279,45 +24101,6 @@
    "score": 2.9
   },
   {
-   "doi": "10.1016/j.hpb.2026.08.536",
-   "pmid": null,
-   "titel": "Percutaneous Hepatic Artery Infusion Chemotherapy Following Curative Resection for Colorectal Liver Metastases",
-   "tijdschrift": "HPB",
-   "issn": "1365-182X",
-   "groep": "groep_b",
-   "datum": "2026-01-01",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "tijdschrift"
-   ],
-   "abstract": "",
-   "inhaal": true,
-   "openalex": "W7223564963",
-   "type": "conference-abstract",
-   "citaties": 0,
-   "auteurs": [
-    "P.K. Peta",
-    "S. Patkar",
-    "M. Goel",
-    "Prabhat Ghanshyam Bhargava"
-   ],
-   "landen": [
-    "IN"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "leverperfusie"
-   ],
-   "kaart_scores": {
-    "leverperfusie": 0.062,
-    "crc-tare": 0.05,
-    "cca-arterieel": 0.048
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 2.9
-  },
-  {
    "doi": "10.1200/jco.2026.44.2_suppl.624",
    "pmid": null,
    "titel": "Proposal of a novel pND-based staging system for locoregional gastric neuroendocrine carcinoma: A multicenter retrospective study.",
@@ -24347,7 +24130,7 @@
    "kaarten": [],
    "kaart_scores": {
     "cca-arterieel": 0.056,
-    "hcc-ablatie": 0.034,
+    "hcc-ablatie": 0.033,
     "hcc-tace": 0.032
    },
    "opzet": 2,
@@ -24587,7 +24370,7 @@
    "kaart_scores": {
     "ire-pancreas": 0.034,
     "cca-arterieel": 0.034,
-    "hcc-tare": 0.024
+    "hcc-tare": 0.025
    },
    "opzet": 6,
    "richtlijn": false,
@@ -24822,8 +24605,8 @@
    ],
    "kaarten": [],
    "kaart_scores": {
-    "wervel-embolisatie": 0.051,
-    "tumorbloeding": 0.047,
+    "wervel-embolisatie": 0.052,
+    "tumorbloeding": 0.048,
     "hcc-tace": 0.019
    },
    "opzet": 0,
@@ -25220,7 +25003,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.056,
     "biopsie": 0.03,
-    "long-ablatie": 0.021
+    "long-ablatie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -25299,8 +25082,8 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.052,
-    "vcs-stent": 0.05,
-    "hcc-tace": 0.015
+    "vcs-stent": 0.049,
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -25577,7 +25360,7 @@
    "kaarten": [],
    "kaart_scores": {
     "haic-hcc": 0.048,
-    "hcc-tace": 0.039,
+    "hcc-tace": 0.038,
     "crc-ire": 0.033
    },
    "opzet": 0,
@@ -25738,7 +25521,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.049,
+    "thyroid-ablatie": 0.048,
     "tumorbloeding": 0.022,
     "lymfocele": 0.021
    },
@@ -25819,7 +25602,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.054,
+    "thyroid-ablatie": 0.053,
     "desmoid-cryo": 0.031,
     "prostaat-ablatie": 0.027
    },
@@ -25858,7 +25641,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.053,
+    "thyroid-ablatie": 0.054,
     "lymfocele": 0.042,
     "wervel-embolisatie": 0.022
    },
@@ -25901,7 +25684,7 @@
    "kaart_scores": {
     "neurolyse": 0.054,
     "cca-biliair": 0.039,
-    "ire-pancreas": 0.029
+    "biopsie": 0.03
    },
    "opzet": 0,
    "richtlijn": false,
@@ -26556,7 +26339,7 @@
    "kaart_scores": {
     "net-embolisatie": 0.055,
     "ire-pancreas": 0.04,
-    "crc-ablatie": 0.034
+    "pve": 0.034
    },
    "opzet": 0,
    "richtlijn": false,
@@ -26635,7 +26418,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.048,
-    "hcc-tace": 0.029,
+    "hcc-tace": 0.028,
     "hcc-tare": 0.026
    },
    "opzet": 0,
@@ -26835,7 +26618,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.048,
+    "hcc-tace": 0.047,
     "net-embolisatie": 0.034,
     "hcc-tare": 0.03
    },
@@ -27480,7 +27263,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.056,
+    "hcc-tace": 0.055,
     "hcc-tare": 0.047,
     "hcc-ablatie": 0.041
    },
@@ -27808,7 +27591,7 @@
    "kaart_scores": {
     "wervel-embolisatie": 0.044,
     "tumorbloeding": 0.042,
-    "thyroid-ablatie": 0.021
+    "thyroid-ablatie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -28648,7 +28431,7 @@
    "kaarten": [],
    "kaart_scores": {
     "prostaat-ablatie": 0.045,
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.027,
     "crc-tare": 0.024
    },
    "opzet": 0,
@@ -28682,7 +28465,7 @@
    "kaarten": [],
    "kaart_scores": {
     "haic-hcc": 0.038,
-    "hcc-tace": 0.034,
+    "hcc-tace": 0.033,
     "cca-arterieel": 0.032
    },
    "opzet": 0,
@@ -29149,7 +28932,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.051,
+    "thyroid-ablatie": 0.05,
     "cca-biliair": 0.038,
     "neurolyse": 0.025
    },
@@ -29917,7 +29700,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.043,
+    "thyroid-ablatie": 0.042,
     "hcc-tace": 0.033,
     "lymfocele": 0.032
    },
@@ -30318,7 +30101,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.044,
+    "hcc-tace": 0.043,
     "hcc-ablatie": 0.04,
     "cca-arterieel": 0.037
    },
@@ -30386,8 +30169,8 @@
    ],
    "kaarten": [],
    "kaart_scores": {
-    "long-ablatie": 0.042,
     "biopsie": 0.042,
+    "long-ablatie": 0.041,
     "vcs-stent": 0.036
    },
    "opzet": 0,
@@ -30507,7 +30290,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.035,
     "hcc-tace": 0.034,
-    "hcc-ablatie": 0.024
+    "hcc-ablatie": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -30830,8 +30613,8 @@
    "kaarten": [],
    "kaart_scores": {
     "wervel-embolisatie": 0.036,
-    "thyroid-ablatie": 0.018,
-    "tumorbloeding": 0.017
+    "tumorbloeding": 0.017,
+    "gastrostomie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -31025,8 +30808,8 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-tare": 0.048,
-    "bc-lever": 0.041,
-    "hcc-tace": 0.04
+    "hcc-tace": 0.04,
+    "cca-arterieel": 0.04
    },
    "opzet": 0,
    "richtlijn": false,
@@ -31188,7 +30971,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.048,
+    "thyroid-ablatie": 0.047,
     "biopsie": 0.044,
     "cca-biliair": 0.034
    },
@@ -31348,7 +31131,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.046,
+    "hcc-tace": 0.047,
     "cca-arterieel": 0.032,
     "hcc-tare": 0.031
    },
@@ -31630,7 +31413,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.043,
+    "hcc-tace": 0.042,
     "hcc-ablatie": 0.036,
     "thyroid-ablatie": 0.03
    },
@@ -32594,7 +32377,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.039,
+    "hcc-tare": 0.038,
     "crc-tare": 0.036,
     "pve": 0.03
    },
@@ -32760,7 +32543,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.047,
     "hcc-tare": 0.042,
-    "hcc-tace": 0.035
+    "hcc-tace": 0.034
    },
    "opzet": 0,
    "richtlijn": false,
@@ -32840,7 +32623,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.048,
+    "hcc-tace": 0.047,
     "hcc-tare": 0.033,
     "sarcoom-lokaal": 0.03
    },
@@ -32880,7 +32663,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.042,
+    "thyroid-ablatie": 0.041,
     "biopsie": 0.037,
     "crc-ablatie": 0.033
    },
@@ -32968,7 +32751,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.049,
     "hcc-tace": 0.042,
-    "hcc-tare": 0.038
+    "hcc-tare": 0.037
    },
    "opzet": 0,
    "richtlijn": false,
@@ -33049,7 +32832,7 @@
    "kaart_scores": {
     "wervel-embolisatie": 0.035,
     "biopsie": 0.025,
-    "long-ablatie": 0.02
+    "long-ablatie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -33129,7 +32912,7 @@
    "kaarten": [],
    "kaart_scores": {
     "haic-hcc": 0.056,
-    "hcc-tace": 0.043,
+    "hcc-tace": 0.042,
     "hcc-ablatie": 0.041
    },
    "opzet": 0,
@@ -33332,7 +33115,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.043,
     "hcc-tace": 0.034,
-    "hcc-tare": 0.029
+    "hcc-tare": 0.03
    },
    "opzet": 0,
    "richtlijn": false,
@@ -33446,7 +33229,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.041,
-    "hcc-tace": 0.029,
+    "hcc-tace": 0.028,
     "hcc-ablatie": 0.022
    },
    "opzet": 0,
@@ -33685,9 +33468,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.032,
     "hcc-ablatie": 0.032,
-    "crc-ablatie": 0.032
+    "crc-ablatie": 0.032,
+    "hcc-tare": 0.031
    },
    "opzet": 0,
    "richtlijn": false,
@@ -34041,7 +33824,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.044,
-    "net-embolisatie": 0.04,
+    "net-embolisatie": 0.039,
     "ect": 0.037
    },
    "opzet": 0,
@@ -34324,7 +34107,7 @@
    "kaarten": [],
    "kaart_scores": {
     "wervel-embolisatie": 0.037,
-    "tumorbloeding": 0.02,
+    "tumorbloeding": 0.021,
     "thyroid-ablatie": 0.02
    },
    "opzet": 0,
@@ -34608,8 +34391,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.049,
-    "hcc-tace": 0.039,
+    "hcc-tare": 0.048,
+    "hcc-tace": 0.04,
     "hcc-ablatie": 0.038
    },
    "opzet": 0,
@@ -34852,7 +34635,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.04,
-    "urineweg-drainage": 0.038,
+    "urineweg-drainage": 0.037,
     "prostaat-ablatie": 0.021
    },
    "opzet": 0,
@@ -35134,7 +34917,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.03,
+    "hcc-tace": 0.029,
     "haic-hcc": 0.028,
     "pve": 0.022
    },
@@ -35394,7 +35177,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-lever": 0.048,
+    "bc-lever": 0.049,
     "bc-cryo": 0.038,
     "long-ablatie": 0.028
    },
@@ -35773,7 +35556,7 @@
    "kaarten": [],
    "kaart_scores": {
     "sarcoom-lokaal": 0.022,
-    "hcc-tace": 0.02,
+    "hcc-tace": 0.019,
     "histotripsie": 0.017
    },
    "opzet": 0,
@@ -36055,7 +35838,7 @@
    "kaarten": [],
    "kaart_scores": {
     "thyroid-ablatie": 0.034,
-    "hcc-tare": 0.017,
+    "hcc-tare": 0.018,
     "hcc-ablatie": 0.016
    },
    "opzet": 0,
@@ -36094,7 +35877,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.039,
+    "hcc-tace": 0.038,
     "tumorbloeding": 0.032,
     "pve": 0.029
    },
@@ -36174,9 +35957,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "bc-cryo": 0.021,
     "ect": 0.02,
-    "bc-lever": 0.02,
-    "bc-cryo": 0.02
+    "bc-lever": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -36339,7 +36122,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.034,
     "hcc-tace": 0.029,
-    "hcc-tare": 0.026
+    "hcc-tare": 0.025
    },
    "opzet": 0,
    "richtlijn": false,
@@ -36458,7 +36241,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.033,
+    "hcc-tace": 0.032,
     "net-embolisatie": 0.029,
     "pve": 0.024
    },
@@ -36947,7 +36730,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.042,
-    "hcc-tace": 0.035,
+    "hcc-tace": 0.037,
     "effusie-drainage": 0.034
    },
    "opzet": 0,
@@ -37397,8 +37180,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.038,
-    "neurolyse": 0.035,
+    "thyroid-ablatie": 0.037,
+    "neurolyse": 0.034,
     "cca-biliair": 0.033
    },
    "opzet": 0,
@@ -37439,7 +37222,7 @@
    "kaart_scores": {
     "wervel-embolisatie": 0.048,
     "desmoid-cryo": 0.033,
-    "tumorbloeding": 0.027
+    "net-embolisatie": 0.027
    },
    "opzet": 0,
    "richtlijn": false,
@@ -37563,7 +37346,7 @@
    "kaart_scores": {
     "cca-arterieel": 0.022,
     "thyroid-ablatie": 0.02,
-    "ect": 0.017
+    "lymfocele": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -37602,7 +37385,7 @@
    "kaarten": [],
    "kaart_scores": {
     "pve": 0.037,
-    "hcc-tace": 0.035,
+    "hcc-tace": 0.036,
     "tumorbloeding": 0.033
    },
    "opzet": 0,
@@ -37929,7 +37712,7 @@
    "kaart_scores": {
     "haic-hcc": 0.025,
     "hcc-tare": 0.022,
-    "hcc-ablatie": 0.021
+    "histotripsie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -38089,7 +37872,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "cca-biliair": 0.042,
+    "cca-biliair": 0.041,
     "ire-pancreas": 0.04,
     "neurolyse": 0.037
    },
@@ -38453,7 +38236,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.037,
+    "tumorbloeding": 0.038,
     "urineweg-drainage": 0.029,
     "wervel-ablatie": 0.028
    },
@@ -38777,7 +38560,7 @@
    "kaart_scores": {
     "histotripsie": 0.036,
     "ect": 0.03,
-    "hcc-tace": 0.027
+    "hcc-tace": 0.026
    },
    "opzet": 0,
    "richtlijn": false,
@@ -38976,7 +38759,7 @@
    "kaarten": [],
    "kaart_scores": {
     "gastrostomie": 0.044,
-    "tumorbloeding": 0.035,
+    "tumorbloeding": 0.036,
     "histotripsie": 0.023
    },
    "opzet": 0,
@@ -39461,7 +39244,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.034,
+    "hcc-tace": 0.033,
     "hcc-tare": 0.028,
     "haic-hcc": 0.025
    },
@@ -39706,7 +39489,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.026,
-    "hcc-tace": 0.024,
+    "hcc-tace": 0.023,
     "pve": 0.019
    },
    "opzet": 0,
@@ -39991,7 +39774,7 @@
    "kaarten": [],
    "kaart_scores": {
     "rcc-ablatie": 0.03,
-    "adrenal-ablatie": 0.03,
+    "adrenal-ablatie": 0.029,
     "biopsie": 0.028
    },
    "opzet": 0,
@@ -40115,7 +39898,7 @@
    "kaart_scores": {
     "leverperfusie": 0.021,
     "histotripsie": 0.021,
-    "hcc-tace": 0.021
+    "ect": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -40197,7 +39980,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.032,
+    "hcc-tace": 0.031,
     "rcc-ablatie": 0.026,
     "hcc-ablatie": 0.02
    },
@@ -40644,9 +40427,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-tare": 0.036,
-    "hcc-tare": 0.035,
-    "net-embolisatie": 0.032
+    "crc-tare": 0.035,
+    "hcc-tare": 0.034,
+    "net-embolisatie": 0.031
    },
    "opzet": 0,
    "richtlijn": false,
@@ -41010,7 +40793,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.033,
-    "bc-lever": 0.031,
+    "bc-lever": 0.03,
     "ect": 0.029
    },
    "opzet": 0,
@@ -41217,7 +41000,7 @@
    "kaart_scores": {
     "ect": 0.029,
     "bc-cryo": 0.024,
-    "sarcoom-lokaal": 0.021
+    "sarcoom-lokaal": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -41786,7 +41569,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.044,
+    "hcc-tace": 0.043,
     "pve": 0.028,
     "neurolyse": 0.028
    },
@@ -42067,7 +41850,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "cca-arterieel": 0.025,
+    "cca-arterieel": 0.026,
     "hcc-tace": 0.024,
     "ect": 0.024
    },
@@ -42108,7 +41891,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.037,
+    "hcc-tare": 0.036,
     "hcc-tace": 0.036,
     "long-ablatie": 0.035
    },
@@ -42590,7 +42373,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.043,
+    "hcc-tace": 0.042,
     "tumorbloeding": 0.031,
     "pve": 0.029
    },
@@ -42714,7 +42497,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.035,
+    "thyroid-ablatie": 0.036,
     "lymfocele": 0.027,
     "tumorbloeding": 0.026
    },
@@ -42875,7 +42658,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.031,
-    "hcc-tace": 0.029,
+    "hcc-tace": 0.028,
     "hcc-tare": 0.024
    },
    "opzet": 0,
@@ -43516,7 +43299,7 @@
    "kaarten": [],
    "kaart_scores": {
     "net-embolisatie": 0.035,
-    "hcc-tace": 0.034,
+    "hcc-tace": 0.035,
     "bc-lever": 0.029
    },
    "opzet": 0,
@@ -43597,7 +43380,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.038,
+    "hcc-tace": 0.039,
     "bc-lever": 0.029,
     "hcc-tare": 0.026
    },
@@ -43680,7 +43463,7 @@
    "kaart_scores": {
     "wervel-embolisatie": 0.033,
     "hcc-tace": 0.033,
-    "tumorbloeding": 0.028
+    "tumorbloeding": 0.029
    },
    "opzet": 0,
    "richtlijn": false,
@@ -43721,7 +43504,7 @@
    "kaart_scores": {
     "bc-cryo": 0.045,
     "histotripsie": 0.028,
-    "hcc-tace": 0.023
+    "hcc-tace": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -44279,7 +44062,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "lymfocele": 0.046,
+    "lymfocele": 0.047,
     "bot-consolidatie": 0.04,
     "lymfe-interventies": 0.039
    },
@@ -44362,7 +44145,7 @@
    "kaart_scores": {
     "hcc-tace": 0.033,
     "haic-hcc": 0.023,
-    "hcc-tare": 0.022
+    "hcc-tare": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -44522,7 +44305,7 @@
    "kaart_scores": {
     "ire-pancreas": 0.046,
     "neurolyse": 0.041,
-    "leverperfusie": 0.02
+    "leverperfusie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -44601,9 +44384,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "haic-hcc": 0.033,
+    "haic-hcc": 0.034,
     "ect": 0.033,
-    "pve": 0.027
+    "hcc-tace": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -44641,8 +44424,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.043,
-    "cca-arterieel": 0.042,
+    "cca-arterieel": 0.043,
+    "hcc-tace": 0.042,
     "tumorbloeding": 0.036
    },
    "opzet": 0,
@@ -44762,9 +44545,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-tare": 0.042,
+    "crc-tare": 0.041,
     "crc-ablatie": 0.033,
-    "leverperfusie": 0.024
+    "leverperfusie": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -44884,7 +44667,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.044,
+    "thyroid-ablatie": 0.043,
     "net-embolisatie": 0.021,
     "lymfocele": 0.021
    },
@@ -44967,7 +44750,7 @@
    "kaarten": [],
    "kaart_scores": {
     "long-ablatie": 0.03,
-    "sarcoom-lokaal": 0.021,
+    "sarcoom-lokaal": 0.02,
     "crc-ablatie": 0.02
    },
    "opzet": 0,
@@ -45088,7 +44871,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.044,
+    "hcc-tace": 0.043,
     "tumorbloeding": 0.034,
     "net-embolisatie": 0.031
    },
@@ -45128,7 +44911,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.033,
+    "biopsie": 0.032,
     "crc-ablatie": 0.021,
     "crc-tare": 0.016
    },
@@ -45170,7 +44953,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.044,
-    "hcc-tare": 0.035,
+    "hcc-tare": 0.034,
     "hcc-ablatie": 0.033
    },
    "opzet": 0,
@@ -45289,9 +45072,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.038,
-    "hcc-ablatie": 0.037,
-    "hcc-tace": 0.031
+    "biopsie": 0.039,
+    "hcc-ablatie": 0.038,
+    "hcc-tace": 0.033
    },
    "opzet": 0,
    "richtlijn": false,
@@ -45695,7 +45478,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.031,
-    "haic-hcc": 0.023,
+    "haic-hcc": 0.022,
     "histotripsie": 0.019
    },
    "opzet": 0,
@@ -46169,7 +45952,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.033,
+    "hcc-tare": 0.034,
     "biopsie": 0.032,
     "hcc-tace": 0.03
    },
@@ -46544,7 +46327,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-consolidatie": 0.04,
+    "bot-consolidatie": 0.039,
     "vertebroplastiek": 0.028,
     "leverperfusie": 0.025
    },
@@ -47342,7 +47125,7 @@
    "kaart_scores": {
     "ect": 0.019,
     "ect-wervel": 0.018,
-    "hcc-tace": 0.017
+    "biopsie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -47421,8 +47204,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.028,
-    "ect-wervel": 0.019,
-    "wervel-embolisatie": 0.015
+    "ect-wervel": 0.02,
+    "biopsie": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -47501,7 +47284,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-consolidatie": 0.028,
+    "bot-consolidatie": 0.027,
     "ect": 0.025,
     "cca-biliair": 0.024
    },
@@ -47543,8 +47326,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.022,
-    "hcc-tace": 0.019,
-    "bc-lever": 0.019
+    "bc-lever": 0.019,
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -47585,7 +47368,7 @@
    "kaart_scores": {
     "histotripsie": 0.025,
     "vcs-stent": 0.021,
-    "hcc-tace": 0.019
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -47903,8 +47686,8 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.027,
-    "biopsie": 0.022,
-    "histotripsie": 0.021
+    "histotripsie": 0.022,
+    "biopsie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -48022,9 +47805,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "adrenal-ablatie": 0.029,
-    "tumorbloeding": 0.02,
-    "vcs-stent": 0.019
+    "adrenal-ablatie": 0.028,
+    "vcs-stent": 0.019,
+    "tumorbloeding": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -48473,7 +48256,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.039,
-    "ect": 0.025,
+    "ect": 0.024,
     "bc-cryo": 0.022
    },
    "opzet": 0,
@@ -48633,7 +48416,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.022,
+    "hcc-tare": 0.021,
     "crc-ablatie": 0.019,
     "histotripsie": 0.017
    },
@@ -48678,8 +48461,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.044,
-    "rcc-ablatie": 0.021,
-    "leverperfusie": 0.021
+    "leverperfusie": 0.021,
+    "rcc-ablatie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -49082,8 +48865,8 @@
    "kaarten": [],
    "kaart_scores": {
     "desmoid-cryo": 0.022,
-    "bc-cryo": 0.02,
-    "bc-lever": 0.019
+    "bc-cryo": 0.019,
+    "histotripsie": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -49162,7 +48945,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.038,
     "vcs-stent": 0.028,
-    "lymfe-interventies": 0.022
+    "biopsie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -49645,8 +49428,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "cca-biliair": 0.044,
-    "thyroid-ablatie": 0.035,
+    "cca-biliair": 0.045,
+    "thyroid-ablatie": 0.036,
     "neurolyse": 0.031
    },
    "opzet": 0,
@@ -49848,7 +49631,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.033,
-    "thyroid-ablatie": 0.029,
+    "thyroid-ablatie": 0.028,
     "prostaat-ablatie": 0.013
    },
    "opzet": 0,
@@ -49891,7 +49674,7 @@
    "kaart_scores": {
     "ect": 0.025,
     "hcc-tace": 0.023,
-    "hcc-ablatie": 0.019
+    "hcc-ablatie": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -50214,7 +49997,7 @@
    "kaart_scores": {
     "biopsie": 0.027,
     "sarcoom-lokaal": 0.022,
-    "hcc-tace": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -50538,7 +50321,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ablatie": 0.024,
-    "hcc-tace": 0.018,
+    "hcc-tace": 0.019,
     "rcc-ablatie": 0.017
    },
    "opzet": 0,
@@ -50942,8 +50725,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.026,
-    "biopsie": 0.022,
-    "wervel-embolisatie": 0.021
+    "wervel-embolisatie": 0.021,
+    "biopsie": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -51543,9 +51326,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "hcc-tare": 0.021,
     "urineweg-drainage": 0.02,
-    "tumorbloeding": 0.02,
-    "hcc-tare": 0.02
+    "tumorbloeding": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -52187,7 +51970,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.049,
+    "hcc-tace": 0.048,
     "hcc-ablatie": 0.043,
     "hcc-tare": 0.022
    },
@@ -52310,7 +52093,7 @@
    "kaart_scores": {
     "gastrostomie": 0.03,
     "hcc-ablatie": 0.029,
-    "hcc-tace": 0.028
+    "biopsie": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -53209,7 +52992,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.024,
+    "ect": 0.025,
     "bc-cryo": 0.02,
     "wervel-ablatie": 0.019
    },
@@ -53293,7 +53076,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.045,
     "vcs-stent": 0.028,
-    "leverperfusie": 0.019
+    "wervel-embolisatie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -53413,8 +53196,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "pve": 0.024,
     "gastrostomie": 0.024,
+    "pve": 0.023,
     "ect": 0.019
    },
    "opzet": 0,
@@ -53498,7 +53281,7 @@
    "kaart_scores": {
     "long-ablatie": 0.024,
     "biopsie": 0.021,
-    "hcc-tace": 0.02
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -53863,7 +53646,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.037,
-    "hcc-tace": 0.021,
+    "hcc-tace": 0.02,
     "sarcoom-lokaal": 0.016
    },
    "opzet": 0,
@@ -54550,8 +54333,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.022,
-    "pve": 0.019,
+    "hcc-tace": 0.023,
+    "pve": 0.018,
     "prostaat-ablatie": 0.015
    },
    "opzet": 0,
@@ -55565,7 +55348,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.028,
-    "hcc-tace": 0.022,
+    "hcc-tace": 0.021,
     "hcc-ablatie": 0.02
    },
    "opzet": 0,
@@ -55807,7 +55590,7 @@
    "kaart_scores": {
     "hcc-tace": 0.025,
     "histotripsie": 0.02,
-    "rcc-ablatie": 0.018
+    "rcc-ablatie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -56171,8 +55954,8 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.021,
-    "ect": 0.02,
-    "hcc-tace": 0.016
+    "ect": 0.019,
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -56212,8 +55995,8 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.023,
-    "hcc-tace": 0.013,
-    "hcc-ablatie": 0.013
+    "hcc-tace": 0.014,
+    "gastrostomie": 0.013
    },
    "opzet": 0,
    "richtlijn": false,
@@ -56293,7 +56076,7 @@
    "kaarten": [],
    "kaart_scores": {
     "neurolyse": 0.041,
-    "ect": 0.027,
+    "ect": 0.026,
     "bc-cryo": 0.023
    },
    "opzet": 0,
@@ -56454,7 +56237,7 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-cryo": 0.029,
-    "biopsie": 0.025,
+    "biopsie": 0.026,
     "bot-ablatie": 0.02
    },
    "opzet": 0,
@@ -57341,7 +57124,7 @@
    "kaarten": [],
    "kaart_scores": {
     "neurolyse": 0.028,
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.027,
     "ire-pancreas": 0.025
    },
    "opzet": 0,
@@ -57875,7 +57658,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.022,
-    "crc-ablatie": 0.021,
+    "crc-ablatie": 0.022,
     "bot-ablatie": 0.015
    },
    "opzet": 0,
@@ -58605,8 +58388,8 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.021,
-    "bot-ablatie": 0.02,
-    "desmoid-cryo": 0.019
+    "desmoid-cryo": 0.019,
+    "bot-ablatie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -59545,7 +59328,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "prostaat-ablatie": 0.046,
+    "prostaat-ablatie": 0.047,
     "lymfocele": 0.03,
     "crc-ire": 0.021
    },
@@ -59709,7 +59492,7 @@
    "kaart_scores": {
     "crc-ire": 0.024,
     "hcc-ablatie": 0.019,
-    "biopsie": 0.016
+    "leverperfusie": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -59786,8 +59569,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.025,
-    "hcc-tare": 0.024,
+    "hcc-tace": 0.026,
+    "hcc-tare": 0.023,
     "histotripsie": 0.021
    },
    "opzet": 0,
@@ -60633,7 +60416,7 @@
    "kaart_scores": {
     "pve": 0.022,
     "hcc-ablatie": 0.019,
-    "hcc-tace": 0.016
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -60672,7 +60455,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.018,
+    "thyroid-ablatie": 0.019,
     "biopsie": 0.018,
     "histotripsie": 0.016
    },
@@ -61114,7 +60897,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.032,
+    "biopsie": 0.031,
     "wervel-ablatie": 0.03,
     "crc-ablatie": 0.027
    },
@@ -61358,8 +61141,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.026,
-    "biopsie": 0.025,
+    "hcc-tare": 0.025,
+    "biopsie": 0.024,
     "crc-tare": 0.019
    },
    "opzet": 0,
@@ -61484,7 +61267,7 @@
    "kaart_scores": {
     "thyroid-ablatie": 0.038,
     "histotripsie": 0.026,
-    "hcc-tace": 0.017
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -61567,7 +61350,7 @@
    "kaart_scores": {
     "biopsie": 0.041,
     "ect": 0.032,
-    "histotripsie": 0.023
+    "histotripsie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -61888,7 +61671,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.029,
+    "ect": 0.03,
     "hcc-tace": 0.027,
     "histotripsie": 0.019
    },
@@ -62253,7 +62036,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.038,
+    "ect": 0.037,
     "ect-wervel": 0.022,
     "biopsie": 0.019
    },
@@ -63153,8 +62936,8 @@
    "kaarten": [],
    "kaart_scores": {
     "urineweg-drainage": 0.03,
-    "rcc-ablatie": 0.02,
-    "biopsie": 0.02
+    "biopsie": 0.02,
+    "rcc-ablatie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -63194,7 +62977,7 @@
    "kaart_scores": {
     "biopsie": 0.03,
     "desmoid-cryo": 0.022,
-    "net-embolisatie": 0.018
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -63434,7 +63217,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.025,
+    "hcc-tace": 0.024,
     "crc-tare": 0.021,
     "pve": 0.019
    },
@@ -63557,7 +63340,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.022,
+    "ect": 0.021,
     "hcc-tace": 0.02,
     "crc-ire": 0.019
    },
@@ -65650,7 +65433,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.025,
+    "biopsie": 0.024,
     "ect-wervel": 0.023,
     "histotripsie": 0.022
    },
@@ -65933,7 +65716,7 @@
    "kaart_scores": {
     "lymfe-interventies": 0.031,
     "rcc-ablatie": 0.024,
-    "urineweg-drainage": 0.021
+    "hcc-tace": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -66774,8 +66557,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "histotripsie": 0.029,
     "biopsie": 0.029,
+    "histotripsie": 0.028,
     "ect": 0.023
    },
    "opzet": 0,
@@ -67135,7 +66918,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ablatie": 0.018,
-    "hcc-tace": 0.016,
+    "hcc-tace": 0.015,
     "rcc-ablatie": 0.013
    },
    "opzet": 0,
@@ -67299,7 +67082,7 @@
    "kaart_scores": {
     "biopsie": 0.039,
     "desmoid-cryo": 0.035,
-    "wervel-embolisatie": 0.026
+    "wervel-embolisatie": 0.027
    },
    "opzet": 0,
    "richtlijn": false,
@@ -67546,7 +67329,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.037,
+    "thyroid-ablatie": 0.038,
     "gastrostomie": 0.033,
     "wervel-embolisatie": 0.028
    },
@@ -68153,7 +67936,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "leverperfusie": 0.026,
+    "leverperfusie": 0.027,
     "crc-ablatie": 0.024,
     "ect": 0.018
    },
@@ -68230,7 +68013,7 @@
    "kaart_scores": {
     "sarcoom-lokaal": 0.032,
     "bot-ablatie": 0.022,
-    "bc-cryo": 0.022
+    "prostaat-ablatie": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -68392,7 +68175,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.03,
     "net-embolisatie": 0.024,
-    "hcc-tace": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -68594,7 +68377,7 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-lever": 0.048,
-    "ect": 0.038,
+    "ect": 0.037,
     "biopsie": 0.032
    },
    "opzet": 0,
@@ -68714,7 +68497,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-ablatie": 0.028,
+    "hcc-ablatie": 0.027,
     "wervel-embolisatie": 0.024,
     "biopsie": 0.021
    },
@@ -69082,7 +68865,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.033,
+    "hcc-tace": 0.032,
     "histotripsie": 0.021,
     "hcc-tare": 0.02
    },
@@ -69850,8 +69633,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "hcc-tace": 0.024,
     "net-embolisatie": 0.023,
-    "hcc-tace": 0.022,
     "wervel-embolisatie": 0.02
    },
    "opzet": 0,
@@ -70255,7 +70038,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ire": 0.039,
-    "ect": 0.033,
+    "ect": 0.032,
     "ect-wervel": 0.024
    },
    "opzet": 0,
@@ -70943,7 +70726,7 @@
    "kaart_scores": {
     "ect": 0.017,
     "thyroid-ablatie": 0.016,
-    "pve": 0.014
+    "hcc-tace": 0.015
    },
    "opzet": 0,
    "richtlijn": false,
@@ -70981,9 +70764,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "pve": 0.032,
-    "wervel-embolisatie": 0.029,
-    "crc-tare": 0.029
+    "pve": 0.033,
+    "wervel-embolisatie": 0.03,
+    "crc-tare": 0.03
    },
    "opzet": 0,
    "richtlijn": false,
@@ -71346,7 +71129,7 @@
    "kaart_scores": {
     "ect": 0.022,
     "pve": 0.02,
-    "hcc-tace": 0.018
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -71751,7 +71534,7 @@
    "kaart_scores": {
     "crc-ablatie": 0.021,
     "crc-tare": 0.02,
-    "hcc-ablatie": 0.017
+    "pve": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -72072,9 +71855,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.026,
-    "biopsie": 0.022,
-    "wervel-embolisatie": 0.021
+    "tumorbloeding": 0.027,
+    "wervel-embolisatie": 0.022,
+    "biopsie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -72200,7 +71983,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.027,
     "vcs-stent": 0.025,
-    "rcc-ablatie": 0.024
+    "ect": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -72360,7 +72143,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-ablatie": 0.025,
+    "crc-ablatie": 0.024,
     "histotripsie": 0.019,
     "ect-wervel": 0.018
    },
@@ -72562,8 +72345,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.018,
-    "cca-arterieel": 0.016,
-    "hcc-tare": 0.015
+    "hcc-tare": 0.016,
+    "cca-arterieel": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -73088,7 +72871,7 @@
    "kaart_scores": {
     "ect": 0.032,
     "leverperfusie": 0.021,
-    "hcc-tare": 0.021
+    "hcc-tare": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -73370,7 +73153,7 @@
    "kaarten": [],
    "kaart_scores": {
     "wervel-ablatie": 0.019,
-    "hcc-tace": 0.015,
+    "hcc-tace": 0.016,
     "hcc-ablatie": 0.015
    },
    "opzet": 0,
@@ -74056,7 +73839,7 @@
    "kaart_scores": {
     "ect": 0.022,
     "crc-ire": 0.019,
-    "hcc-tace": 0.018
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -74177,7 +73960,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.035,
+    "thyroid-ablatie": 0.034,
     "lymfocele": 0.028,
     "crc-ablatie": 0.023
    },
@@ -74381,9 +74164,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-cryo": 0.025,
-    "histotripsie": 0.023,
-    "biopsie": 0.022
+    "bc-cryo": 0.024,
+    "histotripsie": 0.022,
+    "biopsie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -74502,8 +74285,8 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-cryo": 0.019,
-    "hcc-tace": 0.013,
-    "gastrostomie": 0.013
+    "hcc-tace": 0.015,
+    "hcc-ablatie": 0.012
    },
    "opzet": 0,
    "richtlijn": false,
@@ -75112,7 +74895,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.023,
+    "biopsie": 0.022,
     "hcc-tace": 0.019,
     "rcc-ablatie": 0.015
    },
@@ -75198,8 +74981,8 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.036,
-    "hcc-tace": 0.024,
-    "pve": 0.023
+    "pve": 0.023,
+    "hcc-tace": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -75643,7 +75426,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.024,
-    "hcc-tace": 0.022,
+    "hcc-tace": 0.023,
     "vertebroplastiek": 0.02
    },
    "opzet": 0,
@@ -75806,7 +75589,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-ablatie": 0.027,
+    "crc-ablatie": 0.026,
     "biopsie": 0.022,
     "hcc-tace": 0.018
    },
@@ -75849,7 +75632,7 @@
    "kaart_scores": {
     "hcc-tace": 0.025,
     "ect": 0.02,
-    "hcc-tare": 0.017
+    "hcc-tare": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -77061,7 +76844,7 @@
    "kaart_scores": {
     "histotripsie": 0.035,
     "biopsie": 0.023,
-    "hcc-tace": 0.02
+    "hcc-tace": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -77305,7 +77088,7 @@
    "kaart_scores": {
     "bot-ablatie": 0.024,
     "hcc-ablatie": 0.022,
-    "thyroid-ablatie": 0.019
+    "thyroid-ablatie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -77787,8 +77570,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ire-pancreas": 0.04,
-    "neurolyse": 0.035,
-    "hcc-tace": 0.02
+    "neurolyse": 0.036,
+    "hcc-tace": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -77991,7 +77774,7 @@
    "kaart_scores": {
     "hcc-tace": 0.028,
     "crc-tare": 0.025,
-    "crc-ablatie": 0.024
+    "crc-ablatie": 0.025
    },
    "opzet": 0,
    "richtlijn": false,
@@ -78110,7 +77893,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.031,
+    "ect": 0.03,
     "haic-hcc": 0.027,
     "hcc-tace": 0.025
    },
@@ -79817,8 +79600,8 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.035,
-    "hcc-tace": 0.021,
-    "ect-wervel": 0.021
+    "hcc-tace": 0.022,
+    "ect": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -79858,7 +79641,7 @@
    "kaart_scores": {
     "bc-lever": 0.024,
     "hcc-tace": 0.019,
-    "ect": 0.018
+    "histotripsie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -79940,7 +79723,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.025,
+    "net-embolisatie": 0.026,
     "prostaat-ablatie": 0.019,
     "ect": 0.017
    },
@@ -79982,7 +79765,7 @@
    "kaart_scores": {
     "ect": 0.032,
     "hcc-tace": 0.029,
-    "ect-wervel": 0.024
+    "ect-wervel": 0.025
    },
    "opzet": 0,
    "richtlijn": false,
@@ -80143,7 +79926,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ablatie": 0.027,
-    "hcc-tace": 0.023,
+    "hcc-tace": 0.022,
     "wervel-embolisatie": 0.018
    },
    "opzet": 0,
@@ -80303,8 +80086,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.038,
-    "histotripsie": 0.025,
+    "ect": 0.037,
+    "histotripsie": 0.024,
     "crc-ire": 0.021
    },
    "opzet": 0,
@@ -80589,7 +80372,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "wervel-ablatie": 0.035,
+    "wervel-ablatie": 0.034,
     "hcc-tace": 0.03,
     "long-ablatie": 0.027
    },
@@ -80672,7 +80455,7 @@
    "kaart_scores": {
     "biopsie": 0.031,
     "hcc-ablatie": 0.019,
-    "hcc-tace": 0.016
+    "hcc-tace": 0.015
    },
    "opzet": 0,
    "richtlijn": false,
@@ -81036,7 +80819,7 @@
    "kaart_scores": {
     "biopsie": 0.03,
     "histotripsie": 0.02,
-    "hcc-tace": 0.018
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -81953,9 +81736,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.025,
+    "tumorbloeding": 0.024,
     "vertebroplastiek": 0.022,
-    "bc-cryo": 0.022
+    "bot-consolidatie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -83174,7 +82957,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.034,
-    "histotripsie": 0.026,
+    "histotripsie": 0.027,
     "thyroid-ablatie": 0.021
    },
    "opzet": 0,
@@ -83508,7 +83291,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-cryo": 0.034,
+    "bc-cryo": 0.035,
     "ect": 0.021,
     "bc-lever": 0.02
    },
@@ -84478,9 +84261,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.024,
+    "biopsie": 0.023,
     "desmoid-cryo": 0.022,
-    "crc-ablatie": 0.018
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -84518,7 +84301,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.02,
+    "hcc-tace": 0.021,
     "biopsie": 0.018,
     "long-ablatie": 0.017
    },
@@ -85003,7 +84786,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "histotripsie": 0.036,
+    "histotripsie": 0.037,
     "ect": 0.024,
     "pve": 0.017
    },
@@ -85533,7 +85316,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.03,
-    "thyroid-ablatie": 0.024,
+    "thyroid-ablatie": 0.023,
     "urineweg-drainage": 0.02
    },
    "opzet": 0,
@@ -85855,7 +85638,7 @@
    "kaart_scores": {
     "urineweg-drainage": 0.028,
     "tumorbloeding": 0.026,
-    "hcc-tace": 0.025
+    "hcc-tace": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -85935,7 +85718,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.034,
-    "hcc-tace": 0.028,
+    "hcc-tace": 0.029,
     "biopsie": 0.021
    },
    "opzet": 0,
@@ -86172,7 +85955,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.026,
-    "biopsie": 0.022,
+    "biopsie": 0.023,
     "hcc-tace": 0.015
    },
    "opzet": 0,
@@ -86456,9 +86239,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "hcc-tace": 0.024,
     "ect": 0.024,
-    "pve": 0.023,
-    "hcc-tace": 0.023
+    "pve": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -87265,8 +87048,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-ablatie": 0.032,
-    "biopsie": 0.021,
+    "bot-ablatie": 0.031,
+    "biopsie": 0.02,
     "ect-wervel": 0.018
    },
    "opzet": 0,
@@ -87539,8 +87322,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.029,
-    "hcc-tace": 0.02,
-    "bot-consolidatie": 0.02
+    "bot-consolidatie": 0.02,
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -88108,7 +87891,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.024,
-    "hcc-tace": 0.024,
+    "hcc-tace": 0.023,
     "ect": 0.023
    },
    "opzet": 0,
@@ -88190,7 +87973,7 @@
    "kaart_scores": {
     "thyroid-ablatie": 0.022,
     "crc-ablatie": 0.019,
-    "desmoid-cryo": 0.018
+    "biopsie": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -88268,8 +88051,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.043,
-    "pve": 0.038,
+    "hcc-tace": 0.046,
+    "pve": 0.037,
     "net-embolisatie": 0.026
    },
    "opzet": 0,
@@ -89280,8 +89063,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.027,
-    "leverperfusie": 0.015,
-    "hcc-tace": 0.014
+    "hcc-tace": 0.015,
+    "leverperfusie": 0.014
    },
    "opzet": 0,
    "richtlijn": false,
@@ -89801,7 +89584,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect-wervel": 0.027,
-    "pve": 0.024,
+    "pve": 0.023,
     "vertebroplastiek": 0.021
    },
    "opzet": 0,
@@ -90411,8 +90194,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "prostaat-ablatie": 0.035,
-    "thyroid-ablatie": 0.025,
+    "prostaat-ablatie": 0.034,
+    "thyroid-ablatie": 0.026,
     "rcc-ablatie": 0.025
    },
    "opzet": 0,
@@ -90823,8 +90606,8 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.027,
-    "hcc-tace": 0.016,
-    "thyroid-ablatie": 0.015
+    "thyroid-ablatie": 0.016,
+    "hcc-tace": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -90864,9 +90647,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.027,
+    "net-embolisatie": 0.026,
     "wervel-embolisatie": 0.022,
-    "tumorbloeding": 0.021
+    "tumorbloeding": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -91109,7 +90892,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.029,
+    "hcc-tace": 0.03,
     "biopsie": 0.028,
     "haic-hcc": 0.027
    },
@@ -91840,8 +91623,8 @@
    "kaarten": [],
    "kaart_scores": {
     "prostaat-ablatie": 0.02,
-    "histotripsie": 0.017,
-    "hcc-tace": 0.017
+    "hcc-tace": 0.018,
+    "histotripsie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -91921,7 +91704,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "vcs-stent": 0.045,
+    "vcs-stent": 0.044,
     "crc-ire": 0.034,
     "wervel-embolisatie": 0.029
    },
@@ -92083,7 +91866,7 @@
    "kaarten": [],
    "kaart_scores": {
     "sarcoom-lokaal": 0.03,
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.025,
     "bc-cryo": 0.021
    },
    "opzet": 0,
@@ -92208,7 +91991,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.032,
-    "crc-ablatie": 0.03,
+    "crc-ablatie": 0.031,
     "desmoid-cryo": 0.023
    },
    "opzet": 0,
@@ -92370,7 +92153,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.019,
-    "crc-ablatie": 0.017,
+    "crc-ablatie": 0.018,
     "biopsie": 0.016
    },
    "opzet": 0,
@@ -92572,7 +92355,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.032,
-    "hcc-tace": 0.025,
+    "hcc-tace": 0.024,
     "hcc-ablatie": 0.024
    },
    "opzet": 0,
@@ -92733,7 +92516,7 @@
    "kaart_scores": {
     "biopsie": 0.028,
     "histotripsie": 0.024,
-    "hcc-tace": 0.018
+    "rcc-ablatie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -93179,8 +92962,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "histotripsie": 0.018,
     "biopsie": 0.018,
+    "histotripsie": 0.017,
     "ect": 0.014
    },
    "opzet": 0,
@@ -93754,7 +93537,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.022,
-    "hcc-tare": 0.022,
+    "hcc-tare": 0.021,
     "crc-tare": 0.019
    },
    "opzet": 0,
@@ -94189,7 +93972,7 @@
    "kaarten": [],
    "kaart_scores": {
     "gastrostomie": 0.032,
-    "thyroid-ablatie": 0.026,
+    "thyroid-ablatie": 0.027,
     "biopsie": 0.023
    },
    "opzet": 0,
@@ -94712,7 +94495,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.022,
-    "bc-cryo": 0.021,
+    "bc-cryo": 0.022,
     "lymfocele": 0.017
    },
    "opzet": 0,
@@ -95123,7 +94906,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.019,
+    "hcc-tace": 0.02,
     "wervel-ablatie": 0.017,
     "haic-hcc": 0.013
    },
@@ -95164,8 +94947,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "biopsie": 0.028,
     "hcc-ablatie": 0.027,
-    "biopsie": 0.027,
     "hcc-tace": 0.026
    },
    "opzet": 0,
@@ -95642,7 +95425,7 @@
    "kaart_scores": {
     "crc-ablatie": 0.027,
     "biopsie": 0.025,
-    "long-ablatie": 0.024
+    "conduit-enkelj": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -95722,8 +95505,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.037,
-    "bot-ablatie": 0.021,
-    "ire-pancreas": 0.02
+    "ire-pancreas": 0.02,
+    "bot-ablatie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -95843,7 +95626,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.039,
+    "ect": 0.038,
     "hcc-tace": 0.024,
     "histotripsie": 0.023
    },
@@ -95885,7 +95668,7 @@
    "kaart_scores": {
     "bc-lever": 0.025,
     "bc-cryo": 0.024,
-    "long-ablatie": 0.022
+    "hcc-tace": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -96376,7 +96159,7 @@
    "kaart_scores": {
     "biopsie": 0.038,
     "net-embolisatie": 0.027,
-    "thyroid-ablatie": 0.024
+    "rcc-ablatie": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -96495,9 +96278,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.047,
-    "biopsie": 0.038,
-    "long-ablatie": 0.029
+    "tumorbloeding": 0.046,
+    "biopsie": 0.037,
+    "long-ablatie": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -96906,7 +96689,7 @@
    "kaart_scores": {
     "long-ablatie": 0.029,
     "biopsie": 0.023,
-    "crc-ablatie": 0.021
+    "crc-ablatie": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -97146,7 +96929,7 @@
    "kaart_scores": {
     "ect": 0.031,
     "biopsie": 0.02,
-    "hcc-tace": 0.018
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -98161,9 +97944,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.027,
-    "hcc-ablatie": 0.025,
-    "crc-ire": 0.022
+    "net-embolisatie": 0.026,
+    "hcc-ablatie": 0.022,
+    "hcc-tace": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -98611,7 +98394,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.028,
     "histotripsie": 0.027,
-    "hcc-tace": 0.024
+    "ect-wervel": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -98732,7 +98515,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.021,
+    "hcc-tace": 0.02,
     "ect-wervel": 0.02,
     "haic-hcc": 0.015
    },
@@ -99383,7 +99166,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.022,
     "hcc-tare": 0.018,
-    "tumorbloeding": 0.017
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -99953,7 +99736,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.025,
-    "hcc-tace": 0.021,
+    "hcc-tace": 0.022,
     "biopsie": 0.018
    },
    "opzet": 0,
@@ -100240,7 +100023,7 @@
    "kaart_scores": {
     "rcc-ablatie": 0.02,
     "hcc-tare": 0.02,
-    "wervel-ablatie": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -100279,7 +100062,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.042,
-    "hcc-tace": 0.018,
+    "hcc-tace": 0.019,
     "crc-ire": 0.017
    },
    "opzet": 0,
@@ -100402,7 +100185,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "histotripsie": 0.019,
+    "histotripsie": 0.018,
     "hcc-tace": 0.018,
     "ect-wervel": 0.017
    },
@@ -100446,7 +100229,7 @@
    "kaart_scores": {
     "crc-ire": 0.022,
     "crc-ablatie": 0.022,
-    "hcc-tace": 0.019
+    "ire-pancreas": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -100962,7 +100745,7 @@
    "kaart_scores": {
     "ect": 0.04,
     "biopsie": 0.023,
-    "hcc-tare": 0.018
+    "hcc-tace": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -101245,7 +101028,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.033,
-    "hcc-tace": 0.022,
+    "hcc-tace": 0.021,
     "histotripsie": 0.016
    },
    "opzet": 0,
@@ -101286,7 +101069,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.027,
-    "rcc-ablatie": 0.017,
+    "rcc-ablatie": 0.016,
     "haic-hcc": 0.016
    },
    "opzet": 0,
@@ -101732,7 +101515,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.042,
     "biopsie": 0.023,
-    "vcs-stent": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -102782,7 +102565,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-lever": 0.035,
+    "bc-lever": 0.034,
     "bot-consolidatie": 0.026,
     "sarcoom-lokaal": 0.024
    },
@@ -103836,7 +103619,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ablatie": 0.026,
-    "vertebroplastiek": 0.019,
+    "vertebroplastiek": 0.017,
     "hcc-tare": 0.013
    },
    "opzet": 0,
@@ -104075,7 +103858,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.024,
-    "hcc-tace": 0.02,
+    "hcc-tace": 0.021,
     "hcc-ablatie": 0.017
    },
    "opzet": 0,
@@ -104158,7 +103941,7 @@
    "kaart_scores": {
     "biopsie": 0.036,
     "prostaat-ablatie": 0.026,
-    "bot-ablatie": 0.023
+    "tumorbloeding": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -105001,7 +104784,7 @@
    "kaart_scores": {
     "bc-cryo": 0.031,
     "ect-wervel": 0.024,
-    "thyroid-ablatie": 0.022
+    "thyroid-ablatie": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -105161,9 +104944,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-tare": 0.022,
+    "crc-tare": 0.021,
     "ect": 0.02,
-    "hcc-tace": 0.017
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -105362,8 +105145,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "thyroid-ablatie": 0.023,
     "cca-arterieel": 0.023,
-    "thyroid-ablatie": 0.022,
     "ect-wervel": 0.022
    },
    "opzet": 0,
@@ -105444,7 +105227,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.026,
-    "hcc-tace": 0.019,
+    "hcc-tace": 0.02,
     "wervel-ablatie": 0.018
    },
    "opzet": 0,
@@ -105643,8 +105426,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.03,
-    "histotripsie": 0.025,
+    "biopsie": 0.029,
+    "histotripsie": 0.024,
     "crc-ablatie": 0.02
    },
    "opzet": 0,
@@ -105684,7 +105467,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "histotripsie": 0.031,
+    "histotripsie": 0.03,
     "wervel-ablatie": 0.02,
     "ect": 0.02
    },
@@ -106126,8 +105909,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.025,
-    "cca-biliair": 0.024,
+    "biopsie": 0.026,
+    "cca-biliair": 0.025,
     "pve": 0.02
    },
    "opzet": 0,
@@ -106613,8 +106396,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "prostaat-ablatie": 0.046,
-    "tumorbloeding": 0.029,
+    "prostaat-ablatie": 0.045,
+    "tumorbloeding": 0.028,
     "bc-cryo": 0.026
    },
    "opzet": 0,
@@ -107468,7 +107251,7 @@
    "kaart_scores": {
     "ect-wervel": 0.029,
     "pve": 0.024,
-    "ect": 0.023
+    "ect": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -107791,8 +107574,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.028,
-    "tumorbloeding": 0.025,
-    "hcc-tace": 0.021
+    "tumorbloeding": 0.024,
+    "hcc-tace": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -107871,7 +107654,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "histotripsie": 0.024,
+    "histotripsie": 0.023,
     "ect-wervel": 0.022,
     "hcc-tace": 0.021
    },
@@ -108152,7 +107935,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.027,
+    "ect": 0.026,
     "rcc-ablatie": 0.018,
     "hcc-ablatie": 0.015
    },
@@ -108317,7 +108100,7 @@
    "kaart_scores": {
     "ect": 0.047,
     "leverperfusie": 0.03,
-    "hcc-tace": 0.022
+    "hcc-tace": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -108552,7 +108335,7 @@
    "kaart_scores": {
     "biopsie": 0.029,
     "hcc-tare": 0.024,
-    "hcc-tace": 0.023
+    "crc-ablatie": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -109240,7 +109023,7 @@
    "kaart_scores": {
     "bc-cryo": 0.041,
     "biopsie": 0.029,
-    "thyroid-ablatie": 0.024
+    "thyroid-ablatie": 0.025
    },
    "opzet": 0,
    "richtlijn": false,
@@ -109637,7 +109420,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "lymfe-interventies": 0.033,
+    "lymfe-interventies": 0.034,
     "gastrostomie": 0.027,
     "hcc-tace": 0.019
    },
@@ -110652,8 +110435,8 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.025,
-    "ect-wervel": 0.017,
-    "hcc-tace": 0.016
+    "hcc-tace": 0.017,
+    "ect-wervel": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -111138,7 +110921,7 @@
    "kaart_scores": {
     "ect": 0.034,
     "bc-cryo": 0.031,
-    "prostaat-ablatie": 0.027
+    "thyroid-ablatie": 0.027
    },
    "opzet": 0,
    "richtlijn": false,
@@ -111302,7 +111085,7 @@
    "kaart_scores": {
     "hcc-tace": 0.022,
     "tumorbloeding": 0.021,
-    "rcc-ablatie": 0.02
+    "rcc-ablatie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -111744,7 +111527,7 @@
    "kaart_scores": {
     "ect": 0.032,
     "crc-ablatie": 0.018,
-    "hcc-tace": 0.016
+    "wervel-ablatie": 0.015
    },
    "opzet": 0,
    "richtlijn": false,
@@ -111905,7 +111688,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "cca-arterieel": 0.031,
+    "cca-arterieel": 0.03,
     "vcs-stent": 0.019,
     "long-ablatie": 0.019
    },
@@ -111988,7 +111771,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.027,
+    "thyroid-ablatie": 0.029,
     "vertebroplastiek": 0.023,
     "histotripsie": 0.021
    },
@@ -112398,8 +112181,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "prostaat-ablatie": 0.044,
-    "tumorbloeding": 0.023,
+    "prostaat-ablatie": 0.045,
+    "tumorbloeding": 0.024,
     "thyroid-ablatie": 0.017
    },
    "opzet": 0,
@@ -112558,9 +112341,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "rcc-ablatie": 0.026,
     "vertebroplastiek": 0.025,
-    "tumorbloeding": 0.024
+    "rcc-ablatie": 0.025,
+    "tumorbloeding": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -113357,7 +113140,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.029,
-    "hcc-tace": 0.024,
+    "hcc-tace": 0.025,
     "crc-ablatie": 0.022
    },
    "opzet": 0,
@@ -113561,7 +113344,7 @@
    "kaart_scores": {
     "net-embolisatie": 0.043,
     "histotripsie": 0.038,
-    "thyroid-ablatie": 0.029
+    "thyroid-ablatie": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -114046,7 +113829,7 @@
    "kaart_scores": {
     "ect": 0.03,
     "biopsie": 0.029,
-    "hcc-tace": 0.02
+    "hcc-tace": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -114253,7 +114036,7 @@
    "kaart_scores": {
     "net-embolisatie": 0.032,
     "tumorbloeding": 0.03,
-    "hcc-tace": 0.029
+    "hcc-tace": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -114994,7 +114777,7 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ire": 0.028,
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.027,
     "leverperfusie": 0.022
    },
    "opzet": 0,
@@ -115274,7 +115057,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.029,
-    "biopsie": 0.025,
+    "biopsie": 0.024,
     "histotripsie": 0.019
    },
    "opzet": 0,
@@ -115355,7 +115138,7 @@
    "kaarten": [],
    "kaart_scores": {
     "neurolyse": 0.021,
-    "thyroid-ablatie": 0.017,
+    "thyroid-ablatie": 0.018,
     "hcc-tace": 0.016
    },
    "opzet": 0,
@@ -115517,7 +115300,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.044,
     "long-ablatie": 0.037,
-    "hcc-tace": 0.032
+    "hcc-tace": 0.031
    },
    "opzet": 0,
    "richtlijn": false,
@@ -115595,7 +115378,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.04,
+    "hcc-tace": 0.039,
     "haic-hcc": 0.033,
     "hcc-tare": 0.029
    },
@@ -115722,7 +115505,7 @@
    "kaart_scores": {
     "hcc-tace": 0.025,
     "prostaat-ablatie": 0.02,
-    "hcc-ablatie": 0.018
+    "hcc-ablatie": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -116360,9 +116143,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-ablatie": 0.017,
-    "thyroid-ablatie": 0.014,
-    "long-ablatie": 0.014
+    "hcc-ablatie": 0.016,
+    "long-ablatie": 0.014,
+    "histotripsie": 0.014
    },
    "opzet": 0,
    "richtlijn": false,
@@ -116558,7 +116341,7 @@
    "kaart_scores": {
     "bc-cryo": 0.027,
     "biopsie": 0.023,
-    "desmoid-cryo": 0.02
+    "desmoid-cryo": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -116639,7 +116422,7 @@
    "kaart_scores": {
     "leverperfusie": 0.029,
     "ect": 0.019,
-    "pve": 0.017
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -116800,7 +116583,7 @@
    "kaart_scores": {
     "bc-cryo": 0.02,
     "ect": 0.018,
-    "wervel-ablatie": 0.016
+    "histotripsie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -117165,7 +116948,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.031,
-    "hcc-ablatie": 0.018,
+    "hcc-ablatie": 0.017,
     "ect": 0.014
    },
    "opzet": 0,
@@ -117286,7 +117069,7 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-cryo": 0.021,
-    "hcc-tace": 0.017,
+    "hcc-tace": 0.016,
     "crc-ablatie": 0.015
    },
    "opzet": 0,
@@ -117651,7 +117434,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.026,
+    "biopsie": 0.025,
     "ect-wervel": 0.017,
     "histotripsie": 0.016
    },
@@ -118493,8 +118276,8 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-lever": 0.018,
-    "biopsie": 0.016,
-    "hcc-tace": 0.015
+    "hcc-tace": 0.016,
+    "biopsie": 0.015
    },
    "opzet": 0,
    "richtlijn": false,
@@ -118574,8 +118357,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect": 0.02,
-    "hcc-tace": 0.018,
+    "hcc-tace": 0.019,
+    "ect": 0.019,
     "hcc-ablatie": 0.017
    },
    "opzet": 0,
@@ -119140,7 +118923,7 @@
    "kaart_scores": {
     "lymfocele": 0.032,
     "lymfe-interventies": 0.032,
-    "thyroid-ablatie": 0.025
+    "thyroid-ablatie": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -119220,7 +119003,7 @@
    "kaart_scores": {
     "cca-arterieel": 0.029,
     "hcc-tace": 0.028,
-    "hcc-tare": 0.023
+    "hcc-tare": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -119261,7 +119044,7 @@
    "kaart_scores": {
     "long-ablatie": 0.016,
     "thyroid-ablatie": 0.014,
-    "prostaat-ablatie": 0.013
+    "hcc-tace": 0.014
    },
    "opzet": 0,
    "richtlijn": false,
@@ -119342,7 +119125,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.043,
-    "hcc-tace": 0.024,
+    "hcc-tace": 0.025,
     "crc-ablatie": 0.021
    },
    "opzet": 0,
@@ -120024,7 +119807,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.019,
-    "hcc-tare": 0.016,
+    "hcc-tare": 0.017,
     "bc-cryo": 0.016
    },
    "opzet": 0,
@@ -120225,7 +120008,7 @@
    "kaarten": [],
    "kaart_scores": {
     "desmoid-cryo": 0.03,
-    "biopsie": 0.027,
+    "biopsie": 0.026,
     "long-ablatie": 0.017
    },
    "opzet": 0,
@@ -120266,8 +120049,8 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.02,
-    "hcc-tace": 0.016,
-    "histotripsie": 0.015
+    "histotripsie": 0.015,
+    "hcc-tace": 0.015
    },
    "opzet": 0,
    "richtlijn": false,
@@ -120388,7 +120171,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.026,
     "urineweg-drainage": 0.024,
-    "hcc-tace": 0.015
+    "hcc-tace": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -120427,7 +120210,7 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-cryo": 0.023,
-    "thyroid-ablatie": 0.02,
+    "thyroid-ablatie": 0.019,
     "rcc-ablatie": 0.017
    },
    "opzet": 0,
@@ -121042,7 +120825,7 @@
    "kaart_scores": {
     "ect": 0.025,
     "histotripsie": 0.023,
-    "wervel-ablatie": 0.019
+    "hcc-tace": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -121242,9 +121025,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.042,
+    "net-embolisatie": 0.043,
     "hcc-ablatie": 0.031,
-    "hcc-tace": 0.027
+    "hcc-tace": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -121718,7 +121501,7 @@
    "kaart_scores": {
     "crc-tare": 0.019,
     "biopsie": 0.018,
-    "hcc-tare": 0.015
+    "lymfe-interventies": 0.014
    },
    "opzet": 0,
    "richtlijn": false,
@@ -121798,7 +121581,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.023,
-    "thyroid-ablatie": 0.021,
+    "thyroid-ablatie": 0.02,
     "ect": 0.019
    },
    "opzet": 0,
@@ -122245,7 +122028,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.023,
-    "hcc-tace": 0.021,
+    "hcc-tace": 0.022,
     "bc-lever": 0.015
    },
    "opzet": 0,
@@ -122608,7 +122391,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-lever": 0.036,
+    "bc-lever": 0.035,
     "hcc-tace": 0.029,
     "long-ablatie": 0.024
    },
@@ -122974,7 +122757,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.024,
-    "hcc-tace": 0.022,
+    "hcc-tace": 0.023,
     "ect-wervel": 0.012
    },
    "opzet": 0,
@@ -123096,7 +122879,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.042,
+    "biopsie": 0.041,
     "crc-ablatie": 0.025,
     "hcc-ablatie": 0.016
    },
@@ -123265,7 +123048,7 @@
    "kaart_scores": {
     "biopsie": 0.022,
     "long-ablatie": 0.015,
-    "gastrostomie": 0.014
+    "hcc-tace": 0.014
    },
    "opzet": 0,
    "richtlijn": false,
@@ -123463,8 +123246,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "rcc-ablatie": 0.026,
     "wervel-embolisatie": 0.025,
+    "rcc-ablatie": 0.025,
     "vertebroplastiek": 0.024
    },
    "opzet": 0,
@@ -124114,7 +123897,7 @@
    "kaart_scores": {
     "gastrostomie": 0.035,
     "long-ablatie": 0.019,
-    "hcc-tace": 0.019
+    "hcc-tace": 0.018
    },
    "opzet": 0,
    "richtlijn": false,
@@ -124841,82 +124624,41 @@
    "score": 2
   },
   {
-   "doi": "10.3389/fdgth.2026.1982518",
-   "pmid": "43260441",
-   "titel": "Metadata-driven analysis for skin cancer classification using machine learning.",
-   "tijdschrift": "Front Digit Health",
-   "issn": "2673-253X",
+   "doi": "10.47391/jpma.26-93",
+   "pmid": "43263896",
+   "titel": "Lighting the Future of Neuro-Oncology: Laser Interstitial Thermal Therapy for Brain Tumours.",
+   "tijdschrift": "J Pak Med Assoc",
+   "issn": "0030-9982",
    "groep": "pubmed",
-   "datum": "2026-12-16",
-   "eerst_gezien": "2027-01-01",
+   "datum": "2026-11-01",
+   "eerst_gezien": "2027-01-02",
    "routes": [
     "pubmed"
    ],
-   "abstract": "INTRODUCTION: The incidence of skin cancer continues to rise annually, making early detection paramount for patient survival. While artificial intelligence has primarily focused on integrating dermoscopic images with metadata, classification based solely on clinical metadata remains comparatively underexplored. Assessing the independent discriminative potential of such information is essential to understand its contribution to skin lesion classification and to inform data-centric and multimodal design in digital health. METHODS: In this study, we conducted a metadata-centric analysis of two public datasets, ISIC 2019 (n = 25,331) and PAD-UFES-20 (n = 2,298), to evaluate feature relevance and predictive performance. Nine machine learning classifiers were benchmarked in combination with two complementary feature selection methods: Least Absolute Shrinkage and Selection Operator (LASSO) and Bootstrapping Stage-Wise Model Selection (BSWiMS). RESULTS: For ISIC 2019, age and anatomical site emerged as the most consistently selected discriminators. In PAD-UFES-20, age, itch, elevation and region emerged as the most influential features in permutation and ablation analyses. Linear SVM achieved the highest mean balanced accuracy (BACC) in both cohorts, although its advantage over the next-best classifiers was not statistically significant. The richer-metadata cohort reached 62.00% Balanced Accuracy and 91.22% area under the receiver operating characteristic curve using twenty-one clinical variables. DISCUSSION: Across datasets, age and lesion-related clinical characteristics emerged as relevant predictive features, highlighting the complementary contribution of demographic and clinical metadata to skin lesion classification. Within PAD-UFES-20, restricting the classifiers to the three attributes available in ISIC 2019 reduced BACC by 15.7 to 21.6 percentage points, indicating that metadata richness accounts for a substantial part of the 30.53-percentage-point gap between cohorts and underscoring the importance of metadata quality when designing data-centric and multimodal diagnostic pipelines for digital health.",
+   "abstract": "Laser interstitial thermal therapy (LITT) is an image-guided neurosurgical technique that destroys pathological brain tissue through controlled thermal energy delivered via stereotactic catheter placement. It is primarily used for deep, recurrent, or unsuitable intracranial lesions, including high-grade gliomas, metastatic deposits, and treatmentrelated necrosis. This review aims to summarize the current evidence regarding the indications, clinical outcomes, procedural considerations, and complications of Laser Interstitial Thermal Therapy in the management of brain tumours. Keywords: Laser interstitial thermal therapy, minimally invasive neurosurgery, brain tumour management, MRIguided laser ablation, glioblastoma management, thermal coagulation.",
    "inhaal": false,
    "pubmed_typen": [
-    "Journal Article"
+    "Journal Article",
+    "Review"
    ],
    "auteurs": [
-    "Pedro A",
-    "Toscano J",
-    "Cabanas AM",
-    "Mery D"
+    "Ali EA",
+    "Arshad R",
+    "Sohail A",
+    "Shamim MS"
    ],
-   "openalex": "W7252543803",
+   "openalex": "W7225039964",
    "type": "article",
    "citaties": 0,
    "landen": [
-    "CL",
-    "MX"
+    "PK"
    ],
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "long-ablatie": 0.024,
-    "histotripsie": 0.023,
-    "crc-ablatie": 0.021
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": 2
-  },
-  {
-   "doi": "10.1111/pcmr.70148",
-   "pmid": "43259226",
-   "titel": "Electroporation-Based Biopsy Enables Proteomic Differentiation of Melanoma and Benign Nevi.",
-   "tijdschrift": "Pigment Cell Melanoma Res",
-   "issn": "1755-148X",
-   "groep": "pubmed",
-   "datum": "2026-12-30",
-   "eerst_gezien": "2027-01-01",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Melanoma diagnosis still relies on invasive surgical biopsies with risks of scarring, infection, and under-sampling. We evaluated electroporation-based biopsy (e-biopsy), a minimally invasive technique that extracts proteomic material without tissue destruction, as a diagnostic tool. E-biopsy was applied to 40 excised lesions clinically suspected for melanoma. Histopathology classified them as superficial spreading melanoma (SSMM, n = 13), malignant melanoma in situ (MMIS, n = 8), or benign nevi (n = 19). Proteomic profiles were generated using mass spectrometry and compared across groups. E-biopsy produced robust proteomic signatures. A total of 408 proteins were upregulated in melanoma versus nevi, including RAB10, which was detected in 17/21 melanomas and in 0/19 nevi (81% sensitivity and 100% specificity for both melanomas), STMN2 and PRPF19, both of which were detected in 10/13 SSMM and in 0/19 nevi (77% sensitivity and 100% specificity for SSMM), while UBE2H protein was consistently downregulated, being detected in 1/21 melanomas and in 11/19 nevi (58% sensitivity and 95% specificity for nevus). Comparative analysis revealed 21 proteins upregulated in SSMM versus MMIS, with PSMD3, CLPX, RPL31, and ACOT1 proteins that were completely undetected in MMIS and SLC25A3 and H1-5 proteins detected in a single MMIS sample, observations consistent with a metabolically hyperactive invasive state of SSMM. E-biopsy enables minimally invasive molecular profiling of melanoma and provides access to diagnostically and therapeutically relevant biomarkers. RAB10 shows potential as a diagnostic marker with 100% specificity, while the proteasome subunit PSMD3 and the mitochondrial phosphate carrier SLC25A3 (both upregulated in SSMM versus MMIS) and the fatty acid oxidation enzyme DECR1 (upregulated in melanoma versus nevi) point to potential therapeutic targets. These findings establish e-biopsy as a promising platform for developing precision diagnostics and targeted therapy in melanoma.",
-   "inhaal": false,
-   "pubmed_typen": [
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Vitkin E",
-    "Castel N",
-    "Az OS",
-    "Shalom A"
-   ],
-   "openalex": "W7255386851",
-   "type": "article",
-   "citaties": 0,
-   "landen": [
-    "IL",
-    "US"
-   ],
-   "citeert_site": [],
-   "kaarten": [],
-   "kaart_scores": {
-    "biopsie": 0.059,
-    "ect": 0.036,
-    "leverperfusie": 0.028
+    "bc-lever": 0.028,
+    "adrenal-ablatie": 0.027,
+    "long-ablatie": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -125756,8 +125498,8 @@
    "kaarten": [],
    "kaart_scores": {
     "gastrostomie": 0.033,
-    "tumorbloeding": 0.03,
-    "biopsie": 0.03
+    "biopsie": 0.03,
+    "tumorbloeding": 0.029
    },
    "opzet": 0,
    "richtlijn": false,
@@ -125795,9 +125537,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "leverperfusie": 0.031,
     "ect": 0.031,
-    "crc-tare": 0.02
+    "leverperfusie": 0.03,
+    "biopsie": 0.02
    },
    "opzet": 0,
    "richtlijn": false,
@@ -125959,7 +125701,7 @@
    "kaart_scores": {
     "biopsie": 0.021,
     "urineweg-drainage": 0.019,
-    "sarcoom-lokaal": 0.018
+    "sarcoom-lokaal": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -126852,7 +126594,7 @@
    "kaart_scores": {
     "crc-ire": 0.053,
     "ect": 0.044,
-    "ect-wervel": 0.026
+    "ect-wervel": 0.025
    },
    "opzet": 0,
    "richtlijn": false,
@@ -126970,7 +126712,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-ablatie": 0.028,
+    "hcc-ablatie": 0.027,
     "ect": 0.025,
     "crc-ablatie": 0.022
    },
@@ -127176,7 +126918,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.044,
-    "bc-lever": 0.022,
+    "bc-lever": 0.021,
     "biopsie": 0.02
    },
    "opzet": 0,
@@ -127502,7 +127244,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.046,
+    "hcc-tace": 0.045,
     "hcc-tare": 0.043,
     "bc-lever": 0.041
    },
@@ -127665,9 +127407,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "net-embolisatie": 0.034,
+    "net-embolisatie": 0.035,
     "neurolyse": 0.026,
-    "histotripsie": 0.025
+    "histotripsie": 0.026
    },
    "opzet": 0,
    "richtlijn": false,
@@ -128012,7 +127754,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.029,
+    "tumorbloeding": 0.028,
     "ect-wervel": 0.026,
     "bot-consolidatie": 0.025
    },
@@ -128777,8 +128519,8 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.032,
-    "vertebroplastiek": 0.017,
-    "biopsie": 0.017
+    "biopsie": 0.017,
+    "vertebroplastiek": 0.016
    },
    "opzet": 0,
    "richtlijn": false,
@@ -129263,7 +129005,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.041,
+    "biopsie": 0.04,
     "bot-consolidatie": 0.032,
     "desmoid-cryo": 0.022
    },
@@ -129546,7 +129288,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.033,
+    "tumorbloeding": 0.032,
     "bot-consolidatie": 0.024,
     "lymfocele": 0.023
    },
@@ -129749,8 +129491,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.035,
-    "rcc-ablatie": 0.031,
+    "thyroid-ablatie": 0.036,
+    "rcc-ablatie": 0.03,
     "sarcoom-lokaal": 0.023
    },
    "opzet": 0,
@@ -130032,9 +129774,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.041,
-    "wervel-embolisatie": 0.023,
-    "vertebroplastiek": 0.022
+    "tumorbloeding": 0.042,
+    "wervel-embolisatie": 0.024,
+    "vertebroplastiek": 0.019
    },
    "opzet": 0,
    "richtlijn": false,
@@ -130237,7 +129979,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.049,
+    "hcc-tace": 0.048,
     "net-embolisatie": 0.047,
     "hcc-tare": 0.041
    },
@@ -130278,7 +130020,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.044,
-    "hcc-tace": 0.033,
+    "hcc-tace": 0.032,
     "haic-hcc": 0.03
    },
    "opzet": 0,
@@ -130320,7 +130062,7 @@
    "kaart_scores": {
     "sarcoom-lokaal": 0.03,
     "hcc-tace": 0.029,
-    "crc-ire": 0.029
+    "crc-ire": 0.028
    },
    "opzet": 0,
    "richtlijn": false,
@@ -130360,7 +130102,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.036,
-    "hcc-tace": 0.03,
+    "hcc-tace": 0.029,
     "histotripsie": 0.027
    },
    "opzet": 0,
@@ -130591,7 +130333,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.046,
+    "hcc-tace": 0.045,
     "hcc-tare": 0.041,
     "haic-hcc": 0.038
    },
@@ -131367,8 +131109,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tare": 0.045,
-    "haic-hcc": 0.041,
-    "hcc-tace": 0.029
+    "haic-hcc": 0.038,
+    "hcc-tace": 0.026
    },
    "opzet": 0,
    "richtlijn": false,
@@ -131548,7 +131290,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.048,
+    "hcc-tare": 0.047,
     "crc-tare": 0.045,
     "net-embolisatie": 0.033
    },
@@ -132097,8 +131839,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.034,
     "crc-tare": 0.034,
+    "hcc-tare": 0.033,
     "net-embolisatie": 0.032
    },
    "opzet": 0,
@@ -132389,8 +132131,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.018,
     "pve": 0.017,
+    "hcc-tare": 0.017,
     "conduit-enkelj": 0.017
    },
    "opzet": 0,
@@ -132542,8 +132284,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "prostaat-ablatie": 0.028,
     "hcc-ablatie": 0.028,
-    "prostaat-ablatie": 0.027,
     "long-ablatie": 0.027
    },
    "opzet": 3,
@@ -132583,7 +132325,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.03,
+    "hcc-tace": 0.029,
     "gastrostomie": 0.022,
     "effusie-drainage": 0.022
    },
@@ -132623,7 +132365,7 @@
    "kaart_scores": {
     "hcc-tare": 0.048,
     "hcc-tace": 0.042,
-    "cca-arterieel": 0.038
+    "cca-arterieel": 0.039
    },
    "opzet": 0,
    "richtlijn": false,
@@ -132695,8 +132437,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.052,
-    "hcc-tare": 0.042,
+    "hcc-tace": 0.051,
+    "hcc-tare": 0.041,
     "bc-lever": 0.035
    },
    "opzet": 0,
@@ -132880,7 +132622,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "rcc-ablatie": 0.029,
+    "rcc-ablatie": 0.028,
     "hcc-tare": 0.024,
     "hcc-tace": 0.023
    },
@@ -132917,8 +132659,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-consolidatie": 0.03,
     "effusie-drainage": 0.029,
+    "bot-consolidatie": 0.029,
     "vertebroplastiek": 0.027
    },
    "opzet": 0,
@@ -133422,7 +133164,7 @@
    "kaart_scores": {
     "sarcoom-lokaal": 0.026,
     "rcc-ablatie": 0.022,
-    "long-ablatie": 0.021
+    "hcc-tace": 0.022
    },
    "opzet": 0,
    "richtlijn": false,
@@ -133830,8 +133572,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.031,
-    "bc-cryo": 0.028,
-    "biopsie": 0.025
+    "bc-cryo": 0.029,
+    "biopsie": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -133911,7 +133653,7 @@
    "kaart_scores": {
     "cca-arterieel": 0.052,
     "hcc-ablatie": 0.05,
-    "hcc-tare": 0.034
+    "hcc-tare": 0.035
    },
    "opzet": 0,
    "richtlijn": false,
@@ -134153,8 +133895,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "cca-biliair": 0.052,
-    "hcc-tace": 0.028,
+    "cca-biliair": 0.051,
+    "hcc-tace": 0.03,
     "ire-pancreas": 0.026
    },
    "opzet": 0,
@@ -134235,7 +133977,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-consolidatie": 0.052,
+    "bot-consolidatie": 0.051,
     "ect-wervel": 0.039,
     "biopsie": 0.039
    },
@@ -134318,7 +134060,7 @@
    "kaarten": [],
    "kaart_scores": {
     "pve": 0.033,
-    "hcc-tace": 0.03,
+    "hcc-tace": 0.031,
     "hcc-ablatie": 0.029
    },
    "opzet": 0,
@@ -134399,7 +134141,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.03,
+    "thyroid-ablatie": 0.031,
     "net-embolisatie": 0.026,
     "tumorbloeding": 0.016
    },
@@ -134647,9 +134389,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "long-ablatie": 0.052,
-    "haic-hcc": 0.04,
-    "tumorbloeding": 0.035
+    "long-ablatie": 0.051,
+    "haic-hcc": 0.039,
+    "tumorbloeding": 0.034
    },
    "opzet": 0,
    "richtlijn": false,
@@ -134726,7 +134468,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.048,
+    "hcc-tace": 0.047,
     "hcc-ablatie": 0.044,
     "haic-hcc": 0.039
    },
@@ -134806,7 +134548,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.037,
+    "hcc-tace": 0.036,
     "hcc-ablatie": 0.035,
     "haic-hcc": 0.034
    },
@@ -135239,7 +134981,7 @@
    "kaart_scores": {
     "hcc-tare": 0.045,
     "cca-arterieel": 0.036,
-    "hcc-tace": 0.033
+    "hcc-tace": 0.032
    },
    "opzet": 0,
    "richtlijn": false,
@@ -135754,7 +135496,7 @@
    "kaarten": [],
    "kaart_scores": {
     "cca-arterieel": 0.022,
-    "thyroid-ablatie": 0.017,
+    "thyroid-ablatie": 0.016,
     "bot-ablatie": 0.016
    },
    "opzet": 0,
@@ -135935,8 +135677,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "long-ablatie": 0.021,
-    "rcc-ablatie": 0.015,
+    "long-ablatie": 0.022,
+    "rcc-ablatie": 0.013,
     "hcc-ablatie": 0.013
    },
    "opzet": 0,
@@ -136291,8 +136033,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.041,
-    "cca-arterieel": 0.03,
-    "bc-lever": 0.03
+    "hcc-tare": 0.031,
+    "cca-arterieel": 0.03
    },
    "opzet": 0,
    "richtlijn": false,
@@ -136330,7 +136072,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.027,
     "biopsie": 0.021,
     "crc-tare": 0.019
    },
@@ -136499,7 +136241,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.018,
     "long-ablatie": 0.018,
-    "hcc-ablatie": 0.017
+    "hcc-tace": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -136578,7 +136320,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.031,
+    "hcc-tace": 0.032,
     "histotripsie": 0.027,
     "biopsie": 0.027
    },
@@ -137386,9 +137128,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.03,
+    "tumorbloeding": 0.031,
     "pve": 0.029,
-    "vertebroplastiek": 0.024
+    "wervel-embolisatie": 0.023
    },
    "opzet": -3,
    "richtlijn": false,
@@ -137425,7 +137167,7 @@
    "kaarten": [],
    "kaart_scores": {
     "wervel-ablatie": 0.036,
-    "sarcoom-lokaal": 0.034,
+    "sarcoom-lokaal": 0.033,
     "hcc-tare": 0.021
    },
    "opzet": 3,
@@ -137828,7 +137570,7 @@
    "kaart_scores": {
     "biopsie": 0.039,
     "desmoid-cryo": 0.038,
-    "hcc-tare": 0.026
+    "hcc-tare": 0.027
    },
    "opzet": 3,
    "richtlijn": false,
@@ -137911,48 +137653,6 @@
     "wervel-embolisatie": 0.042,
     "tumorbloeding": 0.026,
     "bc-cryo": 0.022
-   },
-   "opzet": 0,
-   "richtlijn": false,
-   "score": -1.8
-  },
-  {
-   "doi": "10.3390/jcm15197503",
-   "pmid": "42881965",
-   "titel": "Validation and Performance of Five Upper Gastrointestinal Bleeding Prognostication Scores in a Single-Centre United Kingdom Cohort of over 1000 Patients.",
-   "tijdschrift": "J Clin Med",
-   "issn": "2077-0383",
-   "groep": "mega",
-   "datum": "2026-09-27",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Objectives: Upper gastrointestinal bleeding (UGIB) is a common medical emergency associated with substantial morbidity and mortality. Several clinical risk scores are available, but their comparative performance across outcomes and patient subgroups remains uncertain. We compared five established UGIB risk scores for predicting inpatient mortality and complications in a large United Kingdom (UK) cohort and evaluated performance according to bleeding aetiology and sex. We also explored the incremental prognostic value of body mass index (BMI). Methods: We conducted a retrospective cohort study of 1003 hospitalised patients with UGIB who underwent oesophagogastroduodenoscopy at a UK tertiary centre (2023-2025). Five risk scores were evaluated: age, blood tests, and comorbidities (ABC); mental status-anaesthesiologist score-pulse-albumin-systolic blood pressure-haemoglobin (MAP(ASH)), Charlson comorbidity index-hospital-onset-albumin-mental status-Eastern Cooperative Oncology Group performance status-steroids (CHAMPS), Glasgow-Blatchford score (GBS), and the Japanese score. The primary outcome was inpatient mortality, and the secondary outcome was an inpatient complication composite comprising rebleeding, repeat endoscopy, or interventional radiology. Discrimination was assessed using area under the receiver operating characteristic curves (AUROCs), with pairwise comparisons using the DeLong test. BMI was evaluated using multivariable regression and AUROC analysis. Results: ABC demonstrated the highest numerical discrimination for inpatient mortality (AUROC 0.817), followed by CHAMPS (0.791) and MAP(ASH) (0.774), with no statistically significant differences between these three scores. For inpatient complications, MAP(ASH) had the highest numerical AUROC (0.697), although its performance did not differ significantly from CHAMPS, GBS, or ABC. Exploratory subgroup analyses demonstrated generally good mortality discrimination for ABC and CHAMPS across bleeding aetiology and sex. Adding BMI to ABC increased the AUROC from 0.817 to 0.828, although this was not statistically significant (p = 0.224). Conclusions: ABC, CHAMPS, and MAP(ASH) demonstrated the strongest discrimination for inpatient mortality, while discrimination for inpatient complications was more modest across scores. These findings do not establish the clinical superiority of a single scoring system, and BMI did not provide significant incremental prognostic value.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Jalloh M",
-    "Sokhal BS",
-    "Javed MN",
-    "Gohar F"
-   ],
-   "openalex": "W7214600673",
-   "type": "article",
-   "citaties": 0,
-   "landen": [
-    "GB"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "tumorbloeding"
-   ],
-   "kaart_scores": {
-    "tumorbloeding": 0.06,
-    "crc-ablatie": 0.025,
-    "hcc-ablatie": 0.024
    },
    "opzet": 0,
    "richtlijn": false,
@@ -138113,7 +137813,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.046,
-    "crc-ire": 0.041,
+    "crc-ire": 0.04,
     "ect-wervel": 0.031
    },
    "opzet": 0,
@@ -138236,7 +137936,7 @@
    "kaart_scores": {
     "histotripsie": 0.038,
     "hcc-ablatie": 0.027,
-    "pve": 0.022
+    "hcc-tace": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -138317,7 +138017,7 @@
    "kaarten": [],
    "kaart_scores": {
     "histotripsie": 0.025,
-    "biopsie": 0.025,
+    "biopsie": 0.024,
     "hcc-tace": 0.023
    },
    "opzet": 0,
@@ -138700,7 +138400,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.05,
     "long-ablatie": 0.04,
-    "hcc-tace": 0.04
+    "hcc-tare": 0.04
    },
    "opzet": 0,
    "richtlijn": false,
@@ -138739,7 +138439,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.044,
+    "hcc-tace": 0.043,
     "hcc-ablatie": 0.038,
     "hcc-tare": 0.034
    },
@@ -138986,9 +138686,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-ablatie": 0.02,
-    "long-ablatie": 0.019,
-    "rcc-ablatie": 0.018
+    "long-ablatie": 0.02,
+    "hcc-ablatie": 0.019,
+    "rcc-ablatie": 0.017
    },
    "opzet": 0,
    "richtlijn": false,
@@ -139069,8 +138769,8 @@
    "kaarten": [],
    "kaart_scores": {
     "gastrostomie": 0.039,
-    "rcc-ablatie": 0.038,
-    "thyroid-ablatie": 0.025
+    "rcc-ablatie": 0.037,
+    "thyroid-ablatie": 0.026
    },
    "opzet": 0,
    "richtlijn": false,
@@ -139148,7 +138848,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.029,
     "urineweg-drainage": 0.028,
-    "hcc-ablatie": 0.024
+    "hcc-ablatie": 0.023
    },
    "opzet": 2,
    "richtlijn": false,
@@ -139433,9 +139133,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.051,
-    "hcc-tace": 0.045,
-    "hcc-ablatie": 0.033
+    "hcc-tare": 0.05,
+    "hcc-tace": 0.046,
+    "hcc-ablatie": 0.032
    },
    "opzet": -7,
    "richtlijn": false,
@@ -139516,7 +139216,7 @@
    "kaart_scores": {
     "hcc-ablatie": 0.053,
     "hcc-tare": 0.043,
-    "hcc-tace": 0.043
+    "hcc-tace": 0.042
    },
    "opzet": 0,
    "richtlijn": false,
@@ -139592,7 +139292,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.029,
+    "hcc-tace": 0.028,
     "sarcoom-lokaal": 0.023,
     "rcc-ablatie": 0.023
    },
@@ -140224,7 +139924,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "pve": 0.047,
+    "pve": 0.048,
     "crc-ablatie": 0.04,
     "vcs-stent": 0.037
    },
@@ -140631,7 +140331,7 @@
    "kaarten": [],
    "kaart_scores": {
     "ect": 0.03,
-    "hcc-tace": 0.028,
+    "hcc-tace": 0.027,
     "biopsie": 0.023
    },
    "opzet": 0,
@@ -140877,7 +140577,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.026,
+    "hcc-tace": 0.025,
     "hcc-ablatie": 0.022,
     "biopsie": 0.022
    },
@@ -141239,8 +140939,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tare": 0.043,
-    "hcc-tace": 0.038,
-    "haic-hcc": 0.038
+    "haic-hcc": 0.038,
+    "hcc-tace": 0.037
    },
    "opzet": 0,
    "richtlijn": false,
@@ -141318,7 +141018,7 @@
    "kaarten": [],
    "kaart_scores": {
     "biopsie": 0.039,
-    "ect": 0.033,
+    "ect": 0.032,
     "long-ablatie": 0.029
    },
    "opzet": 0,
@@ -141354,7 +141054,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "vcs-stent": 0.023,
+    "vcs-stent": 0.024,
     "gastrostomie": 0.021,
     "conduit-enkelj": 0.021
    },
@@ -141835,8 +141535,8 @@
    "kaarten": [],
    "kaart_scores": {
     "prostaat-ablatie": 0.024,
-    "rcc-ablatie": 0.023,
-    "bc-cryo": 0.023
+    "thyroid-ablatie": 0.023,
+    "rcc-ablatie": 0.023
    },
    "opzet": 0,
    "richtlijn": false,
@@ -141995,7 +141695,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.031,
+    "biopsie": 0.03,
     "ect": 0.028,
     "hcc-ablatie": 0.025
    },
@@ -142318,7 +142018,7 @@
    "kaart_scores": {
     "net-embolisatie": 0.027,
     "hcc-tare": 0.023,
-    "crc-tare": 0.021
+    "hcc-tace": 0.021
    },
    "opzet": 0,
    "richtlijn": false,
@@ -142714,7 +142414,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.05,
+    "biopsie": 0.049,
     "thyroid-ablatie": 0.047,
     "histotripsie": 0.021
    },
@@ -143123,6 +142823,51 @@
    "score": -5
   },
   {
+   "doi": "10.1016/j.radcr.2026.11.085",
+   "pmid": "43264770",
+   "titel": "Timely percutaneous drainage for acute kidney injury caused by renal subcapsular hematoma following percutaneous cryoablation in a solitary kidney: A case report.",
+   "tijdschrift": "Radiol Case Rep",
+   "issn": "1930-0433",
+   "groep": "pubmed",
+   "datum": "2026-12-19",
+   "eerst_gezien": "2027-01-02",
+   "routes": [
+    "pubmed"
+   ],
+   "abstract": "Percutaneous cryoablation for renal cell carcinoma can be complicated by hemorrhage. In patients with a solitary kidney, renal subcapsular hematoma may compress the renal parenchyma and lead to acute kidney injury (AKI). We report the case of an 85-year-old male with a solitary kidney who underwent percutaneous cryoablation with concurrent biopsy for renal cell carcinoma following selective renal artery embolization and subsequently developed oliguria and acute kidney injury caused by a subcapsular hematoma. Oliguria persisted despite fluid resuscitation. After clinical evidence of bleeding stabilization was obtained, percutaneous drainage was performed approximately 27 hours after the estimated onset of bleeding, resulting in rapid recovery of urine output and improvement of renal function to near-baseline levels without rebleeding. Timely percutaneous drainage after failed conservative management may be a rational, minimally invasive treatment for this condition.",
+   "inhaal": false,
+   "pubmed_typen": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "auteurs": [
+    "Hiruma H",
+    "Sugawara S",
+    "Ito C",
+    "Sone M"
+   ],
+   "openalex": "W7253029804",
+   "type": "article",
+   "citaties": 0,
+   "landen": [
+    "JP"
+   ],
+   "citeert_site": [
+    "doi.org/10.1016/j.jvir.2008.05.014"
+   ],
+   "kaarten": [
+    "rcc-ablatie"
+   ],
+   "kaart_scores": {
+    "rcc-ablatie": 0.052,
+    "tumorbloeding": 0.041,
+    "histotripsie": 0.029
+   },
+   "opzet": -10,
+   "richtlijn": false,
+   "score": -5.2
+  },
+  {
    "doi": "10.2147/jhc.s636153",
    "pmid": "42936682",
    "titel": "Isolated Metachronous Splenic Metastasis Following Discontinuation of PD-1 Inhibitor Therapy in Hepatocellular Carcinoma: A Rare Pattern of Late Recurrence - A Case Report.",
@@ -143198,8 +142943,8 @@
    "kaarten": [],
    "kaart_scores": {
     "net-embolisatie": 0.057,
-    "neurolyse": 0.035,
-    "thyroid-ablatie": 0.026
+    "neurolyse": 0.034,
+    "cca-biliair": 0.026
    },
    "opzet": -10,
    "richtlijn": false,
@@ -143237,7 +142982,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.044,
+    "hcc-tace": 0.043,
     "hcc-ablatie": 0.042,
     "cca-arterieel": 0.035
    },
@@ -143592,91 +143337,6 @@
     "net-embolisatie": 0.024
    },
    "opzet": -8,
-   "richtlijn": false,
-   "score": -6
-  },
-  {
-   "doi": "10.1002/ccr3.71811",
-   "pmid": "41487977",
-   "titel": "Case Report of Acute Central Airway Obstruction Induced by Anti-PD-1 Sintilimab: Clinical Presentation and Review.",
-   "tijdschrift": "Clin Case Rep",
-   "issn": "2050-0904",
-   "groep": "pubmed",
-   "datum": "2026-01-01",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Immune checkpoint inhibitors (ICIs), such as sintilimab, have revolutionized non-small cell lung cancer (NSCLC) treatment but can trigger immune-related adverse events (irAEs). While pneumonitis is well documented, central airway obstruction (CAO) due to immune-mediated necrosis is an extremely rare and life-threatening phenotype that poses significant diagnostic challenges. A patient with recurrent squamous cell carcinoma of the lung achieved partial remission after two cycles of sintilimab combined with chemotherapy. However, 48 h after the third cycle, the patient developed acute, severe dyspnea and hypoxemia. Emergency bronchoscopy revealed extensive necrotic material occluding the right main bronchus and carina. Pathological analysis indicated lymphocytic infiltration with necrosis, while microbiological tests were negative for pathogens. Given the temporal relationship, exclusion of alternative etiologies, and response to corticosteroids, the event was considered probable sintilimab-related acute necrotizing CAO. Immediate interventional bronchoscopy with cryoablation was performed to restore airway patency. This was followed by a short course of systemic corticosteroids (methylprednisolone, then a prednisone taper). The patient's symptoms resolved completely, and follow-up bronchoscopies confirmed mucosal healing without recurrence of stenosis or necrosis. This case highlights a distinct, underrecognized pulmonary irAE manifesting as acute central airway necrosis. Although a definitive causal relationship cannot be established from a single case, the clinical course strongly suggests a probable association with sintilimab.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Ouyang T",
-    "Wang Z",
-    "Zhang W",
-    "Liu W"
-   ],
-   "openalex": "W7118064374",
-   "type": "article",
-   "citaties": 1,
-   "landen": [
-    "CN"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "vcs-stent"
-   ],
-   "kaart_scores": {
-    "vcs-stent": 0.066,
-    "long-ablatie": 0.039,
-    "biopsie": 0.03
-   },
-   "opzet": -10,
-   "richtlijn": false,
-   "score": -6
-  },
-  {
-   "doi": "10.1111/jog.70463",
-   "pmid": "42595378",
-   "titel": "Intraplacental Choriocarcinoma Presenting With Postpartum Hemorrhage Requiring Uterine Artery Embolization: A Case Report.",
-   "tijdschrift": "J Obstet Gynaecol Res",
-   "issn": "1447-0756",
-   "groep": "pubmed",
-   "datum": "2026-08-01",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Intraplacental choriocarcinoma (ICC) is a rare gestational trophoblastic tumor that is often difficult to diagnose and is occasionally associated with fetomaternal hemorrhage (FMH). A 28-year-old woman presented with decreased fetal movements at 38 weeks of gestation. Due to a nonreassuring fetal heart rate pattern, an emergency cesarean section was performed. Severe neonatal anemia (3.2 g/dL) and markedly elevated maternal serum alpha-fetoprotein levels suggested FMH, despite normal maternal hemoglobin F levels. Initial placental pathology was unremarkable. Thirteen days postpartum, the patient developed massive vaginal bleeding requiring uterine artery embolization (UAE). Elevated serum β-hCG levels and multiple pulmonary nodules led to a clinical diagnosis of choriocarcinoma. Placental re-evaluation confirmed ICC. Chemotherapy with methotrexate, etoposide, and actinomycin D resulted in complete remission. In conclusion, ICC should be considered in cases of unexplained FMH or postpartum hemorrhage. UAE did not appear to impair the efficacy of subsequent chemotherapy in this case.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Tsuge S",
-    "Yoshida K",
-    "Shirasaki M",
-    "Kajiyama H"
-   ],
-   "openalex": "W7202355899",
-   "type": "article",
-   "citaties": 2,
-   "landen": [
-    "JP"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "tumorbloeding"
-   ],
-   "kaart_scores": {
-    "tumorbloeding": 0.061,
-    "cca-arterieel": 0.029,
-    "cca-ablatie": 0.027
-   },
-   "opzet": -10,
    "richtlijn": false,
    "score": -6
   },
@@ -144686,7 +144346,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.053,
     "histotripsie": 0.022,
-    "hcc-tace": 0.02
+    "hcc-tace": 0.019
    },
    "opzet": -10,
    "richtlijn": false,
@@ -144726,8 +144386,8 @@
    "kaarten": [],
    "kaart_scores": {
     "wervel-embolisatie": 0.042,
-    "tumorbloeding": 0.035,
-    "net-embolisatie": 0.035
+    "tumorbloeding": 0.034,
+    "net-embolisatie": 0.034
    },
    "opzet": -10,
    "richtlijn": false,
@@ -144768,7 +144428,7 @@
    "kaart_scores": {
     "crc-tare": 0.048,
     "hcc-tace": 0.035,
-    "bot-consolidatie": 0.03
+    "hcc-tare": 0.029
    },
    "opzet": -10,
    "richtlijn": false,
@@ -144932,7 +144592,7 @@
    "kaart_scores": {
     "hcc-tace": 0.048,
     "hcc-tare": 0.042,
-    "hcc-ablatie": 0.036
+    "hcc-ablatie": 0.037
    },
    "opzet": -10,
    "richtlijn": false,
@@ -144972,7 +144632,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.042,
     "biopsie": 0.022,
-    "rcc-ablatie": 0.02
+    "wervel-embolisatie": 0.019
    },
    "opzet": -10,
    "richtlijn": false,
@@ -145133,7 +144793,7 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.043,
-    "rcc-ablatie": 0.031,
+    "rcc-ablatie": 0.03,
     "cca-biliair": 0.029
    },
    "opzet": -10,
@@ -145338,7 +144998,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.039,
     "biopsie": 0.018,
-    "wervel-embolisatie": 0.017
+    "wervel-embolisatie": 0.016
    },
    "opzet": -10,
    "richtlijn": false,
@@ -145378,7 +145038,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.04,
-    "hcc-tace": 0.039,
+    "hcc-tace": 0.038,
     "crc-ablatie": 0.037
    },
    "opzet": -10,
@@ -145420,7 +145080,7 @@
    "kaart_scores": {
     "vertebroplastiek": 0.055,
     "wervel-embolisatie": 0.05,
-    "bot-consolidatie": 0.046
+    "bot-consolidatie": 0.047
    },
    "opzet": -10,
    "richtlijn": false,
@@ -145500,7 +145160,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-consolidatie": 0.039,
+    "bot-consolidatie": 0.038,
     "bot-ablatie": 0.032,
     "vertebroplastiek": 0.028
    },
@@ -145542,8 +145202,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.039,
-    "long-ablatie": 0.027,
-    "hcc-tace": 0.027
+    "hcc-tace": 0.028,
+    "long-ablatie": 0.027
    },
    "opzet": -10,
    "richtlijn": false,
@@ -145784,8 +145444,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-lever": 0.046,
-    "net-embolisatie": 0.028,
+    "bc-lever": 0.047,
+    "net-embolisatie": 0.029,
     "hcc-tace": 0.027
    },
    "opzet": -10,
@@ -146073,8 +145733,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tare": 0.042,
-    "hcc-tace": 0.04,
-    "hcc-ablatie": 0.04
+    "hcc-ablatie": 0.04,
+    "hcc-tace": 0.039
    },
    "opzet": -10,
    "richtlijn": false,
@@ -146235,7 +145895,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.03,
+    "tumorbloeding": 0.029,
     "hcc-tace": 0.024,
     "net-embolisatie": 0.022
    },
@@ -146402,8 +146062,8 @@
    "kaarten": [],
    "kaart_scores": {
     "crc-ablatie": 0.039,
-    "long-ablatie": 0.028,
-    "thyroid-ablatie": 0.027
+    "thyroid-ablatie": 0.027,
+    "sarcoom-lokaal": 0.027
    },
    "opzet": -10,
    "richtlijn": false,
@@ -146766,8 +146426,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.032,
-    "rcc-ablatie": 0.029,
-    "lymfocele": 0.029
+    "lymfocele": 0.029,
+    "cca-biliair": 0.029
    },
    "opzet": -10,
    "richtlijn": false,
@@ -146971,7 +146631,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "wervel-embolisatie": 0.041,
+    "wervel-embolisatie": 0.042,
     "wervel-ablatie": 0.036,
     "vertebroplastiek": 0.035
    },
@@ -147214,7 +146874,7 @@
    "kaarten": [],
    "kaart_scores": {
     "bc-lever": 0.038,
-    "cca-arterieel": 0.033,
+    "cca-arterieel": 0.034,
     "net-embolisatie": 0.03
    },
    "opzet": -10,
@@ -147296,7 +146956,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "ect-wervel": 0.042,
+    "ect-wervel": 0.041,
     "bot-ablatie": 0.036,
     "wervel-ablatie": 0.035
    },
@@ -147535,7 +147195,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "vertebroplastiek": 0.028,
+    "vertebroplastiek": 0.029,
     "tumorbloeding": 0.023,
     "bot-consolidatie": 0.023
    },
@@ -147974,7 +147634,7 @@
    "kaarten": [],
    "kaart_scores": {
     "net-embolisatie": 0.036,
-    "crc-ablatie": 0.031,
+    "crc-ablatie": 0.03,
     "pve": 0.029
    },
    "opzet": -10,
@@ -148421,8 +148081,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "cca-biliair": 0.026,
     "adrenal-ablatie": 0.026,
+    "cca-biliair": 0.025,
     "ire-pancreas": 0.018
    },
    "opzet": -10,
@@ -148584,8 +148244,8 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.024,
-    "effusie-drainage": 0.022,
-    "hcc-tace": 0.021
+    "hcc-tace": 0.022,
+    "effusie-drainage": 0.022
    },
    "opzet": -10,
    "richtlijn": false,
@@ -148708,7 +148368,7 @@
    "kaart_scores": {
     "biopsie": 0.034,
     "long-ablatie": 0.033,
-    "bot-ablatie": 0.032
+    "bot-ablatie": 0.031
    },
    "opzet": -10,
    "richtlijn": false,
@@ -148828,7 +148488,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "biopsie": 0.039,
+    "biopsie": 0.038,
     "desmoid-cryo": 0.034,
     "bot-consolidatie": 0.025
    },
@@ -148909,7 +148569,7 @@
    "kaarten": [],
    "kaart_scores": {
     "vertebroplastiek": 0.033,
-    "thyroid-ablatie": 0.03,
+    "thyroid-ablatie": 0.029,
     "histotripsie": 0.029
    },
    "opzet": -10,
@@ -148992,7 +148652,7 @@
    "kaart_scores": {
     "biopsie": 0.024,
     "tumorbloeding": 0.017,
-    "hcc-tace": 0.017
+    "gastrostomie": 0.017
    },
    "opzet": -10,
    "richtlijn": false,
@@ -149150,7 +148810,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "vertebroplastiek": 0.029,
+    "vertebroplastiek": 0.028,
     "biopsie": 0.018,
     "tumorbloeding": 0.017
    },
@@ -149353,8 +149013,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.02,
     "bot-ablatie": 0.02,
+    "hcc-tare": 0.019,
     "hcc-ablatie": 0.018
    },
    "opzet": -10,
@@ -149595,8 +149255,8 @@
    "kaarten": [],
    "kaart_scores": {
     "ire-pancreas": 0.043,
-    "cca-biliair": 0.032,
-    "tumorbloeding": 0.031
+    "tumorbloeding": 0.031,
+    "cca-biliair": 0.031
    },
    "opzet": -10,
    "richtlijn": false,
@@ -149636,7 +149296,7 @@
    "kaart_scores": {
     "crc-ablatie": 0.027,
     "wervel-ablatie": 0.023,
-    "biopsie": 0.023
+    "crc-tare": 0.022
    },
    "opzet": -10,
    "richtlijn": false,
@@ -149675,7 +149335,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.031,
+    "hcc-tace": 0.032,
     "histotripsie": 0.025,
     "rcc-ablatie": 0.024
    },
@@ -150735,7 +150395,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bot-consolidatie": 0.039,
+    "bot-consolidatie": 0.038,
     "bc-cryo": 0.021,
     "ect-wervel": 0.018
    },
@@ -151513,7 +151173,7 @@
    "kaart_scores": {
     "tumorbloeding": 0.049,
     "adrenal-ablatie": 0.027,
-    "vertebroplastiek": 0.025
+    "vertebroplastiek": 0.024
    },
    "opzet": -10,
    "richtlijn": false,
@@ -151554,7 +151214,7 @@
    "kaart_scores": {
     "biopsie": 0.031,
     "net-embolisatie": 0.026,
-    "thyroid-ablatie": 0.024
+    "thyroid-ablatie": 0.025
    },
    "opzet": -10,
    "richtlijn": false,
@@ -151676,7 +151336,7 @@
    "kaarten": [],
    "kaart_scores": {
     "sarcoom-lokaal": 0.026,
-    "desmoid-cryo": 0.025,
+    "desmoid-cryo": 0.026,
     "ect": 0.023
    },
    "opzet": -10,
@@ -152003,8 +151663,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
+    "hcc-ablatie": 0.032,
     "crc-ablatie": 0.032,
-    "hcc-ablatie": 0.031,
     "crc-ire": 0.03
    },
    "opzet": -10,
@@ -152693,7 +152353,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "thyroid-ablatie": 0.025,
+    "thyroid-ablatie": 0.024,
     "desmoid-cryo": 0.023,
     "vcs-stent": 0.016
    },
@@ -153137,9 +152797,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "pve": 0.023,
     "net-embolisatie": 0.023,
-    "long-ablatie": 0.023
+    "long-ablatie": 0.023,
+    "pve": 0.022
    },
    "opzet": -10,
    "richtlijn": false,
@@ -153266,7 +152926,7 @@
    "kaart_scores": {
     "vertebroplastiek": 0.034,
     "biopsie": 0.029,
-    "crc-tare": 0.021
+    "ect-wervel": 0.021
    },
    "opzet": -10,
    "richtlijn": false,
@@ -154609,9 +154269,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tace": 0.049,
+    "hcc-tace": 0.048,
     "pve": 0.047,
-    "hcc-tare": 0.037
+    "hcc-tare": 0.036
    },
    "opzet": -10,
    "richtlijn": false,
@@ -154650,8 +154310,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "crc-ire": 0.05,
-    "pve": 0.047,
+    "crc-ire": 0.051,
+    "pve": 0.048,
     "leverperfusie": 0.029
    },
    "opzet": -10,
@@ -154692,7 +154352,7 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-ablatie": 0.045,
-    "hcc-tare": 0.036,
+    "hcc-tare": 0.037,
     "hcc-tace": 0.031
    },
    "opzet": -10,
@@ -155939,7 +155599,7 @@
    "kaart_scores": {
     "hcc-tace": 0.026,
     "rcc-ablatie": 0.024,
-    "crc-tare": 0.02
+    "tumorbloeding": 0.02
    },
    "opzet": -10,
    "richtlijn": false,
@@ -155978,7 +155638,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "bc-cryo": 0.029,
+    "bc-cryo": 0.028,
     "urineweg-drainage": 0.022,
     "net-embolisatie": 0.019
    },
@@ -156222,7 +155882,7 @@
    "kaart_scores": {
     "crc-tare": 0.034,
     "hcc-tare": 0.032,
-    "hcc-tace": 0.032
+    "hcc-tace": 0.031
    },
    "opzet": -10,
    "richtlijn": false,
@@ -156513,8 +156173,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.034,
     "crc-tare": 0.034,
+    "hcc-tare": 0.033,
     "haic-hcc": 0.03
    },
    "opzet": -10,
@@ -156706,7 +156366,7 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.058,
+    "tumorbloeding": 0.057,
     "wervel-embolisatie": 0.035,
     "biopsie": 0.027
    },
@@ -156747,8 +156407,8 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "hcc-tare": 0.048,
-    "cca-arterieel": 0.029,
+    "hcc-tare": 0.047,
+    "cca-arterieel": 0.03,
     "crc-tare": 0.025
    },
    "opzet": -10,
@@ -156995,7 +156655,7 @@
    "kaart_scores": {
     "biopsie": 0.024,
     "bc-cryo": 0.023,
-    "vertebroplastiek": 0.02
+    "rcc-ablatie": 0.02
    },
    "opzet": -10,
    "richtlijn": false,
@@ -158022,7 +157682,7 @@
    "kaart_scores": {
     "bc-lever": 0.047,
     "bc-cryo": 0.037,
-    "thyroid-ablatie": 0.029
+    "thyroid-ablatie": 0.028
    },
    "opzet": -10,
    "richtlijn": false,
@@ -158187,8 +157847,8 @@
    "kaarten": [],
    "kaart_scores": {
     "tumorbloeding": 0.028,
-    "rcc-ablatie": 0.014,
-    "net-embolisatie": 0.014
+    "hcc-tace": 0.015,
+    "rcc-ablatie": 0.014
    },
    "opzet": -10,
    "richtlijn": false,
@@ -158230,7 +157890,7 @@
    "kaart_scores": {
     "wervel-embolisatie": 0.033,
     "tumorbloeding": 0.031,
-    "hcc-tace": 0.03
+    "hcc-tace": 0.031
    },
    "opzet": -10,
    "richtlijn": false,
@@ -158312,52 +157972,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.037,
-    "wervel-embolisatie": 0.035,
-    "vertebroplastiek": 0.025
-   },
-   "opzet": -10,
-   "richtlijn": false,
-   "score": -12.1
-  },
-  {
-   "doi": "10.3389/fonc.2025.1733112",
-   "pmid": "41640433",
-   "titel": "Long-term survival in extensive-stage small cell lung cancer: a case report on the integration of interventional bronchoscopy and systemic immunotherapy.",
-   "tijdschrift": "Front Oncol",
-   "issn": "2234-943X",
-   "groep": "mega",
-   "datum": "2026-01-20",
-   "eerst_gezien": "2026-12-18",
-   "routes": [
-    "pubmed"
-   ],
-   "abstract": "Small cell lung cancer (SCLC) is an aggressive malignancy with a poor prognosis, particularly in patients with extensive-stage disease (ES-SCLC). Although the incorporation of immune checkpoint inhibitors (ICIs) into first-line chemotherapy has modestly improved survival, long-term disease control remains rare. Central airway obstruction (CAO), a common complication of advanced SCLC, often leads to respiratory failure and interruption of systemic therapy, further compromising outcomes. We report the case of a 65-year-old man diagnosed with ES-SCLC based on endobronchial ultrasound-guided transbronchial needle aspiration. The patient initially responded to platinum-etoposide chemotherapy but experienced treatment interruption during the COVID-19 pandemic, followed by recurrent malignant airway obstruction and respiratory failure. Repeated bronchoscopic interventions, including tumor debulking, airway stent placement, electrocautery, laser therapy, and cryotherapy, were performed to restore airway patency and stabilize respiratory function, thereby enabling the resumption and continuation of systemic antitumor therapy. Subsequently, chemotherapy combined with the programmed cell death protein-1 (PD-1) inhibitor serplulimab was initiated, followed by maintenance immunotherapy. After local bronchoscopic ablation, transient elevations in circulating inflammatory cytokines, including interleukin-6 and interleukin-8, were observed, suggesting systemic immune activation. The patient achieved sustained partial remission, with preserved airway patency and good general condition. At five years after initial diagnosis, the patient remains alive with stable disease and without severe treatment-related adverse events. This case highlights the potential role of integrating bronchoscopic local interventions with systemic chemotherapy and immunotherapy to enable durable disease control and long-term survival in selected patients with ES-SCLC complicated by central airway obstruction.",
-   "inhaal": true,
-   "pubmed_typen": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "auteurs": [
-    "Deng G",
-    "Yan S",
-    "Bwembya V",
-    "Deng C"
-   ],
-   "openalex": "W7125002356",
-   "type": "article",
-   "citaties": 1,
-   "landen": [
-    "CN"
-   ],
-   "citeert_site": [],
-   "kaarten": [
-    "vcs-stent"
-   ],
-   "kaart_scores": {
-    "vcs-stent": 0.068,
-    "biopsie": 0.028,
-    "long-ablatie": 0.026
+    "tumorbloeding": 0.038,
+    "wervel-embolisatie": 0.036,
+    "vertebroplastiek": 0.026
    },
    "opzet": -10,
    "richtlijn": false,
@@ -158398,7 +158015,7 @@
    "kaart_scores": {
     "biopsie": 0.052,
     "lymfe-interventies": 0.028,
-    "lymfocele": 0.027
+    "lymfocele": 0.026
    },
    "opzet": -10,
    "richtlijn": false,
@@ -158561,7 +158178,7 @@
    "kaarten": [],
    "kaart_scores": {
     "bot-consolidatie": 0.028,
-    "hcc-tace": 0.024,
+    "hcc-tace": 0.023,
     "histotripsie": 0.02
    },
    "opzet": -10,
@@ -159127,8 +158744,8 @@
    "kaarten": [],
    "kaart_scores": {
     "hcc-tace": 0.03,
-    "bot-consolidatie": 0.03,
-    "tumorbloeding": 0.029
+    "hcc-tare": 0.029,
+    "hcc-ablatie": 0.029
    },
    "opzet": -10,
    "richtlijn": false,
@@ -159327,9 +158944,9 @@
    "citeert_site": [],
    "kaarten": [],
    "kaart_scores": {
-    "tumorbloeding": 0.035,
+    "tumorbloeding": 0.034,
     "biopsie": 0.027,
-    "bot-consolidatie": 0.024
+    "vertebroplastiek": 0.023
    },
    "opzet": -10,
    "richtlijn": false,
@@ -159592,7 +159209,7 @@
    "kaart_scores": {
     "sarcoom-lokaal": 0.052,
     "haic-hcc": 0.025,
-    "tumorbloeding": 0.023
+    "crc-ablatie": 0.023
    },
    "opzet": -10,
    "richtlijn": false,
